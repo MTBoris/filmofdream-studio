@@ -28,6 +28,7 @@ Read this first, then `docs/HANDOFF.md` (current state, decisions, next steps).
 
 ## Content rules
 - Russian, 8+ minutes, hook in first 10 s, answer at the end, moods rotate (amazing / funny / mysterious / touching / eerie).
+- Subscribe call exactly twice (Boris, 2026-12-04): (1) right after the hook question, ~30–45 s, never inside the first 10 s; (2) in the finale after the comment question. Both say what the channel gives the viewer, not a bare «подпишитесь». Channel name in narration as «Фильм оф Дрим» (Cyrillic, for the Russian TTS voice).
 - No tragedies, no other people's films/music, no AI-generated stock that looks fake, no faces of real private people, no copyrighted characters.
 - Every fact checked against a source; sources go into the description.
 - Audiobooks, kids content and tragic news are excluded (bad for monetization).

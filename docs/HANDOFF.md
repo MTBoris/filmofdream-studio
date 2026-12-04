@@ -1,4 +1,14 @@
-# HANDOFF — Film of Dream (state on 2026-11-22)
+# HANDOFF — Film of Dream (state on 2026-12-04)
+
+## Status on 2026-12-04 (from Boris)
+- 001 «Остров Сэнди» — published 2026-11-11.
+- 002 «Озеро Натрон» — **published** (https://youtu.be/jEnvVmabWZk). The old unlisted version fqda4gTNJa0 is replaced; Boris said it may be deleted
+  (run `yt-delete.yml` only after his explicit «да» in the chat for this exact ID).
+- **Monetization: do NOT link AdSense (step 2 on the Earn page) until the channel has 5–10 new videos.**
+- 003 «Доггерленд» — text by Claude in `episodes/003-doggerland/` (`narration.txt`, `script.md` with the fact table and map points,
+  `meta.json`). Next: Claude Code — storyboard plan, stock (cold North Sea, bog/reeds/forest; no AI, no faces, no museum photos),
+  code maps (simplified Doggerland reconstruction from bathymetry), build, frame-sheet QA, **unlisted** upload, link here.
+
 
 ## Roles from 2026-11-11 (Boris's decision — overrides older notes below)
 - **Claude** writes the text (narration, script.md with the fact table, meta.json) and checks facts.
