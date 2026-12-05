@@ -8,6 +8,8 @@ Also dropped: clips on config/stock_blocklist.json, clips that are not 16:9, and
 STOCK PROFILE (storyboard "stock_profile", default "open-water"; a shot may override it with "stock_profile"):
   open-water   candidates tagged with land, rocks, coast, beach, islands, boats/ships (and similar) are dropped,
                except boats in "research ship" shots (query contains "research ship", or "vessels": true).
+  north-sea    cold sea, coast, dunes, bogs, reeds, forest, ice, tundra, deer; no tropics/Africa, towns, roads, farms, water
+               sports, "prehistoric" stock or disasters; boats only in "vessels" shots (episode 003 Doggerland).
   nature-lake  salt/soda lakes, flamingos, birds, savanna, dry branches, salt crust, volcanoes, red/pink water are allowed;
                boats, buildings/towns, vehicles, zoos are dropped.
 In every profile clips tagged with people/faces (COMMON_FORBID: people, person, man, woman, couple, girl, boy, ...), smoke
@@ -42,7 +44,7 @@ LAND_WORDS = {"land", "rock", "rocks", "rocky", "cliff", "cliffs", "coast", "coa
               "winter", "snow", "ice", "river", "lake", "fog", "alps", "castle", "aquarium", "fish", "jellyfish", "jelly fish", "underwater", "coral", "reef",
               "jungle", "palms", "palm tree", "rainforest", "rain-forest", "rain forest", "coconut", "tropical forest", "woods"}
 VESSEL_WORDS = {"boat", "boats", "ship", "ships", "yacht", "yachts", "sailboat", "sailboats", "sailing", "motorboat", "speedboat",
-                "ferry", "cruise", "kayak", "canoe", "fishing", "vessel", "cargo", "tanker", "liner", "catamaran", "surfing",
+                "ferry", "trawler", "cruise", "kayak", "canoe", "fishing", "vessel", "cargo", "tanker", "liner", "catamaran", "surfing",
                 "surfer", "swimmer", "swimming", "diver", "diving"}
 # Never allowed, whatever the profile: people/faces, smoke bombs, houses/settlements.
 COMMON_FORBID = {"people", "person", "persons", "man", "men", "woman", "women", "couple", "girl", "girls", "boy", "boys", "child",
@@ -59,11 +61,27 @@ NATURE_FORBID = {"building", "buildings", "street", "road", "car", "cars", "vehi
                  "crater", "crater lake", "caldera", "laguna", "quilotoa"}
 NATURE_ANY = {"lake", "flamingo", "flamingos", "bird", "birds", "savanna", "savannah", "africa", "volcano", "salt", "branch",
               "tree", "water", "nature", "wildlife", "landscape", "desert"}
+# north-sea (episode 003 Doggerland): cold northern sea, coast, dunes, bogs, reeds, forest, ice and tundra are allowed;
+# anything tropical/African, settlements, roads, farms, captivity, water sports and "prehistoric" stock (AI/3D/films) is dropped.
+NORTH_FORBID = {"palm", "palms", "palm tree", "coconut", "tropical", "tropics", "tropic", "coral", "reef", "jungle", "rainforest",
+                "rain forest", "rain-forest", "maldives", "caribbean", "hawaii", "thailand", "bali", "seychelles", "mauritius", "turquoise",
+                "lagoon", "desert", "cactus", "flamingo", "flamingos", "savanna", "savannah", "africa", "safari", "elephant", "giraffe",
+                "zebra", "lion", "kangaroo", "parrot", "camel", "building", "buildings", "street", "road", "car", "cars", "vehicle",
+                "truck", "bridge", "pier", "jetty", "resort", "hotel", "zoo", "cage", "aquarium", "fence", "farm", "farmland", "tractor",
+                "agriculture", "crop", "crops", "wheat", "castle", "church", "lighthouse", "swimmer", "swimming", "surfing", "surfer",
+                "kitesurfing", "kite", "diver", "diving", "christmas", "santa", "dinosaur", "mammoth", "neanderthal", "caveman",
+                "prehistoric", "jurassic", "tsunami", "disaster", "flood", "flooding", "fireworks", "concert", "festival",
+                "pyramid", "temple", "mosque", "volcano", "lava"}
+NORTH_ANY = {"sea", "ocean", "water", "waves", "coast", "beach", "dune", "dunes", "marsh", "bog", "moor", "reeds", "reed", "forest",
+             "tree", "trees", "river", "lake", "fog", "mist", "ice", "glacier", "tundra", "deer", "boar", "nature", "landscape"}
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "
                            "16:9 only, no black bars", "label": "open water only"},
     "nature-lake": {"note": "Nature/lake: salt lakes, flamingos, birds, savanna, branches, salt crust, volcanoes, red water allowed; "
                             "no people/faces, houses/towns, boats, vehicles, smoke, logos; 16:9 only, no black bars", "label": "nature-lake"},
+    "north-sea": {"note": "North Sea / Doggerland: cold sea, coast, dunes, bogs, reeds, forest, ice, tundra, deer allowed; "
+                          "no tropics/Africa, people/faces, towns, roads, farms, boats (except 'vessels' shots), 'prehistoric' stock, "
+                          "disasters; 16:9 only, no black bars", "label": "north-sea"},
 }
 DEFAULT_PROFILE = "open-water"
 BLOCKLIST_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "stock_blocklist.json")
@@ -144,9 +162,16 @@ def nature_lake(h):
     return not (w & COMMON_FORBID) and not (w & VESSEL_WORDS) and not (w & NATURE_FORBID)
 
 
+def north_sea(h, allow_vessels=False):
+    w = tag_words(h)
+    return not (w & COMMON_FORBID) and not (w & NORTH_FORBID) and (allow_vessels or not (w & VESSEL_WORDS))
+
+
 def profile_ok(h, profile=DEFAULT_PROFILE, allow_vessels=False):
     if profile == "nature-lake":
         return nature_lake(h)
+    if profile == "north-sea":
+        return north_sea(h, allow_vessels)
     return open_water(h, allow_vessels)
 
 
@@ -217,7 +242,7 @@ def assign_candidates(shots, pool, taken=(), n=N_CANDIDATES, accept=None, relaxe
             if got:
                 continue   # relaxed fill only guarantees ONE clip per shot, so the 231-clip pool is not used up by early shots
             prof = profile_of(s)
-            topical = {"sea", "ocean"} if prof == "open-water" else NATURE_ANY
+            topical = {"sea", "ocean"} if prof == "open-water" else NORTH_ANY if prof == "north-sea" else NATURE_ANY
             words = set(query_words(s["query"]))
             ranked = sorted((h for h in everything.values() if h["id"] not in used and h["id"] not in blocked and good(h, []) and (topical & tag_words(h))
                              and rendition(h) and shot_ok(h, s) and (accept is None or accept(h))),

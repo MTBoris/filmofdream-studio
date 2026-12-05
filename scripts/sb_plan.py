@@ -12,6 +12,7 @@ queries and the plan's fallback queries become its alternatives.
 "shots" overrides the query of one shot (its "queries" then REPLACE the alternatives, no fallback): used when a single clip
 is re-picked and the generic fallback (e.g. "lake") would bring off-topic clips. A scene "grade" (e.g. {"saturation": 0.35,
 "cool": 0.06}) is copied to every shot of the scene; render3 applies it (see sb2.GRADE_KEYS).
+"vessels": true on a scene (or on one entry of "shots") lets boats/trawlers through the stock filter for those shots.
 """
 import json
 import math
@@ -93,6 +94,8 @@ def scene_shots(name, w0, w1, spec, words, max_shot, fallback, overrides=None):
         shot = {"id": sid, "type": "stock", "query": q, "queries": alts, "dur": d if k < n - 1 else "rest"}
         if spec.get("grade"):
             shot["grade"] = dict(spec["grade"])
+        if (o or {}).get("vessels", spec.get("vessels")):   # boats/trawlers allowed in this shot (stock2.vessels_allowed)
+            shot["vessels"] = True
         for o, kk in zip(ovs, ks):
             if kk == k:
                 shot["overlay"] = {key: v for key, v in o.items()}

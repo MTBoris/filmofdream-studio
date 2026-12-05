@@ -78,3 +78,19 @@ def test_bad_grade_is_a_storyboard_error():
         {"id": "s2", "type": "stock", "query": "x", "dur": "rest", "grade": {"sepia": 1}}]}]}
     errs, _ = sb2.validate_structure(sb)
     assert any("saturation" in e for e in errs) and any("sepia" in e for e in errs)
+
+
+def test_vessels_flag_from_scene_and_shot_override(tmp_path):
+    import json
+    tl = timeline()
+    plan = {"stock_profile": "north-sea", "max_shot": 7.5, "fallback": ["sea"],
+            "shots": {"b-01": {"query": "trawler", "queries": ["fishing boat"], "vessels": True}},
+            "scenes": {"a": {"queries": ["trawler sea"], "vessels": True}, "b": {"queries": ["bog"]}}}
+    p, t, o = tmp_path / "plan.json", tmp_path / "tl.json", tmp_path / "sb.json"
+    p.write_text(json.dumps(plan, ensure_ascii=False))
+    t.write_text(json.dumps(tl, ensure_ascii=False))
+    sb_plan.main(str(p), str(t), str(o))
+    sb = json.loads(o.read_text())
+    a, b = sb["scenes"][0]["shots"], sb["scenes"][1]["shots"]
+    assert all(s.get("vessels") for s in a) and b[0].get("vessels")
+    assert errs_ok(sb, tl)

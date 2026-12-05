@@ -17,7 +17,7 @@ jobs:
         with: {python-version: "3.11"}
       - run: pip install --quiet numpy scipy cartopy shapely
       - name: Fetch
-        run: python scripts/bathy_fetch.py "${{ inputs.name }}" ${{ inputs.box }} "${{ inputs.stride }}" data/bathy | tee fetch.log
+        run: set -o pipefail; python scripts/bathy_fetch.py "${{ inputs.name }}" ${{ inputs.box }} "${{ inputs.stride }}" data/bathy | tee fetch.log
       - name: Commit
         run: |
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
