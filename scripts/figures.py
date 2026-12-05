@@ -406,9 +406,198 @@ def two_rhythms(p):
     return img
 
 
+# ---------------------------------------------------------------- 008 Kublai fleet
+def dice_tiles(p):
+    """Find of 2026 as a SCHEMA: 5 dice and 29 small koppai tiles (shapes only; no photo of the find)."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Находка 2026 года: 5 костей и 29 табличек")
+    ivory, dot = (224, 210, 180, 255), (60, 40, 30, 255)
+    pips = {1: [(0, 0)], 2: [(-1, -1), (1, 1)], 3: [(-1, -1), (0, 0), (1, 1)], 4: [(-1, -1), (1, -1), (-1, 1), (1, 1)],
+            5: [(-1, -1), (1, -1), (0, 0), (-1, 1), (1, 1)]}
+    for k in range(5):
+        cx, cy, a = 330 + k * 170, 360, 56
+        d.rounded_rectangle([cx - a, cy - a, cx + a, cy + a], 16, fill=ivory, outline=(150, 130, 100, 255), width=3)
+        for px, py in pips[k + 1]:
+            d.ellipse([cx + px * 28 - 10, cy + py * 28 - 10, cx + px * 28 + 10, cy + py * 28 + 10], fill=dot)
+    ctext(d, (670, 470), "5 игральных костей", font("sans_bold", 38), C["text"])
+    for k in range(29):
+        col, row = k % 10, k // 10
+        x, y = 280 + col * 140, 580 + row * 135
+        d.rounded_rectangle([x, y, x + 78, y + 118], 10, fill=(200, 186, 150, 255), outline=(130, 110, 80, 255), width=3)
+        for j in range(1 + k % 4):
+            d.ellipse([x + 33, y + 16 + j * 24, x + 45, y + 28 + j * 24], fill=(150, 40, 30, 255))
+    d.text((1380, 360), "игра коппай —", font=font("sans_bold", 40), fill=C["accent"])
+    d.text((1380, 410), "предок маджонга", font=font("sans", 34), fill=C["muted"])
+    ctext(d, (920, 1000), "29 табличек", font("sans_bold", 38), C["text"])
+    _note(d, "схема: формы и знаки условные, это не фото находки")
+    return img
+
+
+def ceramic_bomb(p):
+    """Thunder-crash bomb (tetsuhau) as a SCHEMA: ceramic shell, gunpowder, iron fragments, fuse."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Керамическая бомба флота Хубилая")
+    cx, cy, r = 760, 590, 260
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(120, 96, 74, 255), outline=(170, 140, 110, 255), width=6)
+    d.ellipse([cx - r + 40, cy - r + 40, cx + r - 40, cy + r - 40], fill=(40, 36, 34, 255))
+    rng = np.random.default_rng(5)
+    for _ in range(46):
+        a, rr = rng.uniform(0, 2 * math.pi), rng.uniform(0, r - 70)
+        x, y = cx + rr * math.cos(a), cy + rr * math.sin(a)
+        pts = [(x + 14 * math.cos(a + t), y + 14 * math.sin(a + t)) for t in (0, 2.2, 4.1)]
+        d.polygon(pts, fill=(150, 156, 166, 255))
+    d.rectangle([cx - 18, cy - r - 70, cx + 18, cy - r + 10], fill=(150, 120, 80, 255))
+    d.line([(cx, cy - r - 70), (cx + 40, cy - r - 130)], fill=(220, 190, 120, 255), width=6)
+    f, fs = font("sans_bold", 40), font("sans", 30)
+    for (tx, ty, ax, ay, t1, t2) in ((1150, 330, cx + r - 10, cy - 120, "керамический корпус", ""),
+                                    (1150, 560, cx + 120, cy + 10, "порох", ""),
+                                    (1150, 780, cx + 60, cy + 140, "железные осколки", "")):
+        d.line([(ax, ay), (tx - 20, ty + 22)], fill=(*C["muted"], 200), width=3)
+        d.text((tx, ty), t1, font=f, fill=C["text"])
+    ctext(d, (W / 2, 950), "их метали катапультами · древнейшие известные морские бомбы", fs, C["muted"])
+    _note(d, "схема, не фото находки")
+    return img
+
+
+# ---------------------------------------------------------------- 009 dinosaur blood
+def bone_section(p):
+    """Cross-section of a bone with vascular canals; inside a canal - tiny oval structures. SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Срез кости: каналы сосудов")
+    cx, cy = 600, 590
+    d.ellipse([cx - 380, cy - 330, cx + 380, cy + 330], fill=(206, 190, 160, 255), outline=(150, 132, 100, 255), width=6)
+    d.ellipse([cx - 160, cy - 130, cx + 160, cy + 130], fill=(70, 54, 44, 255))
+    rng = np.random.default_rng(2)
+    canals = []
+    for _ in range(26):
+        a, rr = rng.uniform(0, 2 * math.pi), rng.uniform(200, 330)
+        x, y = cx + rr * math.cos(a) * 1.05, cy + rr * math.sin(a) * 0.88
+        canals.append((x, y))
+        d.ellipse([x - 13, y - 13, x + 13, y + 13], fill=(96, 70, 56, 255), outline=(140, 110, 90, 255), width=2)
+    hx, hy = canals[3]
+    d.ellipse([hx - 24, hy - 24, hx + 24, hy + 24], outline=(*C["accent"], 255), width=5)
+    # zoom circle on the right
+    zx, zy, zr = 1420, 590, 300
+    d.line([(hx + 24, hy - 10), (zx - zr + 30, zy - 200)], fill=(*C["accent"], 200), width=3)
+    d.line([(hx + 24, hy + 10), (zx - zr + 30, zy + 200)], fill=(*C["accent"], 200), width=3)
+    d.ellipse([zx - zr, zy - zr, zx + zr, zy + zr], fill=(110, 80, 64, 255), outline=(*C["accent"], 255), width=6)
+    for _ in range(70):
+        a, rr = rng.uniform(0, 2 * math.pi), rng.uniform(0, zr - 40)
+        x, y = zx + rr * math.cos(a), zy + rr * math.sin(a)
+        ang = rng.uniform(0, 180)
+        el = Image.new("RGBA", (60, 60), (0, 0, 0, 0))
+        ImageDraw.Draw(el).ellipse([8, 18, 52, 42], fill=(176, 52, 40, 235), outline=(220, 120, 100, 255), width=2)
+        el = el.rotate(ang)
+        img.paste(el, (int(x - 30), int(y - 30)), el)
+    d = ImageDraw.Draw(img, "RGBA")
+    f = font("sans_bold", 38)
+    ctext(d, (cx, 980), "каналы, где проходили сосуды", f, C["text"])
+    ctext(d, (zx, 980), "овальные структуры внутри канала", f, C["accent"])
+    _note(d, "схема, не микроснимок из статьи; размеры условные")
+    return img
+
+
+def heme_molecule(p):
+    """Heme: a ring (porphyrin) with an iron atom in the centre. SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Гем — часть гемоглобина")
+    cx, cy, R = 760, 580, 250
+    pts = [(cx + R * math.cos(math.radians(45 + 90 * k)), cy + R * math.sin(math.radians(45 + 90 * k))) for k in range(4)]
+    for k in range(4):   # four pyrrole rings
+        x, y = pts[k]
+        ring = [(x + 85 * math.cos(math.radians(a)), y + 85 * math.sin(math.radians(a))) for a in range(0, 360, 72)]
+        d.polygon(ring, outline=(*C["text"], 255), width=6)
+        d.line([(x, y), (cx, cy)], fill=(*C["muted"], 200), width=5)
+    d.polygon(pts, outline=(*C["muted"], 160), width=4)
+    d.ellipse([cx - 60, cy - 60, cx + 60, cy + 60], fill=(176, 60, 40, 255), outline=(240, 160, 120, 255), width=5)
+    ctext(d, (cx, cy), "Fe", font("serif", 56), C["text"])
+    f, fs = font("sans_bold", 40), font("sans", 32)
+    d.text((1180, 420), "атом железа в центре", font=f, fill=C["accent"])
+    d.text((1180, 480), "держит кислород", font=fs, fill=C["muted"])
+    d.text((1180, 640), "гем делает кровь красной", font=f, fill=C["text"])
+    _note(d, "упрощённая схема молекулы")
+    return img
+
+
+def cells_compare(p):
+    """Bird red blood cell (oval, nucleus, bulge) vs the found structures (concave, no bulge, smaller). SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Довод Мэри Швайцер")
+    f, fs = font("sans_bold", 40), font("sans", 30)
+    # left: bird RBC, top view + side view
+    lx, y = 560, 470
+    d.ellipse([lx - 200, y - 120, lx + 200, y + 120], fill=(186, 56, 44, 255), outline=(230, 130, 110, 255), width=4)
+    d.ellipse([lx - 70, y - 45, lx + 70, y + 45], fill=(110, 30, 60, 255))
+    d.ellipse([lx - 200, 740, lx + 200, 800], fill=(186, 56, 44, 255))
+    d.ellipse([lx - 75, 722, lx + 75, 818], fill=(186, 56, 44, 255))
+    ctext(d, (lx, 880), "эритроцит птицы", f, C["text"])
+    ctext(d, (lx, 930), "с ядром, в середине выпуклый", fs, C["muted"])
+    # right: found structure, smaller, concave
+    rx = 1360
+    d.ellipse([rx - 130, y - 80, rx + 130, y + 80], fill=(176, 80, 56, 255), outline=(220, 140, 110, 255), width=4)
+    d.ellipse([rx - 60, y - 34, rx + 60, y + 34], fill=(140, 60, 44, 255))
+    d.polygon([(rx - 130, 760), (rx - 60, 770), (rx, 785), (rx + 60, 770), (rx + 130, 760), (rx + 130, 790), (rx - 130, 790)],
+              fill=(176, 80, 56, 255))
+    ctext(d, (rx, 880), "найденные структуры", f, C["accent"])
+    ctext(d, (rx, 930), "вогнутые, без выпуклости, меньше", fs, C["muted"])
+    _note(d, "схема: вид сверху и сбоку, размеры условные")
+    return img
+
+
+# ---------------------------------------------------------------- 010 Tenere tree
+def well_section(p):
+    """Cross-section: sand, the 1939 well, acacia roots down to water at 33-36 m; a 10-storey building for scale. SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    top, bottom = 370, 1010   # ground level, 40 m
+    m = (bottom - top) / 40.0
+    d.rectangle([0, top, W, bottom + 40], fill=(176, 140, 92, 255))
+    for k in range(0, 40, 4):
+        y = top + k * m
+        d.line([(0, y), (W, y)], fill=(160, 124, 80, 120), width=2)
+    wy = top + 33 * m
+    d.rectangle([0, wy, W, bottom + 40], fill=(60, 96, 140, 255))
+    ctext(d, (1500, wy + 50), "вода · 33–36 м", font("sans_bold", 40), C["text"])
+    # tree on the surface + roots
+    tx = 760
+    d.rectangle([tx - 14, top - 120, tx + 14, top], fill=(90, 64, 40, 255))
+    d.ellipse([tx - 170, top - 210, tx + 170, top - 110], fill=(96, 120, 60, 255))
+    rng = np.random.default_rng(9)
+    for k in range(7):
+        x, y = tx, top
+        pts = [(x, y)]
+        while y < wy + 20:
+            y += rng.uniform(25, 45)
+            x += rng.uniform(-28, 28) + (k - 3) * 3
+            pts.append((x, y))
+        d.line(pts, fill=(110, 76, 46, 255), width=7 - k % 3, joint="curve")
+    # well
+    wx = 1080
+    d.rectangle([wx - 40, top, wx + 40, wy + 30], fill=(40, 30, 24, 255), outline=(220, 200, 160, 255), width=4)
+    ctext(d, (wx + 230, top + 120), "колодец 1939 года", font("sans_bold", 36), C["deep"])
+    # 10-storey building for scale (~30 m)
+    bx, bw = 300, 120
+    d.rectangle([bx, top, bx + bw, top + 30 * m], fill=(*C["muted"], 90), outline=(*C["deep"], 220), width=3)
+    for f in range(1, 10):
+        y = top + f * 3 * m
+        d.line([(bx, y), (bx + bw, y)], fill=(*C["deep"], 140), width=2)
+    ctext(d, (bx + bw / 2, top + 30 * m + 34), "10-этажный дом ≈ 30 м", font("sans_bold", 30), C["deep"])
+    _title(d, "Корни дерева Тенере дотянулись до воды", 80)
+    _note(d, "схема, пропорции условные; дом — для сравнения глубины")
+    return img
+
+
 FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery, "spider_eyes": spider_eyes, "night_timeline": night_timeline,
            "spider_vs_rat": spider_vs_rat, "sleep_stages": sleep_stages, "betelgeuse_companion": betelgeuse_companion,
-           "betelgeuse_dust": betelgeuse_dust, "brightness_dip": brightness_dip, "two_rhythms": two_rhythms}
+           "betelgeuse_dust": betelgeuse_dust, "brightness_dip": brightness_dip, "two_rhythms": two_rhythms,
+           "dice_tiles": dice_tiles, "ceramic_bomb": ceramic_bomb,
+           "bone_section": bone_section, "heme_molecule": heme_molecule, "cells_compare": cells_compare,
+           "well_section": well_section}
 
 
 def make(name, out, **params):

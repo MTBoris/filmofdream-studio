@@ -1,0 +1,1890 @@
+{
+ "version": 2,
+ "stock_profile": "stormy-sea",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 13.22,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "underwater sand",
+     "queries": [
+      "seabed",
+      "underwater",
+      "dark sea",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.61,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "seabed",
+     "queries": [
+      "underwater sand",
+      "underwater",
+      "dark sea",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "пять игральных костей",
+      "data": {
+       "text": "5 костей · 29 табличек коппай",
+       "sub": "игра — предок маджонга"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "hook_who",
+   "duration": 15.79,
+   "shots": [
+    {
+     "id": "hook_who-01",
+     "type": "stock",
+     "query": "wooden ship",
+     "queries": [
+      "sailing ship storm",
+      "old ship",
+      "sea waves",
+      "stormy sea",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.27,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     },
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "одного из самых больших флотов",
+      "data": {
+       "value": 1281,
+       "label": "флот хана Хубилая",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "hook_who-02",
+     "type": "stock",
+     "query": "sailing ship storm",
+     "queries": [
+      "wooden ship",
+      "old ship",
+      "sea waves",
+      "stormy sea",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.26,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    },
+    {
+     "id": "hook_who-03",
+     "type": "stock",
+     "query": "old ship",
+     "queries": [
+      "wooden ship",
+      "sailing ship storm",
+      "sea waves",
+      "stormy sea",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 25.56,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "typhoon",
+     "queries": [
+      "storm waves",
+      "stormy sea",
+      "rough sea",
+      "storm clouds sea",
+      "sea waves",
+      "dark sea",
+      "sea"
+     ],
+     "dur": 6.39,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "storm waves",
+     "queries": [
+      "typhoon",
+      "stormy sea",
+      "rough sea",
+      "storm clouds sea",
+      "sea waves",
+      "dark sea",
+      "sea"
+     ],
+     "dur": 6.39,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "stormy sea",
+     "queries": [
+      "typhoon",
+      "storm waves",
+      "rough sea",
+      "storm clouds sea",
+      "sea waves",
+      "dark sea",
+      "sea"
+     ],
+     "dur": 6.39,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "rough sea",
+     "queries": [
+      "typhoon",
+      "storm waves",
+      "stormy sea",
+      "storm clouds sea",
+      "sea waves",
+      "dark sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    }
+   ]
+  },
+  {
+   "scene": "empire",
+   "duration": 21.78,
+   "shots": [
+    {
+     "id": "empire-01",
+     "type": "stock",
+     "query": "mongolia steppe",
+     "queries": [
+      "steppe",
+      "great wall",
+      "japan coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.26,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Монгольская империя",
+      "data": {
+       "title": "XIII век · Корея и Япония",
+       "center": [
+        35.0,
+        128.5
+       ],
+       "span_km": 1500,
+       "marker": {
+        "lat": 33.6,
+        "lon": 130.4,
+        "label": "бухта Хаката"
+       },
+       "areas": [
+        {
+         "lat": 37.5,
+         "lon": 127.3,
+         "label": "КОРЕЯ"
+        },
+        {
+         "lat": 35.6,
+         "lon": 134.5,
+         "label": "ЯПОНИЯ"
+        },
+        {
+         "lat": 34.5,
+         "lon": 119.5,
+         "label": "КИТАЙ (ЮАНЬ)"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "empire-02",
+     "type": "stock",
+     "query": "steppe",
+     "queries": [
+      "mongolia steppe",
+      "great wall",
+      "japan coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.26
+    },
+    {
+     "id": "empire-03",
+     "type": "stock",
+     "query": "great wall",
+     "queries": [
+      "mongolia steppe",
+      "steppe",
+      "japan coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "first_try",
+   "duration": 16.97,
+   "shots": [
+    {
+     "id": "first_try-01",
+     "type": "stock",
+     "query": "sailing ship",
+     "queries": [
+      "wooden ship",
+      "sea fog",
+      "japan coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.66,
+     "vessels": true,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Тысяча двести семьдесят четвёртый год",
+      "data": {
+       "text": "1274 · 800–900 кораблей",
+       "sub": "первый поход"
+      }
+     }
+    },
+    {
+     "id": "first_try-02",
+     "type": "stock",
+     "query": "wooden ship",
+     "queries": [
+      "sailing ship",
+      "sea fog",
+      "japan coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.66,
+     "vessels": true
+    },
+    {
+     "id": "first_try-03",
+     "type": "stock",
+     "query": "sea fog",
+     "queries": [
+      "sailing ship",
+      "wooden ship",
+      "japan coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "vessels": true
+    }
+   ]
+  },
+  {
+   "scene": "first_storm",
+   "duration": 15.56,
+   "shots": [
+    {
+     "id": "first_storm-01",
+     "type": "stock",
+     "query": "night storm sea",
+     "queries": [
+      "storm waves",
+      "dark clouds sea",
+      "stormy sea",
+      "sea waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.19,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "По одним рассказам",
+      "data": {
+       "text": "Буря 1274 года — под вопросом",
+       "sub": "историки спорят"
+      }
+     }
+    },
+    {
+     "id": "first_storm-02",
+     "type": "stock",
+     "query": "storm waves",
+     "queries": [
+      "night storm sea",
+      "dark clouds sea",
+      "stormy sea",
+      "sea waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.19,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    },
+    {
+     "id": "first_storm-03",
+     "type": "stock",
+     "query": "dark clouds sea",
+     "queries": [
+      "night storm sea",
+      "storm waves",
+      "stormy sea",
+      "sea waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    }
+   ]
+  },
+  {
+   "scene": "wall",
+   "duration": 18.62,
+   "shots": [
+    {
+     "id": "wall-01",
+     "type": "stock",
+     "query": "stone wall",
+     "queries": [
+      "castle wall japan",
+      "japanese castle",
+      "stone wall coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.21
+    },
+    {
+     "id": "wall-02",
+     "type": "stock",
+     "query": "castle wall japan",
+     "queries": [
+      "stone wall",
+      "japanese castle",
+      "stone wall coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.21,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "около девятнадцати километров",
+      "data": {
+       "value": "≈19",
+       "label": "км стены вдоль бухты Хаката · до 2,8 м",
+       "unit": "км"
+      }
+     }
+    },
+    {
+     "id": "wall-03",
+     "type": "stock",
+     "query": "japanese castle",
+     "queries": [
+      "stone wall",
+      "castle wall japan",
+      "stone wall coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "second_fleet",
+   "duration": 24.27,
+   "shots": [
+    {
+     "id": "second_fleet-01",
+     "type": "stock",
+     "query": "sailing ships",
+     "queries": [
+      "tall ships",
+      "wooden ship sea",
+      "sea horizon",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.07
+    },
+    {
+     "id": "second_fleet-02",
+     "type": "stock",
+     "query": "tall ships",
+     "queries": [
+      "sailing ships",
+      "wooden ship sea",
+      "sea horizon",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.07
+    },
+    {
+     "id": "second_fleet-03",
+     "type": "stock",
+     "query": "wooden ship sea",
+     "queries": [
+      "sailing ships",
+      "tall ships",
+      "sea horizon",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.07,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "до четырёх тысяч кораблей",
+      "data": {
+       "value": "4000+",
+       "label": "кораблей — по одним подсчётам",
+       "prefix": "до "
+      }
+     }
+    },
+    {
+     "id": "second_fleet-04",
+     "type": "stock",
+     "query": "sea horizon",
+     "queries": [
+      "sailing ships",
+      "tall ships",
+      "wooden ship sea",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "от ста до ста сорока тысяч",
+      "data": {
+       "text": "100–140 тыс. человек",
+       "sub": "оценки источников"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "two_routes",
+   "duration": 18.13,
+   "shots": [
+    {
+     "id": "two_routes-01",
+     "type": "stock",
+     "query": "sea horizon",
+     "queries": [
+      "ocean",
+      "sea sunset",
+      "open sea",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.04,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Флот шёл двумя путями",
+      "data": {
+       "title": "Два пути флота · 1281",
+       "center": [
+        32.5,
+        125.5
+       ],
+       "span_km": 1500,
+       "marker": {
+        "lat": 33.78,
+        "lon": 129.71,
+        "label": "остров Ики"
+       },
+       "lines": [
+        {
+         "points": [
+          [
+           35.1,
+           129.0
+          ],
+          [
+           34.3,
+           129.4
+          ],
+          [
+           33.78,
+           129.71
+          ]
+         ],
+         "label": "восточный флот (из Кореи)",
+         "label_at": [
+          35.6,
+          131.2
+         ]
+        },
+        {
+         "points": [
+          [
+           29.9,
+           121.9
+          ],
+          [
+           31.0,
+           125.0
+          ],
+          [
+           32.6,
+           128.0
+          ],
+          [
+           33.36,
+           129.85
+          ]
+         ],
+         "label": "южный флот",
+         "label_at": [
+          30.2,
+          125.6
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "two_routes-02",
+     "type": "stock",
+     "query": "ocean",
+     "queries": [
+      "sea horizon",
+      "sea sunset",
+      "open sea",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.04
+    },
+    {
+     "id": "two_routes-03",
+     "type": "stock",
+     "query": "sea sunset",
+     "queries": [
+      "sea horizon",
+      "ocean",
+      "open sea",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "южный флот опоздал",
+      "data": {
+       "text": "Южный флот опоздал на ~6 недель"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "hakata",
+   "duration": 17.33,
+   "shots": [
+    {
+     "id": "hakata-01",
+     "type": "stock",
+     "query": "stone wall",
+     "queries": [
+      "night sea",
+      "coast night",
+      "japan coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.78
+    },
+    {
+     "id": "hakata-02",
+     "type": "stock",
+     "query": "night sea",
+     "queries": [
+      "stone wall",
+      "coast night",
+      "japan coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.78
+    },
+    {
+     "id": "hakata-03",
+     "type": "stock",
+     "query": "coast night",
+     "queries": [
+      "stone wall",
+      "night sea",
+      "japan coast",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "восточный флот отошёл обратно",
+      "data": {
+       "text": "Восточный флот отошёл к Ики"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "typhoon",
+   "duration": 19.45,
+   "shots": [
+    {
+     "id": "typhoon-01",
+     "type": "stock",
+     "query": "typhoon",
+     "queries": [
+      "hurricane waves",
+      "storm sea",
+      "heavy rain sea",
+      "storm waves rocks",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.48,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     },
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "залива Имари",
+      "data": {
+       "center": [
+        33.9,
+        129.9
+       ],
+       "span_km": 420,
+       "borders": false,
+       "title": "Залив Имари · 1281",
+       "marker": {
+        "lat": 33.36,
+        "lon": 129.85,
+        "label": "остров Такасима"
+       },
+       "points": [
+        {
+         "lat": 33.6,
+         "lon": 130.4,
+         "label": "Хаката"
+        },
+        {
+         "lat": 33.78,
+         "lon": 129.71,
+         "label": "Ики"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "typhoon-02",
+     "type": "stock",
+     "query": "hurricane waves",
+     "queries": [
+      "typhoon",
+      "storm sea",
+      "heavy rain sea",
+      "storm waves rocks",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.48,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "В середине августа",
+      "data": {
+       "text": "14 августа 1281",
+       "sub": "тайфун"
+      }
+     }
+    },
+    {
+     "id": "typhoon-03",
+     "type": "stock",
+     "query": "storm sea",
+     "queries": [
+      "typhoon",
+      "hurricane waves",
+      "heavy rain sea",
+      "storm waves rocks",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    }
+   ]
+  },
+  {
+   "scene": "kamikaze",
+   "duration": 36.96,
+   "shots": [
+    {
+     "id": "kamikaze-01",
+     "type": "stock",
+     "query": "japanese temple",
+     "queries": [
+      "shrine",
+      "torii",
+      "temple",
+      "japan temple wind",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.39
+    },
+    {
+     "id": "kamikaze-02",
+     "type": "stock",
+     "query": "shrine",
+     "queries": [
+      "japanese temple",
+      "torii",
+      "temple",
+      "japan temple wind",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.39,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Его назвали камикадзе",
+      "data": {
+       "text": "Камикадзе = «божественный ветер»"
+      }
+     }
+    },
+    {
+     "id": "kamikaze-03",
+     "type": "stock",
+     "query": "torii",
+     "queries": [
+      "japanese temple",
+      "shrine",
+      "temple",
+      "japan temple wind",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.39
+    },
+    {
+     "id": "kamikaze-04",
+     "type": "stock",
+     "query": "temple",
+     "queries": [
+      "japanese temple",
+      "shrine",
+      "torii",
+      "japan temple wind",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.39,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "около тридцати лет",
+      "data": {
+       "value": "≈30",
+       "label": "лет войска наготове",
+       "unit": "лет"
+      }
+     }
+    },
+    {
+     "id": "kamikaze-05",
+     "type": "stock",
+     "query": "japan temple wind",
+     "queries": [
+      "japanese temple",
+      "shrine",
+      "torii",
+      "temple",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "в тысяча триста тридцать третьем году",
+      "data": {
+       "value": 1333,
+       "label": "падение сёгуната Камакура",
+       "group": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "fishermen",
+   "duration": 16.97,
+   "shots": [
+    {
+     "id": "fishermen-01",
+     "type": "stock",
+     "query": "pottery",
+     "queries": [
+      "fishing net",
+      "anchor",
+      "ceramics",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.66
+    },
+    {
+     "id": "fishermen-02",
+     "type": "stock",
+     "query": "fishing net",
+     "queries": [
+      "pottery",
+      "anchor",
+      "ceramics",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.66
+    },
+    {
+     "id": "fishermen-03",
+     "type": "stock",
+     "query": "anchor",
+     "queries": [
+      "pottery",
+      "fishing net",
+      "ceramics",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "С тысяча девятьсот восьмидесятого года",
+      "data": {
+       "value": 1980,
+       "label": "подводная археология у Такасимы",
+       "group": false,
+       "prefix": "с "
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "survey",
+   "duration": 20.91,
+   "shots": [
+    {
+     "id": "survey-01",
+     "type": "stock",
+     "query": "sonar",
+     "queries": [
+      "scuba diver",
+      "underwater diver",
+      "seabed",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.97,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "С две тысячи пятого года",
+      "data": {
+       "text": "2005 · гидролокатор",
+       "sub": "больше 100 подозрительных мест"
+      }
+     }
+    },
+    {
+     "id": "survey-02",
+     "type": "stock",
+     "query": "scuba diver",
+     "queries": [
+      "sonar",
+      "underwater diver",
+      "seabed",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.97
+    },
+    {
+     "id": "survey-03",
+     "type": "stock",
+     "query": "underwater diver",
+     "queries": [
+      "sonar",
+      "scuba diver",
+      "seabed",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "wrecks",
+   "duration": 24.37,
+   "shots": [
+    {
+     "id": "wrecks-01",
+     "type": "stock",
+     "query": "shipwreck underwater",
+     "queries": [
+      "underwater wood",
+      "underwater sand",
+      "diver underwater",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 4.88,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "В две тысячи одиннадцатом году",
+      "data": {
+       "text": "2011 · корабль ≈27 м"
+      }
+     }
+    },
+    {
+     "id": "wrecks-02",
+     "type": "stock",
+     "query": "underwater wood",
+     "queries": [
+      "shipwreck underwater",
+      "underwater sand",
+      "diver underwater",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 4.88,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "В две тысячи пятнадцатом",
+      "data": {
+       "text": "2015 · корабль ≈20 м"
+      }
+     }
+    },
+    {
+     "id": "wrecks-03",
+     "type": "stock",
+     "query": "underwater sand",
+     "queries": [
+      "shipwreck underwater",
+      "underwater wood",
+      "diver underwater",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 4.87,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "А в две тысячи двенадцатом году",
+      "data": {
+       "text": "2012 · первый подводный национальный памятник",
+       "sub": "384 000 м² морского дна"
+      }
+     }
+    },
+    {
+     "id": "wrecks-04",
+     "type": "stock",
+     "query": "diver underwater",
+     "queries": [
+      "shipwreck underwater",
+      "underwater wood",
+      "underwater sand",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 4.87
+    },
+    {
+     "id": "wrecks-05",
+     "type": "stock",
+     "query": "shipwreck underwater",
+     "queries": [
+      "underwater wood",
+      "underwater sand",
+      "diver underwater",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "bombs",
+   "duration": 14.37,
+   "shots": [
+    {
+     "id": "bombs-01",
+     "type": "stock",
+     "query": "catapult",
+     "queries": [
+      "gunpowder",
+      "explosion sea",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.19
+    },
+    {
+     "id": "bombs-02",
+     "type": "image",
+     "asset_id": "ceramic_bomb",
+     "motion": "push-in",
+     "dur": "rest",
+     "label": "СХЕМА"
+    }
+   ]
+  },
+  {
+   "scene": "anchors",
+   "duration": 10.78,
+   "shots": [
+    {
+     "id": "anchors-01",
+     "type": "stock",
+     "query": "anchor",
+     "queries": [
+      "stone anchor",
+      "rock underwater",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 2.93
+    },
+    {
+     "id": "anchors-02",
+     "type": "stock",
+     "query": "stone anchor",
+     "queries": [
+      "anchor",
+      "rock underwater",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "тридцать шесть каменных",
+      "data": {
+       "value": 36,
+       "label": "якорных камней · самый тяжёлый >170 кг"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "ships_question",
+   "duration": 10.12,
+   "shots": [
+    {
+     "id": "ships_question-01",
+     "type": "stock",
+     "query": "storm",
+     "queries": [
+      "stormy sea",
+      "shipwreck",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.06,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    },
+    {
+     "id": "ships_question-02",
+     "type": "stock",
+     "query": "stormy sea",
+     "queries": [
+      "storm",
+      "shipwreck",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.07
+     }
+    }
+   ]
+  },
+  {
+   "scene": "river_boats",
+   "duration": 28.51,
+   "shots": [
+    {
+     "id": "river_boats-01",
+     "type": "stock",
+     "query": "river boat",
+     "queries": [
+      "wooden boat river",
+      "yangtze",
+      "chinese boat",
+      "river",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.13
+    },
+    {
+     "id": "river_boats-02",
+     "type": "stock",
+     "query": "wooden boat river",
+     "queries": [
+      "river boat",
+      "yangtze",
+      "chinese boat",
+      "river",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.13,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "речным судам из долины реки Янцзы",
+      "data": {
+       "text": "Речные суда Янцзы",
+       "sub": "по данным Рэндалла Сасаки"
+      }
+     }
+    },
+    {
+     "id": "river_boats-03",
+     "type": "stock",
+     "query": "yangtze",
+     "queries": [
+      "river boat",
+      "wooden boat river",
+      "chinese boat",
+      "river",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.13
+    },
+    {
+     "id": "river_boats-04",
+     "type": "stock",
+     "query": "chinese boat",
+     "queries": [
+      "river boat",
+      "wooden boat river",
+      "yangtze",
+      "river",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "chains",
+   "duration": 11.94,
+   "shots": [
+    {
+     "id": "chains-01",
+     "type": "stock",
+     "query": "chain",
+     "queries": [
+      "anchor chain",
+      "rusty chain",
+      "storm waves",
+      "stormy sea",
+      "sea waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 3.03
+    },
+    {
+     "id": "chains-02",
+     "type": "stock",
+     "query": "anchor chain",
+     "queries": [
+      "chain",
+      "rusty chain",
+      "storm waves",
+      "stormy sea",
+      "sea waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 4.46,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "связаны друг с другом цепями",
+      "data": {
+       "text": "Корабли, связанные цепями — версия"
+      }
+     }
+    },
+    {
+     "id": "chains-03",
+     "type": "stock",
+     "query": "rusty chain",
+     "queries": [
+      "chain",
+      "anchor chain",
+      "storm waves",
+      "stormy sea",
+      "sea waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "navy",
+   "duration": 14.99,
+   "shots": [
+    {
+     "id": "navy-01",
+     "type": "stock",
+     "query": "horses steppe",
+     "queries": [
+      "mongolia",
+      "sea",
+      "old ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea"
+     ],
+     "dur": 7.5
+    },
+    {
+     "id": "navy-02",
+     "type": "stock",
+     "query": "mongolia",
+     "queries": [
+      "horses steppe",
+      "sea",
+      "old ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "third",
+   "duration": 14.35,
+   "shots": [
+    {
+     "id": "third-01",
+     "type": "stock",
+     "query": "underwater",
+     "queries": [
+      "seabed",
+      "diver",
+      "underwater sand",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.17,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "В две тысячи двадцать третьем году",
+      "data": {
+       "text": "2023 · третий корабль ≈30 м",
+       "sub": "с жилыми помещениями"
+      }
+     }
+    },
+    {
+     "id": "third-02",
+     "type": "stock",
+     "query": "seabed",
+     "queries": [
+      "underwater",
+      "diver",
+      "underwater sand",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "cards",
+   "duration": 31.48,
+   "shots": [
+    {
+     "id": "cards-01",
+     "type": "stock",
+     "query": "dice",
+     "queries": [
+      "wooden ship interior",
+      "ship cabin",
+      "lantern ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.75
+    },
+    {
+     "id": "cards-02",
+     "type": "image",
+     "asset_id": "dice_tiles",
+     "motion": "push-in",
+     "dur": 5.75,
+     "label": "СХЕМА"
+    },
+    {
+     "id": "cards-03",
+     "type": "stock",
+     "query": "ship cabin",
+     "queries": [
+      "dice",
+      "wooden ship interior",
+      "lantern ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 5.75
+    },
+    {
+     "id": "cards-04",
+     "type": "stock",
+     "query": "lantern ship",
+     "queries": [
+      "dice",
+      "wooden ship interior",
+      "ship cabin",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 7.12,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "позволяют заглянуть",
+      "data": {
+       "text": "«Находки позволяют заглянуть в жизнь людей во время войны»",
+       "sub": "профессор Ёсифуми Икэда"
+      }
+     }
+    },
+    {
+     "id": "cards-05",
+     "type": "stock",
+     "query": "dice",
+     "queries": [
+      "wooden ship interior",
+      "ship cabin",
+      "lantern ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 52.1,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "calm sea",
+     "queries": [
+      "sea sunset",
+      "japan coast",
+      "underwater",
+      "sea horizon",
+      "waves sunset",
+      "museum ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.51
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "sea sunset",
+     "queries": [
+      "calm sea",
+      "japan coast",
+      "underwater",
+      "sea horizon",
+      "waves sunset",
+      "museum ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.51
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "japan coast",
+     "queries": [
+      "calm sea",
+      "sea sunset",
+      "underwater",
+      "sea horizon",
+      "waves sunset",
+      "museum ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.51
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "underwater",
+     "queries": [
+      "calm sea",
+      "sea sunset",
+      "japan coast",
+      "sea horizon",
+      "waves sunset",
+      "museum ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.51
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "sea horizon",
+     "queries": [
+      "calm sea",
+      "sea sunset",
+      "japan coast",
+      "underwater",
+      "waves sunset",
+      "museum ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.51,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Учёные даже мечтают",
+      "data": {
+       "text": "Мечта — поднять корабль"
+      }
+     }
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "waves sunset",
+     "queries": [
+      "calm sea",
+      "sea sunset",
+      "japan coast",
+      "underwater",
+      "sea horizon",
+      "museum ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.51
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "museum ship",
+     "queries": [
+      "calm sea",
+      "sea sunset",
+      "japan coast",
+      "underwater",
+      "sea horizon",
+      "waves sunset",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": 6.51
+    },
+    {
+     "id": "finale-08",
+     "type": "stock",
+     "query": "calm sea",
+     "queries": [
+      "sea sunset",
+      "japan coast",
+      "underwater",
+      "sea horizon",
+      "waves sunset",
+      "museum ship",
+      "stormy sea",
+      "sea waves",
+      "storm waves",
+      "dark sea",
+      "rough sea",
+      "sea"
+     ],
+     "dur": "rest"
+    }
+   ]
+  }
+ ]
+}

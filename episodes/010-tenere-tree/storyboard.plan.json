@@ -1,0 +1,563 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 010 Tenere tree. Overlays only with facts from the table in script.md. No historical photos of the tree, of the Niamey museum or of the sculpture. The tree itself = a real lone acacia from stock, labelled ПОХОЖЕЕ ДЕРЕВО the first time. Places on code maps only. No crashes/wrecks.",
+ "stock_profile": "desert",
+ "max_shot": 7.5,
+ "fallback": [
+  "desert",
+  "sahara",
+  "sand dunes",
+  "desert dunes",
+  "dunes aerial",
+  "desert sunset"
+ ],
+ "shots": {
+  "roots-01": {
+   "type": "image",
+   "asset_id": "well_section",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "lesourd-04": {
+   "type": "image",
+   "asset_id": "well_section",
+   "motion": "pull-out",
+   "label": "СХЕМА"
+  },
+  "hook-01": {
+   "query": "acacia desert",
+   "queries": [
+    "lone tree desert",
+    "acacia tree",
+    "tree desert"
+   ],
+   "label": "ПОХОЖЕЕ ДЕРЕВО"
+  }
+ },
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "acacia desert",
+    "sahara dunes",
+    "dunes aerial"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Ближайшее другое дерево",
+     "data": {
+      "value": 400,
+      "label": "км до ближайшего дерева",
+      "unit": "км"
+     }
+    }
+   ]
+  },
+  "hook_map": {
+   "queries": [
+    "old map",
+    "camel caravan",
+    "desert caravan",
+    "lone tree desert"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Это дерево было отмечено на картах",
+     "data": {
+      "center": [
+       17.0,
+       8.5
+      ],
+      "span_km": 1500,
+      "borders": true,
+      "title": "Нигер · пустыня Тенере",
+      "marker": {
+       "lat": 17.75,
+       "lon": 10.07,
+       "label": "дерево Тенере"
+      },
+      "points": [
+       {
+        "lat": 16.97,
+        "lon": 7.99,
+        "label": "Агадес"
+       },
+       {
+        "lat": 18.69,
+        "lon": 12.92,
+        "label": "Бильма"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 15.0,
+        "lon": 5.5,
+        "label": "НИГЕР"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "desert sunset",
+    "sand dunes",
+    "desert wind",
+    "sahara",
+    "desert night"
+   ]
+  },
+  "tenere": {
+   "queries": [
+    "sahara",
+    "rocky desert",
+    "desert heat",
+    "sand dunes aerial"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Тенере это часть Сахары",
+     "data": {
+      "text": "Тенере",
+      "sub": "северо-восток Нигера"
+     }
+    }
+   ]
+  },
+  "green_sahara": {
+   "queries": [
+    "savanna lake",
+    "hippo",
+    "elephant water",
+    "giraffe",
+    "savanna"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Примерно от одиннадцати до пяти тысяч",
+     "data": {
+      "text": "11 000–5 000 лет назад",
+      "sub": "зелёная Сахара"
+     }
+    }
+   ]
+  },
+  "dry": {
+   "queries": [
+    "sandstorm",
+    "desert wind",
+    "dust storm",
+    "dry lake",
+    "ocean waves",
+    "sand dunes"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "всего за одно-два столетия",
+     "data": {
+      "text": "За 1–2 столетия"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "в пять раз меньше пыли",
+     "data": {
+      "text": "Пыли в 5 раз меньше",
+      "sub": "в эпоху зелёной Сахары"
+     }
+    }
+   ]
+  },
+  "acacia": {
+   "queries": [
+    "acacia",
+    "acacia tree",
+    "thorns",
+    "acacia leaves",
+    "umbrella thorn",
+    "savanna tree",
+    "lone tree"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Её вид называют акацией зонтичной",
+     "data": {
+      "text": "Акация зонтичная"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "до пятидесяти градусов",
+     "data": {
+      "value": 50,
+      "label": "°C выдерживает",
+      "prefix": "до "
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "около двух с половиной сантиметров",
+     "data": {
+      "text": "Листья ≈2,5 см"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "около трёхсот лет",
+     "data": {
+      "value": "≈300",
+      "label": "лет было дереву"
+     }
+    }
+   ]
+  },
+  "caravans": {
+   "queries": [
+    "camel caravan",
+    "camels desert",
+    "caravan sunset",
+    "salt"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Сотни верблюдов",
+     "data": {
+      "center": [
+       17.0,
+       8.5
+      ],
+      "span_km": 1500,
+      "borders": true,
+      "title": "Азалай: Агадес — Бильма",
+      "marker": {
+       "lat": 17.75,
+       "lon": 10.07,
+       "label": "дерево"
+      },
+      "points": [
+       {
+        "lat": 16.97,
+        "lon": 7.99,
+        "label": "Агадес"
+       },
+       {
+        "lat": 18.69,
+        "lon": 12.92,
+        "label": "Бильма"
+       }
+      ],
+      "lines": [
+       {
+        "points": [
+         [
+          16.97,
+          7.99
+         ],
+         [
+          17.75,
+          10.07
+         ],
+         [
+          18.69,
+          12.92
+         ]
+        ],
+        "label": "соляной путь",
+        "label_at": [
+         19.6,
+         9.0
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "lighthouse": {
+   "queries": [
+    "lone tree",
+    "tree sunset desert",
+    "camels resting",
+    "desert sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "живой маяк",
+     "data": {
+      "text": "«Живой маяк»",
+      "sub": "Мишель Лесурд"
+     }
+    }
+   ]
+  },
+  "taboo": {
+   "queries": [
+    "camels",
+    "desert tree",
+    "acacia",
+    "camel"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "оно было неприкосновенным",
+     "data": {
+      "text": "Табу",
+      "sub": "ветки не ломали, верблюдов не подпускали"
+     }
+    }
+   ]
+  },
+  "lesourd": {
+   "queries": [
+    "desert well",
+    "well",
+    "sand",
+    "digging sand"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "В тысяча девятьсот тридцать девятом году",
+     "data": {
+      "value": 1939,
+      "label": "Мишель Лесурд у дерева",
+      "group": false
+     }
+    }
+   ]
+  },
+  "roots": {
+   "queries": [
+    "tree roots",
+    "roots",
+    "acacia"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Нужно увидеть",
+     "data": {
+      "text": "«Нужно увидеть это Дерево, чтобы поверить в его существование»",
+      "sub": "Мишель Лесурд"
+     }
+    }
+   ]
+  },
+  "questions": {
+   "queries": [
+    "camel",
+    "desert night",
+    "campfire desert",
+    "stars desert"
+   ]
+  },
+  "lhote": {
+   "queries": [
+    "dead tree desert",
+    "acacia",
+    "dry tree",
+    "desert"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "В тысяча девятьсот тридцать четвёртом году",
+     "data": {
+      "value": 1934,
+      "label": "Анри Лот: дерево старое, но живое",
+      "group": false
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "в пятьдесят девятом году",
+     "data": {
+      "value": 1959,
+      "label": "голое, бесцветное",
+      "group": false
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Просто в него врезался",
+     "data": {
+      "text": "«Просто в него врезался грузовик, ехавший в Бильму»",
+      "sub": "Анри Лот"
+     }
+    }
+   ]
+  },
+  "trucks": {
+   "queries": [
+    "truck desert",
+    "desert road",
+    "sand dunes",
+    "empty desert"
+   ]
+  },
+  "end_1973": {
+   "queries": [
+    "desert sunset",
+    "dead tree",
+    "desert wind",
+    "sand"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "В тысяча девятьсот семьдесят третьем году",
+     "data": {
+      "value": 1973,
+      "label": "дерево сломано",
+      "group": false
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "водитель из Ливии",
+     "data": {
+      "text": "Водитель из Ливии",
+      "sub": "по слухам — пьян"
+     }
+    }
+   ]
+  },
+  "museum": {
+   "queries": [
+    "desert road",
+    "niger",
+    "africa",
+    "dry wood"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Восьмого ноября",
+     "data": {
+      "text": "8 ноября 1973 · Национальный музей, Ниамей"
+     }
+    }
+   ]
+  },
+  "sculpture": {
+   "queries": [
+    "metal",
+    "desert",
+    "agadez",
+    "mosque"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "простую металлическую скульптуру",
+     "data": {
+      "text": "Металлическая скульптура"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Ещё одну копию",
+     "data": {
+      "text": "Копия — в Агадесе"
+     }
+    }
+   ]
+  },
+  "maps": {
+   "queries": [
+    "old map",
+    "map",
+    "compass",
+    "desert"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "один к четырём миллионам",
+     "data": {
+      "text": "Карта 1 : 4 000 000",
+      "sub": "1 см = 40 км"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Таких деревьев на этих картах было всего два",
+     "data": {
+      "text": "2 дерева на карте"
+     }
+    }
+   ]
+  },
+  "new_loneliest": {
+   "queries": [
+    "spruce",
+    "subantarctic",
+    "island coast",
+    "windy coast",
+    "albatross"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "ель на острове Кэмпбелл",
+     "data": {
+      "title": "Остров Кэмпбелл",
+      "center": [
+       -48.5,
+       168.5
+      ],
+      "span_km": 1300,
+      "marker": {
+       "lat": -52.54,
+       "lon": 169.15,
+       "label": "ель Ранфёрли"
+      },
+      "points": [
+       {
+        "lat": -50.7,
+        "lon": 166.1,
+        "label": "о-ва Окленд"
+       }
+      ],
+      "areas": [
+       {
+        "lat": -45.5,
+        "lon": 169.5,
+        "label": "НОВАЯ ЗЕЛАНДИЯ"
+       }
+      ]
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "больше чем в двухстах двадцати",
+     "data": {
+      "value": "222+",
+      "label": "км до ближайшего дерева",
+      "unit": "км"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "acacia sunset",
+    "lone tree",
+    "desert sunset",
+    "sahara",
+    "desert night stars",
+    "dunes",
+    "camel caravan"
+   ]
+  }
+ }
+}
