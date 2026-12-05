@@ -5,6 +5,8 @@
 SOURCE is a video (the frame is taken at spec["t"] seconds) or an image. SPEC (episodes/NNN/thumbnail.json):
     {"shot": "red_water-1", "t": 4.0, "text": ["ПТИЦЫ", "ИЗ КАМНЯ?"], "bird": "left"}
 "shot" says which stock shot of the build gives the background (the workflow passes stock/<shot>.mp4).
+Map mode (episode 003): {"shot": ..., "map": {ocean-map data with "paleo"/"land_grid"}, "bird": null, "side": "right", "text": [...]}
+draws the ocean-map card (e.g. the GEBCO palaeo-land reconstruction) over the whole frame, on a cool, dark stock frame.
 Fonts and palette come from design/tokens.json. No people, no logos: the picture is a stock frame plus shapes drawn here.
 """
 import json
@@ -163,10 +165,30 @@ def title(img, lines, side="right"):
     img.alpha_composite(layer)
 
 
+def cool(im):
+    """Cold, dark grade for map thumbnails (the map lies on top)."""
+    im = ImageEnhance.Color(im).enhance(0.6)
+    im = Image.blend(im, Image.new("RGB", im.size, C["deep"]), 0.35)
+    return ImageEnhance.Brightness(im).enhance(0.8)
+
+
+def map_layer(data, pad=60):
+    """The ocean-map card (overlays.MapBase) at full frame size, rounded corners cropped away."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import overlays
+    grid = data.get("land_grid") or (data.get("paleo") or {}).get("grid")
+    d = dict(data, _land=overlays.bathy_land(grid) if grid else [])
+    mb = overlays.MapBase(d, size=(W + pad, H + pad))
+    return mb.img.crop((pad // 2, pad // 2, pad // 2 + W, pad // 2 + H))
+
+
 def make(spec, source, out):
-    bg = grade(cover(frame(source, float(spec.get("t", 2.0)))))
+    shot = cover(frame(source, float(spec.get("t", 2.0))))
+    bg = cool(shot) if spec.get("map") else grade(shot)
     img = bg.convert("RGBA")
-    side = "left" if spec.get("bird", "left") == "right" else "right"   # the title goes opposite the bird
+    if spec.get("map"):
+        img.alpha_composite(map_layer(spec["map"]))
+    side = spec.get("side") or ("left" if spec.get("bird", "left") == "right" else "right")   # the title goes opposite the bird
     img.alpha_composite(vignette())
     img.alpha_composite(gradient(side))
     if spec.get("bird", "left"):
