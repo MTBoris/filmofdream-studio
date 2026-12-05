@@ -93,19 +93,12 @@
     {
      "id": "hook_question-02",
      "type": "stock",
-     "query": "river stones underwater",
+     "query": "river fish",
      "queries": [
-      "river current",
-      "prairie river",
-      "river sunrise",
-      "river water",
-      "river underwater",
-      "fish underwater",
-      "river stones",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "trout underwater",
+      "fish swimming river",
+      "fish river underwater",
+      "river current"
      ],
      "dur": 6.38
     },
@@ -185,17 +178,12 @@
     {
      "id": "meet-03",
      "type": "stock",
-     "query": "fish underwater",
+     "query": "river fish",
      "queries": [
-      "river current",
-      "river water",
-      "river underwater",
-      "river stones",
-      "prairie river",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "trout underwater",
+      "fish swimming river",
+      "fish river underwater",
+      "river current"
      ],
      "dur": 5.64
     },
@@ -230,17 +218,12 @@
     {
      "id": "meet-06",
      "type": "stock",
-     "query": "fish underwater",
+     "query": "river fish",
      "queries": [
-      "river current",
-      "river water",
-      "river underwater",
-      "river stones",
-      "prairie river",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "trout underwater",
+      "fish swimming river",
+      "fish river underwater",
+      "river current"
      ],
      "dur": "rest"
     }
@@ -294,18 +277,12 @@
     {
      "id": "old_view-01",
      "type": "stock",
-     "query": "fish underwater river",
+     "query": "river fish",
      "queries": [
-      "river current",
-      "river water",
-      "river underwater",
-      "fish underwater",
-      "river stones",
-      "prairie river",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "trout underwater",
+      "fish swimming river",
+      "fish river underwater",
+      "river current"
      ],
      "dur": 6.75,
      "overlay": {
@@ -360,19 +337,12 @@
     {
      "id": "team-02",
      "type": "stock",
-     "query": "laboratory",
+     "query": "microscope",
      "queries": [
-      "microscope laboratory",
-      "river current",
-      "river water",
-      "river underwater",
-      "fish underwater",
-      "river stones",
-      "prairie river",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "microscope slide",
+      "microscope lens",
+      "laboratory microscope",
+      "microscope science"
      ],
      "dur": 5.74
     },
@@ -453,18 +423,10 @@
      "type": "stock",
      "query": "tree rings",
      "queries": [
-      "microscope",
-      "microscope",
-      "river current",
-      "river water",
-      "river underwater",
-      "fish underwater",
-      "river stones",
-      "prairie river",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "tree stump",
+      "wood rings",
+      "tree trunk cross section",
+      "cut tree trunk"
      ],
      "dur": 5.57
     },
@@ -501,21 +463,11 @@
     {
      "id": "too_old-02",
      "type": "stock",
-     "query": "laboratory glassware",
+     "query": "microscope slide",
      "queries": [
-      "microscope",
-      "microscope slide",
-      "microscope",
-      "river current",
-      "river water",
-      "river underwater",
-      "fish underwater",
-      "river stones",
-      "prairie river",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "microscope lens",
+      "laboratory microscope",
+      "microscope science"
      ],
      "dur": 4.18
     },
@@ -550,20 +502,11 @@
     {
      "id": "too_old-04",
      "type": "stock",
-     "query": "microscope",
+     "query": "microscope lens",
      "queries": [
-      "laboratory glassware",
       "microscope slide",
-      "river current",
-      "river water",
-      "river underwater",
-      "fish underwater",
-      "river stones",
-      "prairie river",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "laboratory microscope",
+      "microscope science"
      ],
      "dur": "rest"
     }
@@ -571,7 +514,7 @@
   },
   {
    "scene": "bomb",
-   "duration": 29.39,
+   "duration": 29.4,
    "shots": [
     {
      "id": "bomb-01",
@@ -661,7 +604,7 @@
   },
   {
    "scene": "bomb_mark",
-   "duration": 16.59,
+   "duration": 16.58,
    "shots": [
     {
      "id": "bomb_mark-01",
@@ -737,18 +680,11 @@
     {
      "id": "bomb_check-01",
      "type": "stock",
-     "query": "microscope",
+     "query": "laboratory microscope",
      "queries": [
-      "river current",
-      "river water",
-      "river underwater",
-      "fish underwater",
-      "river stones",
-      "prairie river",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "microscope slide",
+      "microscope lens",
+      "microscope science"
      ],
      "dur": 5.21
     },
@@ -886,18 +822,11 @@
     {
      "id": "montana_1891-03",
      "type": "stock",
-     "query": "prairie river",
+     "query": "river rapids",
      "queries": [
-      "prairie",
       "river current",
-      "river water",
-      "river underwater",
-      "fish underwater",
       "river stones",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "mountain stream"
      ],
      "dur": "rest"
     }
@@ -934,18 +863,11 @@
     {
      "id": "titanic-02",
      "type": "stock",
-     "query": "river sunrise",
+     "query": "river sunset",
      "queries": [
-      "river current",
-      "river water",
-      "river underwater",
-      "fish underwater",
-      "river stones",
-      "prairie river",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "river evening",
+      "river",
+      "river current"
      ],
      "dur": "rest",
      "overlay": {
@@ -1126,18 +1048,12 @@
     {
      "id": "better_with_age-01",
      "type": "stock",
-     "query": "fish underwater",
+     "query": "river fish",
      "queries": [
-      "lake underwater",
-      "river current",
-      "river water",
-      "river underwater",
-      "river stones",
-      "prairie river",
-      "big river",
-      "river aerial",
-      "flowing river",
-      "river sunset"
+      "trout underwater",
+      "fish swimming river",
+      "fish river underwater",
+      "river current"
      ],
      "dur": 4.99
     },
@@ -1469,7 +1385,7 @@
   },
   {
    "scene": "future",
-   "duration": 9.08,
+   "duration": 9.09,
    "shots": [
     {
      "id": "future-01",
