@@ -2,7 +2,9 @@
 
     python scripts/render3.py SHOTS.json STOCK_DIR ASSETS_DIR NARRATION_WAV TIMELINE_JSON OUT_MP4 [--sheet SHEET.jpg]
 
-stock           -> STOCK_DIR/<shot id>.mp4, looped/cropped to 1920x1080
+stock / video   -> STOCK_DIR/<shot id>.mp4, looped/cropped to 1920x1080 (video = Pexels video or Veo reconstruction,
+                   always without its own sound; a reconstruction gets the label РЕКОНСТРУКЦИЯ)
+caption         -> optional short text bottom-left (what / where / source of a real photo)
 image/external  -> ASSETS_DIR/<asset_id>.png, Ken Burns (push-in / pull-out / pan-left / pan-right / none);
                    a label from the asset (e.g. РЕКОНСТРУКЦИЯ) is stamped in the top-left safe corner
 overlay         -> animated template frames from scripts/overlays.py, composited over the shot from overlay.start to overlay.end
@@ -24,14 +26,18 @@ def run(cmd):
     subprocess.run(cmd, check=True)
 
 
-def label_png(text, path):
+def label_png(text, path, caption=None):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     fig = plt.figure(figsize=(19.2, 10.8), dpi=100)
     fig.patch.set_alpha(0)
-    fig.text(SAFE_X / 1920, 1 - SAFE_Y / 1080, text, fontsize=22, color="white", weight="bold", ha="left", va="top",
-             bbox=dict(boxstyle="round,pad=0.5", fc="#000000", ec="none", alpha=0.55))
+    if text:
+        fig.text(SAFE_X / 1920, 1 - SAFE_Y / 1080, text, fontsize=22, color="white", weight="bold", ha="left", va="top",
+                 bbox=dict(boxstyle="round,pad=0.5", fc="#000000", ec="none", alpha=0.55))
+    if caption:
+        fig.text(SAFE_X / 1920, SAFE_Y / 1080, caption, fontsize=17, color="white", ha="left", va="bottom",
+                 bbox=dict(boxstyle="round,pad=0.45", fc="#000000", ec="none", alpha=0.5))
     fig.savefig(path, dpi=100, transparent=True)
     plt.close(fig)
 
@@ -69,7 +75,7 @@ def shot_clip(s, k, nshots, stock_dir, assets_dir, assets, clips_dir):
     nf = int(round(d * FPS))
     clip = os.path.join(clips_dir, f"{k:03d}.mp4")
     cmd, chain, idx = ["ffmpeg", "-loglevel", "error", "-y"], [], 1
-    if s["type"] == "stock":
+    if s["type"] in ("stock", "video"):
         src = os.path.join(stock_dir, s["id"] + ".mp4")
         if not os.path.exists(src):
             raise SystemExit(f"missing stock clip for shot {s['id']}: {src}")
@@ -83,10 +89,10 @@ def shot_clip(s, k, nshots, stock_dir, assets_dir, assets, clips_dir):
         cmd += ["-loop", "1", "-i", png]
         chain.append(f"[0:v]{kenburns_filter(s.get('motion', 'push-in'), nf)}[v0]")
     cur = "v0"
-    label = s.get("label") or (None if s["type"] == "stock" else (assets.get(s["asset_id"]) or {}).get("label"))
-    if label:
+    label = s.get("label") or (None if s["type"] in ("stock", "video") else (assets.get(s["asset_id"]) or {}).get("label"))
+    if label or s.get("caption"):
         lp = os.path.join(clips_dir, f"label{k:03d}.png")
-        label_png(label, lp)
+        label_png(label, lp, s.get("caption"))
         cmd += ["-i", lp]
         chain.append(f"[{cur}][{idx}:v]overlay=0:0:format=auto[v{idx}]")
         cur, idx = f"v{idx}", idx + 1

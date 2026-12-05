@@ -1,0 +1,41 @@
+name: Real images - search (Commons, NASA, Pexels)
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "Episode folder (uses the «Реальные изображения» table of its script.md)", default: ""}
+      query: {description: "Or one search query (English works best on Commons/NASA)", default: ""}
+      sources: {description: "commons,nasa,pexels,pexels-video", default: "commons,nasa,pexels"}
+permissions:
+  contents: write
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install --quiet pillow
+      - name: Which optional keys exist (prints only yes/no)
+        run: |
+          echo "PEXELS_API_KEY set: $([ -n "$PEXELS_API_KEY" ] && echo yes || echo no)"
+      - name: Search
+        env:
+          EP: ${{ inputs.episode }}
+          Q: ${{ inputs.query }}
+          SRC: ${{ inputs.sources }}
+        run: |
+          if [ -n "$EP" ]; then python scripts/realimg.py from-script "$EP/script.md" realimg --src "$SRC"
+          else python scripts/realimg.py search "$Q" realimg --src "$SRC"; fi
+      - uses: actions/upload-artifact@v4
+        with: {name: realimg, path: realimg}
+      - name: Save sheets to the episode (for review)
+        if: inputs.episode != ''
+        env:
+          EP: ${{ inputs.episode }}
+        run: |
+          mkdir -p "$EP/build/realimg"; cp realimg/* "$EP/build/realimg/"
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git pull -q; git add "$EP/build/realimg" && git commit -m "Real image candidates for $EP" && bash scripts/git_push_retry.sh || true

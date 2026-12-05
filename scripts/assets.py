@@ -3,6 +3,8 @@
     python scripts/assets.py EPISODE_DIR STORYBOARD.json OUTDIR
 
 * "image"          -> EPISODE_DIR/assets/<asset_id>.(png|jpg|jpeg|webp)   (made by ChatGPT, handed over via Boris/Claude)
+* "external-image" with "source" (commons:/nasa:/pexels:photo:) -> scripts/realimg.py finds the file, author and licence,
+                      refuses non-free licences, logos/watermarks and faces; the credit goes to the description.
 * "external-image" -> downloaded from assets[asset_id].url, or - if only .page is given - the large image is found on that
                       NASA Earth Observatory page. The credit text in the storyboard is printed into the video description.
 Every image is converted to OUTDIR/<asset_id>.png (16:9 crop is done by the renderer) and must be at least 1280 px wide.
@@ -75,11 +77,25 @@ def main(ep_dir, sb_path, outdir):
         for s in sc["shots"]:
             if s.get("type") not in ("image", "external-image"):
                 continue
-            aid = s["asset_id"]
+            aid = s.get("asset_id") or sb2.source_asset_id(s["source"])
             if aid in used:
                 continue
             info = sb2.asset_info(sb, aid) or {}
             data, source = None, None
+            if s.get("source"):
+                import realimg
+                try:
+                    im, it = realimg.download_image(s["source"], s.get("faces_ok"))
+                except (realimg.SourceError, OSError) as e:
+                    problems.append(f"{aid}: {e}")
+                    continue
+                im.save(os.path.join(outdir, aid + ".png"))
+                used[aid] = {"source": it["url"], "page": it["page"], "size": [im.width, im.height], "type": s["type"],
+                             "credit": it["credit"], "license": it["license"], "author": it["author"], "label": info.get("label")}
+                if s.get("faces_ok"):
+                    print(f"{aid}: faces allowed by the storyboard: {s['faces_ok']}")
+                print(f"{aid}: {im.width}x{im.height} <- {it['page']} [{it['license']}]")
+                continue
             if s["type"] == "external-image":
                 url = info.get("url")
                 if not url:

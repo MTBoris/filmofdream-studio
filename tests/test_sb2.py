@@ -124,7 +124,7 @@ def test_external_image_needs_declared_asset_with_credit():
 
 def test_bad_types_and_picks():
     b = board()
-    b["scenes"][0]["shots"][0]["type"] = "video"
+    b["scenes"][0]["shots"][0]["type"] = "movie"
     b["scenes"][1]["shots"][1]["pick"] = "abc"
     errs, _ = sb2.validate_structure(copy.deepcopy(b))
     assert any("type must be" in e for e in errs) and any("bad pick" in e for e in errs)

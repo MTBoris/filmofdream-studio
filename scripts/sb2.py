@@ -6,7 +6,11 @@
 Format (see docs/STORYBOARD.md):
   {"version": 2, "assets": {asset_id: {...}}, "scenes": [{"scene": name, "duration": 12.3, "shots": [shot, ...]}]}
   shot types: "stock" (Pixabay, needs "query"; "pick" chosen from candidates), "image" (ChatGPT picture, asset_id),
-  "external-image" (real photo from a URL, asset_id declared in "assets" with url/page/credit).
+  "external-image" (real photo: either "source": "commons:File:X.jpg" | "nasa:ID" | "pexels:photo:ID" (scripts/realimg.py
+  finds url + author + licence; asset_id optional) or asset_id declared in "assets" with url/page/credit),
+  "video" (a real video "source": "pexels:video:ID", or an AI reconstruction "source": "veo:NAME" with
+  "veo": {"prompt": "...", "seconds": 6|8} - see scripts/veo.py; always labelled РЕКОНСТРУКЦИЯ).
+  optional "caption": short text bottom-left (e.g. «Торф с гарпуном · Норвичский музей»), "faces_ok": why a face is fine.
   "dur": seconds, or "rest" on the last shot of a scene (takes what is left).
   "overlay": {"template": ..., "data": {...}, "cue": "words from the narration", "nth": 1, "at": seconds, "dur": seconds}
 
@@ -21,7 +25,8 @@ import sys
 TOL = 1.5          # allowed difference between the sum of shot durations and the real scene length, seconds
 MIN_SHOT = 1.0     # a "rest" shot must keep at least this much
 OVERLAY_DELAY = 0.4  # overlay without cue/at appears this long after its shot starts
-TYPES = ("stock", "image", "external-image")
+TYPES = ("stock", "image", "external-image", "video")
+VEO_LABEL = "РЕКОНСТРУКЦИЯ"  # stamped on every AI reconstruction (CLAUDE.md, 2026-12-05)
 STOCK_PROFILES = ("open-water", "nature-lake", "north-sea", "edinburgh", "winter-night", "macro", "night-sky", "stormy-sea",
                   "fossil-lab", "desert")  # stock filter profiles, see scripts/stock2.py
 MOTIONS = ("push-in", "pull-out", "pan-left", "pan-right", "none")
@@ -56,6 +61,22 @@ def pick_id(pick):
     if not m:
         raise StoryboardError(f"bad pick {pick!r} (use \"pix:123\")")
     return int(m.group(1))
+
+
+SOURCE_RE = re.compile(r"^(commons:File:.+\.[A-Za-z0-9]{2,5}|nasa:[A-Za-z0-9_.\-]+|pexels:(photo|video):\d+)$")
+
+
+def valid_source(src):
+    return bool(SOURCE_RE.match(src or ""))
+
+
+def source_asset_id(src):
+    """Stable file-name-safe asset id for a real-image source: commons:File:Foo bar.jpg -> commons-foo-bar."""
+    kind, rest = src.split(":", 1)
+    rest = re.sub(r"^File:", "", rest)
+    rest = re.sub(r"\.[A-Za-z0-9]{2,5}$", "", rest) if kind == "commons" else rest
+    slug = re.sub(r"[^a-z0-9]+", "-", rest.lower()).strip("-")[:60]
+    return f"{kind}-{slug}"
 
 
 def asset_info(sb, asset_id):
@@ -133,11 +154,27 @@ def validate_structure(sb):
                     pick_id(s.get("pick"))
                 except StoryboardError as e:
                     errs.append(f"{where}: {e}")
+            elif t == "video":
+                src = s.get("source") or ""
+                if src.startswith("veo:"):
+                    v = s.get("veo") or {}
+                    if not re.fullmatch(r"veo:[a-z0-9_-]+", src):
+                        errs.append(f"{where}: veo source must look like veo:short_name (a-z 0-9 _ -)")
+                    if not (v.get("prompt") or "").strip():
+                        errs.append(f"{where}: veo shot needs veo.prompt")
+                    if v.get("seconds", 8) not in (6, 8):
+                        errs.append(f"{where}: veo.seconds must be 6 or 8 (reconstructions are 5-8 s)")
+                elif not re.fullmatch(r"pexels:video:\d+", src):
+                    errs.append(f"{where}: video shot needs source pexels:video:ID or veo:NAME")
             else:
-                aid = s.get("asset_id")
+                aid = s.get("asset_id") or (source_asset_id(s.get("source")) if s.get("source") else None)
+                if s.get("source") and not valid_source(s["source"]):
+                    errs.append(f"{where}: bad source {s['source']!r} (commons:File:Name.jpg, nasa:ID, pexels:photo:ID)")
+                elif s.get("source") and t != "external-image":
+                    errs.append(f"{where}: 'source' belongs on an external-image shot")
                 if not aid:
                     errs.append(f"{where}: {t} shot needs 'asset_id'")
-                elif t == "external-image":
+                elif t == "external-image" and not s.get("source"):
                     a = asset_info(sb, aid)
                     if not a or not (a.get("url") or a.get("page")) or not a.get("credit"):
                         errs.append(f"{where}: external-image asset {aid!r} must be declared in 'assets' with url/page and credit")
@@ -241,6 +278,10 @@ def resolve(sb, tl, require_picks=True):
             shot = dict(s, id=sid, scene=name, n=k, start=round(t, 3), end=round(t + d, 3), dur=round(d, 3))
             if s["type"] == "stock":
                 shot["pick"] = pick_id(s.get("pick"))
+            if s["type"] in ("image", "external-image") and not s.get("asset_id") and s.get("source"):
+                shot["asset_id"] = source_asset_id(s["source"])
+            if s["type"] == "video" and str(s.get("source", "")).startswith("veo:"):
+                shot["label"] = VEO_LABEL
             ov = s.get("overlay")
             if ov:
                 try:
