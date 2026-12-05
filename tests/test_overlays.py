@@ -178,7 +178,8 @@ def test_lower_third_and_title_card():
 
 
 def test_all_templates_registered():
-    assert set(ov.TEMPLATES) == {"image-pin", "ocean-fact", "ocean-coords", "ocean-timeline", "ocean-map", "ocean-compare", "lower-third", "title-card"}
+    assert set(ov.TEMPLATES) == {"image-pin", "ocean-fact", "ocean-coords", "ocean-timeline", "ocean-map", "ocean-compare", "lower-third", "title-card",
+                               "glow-orb"}
 
 
 def test_map_labels_do_not_overlap_each_other():
