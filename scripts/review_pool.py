@@ -40,8 +40,11 @@ def preview(h, cache):
 def scene_clips(shots, pool, maxn, extra_queries=()):
     seen, out = set(), []
     qs = []
+    for s in shots:   # the shots' own queries first, then their alternatives (fallback last)
+        if s["query"] not in qs:
+            qs.append(s["query"])
     for s in shots:
-        for q in [s["query"]] + list(s.get("queries") or []):
+        for q in list(s.get("queries") or []):
             if q not in qs:
                 qs.append(q)
     qs = list(extra_queries) + qs
