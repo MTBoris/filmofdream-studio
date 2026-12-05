@@ -7,6 +7,25 @@
 - 003 «Доггерленд» — **uploaded UNLISTED 2026-12-05: https://youtu.be/z46hGO2UZ3w** (also in `episodes/003-doggerland/build/youtube_url.txt`).
   Public status — only Boris. Details in the section «Episode 003» below.
 
+## Episodes 005, 007–010 — uploaded UNLISTED (scheduled run, 2026-12-05 evening)
+All uploaded by `upload-built.yml` from the reviewed build run (exactly the reviewed file). Public status / schedule — only Boris.
+Every frame sheet (frame every 2 s) was reviewed by Claude Code; subscribe call #1 is at 43–48 s in all five (not in the first 10 s).
+
+| Ep | Link | Length | Build run | Known small things (for Boris to check while watching) |
+|---|---|---|---|---|
+| 005 Огни Хессдалена | https://youtu.be/r5vq6vWtMyk | 8:20 | 47500571345 | Night shots are dark on purpose (3:22–3:26 dim horizon, 5:20 night road ~2 s); tape-recorder buttons with PLAY/REC text at 4:04 (no brand); CNC laser cutter for the laser experiment (3:30); a small car on a snowy road (5:26, «фары»). Category 27 (uploaded before #77). |
+| 007 Бетельгейзе | https://youtu.be/pBes88nZDAA | 8:40 | 47553056412 | Review 2 (PR #72): baroque Munich church under «готические соборы» → Sainte-Chapelle; near-black star field 2:24 → Milky Way over mountains. Left: comet (NEOWISE-like) at 8:00 as a generic night sky; 1:12–1:14 dark Milky Way. Category 27. |
+| 008 Флот Хубилая | https://youtu.be/i-AIjdXcgos | 8:14 | 47553349711 | Review 2 (PR #73): Taiwanese shrine (Taroko) under «1333 · Камакура» → Japanese temple wind bell. Left: Great Wall at 1:04 for Kublai's empire; Kinkaku-ji (1397) at 1:10; small tourists far away at a snowy shrine 3:42; modern ferry 2:28; reservoir with a dam 5:56. Category 27. |
+| 009 Кровь динозавра | https://youtu.be/_bJaA0NGVMw | 8:14 | 47554681453 | Review 2 (PRs #74, #76): microscope with a **Nikon logo** (0:14) → real microscopy; beer foam under «гибкие сосуды» (5:08) → lab bench (face out of frame). Left: ~2 s plain amber frame at 0:14 (start of the microscopy clip); aquarium with a crocodile 2:16; blue jug pouring 5:02; tiny tourists on the thumbnail canyon. Category 24 (PR #79). |
+| 010 Дерево Тенере | https://youtu.be/gYmWDwlJKHM | 8:03 | 47554010631 | Review 2 (PR #75): SUVs in the desert under the subscribe call (0:46) → dunes; clip with 2.3 s of pure black at «1973» → desert sunset; Brazilian lagoon for «Национальный музей, Ниамей» → Sahara dunes. Left: trucks/cars at 4:58–5:20 and 5:46 (the story is about a truck, fine); lichen branches in a green meadow 5:56; thumbnail shows several trees («ОДНО НА 400 КМ»). Category 24 (PR #78). |
+
+- **Category:** Boris switched to Entertainment (24) on 2026-12-05 (#77, another session) while these builds ran. 005, 007, 008 went up with
+  Education (27) — Boris can change it in YouTube Studio (or ask for a metadata update script; none exists yet).
+- Pipeline notes: a Pixabay pick must have a 16:9 rendition ≥1280 (pix:262189 is 4096×2160 → build stops, PR #76). Several pool clips are
+  tagged «ai generated» (e.g. 223357, 290297, 225944, 352552) or are CGI (all «blood vessels» results) — never pick them.
+  A failed build run still commits «Build … (v3)» (816c374 for 009); the next good build overwrites it.
+- Nothing left un-uploaded from this batch.
+
 
 ## Roles from 2026-11-11 (Boris's decision — overrides older notes below)
 - **Claude** writes the text (narration, script.md with the fact table, meta.json) and checks facts.
