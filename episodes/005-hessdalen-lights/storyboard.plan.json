@@ -8,7 +8,11 @@
   "night sky",
   "snow valley",
   "norway winter",
-  "stars"
+  "stars",
+  "winter landscape",
+  "snow mountains",
+  "aurora",
+  "frozen river"
  ],
  "shots": {
   "hook-02": {
@@ -98,10 +102,10 @@
   },
   "hook_count": {
    "queries": [
-    "radar",
-    "radar antenna",
+    "snowy forest",
     "winter night",
-    "snowy valley"
+    "snow mountains",
+    "radio telescope"
    ],
    "grade": {
     "saturation": 0.7,
@@ -240,11 +244,11 @@
   },
   "wave": {
    "queries": [
-    "night forest",
     "winter night sky",
-    "snowy hills night",
-    "night valley",
-    "moonlight snow"
+    "night snow",
+    "moonlight forest",
+    "starry sky winter",
+    "night mountains"
    ],
    "grade": {
     "saturation": 0.7,
@@ -274,10 +278,11 @@
   },
   "tourists": {
    "queries": [
-    "snowy road night",
-    "winter night forest",
+    "snowy road",
+    "winter road",
     "starry sky winter",
-    "night snow"
+    "snowfall night",
+    "winter forest"
    ],
    "grade": {
     "saturation": 0.7,
@@ -286,9 +291,9 @@
   },
   "project": {
    "queries": [
-    "telescope night",
-    "camera tripod night",
     "snowy mountains",
+    "winter landscape",
+    "snow forest aerial",
     "winter evening"
    ],
    "overlays": [
@@ -305,11 +310,11 @@
   },
   "field_1984": {
    "queries": [
-    "radar",
-    "seismograph",
+    "radio telescope",
+    "antenna",
     "compass",
     "snowy slope",
-    "winter night"
+    "frozen river"
    ],
    "overlays": [
     {
@@ -332,10 +337,11 @@
   },
   "results": {
    "queries": [
-    "oscilloscope",
-    "measuring instrument",
-    "compass needle",
-    "night sky"
+    "compass",
+    "snow mountains night",
+    "winter night",
+    "frozen lake",
+    "snowy trees"
    ],
    "overlays": [
     {
@@ -359,10 +365,10 @@
   },
   "radar": {
    "queries": [
-    "radar screen",
+    "radio telescope",
+    "antenna dish",
     "radar",
-    "radar antenna",
-    "night sky"
+    "night sky stars"
    ],
    "overlays": [
     {
@@ -379,8 +385,8 @@
   "laser": {
    "queries": [
     "laser",
-    "laser beam",
-    "laboratory laser",
+    "laser light",
+    "green laser",
     "night forest"
    ],
    "overlays": [
@@ -406,10 +412,10 @@
   },
   "decline": {
    "queries": [
-    "summer night norway",
+    "summer night",
     "midnight sun",
-    "norway summer valley",
-    "summer night"
+    "norway summer",
+    "sunset mountains"
    ],
    "overlays": [
     {
@@ -424,11 +430,11 @@
   },
   "station": {
    "queries": [
-    "weather station",
-    "security camera",
+    "radio telescope",
     "antenna",
+    "weather station",
     "snowy mountain",
-    "observatory"
+    "winter cabin"
    ],
    "overlays": [
     {
@@ -452,11 +458,11 @@
   },
   "triangle": {
    "queries": [
-    "video camera night",
-    "rocks",
-    "stones",
-    "granite rock",
-    "night sky"
+    "night sky",
+    "granite",
+    "rock",
+    "stone",
+    "winter night"
    ],
    "overlays": [
     {
@@ -483,7 +489,8 @@
     "winter night",
     "snowy forest",
     "night sky",
-    "winter evening"
+    "winter evening",
+    "snow night"
    ],
    "grade": {
     "saturation": 0.7,
@@ -536,9 +543,9 @@
    "queries": [
     "car headlights night",
     "road night",
-    "airplane night",
+    "airplane night sky",
     "bright stars",
-    "mirage"
+    "night traffic snow"
    ],
    "overlays": [
     {
@@ -553,11 +560,11 @@
   },
   "dust": {
    "queries": [
-    "dust",
+    "mineral",
     "rock",
-    "minerals",
-    "spectrum",
-    "prism"
+    "crystal",
+    "mountain rock",
+    "prism light"
    ],
    "overlays": [
     {
@@ -572,11 +579,12 @@
   },
   "plasma": {
    "queries": [
-    "quartz crystal",
+    "quartz",
     "crystal",
     "granite",
     "rock",
-    "mountain"
+    "mountain snow",
+    "crystals"
    ],
    "overlays": [
     {
@@ -623,8 +631,8 @@
    "queries": [
     "ice",
     "frozen",
-    "snow",
-    "winter night"
+    "frost",
+    "ice crystals"
    ],
    "overlays": [
     {
