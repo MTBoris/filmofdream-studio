@@ -43,4 +43,4 @@ jobs:
           grep VIDEO_URL upload.log | cut -d' ' -f2 > $d/youtube_url.txt
           echo "${{ inputs.run_id }}" > $d/uploaded_from_run.txt
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
-          git pull -q; git add $d && git commit -m "Uploaded $EP (unlisted, from run ${{ inputs.run_id }})" && git push
+          git pull -q; git add $d && git commit -m "Uploaded $EP (unlisted, from run ${{ inputs.run_id }})" && bash scripts/git_push_retry.sh

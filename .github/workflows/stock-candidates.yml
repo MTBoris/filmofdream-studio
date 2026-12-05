@@ -29,7 +29,7 @@ jobs:
         run: |
           d=${{ inputs.episode }}/build/candidates
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
-          git pull -q; git add $d && git commit -m "Stock candidates for ${{ inputs.episode }}" && git push || true
+          git pull -q; git add $d && git commit -m "Stock candidates for ${{ inputs.episode }}" && bash scripts/git_push_retry.sh || true
       - name: Summary
         if: always()
         run: |
