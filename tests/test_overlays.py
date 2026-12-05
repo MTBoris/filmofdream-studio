@@ -247,3 +247,24 @@ def test_inland_map_with_borders_lakes_rift_and_area_names(monkeypatch):
     r, g, b, a = mb.img.getpixel((int(x), int(y)))
     assert b > r
     assert bright_pixels(img) > 1500
+
+
+def test_paleo_layer_fills_sea_floor_above_the_sea_level(tmp_path, monkeypatch):
+    lat = np.linspace(50, 56, 61)
+    lon = np.linspace(0, 6, 61)
+    z = np.full((61, 61), -80.0, dtype=np.float32)
+    z[25:36, 25:36] = -20.0                       # a shallow bank in the middle (53.0-54.0 N, 3.0-4.0 E)
+    np.savez_compressed(tmp_path / "t.npz", lat=lat, lon=lon, elevation=z.astype(np.int16))
+    monkeypatch.setattr(ov, "BATHY_DIR", str(tmp_path))
+    monkeypatch.setattr(ov, "land_polygons", lambda bbox: [])
+    data = {"center": [53.5, 3.5], "span_km": 500, "paleo": {"grid": "t", "sea_level": -45}}
+    ctx = {}
+    ov.ocean_map(3.0, 8, data, ctx)
+    mb = next(iter(ctx["_maps"].values()))
+    x, y = mb.px(53.5, 3.5)
+    r, g, b, _ = mb.card(-45).getpixel((int(x), int(y)))
+    assert r > b + 40                             # bank above -45 m: warm accent (former land)
+    r2, g2, b2, _ = mb.card(-10).getpixel((int(x), int(y)))
+    assert b2 > r2                                # with the sea at -10 m the bank is under water
+    data2 = dict(data, paleo={"grid": "t", "sea_level": -90, "sea_level_to": -10})
+    assert ov.paleo_level(data2["paleo"], 0.0, 8) == -90 and ov.paleo_level(data2["paleo"], 8.0, 8) == -10

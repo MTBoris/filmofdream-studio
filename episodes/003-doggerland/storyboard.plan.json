@@ -1,0 +1,749 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 003 Doggerland. Overlays only with facts from the table in script.md. No clip is labelled as Doggerland, Colinda, Brown Bank or Storegga: places are shown on maps. Former land on the maps = today's sea floor (GEBCO 2020, data/bathy/north_sea.npz) above an assumed sea level: -120 m (~20 000 years ago, 'more than 100 m lower'), -45 m (~10 000 years ago; Ward, Larcombe & Lillie 2006: sea-level data consistent back to ~10 ky BP at ~45 m depth), -27 m (~9 000 years ago = -45 m + ~1.8 m per century x 10, Archaeology 2022). No isostasy, no sediment change: every such map says 'упрощённая реконструкция'.",
+ "stock_profile": "north-sea",
+ "max_shot": 7.5,
+ "fallback": [
+  "north sea",
+  "sea waves",
+  "stormy sea",
+  "grey sea",
+  "sea",
+  "waves"
+ ],
+ "scenes": {
+  "hook": {
+   "queries": [
+    "night sea",
+    "dark sea",
+    "stormy sea",
+    "sea waves"
+   ],
+   "grade": {
+    "saturation": 0.45,
+    "cool": 0.08
+   },
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "В тысяча девятьсот тридцать первом году",
+     "data": {
+      "value": 1931,
+      "label": "Северное море",
+      "group": false
+     }
+    }
+   ]
+  },
+  "hook_find": {
+   "queries": [
+    "trawler",
+    "fishing boat",
+    "peat",
+    "bog",
+    "sea waves",
+    "fishing net"
+   ],
+   "vessels": true,
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Около сорока километров",
+     "data": {
+      "value": "≈40",
+      "label": "от берега Англии",
+      "unit": "км"
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "напротив графства Норфолк",
+     "data": {
+      "title": "Северное море · 1931",
+      "center": [
+       53.0,
+       1.9
+      ],
+      "span_km": 420,
+      "marker": {
+       "lat": 53.167,
+       "lon": 2.0,
+       "label": "место находки"
+      },
+      "areas": [
+       {
+        "lat": 52.62,
+        "lon": 0.75,
+        "label": "НОРФОЛК",
+        "size": 26
+       }
+      ],
+      "note": "банки Леман и Оуэр · Norfolk HER",
+      "land_grid": "north_sea"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Рыболовный траулер",
+     "data": {
+      "text": "Траулер «Колинда»",
+      "sub": "сентябрь 1931 года"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "около тридцати шести метров",
+     "data": {
+      "value": "≈36",
+      "label": "глубина",
+      "unit": "м"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "sea horizon",
+    "grey sea",
+    "cloudy sea",
+    "sea waves",
+    "north sea"
+   ]
+  },
+  "dating": {
+   "queries": [
+    "bog",
+    "reeds",
+    "marsh",
+    "swamp",
+    "moss bog",
+    "peat"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "это мезолит",
+     "data": {
+      "text": "Мезолит",
+      "sub": "10 000–4 000 до н. э."
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "изучили пыльцу",
+     "data": {
+      "text": "Пыльца из торфа",
+      "sub": "пресноводная, не морская"
+     }
+    }
+   ]
+  },
+  "ice_age": {
+   "queries": [
+    "glacier",
+    "ice",
+    "tundra",
+    "iceberg",
+    "snow landscape"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "больше чем на сто метров",
+     "data": {
+      "value": "100+",
+      "label": "уровень моря ниже нынешнего",
+      "unit": "м"
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "Около двадцати тысяч лет назад",
+     "data": {
+      "title": "≈20 000 лет назад",
+      "center": [
+       54.0,
+       3.0
+      ],
+      "span_km": 900,
+      "paleo": {
+       "grid": "north_sea",
+       "sea_level": -120
+      },
+      "note": "упрощённая реконструкция · глубины GEBCO",
+      "areas": [
+       {
+        "lat": 53.9,
+        "lon": 3.2,
+        "label": "СУША",
+        "size": 30
+       }
+      ],
+      "land_grid": "north_sea"
+     }
+    }
+   ]
+  },
+  "locator": {
+   "queries": [
+    "sea aerial",
+    "north sea",
+    "grey sea"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Эта суша тянулась",
+     "data": {
+      "title": "Доггерленд",
+      "center": [
+       54.0,
+       3.6
+      ],
+      "span_km": 900,
+      "paleo": {
+       "grid": "north_sea",
+       "sea_level": -45
+      },
+      "note": "упрощённая реконструкция · ≈10 000 лет назад",
+      "areas": [
+       {
+        "lat": 52.6,
+        "lon": -1.2,
+        "label": "АНГЛИЯ",
+        "size": 26
+       },
+       {
+        "lat": 52.25,
+        "lon": 5.6,
+        "label": "НИДЕРЛАНДЫ",
+        "size": 24
+       },
+       {
+        "lat": 52.9,
+        "lon": 8.9,
+        "label": "ГЕРМАНИЯ",
+        "size": 24
+       },
+       {
+        "lat": 56.2,
+        "lon": 9.2,
+        "label": "ЮТЛАНДИЯ",
+        "size": 22
+       },
+       {
+        "lat": 53.65,
+        "lon": 3.3,
+        "label": "ДОГГЕРЛЕНД",
+        "size": 34
+       }
+      ],
+      "land_grid": "north_sea"
+     }
+    }
+   ]
+  },
+  "name": {
+   "queries": [
+    "sea aerial",
+    "sandbank",
+    "waves aerial",
+    "shoal",
+    "north sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "британский археолог",
+     "data": {
+      "text": "Брайони Коулз · 1998",
+      "sub": "археолог, автор названия «Доггерленд»"
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "лежит примерно в ста",
+     "data": {
+      "title": "Доггер-банка",
+      "center": [
+       54.4,
+       1.8
+      ],
+      "span_km": 560,
+      "marker": {
+       "lat": 54.717,
+       "lon": 2.767,
+       "label": "Доггер-банка"
+      },
+      "areas": [
+       {
+        "lat": 53.9,
+        "lon": -1.0,
+        "label": "АНГЛИЯ",
+        "size": 26
+       }
+      ],
+      "note": "≈100 км от Англии · глубина от 15 м",
+      "land_grid": "north_sea"
+     }
+    }
+   ]
+  },
+  "landscape": {
+   "queries": [
+    "hills fog",
+    "marsh",
+    "forest valley",
+    "river valley",
+    "wetland",
+    "estuary"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "около двенадцати тысяч лет назад",
+     "data": {
+      "value": "≈12 000",
+      "label": "лет назад"
+     }
+    }
+   ]
+  },
+  "people": {
+   "queries": [
+    "red deer",
+    "deer forest",
+    "hazelnut",
+    "salmon",
+    "seal",
+    "wild boar"
+   ]
+  },
+  "fishermen": {
+   "queries": [
+    "trawler",
+    "fishing boat",
+    "fishing net",
+    "dark sea"
+   ],
+   "vessels": true,
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "с тысяча восемьсот семьдесят четвёртого",
+     "data": {
+      "value": 1874,
+      "label": "кости со дна — с",
+      "group": false
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "подводная гряда",
+     "data": {
+      "title": "Браун-Бэнк",
+      "center": [
+       52.9,
+       3.0
+      ],
+      "span_km": 420,
+      "marker": {
+       "lat": 52.667,
+       "lon": 3.25,
+       "label": "Браун-Бэнк"
+      },
+      "areas": [
+       {
+        "lat": 52.25,
+        "lon": 5.4,
+        "label": "НИДЕРЛАНДЫ",
+        "size": 24
+       },
+       {
+        "lat": 52.55,
+        "lon": 0.4,
+        "label": "АНГЛИЯ",
+        "size": 24
+       }
+      ],
+      "note": "глубина ≈20 м",
+      "land_grid": "north_sea"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "сети приносят",
+     "data": {
+      "text": "Зубы и бивни мамонтов",
+      "sub": "находки со дна у Браун-Бэнк"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "Ей около тринадцати",
+     "data": {
+      "value": "≈13 000",
+      "label": "лет — кость с узором-зигзагом"
+     }
+    }
+   ]
+  },
+  "beaches": {
+   "queries": [
+    "beach dunes",
+    "sand beach",
+    "dredging",
+    "beach waves",
+    "dunes",
+    "sand dunes"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Почти две тысячи",
+     "data": {
+      "value": "≈2 000",
+      "label": "зазубренных наконечников"
+     }
+    }
+   ]
+  },
+  "neanderthal": {
+   "queries": [
+    "seabed",
+    "sand ripples",
+    "dark water",
+    "sea sand",
+    "underwater sand"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "больше сорока тысяч лет",
+     "data": {
+      "value": "40 000+",
+      "label": "лет · неандерталец"
+     }
+    }
+   ]
+  },
+  "mapping": {
+   "queries": [
+    "oil platform",
+    "offshore platform",
+    "sea aerial",
+    "offshore",
+    "waves aerial",
+    "north sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Это называется сейсморазведка",
+     "data": {
+      "text": "Сейсморазведка",
+      "sub": "дно «просвечивают» звуком"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "больше сорока четырёх тысяч",
+     "data": {
+      "value": "44 000+",
+      "label": "Доггерленда на карте",
+      "unit": "км²"
+     }
+    }
+   ]
+  },
+  "flooding": {
+   "queries": [
+    "river aerial",
+    "reeds",
+    "marsh",
+    "estuary",
+    "sea waves",
+    "tidal flat"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Около десяти тысяч лет назад",
+     "data": {
+      "title": "от ≈10 000 до ≈9 000 лет назад",
+      "center": [
+       54.0,
+       3.6
+      ],
+      "span_km": 900,
+      "paleo": {
+       "grid": "north_sea",
+       "sea_level": -45,
+       "sea_level_to": -27
+      },
+      "note": "упрощённая реконструкция · глубины GEBCO",
+      "land_grid": "north_sea"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "почти на два метра",
+     "data": {
+      "value": "≈1,8",
+      "label": "за столетие",
+      "unit": "м"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Около девяти тысяч лет назад",
+     "data": {
+      "text": "≈9 000 лет назад",
+      "sub": "от суши осталась россыпь островов"
+     }
+    }
+   ]
+  },
+  "tsunami": {
+   "queries": [
+    "stormy sea",
+    "storm waves",
+    "big waves",
+    "rough sea",
+    "storm sea"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "называют Сторегга",
+     "data": {
+      "title": "Сторегга · ≈8 150 лет назад",
+      "center": [
+       60.2,
+       4.0
+      ],
+      "span_km": 960,
+      "wave": {
+       "lat": 63.3,
+       "lon": 4.6
+      },
+      "areas": [
+       {
+        "lat": 63.3,
+        "lon": 4.6,
+        "label": "СТОРЕГГА",
+        "size": 28,
+        "color": "text"
+       },
+       {
+        "lat": 61.0,
+        "lon": 9.0,
+        "label": "НОРВЕГИЯ",
+        "size": 26
+       }
+      ],
+      "note": "место оползня показано приблизительно",
+      "land_grid": "north_sea"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "восьмидесяти тысяч квадратных",
+     "data": {
+      "value": "80 000",
+      "label": "≈ площадь Шотландии",
+      "unit": "км²"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "трёх тысяч двухсот",
+     "data": {
+      "value": "3 200",
+      "label": "объём оползня",
+      "unit": "км³"
+     }
+    }
+   ]
+  },
+  "tsunami_trace": {
+   "queries": [
+    "sand shells",
+    "shells beach",
+    "seabed",
+    "pebbles",
+    "sea sand"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Его след нашли",
+     "data": {
+      "title": "След цунами",
+      "center": [
+       53.6,
+       1.6
+      ],
+      "span_km": 420,
+      "marker": {
+       "lat": 53.417,
+       "lon": 1.133,
+       "label": "керны"
+      },
+      "areas": [
+       {
+        "lat": 53.0,
+        "lon": -0.6,
+        "label": "АНГЛИЯ",
+        "size": 24
+       }
+      ],
+      "note": "южнее Outer Dowsing Deep",
+      "land_grid": "north_sea"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "почти полуметровый",
+     "data": {
+      "value": "≈0,5",
+      "label": "слой песка, камней и ракушек",
+      "unit": "м"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "три большие волны",
+     "data": {
+      "value": 3,
+      "label": "больших волны"
+     }
+    }
+   ]
+  },
+  "survived": {
+   "queries": [
+    "island fog",
+    "fog sea",
+    "misty island",
+    "island mist",
+    "sea fog"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "архипелаг размером",
+     "data": {
+      "text": "Архипелаг ≈ размером с Уэльс",
+      "sub": "пережил цунами"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "примерно до семи тысяч",
+     "data": {
+      "value": "≈7 000",
+      "label": "лет назад — последние клочки суши"
+     }
+    }
+   ]
+  },
+  "forests": {
+   "queries": [
+    "oak forest",
+    "forest fog",
+    "hazel",
+    "misty forest",
+    "forest river",
+    "elm tree"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "в марте две тысячи",
+     "data": {
+      "text": "PNAS · 2026",
+      "sub": "древняя ДНК из донных отложений"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "двести пятьдесят два",
+     "data": {
+      "value": "252",
+      "label": "образца из 41 керна"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "больше шестнадцати тысяч",
+     "data": {
+      "value": "16 000+",
+      "label": "лет назад — дубы, вязы, лещина"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "следы крылоорешника",
+     "data": {
+      "text": "Крылоорешник",
+      "sub": "считалось: исчез из СЗ Европы ≈400 000 лет назад"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "sea sunset",
+    "north sea",
+    "grey sea",
+    "waves sunset",
+    "sea horizon",
+    "stormy sea"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "была одним из последних",
+     "data": {
+      "title": "Доггер-банка сегодня",
+      "center": [
+       54.6,
+       2.6
+      ],
+      "span_km": 700,
+      "marker": {
+       "lat": 54.717,
+       "lon": 2.767,
+       "label": "Доггер-банка"
+      },
+      "areas": [
+       {
+        "lat": 53.9,
+        "lon": -1.0,
+        "label": "АНГЛИЯ",
+        "size": 26
+       },
+       {
+        "lat": 52.3,
+        "lon": 5.5,
+        "label": "НИДЕРЛАНДЫ",
+        "size": 22
+       }
+      ],
+      "land_grid": "north_sea"
+     }
+    },
+    {
+     "template": "title-card",
+     "cue": "под ним лежит целая страна",
+     "data": {
+      "title": "Здесь была земля",
+      "subtitle": "Доггерленд · под Северным морем"
+     }
+    }
+   ]
+  }
+ },
+ "picks": {},
+ "shots": {}
+}
