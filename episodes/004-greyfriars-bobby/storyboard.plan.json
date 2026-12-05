@@ -7,6 +7,7 @@
   "scotland",
   "old cemetery",
   "gravestone",
+  "small dog",
   "terrier",
   "fog"
  ],
@@ -22,10 +23,10 @@
   "hook": {
    "queries": [
     "edinburgh castle",
-    "cannon",
-    "edinburgh",
+    "castle rock",
+    "old cannon",
     "cemetery gate",
-    "small dog running"
+    "iron gate"
    ],
    "grade": {
     "saturation": 0.6,
@@ -44,10 +45,10 @@
   },
   "hook_who": {
    "queries": [
-    "coffee shop",
-    "terrier",
-    "old grave",
-    "gravestone"
+    "dog bowl",
+    "small dog",
+    "old gravestone",
+    "cafe window"
    ],
    "grade": {
     "saturation": 0.6,
@@ -56,11 +57,11 @@
   },
   "hook_question": {
    "queries": [
-    "terrier dog",
+    "scruffy dog",
     "cemetery fog",
-    "old gravestone",
-    "edinburgh old town",
-    "graveyard"
+    "graveyard mist",
+    "dog waiting",
+    "edinburgh old town"
    ],
    "grade": {
     "saturation": 0.6,
@@ -81,9 +82,10 @@
   "edinburgh": {
    "queries": [
     "edinburgh old town",
-    "edinburgh aerial",
-    "edinburgh street",
-    "edinburgh fog"
+    "edinburgh castle",
+    "royal mile",
+    "edinburgh rooftops",
+    "chimneys"
    ],
    "overlays": [
     {
@@ -116,10 +118,11 @@
   },
   "night_watch": {
    "queries": [
-    "cobblestone street night",
-    "street lamp",
-    "rainy street night",
-    "terrier"
+    "street lamp night",
+    "cobblestone",
+    "old street night",
+    "lantern night",
+    "small dog walking"
    ],
    "overlays": [
     {
@@ -136,8 +139,9 @@
    "queries": [
     "old cemetery",
     "gravestones",
-    "church graveyard",
-    "cemetery scotland"
+    "celtic cross",
+    "graveyard",
+    "church cemetery"
    ],
    "overlays": [
     {
@@ -169,11 +173,12 @@
   },
   "vigil": {
    "queries": [
-    "terrier lying",
+    "dog lying grass",
     "dog waiting",
     "gravestone moss",
-    "rain cemetery",
-    "dog sleeping"
+    "graveyard rain",
+    "dog sleeping",
+    "lonely dog"
    ],
    "grade": {
     "saturation": 0.6,
@@ -182,11 +187,12 @@
   },
   "gun": {
    "queries": [
-    "cannon",
-    "edinburgh castle",
-    "harbor ship",
+    "old cannon",
+    "castle cannon",
+    "tall ship",
+    "sailing ship harbor",
     "pocket watch",
-    "old clock"
+    "clock tower"
    ],
    "vessels": true,
    "overlays": [
@@ -204,10 +210,11 @@
   },
   "coffee": {
    "queries": [
-    "cafe interior",
-    "coffee cup",
     "dog bowl",
-    "dog eating"
+    "dog eating",
+    "cafe window",
+    "old cafe",
+    "cup of tea"
    ],
    "overlays": [
     {
@@ -223,9 +230,9 @@
   "law": {
    "queries": [
     "stray dog",
-    "dog alone",
-    "old street",
-    "terrier"
+    "dog alone street",
+    "lonely dog",
+    "old street"
    ],
    "overlays": [
     {
@@ -242,9 +249,9 @@
   "provost": {
    "queries": [
     "royal mile",
+    "st giles",
     "edinburgh street",
-    "dog collar",
-    "edinburgh"
+    "dog collar"
    ],
    "overlays": [
     {
@@ -260,8 +267,9 @@
   "end": {
    "queries": [
     "old gravestone",
-    "cemetery gate",
-    "autumn cemetery"
+    "cemetery winter",
+    "autumn cemetery",
+    "grave candle"
    ],
    "overlays": [
     {
@@ -276,10 +284,10 @@
   },
   "statue": {
    "queries": [
-    "greyfriars bobby",
-    "bobby statue",
-    "dog statue",
-    "fountain"
+    "bronze sculpture",
+    "dog sculpture",
+    "edinburgh old town",
+    "old fountain"
    ],
    "overlays": [
     {
@@ -304,8 +312,8 @@
    "queries": [
     "old book",
     "book pages",
-    "library",
-    "reading book"
+    "antique books",
+    "quill pen"
    ],
    "overlays": [
     {
@@ -323,7 +331,7 @@
    "queries": [
     "film projector",
     "film reel",
-    "cinema",
+    "old cinema",
     "collie"
    ],
    "overlays": [
@@ -349,10 +357,10 @@
   },
   "nose": {
    "queries": [
-    "bronze statue",
-    "statue close up",
     "bronze",
-    "greyfriars bobby statue"
+    "patina",
+    "bronze sculpture",
+    "polished brass"
    ],
    "overlays": [
     {
@@ -369,8 +377,9 @@
   "grave_1981": {
    "queries": [
     "gravestone",
-    "granite gravestone",
-    "flowers grave"
+    "granite",
+    "grave flowers",
+    "memorial stone"
    ],
    "overlays": [
     {
@@ -388,7 +397,7 @@
     "stray dog",
     "dog cemetery",
     "graveyard",
-    "dog walking"
+    "dog sniffing"
    ],
    "overlays": [
     {
@@ -407,8 +416,8 @@
     "terrier puppy",
     "young dog",
     "old dog",
-    "edinburgh old town",
-    "dog portrait"
+    "dog running grass",
+    "two dogs"
    ],
    "overlays": [
     {
@@ -432,8 +441,10 @@
    "queries": [
     "skye terrier",
     "dandie dinmont",
-    "terrier",
-    "scottish terrier"
+    "yorkshire terrier",
+    "cairn terrier",
+    "west highland terrier",
+    "terrier"
    ],
    "overlays": [
     {
@@ -457,9 +468,9 @@
   "owner": {
    "queries": [
     "scottish highlands",
-    "old street night",
     "sheep scotland",
-    "lantern"
+    "old street night",
+    "scottish landscape"
    ],
    "overlays": [
     {
@@ -474,12 +485,12 @@
   "finale": {
    "queries": [
     "edinburgh sunset",
-    "edinburgh aerial",
-    "terrier",
-    "cemetery",
     "edinburgh night",
+    "dog sunset",
     "dog sleeping",
-    "edinburgh castle night"
+    "cemetery autumn",
+    "castle night",
+    "small dog"
    ],
    "overlays": [
     {
