@@ -1,0 +1,430 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 009 dinosaur blood. Overlays only with facts from the table in script.md. No PNAS/media images, no Jurassic Park, no photos of the researchers, no fire footage (museum fire = one sentence over neutral footage). Bone section, heme and the cell comparison are code schemas (СХЕМА). The dinosaur is never shown as a 'reconstruction'.",
+ "stock_profile": "fossil-lab",
+ "max_shot": 7.5,
+ "fallback": [
+  "fossil",
+  "fossils",
+  "rock layers",
+  "laboratory",
+  "microscope",
+  "canyon"
+ ],
+ "shots": {
+  "structures-01": {
+   "type": "image",
+   "asset_id": "bone_section",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "heme-03": {
+   "type": "image",
+   "asset_id": "heme_molecule",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "her_doubt-02": {
+   "type": "image",
+   "asset_id": "cells_compare",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  }
+ },
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "fossil",
+    "dinosaur fossil",
+    "fossil bone",
+    "rock layers"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Сто пятнадцать миллионов лет назад",
+     "data": {
+      "value": 115,
+      "label": "млн лет назад · Бразилия"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "в ноябре две тысячи двадцать шестого",
+     "data": {
+      "text": "Ноябрь 2026 · PNAS"
+     }
+    }
+   ]
+  },
+  "hook_doubt": {
+   "queries": [
+    "red blood cells",
+    "blood cells microscope",
+    "microscope",
+    "laboratory"
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "fossil",
+    "dinosaur skeleton",
+    "rock",
+    "fossil bone",
+    "badlands"
+   ]
+  },
+  "find_2008": {
+   "queries": [
+    "quarry",
+    "gypsum",
+    "white rock",
+    "plateau",
+    "dry landscape"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "В штате Сеара",
+     "data": {
+      "title": "Бразилия · штат Сеара",
+      "center": [
+       -7.5,
+       -40.0
+      ],
+      "span_km": 900,
+      "borders": true,
+      "marker": {
+       "lat": -7.19,
+       "lon": -39.74,
+       "label": "Сантана-ду-Кариири"
+      },
+      "areas": [
+       {
+        "lat": -9.5,
+        "lon": -42.5,
+        "label": "БРАЗИЛИЯ"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "формацией Ромуальду",
+     "data": {
+      "text": "2008 · карьер Педра-Бранка",
+      "sub": "формация Ромуальду"
+     }
+    }
+   ]
+  },
+  "museum": {
+   "queries": [
+    "old building",
+    "museum",
+    "rio de janeiro",
+    "archive"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Второго сентября",
+     "data": {
+      "text": "2 сентября 2018 · пожар в музее"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Но хранилище",
+     "data": {
+      "text": "Хранилище с костями уцелело"
+     }
+    }
+   ]
+  },
+  "name": {
+   "queries": [
+    "fossil",
+    "bone",
+    "fossil rock",
+    "stone texture"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "и дали ему имя",
+     "data": {
+      "text": "Aratasaurus museunacionali",
+      "sub": "«ара» — рождённый, «ата» — огонь (язык тупи)"
+     }
+    }
+   ]
+  },
+  "animal": {
+   "queries": [
+    "bird skeleton",
+    "fossil",
+    "lizard",
+    "crocodile",
+    "dinosaur footprint"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Длина около трёх метров",
+     "data": {
+      "text": "≈3 м · ≈34 кг · ≈4 года"
+     }
+    }
+   ]
+  },
+  "canals": {
+   "queries": [
+    "microscope",
+    "laboratory",
+    "bone",
+    "scientist microscope"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Внутри кости есть каналы",
+     "data": {
+      "text": "Каналы сосудов"
+     }
+    }
+   ]
+  },
+  "structures": {
+   "queries": [
+    "microscope",
+    "blood cells",
+    "laboratory"
+   ]
+  },
+  "heme": {
+   "queries": [
+    "blood cells",
+    "red blood cells",
+    "blood",
+    "laboratory"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "гем молекула с атомом железа",
+     "data": {
+      "text": "Гем — молекула гемоглобина с железом"
+     }
+    }
+   ]
+  },
+  "first": {
+   "queries": [
+    "laboratory",
+    "microscope",
+    "fossil",
+    "test tubes"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "это первый случай",
+     "data": {
+      "text": "Первый гем внутри таких структур в кости динозавра",
+      "sub": "по словам авторов"
+     }
+    }
+   ]
+  },
+  "why_preserved": {
+   "queries": [
+    "swamp",
+    "marsh",
+    "still water",
+    "pond",
+    "minerals",
+    "algae"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "почти в четыреста раз",
+     "data": {
+      "value": "≈400",
+      "label": "раз дольше, чем существует наш вид"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Кислорода там было мало",
+     "data": {
+      "text": "Мало кислорода · микробные плёнки"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "минерал хаусманнит",
+     "data": {
+      "text": "Хаусманнит — оксид марганца"
+     }
+    }
+   ]
+  },
+  "collagen": {
+   "queries": [
+    "bone",
+    "fossil bone",
+    "skeleton"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "аминокислоты",
+     "data": {
+      "text": "Аминокислоты коллагена"
+     }
+    }
+   ]
+  },
+  "schweitzer": {
+   "queries": [
+    "laboratory",
+    "fossil",
+    "microscope",
+    "bones"
+   ]
+  },
+  "t_rex": {
+   "queries": [
+    "badlands",
+    "montana",
+    "helicopter",
+    "badlands canyon",
+    "prairie"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "В Монтане раскопали тираннозавра",
+     "data": {
+      "text": "≈68 млн лет · Монтана"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "больше девятисот килограммов",
+     "data": {
+      "text": "Блок породы >900 кг"
+     }
+    }
+   ]
+  },
+  "t_rex_vessels": {
+   "queries": [
+    "laboratory",
+    "acid",
+    "microscope",
+    "bird eggs",
+    "blood vessels",
+    "fossil"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "гибкие ветвящиеся",
+     "data": {
+      "text": "Гибкие сосуды"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "тираннозавр был самкой",
+     "data": {
+      "text": "Самка"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "в конце девяностых",
+     "data": {
+      "text": "Конец 1990-х — похожие споры"
+     }
+    }
+   ]
+  },
+  "her_doubt": {
+   "queries": [
+    "bird",
+    "crocodile",
+    "laboratory",
+    "microscope"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Значит говорит она",
+     "data": {
+      "text": "«Значит, сходство по форме не подтверждено»",
+      "sub": "Мэри Швайцер"
+     }
+    }
+   ]
+  },
+  "answer_doubt": {
+   "queries": [
+    "crocodile",
+    "bird",
+    "fossil",
+    "rock"
+   ]
+  },
+  "dna": {
+   "queries": [
+    "dna",
+    "laboratory",
+    "test tubes",
+    "fossil"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "гем и ДНК",
+     "data": {
+      "text": "Гем ≠ ДНК",
+      "sub": "Тимоти Клиланд, Смитсоновский институт"
+     }
+    }
+   ]
+  },
+  "open": {
+   "queries": [
+    "laboratory",
+    "microscope",
+    "fossil",
+    "museum skeleton"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Если бы мы смогли перейти",
+     "data": {
+      "text": "«Если бы мы смогли перейти от „это невозможно“ к „а что, если возможно?“»",
+      "sub": "Мэри Швайцер"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "fossil",
+    "rock layers",
+    "canyon",
+    "badlands sunset",
+    "museum",
+    "dinosaur skeleton",
+    "fossil bone"
+   ]
+  }
+ }
+}
