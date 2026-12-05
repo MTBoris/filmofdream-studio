@@ -25,11 +25,14 @@ Read this first, then `docs/HANDOFF.md` (current state, decisions, next steps).
 ## Money
 - $0 by default: Azure Speech F0 (free 0.5M chars/month, no billing on F0), Pixabay (free), GitHub Actions (public repo).
 - OpenAI images are not needed by default (visuals are stock + code). If ChatGPT images are requested: **max $10/month**. Anything else that costs money needs Boris's "да".
+- **AI video reconstructions (Boris's "да" 2026-12-05):** Google Veo 3.1 (Lite or Fast) via Gemini API, secret `GEMINI_API_KEY`. **Pilot cap: $30 for the first month** (hard counter in the repo; the generator refuses to run past it). Pilot on 1–2 episodes, then compare audience retention before raising the cap.
 
 ## Content rules
 - Russian, 8+ minutes, hook in first 10 s, answer at the end, moods rotate (amazing / funny / mysterious / touching / eerie).
 - Subscribe call exactly twice (Boris, 2026-12-04): (1) right after the hook question, ~30–45 s, never inside the first 10 s; (2) in the finale after the comment question. Both say what the channel gives the viewer, not a bare «подпишитесь». Channel name in narration as «Фильм оф Дрим» (Cyrillic, for the Russian TTS voice).
 - No tragedies, no other people's films/music, no AI-generated stock that looks fake, no faces of real private people, no copyrighted characters.
+- **The picture follows the story (Boris, 2026-12-05).** When the narration names a real object, place or document, show the real one, not a mood shot. Sources in order: (1) free real photos/scans — Wikimedia Commons (PD / CC0 / CC BY / CC BY-SA only, author + license in the description), museum open access (CC0), NASA (PD); animated by code (slow push-in/pan, caption); (2) stock video — Pixabay, Pexels; (3) AI reconstruction (Veo) only where no footage can exist (prehistory, lost places, past events): 2–4 inserts of 5–8 s per video, caption «реконструкция» on screen, `containsSyntheticMedia: true`, no real people's faces, never presented as real footage. Real footage stays the base of every video (YouTube "inauthentic content" risk).
+- Claude marks in `script.md` for every scene which real photo/document to show and which scenes need a reconstruction (with a prompt).
 - Every fact checked against a source; sources go into the description.
 - Audiobooks, kids content and tragic news are excluded (bad for monetization).
 
