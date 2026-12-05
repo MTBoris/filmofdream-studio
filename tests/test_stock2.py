@@ -202,6 +202,8 @@ def test_north_sea_allows_cold_coast_bog_forest_but_not_tropics_or_people():
      ["dinosaur, toy", "jurassic park", "hospital, injection", "fire, museum"]),
     ("desert", ["desert, dunes, sahara", "acacia, tree, desert", "camel, caravan, desert", "elephant, savanna"],
      ["cactus, desert", "arizona, desert", "car, crash", "desert, people, camel", "pyramids, egypt"]),
+    ("river-fish", ["river, current, water", "fish, underwater, river", "microscope, laboratory", "tree rings, wood", "dam, river"],
+     ["explosion, nuclear", "fishing, fish, river", "aquarium, fish", "bow, arrow", "dead fish", "river, people"]),
 ])
 def test_topic_profiles(profile, ok, bad):
     assert len(stock2.filter_hits([hit(i, tags=t) for i, t in enumerate(ok, 1)], "", profile=profile)) == len(ok)

@@ -158,6 +158,22 @@ TOPIC_PROFILES = {
              "coast", "mosque"},
         note="Desert: Sahara, dunes, rocky desert, lone acacias, camel caravans (silhouettes), sandstorms, savanna animals allowed; "
              "no people/faces, crashes, war, American/Australian deserts, cacti, Egypt/Gulf tourism; 16:9, no black bars"),
+    "river-fish": dict(   # 011 centenarian fish: big prairie rivers, river fish underwater, labs, tree rings, sky, dams
+        allow=set(), vessels=False,
+        forbid=TROPICS | {"explosion", "explosions", "nuclear", "atomic", "bomb", "bombs", "mushroom cloud", "radiation",
+                          "radioactive", "war", "military", "soldier", "gun", "guns", "rifle", "weapon", "weapons", "bow", "arrow",
+                          "arrows", "archery", "hunting", "hunter", "hunt", "spear", "spearfishing", "dead", "dead fish", "death",
+                          "kill", "blood", "fishing", "fisherman", "angler", "angling", "fishing rod", "hook", "bait", "catch",
+                          "fish market", "market", "sushi", "food", "cooking", "cook", "grill", "fried", "meat", "restaurant",
+                          "titanic", "shipwreck", "wreck", "sinking", "iceberg", "aquarium", "goldfish", "koi", "carp pond",
+                          "tank", "coral", "reef", "shark", "clownfish", "pet", "zoo", "cage", "cartoon", "toy", "christmas",
+                          "halloween", "horror", "city", "traffic", "car", "cars", "fireworks", "concert", "pollution",
+                          "plastic", "garbage", "trash", "flood", "flooding", "disaster", "hospital", "syringe"},
+        any={"river", "fish", "underwater", "current", "rapids", "stream", "creek", "prairie", "montana", "cottonwood", "poplar",
+             "microscope", "laboratory", "lab", "tree rings", "wood", "stump", "clouds", "sky", "dam", "sunrise", "sunset",
+             "night", "stars", "water", "stones", "pebbles", "riverbed", "fry", "spawning", "trout", "grassland", "bluffs"},
+        note="River / fish: big prairie rivers, river fish underwater, stones, cottonwoods, labs and microscopes (no faces), tree "
+             "rings, sky, dams allowed; no people/faces, explosions/weapons/hunting/fishing, dead fish, aquariums, reefs; 16:9"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "

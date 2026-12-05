@@ -1,0 +1,712 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 011 centenarian fish. New scheme: the picture shows what the narrator names - real Commons photos of the blue sucker, the Missouri in Montana, otoliths, Titanic intact (1912, PD), bigmouth buffalo, Greenland shark, Fort Peck Dam; code figures for the otolith, carbon-14 curve and maps; 3 Veo reconstructions (labelled). Overlays only with facts from the table in script.md. No explosions/weapons/bows/dead fish/sinking Titanic/faces.",
+ "stock_profile": "river-fish",
+ "max_shot": 7.0,
+ "fallback": [
+  "river current",
+  "river water",
+  "river underwater",
+  "fish underwater",
+  "river stones",
+  "prairie river",
+  "big river",
+  "river aerial",
+  "flowing river",
+  "river sunset"
+ ],
+ "shots": {
+  "hook-01": {
+   "type": "video",
+   "source": "veo:hook_fish",
+   "veo": {
+    "prompt": "Underwater view in a fast clear river, a long slender dark blue-grey fish with a small downturned mouth holding position against the current over large rounded stones, sunlight beams, slow motion",
+    "seconds": 8,
+    "resolution": "720p",
+    "model": "lite"
+   }
+  },
+  "hook-02": {
+   "type": "external-image",
+   "source": "commons:File:Upper Missouri Breaks NM (8914214495).jpg"
+  },
+  "hook-03": {
+   "type": "external-image",
+   "source": "commons:File:RMS Titanic 3 (cropped to ship).jpg",
+   "motion": "pan-right"
+  },
+  "hook-04": {
+   "type": "external-image",
+   "source": "commons:File:Blue sucker.jpg",
+   "caption": "Циклептус · фото USFWS"
+  },
+  "meet-01": {
+   "type": "external-image",
+   "source": "commons:File:Blue Sucker Capture on the Missouri River (51301128071).jpg"
+  },
+  "meet-02": {
+   "type": "external-image",
+   "source": "commons:File:Cycleptus elongatus.jpg"
+  },
+  "meet-04": {
+   "type": "external-image",
+   "source": "commons:File:Blue Sucker.jpg"
+  },
+  "meet-05": {
+   "type": "external-image",
+   "source": "commons:File:Cycleptus elongatus 57445416.jpg"
+  },
+  "river-01": {
+   "type": "external-image",
+   "source": "commons:File:Scene by the Missouri River, Montana, 1991.jpg"
+  },
+  "river-02": {
+   "type": "external-image",
+   "source": "commons:File:Upper Missouri River Breaks (27681263016).jpg",
+   "caption": "Верхняя Миссури, Монтана"
+  },
+  "river-03": {
+   "type": "external-image",
+   "source": "commons:File:Upper Missouri River Breaks Oct 2024.jpg",
+   "motion": "pan-left",
+   "caption": "Верхняя Миссури, Монтана"
+  },
+  "team-01": {
+   "type": "external-image",
+   "source": "commons:File:Ulm, Montana (2) Missouri River.jpg"
+  },
+  "team-03": {
+   "type": "image",
+   "asset_id": "montana_missouri",
+   "motion": "push-in"
+  },
+  "ears-01": {
+   "type": "image",
+   "asset_id": "otolith_ear",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "ears-02": {
+   "type": "external-image",
+   "source": "commons:File:Oldest freshwater drum sagittal otolith.jpg"
+  },
+  "ears-03": {
+   "type": "external-image",
+   "source": "commons:File:Black rockfish otolith cross section - USGS.jpg"
+  },
+  "rings-01": {
+   "type": "external-image",
+   "source": "commons:File:Fish otolith on sectioning saw - USGS.jpg",
+   "caption": "Отолит на пиле для срезов · USGS"
+  },
+  "rings-03": {
+   "type": "external-image",
+   "source": "commons:File:Fish otolith on sectioning saw close-up - USGS.jpg",
+   "caption": "Отолит крупным планом · USGS"
+  },
+  "too_old-01": {
+   "type": "image",
+   "asset_id": "otolith_rings",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "bomb-03": {
+   "type": "image",
+   "asset_id": "bomb_curve",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "bomb-04": {
+   "type": "image",
+   "asset_id": "bomb_curve",
+   "motion": "pull-out",
+   "label": "СХЕМА"
+  },
+  "bomb_check-02": {
+   "type": "image",
+   "asset_id": "otolith_rings",
+   "motion": "pull-out",
+   "label": "СХЕМА"
+  },
+  "bomb_check-03": {
+   "type": "image",
+   "asset_id": "otolith_bomb",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "result-01": {
+   "type": "external-image",
+   "source": "commons:File:Blue Sucker Capture on the Missouri River (51301102646).jpg"
+  },
+  "result-03": {
+   "type": "external-image",
+   "source": "commons:File:Blue Sucker Capture on the Missouri River (51301098946).jpg"
+  },
+  "montana_1891-01": {
+   "type": "video",
+   "source": "veo:montana_1891",
+   "veo": {
+    "prompt": "Slow aerial flight over a wide prairie river in Montana in the 1890s at golden morning light, cottonwood trees on the banks, grassy bluffs, no roads, no modern buildings, people only far away",
+    "seconds": 8,
+    "resolution": "720p",
+    "model": "lite"
+   }
+  },
+  "montana_1891-02": {
+   "type": "external-image",
+   "source": "commons:File:Map of Montana - population (estimated 1890) 130,000. 145,310 square miles. LOC 2019587056.jpg",
+   "caption": "Карта Монтаны, 1890 · Библиотека Конгресса"
+  },
+  "titanic-01": {
+   "type": "external-image",
+   "source": "commons:File:RMS Titanic sea trials April 2, 1912.jpg"
+  },
+  "buffalo_2019-01": {
+   "type": "external-image",
+   "source": "commons:File:Bigmouth Buffalo.jpg"
+  },
+  "buffalo_2019-02": {
+   "type": "external-image",
+   "source": "commons:File:Bigmouth Buffalo (Ictiobus cyprinellus) juvenile (52573391196).jpg",
+   "caption": "Большеротый буффало · USFWS"
+  },
+  "better_with_age-03": {
+   "type": "external-image",
+   "source": "commons:File:Bigmouth Buffalo with orange pigmentation.jpg"
+  },
+  "others-01": {
+   "type": "external-image",
+   "source": "commons:File:Blue Sucker Capture on the Missouri River (51302105040).jpg"
+  },
+  "others-02": {
+   "type": "external-image",
+   "source": "commons:File:Expl9984 (14318817140).jpg",
+   "caption": "Гренландская акула · NOAA"
+  },
+  "others-03": {
+   "type": "external-image",
+   "source": "commons:File:Greenland shark profile.jpg"
+  },
+  "worry-03": {
+   "type": "image",
+   "asset_id": "old_young_bars",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "dams-01": {
+   "type": "external-image",
+   "source": "commons:File:Fort Peck Dam, on Missouri River, in Montana (72425).jpg",
+   "caption": "Плотина Форт-Пек на Миссури · старая открытка"
+  },
+  "dams-03": {
+   "type": "video",
+   "source": "veo:dams_spawning",
+   "veo": {
+    "prompt": "Underwater view of a school of long slender grey river fish swimming upstream in strong current over rocks in spring, then the water ahead becomes still and dark, calm and sad mood",
+    "seconds": 8,
+    "resolution": "720p",
+    "model": "lite"
+   }
+  },
+  "status-03": {
+   "type": "image",
+   "asset_id": "usa_states",
+   "motion": "push-in"
+  },
+  "finale-05": {
+   "type": "external-image",
+   "source": "commons:File:Upper Missouri Wild and Scenic River, Montana (36513998461).jpg",
+   "caption": "Верхняя Миссури, Монтана"
+  },
+  "finale-06": {
+   "type": "external-image",
+   "source": "commons:File:Cycleptus elongatus 243402329.jpg",
+   "caption": "Молодой циклептус"
+  }
+ },
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "river underwater",
+    "river current"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "в американском штате Монтана",
+     "data": {
+      "text": "Монтана, река Миссури",
+      "sub": "США"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "примерно в тысяча восемьсот",
+     "data": {
+      "value": "≈1891",
+      "group": false,
+      "label": "появилась на свет"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Она старше Титаника",
+     "data": {
+      "text": "Старше Титаника на ≈20 лет"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "river current",
+    "river stones underwater",
+    "prairie river",
+    "river sunrise"
+   ]
+  },
+  "meet": {
+   "queries": [
+    "fish underwater"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Эту рыбу зовут циклептус",
+     "data": {
+      "text": "Cycleptus elongatus",
+      "sub": "циклептус · blue sucker"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Рот у неё снизу",
+     "data": {
+      "text": "Рот снизу"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Обычно она весит",
+     "data": {
+      "text": "2–3 кг · до 84 см"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Весной перед нерестом",
+     "data": {
+      "text": "Весной — сине-чёрный"
+     }
+    }
+   ]
+  },
+  "river": {
+   "queries": [
+    "prairie river"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "в больших реках",
+     "data": {
+      "text": "Большие реки · сильное течение",
+      "sub": "чистая вода, много кислорода"
+     }
+    }
+   ]
+  },
+  "old_view": {
+   "queries": [
+    "fish underwater river",
+    "river current"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "живёт около сорока лет",
+     "data": {
+      "value": "≈40",
+      "unit": "лет",
+      "label": "считалось"
+     }
+    }
+   ]
+  },
+  "team": {
+   "queries": [
+    "microscope laboratory",
+    "laboratory"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Ихтиолог Алек Лакманн",
+     "data": {
+      "text": "Алек Лакманн (UMD) · Люк Холмквист (Montana FWP)",
+      "sub": "Аллен Эндрюс (Гавайский университет)"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "они собрали и изучили",
+     "data": {
+      "text": "≈50 рыб · 2023–2026",
+      "sub": "верхнее течение Миссури"
+     }
+    }
+   ]
+  },
+  "ears": {
+   "queries": [
+    "fish underwater"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "есть крошечные камешки",
+     "data": {
+      "text": "Отолит = «ушной камень»",
+      "sub": "есть у ≈97 % видов рыб"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "И каждый год",
+     "data": {
+      "text": "Один слой в год"
+     }
+    }
+   ]
+  },
+  "rings": {
+   "queries": [
+    "microscope",
+    "tree rings",
+    "microscope"
+   ]
+  },
+  "too_old": {
+   "queries": [
+    "microscope",
+    "laboratory glassware",
+    "microscope slide",
+    "microscope"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Пятьдесят слоёв",
+     "data": {
+      "value": "≈130",
+      "label": "слоёв"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Это было в три раза больше",
+     "data": {
+      "text": "В 3 раза больше, чем считалось"
+     }
+    }
+   ]
+  },
+  "bomb": {
+   "queries": [
+    "clouds sky",
+    "clouds timelapse",
+    "blue sky clouds"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "В пятидесятых и начале",
+     "data": {
+      "text": "1950-е – начало 1960-х",
+      "sub": "испытания ядерного оружия в атмосфере"
+     }
+    }
+   ]
+  },
+  "bomb_mark": {
+   "queries": [
+    "forest trees",
+    "fish underwater",
+    "tree leaves"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Учёные называют её",
+     "data": {
+      "text": "«Бомбовый импульс»",
+      "sub": "метка начала 1960-х в живых тканях"
+     }
+    }
+   ]
+  },
+  "bomb_check": {
+   "queries": [
+    "microscope"
+   ]
+  },
+  "result": {
+   "queries": [
+    "river current"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Результат опубликовали",
+     "data": {
+      "text": "Communications Biology",
+      "sub": "ноябрь 2026"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "Циклептус в Монтане живёт",
+     "data": {
+      "value": "до 130",
+      "unit": "лет"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "больше шестидесяти процентов",
+     "data": {
+      "value": "> 60 %",
+      "label": "старше 90 лет"
+     }
+    }
+   ]
+  },
+  "montana_1891": {
+   "queries": [
+    "prairie river",
+    "prairie"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-timeline",
+     "cue": "Самая старая из них",
+     "data": {
+      "events": [
+       {
+        "date": "1889",
+        "label": "Монтана стала штатом",
+        "cue": "стала штатом"
+       },
+       {
+        "date": "≈1891",
+        "label": "рыба появилась на свет",
+        "cue": "вылупилась"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "titanic": {
+   "queries": [
+    "river sunrise"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-timeline",
+     "cue": "Когда в тысяча девятьсот двенадцатом",
+     "data": {
+      "events": [
+       {
+        "date": "1912",
+        "label": "Титаник · ей ≈20",
+        "cue": "Когда в тысяча"
+       },
+       {
+        "date": "1969",
+        "label": "человек на Луне",
+        "cue": "на Луну"
+       },
+       {
+        "date": "2026",
+        "label": "она всё ещё плавает",
+        "cue": "появился интернет"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "buffalo_2019": {
+   "queries": [
+    "lake minnesota",
+    "lake"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "В две тысячи девятнадцатом году",
+     "data": {
+      "text": "2019 · большеротый буффало",
+      "sub": "Ictiobus cyprinellus"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "Но самой старой рыбе",
+     "data": {
+      "value": "112",
+      "unit": "лет",
+      "label": "считалось 26",
+      "note": "самка · Пеликан-Рапидс, Миннесота"
+     }
+    }
+   ]
+  },
+  "trash_fish": {
+   "queries": [
+    "river night",
+    "night river",
+    "lake night"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "сорной рыбой",
+     "data": {
+      "text": "«Сорная рыба» (trash fish)"
+     }
+    }
+   ]
+  },
+  "better_with_age": {
+   "queries": [
+    "fish underwater",
+    "lake underwater"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Их иммунитет",
+     "data": {
+      "text": "Иммунитет и реакция на стресс",
+      "sub": "у 80–90-летних лучше, чем у молодых (2023)"
+     }
+    }
+   ]
+  },
+  "others": {
+   "queries": [
+    "fish underwater"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "уже четвёртый вид",
+     "data": {
+      "text": "4-й вид чукучановых старше 100 лет"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "около четырёхсот лет",
+     "data": {
+      "value": "≈400",
+      "unit": "лет",
+      "label": "гренландская акула",
+      "note": "оценка, ± 120 лет"
+     }
+    }
+   ]
+  },
+  "worry": {
+   "queries": [
+    "river dusk",
+    "river sunset",
+    "river current"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Почти за тридцать лет",
+     "data": {
+      "text": "≈30 лет наблюдений",
+      "sub": "молодых почти нет"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Средний размер рыб",
+     "data": {
+      "text": "Средний размер вырос"
+     }
+    }
+   ]
+  },
+  "dams": {
+   "queries": [
+    "dam",
+    "concrete dam",
+    "river rapids"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "большие плотины",
+     "data": {
+      "text": "Крупные плотины середины XX века",
+      "sub": "предположение учёных"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "к быстрой воде над камнями",
+     "data": {
+      "text": "Весенний нерест вверх по течению",
+      "sub": "быстрая вода над камнями"
+     }
+    }
+   ]
+  },
+  "status": {
+   "queries": [
+    "river aerial",
+    "prairie river"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "в двадцати двух из них",
+     "data": {
+      "value": "22 из 23",
+      "label": "штатов: вид под угрозой"
+     }
+    }
+   ]
+  },
+  "future": {
+   "queries": [
+    "river sunrise"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "от охраны",
+     "data": {
+      "text": "Охрана · соединить реки · наблюдения"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "river sunrise",
+    "river current",
+    "river stones underwater",
+    "clouds sky",
+    "prairie river",
+    "river sunset"
+   ]
+  }
+ }
+}
