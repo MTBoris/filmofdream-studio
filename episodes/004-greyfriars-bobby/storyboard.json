@@ -1,0 +1,1791 @@
+{
+ "version": 2,
+ "stock_profile": "edinburgh",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 17.51,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "edinburgh castle",
+     "queries": [
+      "cannon",
+      "edinburgh",
+      "cemetery gate",
+      "small dog running",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.84,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "ровно в час дня",
+      "data": {
+       "text": "13:00",
+       "sub": "пушка Эдинбургского замка"
+      }
+     }
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "cannon",
+     "queries": [
+      "edinburgh castle",
+      "edinburgh",
+      "cemetery gate",
+      "small dog running",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.84,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "edinburgh",
+     "queries": [
+      "edinburgh castle",
+      "cannon",
+      "cemetery gate",
+      "small dog running",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    }
+   ]
+  },
+  {
+   "scene": "hook_who",
+   "duration": 15.03,
+   "shots": [
+    {
+     "id": "hook_who-01",
+     "type": "stock",
+     "query": "coffee shop",
+     "queries": [
+      "terrier",
+      "old grave",
+      "gravestone",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "fog"
+     ],
+     "dur": 5.01,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    },
+    {
+     "id": "hook_who-02",
+     "type": "stock",
+     "query": "terrier",
+     "queries": [
+      "coffee shop",
+      "old grave",
+      "gravestone",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "fog"
+     ],
+     "dur": 5.01,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    },
+    {
+     "id": "hook_who-03",
+     "type": "stock",
+     "query": "old grave",
+     "queries": [
+      "coffee shop",
+      "terrier",
+      "gravestone",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "fog"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 30.35,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "terrier dog",
+     "queries": [
+      "cemetery fog",
+      "old gravestone",
+      "edinburgh old town",
+      "graveyard",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.07,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "четырнадцать лет",
+      "data": {
+       "value": 14,
+       "label": "на могиле хозяина?",
+       "unit": "лет?"
+      }
+     }
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "cemetery fog",
+     "queries": [
+      "terrier dog",
+      "old gravestone",
+      "edinburgh old town",
+      "graveyard",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.07,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "old gravestone",
+     "queries": [
+      "terrier dog",
+      "cemetery fog",
+      "edinburgh old town",
+      "graveyard",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.07,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "edinburgh old town",
+     "queries": [
+      "terrier dog",
+      "cemetery fog",
+      "old gravestone",
+      "graveyard",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.07,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    },
+    {
+     "id": "hook_question-05",
+     "type": "stock",
+     "query": "graveyard",
+     "queries": [
+      "terrier dog",
+      "cemetery fog",
+      "old gravestone",
+      "edinburgh old town",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    }
+   ]
+  },
+  {
+   "scene": "edinburgh",
+   "duration": 25.03,
+   "shots": [
+    {
+     "id": "edinburgh-01",
+     "type": "stock",
+     "query": "edinburgh old town",
+     "queries": [
+      "edinburgh aerial",
+      "edinburgh street",
+      "edinburgh fog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.72,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Эдинбург середина девятнадцатого века",
+      "data": {
+       "title": "Шотландия",
+       "center": [
+        56.6,
+        -4.2
+       ],
+       "span_km": 520,
+       "marker": {
+        "lat": 55.9469,
+        "lon": -3.1913,
+        "label": "Эдинбург"
+       }
+      }
+     }
+    },
+    {
+     "id": "edinburgh-02",
+     "type": "stock",
+     "query": "edinburgh aerial",
+     "queries": [
+      "edinburgh old town",
+      "edinburgh street",
+      "edinburgh fog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.72
+    },
+    {
+     "id": "edinburgh-03",
+     "type": "stock",
+     "query": "edinburgh street",
+     "queries": [
+      "edinburgh old town",
+      "edinburgh aerial",
+      "edinburgh fog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 7.8,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "В тысяча восемьсот пятидесятом году",
+      "data": {
+       "value": 1850,
+       "label": "Джон Грей переезжает в Эдинбург",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "edinburgh-04",
+     "type": "stock",
+     "query": "edinburgh fog",
+     "queries": [
+      "edinburgh old town",
+      "edinburgh aerial",
+      "edinburgh street",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "night_watch",
+   "duration": 14.43,
+   "shots": [
+    {
+     "id": "night_watch-01",
+     "type": "stock",
+     "query": "cobblestone street night",
+     "queries": [
+      "street lamp",
+      "rainy street night",
+      "terrier",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 7.21,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Ночная служба",
+      "data": {
+       "text": "Ночной сторож",
+       "sub": "городская полиция Эдинбурга"
+      }
+     }
+    },
+    {
+     "id": "night_watch-02",
+     "type": "stock",
+     "query": "street lamp",
+     "queries": [
+      "cobblestone street night",
+      "rainy street night",
+      "terrier",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "death",
+   "duration": 15.93,
+   "shots": [
+    {
+     "id": "death-01",
+     "type": "stock",
+     "query": "old cemetery",
+     "queries": [
+      "gravestones",
+      "church graveyard",
+      "cemetery scotland",
+      "edinburgh",
+      "scotland",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.31,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "в феврале тысяча восемьсот пятьдесят восьмого",
+      "data": {
+       "text": "15 февраля 1858",
+       "sub": "Джон Грей умирает от туберкулёза"
+      }
+     }
+    },
+    {
+     "id": "death-02",
+     "type": "stock",
+     "query": "gravestones",
+     "queries": [
+      "old cemetery",
+      "church graveyard",
+      "cemetery scotland",
+      "edinburgh",
+      "scotland",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.31,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Его хоронят на кладбище",
+      "data": {
+       "title": "Эдинбург",
+       "center": [
+        55.97,
+        -3.19
+       ],
+       "span_km": 40,
+       "marker": {
+        "lat": 55.9469,
+        "lon": -3.1913,
+        "label": "кладбище Грейфрайерс"
+       }
+      }
+     }
+    },
+    {
+     "id": "death-03",
+     "type": "stock",
+     "query": "church graveyard",
+     "queries": [
+      "old cemetery",
+      "gravestones",
+      "cemetery scotland",
+      "edinburgh",
+      "scotland",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "vigil",
+   "duration": 22.88,
+   "shots": [
+    {
+     "id": "vigil-01",
+     "type": "stock",
+     "query": "terrier lying",
+     "queries": [
+      "dog waiting",
+      "gravestone moss",
+      "rain cemetery",
+      "dog sleeping",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.72,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    },
+    {
+     "id": "vigil-02",
+     "type": "stock",
+     "query": "dog waiting",
+     "queries": [
+      "terrier lying",
+      "gravestone moss",
+      "rain cemetery",
+      "dog sleeping",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.72,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    },
+    {
+     "id": "vigil-03",
+     "type": "stock",
+     "query": "gravestone moss",
+     "queries": [
+      "terrier lying",
+      "dog waiting",
+      "rain cemetery",
+      "dog sleeping",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.72,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    },
+    {
+     "id": "vigil-04",
+     "type": "stock",
+     "query": "rain cemetery",
+     "queries": [
+      "terrier lying",
+      "dog waiting",
+      "gravestone moss",
+      "dog sleeping",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     }
+    }
+   ]
+  },
+  {
+   "scene": "gun",
+   "duration": 20.68,
+   "shots": [
+    {
+     "id": "gun-01",
+     "type": "stock",
+     "query": "cannon",
+     "queries": [
+      "edinburgh castle",
+      "harbor ship",
+      "pocket watch",
+      "old clock",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.89,
+     "vessels": true,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "в тысяча восемьсот шестьдесят первом году",
+      "data": {
+       "value": 1861,
+       "label": "пушка Эдинбургского замка · 13:00",
+       "group": false,
+       "prefix": "с "
+      }
+     }
+    },
+    {
+     "id": "gun-02",
+     "type": "stock",
+     "query": "edinburgh castle",
+     "queries": [
+      "cannon",
+      "harbor ship",
+      "pocket watch",
+      "old clock",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.89,
+     "vessels": true
+    },
+    {
+     "id": "gun-03",
+     "type": "stock",
+     "query": "harbor ship",
+     "queries": [
+      "cannon",
+      "edinburgh castle",
+      "pocket watch",
+      "old clock",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "vessels": true
+    }
+   ]
+  },
+  {
+   "scene": "coffee",
+   "duration": 19.47,
+   "shots": [
+    {
+     "id": "coffee-01",
+     "type": "stock",
+     "query": "cafe interior",
+     "queries": [
+      "coffee cup",
+      "dog bowl",
+      "dog eating",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.49
+    },
+    {
+     "id": "coffee-02",
+     "type": "stock",
+     "query": "coffee cup",
+     "queries": [
+      "cafe interior",
+      "dog bowl",
+      "dog eating",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.49,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Эта миска сохранилась",
+      "data": {
+       "text": "Миска Бобби",
+       "sub": "хранится в Музее Эдинбурга"
+      }
+     }
+    },
+    {
+     "id": "coffee-03",
+     "type": "stock",
+     "query": "dog bowl",
+     "queries": [
+      "cafe interior",
+      "coffee cup",
+      "dog eating",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "law",
+   "duration": 18.78,
+   "shots": [
+    {
+     "id": "law-01",
+     "type": "stock",
+     "query": "stray dog",
+     "queries": [
+      "dog alone",
+      "old street",
+      "terrier",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 6.26,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Тысяча восемьсот шестьдесят седьмой год",
+      "data": {
+       "value": 1867,
+       "label": "собаки без лицензии — отлов",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "law-02",
+     "type": "stock",
+     "query": "dog alone",
+     "queries": [
+      "stray dog",
+      "old street",
+      "terrier",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 6.26
+    },
+    {
+     "id": "law-03",
+     "type": "stock",
+     "query": "old street",
+     "queries": [
+      "stray dog",
+      "dog alone",
+      "terrier",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "provost",
+   "duration": 23.05,
+   "shots": [
+    {
+     "id": "provost-01",
+     "type": "stock",
+     "query": "royal mile",
+     "queries": [
+      "edinburgh street",
+      "dog collar",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 3.2
+    },
+    {
+     "id": "provost-02",
+     "type": "stock",
+     "query": "edinburgh street",
+     "queries": [
+      "royal mile",
+      "dog collar",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.62,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "сэр Уильям Чэмберс",
+      "data": {
+       "text": "Сэр Уильям Чэмберс",
+       "sub": "лорд-провост — глава города"
+      }
+     }
+    },
+    {
+     "id": "provost-03",
+     "type": "image",
+     "asset_id": "collar_plate",
+     "motion": "push-in",
+     "dur": 6.62,
+     "label": "ГРАФИКА"
+    },
+    {
+     "id": "provost-04",
+     "type": "stock",
+     "query": "edinburgh",
+     "queries": [
+      "royal mile",
+      "edinburgh street",
+      "dog collar",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "end",
+   "duration": 13.48,
+   "shots": [
+    {
+     "id": "end-01",
+     "type": "stock",
+     "query": "old gravestone",
+     "queries": [
+      "cemetery gate",
+      "autumn cemetery",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.74,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Бобби умер в январе",
+      "data": {
+       "text": "14 января 1872",
+       "sub": "причина — опухоль челюсти"
+      }
+     }
+    },
+    {
+     "id": "end-02",
+     "type": "stock",
+     "query": "cemetery gate",
+     "queries": [
+      "old gravestone",
+      "autumn cemetery",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "statue",
+   "duration": 22.12,
+   "shots": [
+    {
+     "id": "statue-01",
+     "type": "stock",
+     "query": "greyfriars bobby",
+     "queries": [
+      "bobby statue",
+      "dog statue",
+      "fountain",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 7.37,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "В тысяча восемьсот семьдесят третьем году",
+      "data": {
+       "value": 1873,
+       "label": "скульптор Уильям Броди · заказ баронессы Бердетт-Куттс",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "statue-02",
+     "type": "stock",
+     "query": "bobby statue",
+     "queries": [
+      "greyfriars bobby",
+      "dog statue",
+      "fountain",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 7.37
+    },
+    {
+     "id": "statue-03",
+     "type": "stock",
+     "query": "dog statue",
+     "queries": [
+      "greyfriars bobby",
+      "bobby statue",
+      "fountain",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Это самый маленький",
+      "data": {
+       "text": "Самый маленький охраняемый памятник Эдинбурга"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "novel",
+   "duration": 24.95,
+   "shots": [
+    {
+     "id": "novel-01",
+     "type": "stock",
+     "query": "old book",
+     "queries": [
+      "book pages",
+      "library",
+      "reading book",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.5
+    },
+    {
+     "id": "novel-02",
+     "type": "stock",
+     "query": "book pages",
+     "queries": [
+      "old book",
+      "library",
+      "reading book",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.82,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "В тысяча девятьсот двенадцатом году",
+      "data": {
+       "value": 1912,
+       "label": "роман Элинор Аткинсон",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "novel-03",
+     "type": "stock",
+     "query": "library",
+     "queries": [
+      "old book",
+      "book pages",
+      "reading book",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.82
+    },
+    {
+     "id": "novel-04",
+     "type": "stock",
+     "query": "reading book",
+     "queries": [
+      "old book",
+      "book pages",
+      "library",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "films",
+   "duration": 19.53,
+   "shots": [
+    {
+     "id": "films-01",
+     "type": "stock",
+     "query": "film projector",
+     "queries": [
+      "film reel",
+      "cinema",
+      "collie",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 2.71
+    },
+    {
+     "id": "films-02",
+     "type": "stock",
+     "query": "film reel",
+     "queries": [
+      "film projector",
+      "cinema",
+      "collie",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.85,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "в тысяча девятьсот сорок девятом",
+      "data": {
+       "value": 1949,
+       "label": "фильм: терьера сыграла колли",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "films-03",
+     "type": "stock",
+     "query": "cinema",
+     "queries": [
+      "film projector",
+      "film reel",
+      "collie",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.85,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "в шестьдесят первом",
+      "data": {
+       "value": 1961,
+       "label": "фильм студии Дисней",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "films-04",
+     "type": "stock",
+     "query": "collie",
+     "queries": [
+      "film projector",
+      "film reel",
+      "cinema",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "nose",
+   "duration": 16.19,
+   "shots": [
+    {
+     "id": "nose-01",
+     "type": "stock",
+     "query": "bronze statue",
+     "queries": [
+      "statue close up",
+      "bronze",
+      "greyfriars bobby statue",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.95
+    },
+    {
+     "id": "nose-02",
+     "type": "stock",
+     "query": "statue close up",
+     "queries": [
+      "bronze statue",
+      "bronze",
+      "greyfriars bobby statue",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.95
+    },
+    {
+     "id": "nose-03",
+     "type": "stock",
+     "query": "bronze",
+     "queries": [
+      "bronze statue",
+      "statue close up",
+      "greyfriars bobby statue",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "В две тысячи тринадцатом году",
+      "data": {
+       "value": 2013,
+       "label": "реставрация носа",
+       "group": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "grave_1981",
+   "duration": 11.15,
+   "shots": [
+    {
+     "id": "grave_1981-01",
+     "type": "stock",
+     "query": "gravestone",
+     "queries": [
+      "granite gravestone",
+      "flowers grave",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.91
+    },
+    {
+     "id": "grave_1981-02",
+     "type": "stock",
+     "query": "granite gravestone",
+     "queries": [
+      "gravestone",
+      "flowers grave",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "На нём написано",
+      "data": {
+       "text": "«Пусть его верность и преданность будут уроком для всех нас»",
+       "sub": "надгробие Бобби · 1981"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "doubt",
+   "duration": 20.36,
+   "shots": [
+    {
+     "id": "doubt-01",
+     "type": "stock",
+     "query": "stray dog",
+     "queries": [
+      "dog cemetery",
+      "graveyard",
+      "dog walking",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.79
+    },
+    {
+     "id": "doubt-02",
+     "type": "stock",
+     "query": "dog cemetery",
+     "queries": [
+      "stray dog",
+      "graveyard",
+      "dog walking",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.79,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "больше шестидесяти",
+      "data": {
+       "value": "60+",
+       "label": "«кладбищенских собак» в Европе XIX века"
+      }
+     }
+    },
+    {
+     "id": "doubt-03",
+     "type": "stock",
+     "query": "graveyard",
+     "queries": [
+      "stray dog",
+      "dog cemetery",
+      "dog walking",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "two_dogs",
+   "duration": 41.49,
+   "shots": [
+    {
+     "id": "two_dogs-01",
+     "type": "stock",
+     "query": "cemetery gate",
+     "queries": [
+      "terrier puppy",
+      "young dog",
+      "old dog",
+      "edinburgh old town",
+      "dog portrait",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.92
+    },
+    {
+     "id": "two_dogs-02",
+     "type": "stock",
+     "query": "terrier puppy",
+     "queries": [
+      "cemetery gate",
+      "young dog",
+      "old dog",
+      "edinburgh old town",
+      "dog portrait",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.91
+    },
+    {
+     "id": "two_dogs-03",
+     "type": "stock",
+     "query": "young dog",
+     "queries": [
+      "cemetery gate",
+      "terrier puppy",
+      "old dog",
+      "edinburgh old town",
+      "dog portrait",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.92
+    },
+    {
+     "id": "two_dogs-04",
+     "type": "stock",
+     "query": "old dog",
+     "queries": [
+      "cemetery gate",
+      "terrier puppy",
+      "young dog",
+      "edinburgh old town",
+      "dog portrait",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.92,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Он предполагает",
+      "data": {
+       "text": "Версия: подмена около 1867"
+      }
+     }
+    },
+    {
+     "id": "two_dogs-05",
+     "type": "stock",
+     "query": "edinburgh old town",
+     "queries": [
+      "cemetery gate",
+      "terrier puppy",
+      "young dog",
+      "old dog",
+      "dog portrait",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.91
+    },
+    {
+     "id": "two_dogs-06",
+     "type": "stock",
+     "query": "dog portrait",
+     "queries": [
+      "cemetery gate",
+      "terrier puppy",
+      "young dog",
+      "old dog",
+      "edinburgh old town",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Но это предположение историка",
+      "data": {
+       "text": "Не доказано",
+       "sub": "прямых доказательств подмены нет"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "breed",
+   "duration": 20.09,
+   "shots": [
+    {
+     "id": "breed-01",
+     "type": "stock",
+     "query": "skye terrier",
+     "queries": [
+      "dandie dinmont",
+      "terrier",
+      "scottish terrier",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 6.7,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Спорят даже о породе",
+      "data": {
+       "text": "Скай-терьер или денди-динмонт?"
+      }
+     }
+    },
+    {
+     "id": "breed-02",
+     "type": "stock",
+     "query": "dandie dinmont",
+     "queries": [
+      "skye terrier",
+      "terrier",
+      "scottish terrier",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 6.7,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "в две тысячи двадцать втором году",
+      "data": {
+       "value": 2022,
+       "label": "книга: скорее денди-динмонт",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "breed-03",
+     "type": "stock",
+     "query": "terrier",
+     "queries": [
+      "skye terrier",
+      "dandie dinmont",
+      "scottish terrier",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "owner",
+   "duration": 16.36,
+   "shots": [
+    {
+     "id": "owner-01",
+     "type": "stock",
+     "query": "scottish highlands",
+     "queries": [
+      "old street night",
+      "sheep scotland",
+      "lantern",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.45,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "И даже хозяин под вопросом",
+      "data": {
+       "text": "Фермер или полицейский?"
+      }
+     }
+    },
+    {
+     "id": "owner-02",
+     "type": "stock",
+     "query": "old street night",
+     "queries": [
+      "scottish highlands",
+      "sheep scotland",
+      "lantern",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.45
+    },
+    {
+     "id": "owner-03",
+     "type": "stock",
+     "query": "sheep scotland",
+     "queries": [
+      "scottish highlands",
+      "old street night",
+      "lantern",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 66.47,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "edinburgh sunset",
+     "queries": [
+      "edinburgh aerial",
+      "terrier",
+      "cemetery",
+      "edinburgh night",
+      "dog sleeping",
+      "edinburgh castle night",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 7.39,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Собака по имени Бобби точно жила",
+      "data": {
+       "text": "Доказано: собака, лицензия, памятник"
+      }
+     }
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "edinburgh aerial",
+     "queries": [
+      "edinburgh sunset",
+      "terrier",
+      "cemetery",
+      "edinburgh night",
+      "dog sleeping",
+      "edinburgh castle night",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 7.39
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "terrier",
+     "queries": [
+      "edinburgh sunset",
+      "edinburgh aerial",
+      "cemetery",
+      "edinburgh night",
+      "dog sleeping",
+      "edinburgh castle night",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 7.39,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "А вот сколько лет она ждала",
+      "data": {
+       "text": "Спорно: 14 лет, одна собака, причина"
+      }
+     }
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "cemetery",
+     "queries": [
+      "edinburgh sunset",
+      "edinburgh aerial",
+      "terrier",
+      "edinburgh night",
+      "dog sleeping",
+      "edinburgh castle night",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 7.39
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "edinburgh night",
+     "queries": [
+      "edinburgh sunset",
+      "edinburgh aerial",
+      "terrier",
+      "cemetery",
+      "dog sleeping",
+      "edinburgh castle night",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 7.39
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "dog sleeping",
+     "queries": [
+      "edinburgh sunset",
+      "edinburgh aerial",
+      "terrier",
+      "cemetery",
+      "edinburgh night",
+      "edinburgh castle night",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 7.39
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "edinburgh castle night",
+     "queries": [
+      "edinburgh sunset",
+      "edinburgh aerial",
+      "terrier",
+      "cemetery",
+      "edinburgh night",
+      "dog sleeping",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 7.39
+    },
+    {
+     "id": "finale-08",
+     "type": "stock",
+     "query": "edinburgh sunset",
+     "queries": [
+      "edinburgh aerial",
+      "terrier",
+      "cemetery",
+      "edinburgh night",
+      "dog sleeping",
+      "edinburgh castle night",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": 7.39
+    },
+    {
+     "id": "finale-09",
+     "type": "stock",
+     "query": "edinburgh aerial",
+     "queries": [
+      "edinburgh sunset",
+      "terrier",
+      "cemetery",
+      "edinburgh night",
+      "dog sleeping",
+      "edinburgh castle night",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "fog"
+     ],
+     "dur": "rest"
+    }
+   ]
+  }
+ ]
+}

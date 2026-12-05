@@ -1,0 +1,502 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 004 Greyfriars Bobby. Overlays only with facts from the table in script.md. No museum photos of the collar/bowl, no film stills: the collar inscription is typography drawn by code (assets/collar_plate.png). No clip is captioned as Greyfriars or as Bobby unless it really is the 1873 statue.",
+ "stock_profile": "edinburgh",
+ "max_shot": 7.5,
+ "fallback": [
+  "edinburgh",
+  "scotland",
+  "old cemetery",
+  "gravestone",
+  "terrier",
+  "fog"
+ ],
+ "shots": {
+  "provost-03": {
+   "type": "image",
+   "asset_id": "collar_plate",
+   "motion": "push-in",
+   "label": "ГРАФИКА"
+  }
+ },
+ "scenes": {
+  "hook": {
+   "queries": [
+    "edinburgh castle",
+    "cannon",
+    "edinburgh",
+    "cemetery gate",
+    "small dog running"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.06
+   },
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "ровно в час дня",
+     "data": {
+      "text": "13:00",
+      "sub": "пушка Эдинбургского замка"
+     }
+    }
+   ]
+  },
+  "hook_who": {
+   "queries": [
+    "coffee shop",
+    "terrier",
+    "old grave",
+    "gravestone"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.06
+   }
+  },
+  "hook_question": {
+   "queries": [
+    "terrier dog",
+    "cemetery fog",
+    "old gravestone",
+    "edinburgh old town",
+    "graveyard"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.06
+   },
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "четырнадцать лет",
+     "data": {
+      "value": 14,
+      "label": "на могиле хозяина?",
+      "unit": "лет?"
+     }
+    }
+   ]
+  },
+  "edinburgh": {
+   "queries": [
+    "edinburgh old town",
+    "edinburgh aerial",
+    "edinburgh street",
+    "edinburgh fog"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Эдинбург середина девятнадцатого века",
+     "data": {
+      "title": "Шотландия",
+      "center": [
+       56.6,
+       -4.2
+      ],
+      "span_km": 520,
+      "marker": {
+       "lat": 55.9469,
+       "lon": -3.1913,
+       "label": "Эдинбург"
+      }
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "В тысяча восемьсот пятидесятом году",
+     "data": {
+      "value": 1850,
+      "label": "Джон Грей переезжает в Эдинбург",
+      "group": false
+     }
+    }
+   ]
+  },
+  "night_watch": {
+   "queries": [
+    "cobblestone street night",
+    "street lamp",
+    "rainy street night",
+    "terrier"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Ночная служба",
+     "data": {
+      "text": "Ночной сторож",
+      "sub": "городская полиция Эдинбурга"
+     }
+    }
+   ]
+  },
+  "death": {
+   "queries": [
+    "old cemetery",
+    "gravestones",
+    "church graveyard",
+    "cemetery scotland"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "в феврале тысяча восемьсот пятьдесят восьмого",
+     "data": {
+      "text": "15 февраля 1858",
+      "sub": "Джон Грей умирает от туберкулёза"
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "Его хоронят на кладбище",
+     "data": {
+      "title": "Эдинбург",
+      "center": [
+       55.97,
+       -3.19
+      ],
+      "span_km": 40,
+      "marker": {
+       "lat": 55.9469,
+       "lon": -3.1913,
+       "label": "кладбище Грейфрайерс"
+      }
+     }
+    }
+   ]
+  },
+  "vigil": {
+   "queries": [
+    "terrier lying",
+    "dog waiting",
+    "gravestone moss",
+    "rain cemetery",
+    "dog sleeping"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.06
+   }
+  },
+  "gun": {
+   "queries": [
+    "cannon",
+    "edinburgh castle",
+    "harbor ship",
+    "pocket watch",
+    "old clock"
+   ],
+   "vessels": true,
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "в тысяча восемьсот шестьдесят первом году",
+     "data": {
+      "value": 1861,
+      "label": "пушка Эдинбургского замка · 13:00",
+      "group": false,
+      "prefix": "с "
+     }
+    }
+   ]
+  },
+  "coffee": {
+   "queries": [
+    "cafe interior",
+    "coffee cup",
+    "dog bowl",
+    "dog eating"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Эта миска сохранилась",
+     "data": {
+      "text": "Миска Бобби",
+      "sub": "хранится в Музее Эдинбурга"
+     }
+    }
+   ]
+  },
+  "law": {
+   "queries": [
+    "stray dog",
+    "dog alone",
+    "old street",
+    "terrier"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Тысяча восемьсот шестьдесят седьмой год",
+     "data": {
+      "value": 1867,
+      "label": "собаки без лицензии — отлов",
+      "group": false
+     }
+    }
+   ]
+  },
+  "provost": {
+   "queries": [
+    "royal mile",
+    "edinburgh street",
+    "dog collar",
+    "edinburgh"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "сэр Уильям Чэмберс",
+     "data": {
+      "text": "Сэр Уильям Чэмберс",
+      "sub": "лорд-провост — глава города"
+     }
+    }
+   ]
+  },
+  "end": {
+   "queries": [
+    "old gravestone",
+    "cemetery gate",
+    "autumn cemetery"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Бобби умер в январе",
+     "data": {
+      "text": "14 января 1872",
+      "sub": "причина — опухоль челюсти"
+     }
+    }
+   ]
+  },
+  "statue": {
+   "queries": [
+    "greyfriars bobby",
+    "bobby statue",
+    "dog statue",
+    "fountain"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "В тысяча восемьсот семьдесят третьем году",
+     "data": {
+      "value": 1873,
+      "label": "скульптор Уильям Броди · заказ баронессы Бердетт-Куттс",
+      "group": false
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Это самый маленький",
+     "data": {
+      "text": "Самый маленький охраняемый памятник Эдинбурга"
+     }
+    }
+   ]
+  },
+  "novel": {
+   "queries": [
+    "old book",
+    "book pages",
+    "library",
+    "reading book"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "В тысяча девятьсот двенадцатом году",
+     "data": {
+      "value": 1912,
+      "label": "роман Элинор Аткинсон",
+      "group": false
+     }
+    }
+   ]
+  },
+  "films": {
+   "queries": [
+    "film projector",
+    "film reel",
+    "cinema",
+    "collie"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "в тысяча девятьсот сорок девятом",
+     "data": {
+      "value": 1949,
+      "label": "фильм: терьера сыграла колли",
+      "group": false
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "в шестьдесят первом",
+     "data": {
+      "value": 1961,
+      "label": "фильм студии Дисней",
+      "group": false
+     }
+    }
+   ]
+  },
+  "nose": {
+   "queries": [
+    "bronze statue",
+    "statue close up",
+    "bronze",
+    "greyfriars bobby statue"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "В две тысячи тринадцатом году",
+     "data": {
+      "value": 2013,
+      "label": "реставрация носа",
+      "group": false
+     }
+    }
+   ]
+  },
+  "grave_1981": {
+   "queries": [
+    "gravestone",
+    "granite gravestone",
+    "flowers grave"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "На нём написано",
+     "data": {
+      "text": "«Пусть его верность и преданность будут уроком для всех нас»",
+      "sub": "надгробие Бобби · 1981"
+     }
+    }
+   ]
+  },
+  "doubt": {
+   "queries": [
+    "stray dog",
+    "dog cemetery",
+    "graveyard",
+    "dog walking"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "больше шестидесяти",
+     "data": {
+      "value": "60+",
+      "label": "«кладбищенских собак» в Европе XIX века"
+     }
+    }
+   ]
+  },
+  "two_dogs": {
+   "queries": [
+    "cemetery gate",
+    "terrier puppy",
+    "young dog",
+    "old dog",
+    "edinburgh old town",
+    "dog portrait"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Он предполагает",
+     "data": {
+      "text": "Версия: подмена около 1867"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Но это предположение историка",
+     "data": {
+      "text": "Не доказано",
+      "sub": "прямых доказательств подмены нет"
+     }
+    }
+   ]
+  },
+  "breed": {
+   "queries": [
+    "skye terrier",
+    "dandie dinmont",
+    "terrier",
+    "scottish terrier"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Спорят даже о породе",
+     "data": {
+      "text": "Скай-терьер или денди-динмонт?"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "в две тысячи двадцать втором году",
+     "data": {
+      "value": 2022,
+      "label": "книга: скорее денди-динмонт",
+      "group": false
+     }
+    }
+   ]
+  },
+  "owner": {
+   "queries": [
+    "scottish highlands",
+    "old street night",
+    "sheep scotland",
+    "lantern"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "И даже хозяин под вопросом",
+     "data": {
+      "text": "Фермер или полицейский?"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "edinburgh sunset",
+    "edinburgh aerial",
+    "terrier",
+    "cemetery",
+    "edinburgh night",
+    "dog sleeping",
+    "edinburgh castle night"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Собака по имени Бобби точно жила",
+     "data": {
+      "text": "Доказано: собака, лицензия, памятник"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "А вот сколько лет она ждала",
+     "data": {
+      "text": "Спорно: 14 лет, одна собака, причина"
+     }
+    }
+   ]
+  }
+ }
+}
