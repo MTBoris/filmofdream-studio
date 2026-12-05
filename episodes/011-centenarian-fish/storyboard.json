@@ -158,7 +158,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.64,
-     "source": "commons:File:Blue Sucker Capture on the Missouri River (51301128071).jpg",
+     "source": "commons:File:Blue Sucker Capture on the Missouri River (51301102646).jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "Эту рыбу зовут циклептус",
@@ -267,11 +267,15 @@
     },
     {
      "id": "river-02",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 5.6,
-     "source": "commons:File:Upper Missouri River Breaks (27681263016).jpg",
-     "caption": "Верхняя Миссури, Монтана"
+     "type": "stock",
+     "query": "prairie river",
+     "queries": [
+      "river prairie",
+      "river valley",
+      "river bluffs",
+      "big river"
+     ],
+     "dur": 5.6
     },
     {
      "id": "river-03",
@@ -772,10 +776,20 @@
    "shots": [
     {
      "id": "result-01",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "river current",
+     "queries": [
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
      "dur": 5.12,
-     "source": "commons:File:Blue Sucker Capture on the Missouri River (51301102646).jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "Результат опубликовали",
@@ -864,10 +878,10 @@
     {
      "id": "montana_1891-02",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pan-left",
      "dur": 6.24,
-     "source": "commons:File:Map of Montana - population (estimated 1890) 130,000. 145,310 square miles. LOC 2019587056.jpg",
-     "caption": "Карта Монтаны, 1890 · Библиотека Конгресса"
+     "source": "commons:File:Topographical map of Lewis and Clarke County, Montana, 1890 LOC 2011590007.jpg",
+     "caption": "Карта округа Льюис-и-Кларк, Монтана, 1890 · Библиотека Конгресса"
     },
     {
      "id": "montana_1891-03",
@@ -1186,10 +1200,20 @@
    "shots": [
     {
      "id": "others-01",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "fish underwater",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
      "dur": 6.27,
-     "source": "commons:File:Blue Sucker Capture on the Missouri River (51302105040).jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "уже четвёртый вид",
