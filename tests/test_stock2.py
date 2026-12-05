@@ -185,3 +185,24 @@ def test_north_sea_allows_cold_coast_bog_forest_but_not_tropics_or_people():
               "sea, lighthouse", "field, farm, tractor"]
     assert stock2.filter_hits([hit(i, tags=t) for i, t in enumerate(banned, 1)], "", profile="north-sea") == []
     assert len(stock2.filter_hits([hit(50, tags="sea, boat, fishing")], "", allow_vessels=True, profile="north-sea")) == 1
+
+
+@pytest.mark.parametrize("profile,ok,bad", [
+    ("edinburgh", ["edinburgh, old town, street, fog", "cemetery, gravestone, moss", "terrier, dog", "city, castle, scotland"],
+     ["street, people, city", "london, city, bridge", "cemetery, halloween, skull", "street, car, traffic", "harbor, boat"]),
+    ("winter-night", ["snow, valley, night", "aurora, sky, norway", "road, car, night, snow", "laser, laboratory"],
+     ["ufo, night, sky", "ski, snow, resort", "christmas, snow", "snow, man, forest"]),
+    ("macro", ["jumping spider, macro", "web, dew, morning", "dog, sleeping", "octopus, sea"],
+     ["tarantula, spider", "spider, halloween", "spider, prey, insect", "woman, sleeping"]),
+    ("night-sky", ["stars, night, timelapse", "milky way, sky", "observatory, telescope"],
+     ["nebula, space", "rocket, launch", "city, night, stars", "planet, earth"]),
+    ("stormy-sea", ["sea, storm, waves", "wooden ship, sea", "temple, japan", "underwater, sand"],
+     ["coral, reef", "cruise, ship", "samurai, sword", "anime", "beach, people"]),
+    ("fossil-lab", ["fossil, rock", "microscope, laboratory", "badlands, canyon", "blood, cells"],
+     ["dinosaur, toy", "jurassic park", "hospital, injection", "fire, museum"]),
+    ("desert", ["desert, dunes, sahara", "acacia, tree, desert", "camel, caravan, desert", "elephant, savanna"],
+     ["cactus, desert", "arizona, desert", "car, crash", "desert, people, camel", "pyramids, egypt"]),
+])
+def test_topic_profiles(profile, ok, bad):
+    assert len(stock2.filter_hits([hit(i, tags=t) for i, t in enumerate(ok, 1)], "", profile=profile)) == len(ok)
+    assert stock2.filter_hits([hit(i, tags=t) for i, t in enumerate(bad, 1)], "", profile=profile) == []

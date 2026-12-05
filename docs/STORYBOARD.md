@@ -35,7 +35,12 @@ One JSON file per episode: `episodes/NNN-name/storyboard.json`. Since 2026-11-11
 3. `python scripts/sb_plan.py PLAN build/timeline.json storyboard.json` splits every scene into shots ≤ `max_shot` s
    (last one `"rest"`), puts each overlay on the shot where its cue is spoken and keeps it on screen ≥ 3 s when possible.
 4. `python scripts/sb2.py check storyboard.json build/timeline.json` must say `storyboard OK`.
-5. Thumbnail: `thumbnail.json` (`shot`, `t`, `text`, `bird`) → `scripts/thumbnail.py` draws it in the produce workflow.
+5. Code pictures (schemas, illustrations): draw them into `assets/<id>.png` (1920×1080) and put them on a shot with
+   `"shots": {"scene-02": {"type": "image", "asset_id": "<id>", "motion": "none", "label": "СХЕМА"}}` in the plan.
+   `"label"` also works on a stock shot (e.g. `"ПОХОЖЕЕ ДЕРЕВО"`, `"ИЛЛЮСТРАЦИЯ"`): stamped top-left.
+6. After the frame-sheet review: **Upload the reviewed build** (`upload-built.yml`, inputs: episode, run id of the reviewed
+   produce run with upload=no). It uploads exactly that video (no re-render) as UNLISTED and writes `build/youtube_url.txt`.
+7. Thumbnail: `thumbnail.json` (`shot`, `t`, `text`, `bird`) → `scripts/thumbnail.py` draws it in the produce workflow.
 
 ## Fields
 - `scene` – must match an `@scene` name in `narration.txt`. Every narration scene needs an entry and vice versa.
@@ -76,6 +81,7 @@ Characters missing in the font (e.g. the minute sign ′ in PT Serif) are replac
 | profile | allowed | dropped (by Pixabay tags) |
 |---|---|---|
 | `open-water` (default, pilot) | open sea only | land, rocks, coast, islands, lakes, rivers, trees, snow …; boats except «research ship» shots |
+| `edinburgh`, `winter-night`, `macro`, `night-sky`, `stormy-sea`, `fossil-lab`, `desert` (episodes 004–010) | topic profiles in `stock2.TOPIC_PROFILES`: `allow` (exceptions to the common rule, e.g. city/houses for Edinburgh, camels for the desert), `vessels` | `forbid` (e.g. cars/ads/other famous cities/Halloween for Edinburgh; UFO/ski/Christmas for winter-night; CGI space for night-sky; reefs/warships/anime for stormy-sea; toys/Jurassic Park/hospitals for fossil-lab; cacti/US deserts/crashes for desert) |
 | `nature-lake` (episode 002) | salt/soda lakes, flamingos, birds, savanna, dry branches, salt crust, volcanoes, red/pink water | boats, buildings, roads, vehicles, zoos/cages, piers, snow/ice |
 
 **Always dropped, every profile:** people, person, man, woman, couple, girl, boy, children, faces/portraits, tourists, smoke (smoke bombs),

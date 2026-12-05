@@ -22,7 +22,8 @@ TOL = 1.5          # allowed difference between the sum of shot durations and th
 MIN_SHOT = 1.0     # a "rest" shot must keep at least this much
 OVERLAY_DELAY = 0.4  # overlay without cue/at appears this long after its shot starts
 TYPES = ("stock", "image", "external-image")
-STOCK_PROFILES = ("open-water", "nature-lake", "north-sea")  # stock filter profiles, see scripts/stock2.py
+STOCK_PROFILES = ("open-water", "nature-lake", "north-sea", "edinburgh", "winter-night", "macro", "night-sky", "stormy-sea",
+                  "fossil-lab", "desert")  # stock filter profiles, see scripts/stock2.py
 MOTIONS = ("push-in", "pull-out", "pan-left", "pan-right", "none")
 # optional colour grade of a shot: saturation 0-1.5 (render default 0.92), cool 0-0.3 (shifts mids/shadows to blue),
 # brightness -0.3-0.3

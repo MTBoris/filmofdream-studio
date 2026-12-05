@@ -1,0 +1,46 @@
+name: Upload the reviewed build (UNLISTED)
+# Uploads EXACTLY the video that was reviewed: the "video" artifact of a finished "Produce episode v3" run (upload=no),
+# with the meta.final.json and thumbnail that run committed. No re-render, so the frame-sheet review stays valid.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "Episode folder", default: "episodes/004-greyfriars-bobby"}
+      run_id: {description: "Run id of the reviewed 'Produce episode v3' run (upload=no)", required: true}
+permissions:
+  contents: write
+  actions: read
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      EP: ${{ inputs.episode }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/download-artifact@v4
+        with:
+          name: video
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: built
+      - name: Check the build belongs to this episode
+        run: |
+          test -f built/video.mp4
+          test -f "$EP/build/meta.final.json"
+          test -f "$EP/thumbnail.jpg"
+          ls -la built/video.mp4
+      - name: Upload to YouTube (unlisted only; yt_upload.py refuses anything else)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/yt_upload.py built/video.mp4 "$EP/build/meta.final.json" "$EP/thumbnail.jpg" | tee upload.log
+      - name: Save the link
+        run: |
+          d="$EP/build"
+          grep VIDEO_URL upload.log | cut -d' ' -f2 > $d/youtube_url.txt
+          echo "${{ inputs.run_id }}" > $d/uploaded_from_run.txt
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git pull -q; git add $d && git commit -m "Uploaded $EP (unlisted, from run ${{ inputs.run_id }})" && git push
