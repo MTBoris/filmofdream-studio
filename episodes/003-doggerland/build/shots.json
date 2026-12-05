@@ -1,0 +1,2508 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "stock",
+   "query": "night sea",
+   "queries": [
+    "dark sea",
+    "stormy sea",
+    "sea waves",
+    "north sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.12,
+   "grade": {
+    "saturation": 0.45,
+    "cool": 0.08
+   },
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "В тысяча девятьсот тридцать первом году",
+    "data": {
+     "value": 1931,
+     "label": "Северное море",
+     "group": false
+    },
+    "start": 0.6,
+    "end": 5.12
+   },
+   "pick": 16160,
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 5.12
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "dark sea",
+   "queries": [
+    "night sea",
+    "stormy sea",
+    "sea waves",
+    "north sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.11,
+   "grade": {
+    "saturation": 0.45,
+    "cool": 0.08
+   },
+   "pick": 304019,
+   "scene": "hook",
+   "n": 1,
+   "start": 5.12,
+   "end": 10.23
+  },
+  {
+   "id": "hook_find-01",
+   "type": "stock",
+   "query": "trawler",
+   "queries": [
+    "night sea",
+    "moor",
+    "dark water",
+    "deer antlers",
+    "stag",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 2.57,
+   "vessels": true,
+   "pick": 62377,
+   "scene": "hook_find",
+   "n": 0,
+   "start": 10.23,
+   "end": 12.8
+  },
+  {
+   "id": "hook_find-02",
+   "type": "stock",
+   "query": "night sea",
+   "queries": [
+    "trawler",
+    "moor",
+    "dark water",
+    "deer antlers",
+    "stag",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.75,
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Около сорока километров",
+    "data": {
+     "title": "Траулер «Колинда» · 1931",
+     "center": [
+      53.0,
+      1.9
+     ],
+     "span_km": 420,
+     "marker": {
+      "lat": 53.167,
+      "lon": 2.0,
+      "label": "место находки"
+     },
+     "areas": [
+      {
+       "lat": 52.62,
+       "lon": 0.75,
+       "label": "НОРФОЛК",
+       "size": 26
+      }
+     ],
+     "note": "≈40 км от берега · банки Леман и Оуэр",
+     "land_grid": "north_sea"
+    },
+    "start": 13.404,
+    "end": 19.55
+   },
+   "pick": 212057,
+   "scene": "hook_find",
+   "n": 1,
+   "start": 12.8,
+   "end": 19.55
+  },
+  {
+   "id": "hook_find-03",
+   "type": "stock",
+   "query": "moor",
+   "queries": [
+    "trawler",
+    "night sea",
+    "dark water",
+    "deer antlers",
+    "stag",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.75,
+   "vessels": true,
+   "pick": 16006,
+   "scene": "hook_find",
+   "n": 2,
+   "start": 19.55,
+   "end": 26.3
+  },
+  {
+   "id": "hook_find-04",
+   "type": "stock",
+   "query": "dark water",
+   "queries": [
+    "trawler",
+    "night sea",
+    "moor",
+    "deer antlers",
+    "stag",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.75,
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "около тридцати шести метров",
+    "data": {
+     "value": "≈36",
+     "label": "глубина",
+     "unit": "м"
+    },
+    "start": 29.746,
+    "end": 33.05
+   },
+   "pick": 244839,
+   "scene": "hook_find",
+   "n": 3,
+   "start": 26.3,
+   "end": 33.05
+  },
+  {
+   "id": "hook_find-05",
+   "type": "stock",
+   "query": "deer antlers",
+   "queries": [
+    "trawler",
+    "night sea",
+    "moor",
+    "dark water",
+    "stag",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.75,
+   "vessels": true,
+   "pick": 141551,
+   "scene": "hook_find",
+   "n": 4,
+   "start": 33.05,
+   "end": 39.8
+  },
+  {
+   "id": "hook_find-06",
+   "type": "stock",
+   "query": "stag",
+   "queries": [
+    "trawler",
+    "night sea",
+    "moor",
+    "dark water",
+    "deer antlers",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.74,
+   "vessels": true,
+   "pick": 13023,
+   "scene": "hook_find",
+   "n": 5,
+   "start": 39.8,
+   "end": 46.54
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "sea horizon",
+   "queries": [
+    "grey sea",
+    "cloudy sea",
+    "sea waves",
+    "north sea",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.29,
+   "pick": 21175,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 46.54,
+   "end": 52.83
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "grey sea",
+   "queries": [
+    "sea horizon",
+    "cloudy sea",
+    "sea waves",
+    "north sea",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.29,
+   "pick": 349220,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 52.83,
+   "end": 59.12
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "cloudy sea",
+   "queries": [
+    "sea horizon",
+    "grey sea",
+    "sea waves",
+    "north sea",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.29,
+   "pick": 87211,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 59.12,
+   "end": 65.41
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "sea waves",
+   "queries": [
+    "sea horizon",
+    "grey sea",
+    "cloudy sea",
+    "north sea",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.29,
+   "pick": 22183,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 65.41,
+   "end": 71.7
+  },
+  {
+   "id": "hook_question-05",
+   "type": "stock",
+   "query": "north sea",
+   "queries": [
+    "sea horizon",
+    "grey sea",
+    "cloudy sea",
+    "sea waves",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.31,
+   "pick": 378035,
+   "scene": "hook_question",
+   "n": 4,
+   "start": 71.7,
+   "end": 78.01
+  },
+  {
+   "id": "dating-01",
+   "type": "stock",
+   "query": "bog",
+   "queries": [
+    "reeds",
+    "marsh",
+    "swamp",
+    "moss bog",
+    "peat",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.92,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "это мезолит",
+    "data": {
+     "text": "Мезолит",
+     "sub": "10 000–4 000 до н. э."
+    },
+    "start": 83.289,
+    "end": 83.93
+   },
+   "pick": 143858,
+   "scene": "dating",
+   "n": 0,
+   "start": 78.01,
+   "end": 83.93
+  },
+  {
+   "id": "dating-02",
+   "type": "stock",
+   "query": "reeds",
+   "queries": [
+    "bog",
+    "marsh",
+    "swamp",
+    "moss bog",
+    "peat",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.92,
+   "pick": 7149,
+   "scene": "dating",
+   "n": 1,
+   "start": 83.93,
+   "end": 89.85
+  },
+  {
+   "id": "dating-03",
+   "type": "stock",
+   "query": "marsh",
+   "queries": [
+    "bog",
+    "reeds",
+    "swamp",
+    "moss bog",
+    "peat",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.92,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "изучили пыльцу",
+    "data": {
+     "text": "Пыльца из торфа",
+     "sub": "пресноводная, не морская"
+    },
+    "start": 91.904,
+    "end": 95.77
+   },
+   "pick": 111631,
+   "scene": "dating",
+   "n": 2,
+   "start": 89.85,
+   "end": 95.77
+  },
+  {
+   "id": "dating-04",
+   "type": "stock",
+   "query": "swamp",
+   "queries": [
+    "bog",
+    "reeds",
+    "marsh",
+    "moss bog",
+    "peat",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.92,
+   "pick": 216720,
+   "scene": "dating",
+   "n": 3,
+   "start": 95.77,
+   "end": 101.69
+  },
+  {
+   "id": "dating-05",
+   "type": "stock",
+   "query": "moss bog",
+   "queries": [
+    "bog",
+    "reeds",
+    "marsh",
+    "swamp",
+    "peat",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.93,
+   "pick": 81358,
+   "scene": "dating",
+   "n": 4,
+   "start": 101.69,
+   "end": 107.62
+  },
+  {
+   "id": "ice_age-01",
+   "type": "stock",
+   "query": "glacier",
+   "queries": [
+    "ice",
+    "tundra",
+    "iceberg",
+    "snow landscape",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.5,
+   "pick": 385077,
+   "scene": "ice_age",
+   "n": 0,
+   "start": 107.62,
+   "end": 114.12
+  },
+  {
+   "id": "ice_age-02",
+   "type": "stock",
+   "query": "ice",
+   "queries": [
+    "glacier",
+    "tundra",
+    "iceberg",
+    "snow landscape",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.5,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "больше чем на сто метров",
+    "data": {
+     "value": "100+",
+     "label": "уровень моря ниже нынешнего",
+     "unit": "м"
+    },
+    "start": 117.344,
+    "end": 120.62
+   },
+   "pick": 21,
+   "scene": "ice_age",
+   "n": 1,
+   "start": 114.12,
+   "end": 120.62
+  },
+  {
+   "id": "ice_age-03",
+   "type": "stock",
+   "query": "tundra",
+   "queries": [
+    "glacier",
+    "ice",
+    "iceberg",
+    "snow landscape",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.5,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Её соединяла с Европой",
+    "data": {
+     "title": "≈20 000 лет назад",
+     "center": [
+      54.0,
+      3.0
+     ],
+     "span_km": 900,
+     "paleo": {
+      "grid": "north_sea",
+      "sea_level": -120
+     },
+     "note": "упрощённая реконструкция · глубины GEBCO",
+     "areas": [
+      {
+       "lat": 53.9,
+       "lon": 3.2,
+       "label": "СУША",
+       "size": 30
+      }
+     ],
+     "land_grid": "north_sea"
+    },
+    "start": 123.872,
+    "end": 127.12
+   },
+   "pick": 5737,
+   "scene": "ice_age",
+   "n": 2,
+   "start": 120.62,
+   "end": 127.12
+  },
+  {
+   "id": "locator-01",
+   "type": "stock",
+   "query": "sea aerial",
+   "queries": [
+    "north sea",
+    "grey sea",
+    "sea waves",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.33,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Эта суша тянулась",
+    "data": {
+     "title": "Доггерленд",
+     "center": [
+      54.0,
+      3.6
+     ],
+     "span_km": 900,
+     "paleo": {
+      "grid": "north_sea",
+      "sea_level": -45
+     },
+     "note": "упрощённая реконструкция · ≈10 000 лет назад",
+     "areas": [
+      {
+       "lat": 52.6,
+       "lon": -1.2,
+       "label": "АНГЛИЯ",
+       "size": 26
+      },
+      {
+       "lat": 52.25,
+       "lon": 5.6,
+       "label": "НИДЕРЛАНДЫ",
+       "size": 24
+      },
+      {
+       "lat": 52.9,
+       "lon": 8.9,
+       "label": "ГЕРМАНИЯ",
+       "size": 24
+      },
+      {
+       "lat": 56.2,
+       "lon": 9.2,
+       "label": "ЮТЛАНДИЯ",
+       "size": 22
+      },
+      {
+       "lat": 53.65,
+       "lon": 3.3,
+       "label": "ДОГГЕРЛЕНД",
+       "size": 34
+      }
+     ],
+     "land_grid": "north_sea"
+    },
+    "start": 127.12,
+    "end": 133.45
+   },
+   "pick": 24216,
+   "scene": "locator",
+   "n": 0,
+   "start": 127.12,
+   "end": 133.45
+  },
+  {
+   "id": "locator-02",
+   "type": "stock",
+   "query": "north sea",
+   "queries": [
+    "sea aerial",
+    "grey sea",
+    "sea waves",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.34,
+   "pick": 144266,
+   "scene": "locator",
+   "n": 1,
+   "start": 133.45,
+   "end": 139.79
+  },
+  {
+   "id": "name-01",
+   "type": "stock",
+   "query": "sea aerial",
+   "queries": [
+    "sandbank",
+    "waves aerial",
+    "shoal",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.49,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "британский археолог",
+    "data": {
+     "text": "Брайони Коулз · 1998",
+     "sub": "археолог, автор названия «Доггерленд»"
+    },
+    "start": 140.641,
+    "end": 147.28
+   },
+   "pick": 111263,
+   "scene": "name",
+   "n": 0,
+   "start": 139.79,
+   "end": 147.28
+  },
+  {
+   "id": "name-02",
+   "type": "stock",
+   "query": "sandbank",
+   "queries": [
+    "sea aerial",
+    "waves aerial",
+    "shoal",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.49,
+   "pick": 133834,
+   "scene": "name",
+   "n": 1,
+   "start": 147.28,
+   "end": 154.77
+  },
+  {
+   "id": "name-03",
+   "type": "stock",
+   "query": "waves aerial",
+   "queries": [
+    "sea aerial",
+    "sandbank",
+    "shoal",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.49,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "лежит примерно в ста",
+    "data": {
+     "title": "Доггер-банка",
+     "center": [
+      54.4,
+      1.8
+     ],
+     "span_km": 560,
+     "marker": {
+      "lat": 54.717,
+      "lon": 2.767,
+      "label": "Доггер-банка"
+     },
+     "areas": [
+      {
+       "lat": 53.9,
+       "lon": -1.0,
+       "label": "АНГЛИЯ",
+       "size": 26
+      }
+     ],
+     "note": "≈100 км от Англии · глубина от 15 м",
+     "land_grid": "north_sea"
+    },
+    "start": 158.641,
+    "end": 162.26
+   },
+   "pick": 160767,
+   "scene": "name",
+   "n": 2,
+   "start": 154.77,
+   "end": 162.26
+  },
+  {
+   "id": "name-04",
+   "type": "stock",
+   "query": "shoal",
+   "queries": [
+    "sea aerial",
+    "sandbank",
+    "waves aerial",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.49,
+   "pick": 348116,
+   "scene": "name",
+   "n": 3,
+   "start": 162.26,
+   "end": 169.75
+  },
+  {
+   "id": "landscape-01",
+   "type": "stock",
+   "query": "hills fog",
+   "queries": [
+    "marsh",
+    "forest valley",
+    "river valley",
+    "wetland",
+    "estuary",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.49,
+   "pick": 48976,
+   "scene": "landscape",
+   "n": 0,
+   "start": 169.75,
+   "end": 176.24
+  },
+  {
+   "id": "landscape-02",
+   "type": "stock",
+   "query": "marsh",
+   "queries": [
+    "hills fog",
+    "forest valley",
+    "river valley",
+    "wetland",
+    "estuary",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.49,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "около двенадцати тысяч лет назад",
+    "data": {
+     "value": "≈12 000",
+     "label": "лет назад"
+    },
+    "start": 178.023,
+    "end": 182.73
+   },
+   "pick": 82630,
+   "scene": "landscape",
+   "n": 1,
+   "start": 176.24,
+   "end": 182.73
+  },
+  {
+   "id": "landscape-03",
+   "type": "stock",
+   "query": "forest valley",
+   "queries": [
+    "hills fog",
+    "marsh",
+    "river valley",
+    "wetland",
+    "estuary",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.48,
+   "pick": 232562,
+   "scene": "landscape",
+   "n": 2,
+   "start": 182.73,
+   "end": 189.21
+  },
+  {
+   "id": "people-01",
+   "type": "stock",
+   "query": "red deer",
+   "queries": [
+    "deer forest",
+    "hazelnut",
+    "salmon",
+    "seal",
+    "wild boar",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.86,
+   "pick": 53488,
+   "scene": "people",
+   "n": 0,
+   "start": 189.21,
+   "end": 196.07
+  },
+  {
+   "id": "people-02",
+   "type": "stock",
+   "query": "deer forest",
+   "queries": [
+    "red deer",
+    "hazelnut",
+    "salmon",
+    "seal",
+    "wild boar",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.86,
+   "pick": 109448,
+   "scene": "people",
+   "n": 1,
+   "start": 196.07,
+   "end": 202.93
+  },
+  {
+   "id": "people-03",
+   "type": "stock",
+   "query": "hazelnut",
+   "queries": [
+    "red deer",
+    "deer forest",
+    "salmon",
+    "seal",
+    "wild boar",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.85,
+   "pick": 218730,
+   "scene": "people",
+   "n": 2,
+   "start": 202.93,
+   "end": 209.78
+  },
+  {
+   "id": "fishermen-01",
+   "type": "stock",
+   "query": "trawler",
+   "queries": [
+    "fishing boat",
+    "fishing net",
+    "dark sea",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.22,
+   "vessels": true,
+   "pick": 182082,
+   "scene": "fishermen",
+   "n": 0,
+   "start": 209.78,
+   "end": 215.0
+  },
+  {
+   "id": "fishermen-02",
+   "type": "stock",
+   "query": "fishing boat",
+   "queries": [
+    "trawler",
+    "fishing net",
+    "dark sea",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.22,
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "с тысяча восемьсот семьдесят четвёртого",
+    "data": {
+     "value": 1874,
+     "label": "кости со дна — с",
+     "group": false
+    },
+    "start": 217.228,
+    "end": 220.22
+   },
+   "pick": 23009,
+   "scene": "fishermen",
+   "n": 1,
+   "start": 215.0,
+   "end": 220.22
+  },
+  {
+   "id": "fishermen-03",
+   "type": "stock",
+   "query": "fishing net",
+   "queries": [
+    "trawler",
+    "fishing boat",
+    "dark sea",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 4.33,
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "подводная гряда",
+    "data": {
+     "title": "Браун-Бэнк",
+     "center": [
+      52.9,
+      3.0
+     ],
+     "span_km": 420,
+     "marker": {
+      "lat": 52.667,
+      "lon": 3.25,
+      "label": "Браун-Бэнк"
+     },
+     "areas": [
+      {
+       "lat": 52.25,
+       "lon": 5.4,
+       "label": "НИДЕРЛАНДЫ",
+       "size": 24
+      },
+      {
+       "lat": 52.55,
+       "lon": 0.4,
+       "label": "АНГЛИЯ",
+       "size": 24
+      }
+     ],
+     "note": "глубина ≈20 м",
+     "land_grid": "north_sea"
+    },
+    "start": 221.561,
+    "end": 224.55
+   },
+   "pick": 6412,
+   "scene": "fishermen",
+   "n": 2,
+   "start": 220.22,
+   "end": 224.55
+  },
+  {
+   "id": "fishermen-04",
+   "type": "stock",
+   "query": "dark sea",
+   "queries": [
+    "trawler",
+    "fishing boat",
+    "fishing net",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 3.58,
+   "vessels": true,
+   "pick": 374784,
+   "scene": "fishermen",
+   "n": 3,
+   "start": 224.55,
+   "end": 228.13
+  },
+  {
+   "id": "fishermen-05",
+   "type": "stock",
+   "query": "trawler",
+   "queries": [
+    "fishing boat",
+    "fishing net",
+    "dark sea",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.86,
+   "vessels": true,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "сети приносят",
+    "data": {
+     "text": "Зубы и бивни мамонтов",
+     "sub": "находки со дна у Браун-Бэнк"
+    },
+    "start": 228.745,
+    "end": 233.99
+   },
+   "pick": 47616,
+   "scene": "fishermen",
+   "n": 4,
+   "start": 228.13,
+   "end": 233.99
+  },
+  {
+   "id": "fishermen-06",
+   "type": "stock",
+   "query": "fishing boat",
+   "queries": [
+    "trawler",
+    "fishing net",
+    "dark sea",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.88,
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Ей около тринадцати",
+    "data": {
+     "value": "≈13 000",
+     "label": "лет — кость с узором-зигзагом"
+    },
+    "start": 236.418,
+    "end": 239.87
+   },
+   "pick": 10164,
+   "scene": "fishermen",
+   "n": 5,
+   "start": 233.99,
+   "end": 239.87
+  },
+  {
+   "id": "beaches-01",
+   "type": "stock",
+   "query": "beach dunes",
+   "queries": [
+    "sand beach",
+    "dredging",
+    "beach waves",
+    "dunes",
+    "sand dunes",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.43,
+   "pick": 13622,
+   "scene": "beaches",
+   "n": 0,
+   "start": 239.87,
+   "end": 247.3
+  },
+  {
+   "id": "beaches-02",
+   "type": "stock",
+   "query": "sand beach",
+   "queries": [
+    "beach dunes",
+    "dredging",
+    "beach waves",
+    "dunes",
+    "sand dunes",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.43,
+   "pick": 176303,
+   "scene": "beaches",
+   "n": 1,
+   "start": 247.3,
+   "end": 254.73
+  },
+  {
+   "id": "beaches-03",
+   "type": "stock",
+   "query": "dredging",
+   "queries": [
+    "beach dunes",
+    "sand beach",
+    "beach waves",
+    "dunes",
+    "sand dunes",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.43,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Почти две тысячи",
+    "data": {
+     "value": "≈2 000",
+     "label": "зазубренных наконечников"
+    },
+    "start": 258.286,
+    "end": 262.16
+   },
+   "pick": 12972,
+   "scene": "beaches",
+   "n": 2,
+   "start": 254.73,
+   "end": 262.16
+  },
+  {
+   "id": "beaches-04",
+   "type": "stock",
+   "query": "beach waves",
+   "queries": [
+    "beach dunes",
+    "sand beach",
+    "dredging",
+    "dunes",
+    "sand dunes",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.42,
+   "pick": 138588,
+   "scene": "beaches",
+   "n": 3,
+   "start": 262.16,
+   "end": 269.58
+  },
+  {
+   "id": "neanderthal-01",
+   "type": "stock",
+   "query": "seabed",
+   "queries": [
+    "sand ripples",
+    "dark water",
+    "sea sand",
+    "underwater sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.34,
+   "pick": 365737,
+   "scene": "neanderthal",
+   "n": 0,
+   "start": 269.58,
+   "end": 274.92
+  },
+  {
+   "id": "neanderthal-02",
+   "type": "stock",
+   "query": "sand ripples",
+   "queries": [
+    "seabed",
+    "dark water",
+    "sea sand",
+    "underwater sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.34,
+   "pick": 186084,
+   "scene": "neanderthal",
+   "n": 1,
+   "start": 274.92,
+   "end": 280.26
+  },
+  {
+   "id": "neanderthal-03",
+   "type": "stock",
+   "query": "dark water",
+   "queries": [
+    "seabed",
+    "sand ripples",
+    "sea sand",
+    "underwater sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.34,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "больше сорока тысяч лет",
+    "data": {
+     "value": "40 000+",
+     "label": "лет · неандерталец"
+    },
+    "start": 282.608,
+    "end": 285.6
+   },
+   "pick": 230029,
+   "scene": "neanderthal",
+   "n": 2,
+   "start": 280.26,
+   "end": 285.6
+  },
+  {
+   "id": "neanderthal-04",
+   "type": "stock",
+   "query": "sea sand",
+   "queries": [
+    "seabed",
+    "sand ripples",
+    "dark water",
+    "underwater sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 4.47,
+   "pick": 198488,
+   "scene": "neanderthal",
+   "n": 3,
+   "start": 285.6,
+   "end": 290.07
+  },
+  {
+   "id": "mapping-01",
+   "type": "stock",
+   "query": "oil rig",
+   "queries": [
+    "oil platform",
+    "drilling rig",
+    "offshore rig",
+    "oil and gas"
+   ],
+   "dur": 6.68,
+   "vessels": true,
+   "pick": 201422,
+   "scene": "mapping",
+   "n": 0,
+   "start": 290.07,
+   "end": 296.75
+  },
+  {
+   "id": "mapping-02",
+   "type": "stock",
+   "query": "offshore wind",
+   "queries": [
+    "wind turbines sea",
+    "wind farm sea",
+    "research ship",
+    "ship sea"
+   ],
+   "dur": 6.68,
+   "vessels": true,
+   "pick": 331679,
+   "scene": "mapping",
+   "n": 1,
+   "start": 296.75,
+   "end": 303.43
+  },
+  {
+   "id": "mapping-03",
+   "type": "stock",
+   "query": "sea aerial",
+   "queries": [
+    "oil platform",
+    "offshore platform",
+    "offshore",
+    "waves aerial",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.88,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Это называется сейсморазведка",
+    "data": {
+     "text": "Сейсморазведка",
+     "sub": "дно «просвечивают» звуком"
+    },
+    "start": 304.032,
+    "end": 311.31
+   },
+   "pick": 5331,
+   "scene": "mapping",
+   "n": 2,
+   "start": 303.43,
+   "end": 311.31
+  },
+  {
+   "id": "mapping-04",
+   "type": "stock",
+   "query": "offshore",
+   "queries": [
+    "oil platform",
+    "offshore platform",
+    "sea aerial",
+    "waves aerial",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.88,
+   "pick": 349452,
+   "scene": "mapping",
+   "n": 3,
+   "start": 311.31,
+   "end": 319.19
+  },
+  {
+   "id": "mapping-05",
+   "type": "stock",
+   "query": "waves aerial",
+   "queries": [
+    "oil platform",
+    "offshore platform",
+    "sea aerial",
+    "offshore",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.88,
+   "pick": 373937,
+   "scene": "mapping",
+   "n": 4,
+   "start": 319.19,
+   "end": 327.07
+  },
+  {
+   "id": "mapping-06",
+   "type": "stock",
+   "query": "north sea",
+   "queries": [
+    "oil platform",
+    "offshore platform",
+    "sea aerial",
+    "offshore",
+    "waves aerial",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.89,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "больше сорока четырёх тысяч",
+    "data": {
+     "value": "44 000+",
+     "label": "Доггерленда на карте",
+     "unit": "км²"
+    },
+    "start": 327.286,
+    "end": 334.96
+   },
+   "pick": 144265,
+   "scene": "mapping",
+   "n": 5,
+   "start": 327.07,
+   "end": 334.96
+  },
+  {
+   "id": "flooding-01",
+   "type": "stock",
+   "query": "river aerial",
+   "queries": [
+    "reeds",
+    "marsh",
+    "estuary",
+    "sea waves",
+    "tidal flat",
+    "north sea",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.42,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Около десяти тысяч лет назад",
+    "data": {
+     "title": "от ≈10 000 до ≈9 000 лет назад",
+     "center": [
+      54.0,
+      3.6
+     ],
+     "span_km": 900,
+     "paleo": {
+      "grid": "north_sea",
+      "sea_level": -45,
+      "sea_level_to": -27
+     },
+     "note": "упрощённая реконструкция · глубины GEBCO",
+     "land_grid": "north_sea"
+    },
+    "start": 337.046,
+    "end": 342.38
+   },
+   "pick": 216060,
+   "scene": "flooding",
+   "n": 0,
+   "start": 334.96,
+   "end": 342.38
+  },
+  {
+   "id": "flooding-02",
+   "type": "stock",
+   "query": "reeds",
+   "queries": [
+    "river aerial",
+    "marsh",
+    "estuary",
+    "sea waves",
+    "tidal flat",
+    "north sea",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.42,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "почти на два метра",
+    "data": {
+     "value": "≈1,8",
+     "label": "за столетие",
+     "unit": "м"
+    },
+    "start": 344.936,
+    "end": 349.8
+   },
+   "pick": 88683,
+   "scene": "flooding",
+   "n": 1,
+   "start": 342.38,
+   "end": 349.8
+  },
+  {
+   "id": "flooding-03",
+   "type": "stock",
+   "query": "marsh",
+   "queries": [
+    "river aerial",
+    "reeds",
+    "estuary",
+    "sea waves",
+    "tidal flat",
+    "north sea",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.42,
+   "pick": 64817,
+   "scene": "flooding",
+   "n": 2,
+   "start": 349.8,
+   "end": 357.22
+  },
+  {
+   "id": "flooding-04",
+   "type": "stock",
+   "query": "estuary",
+   "queries": [
+    "river aerial",
+    "reeds",
+    "marsh",
+    "sea waves",
+    "tidal flat",
+    "north sea",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.42,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Около девяти тысяч лет назад",
+    "data": {
+     "text": "≈9 000 лет назад",
+     "sub": "от суши осталась россыпь островов"
+    },
+    "start": 359.22,
+    "end": 364.64
+   },
+   "pick": 305332,
+   "scene": "flooding",
+   "n": 3,
+   "start": 357.22,
+   "end": 364.64
+  },
+  {
+   "id": "tsunami-01",
+   "type": "stock",
+   "query": "stormy sea",
+   "queries": [
+    "storm waves",
+    "big waves",
+    "rough sea",
+    "storm sea",
+    "north sea",
+    "sea waves",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 3.93,
+   "pick": 197439,
+   "scene": "tsunami",
+   "n": 0,
+   "start": 364.64,
+   "end": 368.57
+  },
+  {
+   "id": "tsunami-02",
+   "type": "stock",
+   "query": "storm waves",
+   "queries": [
+    "stormy sea",
+    "big waves",
+    "rough sea",
+    "storm sea",
+    "north sea",
+    "sea waves",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.87,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "у берегов Норвегии",
+    "data": {
+     "title": "Сторегга · ≈8 150 лет назад",
+     "center": [
+      60.2,
+      4.0
+     ],
+     "span_km": 960,
+     "wave": {
+      "lat": 63.3,
+      "lon": 4.6
+     },
+     "areas": [
+      {
+       "lat": 63.3,
+       "lon": 4.6,
+       "label": "СТОРЕГГА",
+       "size": 28,
+       "color": "text"
+      },
+      {
+       "lat": 61.0,
+       "lon": 9.0,
+       "label": "НОРВЕГИЯ",
+       "size": 26
+      }
+     ],
+     "note": "место оползня показано приблизительно",
+     "land_grid": "north_sea"
+    },
+    "start": 369.174,
+    "end": 375.44
+   },
+   "pick": 71122,
+   "scene": "tsunami",
+   "n": 1,
+   "start": 368.57,
+   "end": 375.44
+  },
+  {
+   "id": "tsunami-03",
+   "type": "stock",
+   "query": "big waves",
+   "queries": [
+    "stormy sea",
+    "storm waves",
+    "rough sea",
+    "storm sea",
+    "north sea",
+    "sea waves",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.87,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "восьмидесяти тысяч квадратных",
+    "data": {
+     "value": "80 000",
+     "label": "≈ площадь Шотландии",
+     "unit": "км²"
+    },
+    "start": 377.725,
+    "end": 382.31
+   },
+   "pick": 35536,
+   "scene": "tsunami",
+   "n": 2,
+   "start": 375.44,
+   "end": 382.31
+  },
+  {
+   "id": "tsunami-04",
+   "type": "stock",
+   "query": "rough sea",
+   "queries": [
+    "stormy sea",
+    "storm waves",
+    "big waves",
+    "storm sea",
+    "north sea",
+    "sea waves",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.87,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "трёх тысяч двухсот",
+    "data": {
+     "value": "3 200",
+     "label": "объём оползня",
+     "unit": "км³"
+    },
+    "start": 384.791,
+    "end": 389.18
+   },
+   "pick": 4754,
+   "scene": "tsunami",
+   "n": 3,
+   "start": 382.31,
+   "end": 389.18
+  },
+  {
+   "id": "tsunami-05",
+   "type": "stock",
+   "query": "storm sea",
+   "queries": [
+    "stormy sea",
+    "storm waves",
+    "big waves",
+    "rough sea",
+    "north sea",
+    "sea waves",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.88,
+   "pick": 154325,
+   "scene": "tsunami",
+   "n": 4,
+   "start": 389.18,
+   "end": 396.06
+  },
+  {
+   "id": "tsunami_trace-01",
+   "type": "stock",
+   "query": "sand shells",
+   "queries": [
+    "shells beach",
+    "seabed",
+    "pebbles",
+    "sea sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.83,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Его след нашли",
+    "data": {
+     "title": "След цунами",
+     "center": [
+      53.6,
+      1.6
+     ],
+     "span_km": 420,
+     "marker": {
+      "lat": 53.417,
+      "lon": 1.133,
+      "label": "керны"
+     },
+     "areas": [
+      {
+       "lat": 53.0,
+       "lon": -0.6,
+       "label": "АНГЛИЯ",
+       "size": 24
+      }
+     ],
+     "note": "южнее Outer Dowsing Deep",
+     "land_grid": "north_sea"
+    },
+    "start": 396.062,
+    "end": 401.89
+   },
+   "pick": 201392,
+   "scene": "tsunami_trace",
+   "n": 0,
+   "start": 396.06,
+   "end": 401.89
+  },
+  {
+   "id": "tsunami_trace-02",
+   "type": "stock",
+   "query": "shells beach",
+   "queries": [
+    "sand shells",
+    "seabed",
+    "pebbles",
+    "sea sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.83,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "почти полуметровый",
+    "data": {
+     "value": "≈0,5",
+     "label": "слой песка, камней и ракушек",
+     "unit": "м"
+    },
+    "start": 402.708,
+    "end": 407.72
+   },
+   "pick": 68055,
+   "scene": "tsunami_trace",
+   "n": 1,
+   "start": 401.89,
+   "end": 407.72
+  },
+  {
+   "id": "tsunami_trace-03",
+   "type": "stock",
+   "query": "seabed",
+   "queries": [
+    "sand shells",
+    "shells beach",
+    "pebbles",
+    "sea sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.84,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "три большие волны",
+    "data": {
+     "value": 3,
+     "label": "больших волны"
+    },
+    "start": 408.592,
+    "end": 413.56
+   },
+   "pick": 65701,
+   "scene": "tsunami_trace",
+   "n": 2,
+   "start": 407.72,
+   "end": 413.56
+  },
+  {
+   "id": "survived-01",
+   "type": "stock",
+   "query": "island fog",
+   "queries": [
+    "fog sea",
+    "misty island",
+    "island mist",
+    "sea fog",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.83,
+   "pick": 85159,
+   "scene": "survived",
+   "n": 0,
+   "start": 413.56,
+   "end": 419.39
+  },
+  {
+   "id": "survived-02",
+   "type": "stock",
+   "query": "fog sea",
+   "queries": [
+    "island fog",
+    "misty island",
+    "island mist",
+    "sea fog",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.84,
+   "pick": 260397,
+   "scene": "survived",
+   "n": 1,
+   "start": 419.39,
+   "end": 425.23
+  },
+  {
+   "id": "survived-03",
+   "type": "stock",
+   "query": "misty island",
+   "queries": [
+    "island fog",
+    "fog sea",
+    "island mist",
+    "sea fog",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.83,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "архипелаг размером",
+    "data": {
+     "text": "Архипелаг ≈ размером с Уэльс",
+     "sub": "пережил цунами"
+    },
+    "start": 427.925,
+    "end": 431.06
+   },
+   "pick": 85158,
+   "scene": "survived",
+   "n": 2,
+   "start": 425.23,
+   "end": 431.06
+  },
+  {
+   "id": "survived-04",
+   "type": "stock",
+   "query": "island mist",
+   "queries": [
+    "island fog",
+    "fog sea",
+    "misty island",
+    "sea fog",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.83,
+   "pick": 43497,
+   "scene": "survived",
+   "n": 3,
+   "start": 431.06,
+   "end": 436.89
+  },
+  {
+   "id": "survived-05",
+   "type": "stock",
+   "query": "sea fog",
+   "queries": [
+    "island fog",
+    "fog sea",
+    "misty island",
+    "island mist",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.84,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "примерно до семи тысяч",
+    "data": {
+     "value": "≈7 000",
+     "label": "лет назад — последние клочки суши"
+    },
+    "start": 439.712,
+    "end": 442.73
+   },
+   "pick": 249999,
+   "scene": "survived",
+   "n": 4,
+   "start": 436.89,
+   "end": 442.73
+  },
+  {
+   "id": "survived-06",
+   "type": "stock",
+   "query": "island fog",
+   "queries": [
+    "fog sea",
+    "misty island",
+    "island mist",
+    "sea fog",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.84,
+   "pick": 249183,
+   "scene": "survived",
+   "n": 5,
+   "start": 442.73,
+   "end": 448.57
+  },
+  {
+   "id": "forests-01",
+   "type": "stock",
+   "query": "oak forest",
+   "queries": [
+    "forest fog",
+    "hazel",
+    "misty forest",
+    "forest river",
+    "elm tree",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.22,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "в марте две тысячи",
+    "data": {
+     "text": "PNAS · 2026",
+     "sub": "древняя ДНК из донных отложений"
+    },
+    "start": 448.722,
+    "end": 455.79
+   },
+   "pick": 127522,
+   "scene": "forests",
+   "n": 0,
+   "start": 448.57,
+   "end": 455.79
+  },
+  {
+   "id": "forests-02",
+   "type": "stock",
+   "query": "forest fog",
+   "queries": [
+    "oak forest",
+    "hazel",
+    "misty forest",
+    "forest river",
+    "elm tree",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.22,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "двести пятьдесят два",
+    "data": {
+     "value": "252",
+     "label": "образца из 41 керна"
+    },
+    "start": 457.882,
+    "end": 463.01
+   },
+   "pick": 382582,
+   "scene": "forests",
+   "n": 1,
+   "start": 455.79,
+   "end": 463.01
+  },
+  {
+   "id": "forests-03",
+   "type": "stock",
+   "query": "hazel",
+   "queries": [
+    "oak forest",
+    "forest fog",
+    "misty forest",
+    "forest river",
+    "elm tree",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.22,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "больше шестнадцати тысяч",
+    "data": {
+     "value": "16 000+",
+     "label": "лет назад — дубы, вязы, лещина"
+    },
+    "start": 466.239,
+    "end": 470.23
+   },
+   "pick": 32164,
+   "scene": "forests",
+   "n": 2,
+   "start": 463.01,
+   "end": 470.23
+  },
+  {
+   "id": "forests-04",
+   "type": "stock",
+   "query": "misty forest",
+   "queries": [
+    "oak forest",
+    "forest fog",
+    "hazel",
+    "forest river",
+    "elm tree",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.22,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "следы крылоорешника",
+    "data": {
+     "text": "Крылоорешник",
+     "sub": "считалось: исчез из СЗ Европы ≈400 000 лет назад"
+    },
+    "start": 473.796,
+    "end": 477.45
+   },
+   "pick": 220347,
+   "scene": "forests",
+   "n": 3,
+   "start": 470.23,
+   "end": 477.45
+  },
+  {
+   "id": "forests-05",
+   "type": "stock",
+   "query": "forest river",
+   "queries": [
+    "oak forest",
+    "forest fog",
+    "hazel",
+    "misty forest",
+    "elm tree",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.22,
+   "pick": 220776,
+   "scene": "forests",
+   "n": 4,
+   "start": 477.45,
+   "end": 484.67
+  },
+  {
+   "id": "forests-06",
+   "type": "stock",
+   "query": "elm tree",
+   "queries": [
+    "oak forest",
+    "forest fog",
+    "hazel",
+    "misty forest",
+    "forest river",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.21,
+   "pick": 18221,
+   "scene": "forests",
+   "n": 5,
+   "start": 484.67,
+   "end": 491.88
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "sea sunset",
+   "queries": [
+    "north sea",
+    "grey sea",
+    "waves sunset",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.4,
+   "pick": 140111,
+   "scene": "finale",
+   "n": 0,
+   "start": 491.88,
+   "end": 498.28
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "north sea",
+   "queries": [
+    "sea sunset",
+    "grey sea",
+    "waves sunset",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.4,
+   "pick": 143503,
+   "scene": "finale",
+   "n": 1,
+   "start": 498.28,
+   "end": 504.68
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "grey sea",
+   "queries": [
+    "sea sunset",
+    "north sea",
+    "waves sunset",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.4,
+   "pick": 133955,
+   "scene": "finale",
+   "n": 2,
+   "start": 504.68,
+   "end": 511.08
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "waves sunset",
+   "queries": [
+    "sea sunset",
+    "north sea",
+    "grey sea",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.4,
+   "pick": 228447,
+   "scene": "finale",
+   "n": 3,
+   "start": 511.08,
+   "end": 517.48
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "sea horizon",
+   "queries": [
+    "sea sunset",
+    "north sea",
+    "grey sea",
+    "waves sunset",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.25,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "была одним из последних",
+    "data": {
+     "title": "Доггер-банка сегодня",
+     "center": [
+      54.6,
+      2.6
+     ],
+     "span_km": 700,
+     "marker": {
+      "lat": 54.717,
+      "lon": 2.767,
+      "label": "Доггер-банка"
+     },
+     "areas": [
+      {
+       "lat": 53.9,
+       "lon": -1.0,
+       "label": "АНГЛИЯ",
+       "size": 26
+      },
+      {
+       "lat": 52.3,
+       "lon": 5.5,
+       "label": "НИДЕРЛАНДЫ",
+       "size": 22
+      }
+     ],
+     "land_grid": "north_sea"
+    },
+    "start": 518.067,
+    "end": 524.73
+   },
+   "pick": 286278,
+   "scene": "finale",
+   "n": 4,
+   "start": 517.48,
+   "end": 524.73
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "stormy sea",
+   "queries": [
+    "sea sunset",
+    "north sea",
+    "grey sea",
+    "waves sunset",
+    "sea horizon",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.25,
+   "overlay": {
+    "template": "title-card",
+    "cue": "под ним лежит целая страна",
+    "data": {
+     "title": "Здесь была земля",
+     "subtitle": "Доггерленд · под Северным морем"
+    },
+    "start": 527.179,
+    "end": 531.98
+   },
+   "pick": 233772,
+   "scene": "finale",
+   "n": 5,
+   "start": 524.73,
+   "end": 531.98
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "sea sunset",
+   "queries": [
+    "north sea",
+    "grey sea",
+    "waves sunset",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.25,
+   "pick": 153976,
+   "scene": "finale",
+   "n": 6,
+   "start": 531.98,
+   "end": 539.23
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "north sea",
+   "queries": [
+    "sea sunset",
+    "grey sea",
+    "waves sunset",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.22,
+   "pick": 1717,
+   "scene": "finale",
+   "n": 7,
+   "start": 539.23,
+   "end": 546.45
+  }
+ ],
+ "assets": {}
+}
