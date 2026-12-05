@@ -1,14 +1,24 @@
 {
  "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 007 Betelgeuse. Overlays only with facts from the table in script.md. The star and its companion are ONLY code schemas (assets/, labelled СХЕМА): no artist impressions, no ESO/NASA/Gemini images. Real night-sky footage is never captioned as Betelgeuse unless it is Orion. The 'beyond Jupiter's orbit' line is not illustrated: 700 solar radii = 3.3 AU < Jupiter's 5.2 AU (flagged in HANDOFF).",
  "stock_profile": "night-sky",
- "max_shot": 7.5,
+ "max_shot": 9,
  "fallback": [
   "night sky",
   "starry sky",
   "stars timelapse",
   "milky way",
   "night sky timelapse",
-  "stars"
+  "stars",
+  "astrophotography",
+  "star trails",
+  "night sky mountains",
+  "shooting star",
+  "night sky lake",
+  "astronomy",
+  "starry night sky",
+  "night timelapse",
+  "comet",
+  "night clouds stars"
  ],
  "shots": {
   "hook_panic-03": {
