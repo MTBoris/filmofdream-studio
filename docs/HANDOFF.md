@@ -1,5 +1,109 @@
 # HANDOFF — Film of Dream (state on 2026-12-05)
 
+## New tools for «the picture follows the story» (scheduled run, 2026-12-05 night) — PRs #83–#90
+
+### What Boris needs to do (two free/cheap keys)
+1. **GEMINI_API_KEY** (Veo reconstructions, pilot ≤ $30/month). Without it everything runs as a dry run, nothing is generated or paid.
+   - Open https://aistudio.google.com/apikey → **Create API key** (pick or create a Google Cloud project; Veo needs the paid tier,
+     so the project needs billing). Recommended second safety net: in Google Cloud Billing → Budgets & alerts make a budget of $30.
+   - GitHub → repository `filmofdream-studio` → Settings → Secrets and variables → Actions → **New repository secret**:
+     ```
+     GEMINI_API_KEY
+     ```
+     and paste the key as the value.
+2. **PEXELS_API_KEY** (free real photos/videos from Pexels). Without it Pexels is skipped; Commons and NASA work without keys.
+   - Open https://www.pexels.com/api/ → sign up / log in → **Your API key** (note: earlier notes say Pexels had paused new keys; if
+     the page still says so, skip it — nothing breaks).
+   - Same place in GitHub, new secret named:
+     ```
+     PEXELS_API_KEY
+     ```
+   Both secrets are checked by the workflows, which print only «set: yes/no» (checked 2026-12-05: both **no**).
+3. Leftover branch `push-test-claude` (push check of this run; the proxy here cannot delete branches) — Boris can delete it on GitHub
+   (Branches page → trash icon). Harmless if left.
+
+### 1. Category of uploaded videos → 24 (done)
+- `scripts/yt_category.py` + workflow **YouTube - change category only** (`yt-category.yml`, dry run by default). videos.list → videos.update
+  with `part=snippet` only (same title/description/tags/languages, only `categoryId` replaced); privacy and `publishAt` are never sent.
+  After the update it re-reads and checks nothing else changed.
+- Run 2026-12-05: 001–008 (pNddJ0PfYSw, jEnvVmabWZk, z46hGO2UZ3w, Uk7orX6RYQg, r5vq6vWtMyk, XAMMZnVXz5I, pBes88nZDAA, i-AIjdXcgos) are all
+  **category 24** (yt-check, `video_ids` input). 003 already was 24. Status unchanged: 001/002/003 public; 004 private scheduled
+  2026-12-06 14:00 UTC; 006 private scheduled 2026-12-07 14:00 UTC; 005/007/008 unlisted. (The apply run reported a false problem for
+  008 because YouTube returned the old value for a few seconds; fixed in #84 with a re-read.)
+- yt-check now has an optional `video_ids` input: prints category, privacy, publishAt for those videos.
+
+### 2. Real pictures: Wikimedia Commons, NASA, Pexels (`scripts/realimg.py`)
+- Storyboard: `{"type": "external-image", "source": "commons:File:Name.jpg" | "nasa:NASA_ID" | "pexels:photo:ID", "caption"?: "...",
+  "motion"?: "push-in|pull-out|pan-left|pan-right"}` — slow push-in/pan by code, `caption` = short text bottom-left. `asset_id` is
+  optional (made from the source). Real video: `{"type": "video", "source": "pexels:video:ID"}`. In `storyboard.plan.json` the same
+  keys go into `"shots": {shot_id: {...}}`.
+- Filters: Commons only PD / CC0 / CC BY / CC BY-SA (NC, ND, GFDL-only, fair use refused); NASA items with ©/copyright notes or partner
+  credits (ESA, ESO, JAXA, NOIRLab, STScI…) refused — use the Commons copy with its own licence; logo/watermark/insignia/patch words
+  refused; **OpenCV face detector** on every downloaded picture (3 frames of a Pexels video): a face → refused, unless the shot has
+  `"faces_ok": "why"` (only a public-domain portrait of a historical person, never a private person). Pictures < 1280 px refused.
+- Credits: author + licence + link of every used picture/video go automatically to `{IMAGE_CREDITS}` in the description
+  (`assets/assets.json`, `stock/videos.json` → `fill_meta.py`). Keep `{IMAGE_CREDITS}` in meta.json.
+- Search for the reviewer: workflow **Real images - search** (`realimg-search.yml`): either an episode (reads the «Реальные изображения»
+  table of its script.md and commits contact sheets with source + licence to `build/realimg/`) or one query. Tested live with
+  «Betelgeuse»: 8 Commons (CC BY / CC BY-SA / CC0) + 3 NASA candidates; Pexels skipped (no key).
+- Not automatic: whether a picture really shows what the narrator names — the reviewer still checks the contact sheet and the frame sheets.
+
+### 3. Veo reconstructions — pilot (`scripts/veo.py`, workflow **Veo reconstructions** `veo.yml`)
+- Storyboard shot: `{"type": "video", "source": "veo:short_name", "veo": {"prompt": "English prompt", "seconds": 6|8,
+  "resolution"?: "720p"|"1080p", "model"?: "lite"|"fast"}}`. Default Veo 3.1 Lite, 720p, 16:9. 1080p only as 8 s. Max 4 per episode,
+  the same clip twice refused. The renderer stamps **РЕКОНСТРУКЦИЯ** on it, its sound is removed; uploads always send
+  `containsSyntheticMedia: true`.
+- **Hard cap:** `config/veo.json` (`cap_usd_per_month: 30`, price list: Lite $0.05/s 720p, $0.08/s 1080p; Fast $0.10/$0.12 —
+  Gemini API pricing page, 2026-12-05; an 8 s Lite clip = $0.40). Ledger `data/veo_spend.json` (date, month, episode, scene, shot,
+  seconds, model, resolution, USD, status). Before any request: month total + new > $30 → refused, nothing sent. The workflow reserves
+  and **pushes the ledger before the paid request**; `generate` refuses any shot without a reservation; failed generations stay
+  counted. Raising the cap = Boris's «да» + edit `config/veo.json`.
+- Cache: `episodes/<ep>/assets/veo/<name>-<hash>.mp4` (+ .json with the prompt and price) — never paid twice; changing the prompt makes a
+  new clip. Order for an episode: Veo workflow with `generate: no` (shows the cost) → `generate: yes` → produce3 (`veo.py place` copies
+  the cached clips; a missing clip stops the build with a clear message).
+- Model ids are in `config/veo.json` (`veo-3.1-lite-generate-preview`, `veo-3.1-fast-generate-preview`). One Google page says the Lite
+  *preview* was shut down 2026-10-22 while the pricing page still lists it: if the first real run answers HTTP 404, change only the `id`
+  to the current Lite model name from the Gemini API model list — no code change.
+- Dry run tested on CI (`tests/fixtures/veo-demo`): «locator-01: veo:doggerland_plain lite 720p 8s → $0.40; month $0.00, cap $30»;
+  GEMINI_API_KEY: no → nothing reserved, nothing generated, ledger empty.
+
+### 4. Pronunciation check by ear (`scripts/asr_diff.py`, workflow **ASR pronunciation check**)
+- faster-whisper `medium` (free, CI CPU, ~7 min for 9 min of audio) recognises the narration, aligns it with narration.txt (stress marks,
+  punctuation and numbers ignored) and writes `build/qa/asr-diff.md` (+ json) next to the frame sheets: time, expected, heard, sentence.
+  Names, `+`-marked words and homographs first. Spelling-only differences (гарпун/горпун) are counted, not listed. produce3 runs it after
+  QA with `continue-on-error` — it never stops a build. Reviewer: open `build/qa/asr-diff.md` and LISTEN to the listed places.
+- **Run on 003** (`episodes/003-doggerland/build/qa/asr-diff.md`, recorded narration-preview.mp3): 20 places, 13 flagged
+  (the small model gave 60, mostly its own mishearing → medium is the default).
+  - «рога»: **caught at 0:42** — «оленьего рога» heard as «олени врага», i.e. the ending was stressed (рогá). Not caught at 4:21
+    («из кости и рога» came back correct). Recognition gives letters, not stress, so a stress error is found only when it changes
+    what the recogniser hears; a clean «рогá» spelled like «рога» passes. The homograph guard (рога is now in the list) stays the main defence.
+  - Channel name: at 1:10 heard as Latin «film of dream» (listed), at 8:59 matched. The small model heard «мовдрим» / «фильмов». So the
+    check points to the place, but whether «Фильм оф Дрим» sounds right is for a human ear.
+  - Also worth listening: Колинда → «кальнда» (0:19, 3:29), мезолит not recognised (1:23), Брайони Коулз → «брайни коулс», Сторегга →
+    «сторибя», ДНК → «донка», «со дна моря» → «берутся море» (4:10).
+
+### How Claude marks script.md for the next episode (new scheme)
+Two tables in `script.md` (exact headings; `realimg.py from-script` and the storyboard step read them):
+```
+## Реальные изображения
+| Сцена | Что показать | Запрос | Источник |
+|---|---|---|---|
+| hook_find | гарпун «Колинды» в музее | Colinda harpoon Mesolithic | |
+| dating | пыльца под микроскопом | pollen grains microscope | commons:File:Pollen_grains.jpg |
+```
+- Сцена = the `@scene` name in narration.txt. Что показать = what the narrator names (Russian). Запрос = English search words
+  (Commons/NASA search in English best). Источник = filled only if Claude already found the exact file: `commons:File:Name.jpg`,
+  `nasa:NASA_ID`, `pexels:photo:ID`, `pexels:video:ID`; otherwise empty → Claude Code searches and picks.
+```
+## Реконструкции
+| Сцена | Промпт | Сек | Почему нет съёмок |
+|---|---|---|---|
+| locator | Slow aerial flight over a green prehistoric lowland with rivers and reed marshes where the North Sea is today, about 8000 BC, overcast light | 8 | prehistory |
+```
+- 2–4 rows per episode, 6 or 8 s, English prompt, describe landscape/objects; people only far away or from behind (the generator adds
+  «no text, no logos, no recognisable faces»). Only where no footage can exist (prehistory, lost places, past events).
+- Everything else stays stock (Pixabay) + code maps/overlays. Facts table and sources as before; picture credits are added automatically.
+
 ## Status on 2026-12-04 (from Boris)
 - 001 «Остров Сэнди» — published 2026-11-11.
 - 002 «Озеро Натрон» — published (https://youtu.be/jEnvVmabWZk); старую версию fqda4gTNJa0 Борис удалил сам 2026-12-04
@@ -19,8 +123,8 @@ Every frame sheet (frame every 2 s) was reviewed by Claude Code; subscribe call 
 | 009 Кровь динозавра | https://youtu.be/_bJaA0NGVMw | 8:14 | 47554681453 | Review 2 (PRs #74, #76): microscope with a **Nikon logo** (0:14) → real microscopy; beer foam under «гибкие сосуды» (5:08) → lab bench (face out of frame). Left: ~2 s plain amber frame at 0:14 (start of the microscopy clip); aquarium with a crocodile 2:16; blue jug pouring 5:02; tiny tourists on the thumbnail canyon. Category 24 (PR #79). |
 | 010 Дерево Тенере | https://youtu.be/gYmWDwlJKHM | 8:03 | 47554010631 | Review 2 (PR #75): SUVs in the desert under the subscribe call (0:46) → dunes; clip with 2.3 s of pure black at «1973» → desert sunset; Brazilian lagoon for «Национальный музей, Ниамей» → Sahara dunes. Left: trucks/cars at 4:58–5:20 and 5:46 (the story is about a truck, fine); lichen branches in a green meadow 5:56; thumbnail shows several trees («ОДНО НА 400 КМ»). Category 24 (PR #78). |
 
-- **Category:** Boris switched to Entertainment (24) on 2026-12-05 (#77, another session) while these builds ran. 005, 007, 008 went up with
-  Education (27) — Boris can change it in YouTube Studio (or ask for a metadata update script; none exists yet).
+- **Category:** Boris switched to Entertainment (24) on 2026-12-05 (#77). 001–008 were changed to 24 by `yt-category.yml` the same night
+  (see «New tools» above).
 - Pipeline notes: a Pixabay pick must have a 16:9 rendition ≥1280 (pix:262189 is 4096×2160 → build stops, PR #76). Several pool clips are
   tagged «ai generated» (e.g. 223357, 290297, 225944, 352552) or are CGI (all «blood vessels» results) — never pick them.
   A failed build run still commits «Build … (v3)» (816c374 for 009); the next good build overwrites it.
@@ -98,7 +202,7 @@ Every frame sheet (frame every 2 s) was reviewed by Claude Code; subscribe call 
 - Format: 8–15 min, Russian, intrigue in title/thumbnail, hook in 5–10 s, answer at the end, rotating moods.
 - Voice: Azure **ru-RU-DmitryNeural** (Boris chose it). Qwen3-TTS/Silero/Piper/Chatterbox rejected (stress errors / non-commercial licences / unknown licences / quality).
 - Stress: IPA phoneme via `+` marks (Boris confirmed variant 3 sounds right). Homograph guard added after Boris found "острова́/о́строва" errors.
-- Visuals: real stock video (Pixabay; Pexels API keys are paused) + code graphics only for maps/numbers. AI/fantasy/3D clips filtered out; every query word must be in clip tags.
+- Visuals: real stock video (Pixabay; Pexels optional via PEXELS_API_KEY, see «New tools») + code graphics only for maps/numbers. AI/fantasy/3D clips filtered out; every query word must be in clip tags.
 - Boris's verdict on pilot v1–v2: visuals made by Claude are weak → **ChatGPT owns visuals**, Claude Code owns engineering, Claude coordinates (decided 2026-11-09).
 - Budget: everything free except OpenAI images, max $10/month.
 - **Visual concept «ОКЕАН + НАЛОЖЕНИЯ» (Boris, 2026-11-09):** almost the whole video is real Pixabay ocean footage as background with animated graphics on top of what the narrator says (coordinates, depth, raft size, dates, scale, semi-transparent maps). Every shot is a different ocean clip (waves, horizon, aerial, sunset, storm, deep water); **no stock clip repeats within an episode**. Shots without ocean: only ChatGPT reconstruction images (1876, logbook, old charts) and real NASA photos. Must look good: dark gradient under text for legibility, smooth fade-in, number counters, slow motion. Style (palette, fonts PT Serif / IBM Plex Sans, margins 90/65 px, motion rules) comes from ChatGPT's visual direction v1 → `design/tokens.json`.
