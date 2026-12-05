@@ -84,6 +84,18 @@ def main(argv):
     nfr = int(opts.get("--frames", 2))   # --frames 1: one middle frame per clip, 7 clips per row (compact sheets)
     tile = nfr * TW + 10
     col = 1920 // tile
+    from concurrent.futures import ThreadPoolExecutor   # download all previews in parallel first (much faster)
+
+    bars = {}
+
+    def fetch(h):
+        try:
+            preview(h, cache, nfr)
+            bars[h["id"]] = stock2.black_bars(os.path.join(cache, f"{h['id']}.mp4"))
+        except Exception:  # noqa: BLE001
+            pass
+    with ThreadPoolExecutor(16) as ex:
+        list(ex.map(fetch, [h for _, _, clips in blocks for _, h in clips]))
     for bi, (name, ss, clips) in enumerate(blocks):
         rows = max(1, -(-len(clips) // col))
         head = 30 + 20 * len(ss)
@@ -97,7 +109,7 @@ def main(argv):
             x, y = (i % col) * tile, head + (i // col) * (TH + 24)
             try:
                 frames = preview(h, cache, nfr)
-                if stock2.black_bars(os.path.join(cache, f"{h['id']}.mp4")):   # the build would refuse it: mark it
+                if bars.get(h["id"]):   # the build would refuse it: mark it
                     d.text((x + 2, y + 3), f"{h['id']} BLACK BARS - do not pick", font=fs, fill=(255, 80, 80))
                     continue
             except Exception as e:  # noqa: BLE001
