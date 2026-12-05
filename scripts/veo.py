@@ -277,6 +277,27 @@ def cmd_status():
     return 0
 
 
+def cmd_models():
+    """Print the Veo models this GEMINI_API_KEY can use (free call; for fixing the 'id' in config/veo.json after a 404)."""
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        print("GEMINI_API_KEY: no - model list skipped")
+        return 0
+    page, names = "", []
+    for _ in range(10):
+        ans = json.loads(_req(f"{API}/models?pageSize=1000" + (f"&pageToken={page}" if page else ""), key))
+        for m in ans.get("models", []):
+            if "veo" in m.get("name", ""):
+                names.append(f"{m['name'].split('/', 1)[-1]}  methods={','.join(m.get('supportedGenerationMethods', []))}")
+        page = ans.get("nextPageToken")
+        if not page:
+            break
+    print("Veo models for this key:" if names else "no Veo models for this key")
+    for n in names:
+        print("  " + n)
+    return 0
+
+
 def main(a):
     if a[:1] == ["plan"] and len(a) in (3, 4):
         return cmd_plan(a[1], a[2], "--reserve" in a)
@@ -286,6 +307,8 @@ def main(a):
         return cmd_place(*a[1:])
     if a[:1] == ["status"]:
         return cmd_status()
+    if a[:1] == ["models"]:
+        return cmd_models()
     sys.exit(__doc__)
 
 
