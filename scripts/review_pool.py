@@ -1,6 +1,6 @@
 """Big review sheets for picking clips by eye: every usable clip of a scene's queries (from the cached pool.json), not only 3.
 
-    python scripts/review_pool.py STORYBOARD.json POOL.json OUTDIR [--scenes a,b] [--max 16] [--queries q1,q2] [--unique 1]
+    python scripts/review_pool.py STORYBOARD.json POOL.json OUTDIR [--scenes a,b] [--max 16] [--queries q1,q2] [--unique 1] [--frames 1]
 
 For each scene: the clips that pass the stock profile of its shots (stock2.filter_hits: tags, 16:9, size, blocklist) for all
 queries of the scene's shots, best first, up to --max. Each tile: 2 frames (20 % and 65 %) + pix id, length, tags.
@@ -20,7 +20,7 @@ import stock2  # noqa: E402
 TW, TH = 236, 133
 
 
-def preview(h, cache):
+def preview(h, cache, nframes=2):
     v = h["videos"].get("tiny") or h["videos"].get("small") or {}
     mp4 = os.path.join(cache, f"{h['id']}.mp4")
     if not os.path.exists(mp4):
@@ -28,8 +28,8 @@ def preview(h, cache):
         with urllib.request.urlopen(req, timeout=90) as r:
             open(mp4, "wb").write(r.read())
     out = []
-    for i, f in enumerate((0.2, 0.65)):
-        p = os.path.join(cache, f"{h['id']}_r{i}.jpg")
+    for i, f in enumerate((0.2, 0.65) if nframes == 2 else (0.5,)):
+        p = os.path.join(cache, f"{h['id']}_r{i}{'' if nframes == 2 else 'm'}.jpg")
         if not os.path.exists(p):
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{h['duration'] * f:.2f}", "-i", mp4, "-frames:v", "1",
                             "-vf", f"scale={TW}:{TH}:force_original_aspect_ratio=increase,crop={TW}:{TH}", p], check=True)
@@ -81,7 +81,9 @@ def main(argv):
         clips = scene_clips(ss, pool, maxn, extra, shown if opts.get("--unique") else None)
         shown |= {h["id"] for _, h in clips}
         blocks.append((sc["scene"], ss, clips))
-    col = 1920 // (2 * TW + 10)
+    nfr = int(opts.get("--frames", 2))   # --frames 1: one middle frame per clip, 7 clips per row (compact sheets)
+    tile = nfr * TW + 10
+    col = 1920 // tile
     for bi, (name, ss, clips) in enumerate(blocks):
         rows = max(1, -(-len(clips) // col))
         head = 30 + 20 * len(ss)
@@ -92,16 +94,19 @@ def main(argv):
         for k, s in enumerate(ss):
             d.text((8, 28 + 20 * k), f"{s['id']} {s['dur']}s «{s['query']}» {s.get('pick', '')}"[:120], font=fs, fill=(200, 200, 160))
         for i, (q, h) in enumerate(clips):
-            x, y = (i % col) * (2 * TW + 10), head + (i // col) * (TH + 24)
+            x, y = (i % col) * tile, head + (i // col) * (TH + 24)
             try:
-                frames = preview(h, cache)
+                frames = preview(h, cache, nfr)
+                if stock2.black_bars(os.path.join(cache, f"{h['id']}.mp4")):   # the build would refuse it: mark it
+                    d.text((x + 2, y + 3), f"{h['id']} BLACK BARS - do not pick", font=fs, fill=(255, 80, 80))
+                    continue
             except Exception as e:  # noqa: BLE001
                 d.text((x + 4, y + 40), f"pix:{h['id']} preview failed {e}"[:60], font=fs, fill=(255, 90, 90))
                 continue
             for j, p in enumerate(frames):
                 im.paste(Image.open(p), (x + j * TW, y + 20))
             mark = f" PICKED {picked[h['id']]}" if h["id"] in picked else ""
-            d.text((x + 2, y + 3), f"{h['id']} {h['duration']}s {h['tags']}"[:62] + mark, font=fs,
+            d.text((x + 2, y + 3), f"{h['id']} {h['duration']}s {h['tags']}"[:62 if nfr == 2 else 30] + mark, font=fs,
                    fill=(255, 120, 120) if mark else (225, 225, 225))
         p = os.path.join(outdir, f"review-{bi + 1:02d}-{name}.jpg")
         im.save(p, quality=82)
