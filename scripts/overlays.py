@@ -2,7 +2,7 @@
 
     python scripts/overlays.py preview TEMPLATE DATA.json OUT_DIR [SECONDS]    # frames for a quick look
 
-Templates: ocean-fact, ocean-coords, ocean-map, ocean-timeline, ocean-compare, lower-third, title-card, image-pin.
+Templates: ocean-fact, ocean-coords, ocean-map, ocean-timeline, ocean-compare, lower-third, title-card, image-pin, glow-orb.
 Style (exact palette, fonts, margins) comes from design/tokens.json.
 Each template is a function draw(t, D, data, ctx) -> RGBA Image (1920x1080); t = seconds since the overlay started,
 D = overlay length. A dark scrim under the text, a smooth fade/rise in and fade out, number counters.
@@ -817,8 +817,63 @@ def image_pin(t, D, data, ctx):
     return img
 
 
+# ---------- glow-orb (episode 005: an ILLUSTRATION of a light over a real night shot; the shot carries the label) ----------
+def _glow(img_arr, x, y, r, color, alpha):
+    """Add one soft glowing ball (white-hot core + halo) to an RGBA float array (H, W, 4) in place."""
+    R = int(r * 12)
+    x0, x1, y0, y1 = max(0, int(x - R)), min(W, int(x + R)), max(0, int(y - R)), min(H, int(y + R))
+    if x0 >= x1 or y0 >= y1 or alpha <= 0:
+        return
+    yy, xx = np.mgrid[y0:y1, x0:x1]
+    d = np.sqrt((xx - x) ** 2 + (yy - y) ** 2) + 1e-3
+    core = np.clip(1.25 - d / r, 0, 1)                       # solid disc with a soft edge
+    halo = np.clip((r / d) ** 1.25 * 0.75, 0, 1) * np.clip(1 - d / R, 0, 1) ** 1.5
+    a = np.clip(core + halo, 0, 1) * alpha
+    col = np.array(color, dtype=float)
+    hot = np.clip(core, 0, 1)[..., None]                       # the centre is whiter than the halo
+    rgbv = col * (1 - hot) + np.array([255.0, 255.0, 250.0]) * hot
+    reg = img_arr[y0:y1, x0:x1]
+    a_old = reg[..., 3:4]
+    a_new = a[..., None]
+    out_a = a_new + a_old * (1 - a_new)
+    reg[..., :3] = (rgbv * a_new + reg[..., :3] * a_old * (1 - a_new)) / np.maximum(out_a, 1e-6)
+    reg[..., 3:4] = out_a
+
+
+def glow_orb(t, D, data, ctx):
+    """data: x, y (start, px), drift [dx, dy] (px over the whole overlay), r (core radius px), color (halo, hex),
+    pulse (Hz of the slow breathing), blink (Hz: on/off blinking, 0 = steady), satellites [{"angle", "dist", "color"}]
+    (small balls that separate from the main one after 1.2 s), dart (true: the ball holds still, then shoots off along
+    `drift` in the last 30 % of the overlay)."""
+    env = envelope(t, D)
+    p = t / max(D, 1e-6)
+    dx, dy = (data.get("drift") or [0, 0])
+    if data.get("dart"):
+        k = ease_io((p - 0.7) / 0.3) ** 2
+    else:
+        k = ease_io(p)
+    x = float(data.get("x", 960)) + dx * k + 5 * math.sin(t * 1.1)
+    y = float(data.get("y", 420)) + dy * k + 7 * math.sin(t * 0.8 + 1.0)
+    r = float(data.get("r", 24)) * (1 + 0.1 * math.sin(2 * math.pi * float(data.get("pulse", 0.5)) * t))
+    on = 1.0
+    if data.get("blink"):
+        on = 0.25 + 0.75 * (0.5 + 0.5 * math.copysign(1, math.sin(2 * math.pi * float(data["blink"]) * t)))
+    arr = np.zeros((H, W, 4), dtype=float)
+    _glow(arr, x, y, r, rgb(data.get("color", "#FFE9B8")), env * on)
+    for k2, sat in enumerate(data.get("satellites") or []):
+        s_p = ease_out((t - 1.2 - 0.25 * k2) / 2.5)
+        if s_p <= 0:
+            continue
+        ang = math.radians(float(sat.get("angle", 0)))
+        dist = float(sat.get("dist", 120)) * s_p
+        _glow(arr, x + dist * math.cos(ang), y + dist * math.sin(ang), r * 0.38, rgb(sat.get("color", "#7CFFB0")), env * min(1, s_p * 1.5))
+    arr[..., 3] *= 255
+    return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), "RGBA")
+
+
 TEMPLATES = {"image-pin": image_pin, "ocean-fact": fact, "ocean-coords": coords, "ocean-timeline": timeline, "ocean-map": ocean_map,
-             "ocean-compare": compare, "lower-third": lower_third, "title-card": title_card}
+             "ocean-compare": compare, "lower-third": lower_third, "title-card": title_card,
+             "glow-orb": glow_orb}
 
 
 def render(overlay, out_dir, fps=FPS):
