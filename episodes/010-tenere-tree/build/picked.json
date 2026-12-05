@@ -1,0 +1,2597 @@
+{
+ "version": 2,
+ "stock_profile": "desert",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 14.69,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "acacia desert",
+     "queries": [
+      "lone tree desert",
+      "acacia tree",
+      "tree desert"
+     ],
+     "dur": 4.9,
+     "label": "ПОХОЖЕЕ ДЕРЕВО",
+     "pick": "pix:147663"
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "sahara dunes",
+     "queries": [
+      "acacia desert",
+      "dunes aerial",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 4.9,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Ближайшее другое дерево",
+      "data": {
+       "value": 400,
+       "label": "км до ближайшего дерева",
+       "unit": "км"
+      }
+     },
+     "pick": "pix:284557"
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "dunes aerial",
+     "queries": [
+      "acacia desert",
+      "sahara dunes",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:128663"
+    }
+   ]
+  },
+  {
+   "scene": "hook_map",
+   "duration": 16.36,
+   "shots": [
+    {
+     "id": "hook_map-01",
+     "type": "stock",
+     "query": "old map",
+     "queries": [
+      "camel caravan",
+      "desert caravan",
+      "lone tree desert",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 8.18,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Это дерево было отмечено на картах",
+      "data": {
+       "center": [
+        17.0,
+        8.5
+       ],
+       "span_km": 1500,
+       "borders": true,
+       "title": "Нигер · пустыня Тенере",
+       "marker": {
+        "lat": 17.75,
+        "lon": 10.07,
+        "label": "дерево Тенере"
+       },
+       "points": [
+        {
+         "lat": 16.97,
+         "lon": 7.99,
+         "label": "Агадес"
+        },
+        {
+         "lat": 18.69,
+         "lon": 12.92,
+         "label": "Бильма"
+        }
+       ],
+       "areas": [
+        {
+         "lat": 15.0,
+         "lon": 5.5,
+         "label": "НИГЕР"
+        }
+       ]
+      }
+     },
+     "pick": "pix:284562"
+    },
+    {
+     "id": "hook_map-02",
+     "type": "stock",
+     "query": "camel caravan",
+     "queries": [
+      "old map",
+      "desert caravan",
+      "lone tree desert",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:112040"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 23.17,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "desert sunset",
+     "queries": [
+      "sand dunes",
+      "desert wind",
+      "sahara",
+      "desert night",
+      "desert",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.72,
+     "pick": "pix:212579"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "sand dunes",
+     "queries": [
+      "desert sunset",
+      "desert wind",
+      "sahara",
+      "desert night",
+      "desert",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.72,
+     "pick": "pix:284565"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "desert wind",
+     "queries": [
+      "desert sunset",
+      "sand dunes",
+      "sahara",
+      "desert night",
+      "desert",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:7600"
+    }
+   ]
+  },
+  {
+   "scene": "tenere",
+   "duration": 15.54,
+   "shots": [
+    {
+     "id": "tenere-01",
+     "type": "stock",
+     "query": "sahara",
+     "queries": [
+      "rocky desert",
+      "desert heat",
+      "sand dunes aerial",
+      "desert",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.77,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Тенере это часть Сахары",
+      "data": {
+       "text": "Тенере",
+       "sub": "северо-восток Нигера"
+      }
+     },
+     "pick": "pix:70875"
+    },
+    {
+     "id": "tenere-02",
+     "type": "stock",
+     "query": "rocky desert",
+     "queries": [
+      "sahara",
+      "desert heat",
+      "sand dunes aerial",
+      "desert",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:92843"
+    }
+   ]
+  },
+  {
+   "scene": "green_sahara",
+   "duration": 16.1,
+   "shots": [
+    {
+     "id": "green_sahara-01",
+     "type": "stock",
+     "query": "savanna lake",
+     "queries": [
+      "hippo",
+      "elephant water",
+      "giraffe",
+      "savanna",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 8.05,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Примерно от одиннадцати до пяти тысяч",
+      "data": {
+       "text": "11 000–5 000 лет назад",
+       "sub": "зелёная Сахара"
+      }
+     },
+     "pick": "pix:82210"
+    },
+    {
+     "id": "green_sahara-02",
+     "type": "stock",
+     "query": "hippo",
+     "queries": [
+      "savanna lake",
+      "elephant water",
+      "giraffe",
+      "savanna",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:126214"
+    }
+   ]
+  },
+  {
+   "scene": "dry",
+   "duration": 26.61,
+   "shots": [
+    {
+     "id": "dry-01",
+     "type": "stock",
+     "query": "sandstorm",
+     "queries": [
+      "desert wind",
+      "dust storm",
+      "dry lake",
+      "ocean waves",
+      "sand dunes",
+      "desert",
+      "sahara",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 5.44,
+     "pick": "pix:89835"
+    },
+    {
+     "id": "dry-02",
+     "type": "stock",
+     "query": "desert wind",
+     "queries": [
+      "sandstorm",
+      "dust storm",
+      "dry lake",
+      "ocean waves",
+      "sand dunes",
+      "desert",
+      "sahara",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.06,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "всего за одно-два столетия",
+      "data": {
+       "text": "За 1–2 столетия"
+      }
+     },
+     "pick": "pix:89769"
+    },
+    {
+     "id": "dry-03",
+     "type": "stock",
+     "query": "dust storm",
+     "queries": [
+      "sandstorm",
+      "desert wind",
+      "dry lake",
+      "ocean waves",
+      "sand dunes",
+      "desert",
+      "sahara",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.06,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "в пять раз меньше пыли",
+      "data": {
+       "text": "Пыли в 5 раз меньше",
+       "sub": "в эпоху зелёной Сахары"
+      }
+     },
+     "pick": "pix:69307"
+    },
+    {
+     "id": "dry-04",
+     "type": "stock",
+     "query": "dry lake",
+     "queries": [
+      "sandstorm",
+      "desert wind",
+      "dust storm",
+      "ocean waves",
+      "sand dunes",
+      "desert",
+      "sahara",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:189392"
+    }
+   ]
+  },
+  {
+   "scene": "acacia",
+   "duration": 48.23,
+   "shots": [
+    {
+     "id": "acacia-01",
+     "type": "stock",
+     "query": "acacia",
+     "queries": [
+      "acacia tree",
+      "thorns",
+      "acacia leaves",
+      "umbrella thorn",
+      "savanna tree",
+      "lone tree",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.16,
+     "pick": "pix:131923"
+    },
+    {
+     "id": "acacia-02",
+     "type": "stock",
+     "query": "acacia tree",
+     "queries": [
+      "acacia",
+      "thorns",
+      "acacia leaves",
+      "umbrella thorn",
+      "savanna tree",
+      "lone tree",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.16,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Её вид называют акацией зонтичной",
+      "data": {
+       "text": "Акация зонтичная"
+      }
+     },
+     "pick": "pix:290531"
+    },
+    {
+     "id": "acacia-03",
+     "type": "stock",
+     "query": "thorns",
+     "queries": [
+      "acacia",
+      "acacia tree",
+      "acacia leaves",
+      "umbrella thorn",
+      "savanna tree",
+      "lone tree",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 8.48,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "до пятидесяти градусов",
+      "data": {
+       "value": 50,
+       "label": "°C выдерживает",
+       "prefix": "до "
+      }
+     },
+     "pick": "pix:87059"
+    },
+    {
+     "id": "acacia-04",
+     "type": "stock",
+     "query": "acacia leaves",
+     "queries": [
+      "acacia",
+      "acacia tree",
+      "thorns",
+      "umbrella thorn",
+      "savanna tree",
+      "lone tree",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 8.48,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "около двух с половиной сантиметров",
+      "data": {
+       "text": "Листья ≈2,5 см"
+      }
+     },
+     "pick": "pix:290533"
+    },
+    {
+     "id": "acacia-05",
+     "type": "stock",
+     "query": "umbrella thorn",
+     "queries": [
+      "acacia",
+      "acacia tree",
+      "thorns",
+      "acacia leaves",
+      "savanna tree",
+      "lone tree",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 8.48,
+     "pick": "pix:292151"
+    },
+    {
+     "id": "acacia-06",
+     "type": "stock",
+     "query": "savanna tree",
+     "queries": [
+      "acacia",
+      "acacia tree",
+      "thorns",
+      "acacia leaves",
+      "umbrella thorn",
+      "lone tree",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "около трёхсот лет",
+      "data": {
+       "value": "≈300",
+       "label": "лет было дереву"
+      }
+     },
+     "pick": "pix:385422"
+    }
+   ]
+  },
+  {
+   "scene": "caravans",
+   "duration": 19.06,
+   "shots": [
+    {
+     "id": "caravans-01",
+     "type": "stock",
+     "query": "camel caravan",
+     "queries": [
+      "camels desert",
+      "caravan sunset",
+      "salt",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 6.35,
+     "pick": "pix:26994"
+    },
+    {
+     "id": "caravans-02",
+     "type": "stock",
+     "query": "camels desert",
+     "queries": [
+      "camel caravan",
+      "caravan sunset",
+      "salt",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 6.35,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Сотни верблюдов",
+      "data": {
+       "center": [
+        17.0,
+        8.5
+       ],
+       "span_km": 1500,
+       "borders": true,
+       "title": "Азалай: Агадес — Бильма",
+       "marker": {
+        "lat": 17.75,
+        "lon": 10.07,
+        "label": "дерево"
+       },
+       "points": [
+        {
+         "lat": 16.97,
+         "lon": 7.99,
+         "label": "Агадес"
+        },
+        {
+         "lat": 18.69,
+         "lon": 12.92,
+         "label": "Бильма"
+        }
+       ],
+       "lines": [
+        {
+         "points": [
+          [
+           16.97,
+           7.99
+          ],
+          [
+           17.75,
+           10.07
+          ],
+          [
+           18.69,
+           12.92
+          ]
+         ],
+         "label": "соляной путь",
+         "label_at": [
+          19.6,
+          9.0
+         ]
+        }
+       ]
+      }
+     },
+     "pick": "pix:240800"
+    },
+    {
+     "id": "caravans-03",
+     "type": "stock",
+     "query": "caravan sunset",
+     "queries": [
+      "camel caravan",
+      "camels desert",
+      "salt",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:7612"
+    }
+   ]
+  },
+  {
+   "scene": "lighthouse",
+   "duration": 15.51,
+   "shots": [
+    {
+     "id": "lighthouse-01",
+     "type": "stock",
+     "query": "lone tree",
+     "queries": [
+      "tree sunset desert",
+      "camels resting",
+      "desert sunset",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 5.17,
+     "pick": "pix:329014"
+    },
+    {
+     "id": "lighthouse-02",
+     "type": "stock",
+     "query": "tree sunset desert",
+     "queries": [
+      "lone tree",
+      "camels resting",
+      "desert sunset",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 5.17,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "живой маяк",
+      "data": {
+       "text": "«Живой маяк»",
+       "sub": "Мишель Лесурд"
+      }
+     },
+     "pick": "pix:345751"
+    },
+    {
+     "id": "lighthouse-03",
+     "type": "stock",
+     "query": "camels resting",
+     "queries": [
+      "lone tree",
+      "tree sunset desert",
+      "desert sunset",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:7326"
+    }
+   ]
+  },
+  {
+   "scene": "taboo",
+   "duration": 13.7,
+   "shots": [
+    {
+     "id": "taboo-01",
+     "type": "stock",
+     "query": "camels",
+     "queries": [
+      "desert tree",
+      "acacia",
+      "camel",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 6.85,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "оно было неприкосновенным",
+      "data": {
+       "text": "Табу",
+       "sub": "ветки не ломали, верблюдов не подпускали"
+      }
+     },
+     "pick": "pix:149780"
+    },
+    {
+     "id": "taboo-02",
+     "type": "stock",
+     "query": "desert tree",
+     "queries": [
+      "camels",
+      "acacia",
+      "camel",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:284577"
+    }
+   ]
+  },
+  {
+   "scene": "lesourd",
+   "duration": 24.2,
+   "shots": [
+    {
+     "id": "lesourd-01",
+     "type": "stock",
+     "query": "desert well",
+     "queries": [
+      "well",
+      "sand",
+      "digging sand",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 8.07,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "В тысяча девятьсот тридцать девятом году",
+      "data": {
+       "value": 1939,
+       "label": "Мишель Лесурд у дерева",
+       "group": false
+      }
+     },
+     "pick": "pix:284555"
+    },
+    {
+     "id": "lesourd-02",
+     "type": "stock",
+     "query": "well",
+     "queries": [
+      "desert well",
+      "sand",
+      "digging sand",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 8.07,
+     "pick": "pix:284561"
+    },
+    {
+     "id": "lesourd-03",
+     "type": "stock",
+     "query": "sand",
+     "queries": [
+      "desert well",
+      "well",
+      "digging sand",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:74456"
+    }
+   ]
+  },
+  {
+   "scene": "roots",
+   "duration": 16.89,
+   "shots": [
+    {
+     "id": "roots-01",
+     "type": "image",
+     "asset_id": "well_section",
+     "motion": "push-in",
+     "dur": 8.45,
+     "label": "СХЕМА"
+    },
+    {
+     "id": "roots-02",
+     "type": "stock",
+     "query": "roots",
+     "queries": [
+      "tree roots",
+      "acacia",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Нужно увидеть",
+      "data": {
+       "text": "«Нужно увидеть это Дерево, чтобы поверить в его существование»",
+       "sub": "Мишель Лесурд"
+      }
+     },
+     "pick": "pix:30682"
+    }
+   ]
+  },
+  {
+   "scene": "questions",
+   "duration": 18.36,
+   "shots": [
+    {
+     "id": "questions-01",
+     "type": "stock",
+     "query": "camel",
+     "queries": [
+      "desert night",
+      "campfire desert",
+      "stars desert",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 6.12,
+     "pick": "pix:7387"
+    },
+    {
+     "id": "questions-02",
+     "type": "stock",
+     "query": "desert night",
+     "queries": [
+      "camel",
+      "campfire desert",
+      "stars desert",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 6.12,
+     "pick": "pix:26085"
+    },
+    {
+     "id": "questions-03",
+     "type": "stock",
+     "query": "campfire desert",
+     "queries": [
+      "camel",
+      "desert night",
+      "stars desert",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:65097"
+    }
+   ]
+  },
+  {
+   "scene": "lhote",
+   "duration": 28.22,
+   "shots": [
+    {
+     "id": "lhote-01",
+     "type": "stock",
+     "query": "dead tree desert",
+     "queries": [
+      "acacia",
+      "dry tree",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.06,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "В тысяча девятьсот тридцать четвёртом году",
+      "data": {
+       "value": 1934,
+       "label": "Анри Лот: дерево старое, но живое",
+       "group": false
+      }
+     },
+     "pick": "pix:302057"
+    },
+    {
+     "id": "lhote-02",
+     "type": "stock",
+     "query": "acacia",
+     "queries": [
+      "dead tree desert",
+      "dry tree",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.05,
+     "pick": "pix:115916"
+    },
+    {
+     "id": "lhote-03",
+     "type": "stock",
+     "query": "dry tree",
+     "queries": [
+      "dead tree desert",
+      "acacia",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.06,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "в пятьдесят девятом году",
+      "data": {
+       "value": 1959,
+       "label": "голое, бесцветное",
+       "group": false
+      }
+     },
+     "pick": "pix:322871"
+    },
+    {
+     "id": "lhote-04",
+     "type": "stock",
+     "query": "desert",
+     "queries": [
+      "dead tree desert",
+      "acacia",
+      "dry tree",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Просто в него врезался",
+      "data": {
+       "text": "«Просто в него врезался грузовик, ехавший в Бильму»",
+       "sub": "Анри Лот"
+      }
+     },
+     "pick": "pix:198837"
+    }
+   ]
+  },
+  {
+   "scene": "trucks",
+   "duration": 24.18,
+   "shots": [
+    {
+     "id": "trucks-01",
+     "type": "stock",
+     "query": "truck desert",
+     "queries": [
+      "desert road",
+      "sand dunes",
+      "empty desert",
+      "desert",
+      "sahara",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "dry riverbed"
+     ],
+     "dur": 8.06,
+     "pick": "pix:94823"
+    },
+    {
+     "id": "trucks-02",
+     "type": "stock",
+     "query": "desert road",
+     "queries": [
+      "truck desert",
+      "sand dunes",
+      "empty desert",
+      "desert",
+      "sahara",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "dry riverbed"
+     ],
+     "dur": 8.06,
+     "pick": "pix:72091"
+    },
+    {
+     "id": "trucks-03",
+     "type": "stock",
+     "query": "sand dunes",
+     "queries": [
+      "truck desert",
+      "desert road",
+      "empty desert",
+      "desert",
+      "sahara",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:157134"
+    }
+   ]
+  },
+  {
+   "scene": "end_1973",
+   "duration": 23.86,
+   "shots": [
+    {
+     "id": "end_1973-01",
+     "type": "stock",
+     "query": "desert sunset",
+     "queries": [
+      "dead tree",
+      "desert wind",
+      "sand",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 4.77,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "В тысяча девятьсот семьдесят третьем году",
+      "data": {
+       "value": 1973,
+       "label": "дерево сломано",
+       "group": false
+      }
+     },
+     "pick": "pix:65787"
+    },
+    {
+     "id": "end_1973-02",
+     "type": "stock",
+     "query": "dead tree",
+     "queries": [
+      "desert sunset",
+      "desert wind",
+      "sand",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 4.77,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "водитель из Ливии",
+      "data": {
+       "text": "Водитель из Ливии",
+       "sub": "по слухам — пьян"
+      }
+     },
+     "pick": "pix:284563"
+    },
+    {
+     "id": "end_1973-03",
+     "type": "stock",
+     "query": "desert wind",
+     "queries": [
+      "desert sunset",
+      "dead tree",
+      "sand",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 4.77,
+     "pick": "pix:331030"
+    },
+    {
+     "id": "end_1973-04",
+     "type": "stock",
+     "query": "sand",
+     "queries": [
+      "desert sunset",
+      "dead tree",
+      "desert wind",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 4.77,
+     "pick": "pix:370582"
+    },
+    {
+     "id": "end_1973-05",
+     "type": "stock",
+     "query": "desert sunset",
+     "queries": [
+      "dead tree",
+      "desert wind",
+      "sand",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:203406"
+    }
+   ]
+  },
+  {
+   "scene": "museum",
+   "duration": 14.43,
+   "shots": [
+    {
+     "id": "museum-01",
+     "type": "stock",
+     "query": "desert road",
+     "queries": [
+      "niger",
+      "africa",
+      "dry wood",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "dry riverbed"
+     ],
+     "dur": 4.81,
+     "pick": "pix:284567"
+    },
+    {
+     "id": "museum-02",
+     "type": "stock",
+     "query": "niger",
+     "queries": [
+      "desert road",
+      "africa",
+      "dry wood",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "dry riverbed"
+     ],
+     "dur": 4.81,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Восьмого ноября",
+      "data": {
+       "text": "8 ноября 1973 · Национальный музей, Ниамей"
+      }
+     },
+     "pick": "pix:92842"
+    },
+    {
+     "id": "museum-03",
+     "type": "stock",
+     "query": "africa",
+     "queries": [
+      "desert road",
+      "niger",
+      "dry wood",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:135010"
+    }
+   ]
+  },
+  {
+   "scene": "sculpture",
+   "duration": 14.37,
+   "shots": [
+    {
+     "id": "sculpture-01",
+     "type": "stock",
+     "query": "metal",
+     "queries": [
+      "desert",
+      "agadez",
+      "mosque",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.19,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "простую металлическую скульптуру",
+      "data": {
+       "text": "Металлическая скульптура"
+      }
+     },
+     "pick": "pix:70577"
+    },
+    {
+     "id": "sculpture-02",
+     "type": "stock",
+     "query": "desert",
+     "queries": [
+      "metal",
+      "agadez",
+      "mosque",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Ещё одну копию",
+      "data": {
+       "text": "Копия — в Агадесе"
+      }
+     },
+     "pick": "pix:284560"
+    }
+   ]
+  },
+  {
+   "scene": "maps",
+   "duration": 25.38,
+   "shots": [
+    {
+     "id": "maps-01",
+     "type": "stock",
+     "query": "old map",
+     "queries": [
+      "map",
+      "compass",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 8.46,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "один к четырём миллионам",
+      "data": {
+       "text": "Карта 1 : 4 000 000",
+       "sub": "1 см = 40 км"
+      }
+     },
+     "pick": "pix:29722"
+    },
+    {
+     "id": "maps-02",
+     "type": "stock",
+     "query": "map",
+     "queries": [
+      "old map",
+      "compass",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 8.46,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Таких деревьев на этих картах было всего два",
+      "data": {
+       "text": "2 дерева на карте"
+      }
+     },
+     "pick": "pix:30088"
+    },
+    {
+     "id": "maps-03",
+     "type": "stock",
+     "query": "compass",
+     "queries": [
+      "old map",
+      "map",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:33237"
+    }
+   ]
+  },
+  {
+   "scene": "new_loneliest",
+   "duration": 29.65,
+   "shots": [
+    {
+     "id": "new_loneliest-01",
+     "type": "stock",
+     "query": "spruce",
+     "queries": [
+      "subantarctic",
+      "island coast",
+      "windy coast",
+      "albatross",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 5.39,
+     "pick": "pix:200327"
+    },
+    {
+     "id": "new_loneliest-02",
+     "type": "stock",
+     "query": "subantarctic",
+     "queries": [
+      "spruce",
+      "island coast",
+      "windy coast",
+      "albatross",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 8.09,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "ель на острове Кэмпбелл",
+      "data": {
+       "title": "Остров Кэмпбелл",
+       "center": [
+        -48.5,
+        168.5
+       ],
+       "span_km": 1300,
+       "marker": {
+        "lat": -52.54,
+        "lon": 169.15,
+        "label": "ель Ранфёрли"
+       },
+       "points": [
+        {
+         "lat": -50.7,
+         "lon": 166.1,
+         "label": "о-ва Окленд"
+        }
+       ],
+       "areas": [
+        {
+         "lat": -45.5,
+         "lon": 169.5,
+         "label": "НОВАЯ ЗЕЛАНДИЯ"
+        }
+       ]
+      }
+     },
+     "pick": "pix:36364"
+    },
+    {
+     "id": "new_loneliest-03",
+     "type": "stock",
+     "query": "island coast",
+     "queries": [
+      "spruce",
+      "subantarctic",
+      "windy coast",
+      "albatross",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 8.09,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "больше чем в двухстах двадцати",
+      "data": {
+       "value": "222+",
+       "label": "км до ближайшего дерева",
+       "unit": "км"
+      }
+     },
+     "pick": "pix:93507"
+    },
+    {
+     "id": "new_loneliest-04",
+     "type": "stock",
+     "query": "windy coast",
+     "queries": [
+      "spruce",
+      "subantarctic",
+      "island coast",
+      "albatross",
+      "desert",
+      "sahara",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "desert sunset",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:377484"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 55.07,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "acacia sunset",
+     "queries": [
+      "lone tree",
+      "desert sunset",
+      "sahara",
+      "desert night stars",
+      "dunes",
+      "camel caravan",
+      "desert",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.87,
+     "pick": "pix:284559"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "lone tree",
+     "queries": [
+      "acacia sunset",
+      "desert sunset",
+      "sahara",
+      "desert night stars",
+      "dunes",
+      "camel caravan",
+      "desert",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.87,
+     "pick": "pix:385421"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "desert sunset",
+     "queries": [
+      "acacia sunset",
+      "lone tree",
+      "sahara",
+      "desert night stars",
+      "dunes",
+      "camel caravan",
+      "desert",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.87,
+     "pick": "pix:70576"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "sahara",
+     "queries": [
+      "acacia sunset",
+      "lone tree",
+      "desert sunset",
+      "desert night stars",
+      "dunes",
+      "camel caravan",
+      "desert",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.87,
+     "pick": "pix:65096"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "desert night stars",
+     "queries": [
+      "acacia sunset",
+      "lone tree",
+      "desert sunset",
+      "sahara",
+      "dunes",
+      "camel caravan",
+      "desert",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.87,
+     "pick": "pix:390228"
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "dunes",
+     "queries": [
+      "acacia sunset",
+      "lone tree",
+      "desert sunset",
+      "sahara",
+      "desert night stars",
+      "camel caravan",
+      "desert",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": 7.87,
+     "pick": "pix:126910"
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "camel caravan",
+     "queries": [
+      "acacia sunset",
+      "lone tree",
+      "desert sunset",
+      "sahara",
+      "desert night stars",
+      "dunes",
+      "desert",
+      "sand dunes",
+      "desert dunes",
+      "dunes aerial",
+      "acacia tree savanna",
+      "lone tree savanna",
+      "umbrella thorn",
+      "serengeti tree",
+      "kenya tree",
+      "thorn tree",
+      "tree silhouette sunset",
+      "dead tree desert",
+      "namib desert",
+      "morocco desert",
+      "desert stars",
+      "sand wind",
+      "desert road",
+      "dry riverbed"
+     ],
+     "dur": "rest",
+     "pick": "pix:94820"
+    }
+   ]
+  }
+ ]
+}
