@@ -14,13 +14,22 @@ def token():
         return json.load(r)["access_token"]
 
 
+def privacy(meta):
+    """Only unlisted uploads: the public status is set by Boris by hand (CLAUDE.md)."""
+    p = meta.get("privacy", "unlisted")
+    if p != "unlisted":
+        sys.exit(f"refusing to upload with privacy {p!r}: uploads are unlisted only, Boris sets the public status himself")
+    return p
+
+
 def main(video, meta_path, thumb):
     meta = json.load(open(meta_path, encoding="utf-8"))
+    status = privacy(meta)
     tok = token()
     body = {
         "snippet": {"title": meta["title"], "description": meta["description"], "tags": meta.get("tags", []),
                     "categoryId": meta.get("categoryId", "27"), "defaultLanguage": "ru", "defaultAudioLanguage": "ru"},
-        "status": {"privacyStatus": meta.get("privacy", "unlisted"), "selfDeclaredMadeForKids": False,
+        "status": {"privacyStatus": status, "selfDeclaredMadeForKids": False,
                    "containsSyntheticMedia": True},
     }
     size = os.path.getsize(video)
