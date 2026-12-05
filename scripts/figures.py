@@ -549,11 +549,55 @@ def cells_compare(p):
     return img
 
 
+# ---------------------------------------------------------------- 010 Tenere tree
+def well_section(p):
+    """Cross-section: sand, the 1939 well, acacia roots down to water at 33-36 m; a 10-storey building for scale. SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    top, bottom = 370, 1010   # ground level, 40 m
+    m = (bottom - top) / 40.0
+    d.rectangle([0, top, W, bottom + 40], fill=(176, 140, 92, 255))
+    for k in range(0, 40, 4):
+        y = top + k * m
+        d.line([(0, y), (W, y)], fill=(160, 124, 80, 120), width=2)
+    wy = top + 33 * m
+    d.rectangle([0, wy, W, bottom + 40], fill=(60, 96, 140, 255))
+    ctext(d, (1500, wy + 50), "вода · 33–36 м", font("sans_bold", 40), C["text"])
+    # tree on the surface + roots
+    tx = 760
+    d.rectangle([tx - 14, top - 120, tx + 14, top], fill=(90, 64, 40, 255))
+    d.ellipse([tx - 170, top - 210, tx + 170, top - 110], fill=(96, 120, 60, 255))
+    rng = np.random.default_rng(9)
+    for k in range(7):
+        x, y = tx, top
+        pts = [(x, y)]
+        while y < wy + 20:
+            y += rng.uniform(25, 45)
+            x += rng.uniform(-28, 28) + (k - 3) * 3
+            pts.append((x, y))
+        d.line(pts, fill=(110, 76, 46, 255), width=7 - k % 3, joint="curve")
+    # well
+    wx = 1080
+    d.rectangle([wx - 40, top, wx + 40, wy + 30], fill=(40, 30, 24, 255), outline=(220, 200, 160, 255), width=4)
+    ctext(d, (wx + 230, top + 120), "колодец 1939 года", font("sans_bold", 36), C["deep"])
+    # 10-storey building for scale (~30 m)
+    bx, bw = 300, 120
+    d.rectangle([bx, top, bx + bw, top + 30 * m], fill=(*C["muted"], 90), outline=(*C["deep"], 220), width=3)
+    for f in range(1, 10):
+        y = top + f * 3 * m
+        d.line([(bx, y), (bx + bw, y)], fill=(*C["deep"], 140), width=2)
+    ctext(d, (bx + bw / 2, top + 30 * m + 34), "10-этажный дом ≈ 30 м", font("sans_bold", 30), C["deep"])
+    _title(d, "Корни дерева Тенере дотянулись до воды", 80)
+    _note(d, "схема, пропорции условные; дом — для сравнения глубины")
+    return img
+
+
 FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery, "spider_eyes": spider_eyes, "night_timeline": night_timeline,
            "spider_vs_rat": spider_vs_rat, "sleep_stages": sleep_stages, "betelgeuse_companion": betelgeuse_companion,
            "betelgeuse_dust": betelgeuse_dust, "brightness_dip": brightness_dip, "two_rhythms": two_rhythms,
            "dice_tiles": dice_tiles, "ceramic_bomb": ceramic_bomb,
-           "bone_section": bone_section, "heme_molecule": heme_molecule, "cells_compare": cells_compare}
+           "bone_section": bone_section, "heme_molecule": heme_molecule, "cells_compare": cells_compare,
+           "well_section": well_section}
 
 
 def make(name, out, **params):
