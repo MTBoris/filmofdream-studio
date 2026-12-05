@@ -493,7 +493,7 @@ def bone_section(p):
         el = el.rotate(ang)
         img.paste(el, (int(x - 30), int(y - 30)), el)
     d = ImageDraw.Draw(img, "RGBA")
-    f, fs = font("sans_bold", 38), font("sans", 30)
+    f = font("sans_bold", 38)
     ctext(d, (cx, 980), "каналы, где проходили сосуды", f, C["text"])
     ctext(d, (zx, 980), "овальные структуры внутри канала", f, C["accent"])
     _note(d, "схема, не микроснимок из статьи; размеры условные")
