@@ -8,6 +8,7 @@ Style: palette and fonts from design/tokens.json (same as the overlays). Every f
 the shot that shows it carries a label (СХЕМА / ГРАФИКА / ИЛЛЮСТРАЦИЯ) in the storyboard.
 """
 import json
+import math
 import os
 import sys
 
@@ -105,7 +106,64 @@ def collar_plate(p):
     return img
 
 
-FIGURES = {"collar_plate": collar_plate}
+# ---------------------------------------------------------------- 005 Hessdalen
+def valley_battery(p):
+    """Monari's 2014 hypothesis as a schema: two slopes = two electrodes, the river with acid from the mine = electrolyte."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    # slopes (cross-section of the valley)
+    left = [(0, 330), (260, 360), (520, 470), (760, 700), (860, 800), (860, 900), (0, 900)]
+    right = [(1060, 800), (1160, 690), (1400, 470), (1660, 370), (1920, 340), (1920, 900), (1060, 900)]
+    d.polygon(left, fill=(88, 74, 64, 255))
+    d.polygon(right, fill=(70, 86, 78, 255))
+    # ore speckles: iron/zinc (left, rust + grey), copper (right, green-blue)
+    rng = np.random.default_rng(7)
+    for _ in range(420):
+        x, y = rng.uniform(40, 760), rng.uniform(420, 890)
+        if y > 330 + (x / 760) * 420:
+            c = (176, 96, 58, 230) if rng.random() < 0.6 else (170, 176, 182, 230)
+            d.ellipse([x - 4, y - 3, x + 4, y + 3], fill=c)
+    for _ in range(420):
+        x, y = rng.uniform(1160, 1880), rng.uniform(420, 890)
+        if y > 340 + ((1920 - x) / 760) * 420:
+            d.ellipse([x - 4, y - 3, x + 4, y + 3], fill=(84, 186, 160, 230))
+    # river
+    d.polygon([(860, 800), (1060, 800), (1060, 900), (860, 900)], fill=(46, 92, 140, 255))
+    d.rectangle([860, 800, 1060, 812], fill=(120, 170, 220, 255))
+    f, fs, ft = font("sans_bold", 40), font("sans", 30), font("serif", 56)
+    ctext(d, (W / 2, 120), "Долина как батарейка — гипотеза Ядера Монари (2014)", ft, C["text"])
+    ctext(d, (330, 560), "железо + цинк", f, C["text"])
+    ctext(d, (330, 610), "электрод 1", fs, C["muted"])
+    ctext(d, (1590, 560), "медь", f, C["text"])
+    ctext(d, (1590, 610), "электрод 2", fs, C["muted"])
+    ctext(d, (960, 950), "река Хесья", f, C["text"])
+    ctext(d, (960, 1000), "электролит: серная кислота из старого рудника", fs, C["muted"])
+    # current: an arc of arrows from one slope to the other over the valley
+    pts = [(560 + 800 * t, 430 - 230 * math.sin(math.pi * t)) for t in np.linspace(0, 1, 60)]
+    d.line(pts, fill=(*C["accent"], 255), width=6, joint="curve")
+    for t in (0.25, 0.5, 0.75):
+        i = int(t * 59)
+        (x0, y0), (x1, y1) = pts[i - 1], pts[i + 1]
+        a = math.atan2(y1 - y0, x1 - x0)
+        x, y = pts[i]
+        tip = [(x + 22 * math.cos(a), y + 22 * math.sin(a)), (x + 14 * math.cos(a + 2.5), y + 14 * math.sin(a + 2.5)),
+               (x + 14 * math.cos(a - 2.5), y + 14 * math.sin(a - 2.5))]
+        d.polygon(tip, fill=(*C["accent"], 255))
+    ctext(d, (640, 290), "ток", fs, C["accent"])
+    # lamp at the top of the arc
+    lx, ly = 960, 200
+    glow = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(glow).ellipse([lx - 70, ly - 70, lx + 70, ly + 70], fill=150)
+    glow = glow.filter(ImageFilter.GaussianBlur(30))
+    img.paste(Image.new("RGB", (W, H), (255, 226, 150)), (0, 0), glow)
+    d = ImageDraw.Draw(img, "RGBA")
+    d.ellipse([lx - 26, ly - 40, lx + 26, ly + 12], fill=(255, 236, 170, 255), outline=(255, 250, 220, 255), width=3)
+    d.rectangle([lx - 14, ly + 10, lx + 14, ly + 30], fill=(150, 150, 150, 255))
+    ctext(d, (W / 2, 1050), "схема упрощена: масштаб и состав пород условные", font("sans", 24), C["muted"])
+    return img
+
+
+FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery}
 
 
 def make(name, out, **params):

@@ -1,0 +1,665 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 005 Hessdalen lights. Overlays only with facts from the table in script.md. The lights themselves are ONLY a code illustration (glow-orb) over real night footage, every such shot is labelled ИЛЛЮСТРАЦИЯ. Aurora is background only, never captioned as the Hessdalen lights. No photos from the project's sites.",
+ "stock_profile": "winter-night",
+ "max_shot": 7.5,
+ "fallback": [
+  "winter night",
+  "snowy forest",
+  "night sky",
+  "snow valley",
+  "norway winter",
+  "stars"
+ ],
+ "shots": {
+  "hook-02": {
+   "query": "winter valley night",
+   "queries": [
+    "snowy forest night",
+    "night sky forest",
+    "winter night"
+   ],
+   "label": "ИЛЛЮСТРАЦИЯ"
+  },
+  "hook-03": {
+   "query": "night sky forest",
+   "queries": [
+    "snowy mountains night",
+    "winter night",
+    "night sky"
+   ],
+   "label": "ИЛЛЮСТРАЦИЯ"
+  },
+  "laser-02": {
+   "query": "night forest",
+   "queries": [
+    "winter night",
+    "night sky forest",
+    "snowy forest night"
+   ],
+   "label": "ИЛЛЮСТРАЦИЯ"
+  },
+  "properties-04": {
+   "query": "snowy forest night",
+   "queries": [
+    "winter night",
+    "night forest",
+    "night valley"
+   ],
+   "label": "ИЛЛЮСТРАЦИЯ"
+  },
+  "battery-03": {
+   "type": "image",
+   "asset_id": "valley_battery",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  }
+ },
+ "scenes": {
+  "hook": {
+   "queries": [
+    "snowy forest night",
+    "winter valley night",
+    "night sky forest",
+    "snowy mountains night"
+   ],
+   "grade": {
+    "saturation": 0.7,
+    "cool": 0.08
+   },
+   "overlays": [
+    {
+     "template": "glow-orb",
+     "cue": "Над лесом медленно плывёт",
+     "data": {
+      "x": 760,
+      "y": 360,
+      "drift": [
+       260,
+       -40
+      ],
+      "r": 22
+     }
+    },
+    {
+     "template": "glow-orb",
+     "cue": "Потом срывается с места",
+     "data": {
+      "x": 900,
+      "y": 330,
+      "drift": [
+       1300,
+       -260
+      ],
+      "r": 20,
+      "dart": true
+     }
+    }
+   ]
+  },
+  "hook_count": {
+   "queries": [
+    "radar",
+    "radar antenna",
+    "winter night",
+    "snowy valley"
+   ],
+   "grade": {
+    "saturation": 0.7,
+    "cool": 0.08
+   },
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "до двадцати раз в неделю",
+     "data": {
+      "value": 20,
+      "label": "раз в неделю — в начале 1980-х",
+      "prefix": "до "
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "norway valley winter",
+    "starry sky",
+    "aurora",
+    "snowy forest",
+    "night sky"
+   ],
+   "grade": {
+    "saturation": 0.7,
+    "cool": 0.08
+   }
+  },
+  "valley": {
+   "queries": [
+    "norway valley",
+    "snowy valley",
+    "mountain river winter",
+    "spruce forest snow",
+    "norway winter"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Хессдален маленькая долина",
+     "data": {
+      "title": "Норвегия · Трёнделаг",
+      "center": [
+       63.2,
+       11.4
+      ],
+      "span_km": 560,
+      "borders": true,
+      "lakes": true,
+      "marker": {
+       "lat": 62.8,
+       "lon": 11.18,
+       "label": "долина Хессдален"
+      },
+      "points": [
+       {
+        "lat": 62.57,
+        "lon": 11.38,
+        "label": "Рёрос"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 64.2,
+        "lon": 9.6,
+        "label": "НОРВЕГИЯ"
+       },
+       {
+        "lat": 63.0,
+        "lon": 14.3,
+        "label": "ШВЕЦИЯ"
+       }
+      ],
+      "note": "≈40 км к северу от Рёроса"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "около ста сорока человек",
+     "data": {
+      "value": "≈140",
+      "label": "жителей"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "на высоте около семисот метров",
+     "data": {
+      "value": "≈700",
+      "label": "над уровнем моря",
+      "unit": "м"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "около двенадцати километров",
+     "data": {
+      "value": 12,
+      "label": "длина долины",
+      "unit": "км"
+     }
+    }
+   ]
+  },
+  "old_reports": {
+   "queries": [
+    "winter night",
+    "snowy cabin night",
+    "night sky stars",
+    "frozen lake night"
+   ],
+   "grade": {
+    "saturation": 0.7,
+    "cool": 0.08
+   },
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "с тридцатых годов",
+     "data": {
+      "text": "С 1930-х",
+      "sub": "рассказы о странных огнях"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "в декабре тысяча девятьсот восемьдесят первого",
+     "data": {
+      "text": "Декабрь 1981",
+      "sub": "начало волны"
+     }
+    }
+   ]
+  },
+  "wave": {
+   "queries": [
+    "night forest",
+    "winter night sky",
+    "snowy hills night",
+    "night valley",
+    "moonlight snow"
+   ],
+   "grade": {
+    "saturation": 0.7,
+    "cool": 0.08
+   },
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Пятнадцать двадцать раз в неделю",
+     "data": {
+      "value": [
+       15,
+       20
+      ],
+      "label": "раз в неделю"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Иногда вспыхивали",
+     "data": {
+      "text": "От секунд до часа",
+      "sub": "столько держались огни"
+     }
+    }
+   ]
+  },
+  "tourists": {
+   "queries": [
+    "snowy road night",
+    "winter night forest",
+    "starry sky winter",
+    "night snow"
+   ],
+   "grade": {
+    "saturation": 0.7,
+    "cool": 0.08
+   }
+  },
+  "project": {
+   "queries": [
+    "telescope night",
+    "camera tripod night",
+    "snowy mountains",
+    "winter evening"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "В тысяча девятьсот восемьдесят третьем году",
+     "data": {
+      "value": 1983,
+      "label": "«Проект Хессдален»",
+      "group": false
+     }
+    }
+   ]
+  },
+  "field_1984": {
+   "queries": [
+    "radar",
+    "seismograph",
+    "compass",
+    "snowy slope",
+    "winter night"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Двадцать первого января",
+     "data": {
+      "text": "21.01–26.02.1984",
+      "sub": "40 участников"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "С собой у них радар",
+     "data": {
+      "text": "Радар · сейсмограф · магнитометр",
+      "sub": "счётчик Гейгера · анализатор спектра · фотокамеры"
+     }
+    }
+   ]
+  },
+  "results": {
+   "queries": [
+    "oscilloscope",
+    "measuring instrument",
+    "compass needle",
+    "night sky"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "пятьдесят три явления",
+     "data": {
+      "value": 53,
+      "label": "явления за полевой сезон"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "примерно в сорока процентах",
+     "data": {
+      "value": 40,
+      "label": "случаев: пульсации магнитного поля",
+      "unit": "%"
+     }
+    }
+   ]
+  },
+  "radar": {
+   "queries": [
+    "radar screen",
+    "radar",
+    "radar antenna",
+    "night sky"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "около тридцати тысяч километров в час",
+     "data": {
+      "value": "≈30 000",
+      "label": "по данным радара · 1984",
+      "unit": "км/ч"
+     }
+    }
+   ]
+  },
+  "laser": {
+   "queries": [
+    "laser",
+    "laser beam",
+    "laboratory laser",
+    "night forest"
+   ],
+   "overlays": [
+    {
+     "template": "glow-orb",
+     "cue": "Один огонь мигал",
+     "data": {
+      "x": 960,
+      "y": 380,
+      "r": 20,
+      "blink": 1.0
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "в два раза чаще",
+     "data": {
+      "value": "×2",
+      "label": "мигание после лазера"
+     }
+    }
+   ]
+  },
+  "decline": {
+   "queries": [
+    "summer night norway",
+    "midnight sun",
+    "norway summer valley",
+    "summer night"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "около двадцати в год",
+     "data": {
+      "value": "≈20",
+      "label": "в год — вместо 20 в неделю"
+     }
+    }
+   ]
+  },
+  "station": {
+   "queries": [
+    "weather station",
+    "security camera",
+    "antenna",
+    "snowy mountain",
+    "observatory"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "В тысяча девятьсот девяносто восьмом году",
+     "data": {
+      "value": 1998,
+      "label": "автоматическая станция наблюдения",
+      "group": false
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Работают с ней инженеры",
+     "data": {
+      "text": "Эстфолл + CNR (Италия)",
+      "sub": "университетский колледж и Национальный совет по исследованиям"
+     }
+    }
+   ]
+  },
+  "triangle": {
+   "queries": [
+    "video camera night",
+    "rocks",
+    "stones",
+    "granite rock",
+    "night sky"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "в девяносто седьмом и девяносто восьмом",
+     "data": {
+      "text": "1997–1998",
+      "sub": "огни выстроились пирамидой"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "В две тысячи четвёртом",
+     "data": {
+      "value": 2004,
+      "label": "камни радиоактивнее обычного",
+      "group": false
+     }
+    }
+   ]
+  },
+  "properties": {
+   "queries": [
+    "winter night",
+    "snowy forest",
+    "night sky",
+    "winter evening"
+   ],
+   "grade": {
+    "saturation": 0.7,
+    "cool": 0.08
+   },
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Чаще их видят зимой",
+     "data": {
+      "text": "Чаще зимой",
+      "sub": "но бывает и днём"
+     }
+    },
+    {
+     "template": "glow-orb",
+     "cue": "Иногда это центральный белый шар",
+     "data": {
+      "x": 960,
+      "y": 420,
+      "r": 26,
+      "satellites": [
+       {
+        "angle": 30,
+        "dist": 170
+       },
+       {
+        "angle": 150,
+        "dist": 150
+       },
+       {
+        "angle": 260,
+        "dist": 130
+       }
+      ]
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "примерно в пять тысяч градусов",
+     "data": {
+      "value": "≈5000",
+      "label": "оценка по спектру свечения",
+      "unit": "K"
+     }
+    }
+   ]
+  },
+  "mistakes": {
+   "queries": [
+    "car headlights night",
+    "road night",
+    "airplane night",
+    "bright stars",
+    "mirage"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "некоторые оказались фарами",
+     "data": {
+      "text": "Фары · самолёты · звёзды · миражи",
+      "sub": "часть огней объяснили"
+     }
+    }
+   ]
+  },
+  "dust": {
+   "queries": [
+    "dust",
+    "rock",
+    "minerals",
+    "spectrum",
+    "prism"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Анализ спектра показал",
+     "data": {
+      "text": "2007 · кислород, водород, титан",
+      "sub": "версия: горящая пыль; в горах есть скандий"
+     }
+    }
+   ]
+  },
+  "plasma": {
+   "queries": [
+    "quartz crystal",
+    "crystal",
+    "granite",
+    "rock",
+    "mountain"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "В две тысячи десятом году",
+     "data": {
+      "value": 2010,
+      "label": "версия: радон и пылевая плазма",
+      "group": false
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Это называется пьезоэлектричество",
+     "data": {
+      "text": "Пьезоэлектричество",
+      "sub": "сжатый кварц даёт заряд"
+     }
+    }
+   ]
+  },
+  "battery": {
+   "queries": [
+    "mountain valley winter",
+    "battery",
+    "snowy valley",
+    "winter river",
+    "abandoned mine",
+    "light bulb"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "А в две тысячи четырнадцатом",
+     "data": {
+      "value": 2014,
+      "label": "гипотеза Ядера Монари: долина-батарейка",
+      "group": false
+     }
+    }
+   ]
+  },
+  "critic": {
+   "queries": [
+    "ice",
+    "frozen",
+    "snow",
+    "winter night"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Холодная плазма",
+     "data": {
+      "text": "«Холодная плазма — для меня почти как горячий лёд»",
+      "sub": "Бьёрн Самсет, физик"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "aurora",
+    "night sky norway",
+    "winter valley",
+    "snowy forest night",
+    "stars timelapse",
+    "norway mountains"
+   ],
+   "grade": {
+    "saturation": 0.7,
+    "cool": 0.08
+   },
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Честный ответ",
+     "data": {
+      "text": "Ответа пока нет",
+      "sub": "но все серьёзные версии ищут причину в самой долине"
+     }
+    }
+   ]
+  }
+ }
+}
