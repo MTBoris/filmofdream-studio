@@ -1,0 +1,44 @@
+name: Veo reconstructions (pilot, $30/month cap)
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "Episode folder", required: true}
+      storyboard: {description: "Storyboard file in the episode", default: "storyboard.json"}
+      generate: {description: "yes = reserve + generate (costs money, within the cap); no = plan only", default: "no"}
+permissions:
+  contents: write
+concurrency: veo-ledger   # one run at a time: the ledger in data/veo_spend.json is the cap
+jobs:
+  veo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      EP: ${{ inputs.episode }}
+      SB: ${{ inputs.episode }}/${{ inputs.storyboard }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: bash scripts/install_ffmpeg.sh
+      - name: Which optional keys exist (prints only yes/no)
+        run: |
+          echo "GEMINI_API_KEY set: $([ -n "$GEMINI_API_KEY" ] && echo yes || echo no)"
+      - run: python scripts/veo.py status
+      - name: Plan (cost + cap check)
+        run: python scripts/veo.py plan "$SB" "$EP"
+      - name: Reserve in the ledger and push it BEFORE any paid request
+        if: inputs.generate == 'yes'
+        run: |
+          python scripts/veo.py plan "$SB" "$EP" --reserve
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add data/veo_spend.json
+          git diff --cached --quiet || { git commit -m "Veo: reserve for $EP" && bash scripts/git_push_retry.sh; }
+      - name: Generate (only reserved shots)
+        if: inputs.generate == 'yes'
+        run: python scripts/veo.py generate "$SB" "$EP"
+      - name: Save clips + ledger
+        if: always() && inputs.generate == 'yes'
+        run: |
+          git add data/veo_spend.json "$EP/assets/veo" 2>/dev/null || true
+          git diff --cached --quiet || { git commit -m "Veo: clips for $EP" && bash scripts/git_push_retry.sh; }
