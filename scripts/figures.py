@@ -285,8 +285,130 @@ def sleep_stages(p):
     return img
 
 
+# ---------------------------------------------------------------- 007 Betelgeuse
+def _star(d, img, cx, cy, r, inner=(255, 120, 60), outer=(150, 30, 20)):
+    """A star disc as a SCHEMA (radial gradient, soft glow), not a photo."""
+    glow = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(glow).ellipse([cx - r * 1.35, cy - r * 1.35, cx + r * 1.35, cy + r * 1.35], fill=120)
+    glow = glow.filter(ImageFilter.GaussianBlur(r * 0.25))
+    img.paste(Image.new("RGB", (W, H), outer), (0, 0), glow)
+    yy, xx = np.mgrid[int(cy - r):int(cy + r), int(cx - r):int(cx + r)]
+    dd = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2) / r
+    a = (dd <= 1).astype(float)
+    col = np.array(inner)[None, None, :] * (1 - dd[..., None] ** 2 * 0.55) + np.array(outer)[None, None, :] * (dd[..., None] ** 2 * 0.55)
+    reg = np.asarray(img).astype(float)
+    sub = reg[int(cy - r):int(cy + r), int(cx - r):int(cx + r)]
+    sub[:] = sub * (1 - a[..., None]) + col * a[..., None]
+    return Image.fromarray(np.clip(reg, 0, 255).astype(np.uint8), "RGB")
+
+
+def betelgeuse_companion(p):
+    """Betelgeuse and its probable companion (Siwarha): red giant, small blue-white star, orbit of about 6 years. SCHEMA."""
+    img = background()
+    img = _star(None, img, 860, 560, 300)
+    d = ImageDraw.Draw(img, "RGBA")
+    # orbit (ellipse seen at an angle): just over 2 radii of the giant
+    ox, oy, a, b = 860, 560, 680, 200
+    d.ellipse([ox - a, oy - b, ox + a, oy + b], outline=(*C["text"], 150), width=3)
+    cx, cy = ox + a * math.cos(math.radians(-25)), oy + b * math.sin(math.radians(-25))
+    d.ellipse([cx - 22, cy - 22, cx + 22, cy + 22], fill=(210, 230, 255, 255))
+    glow = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(glow).ellipse([cx - 60, cy - 60, cx + 60, cy + 60], fill=140)
+    img.paste(Image.new("RGB", (W, H), (170, 200, 255)), (0, 0), glow.filter(ImageFilter.GaussianBlur(25)))
+    d = ImageDraw.Draw(img, "RGBA")
+    f, fs = font("sans_bold", 40), font("sans", 30)
+    ctext(d, (cx, cy - 130), "Сиварха", f, C["text"])
+    ctext(d, (cx, cy - 82), "спутник · ≈1,5 массы Солнца", fs, C["muted"])
+    ctext(d, (860, 940), "Бетельгейзе · красный сверхгигант", f, C["text"])
+    d.text((ox - a - 10, oy + b + 30), "оборот ≈ 6 лет", font=fs, fill=C["muted"])
+    _note(d, "схема, масштаб условный")
+    return img
+
+
+def betelgeuse_dust(p):
+    """Great Dimming: a dust cloud covered about a quarter of the visible surface (southern part). SCHEMA."""
+    img = background()
+    img = _star(None, img, 960, 560, 330)
+    d = ImageDraw.Draw(img, "RGBA")
+    cloud = Image.new("L", (W, H), 0)
+    cd = ImageDraw.Draw(cloud)
+    rng = np.random.default_rng(11)
+    for _ in range(70):
+        x, y = rng.uniform(720, 1200), rng.uniform(720, 900)
+        r = rng.uniform(40, 90)
+        cd.ellipse([x - r, y - r * 0.7, x + r, y + r * 0.7], fill=int(rng.uniform(150, 230)))
+    disc = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(disc).ellipse([960 - 330, 560 - 330, 960 + 330, 560 + 330], fill=255)
+    cloud = Image.fromarray((np.asarray(cloud.filter(ImageFilter.GaussianBlur(18))).astype(float) * np.asarray(disc) / 255).astype(np.uint8))
+    img.paste(Image.new("RGB", (W, H), (40, 18, 14)), (0, 0), cloud)
+    d = ImageDraw.Draw(img, "RGBA")
+    f = font("sans_bold", 40)
+    d.line([(1220, 820), (1420, 900)], fill=(*C["text"], 200), width=3)
+    d.text((1430, 880), "облако пыли", font=f, fill=C["text"])
+    d.text((1430, 930), "закрыло ≈ ¼ поверхности", font=font("sans", 30), fill=C["muted"])
+    _title(d, "Великое потускнение, 2019–2020", 100)
+    _note(d, "схема по данным телескопа «Хаббл» (NASA, 2020)")
+    return img
+
+
+def brightness_dip(p):
+    """Brightness of Betelgeuse, autumn 2019 - spring 2020: down by more than two thirds by mid-February, back by April. SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Блеск Бетельгейзе, 2019–2020")
+    x0, x1, y0, y1 = 260, 1700, 260, 840
+    d.line([(x0, y1), (x1, y1)], fill=(*C["muted"], 255), width=3)
+    d.line([(x0, y0), (x0, y1)], fill=(*C["muted"], 255), width=3)
+    months = ["сен", "окт", "ноя", "дек", "янв", "фев", "мар", "апр", "май"]
+    fs = font("sans", 28)
+    for i, m in enumerate(months):
+        x = x0 + (x1 - x0) * i / (len(months) - 1)
+        ctext(d, (x, y1 + 40), m, fs, C["muted"])
+    ctext(d, (x0 + (x1 - x0) * 1.5 / 8, y1 + 82), "2019", fs, C["muted"])
+    ctext(d, (x0 + (x1 - x0) * 5.5 / 8, y1 + 82), "2020", fs, C["muted"])
+    def level(t):   # 1 = normal, 0.32 = minimum (mid-February), back by April
+        if t < 1.0:
+            return 1.0
+        if t < 5.5:
+            return 1.0 - 0.68 * math.sin((t - 1.0) / 4.5 * math.pi / 2) ** 1.6
+        if t < 7.0:
+            return 0.32 + 0.68 * math.sin((t - 5.5) / 1.5 * math.pi / 2) ** 1.2
+        return 1.0
+    pts = [(x0 + (x1 - x0) * t / 8, y1 - (y1 - y0) * 0.92 * level(t)) for t in np.linspace(0, 8, 200)]
+    d.line(pts, fill=(*C["accent"], 255), width=7)
+    d.text((x0 - 20, y1 - (y1 - y0) * 0.92), "обычный блеск", font=fs, fill=C["muted"], anchor="rm")
+    xm, ym = x0 + (x1 - x0) * 5.5 / 8, y1 - (y1 - y0) * 0.92 * 0.32
+    d.text((xm, ym + 40), "−⅔ блеска", font=font("sans_bold", 44), fill=C["text"], anchor="mt")
+    _note(d, "схема по данным NASA (Hubble, 2020); форма кривой упрощена")
+    return img
+
+
+def two_rhythms(p):
+    """Two rhythms of brightness: ~420 days (pulsation) and ~6 years (long secondary period). SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Два ритма яркости Бетельгейзе")
+    x0, x1 = 200, 1720
+    years = 18
+    fs, f = font("sans", 28), font("sans_bold", 38)
+    for row, (label, per, col) in enumerate((("≈ 420 дней", 420 / 365.25, C["accent"]), ("≈ 6 лет", 6.0, C["text"]))):
+        yc = 420 + row * 300
+        pts = [(x0 + (x1 - x0) * t / years, yc - 90 * math.sin(2 * math.pi * t / per)) for t in np.linspace(0, years, 900)]
+        d.line(pts, fill=(*col, 255), width=6)
+        d.text((x0, yc - 150), label, font=f, fill=col)
+    d.line([(x0, 900), (x1, 900)], fill=(*C["muted"], 180), width=2)
+    for yv in range(0, years + 1, 3):
+        x = x0 + (x1 - x0) * yv / years
+        d.line([(x, 895), (x, 910)], fill=(*C["muted"], 180), width=2)
+        ctext(d, (x, 940), str(yv), fs, C["muted"])
+    d.text((x1 + 20, 940), "лет", font=fs, fill=C["muted"], anchor="lm")
+    _note(d, "схема: амплитуды условные")
+    return img
+
+
 FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery, "spider_eyes": spider_eyes, "night_timeline": night_timeline,
-           "spider_vs_rat": spider_vs_rat, "sleep_stages": sleep_stages}
+           "spider_vs_rat": spider_vs_rat, "sleep_stages": sleep_stages, "betelgeuse_companion": betelgeuse_companion,
+           "betelgeuse_dust": betelgeuse_dust, "brightness_dip": brightness_dip, "two_rhythms": two_rhythms}
 
 
 def make(name, out, **params):

@@ -1,0 +1,499 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 007 Betelgeuse. Overlays only with facts from the table in script.md. The star and its companion are ONLY code schemas (assets/, labelled СХЕМА): no artist impressions, no ESO/NASA/Gemini images. Real night-sky footage is never captioned as Betelgeuse unless it is Orion. The 'beyond Jupiter's orbit' line is not illustrated: 700 solar radii = 3.3 AU < Jupiter's 5.2 AU (flagged in HANDOFF).",
+ "stock_profile": "night-sky",
+ "max_shot": 7.5,
+ "fallback": [
+  "night sky",
+  "starry sky",
+  "stars timelapse",
+  "milky way",
+  "night sky timelapse",
+  "stars"
+ ],
+ "shots": {
+  "hook_panic-03": {
+   "type": "image",
+   "asset_id": "betelgeuse_companion",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "dimming-02": {
+   "type": "image",
+   "asset_id": "brightness_dip",
+   "motion": "pan-right",
+   "label": "СХЕМА"
+  },
+  "hubble-02": {
+   "type": "image",
+   "asset_id": "betelgeuse_dust",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "rhythms-02": {
+   "type": "image",
+   "asset_id": "two_rhythms",
+   "motion": "pan-right",
+   "label": "СХЕМА"
+  },
+  "companion-02": {
+   "type": "image",
+   "asset_id": "betelgeuse_companion",
+   "motion": "pull-out",
+   "label": "СХЕМА"
+  }
+ },
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "starry sky",
+    "night sky timelapse",
+    "stars"
+   ],
+   "grade": {
+    "saturation": 0.85,
+    "cool": 0.04
+   },
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Осенью две тысячи девятнадцатого года",
+     "data": {
+      "text": "Октябрь 2019 → февраль 2020",
+      "sub": "звезда теряет больше ⅔ блеска"
+     }
+    }
+   ]
+  },
+  "hook_panic": {
+   "queries": [
+    "night sky",
+    "stars timelapse",
+    "milky way",
+    "observatory night"
+   ],
+   "grade": {
+    "saturation": 0.85,
+    "cool": 0.04
+   }
+  },
+  "hook_question": {
+   "queries": [
+    "orion",
+    "orion constellation",
+    "night sky stars",
+    "milky way timelapse",
+    "starry night"
+   ],
+   "grade": {
+    "saturation": 0.85,
+    "cool": 0.04
+   }
+  },
+  "orion": {
+   "queries": [
+    "orion",
+    "orion constellation",
+    "winter night sky",
+    "stars",
+    "starry sky"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "десятая по яркости звезда",
+     "data": {
+      "value": "10-я",
+      "label": "по яркости звезда ночного неба · ближайший красный сверхгигант"
+     }
+    }
+   ]
+  },
+  "name": {
+   "queries": [
+    "desert night sky",
+    "night sky",
+    "stars"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "рука аль Джауза",
+     "data": {
+      "text": "«Рука аль-Джауза»",
+      "sub": "так обычно переводят арабское имя звезды"
+     }
+    }
+   ]
+  },
+  "size": {
+   "queries": [
+    "sun",
+    "sunset sun",
+    "solar system",
+    "night sky"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "примерно в семьсот раз",
+     "data": {
+      "value": "≈700",
+      "label": "радиусов Солнца"
+     }
+    }
+   ]
+  },
+  "distance": {
+   "queries": [
+    "milky way",
+    "starry sky",
+    "gothic cathedral",
+    "night sky timelapse"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "примерно в шестистах-семистах",
+     "data": {
+      "value": [
+       600,
+       700
+      ],
+      "label": "оценки расходятся",
+      "unit": "св. лет"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "покинул её около семисот лет назад",
+     "data": {
+      "text": "Этот свет ушёл ~700 лет назад"
+     }
+    }
+   ]
+  },
+  "giant_life": {
+   "queries": [
+    "stars timelapse",
+    "night sky",
+    "milky way",
+    "star trails"
+   ]
+  },
+  "dimming": {
+   "queries": [
+    "night sky",
+    "starry sky",
+    "stars"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "в октябре две тысячи девятнадцатого",
+     "data": {
+      "text": "Октябрь 2019",
+      "sub": "звезда начала тускнеть"
+     }
+    }
+   ]
+  },
+  "hubble": {
+   "queries": [
+    "cloud covering sun",
+    "sun behind clouds",
+    "clouds sun",
+    "night sky"
+   ]
+  },
+  "recovery": {
+   "queries": [
+    "sunrise",
+    "sun clouds",
+    "night sky timelapse",
+    "stars"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "К апрелю двадцатого года",
+     "data": {
+      "text": "Апрель 2020",
+      "sub": "обычная яркость вернулась"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "в тридцать миллионов раз",
+     "data": {
+      "value": "30 млн",
+      "label": "раз быстрее Солнца теряет вещество"
+     }
+    }
+   ]
+  },
+  "rhythms": {
+   "queries": [
+    "night sky timelapse",
+    "stars",
+    "star trails",
+    "milky way"
+   ]
+  },
+  "prediction": {
+   "queries": [
+    "observatory",
+    "telescope",
+    "night sky",
+    "starry sky"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "больше чем за сто лет",
+     "data": {
+      "value": "100+",
+      "label": "лет наблюдений"
+     }
+    }
+   ]
+  },
+  "why_hard": {
+   "queries": [
+    "firefly",
+    "spotlight",
+    "lighthouse night",
+    "night sky"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "почти в двести пятьдесят раз",
+     "data": {
+      "value": "≈250",
+      "label": "раз тусклее Бетельгейзе (≈6 звёздных величин)"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Его пытались найти",
+     "data": {
+      "text": "«Хаббл» · «Чандра»",
+      "sub": "ультрафиолет и рентген — безрезультатно"
+     }
+    }
+   ]
+  },
+  "gemini": {
+   "queries": [
+    "observatory",
+    "telescope dome",
+    "mauna kea",
+    "mountain above clouds",
+    "observatory night"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Стив Хоуэлл",
+     "data": {
+      "text": "Стив Хоуэлл · NASA Ames"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "восьмиметровый телескоп",
+     "data": {
+      "text": "«Джемини Норт» · 8,1 м · Мауна-Кеа",
+      "sub": "спекл-камера ‘Alopeke"
+     }
+    }
+   ]
+  },
+  "found": {
+   "queries": [
+    "night sky",
+    "stars timelapse",
+    "milky way",
+    "starry sky"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "в июле две тысячи двадцать пятого",
+     "data": {
+      "text": "Июль 2025",
+      "sub": "спутник найден там, где его предсказывали"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Ему дали имя",
+     "data": {
+      "text": "Сиварха = «её браслет»"
+     }
+    }
+   ]
+  },
+  "careful": {
+   "queries": [
+    "boat wake",
+    "boat water",
+    "night sky",
+    "stars"
+   ],
+   "vessels": true,
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Сами авторы честно написали",
+     "data": {
+      "text": "Вероятное обнаружение",
+      "sub": "сигнал слабый"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "в январе две тысячи двадцать шестого",
+     "data": {
+      "text": "Январь 2026",
+      "sub": "след спутника в атмосфере звезды"
+     }
+    }
+   ]
+  },
+  "others": {
+   "queries": [
+    "night sky",
+    "milky way",
+    "starry sky",
+    "stars timelapse"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "например Антарес",
+     "data": {
+      "text": "Антарес — кандидат",
+      "sub": "красное сердце Скорпиона"
+     }
+    }
+   ]
+  },
+  "companion": {
+   "queries": [
+    "night sky",
+    "stars",
+    "milky way"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "в полтора раза тяжелее",
+     "data": {
+      "value": "≈1,5",
+      "label": "массы Солнца · молодая, бело-голубая",
+      "decimals": 1
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "около десяти миллионов лет назад",
+     "data": {
+      "text": "Обеим звёздам ~10 млн лет"
+     }
+    }
+   ]
+  },
+  "doom": {
+   "queries": [
+    "night sky",
+    "stars timelapse",
+    "sunset"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "примерно через десять тысяч лет",
+     "data": {
+      "value": "~10 000",
+      "label": "лет — и гигант поглотит спутник"
+     }
+    }
+   ]
+  },
+  "supernova": {
+   "queries": [
+    "moon",
+    "half moon",
+    "moon timelapse",
+    "daytime moon",
+    "night sky"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "в ближайшие сто тысяч лет",
+     "data": {
+      "text": "В ближайшие 100 000 лет"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "светить примерно как половина Луны",
+     "data": {
+      "text": "Как половина Луны · больше 3 месяцев"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "даже днём",
+     "data": {
+      "text": "Днём — около года"
+     }
+    }
+   ]
+  },
+  "safe": {
+   "queries": [
+    "night sky",
+    "stars",
+    "starry sky"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "И бояться нечего",
+     "data": {
+      "text": "Опасности нет",
+      "sub": "предупреждение — примерно за сутки"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "orion",
+    "night sky",
+    "milky way",
+    "starry sky",
+    "stars timelapse",
+    "winter night sky"
+   ],
+   "grade": {
+    "saturation": 0.85,
+    "cool": 0.04
+   },
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "в ноябре две тысячи двадцать седьмого",
+     "data": {
+      "text": "Ноябрь 2027",
+      "sub": "следующее окно для наблюдений"
+     }
+    }
+   ]
+  }
+ }
+}
