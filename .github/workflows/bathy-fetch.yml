@@ -21,4 +21,4 @@ jobs:
       - name: Commit
         run: |
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
-          git pull -q; git add data/bathy && git commit -m "Bathymetry ${{ inputs.name }} (GEBCO 2020, public domain)" && git push
+          git pull -q; git add data/bathy && git commit -m "Bathymetry ${{ inputs.name }} (GEBCO 2020, public domain)" && bash scripts/git_push_retry.sh

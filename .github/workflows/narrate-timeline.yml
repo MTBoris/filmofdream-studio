@@ -28,4 +28,4 @@ jobs:
           cp out/timeline.json $d/timeline.json; cp out/ssml_log.txt $d/ssml_log.txt
           ffmpeg -loglevel error -y -i out/narration.wav -c:a libmp3lame -b:a 96k $d/narration-preview.mp3
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
-          git pull -q; git add $d && git commit -m "Narration timeline for $EP" && git push
+          git pull -q; git add $d && git commit -m "Narration timeline for $EP" && bash scripts/git_push_retry.sh
