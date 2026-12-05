@@ -52,7 +52,12 @@ jobs:
         run: |
           if [ -f "$EP/thumbnail.json" ]; then
             shot=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['shot'])" "$EP/thumbnail.json")
-            python scripts/thumbnail.py "$EP/thumbnail.json" "stock/$shot.mp4" "$EP/thumbnail.jpg"
+            src="stock/$shot.mp4"
+            if [ ! -f "$src" ]; then   # the shot is a picture (real photo / code figure): use its prepared image
+              aid=$(python -c "import json,sys; print(next(s.get('asset_id','') for s in json.load(open('shots.json'))['shots'] if s['id']==sys.argv[1]))" "$shot")
+              src="assets/$aid.png"
+            fi
+            python scripts/thumbnail.py "$EP/thumbnail.json" "$src" "$EP/thumbnail.jpg"
           fi
       - run: python scripts/render3.py shots.json stock assets out/narration.wav out/timeline.json video.mp4
       - name: QA (no clip twice; frame sheets every 2 s)

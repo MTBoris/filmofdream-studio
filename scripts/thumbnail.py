@@ -210,6 +210,15 @@ def make(spec, source, out):
         b = bird_layer(bx, 470, float(spec.get("bird_scale", 1.55)))
         img.alpha_composite(glow(b, 22, 0.6))
         img.alpha_composite(b)
+    if spec.get("badge"):   # a small plate with a date/number in the corner opposite the title (011: «1891»)
+        f = font("sans_bold", 54)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        dd = ImageDraw.Draw(lay)
+        tw = dd.textlength(spec["badge"], font=f)
+        x1 = W - 56 if side == "left" else 56 + tw + 56
+        dd.rounded_rectangle([x1 - tw - 56, 48, x1, 48 + 92], radius=18, fill=(*C["accent"], 245))
+        dd.text((x1 - 28 - tw, 48 + 46), spec["badge"], font=f, fill=(*C["deep"], 255), anchor="lm")
+        img.alpha_composite(lay)
     text = spec.get("text") or []
     title(img, text if isinstance(text, list) else [text], side)
     img.convert("RGB").save(out, quality=92)
