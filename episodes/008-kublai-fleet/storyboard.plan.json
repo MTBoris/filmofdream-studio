@@ -1,0 +1,612 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 008 Kublai fleet. Overlays only with facts from the table in script.md. No photos of the finds (dice, tiles, bombs) from museums/media: schemas by code (assets/, labelled СХЕМА). No film/anime/samurai re-enactments, no CGI fleets. Places shown on code maps only; generic sea/coast clips are never captioned as Takashima or Hakata.",
+ "stock_profile": "stormy-sea",
+ "max_shot": 7.5,
+ "fallback": [
+  "stormy sea",
+  "sea waves",
+  "storm waves",
+  "dark sea",
+  "rough sea",
+  "sea"
+ ],
+ "shots": {
+  "bombs-02": {
+   "type": "image",
+   "asset_id": "ceramic_bomb",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "cards-02": {
+   "type": "image",
+   "asset_id": "dice_tiles",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  }
+ },
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "underwater sand",
+    "seabed",
+    "underwater",
+    "dark sea"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "пять игральных костей",
+     "data": {
+      "text": "5 костей · 29 табличек коппай",
+      "sub": "игра — предок маджонга"
+     }
+    }
+   ]
+  },
+  "hook_who": {
+   "queries": [
+    "wooden ship",
+    "sailing ship storm",
+    "old ship",
+    "sea waves"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "одного из самых больших флотов",
+     "data": {
+      "value": 1281,
+      "label": "флот хана Хубилая",
+      "group": false
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "typhoon",
+    "storm waves",
+    "stormy sea",
+    "rough sea",
+    "storm clouds sea"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   }
+  },
+  "empire": {
+   "queries": [
+    "mongolia steppe",
+    "steppe",
+    "great wall",
+    "japan coast"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Монгольская империя",
+     "data": {
+      "title": "XIII век · Корея и Япония",
+      "center": [
+       35.0,
+       128.5
+      ],
+      "span_km": 1500,
+      "marker": {
+       "lat": 33.6,
+       "lon": 130.4,
+       "label": "бухта Хаката"
+      },
+      "areas": [
+       {
+        "lat": 37.5,
+        "lon": 127.3,
+        "label": "КОРЕЯ"
+       },
+       {
+        "lat": 35.6,
+        "lon": 134.5,
+        "label": "ЯПОНИЯ"
+       },
+       {
+        "lat": 34.5,
+        "lon": 119.5,
+        "label": "КИТАЙ (ЮАНЬ)"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "first_try": {
+   "queries": [
+    "sailing ship",
+    "wooden ship",
+    "sea fog",
+    "japan coast"
+   ],
+   "vessels": true,
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Тысяча двести семьдесят четвёртый год",
+     "data": {
+      "text": "1274 · 800–900 кораблей",
+      "sub": "первый поход"
+     }
+    }
+   ]
+  },
+  "first_storm": {
+   "queries": [
+    "night storm sea",
+    "storm waves",
+    "dark clouds sea"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "По одним рассказам",
+     "data": {
+      "text": "Буря 1274 года — под вопросом",
+      "sub": "историки спорят"
+     }
+    }
+   ]
+  },
+  "wall": {
+   "queries": [
+    "stone wall",
+    "castle wall japan",
+    "japanese castle",
+    "stone wall coast"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "около девятнадцати километров",
+     "data": {
+      "value": "≈19",
+      "label": "км стены вдоль бухты Хаката · до 2,8 м",
+      "unit": "км"
+     }
+    }
+   ]
+  },
+  "second_fleet": {
+   "queries": [
+    "sailing ships",
+    "tall ships",
+    "wooden ship sea",
+    "sea horizon"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "до четырёх тысяч кораблей",
+     "data": {
+      "value": "4000+",
+      "label": "кораблей — по одним подсчётам",
+      "prefix": "до "
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "от ста до ста сорока тысяч",
+     "data": {
+      "text": "100–140 тыс. человек",
+      "sub": "оценки источников"
+     }
+    }
+   ]
+  },
+  "two_routes": {
+   "queries": [
+    "sea horizon",
+    "ocean",
+    "sea sunset",
+    "open sea"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Флот шёл двумя путями",
+     "data": {
+      "title": "Два пути флота · 1281",
+      "center": [
+       32.5,
+       125.5
+      ],
+      "span_km": 1500,
+      "marker": {
+       "lat": 33.78,
+       "lon": 129.71,
+       "label": "остров Ики"
+      },
+      "lines": [
+       {
+        "points": [
+         [
+          35.1,
+          129.0
+         ],
+         [
+          34.3,
+          129.4
+         ],
+         [
+          33.78,
+          129.71
+         ]
+        ],
+        "label": "восточный флот (из Кореи)",
+        "label_at": [
+         35.6,
+         131.2
+        ]
+       },
+       {
+        "points": [
+         [
+          29.9,
+          121.9
+         ],
+         [
+          31.0,
+          125.0
+         ],
+         [
+          32.6,
+          128.0
+         ],
+         [
+          33.36,
+          129.85
+         ]
+        ],
+        "label": "южный флот",
+        "label_at": [
+         30.2,
+         125.6
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "южный флот опоздал",
+     "data": {
+      "text": "Южный флот опоздал на ~6 недель"
+     }
+    }
+   ]
+  },
+  "hakata": {
+   "queries": [
+    "stone wall",
+    "night sea",
+    "coast night",
+    "japan coast"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "восточный флот отошёл обратно",
+     "data": {
+      "text": "Восточный флот отошёл к Ики"
+     }
+    }
+   ]
+  },
+  "typhoon": {
+   "queries": [
+    "typhoon",
+    "hurricane waves",
+    "storm sea",
+    "heavy rain sea",
+    "storm waves rocks"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "залива Имари",
+     "data": {
+      "center": [
+       33.9,
+       129.9
+      ],
+      "span_km": 420,
+      "borders": false,
+      "title": "Залив Имари · 1281",
+      "marker": {
+       "lat": 33.36,
+       "lon": 129.85,
+       "label": "остров Такасима"
+      },
+      "points": [
+       {
+        "lat": 33.6,
+        "lon": 130.4,
+        "label": "Хаката"
+       },
+       {
+        "lat": 33.78,
+        "lon": 129.71,
+        "label": "Ики"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "В середине августа",
+     "data": {
+      "text": "14 августа 1281",
+      "sub": "тайфун"
+     }
+    }
+   ]
+  },
+  "kamikaze": {
+   "queries": [
+    "japanese temple",
+    "shrine",
+    "torii",
+    "temple",
+    "japan temple wind"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Его назвали камикадзе",
+     "data": {
+      "text": "Камикадзе = «божественный ветер»"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "около тридцати лет",
+     "data": {
+      "value": "≈30",
+      "label": "лет войска наготове",
+      "unit": "лет"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "в тысяча триста тридцать третьем году",
+     "data": {
+      "value": 1333,
+      "label": "падение сёгуната Камакура",
+      "group": false
+     }
+    }
+   ]
+  },
+  "fishermen": {
+   "queries": [
+    "pottery",
+    "fishing net",
+    "anchor",
+    "ceramics"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "С тысяча девятьсот восьмидесятого года",
+     "data": {
+      "value": 1980,
+      "label": "подводная археология у Такасимы",
+      "group": false,
+      "prefix": "с "
+     }
+    }
+   ]
+  },
+  "survey": {
+   "queries": [
+    "sonar",
+    "scuba diver",
+    "underwater diver",
+    "seabed"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "С две тысячи пятого года",
+     "data": {
+      "text": "2005 · гидролокатор",
+      "sub": "больше 100 подозрительных мест"
+     }
+    }
+   ]
+  },
+  "wrecks": {
+   "queries": [
+    "shipwreck underwater",
+    "underwater wood",
+    "underwater sand",
+    "diver underwater"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "В две тысячи одиннадцатом году",
+     "data": {
+      "text": "2011 · корабль ≈27 м"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "В две тысячи пятнадцатом",
+     "data": {
+      "text": "2015 · корабль ≈20 м"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "А в две тысячи двенадцатом году",
+     "data": {
+      "text": "2012 · первый подводный национальный памятник",
+      "sub": "384 000 м² морского дна"
+     }
+    }
+   ]
+  },
+  "bombs": {
+   "queries": [
+    "catapult",
+    "gunpowder",
+    "explosion sea"
+   ],
+   "overlays": []
+  },
+  "anchors": {
+   "queries": [
+    "anchor",
+    "stone anchor",
+    "rock underwater"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "тридцать шесть каменных",
+     "data": {
+      "value": 36,
+      "label": "якорных камней · самый тяжёлый >170 кг"
+     }
+    }
+   ]
+  },
+  "ships_question": {
+   "queries": [
+    "storm",
+    "stormy sea",
+    "shipwreck"
+   ],
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   }
+  },
+  "river_boats": {
+   "queries": [
+    "river boat",
+    "wooden boat river",
+    "yangtze",
+    "chinese boat",
+    "river"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "речным судам из долины реки Янцзы",
+     "data": {
+      "text": "Речные суда Янцзы",
+      "sub": "по данным Рэндалла Сасаки"
+     }
+    }
+   ]
+  },
+  "chains": {
+   "queries": [
+    "chain",
+    "anchor chain",
+    "rusty chain",
+    "storm waves"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "связаны друг с другом цепями",
+     "data": {
+      "text": "Корабли, связанные цепями — версия"
+     }
+    }
+   ]
+  },
+  "navy": {
+   "queries": [
+    "horses steppe",
+    "mongolia",
+    "sea",
+    "old ship"
+   ]
+  },
+  "third": {
+   "queries": [
+    "underwater",
+    "seabed",
+    "diver",
+    "underwater sand"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "В две тысячи двадцать третьем году",
+     "data": {
+      "text": "2023 · третий корабль ≈30 м",
+      "sub": "с жилыми помещениями"
+     }
+    }
+   ]
+  },
+  "cards": {
+   "queries": [
+    "dice",
+    "wooden ship interior",
+    "ship cabin",
+    "lantern ship"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "позволяют заглянуть",
+     "data": {
+      "text": "«Находки позволяют заглянуть в жизнь людей во время войны»",
+      "sub": "профессор Ёсифуми Икэда"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "calm sea",
+    "sea sunset",
+    "japan coast",
+    "underwater",
+    "sea horizon",
+    "waves sunset",
+    "museum ship"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Учёные даже мечтают",
+     "data": {
+      "text": "Мечта — поднять корабль"
+     }
+    }
+   ]
+  }
+ }
+}
