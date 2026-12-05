@@ -198,12 +198,17 @@ def key():
 
 def api(params):
     url = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode(dict(params, key=key()))
-    try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-            return json.load(r).get("hits", [])
-    except urllib.error.HTTPError as e:
-        print("Pixabay error", e.code, e.read()[:200])
-        raise
+    for attempt in range(6):   # Pixabay allows ~100 requests/min: on 429 wait and try again (several episodes search at once)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+                return json.load(r).get("hits", [])
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 5:
+                print("Pixabay 429 (rate limit), waiting 65 s", flush=True)
+                time.sleep(65)
+                continue
+            print("Pixabay error", e.code, e.read()[:200])
+            raise
 
 
 def slim(h):
