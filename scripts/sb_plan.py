@@ -60,7 +60,7 @@ def scene_shots(name, w0, w1, spec, words, max_shot, fallback, overrides=None):
         bounds = split(w0, w1, n, pins)
         ks = place(bounds, times)
         if len(set(ks)) != len(ks):
-            n, pins = n + 1, {}
+            n, pins, accepted = n + 1, {}, set()   # a new split: overlays given up on before get another chance
             continue
         fix = None
         for i, (k, t, e) in enumerate(zip(ks, times, ends)):
@@ -79,7 +79,7 @@ def scene_shots(name, w0, w1, spec, words, max_shot, fallback, overrides=None):
             pins[fix[0]] = fix[1]
             continue
         if max(b - a for a, b in zip(bounds, bounds[1:])) > max_shot + 0.5:
-            n, pins = n + 1, {}
+            n, pins, accepted = n + 1, {}, set()   # a new split: overlays given up on before get another chance
             continue
         break
     qs = spec["queries"]
