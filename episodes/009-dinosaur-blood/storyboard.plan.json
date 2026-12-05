@@ -1,14 +1,32 @@
 {
  "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 009 dinosaur blood. Overlays only with facts from the table in script.md. No PNAS/media images, no Jurassic Park, no photos of the researchers, no fire footage (museum fire = one sentence over neutral footage). Bone section, heme and the cell comparison are code schemas (СХЕМА). The dinosaur is never shown as a 'reconstruction'.",
  "stock_profile": "fossil-lab",
- "max_shot": 7.5,
+ "max_shot": 9,
  "fallback": [
-  "fossil",
-  "fossils",
   "rock layers",
-  "laboratory",
+  "sandstone",
+  "geology",
+  "canyon",
+  "badlands",
+  "sediment",
+  "petrified wood",
+  "ammonite",
+  "trilobite",
+  "excavation",
+  "petri dish",
+  "pipette",
+  "test tube",
   "microscope",
-  "canyon"
+  "crocodile",
+  "lizard",
+  "ostrich",
+  "chicken",
+  "eagle",
+  "dry plateau",
+  "caatinga",
+  "red liquid",
+  "rust",
+  "iron"
  ],
  "shots": {
   "structures-01": {
@@ -34,10 +52,10 @@
  "scenes": {
   "hook": {
    "queries": [
-    "fossil",
-    "dinosaur fossil",
-    "fossil bone",
-    "rock layers"
+    "sandstone",
+    "rock layers",
+    "canyon sunset",
+    "geology"
    ],
    "overlays": [
     {
@@ -59,28 +77,27 @@
   },
   "hook_doubt": {
    "queries": [
-    "red blood cells",
-    "blood cells microscope",
     "microscope",
-    "laboratory"
+    "petri dish",
+    "red liquid",
+    "pipette"
    ]
   },
   "hook_question": {
    "queries": [
-    "fossil",
-    "dinosaur skeleton",
-    "rock",
-    "fossil bone",
-    "badlands"
+    "badlands",
+    "rock layers",
+    "canyon",
+    "petrified wood"
    ]
   },
   "find_2008": {
    "queries": [
     "quarry",
-    "gypsum",
     "white rock",
     "plateau",
-    "dry landscape"
+    "dry landscape",
+    "caatinga"
    ],
    "overlays": [
     {
@@ -120,10 +137,10 @@
   },
   "museum": {
    "queries": [
+    "archive",
     "old building",
-    "museum",
-    "rio de janeiro",
-    "archive"
+    "museum hall",
+    "brazil"
    ],
    "overlays": [
     {
@@ -144,10 +161,10 @@
   },
   "name": {
    "queries": [
-    "fossil",
-    "bone",
-    "fossil rock",
-    "stone texture"
+    "ammonite",
+    "stone texture",
+    "rock",
+    "trilobite"
    ],
    "overlays": [
     {
@@ -162,11 +179,11 @@
   },
   "animal": {
    "queries": [
-    "bird skeleton",
-    "fossil",
     "lizard",
+    "ostrich",
     "crocodile",
-    "dinosaur footprint"
+    "eagle",
+    "chicken"
    ],
    "overlays": [
     {
@@ -181,9 +198,9 @@
   "canals": {
    "queries": [
     "microscope",
+    "pipette",
     "laboratory",
-    "bone",
-    "scientist microscope"
+    "petri dish"
    ],
    "overlays": [
     {
@@ -198,16 +215,16 @@
   "structures": {
    "queries": [
     "microscope",
-    "blood cells",
+    "red liquid",
     "laboratory"
    ]
   },
   "heme": {
    "queries": [
-    "blood cells",
-    "red blood cells",
-    "blood",
-    "laboratory"
+    "red liquid",
+    "rust",
+    "iron",
+    "test tube"
    ],
    "overlays": [
     {
@@ -223,8 +240,8 @@
    "queries": [
     "laboratory",
     "microscope",
-    "fossil",
-    "test tubes"
+    "test tube",
+    "pipette"
    ],
    "overlays": [
     {
@@ -273,9 +290,9 @@
   },
   "collagen": {
    "queries": [
-    "bone",
-    "fossil bone",
-    "skeleton"
+    "rock layers",
+    "sediment",
+    "geology"
    ],
    "overlays": [
     {
@@ -290,9 +307,9 @@
   "schweitzer": {
    "queries": [
     "laboratory",
-    "fossil",
     "microscope",
-    "bones"
+    "excavation",
+    "rock layers"
    ]
   },
   "t_rex": {
@@ -300,8 +317,8 @@
     "badlands",
     "montana",
     "helicopter",
-    "badlands canyon",
-    "prairie"
+    "prairie",
+    "canyon"
    ],
    "overlays": [
     {
@@ -324,10 +341,10 @@
    "queries": [
     "laboratory",
     "acid",
-    "microscope",
+    "test tube",
     "bird eggs",
-    "blood vessels",
-    "fossil"
+    "pipette",
+    "microscope"
    ],
    "overlays": [
     {
@@ -357,7 +374,7 @@
    "queries": [
     "bird",
     "crocodile",
-    "laboratory",
+    "chicken",
     "microscope"
    ],
    "overlays": [
@@ -375,16 +392,16 @@
    "queries": [
     "crocodile",
     "bird",
-    "fossil",
-    "rock"
+    "rock",
+    "lizard"
    ]
   },
   "dna": {
    "queries": [
     "dna",
+    "test tube",
     "laboratory",
-    "test tubes",
-    "fossil"
+    "microscope"
    ],
    "overlays": [
     {
@@ -401,8 +418,8 @@
    "queries": [
     "laboratory",
     "microscope",
-    "fossil",
-    "museum skeleton"
+    "rock layers",
+    "canyon"
    ],
    "overlays": [
     {
@@ -417,13 +434,12 @@
   },
   "finale": {
    "queries": [
-    "fossil",
     "rock layers",
     "canyon",
     "badlands sunset",
-    "museum",
-    "dinosaur skeleton",
-    "fossil bone"
+    "sandstone",
+    "geology",
+    "canyon sunset"
    ]
   }
  }
