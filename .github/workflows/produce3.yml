@@ -57,6 +57,12 @@ jobs:
       - run: python scripts/render3.py shots.json stock assets out/narration.wav out/timeline.json video.mp4
       - name: QA (no clip twice; frame sheets every 2 s)
         run: python scripts/qa_video.py video.mp4 shots.json stock qa --timeline out/timeline.json
+      - name: ASR pronunciation check (report only, never stops the build)
+        continue-on-error: true
+        timeout-minutes: 30
+        run: |
+          pip install --quiet faster-whisper
+          python scripts/asr_diff.py out/narration.wav "$EP" qa/asr-diff.md --model small --json qa/asr-diff.json
       - run: python scripts/fill_meta.py "$EP/meta.json" out/timeline.json meta.final.json assets/assets.json stock/videos.json
       - name: Upload to YouTube (unlisted)
         if: inputs.upload == 'yes'
