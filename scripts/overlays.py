@@ -410,8 +410,50 @@ def dashed(d, pts, fill, width, dash=18, gap=12):
                 left = dash if on else gap
 
 
+BATHY_DIR = os.path.join(ROOT, "data", "bathy")
+
+
+def bathy_grid(name):
+    """(lat, lon, elevation) of data/bathy/NAME.npz (GEBCO subset made by scripts/bathy_fetch.py)."""
+    z = np.load(os.path.join(BATHY_DIR, name + ".npz"))
+    return z["lat"], z["lon"], z["elevation"].astype(np.float32)
+
+
+def bathy_land(name):
+    """Natural Earth land polygons stored next to the grid (used when cartopy has no data, e.g. local previews)."""
+    try:
+        return json.load(open(os.path.join(BATHY_DIR, name + ".json"), encoding="utf-8")).get("land") or []
+    except OSError:
+        return []
+
+
+def sample_grid(lat, lon, z, lats, lons):
+    """Bilinear sample of a regular ascending grid at the points (lats, lons) (same shape); NaN outside."""
+    fi = (lats - lat[0]) / (lat[-1] - lat[0]) * (len(lat) - 1)
+    fj = (lons - lon[0]) / (lon[-1] - lon[0]) * (len(lon) - 1)
+    out = (fi >= 0) & (fi <= len(lat) - 1) & (fj >= 0) & (fj <= len(lon) - 1)
+    i0 = np.clip(np.floor(fi).astype(int), 0, len(lat) - 2)
+    j0 = np.clip(np.floor(fj).astype(int), 0, len(lon) - 2)
+    di, dj = np.clip(fi - i0, 0, 1), np.clip(fj - j0, 0, 1)
+    v = (z[i0, j0] * (1 - di) * (1 - dj) + z[i0 + 1, j0] * di * (1 - dj) + z[i0, j0 + 1] * (1 - di) * dj + z[i0 + 1, j0 + 1] * di * dj)
+    return np.where(out, v, np.nan)
+
+
+def paleo_level(paleo, t, D):
+    """Sea level (m, negative) of the palaeo layer at time t: fixed, or moving from sea_level to sea_level_to over the overlay."""
+    a = float(paleo["sea_level"])
+    if "sea_level_to" not in paleo:
+        return a
+    k = ease_io(clamp01((t - 0.15 * D) / max(0.1, 0.7 * D)))
+    return a + (float(paleo["sea_level_to"]) - a) * k
+
+
 class MapBase:
-    """Static semi-transparent map card (PIL). Mercator around `center`, `span_km` wide."""
+    """Static semi-transparent map card (PIL). Mercator around `center`, `span_km` wide.
+    data["land_grid"] = "north_sea": coastlines from data/bathy/north_sea.json (Natural Earth 10m) instead of a cartopy download.
+    data["paleo"] = {"grid": "north_sea", "sea_level": -45, "sea_level_to"?: -27}: today's sea floor that lies above the given
+    sea level (GEBCO depths, data/bathy/) is filled in the warm accent colour under today's land - a simplified reconstruction
+    of former land (no isostasy, no sediment change), so the map should say so in its note."""
 
     def __init__(self, data, size=(800, 800)):
         self.w, self.h = size
@@ -425,11 +467,54 @@ class MapBase:
         self.land = data.get("_land")
         self.lakes = data.get("_lakes") or []
         self.borders = data.get("_borders") or []
-        self.img = self._draw(data)
+        self.paleo = data.get("paleo")
+        self.paleo_elev = self._sample_paleo() if self.paleo else None
+        mask = Image.new("L", (self.w, self.h), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, self.w - 1, self.h - 1], radius=26, fill=255)
+        self.mask = mask
+        self.bg, self.fg = self._draw(data)
+        self.img = self.card(float(self.paleo["sea_level"]) if self.paleo else None)
 
     def px(self, lat, lon):
         x, y = merc(lat, lon)
         return (x - self.x0) / self.m_per_px, (self.y1 - y) / self.m_per_px
+
+    def latlon_grid(self):
+        xs = self.x0 + (np.arange(self.w) + 0.5) * self.m_per_px
+        ys = self.y1 - (np.arange(self.h) + 0.5) * self.m_per_px
+        lons = np.degrees(xs / R_EARTH)
+        lats = np.degrees(2 * np.arctan(np.exp(ys / R_EARTH)) - math.pi / 2)
+        return np.meshgrid(lats, lons, indexing="ij")
+
+    def _sample_paleo(self):
+        la, lo, z = bathy_grid(self.paleo["grid"])
+        lats, lons = self.latlon_grid()
+        return sample_grid(la, lo, z, lats, lons)
+
+    def paleo_layer(self, level):
+        """RGBA layer: former land (sea floor above `level`) in the accent colour with a light edge."""
+        land = np.nan_to_num(self.paleo_elev, nan=-1e4) > level
+        m = Image.fromarray((land * 255).astype(np.uint8), "L").filter(ImageFilter.GaussianBlur(1.2))
+        a = np.asarray(m).astype(np.float32) / 255.0
+        layer = np.zeros((self.h, self.w, 4), np.uint8)
+        layer[..., :3] = C["accent"]
+        layer[..., 3] = (np.clip((a - 0.5) * 6 + 0.5, 0, 1) * 215).astype(np.uint8)
+        edge = np.asarray(m.point(lambda v: 255 if 96 < v < 160 else 0)).astype(bool)
+        layer[edge, :3] = C["text"]
+        layer[edge, 3] = 150
+        return Image.fromarray(layer, "RGBA")
+
+    def card(self, level=None):
+        im = self.bg.copy()
+        if self.paleo is not None and level is not None:
+            im.alpha_composite(self.paleo_layer(level))
+        im.alpha_composite(self.fg)
+        out = Image.new("RGBA", (self.w, self.h), (0, 0, 0, 0))
+        out.paste(im, (0, 0), self.mask)
+        od = ImageDraw.Draw(out)
+        od.rounded_rectangle([0, 0, self.w - 1, self.h - 1], radius=26, outline=(*C["text"], 90), width=2)
+        out.alpha_composite(self.labels)
+        return out
 
     def _draw(self, data):
         ss = 2
@@ -447,6 +532,9 @@ class MapBase:
             if abs(la) < 84:
                 a, b = self.px(la, lon_c - 90), self.px(la, lon_c + 90)
                 d.line([(a[0] * ss, a[1] * ss), (b[0] * ss, b[1] * ss)], fill=(*C["grid"], 55), width=2)
+        bg = im.resize((self.w, self.h), Image.LANCZOS)
+        im = Image.new("RGBA", (self.w * ss, self.h * ss), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
         for poly in (self.land or []):
             pts = [(self.px(la, lo)[0] * ss, self.px(la, lo)[1] * ss) for lo, la in poly]
             d.polygon(pts, fill=(*C["land"], 190), outline=(*C["text"], 230))
@@ -462,22 +550,18 @@ class MapBase:
             im.alpha_composite(band.filter(ImageFilter.GaussianBlur(6 * ss)))
             d = ImageDraw.Draw(im)
             dashed(d, pts, (*C["deep"], 235), 3 * ss, 14 * ss, 8 * ss)
-        im = im.resize((self.w, self.h), Image.LANCZOS)
-        mask = Image.new("L", (self.w, self.h), 0)
-        ImageDraw.Draw(mask).rounded_rectangle([0, 0, self.w - 1, self.h - 1], radius=26, fill=255)
-        out = Image.new("RGBA", (self.w, self.h), (0, 0, 0, 0))
-        out.paste(im, (0, 0), mask)
-        od = ImageDraw.Draw(out)
-        od.rounded_rectangle([0, 0, self.w - 1, self.h - 1], radius=26, outline=(*C["text"], 90), width=2)
-        # area names (countries) and line labels: printed on the map in the dark colour, no dot
-        labels = [(a["lat"], a["lon"], a["label"], 30, "sans_bold") for a in data.get("areas") or []]
-        labels += [(ln["label_at"][0], ln["label_at"][1], ln["label"], 26, "sans") for ln in data.get("lines") or []
+        fg = im.resize((self.w, self.h), Image.LANCZOS)
+        # area names (countries, former land) and line labels: printed on the map in the dark colour, no dot
+        self.labels = Image.new("RGBA", (self.w, self.h), (0, 0, 0, 0))
+        od = ImageDraw.Draw(self.labels)
+        labels = [(a["lat"], a["lon"], a["label"], int(a.get("size", 30)), "sans_bold", a.get("color", "deep")) for a in data.get("areas") or []]
+        labels += [(ln["label_at"][0], ln["label_at"][1], ln["label"], 26, "sans", "deep") for ln in data.get("lines") or []
                    if ln.get("label") and ln.get("label_at")]
-        for la, lo, text, px_, key in labels:
+        for la, lo, text, px_, key, col in labels:
             x, y = self.px(la, lo)
             if 10 < x < self.w - 10 and 10 < y < self.h - 10:
-                od.text((x, y), text, font=font(key, px_), fill=(*C["deep"], 225), anchor="mm")
-        return out
+                od.text((x, y), text, font=font(key, px_), fill=(*C[col], 235), anchor="mm")
+        return bg, fg
 
 
 def label_box(x, y, dx, dy, anc, w, fh):
@@ -528,7 +612,11 @@ def ocean_map(t, D, data, ctx):
         lat, lon = data["center"]
         span_deg = float(data.get("span_km", 800)) / 111.0
         bb = (lon - span_deg, lat - span_deg, lon + span_deg, lat + span_deg)
-        d2 = dict(data, _land=land_polygons(bb), _lakes=lake_polygons(bb) if data.get("lakes") else [],
+        grid = data.get("land_grid") or (data.get("paleo") or {}).get("grid")
+        land = bathy_land(grid) if grid else []   # Natural Earth 10m land stored with the grid (no download, same in CI)
+        if not land:
+            land = land_polygons(bb)
+        d2 = dict(data, _land=land, _lakes=lake_polygons(bb) if data.get("lakes") else [],
                   _borders=border_lines(bb) if data.get("borders") else [])
         base[key] = MapBase(d2)
     mb = base[key]
@@ -538,6 +626,8 @@ def ocean_map(t, D, data, ctx):
     a = appear(t, 0.1, 0.9) * env
     zoom = 1.0 + 0.04 * clamp01(t / max(D, 0.1))
     card = mb.img
+    if mb.paleo is not None and "sea_level_to" in mb.paleo:
+        card = mb.card(paleo_level(mb.paleo, t, D))
     if zoom > 1.0005:
         cw, chh = int(pw / zoom), int(ph / zoom)
         card = card.crop(((pw - cw) // 2, (ph - chh) // 2, (pw - cw) // 2 + cw, (ph - chh) // 2 + chh)).resize((pw, ph), Image.BILINEAR)
@@ -548,6 +638,21 @@ def ocean_map(t, D, data, ctx):
         card = card.resize((int(pw * scale_in), int(ph * scale_in)), Image.BILINEAR)
     cx, cy = px0 + pw // 2, py0 + ph // 2
     comp(img, card, int(cx - card.width / 2), int(cy - card.height / 2))
+    if data.get("wave"):   # expanding rings from a point (e.g. a tsunami source), clipped to the card
+        wx, wy = mb.px(data["wave"]["lat"], data["wave"]["lon"])
+        wx, wy = (wx - pw / 2) * zoom + pw / 2 + px0, (wy - ph / 2) * zoom + ph / 2 + py0
+        layer = blank()
+        ld = ImageDraw.Draw(layer)
+        for k in range(4):
+            ph_ = ((t - 0.8) / 2.6 - k * 0.25) % 1.0 if t > 0.8 else 0.0
+            if ph_ <= 0:
+                continue
+            rr = 30 + ph_ * pw * 0.9
+            ld.ellipse([wx - rr, wy - rr, wx + rr, wy + rr], outline=(*C["accent"], int(230 * (1 - ph_) * a)), width=5)
+        clip = Image.new("L", (W, H), 0)
+        clip.paste(mb.mask, (px0, py0))
+        layer.putalpha(Image.fromarray(np.minimum(np.asarray(layer.getchannel("A")), np.asarray(clip))))
+        comp(img, layer, 0, 0)
     pts = ([data["marker"]] if data.get("marker") else []) + list(data.get("points", []))
     offsets = ctx.setdefault("_label_offsets", {}).get(key)
     if offsets is None:  # label positions are decided once (zoom 1) so that they never jump during the animation
