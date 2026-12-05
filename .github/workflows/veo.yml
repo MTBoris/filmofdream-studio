@@ -25,6 +25,8 @@ jobs:
         run: |
           echo "GEMINI_API_KEY set: $([ -n "$GEMINI_API_KEY" ] && echo yes || echo no)"
       - run: python scripts/veo.py status
+      - name: Veo models available to the key (free; for the id in config/veo.json)
+        run: python scripts/veo.py models || true
       - name: Plan (cost + cap check)
         run: python scripts/veo.py plan "$SB" "$EP"
       - name: Reserve in the ledger and push it BEFORE any paid request
