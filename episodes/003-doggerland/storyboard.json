@@ -65,71 +65,45 @@
      "type": "stock",
      "query": "trawler",
      "queries": [
-      "fishing boat",
-      "peat",
-      "bog",
-      "sea waves",
-      "fishing net",
+      "night sea",
+      "moor",
+      "dark water",
+      "deer antlers",
+      "stag",
       "north sea",
+      "sea waves",
       "stormy sea",
       "grey sea",
       "sea",
       "waves"
      ],
-     "dur": 2.42,
+     "dur": 2.57,
      "vessels": true
     },
     {
      "id": "hook_find-02",
      "type": "stock",
-     "query": "fishing boat",
+     "query": "night sea",
      "queries": [
       "trawler",
-      "peat",
-      "bog",
-      "sea waves",
-      "fishing net",
+      "moor",
+      "dark water",
+      "deer antlers",
+      "stag",
       "north sea",
+      "sea waves",
       "stormy sea",
       "grey sea",
       "sea",
       "waves"
      ],
-     "dur": 2.42,
-     "vessels": true,
-     "overlay": {
-      "template": "ocean-fact",
-      "cue": "Около сорока километров",
-      "data": {
-       "value": "≈40",
-       "label": "от берега Англии",
-       "unit": "км"
-      }
-     }
-    },
-    {
-     "id": "hook_find-03",
-     "type": "stock",
-     "query": "peat",
-     "queries": [
-      "trawler",
-      "fishing boat",
-      "bog",
-      "sea waves",
-      "fishing net",
-      "north sea",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
+     "dur": 6.75,
      "vessels": true,
      "overlay": {
       "template": "ocean-map",
-      "cue": "напротив графства Норфолк",
+      "cue": "Около сорока километров",
       "data": {
-       "title": "Северное море · 1931",
+       "title": "Траулер «Колинда» · 1931",
        "center": [
         53.0,
         1.9
@@ -148,131 +122,49 @@
          "size": 26
         }
        ],
-       "note": "банки Леман и Оуэр · Norfolk HER",
+       "note": "≈40 км от берега · банки Леман и Оуэр",
        "land_grid": "north_sea"
       }
      }
     },
     {
+     "id": "hook_find-03",
+     "type": "stock",
+     "query": "moor",
+     "queries": [
+      "trawler",
+      "night sea",
+      "dark water",
+      "deer antlers",
+      "stag",
+      "north sea",
+      "sea waves",
+      "stormy sea",
+      "grey sea",
+      "sea",
+      "waves"
+     ],
+     "dur": 6.75,
+     "vessels": true
+    },
+    {
      "id": "hook_find-04",
      "type": "stock",
-     "query": "bog",
+     "query": "dark water",
      "queries": [
       "trawler",
-      "fishing boat",
-      "peat",
+      "night sea",
+      "moor",
+      "deer antlers",
+      "stag",
+      "north sea",
       "sea waves",
-      "fishing net",
-      "north sea",
       "stormy sea",
       "grey sea",
       "sea",
       "waves"
      ],
-     "dur": 2.42,
-     "vessels": true,
-     "overlay": {
-      "template": "lower-third",
-      "cue": "Рыболовный траулер",
-      "data": {
-       "text": "Траулер «Колинда»",
-       "sub": "сентябрь 1931 года"
-      }
-     }
-    },
-    {
-     "id": "hook_find-05",
-     "type": "stock",
-     "query": "sea waves",
-     "queries": [
-      "trawler",
-      "fishing boat",
-      "peat",
-      "bog",
-      "fishing net",
-      "north sea",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
-     "vessels": true
-    },
-    {
-     "id": "hook_find-06",
-     "type": "stock",
-     "query": "fishing net",
-     "queries": [
-      "trawler",
-      "fishing boat",
-      "peat",
-      "bog",
-      "sea waves",
-      "north sea",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
-     "vessels": true
-    },
-    {
-     "id": "hook_find-07",
-     "type": "stock",
-     "query": "trawler",
-     "queries": [
-      "fishing boat",
-      "peat",
-      "bog",
-      "sea waves",
-      "fishing net",
-      "north sea",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
-     "vessels": true
-    },
-    {
-     "id": "hook_find-08",
-     "type": "stock",
-     "query": "fishing boat",
-     "queries": [
-      "trawler",
-      "peat",
-      "bog",
-      "sea waves",
-      "fishing net",
-      "north sea",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
-     "vessels": true
-    },
-    {
-     "id": "hook_find-09",
-     "type": "stock",
-     "query": "peat",
-     "queries": [
-      "trawler",
-      "fishing boat",
-      "bog",
-      "sea waves",
-      "fishing net",
-      "north sea",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
+     "dur": 6.75,
      "vessels": true,
      "overlay": {
       "template": "ocean-fact",
@@ -285,111 +177,37 @@
      }
     },
     {
-     "id": "hook_find-10",
+     "id": "hook_find-05",
      "type": "stock",
-     "query": "bog",
+     "query": "deer antlers",
      "queries": [
       "trawler",
-      "fishing boat",
-      "peat",
-      "sea waves",
-      "fishing net",
+      "night sea",
+      "moor",
+      "dark water",
+      "stag",
       "north sea",
+      "sea waves",
       "stormy sea",
       "grey sea",
       "sea",
       "waves"
      ],
-     "dur": 2.42,
+     "dur": 6.75,
      "vessels": true
     },
     {
-     "id": "hook_find-11",
+     "id": "hook_find-06",
      "type": "stock",
-     "query": "sea waves",
+     "query": "stag",
      "queries": [
       "trawler",
-      "fishing boat",
-      "peat",
-      "bog",
-      "fishing net",
+      "night sea",
+      "moor",
+      "dark water",
+      "deer antlers",
       "north sea",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
-     "vessels": true
-    },
-    {
-     "id": "hook_find-12",
-     "type": "stock",
-     "query": "fishing net",
-     "queries": [
-      "trawler",
-      "fishing boat",
-      "peat",
-      "bog",
       "sea waves",
-      "north sea",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
-     "vessels": true
-    },
-    {
-     "id": "hook_find-13",
-     "type": "stock",
-     "query": "trawler",
-     "queries": [
-      "fishing boat",
-      "peat",
-      "bog",
-      "sea waves",
-      "fishing net",
-      "north sea",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
-     "vessels": true
-    },
-    {
-     "id": "hook_find-14",
-     "type": "stock",
-     "query": "fishing boat",
-     "queries": [
-      "trawler",
-      "peat",
-      "bog",
-      "sea waves",
-      "fishing net",
-      "north sea",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
-     "vessels": true
-    },
-    {
-     "id": "hook_find-15",
-     "type": "stock",
-     "query": "peat",
-     "queries": [
-      "trawler",
-      "fishing boat",
-      "bog",
-      "sea waves",
-      "fishing net",
-      "north sea",
       "stormy sea",
       "grey sea",
       "sea",
@@ -618,7 +436,7 @@
       "sea",
       "waves"
      ],
-     "dur": 3.62
+     "dur": 6.5
     },
     {
      "id": "ice_age-02",
@@ -636,7 +454,16 @@
       "sea",
       "waves"
      ],
-     "dur": 3.62
+     "dur": 6.5,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "больше чем на сто метров",
+      "data": {
+       "value": "100+",
+       "label": "уровень моря ниже нынешнего",
+       "unit": "м"
+      }
+     }
     },
     {
      "id": "ice_age-03",
@@ -654,37 +481,10 @@
       "sea",
       "waves"
      ],
-     "dur": 3.62,
-     "overlay": {
-      "template": "ocean-fact",
-      "cue": "больше чем на сто метров",
-      "data": {
-       "value": "100+",
-       "label": "уровень моря ниже нынешнего",
-       "unit": "м"
-      }
-     }
-    },
-    {
-     "id": "ice_age-04",
-     "type": "stock",
-     "query": "iceberg",
-     "queries": [
-      "glacier",
-      "ice",
-      "tundra",
-      "snow landscape",
-      "north sea",
-      "sea waves",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 3.62,
+     "dur": "rest",
      "overlay": {
       "template": "ocean-map",
-      "cue": "Около двадцати тысяч лет назад",
+      "cue": "Её соединяла с Европой",
       "data": {
        "title": "≈20 000 лет назад",
        "center": [
@@ -708,42 +508,6 @@
        "land_grid": "north_sea"
       }
      }
-    },
-    {
-     "id": "ice_age-05",
-     "type": "stock",
-     "query": "snow landscape",
-     "queries": [
-      "glacier",
-      "ice",
-      "tundra",
-      "iceberg",
-      "north sea",
-      "sea waves",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.52
-    },
-    {
-     "id": "ice_age-06",
-     "type": "stock",
-     "query": "glacier",
-     "queries": [
-      "ice",
-      "tundra",
-      "iceberg",
-      "snow landscape",
-      "north sea",
-      "sea waves",
-      "stormy sea",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": "rest"
     }
    ]
   },
@@ -1686,7 +1450,7 @@
       "sea",
       "waves"
      ],
-     "dur": 2.42
+     "dur": 3.93
     },
     {
      "id": "tsunami-02",
@@ -1703,61 +1467,10 @@
       "sea",
       "waves"
      ],
-     "dur": 2.42
-    },
-    {
-     "id": "tsunami-03",
-     "type": "stock",
-     "query": "big waves",
-     "queries": [
-      "stormy sea",
-      "storm waves",
-      "rough sea",
-      "storm sea",
-      "north sea",
-      "sea waves",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42
-    },
-    {
-     "id": "tsunami-04",
-     "type": "stock",
-     "query": "rough sea",
-     "queries": [
-      "stormy sea",
-      "storm waves",
-      "big waves",
-      "storm sea",
-      "north sea",
-      "sea waves",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42
-    },
-    {
-     "id": "tsunami-05",
-     "type": "stock",
-     "query": "storm sea",
-     "queries": [
-      "stormy sea",
-      "storm waves",
-      "big waves",
-      "rough sea",
-      "north sea",
-      "sea waves",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
+     "dur": 6.87,
      "overlay": {
       "template": "ocean-map",
-      "cue": "называют Сторегга",
+      "cue": "у берегов Норвегии",
       "data": {
        "title": "Сторегга · ≈8 150 лет назад",
        "center": [
@@ -1790,50 +1503,7 @@
      }
     },
     {
-     "id": "tsunami-06",
-     "type": "stock",
-     "query": "stormy sea",
-     "queries": [
-      "storm waves",
-      "big waves",
-      "rough sea",
-      "storm sea",
-      "north sea",
-      "sea waves",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42,
-     "overlay": {
-      "template": "ocean-fact",
-      "cue": "восьмидесяти тысяч квадратных",
-      "data": {
-       "value": "80 000",
-       "label": "≈ площадь Шотландии",
-       "unit": "км²"
-      }
-     }
-    },
-    {
-     "id": "tsunami-07",
-     "type": "stock",
-     "query": "storm waves",
-     "queries": [
-      "stormy sea",
-      "big waves",
-      "rough sea",
-      "storm sea",
-      "north sea",
-      "sea waves",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42
-    },
-    {
-     "id": "tsunami-08",
+     "id": "tsunami-03",
      "type": "stock",
      "query": "big waves",
      "queries": [
@@ -1847,10 +1517,19 @@
       "sea",
       "waves"
      ],
-     "dur": 2.42
+     "dur": 6.87,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "восьмидесяти тысяч квадратных",
+      "data": {
+       "value": "80 000",
+       "label": "≈ площадь Шотландии",
+       "unit": "км²"
+      }
+     }
     },
     {
-     "id": "tsunami-09",
+     "id": "tsunami-04",
      "type": "stock",
      "query": "rough sea",
      "queries": [
@@ -1864,7 +1543,7 @@
       "sea",
       "waves"
      ],
-     "dur": 2.42,
+     "dur": 6.87,
      "overlay": {
       "template": "ocean-fact",
       "cue": "трёх тысяч двухсот",
@@ -1876,7 +1555,7 @@
      }
     },
     {
-     "id": "tsunami-10",
+     "id": "tsunami-05",
      "type": "stock",
      "query": "storm sea",
      "queries": [
@@ -1884,57 +1563,6 @@
       "storm waves",
       "big waves",
       "rough sea",
-      "north sea",
-      "sea waves",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42
-    },
-    {
-     "id": "tsunami-11",
-     "type": "stock",
-     "query": "stormy sea",
-     "queries": [
-      "storm waves",
-      "big waves",
-      "rough sea",
-      "storm sea",
-      "north sea",
-      "sea waves",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42
-    },
-    {
-     "id": "tsunami-12",
-     "type": "stock",
-     "query": "storm waves",
-     "queries": [
-      "stormy sea",
-      "big waves",
-      "rough sea",
-      "storm sea",
-      "north sea",
-      "sea waves",
-      "grey sea",
-      "sea",
-      "waves"
-     ],
-     "dur": 2.42
-    },
-    {
-     "id": "tsunami-13",
-     "type": "stock",
-     "query": "big waves",
-     "queries": [
-      "stormy sea",
-      "storm waves",
-      "rough sea",
-      "storm sea",
       "north sea",
       "sea waves",
       "grey sea",

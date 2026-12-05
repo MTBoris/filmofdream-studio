@@ -37,28 +37,19 @@
   "hook_find": {
    "queries": [
     "trawler",
-    "fishing boat",
-    "peat",
-    "bog",
-    "sea waves",
-    "fishing net"
+    "night sea",
+    "moor",
+    "dark water",
+    "deer antlers",
+    "stag"
    ],
    "vessels": true,
    "overlays": [
     {
-     "template": "ocean-fact",
+     "template": "ocean-map",
      "cue": "Около сорока километров",
      "data": {
-      "value": "≈40",
-      "label": "от берега Англии",
-      "unit": "км"
-     }
-    },
-    {
-     "template": "ocean-map",
-     "cue": "напротив графства Норфолк",
-     "data": {
-      "title": "Северное море · 1931",
+      "title": "Траулер «Колинда» · 1931",
       "center": [
        53.0,
        1.9
@@ -77,16 +68,8 @@
         "size": 26
        }
       ],
-      "note": "банки Леман и Оуэр · Norfolk HER",
+      "note": "≈40 км от берега · банки Леман и Оуэр",
       "land_grid": "north_sea"
-     }
-    },
-    {
-     "template": "lower-third",
-     "cue": "Рыболовный траулер",
-     "data": {
-      "text": "Траулер «Колинда»",
-      "sub": "сентябрь 1931 года"
      }
     },
     {
@@ -157,7 +140,7 @@
     },
     {
      "template": "ocean-map",
-     "cue": "Около двадцати тысяч лет назад",
+     "cue": "Её соединяла с Европой",
      "data": {
       "title": "≈20 000 лет назад",
       "center": [
@@ -514,7 +497,7 @@
    "overlays": [
     {
      "template": "ocean-map",
-     "cue": "называют Сторегга",
+     "cue": "у берегов Норвегии",
      "data": {
       "title": "Сторегга · ≈8 150 лет назад",
       "center": [
