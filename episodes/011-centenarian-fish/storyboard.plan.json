@@ -40,7 +40,7 @@
   },
   "meet-01": {
    "type": "external-image",
-   "source": "commons:File:Blue Sucker Capture on the Missouri River (51301128071).jpg"
+   "source": "commons:File:Blue Sucker Capture on the Missouri River (51301102646).jpg"
   },
   "meet-02": {
    "type": "external-image",
@@ -59,9 +59,13 @@
    "source": "commons:File:Scene by the Missouri River, Montana, 1991.jpg"
   },
   "river-02": {
-   "type": "external-image",
-   "source": "commons:File:Upper Missouri River Breaks (27681263016).jpg",
-   "caption": "Верхняя Миссури, Монтана"
+   "query": "prairie river",
+   "queries": [
+    "river prairie",
+    "river valley",
+    "river bluffs",
+    "big river"
+   ]
   },
   "river-03": {
    "type": "external-image",
@@ -132,10 +136,6 @@
    "motion": "push-in",
    "label": "СХЕМА"
   },
-  "result-01": {
-   "type": "external-image",
-   "source": "commons:File:Blue Sucker Capture on the Missouri River (51301102646).jpg"
-  },
   "result-03": {
    "type": "external-image",
    "source": "commons:File:Blue Sucker Capture on the Missouri River (51301098946).jpg"
@@ -151,8 +151,9 @@
   },
   "montana_1891-02": {
    "type": "external-image",
-   "source": "commons:File:Map of Montana - population (estimated 1890) 130,000. 145,310 square miles. LOC 2019587056.jpg",
-   "caption": "Карта Монтаны, 1890 · Библиотека Конгресса"
+   "source": "commons:File:Topographical map of Lewis and Clarke County, Montana, 1890 LOC 2011590007.jpg",
+   "motion": "pan-left",
+   "caption": "Карта округа Льюис-и-Кларк, Монтана, 1890 · Библиотека Конгресса"
   },
   "titanic-01": {
    "type": "external-image",
@@ -170,10 +171,6 @@
   "better_with_age-03": {
    "type": "external-image",
    "source": "commons:File:Bigmouth Buffalo with orange pigmentation.jpg"
-  },
-  "others-01": {
-   "type": "external-image",
-   "source": "commons:File:Blue Sucker Capture on the Missouri River (51302105040).jpg"
   },
   "others-02": {
    "type": "external-image",
