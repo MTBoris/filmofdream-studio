@@ -19,3 +19,15 @@ with urllib.request.urlopen(req) as r:
     for c in json.load(r).get("items", []):
         print(c["snippet"]["title"], c["statistics"]["subscriberCount"], "subs,",
               c["statistics"]["videoCount"], "videos, long uploads:", c["status"].get("longUploadsStatus"))
+
+ids = os.environ.get("VIDEO_IDS", "").replace(",", " ").split()
+if ids:
+    req = urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id=" + ",".join(ids),
+        headers={"Authorization": "Bearer " + token()},
+    )
+    with urllib.request.urlopen(req) as r:
+        for v in json.load(r).get("items", []):
+            st = v["status"]
+            print(v["id"], "category", v["snippet"]["categoryId"], st["privacyStatus"], "publishAt", st.get("publishAt", "-"),
+                  v["snippet"]["title"][:60])
