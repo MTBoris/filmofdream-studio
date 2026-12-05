@@ -1,0 +1,36 @@
+name: ASR pronunciation check (faster-whisper, free)
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "Episode folder", required: true}
+      audio: {description: "preview = build/narration-preview.mp3 (the recorded narration); tts = record now with Azure", default: "preview"}
+      model: {description: "Whisper model: small or medium", default: "small"}
+permissions:
+  contents: write
+jobs:
+  asr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      EP: ${{ inputs.episode }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          bash scripts/install_ffmpeg.sh
+          pip install --quiet faster-whisper numpy soundfile azure-cognitiveservices-speech
+      - name: Audio
+        run: |
+          if [ "${{ inputs.audio }}" = "tts" ]; then python scripts/narrate_azure.py "$EP" && cp out/narration.wav narration.audio
+          else cp "$EP/build/narration-preview.mp3" narration.audio; fi
+      - name: Recognise + compare with narration.txt
+        run: python scripts/asr_diff.py narration.audio "$EP" asr-diff.md --model "${{ inputs.model }}" --json asr-diff.json
+      - name: Save the report next to the frame sheets
+        run: |
+          mkdir -p "$EP/build/qa"; cp asr-diff.md asr-diff.json "$EP/build/qa/"
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add "$EP/build/qa/asr-diff.md" "$EP/build/qa/asr-diff.json"
+          git diff --cached --quiet || { git commit -m "ASR check for $EP" && bash scripts/git_push_retry.sh; }
