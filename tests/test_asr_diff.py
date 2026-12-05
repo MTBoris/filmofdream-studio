@@ -52,3 +52,14 @@ def test_stress_error_with_same_letters_is_not_visible(tmp_path):
 def test_homograph_flag(tmp_path):
     ref = A.narration_words(ep(tmp_path))
     assert "homograph" in next(f for w, _, _, f in ref if w == "рога")
+
+
+def test_spelling_only_differences_are_minor(tmp_path):
+    ref = A.narration_words(ep(tmp_path))
+    d, _ = A.align(ref, hyp("В 1931 году траулер Колинда поднял ком торфа. Внутри горпун из оленьего рога. "
+                            "Доггер банка рядом. Подпишитесь на Фильм оф Дрим."))
+    assert len(d) == 1 and d[0]["minor"] and d[0]["heard"] == "горпун"
+    assert "горпун" not in A.report(d, 20, "a", "small").split("Not listed")[0]
+    d2, _ = A.align(ref, hyp("В 1931 году траулер Колинда поднял ком торфа. Внутри гарпун из олени врага. "
+                             "Доггер банка рядом. Подпишитесь на Фильм оф Дрим."))
+    assert d2 and not d2[0]["minor"]   # «олени врага» for «оленьего рога» is a real hit (рогá)
