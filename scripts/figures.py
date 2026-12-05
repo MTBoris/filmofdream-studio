@@ -111,7 +111,6 @@ def valley_battery(p):
     """Monari's 2014 hypothesis as a schema: two slopes = two electrodes, the river with acid from the mine = electrolyte."""
     img = background()
     d = ImageDraw.Draw(img, "RGBA")
-    base_y = 860
     # slopes (cross-section of the valley)
     left = [(0, 330), (260, 360), (520, 470), (760, 700), (860, 800), (860, 900), (0, 900)]
     right = [(1060, 800), (1160, 690), (1400, 470), (1660, 370), (1920, 340), (1920, 900), (1060, 900)]
