@@ -268,3 +268,11 @@ def test_paleo_layer_fills_sea_floor_above_the_sea_level(tmp_path, monkeypatch):
     assert b2 > r2                                # with the sea at -10 m the bank is under water
     data2 = dict(data, paleo={"grid": "t", "sea_level": -90, "sea_level_to": -10})
     assert ov.paleo_level(data2["paleo"], 0.0, 8) == -90 and ov.paleo_level(data2["paleo"], 8.0, 8) == -10
+
+
+def test_glow_orb_draws_a_light_and_satellites():
+    import overlays
+    im = overlays.glow_orb(2.5, 5.0, {"x": 800, "y": 400, "r": 20, "satellites": [{"angle": 0, "dist": 150}]}, {})
+    a = im.getchannel("A")
+    assert a.getpixel((800, 400)) > 200 and a.getpixel((100, 1000)) == 0
+    assert max(a.getpixel((800 + dx, 400)) for dx in range(60, 160, 10)) > 40
