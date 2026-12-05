@@ -28,7 +28,7 @@ def main(video, meta_path, thumb):
     tok = token()
     body = {
         "snippet": {"title": meta["title"], "description": meta["description"], "tags": meta.get("tags", []),
-                    "categoryId": meta.get("categoryId", "27"), "defaultLanguage": "ru", "defaultAudioLanguage": "ru"},
+                    "categoryId": meta.get("categoryId", "24"), "defaultLanguage": "ru", "defaultAudioLanguage": "ru"},
         "status": {"privacyStatus": status, "selfDeclaredMadeForKids": False,
                    "containsSyntheticMedia": True},
     }
