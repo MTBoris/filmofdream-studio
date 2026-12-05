@@ -1,0 +1,2221 @@
+{
+ "version": 2,
+ "stock_profile": "night-sky",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 11.37,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "starry sky",
+     "queries": [
+      "night sky timelapse",
+      "stars",
+      "night sky",
+      "stars timelapse",
+      "milky way",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 5.68,
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Осенью две тысячи девятнадцатого года",
+      "data": {
+       "text": "Октябрь 2019 → февраль 2020",
+       "sub": "звезда теряет больше ⅔ блеска"
+      }
+     },
+     "pick": "pix:219754"
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "night sky timelapse",
+     "queries": [
+      "starry sky",
+      "stars",
+      "night sky",
+      "stars timelapse",
+      "milky way",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:205427"
+    }
+   ]
+  },
+  {
+   "scene": "hook_panic",
+   "duration": 20.62,
+   "shots": [
+    {
+     "id": "hook_panic-01",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "stars timelapse",
+      "milky way",
+      "observatory night",
+      "starry sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 6.87,
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:7215"
+    },
+    {
+     "id": "hook_panic-02",
+     "type": "stock",
+     "query": "stars timelapse",
+     "queries": [
+      "night sky",
+      "milky way",
+      "observatory night",
+      "starry sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 6.87,
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:1096"
+    },
+    {
+     "id": "hook_panic-03",
+     "type": "image",
+     "asset_id": "betelgeuse_companion",
+     "motion": "push-in",
+     "dur": "rest",
+     "label": "СХЕМА"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 22.58,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "orion",
+     "queries": [
+      "orion constellation",
+      "night sky stars",
+      "milky way timelapse",
+      "starry night",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.53,
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:232408"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "orion constellation",
+     "queries": [
+      "orion",
+      "night sky stars",
+      "milky way timelapse",
+      "starry night",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.53,
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:238727"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "night sky stars",
+     "queries": [
+      "orion",
+      "orion constellation",
+      "milky way timelapse",
+      "starry night",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:375594"
+    }
+   ]
+  },
+  {
+   "scene": "orion",
+   "duration": 24.13,
+   "shots": [
+    {
+     "id": "orion-01",
+     "type": "stock",
+     "query": "orion",
+     "queries": [
+      "orion constellation",
+      "winter night sky",
+      "stars",
+      "starry sky",
+      "night sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.04,
+     "pick": "pix:14955"
+    },
+    {
+     "id": "orion-02",
+     "type": "stock",
+     "query": "orion constellation",
+     "queries": [
+      "orion",
+      "winter night sky",
+      "stars",
+      "starry sky",
+      "night sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.04,
+     "pick": "pix:144597"
+    },
+    {
+     "id": "orion-03",
+     "type": "stock",
+     "query": "winter night sky",
+     "queries": [
+      "orion",
+      "orion constellation",
+      "stars",
+      "starry sky",
+      "night sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "десятая по яркости звезда",
+      "data": {
+       "value": "10-я",
+       "label": "по яркости звезда ночного неба · ближайший красный сверхгигант"
+      }
+     },
+     "pick": "pix:135425"
+    }
+   ]
+  },
+  {
+   "scene": "name",
+   "duration": 9.47,
+   "shots": [
+    {
+     "id": "name-01",
+     "type": "stock",
+     "query": "desert night sky",
+     "queries": [
+      "night sky",
+      "stars",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 3.71,
+     "pick": "pix:410"
+    },
+    {
+     "id": "name-02",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "desert night sky",
+      "stars",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "рука аль Джауза",
+      "data": {
+       "text": "«Рука аль-Джауза»",
+       "sub": "так обычно переводят арабское имя звезды"
+      }
+     },
+     "pick": "pix:181015"
+    }
+   ]
+  },
+  {
+   "scene": "size",
+   "duration": 22.99,
+   "shots": [
+    {
+     "id": "size-01",
+     "type": "stock",
+     "query": "sun",
+     "queries": [
+      "sunset sun",
+      "solar system",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.66,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "примерно в семьсот раз",
+      "data": {
+       "value": "≈700",
+       "label": "радиусов Солнца"
+      }
+     },
+     "pick": "pix:19409"
+    },
+    {
+     "id": "size-02",
+     "type": "stock",
+     "query": "sunset sun",
+     "queries": [
+      "sun",
+      "solar system",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.66,
+     "pick": "pix:1844"
+    },
+    {
+     "id": "size-03",
+     "type": "stock",
+     "query": "solar system",
+     "queries": [
+      "sun",
+      "sunset sun",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "pick": "pix:30033"
+    }
+   ]
+  },
+  {
+   "scene": "distance",
+   "duration": 25.31,
+   "shots": [
+    {
+     "id": "distance-01",
+     "type": "stock",
+     "query": "milky way",
+     "queries": [
+      "starry sky",
+      "gothic cathedral",
+      "night sky timelapse",
+      "night sky",
+      "stars timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.44,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "примерно в шестистах-семистах",
+      "data": {
+       "value": [
+        600,
+        700
+       ],
+       "label": "оценки расходятся",
+       "unit": "св. лет"
+      }
+     },
+     "pick": "pix:1099"
+    },
+    {
+     "id": "distance-02",
+     "type": "stock",
+     "query": "starry sky",
+     "queries": [
+      "milky way",
+      "gothic cathedral",
+      "night sky timelapse",
+      "night sky",
+      "stars timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.44,
+     "pick": "pix:362806"
+    },
+    {
+     "id": "distance-03",
+     "type": "stock",
+     "query": "gothic cathedral",
+     "queries": [
+      "milky way",
+      "starry sky",
+      "night sky timelapse",
+      "night sky",
+      "stars timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "покинул её около семисот лет назад",
+      "data": {
+       "text": "Этот свет ушёл ~700 лет назад"
+      }
+     },
+     "pick": "pix:42391"
+    }
+   ]
+  },
+  {
+   "scene": "giant_life",
+   "duration": 19.91,
+   "shots": [
+    {
+     "id": "giant_life-01",
+     "type": "stock",
+     "query": "stars timelapse",
+     "queries": [
+      "night sky",
+      "milky way",
+      "star trails",
+      "starry sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 6.64,
+     "pick": "pix:49"
+    },
+    {
+     "id": "giant_life-02",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "stars timelapse",
+      "milky way",
+      "star trails",
+      "starry sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 6.64,
+     "pick": "pix:201891"
+    },
+    {
+     "id": "giant_life-03",
+     "type": "stock",
+     "query": "milky way",
+     "queries": [
+      "stars timelapse",
+      "night sky",
+      "star trails",
+      "starry sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "pick": "pix:253205"
+    }
+   ]
+  },
+  {
+   "scene": "dimming",
+   "duration": 16.53,
+   "shots": [
+    {
+     "id": "dimming-01",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "starry sky",
+      "stars",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.26,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "в октябре две тысячи девятнадцатого",
+      "data": {
+       "text": "Октябрь 2019",
+       "sub": "звезда начала тускнеть"
+      }
+     },
+     "pick": "pix:134252"
+    },
+    {
+     "id": "dimming-02",
+     "type": "image",
+     "asset_id": "brightness_dip",
+     "motion": "pan-right",
+     "dur": "rest",
+     "label": "СХЕМА"
+    }
+   ]
+  },
+  {
+   "scene": "hubble",
+   "duration": 21.12,
+   "shots": [
+    {
+     "id": "hubble-01",
+     "type": "stock",
+     "query": "cloud covering sun",
+     "queries": [
+      "sun behind clouds",
+      "clouds sun",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.04,
+     "pick": "pix:137438"
+    },
+    {
+     "id": "hubble-02",
+     "type": "image",
+     "asset_id": "betelgeuse_dust",
+     "motion": "push-in",
+     "dur": 7.04,
+     "label": "СХЕМА"
+    },
+    {
+     "id": "hubble-03",
+     "type": "stock",
+     "query": "clouds sun",
+     "queries": [
+      "cloud covering sun",
+      "sun behind clouds",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "pick": "pix:200117"
+    }
+   ]
+  },
+  {
+   "scene": "recovery",
+   "duration": 15.57,
+   "shots": [
+    {
+     "id": "recovery-01",
+     "type": "stock",
+     "query": "sunrise",
+     "queries": [
+      "sun clouds",
+      "night sky timelapse",
+      "stars",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 5.19,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "К апрелю двадцатого года",
+      "data": {
+       "text": "Апрель 2020",
+       "sub": "обычная яркость вернулась"
+      }
+     },
+     "pick": "pix:30850"
+    },
+    {
+     "id": "recovery-02",
+     "type": "stock",
+     "query": "sun clouds",
+     "queries": [
+      "sunrise",
+      "night sky timelapse",
+      "stars",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 5.19,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "в тридцать миллионов раз",
+      "data": {
+       "value": "30 млн",
+       "label": "раз быстрее Солнца теряет вещество"
+      }
+     },
+     "pick": "pix:58480"
+    },
+    {
+     "id": "recovery-03",
+     "type": "stock",
+     "query": "night sky timelapse",
+     "queries": [
+      "sunrise",
+      "sun clouds",
+      "stars",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "pick": "pix:103542"
+    }
+   ]
+  },
+  {
+   "scene": "rhythms",
+   "duration": 23.46,
+   "shots": [
+    {
+     "id": "rhythms-01",
+     "type": "stock",
+     "query": "night sky timelapse",
+     "queries": [
+      "stars",
+      "star trails",
+      "milky way",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "astrophotography",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.82,
+     "pick": "pix:62134"
+    },
+    {
+     "id": "rhythms-02",
+     "type": "image",
+     "asset_id": "two_rhythms",
+     "motion": "pan-right",
+     "dur": 7.82,
+     "label": "СХЕМА"
+    },
+    {
+     "id": "rhythms-03",
+     "type": "stock",
+     "query": "star trails",
+     "queries": [
+      "night sky timelapse",
+      "stars",
+      "milky way",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "astrophotography",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "pick": "pix:5924"
+    }
+   ]
+  },
+  {
+   "scene": "prediction",
+   "duration": 24.56,
+   "shots": [
+    {
+     "id": "prediction-01",
+     "type": "stock",
+     "query": "observatory",
+     "queries": [
+      "telescope",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.19,
+     "pick": "pix:40041"
+    },
+    {
+     "id": "prediction-02",
+     "type": "stock",
+     "query": "telescope",
+     "queries": [
+      "observatory",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.19,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "больше чем за сто лет",
+      "data": {
+       "value": "100+",
+       "label": "лет наблюдений"
+      }
+     },
+     "pick": "pix:26967"
+    },
+    {
+     "id": "prediction-03",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "observatory",
+      "telescope",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "pick": "pix:26969"
+    }
+   ]
+  },
+  {
+   "scene": "why_hard",
+   "duration": 32.4,
+   "shots": [
+    {
+     "id": "why_hard-01",
+     "type": "stock",
+     "query": "firefly",
+     "queries": [
+      "spotlight",
+      "lighthouse night",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.1,
+     "pick": "pix:216997"
+    },
+    {
+     "id": "why_hard-02",
+     "type": "stock",
+     "query": "spotlight",
+     "queries": [
+      "firefly",
+      "lighthouse night",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.1,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "почти в двести пятьдесят раз",
+      "data": {
+       "value": "≈250",
+       "label": "раз тусклее Бетельгейзе (≈6 звёздных величин)"
+      }
+     },
+     "pick": "pix:375595"
+    },
+    {
+     "id": "why_hard-03",
+     "type": "stock",
+     "query": "lighthouse night",
+     "queries": [
+      "firefly",
+      "spotlight",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.1,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Его пытались найти",
+      "data": {
+       "text": "«Хаббл» · «Чандра»",
+       "sub": "ультрафиолет и рентген — безрезультатно"
+      }
+     },
+     "pick": "pix:119213"
+    },
+    {
+     "id": "why_hard-04",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "firefly",
+      "spotlight",
+      "lighthouse night",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "pick": "pix:181014"
+    }
+   ]
+  },
+  {
+   "scene": "gemini",
+   "duration": 22.7,
+   "shots": [
+    {
+     "id": "gemini-01",
+     "type": "stock",
+     "query": "observatory",
+     "queries": [
+      "telescope dome",
+      "mauna kea",
+      "mountain above clouds",
+      "observatory night",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 5.68,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Стив Хоуэлл",
+      "data": {
+       "text": "Стив Хоуэлл · NASA Ames"
+      }
+     },
+     "pick": "pix:144178"
+    },
+    {
+     "id": "gemini-02",
+     "type": "stock",
+     "query": "telescope dome",
+     "queries": [
+      "observatory",
+      "mauna kea",
+      "mountain above clouds",
+      "observatory night",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 5.68,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "восьмиметровый телескоп",
+      "data": {
+       "text": "«Джемини Норт» · 8,1 м · Мауна-Кеа",
+       "sub": "спекл-камера ‘Alopeke"
+      }
+     },
+     "pick": "pix:104814"
+    },
+    {
+     "id": "gemini-03",
+     "type": "stock",
+     "query": "mauna kea",
+     "queries": [
+      "observatory",
+      "telescope dome",
+      "mountain above clouds",
+      "observatory night",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 5.68,
+     "pick": "pix:128109"
+    },
+    {
+     "id": "gemini-04",
+     "type": "stock",
+     "query": "mountain above clouds",
+     "queries": [
+      "observatory",
+      "telescope dome",
+      "mauna kea",
+      "observatory night",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "pick": "pix:53357"
+    }
+   ]
+  },
+  {
+   "scene": "found",
+   "duration": 21.55,
+   "shots": [
+    {
+     "id": "found-01",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "stars timelapse",
+      "milky way",
+      "starry sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.18,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "в июле две тысячи двадцать пятого",
+      "data": {
+       "text": "Июль 2025",
+       "sub": "спутник найден там, где его предсказывали"
+      }
+     },
+     "pick": "pix:104597"
+    },
+    {
+     "id": "found-02",
+     "type": "stock",
+     "query": "stars timelapse",
+     "queries": [
+      "night sky",
+      "milky way",
+      "starry sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.18,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Ему дали имя",
+      "data": {
+       "text": "Сиварха = «её браслет»"
+      }
+     },
+     "pick": "pix:99984"
+    },
+    {
+     "id": "found-03",
+     "type": "stock",
+     "query": "milky way",
+     "queries": [
+      "night sky",
+      "stars timelapse",
+      "starry sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "pick": "pix:23832"
+    }
+   ]
+  },
+  {
+   "scene": "careful",
+   "duration": 24.33,
+   "shots": [
+    {
+     "id": "careful-01",
+     "type": "stock",
+     "query": "boat wake",
+     "queries": [
+      "boat water",
+      "night sky",
+      "stars",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 6.08,
+     "vessels": true,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Сами авторы честно написали",
+      "data": {
+       "text": "Вероятное обнаружение",
+       "sub": "сигнал слабый"
+      }
+     },
+     "pick": "pix:2330"
+    },
+    {
+     "id": "careful-02",
+     "type": "stock",
+     "query": "boat water",
+     "queries": [
+      "boat wake",
+      "night sky",
+      "stars",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 6.08,
+     "vessels": true,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "в январе две тысячи двадцать шестого",
+      "data": {
+       "text": "Январь 2026",
+       "sub": "след спутника в атмосфере звезды"
+      }
+     },
+     "pick": "pix:22709"
+    },
+    {
+     "id": "careful-03",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "boat wake",
+      "boat water",
+      "stars",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 6.08,
+     "vessels": true,
+     "pick": "pix:98795"
+    },
+    {
+     "id": "careful-04",
+     "type": "stock",
+     "query": "stars",
+     "queries": [
+      "boat wake",
+      "boat water",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "vessels": true,
+     "pick": "pix:99737"
+    }
+   ]
+  },
+  {
+   "scene": "others",
+   "duration": 21.62,
+   "shots": [
+    {
+     "id": "others-01",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "milky way",
+      "starry sky",
+      "stars timelapse",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.21,
+     "pick": "pix:49827"
+    },
+    {
+     "id": "others-02",
+     "type": "stock",
+     "query": "milky way",
+     "queries": [
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.21,
+     "pick": "pix:134913"
+    },
+    {
+     "id": "others-03",
+     "type": "stock",
+     "query": "starry sky",
+     "queries": [
+      "night sky",
+      "milky way",
+      "stars timelapse",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "например Антарес",
+      "data": {
+       "text": "Антарес — кандидат",
+       "sub": "красное сердце Скорпиона"
+      }
+     },
+     "pick": "pix:22555"
+    }
+   ]
+  },
+  {
+   "scene": "companion",
+   "duration": 29.14,
+   "shots": [
+    {
+     "id": "companion-01",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "stars",
+      "milky way",
+      "starry sky",
+      "stars timelapse",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.28,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "в полтора раза тяжелее",
+      "data": {
+       "value": "≈1,5",
+       "label": "массы Солнца · молодая, бело-голубая",
+       "decimals": 1
+      }
+     },
+     "pick": "pix:98800"
+    },
+    {
+     "id": "companion-02",
+     "type": "image",
+     "asset_id": "betelgeuse_companion",
+     "motion": "pull-out",
+     "dur": 7.29,
+     "label": "СХЕМА"
+    },
+    {
+     "id": "companion-03",
+     "type": "stock",
+     "query": "milky way",
+     "queries": [
+      "night sky",
+      "stars",
+      "starry sky",
+      "stars timelapse",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.29,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "около десяти миллионов лет назад",
+      "data": {
+       "text": "Обеим звёздам ~10 млн лет"
+      }
+     },
+     "pick": "pix:99115"
+    },
+    {
+     "id": "companion-04",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "stars",
+      "milky way",
+      "starry sky",
+      "stars timelapse",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "pick": "pix:368458"
+    }
+   ]
+  },
+  {
+   "scene": "doom",
+   "duration": 14.72,
+   "shots": [
+    {
+     "id": "doom-01",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "stars timelapse",
+      "sunset",
+      "starry sky",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.36,
+     "pick": "pix:35419"
+    },
+    {
+     "id": "doom-02",
+     "type": "stock",
+     "query": "stars timelapse",
+     "queries": [
+      "night sky",
+      "sunset",
+      "starry sky",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "примерно через десять тысяч лет",
+      "data": {
+       "value": "~10 000",
+       "label": "лет — и гигант поглотит спутник"
+      }
+     },
+     "pick": "pix:226572"
+    }
+   ]
+  },
+  {
+   "scene": "supernova",
+   "duration": 27.54,
+   "shots": [
+    {
+     "id": "supernova-01",
+     "type": "stock",
+     "query": "moon",
+     "queries": [
+      "half moon",
+      "moon timelapse",
+      "daytime moon",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.78,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "в ближайшие сто тысяч лет",
+      "data": {
+       "text": "В ближайшие 100 000 лет"
+      }
+     },
+     "pick": "pix:148100"
+    },
+    {
+     "id": "supernova-02",
+     "type": "stock",
+     "query": "half moon",
+     "queries": [
+      "moon",
+      "moon timelapse",
+      "daytime moon",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.78,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "светить примерно как половина Луны",
+      "data": {
+       "text": "Как половина Луны · больше 3 месяцев"
+      }
+     },
+     "pick": "pix:44703"
+    },
+    {
+     "id": "supernova-03",
+     "type": "stock",
+     "query": "moon timelapse",
+     "queries": [
+      "moon",
+      "half moon",
+      "daytime moon",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 3.02,
+     "pick": "pix:151858"
+    },
+    {
+     "id": "supernova-04",
+     "type": "stock",
+     "query": "daytime moon",
+     "queries": [
+      "moon",
+      "half moon",
+      "moon timelapse",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "даже днём",
+      "data": {
+       "text": "Днём — около года"
+      }
+     },
+     "pick": "pix:367134"
+    }
+   ]
+  },
+  {
+   "scene": "safe",
+   "duration": 12.23,
+   "shots": [
+    {
+     "id": "safe-01",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "stars",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 6.12,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "И бояться нечего",
+      "data": {
+       "text": "Опасности нет",
+       "sub": "предупреждение — примерно за сутки"
+      }
+     },
+     "pick": "pix:35399"
+    },
+    {
+     "id": "safe-02",
+     "type": "stock",
+     "query": "stars",
+     "queries": [
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "milky way",
+      "night sky timelapse",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "pick": "pix:128010"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 56.7,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "orion",
+     "queries": [
+      "night sky",
+      "milky way",
+      "starry sky",
+      "stars timelapse",
+      "winter night sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.89,
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:242060"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "orion",
+      "milky way",
+      "starry sky",
+      "stars timelapse",
+      "winter night sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.89,
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:281618"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "milky way",
+     "queries": [
+      "orion",
+      "night sky",
+      "starry sky",
+      "stars timelapse",
+      "winter night sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 7.89,
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:45636"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "starry sky",
+     "queries": [
+      "orion",
+      "night sky",
+      "milky way",
+      "stars timelapse",
+      "winter night sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.26,
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "в ноябре две тысячи двадцать седьмого",
+      "data": {
+       "text": "Ноябрь 2027",
+       "sub": "следующее окно для наблюдений"
+      }
+     },
+     "pick": "pix:62133"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "stars timelapse",
+     "queries": [
+      "orion",
+      "night sky",
+      "milky way",
+      "starry sky",
+      "winter night sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.26,
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:35401"
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "winter night sky",
+     "queries": [
+      "orion",
+      "night sky",
+      "milky way",
+      "starry sky",
+      "stars timelapse",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": 8.26,
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:23567"
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "orion",
+     "queries": [
+      "night sky",
+      "milky way",
+      "starry sky",
+      "stars timelapse",
+      "winter night sky",
+      "night sky timelapse",
+      "stars",
+      "astrophotography",
+      "star trails",
+      "night sky mountains",
+      "shooting star",
+      "night sky lake",
+      "astronomy",
+      "starry night sky",
+      "night timelapse",
+      "comet",
+      "night clouds stars"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.85,
+      "cool": 0.04
+     },
+     "pick": "pix:227007"
+    }
+   ]
+  }
+ ]
+}
