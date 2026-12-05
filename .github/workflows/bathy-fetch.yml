@@ -1,0 +1,24 @@
+name: Bathymetry for code maps (GEBCO subset + Natural Earth land)
+on:
+  workflow_dispatch:
+    inputs:
+      name: {description: "Output name (data/bathy/NAME.npz)", default: "north_sea"}
+      box: {description: "LAT0 LAT1 LON0 LON1", default: "50 65 -5 13"}
+      stride: {description: "Every Nth 15-arc-second cell (4 = 1 arc-minute)", default: "4"}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install --quiet numpy scipy cartopy shapely
+      - name: Fetch
+        run: python scripts/bathy_fetch.py "${{ inputs.name }}" ${{ inputs.box }} "${{ inputs.stride }}" data/bathy | tee fetch.log
+      - name: Commit
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git pull -q; git add data/bathy && git commit -m "Bathymetry ${{ inputs.name }} (GEBCO 2020, public domain)" && git push
