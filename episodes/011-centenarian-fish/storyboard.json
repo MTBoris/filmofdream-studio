@@ -25,7 +25,8 @@
        "text": "Монтана, река Миссури",
        "sub": "США"
       }
-     }
+     },
+     "pick": "pix:199308"
     },
     {
      "id": "hook-02",
@@ -88,7 +89,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 6.39
+     "dur": 6.39,
+     "pick": "pix:158701"
     },
     {
      "id": "hook_question-02",
@@ -100,7 +102,8 @@
       "fish river underwater",
       "river current"
      ],
-     "dur": 6.38
+     "dur": 6.38,
+     "pick": "pix:384980"
     },
     {
      "id": "hook_question-03",
@@ -119,7 +122,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 6.39
+     "dur": 6.39,
+     "pick": "pix:379750"
     },
     {
      "id": "hook_question-04",
@@ -138,7 +142,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:209626"
     }
    ]
   },
@@ -185,7 +190,8 @@
       "fish river underwater",
       "river current"
      ],
-     "dur": 5.64
+     "dur": 5.64,
+     "pick": "pix:174531"
     },
     {
      "id": "meet-04",
@@ -225,7 +231,8 @@
       "fish river underwater",
       "river current"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:304140"
     }
    ]
   },
@@ -258,7 +265,8 @@
       "river bluffs",
       "big river"
      ],
-     "dur": 5.6
+     "dur": 5.6,
+     "pick": "pix:171957"
     },
     {
      "id": "river-03",
@@ -293,7 +301,8 @@
        "unit": "лет",
        "label": "считалось"
       }
-     }
+     },
+     "pick": "pix:182526"
     },
     {
      "id": "old_view-02",
@@ -311,7 +320,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:5006"
     }
    ]
   },
@@ -344,7 +354,8 @@
       "laboratory microscope",
       "microscope science"
      ],
-     "dur": 5.74
+     "dur": 5.74,
+     "pick": "pix:74254"
     },
     {
      "id": "team-03",
@@ -428,7 +439,8 @@
       "tree trunk cross section",
       "cut tree trunk"
      ],
-     "dur": 5.57
+     "dur": 5.57,
+     "pick": "pix:139511"
     },
     {
      "id": "rings-03",
@@ -462,14 +474,11 @@
     },
     {
      "id": "too_old-02",
-     "type": "stock",
-     "query": "microscope slide",
-     "queries": [
-      "microscope lens",
-      "laboratory microscope",
-      "microscope science"
-     ],
-     "dur": 4.18
+     "type": "image",
+     "motion": "pull-out",
+     "dur": 4.18,
+     "asset_id": "otolith_rings",
+     "label": "СХЕМА"
     },
     {
      "id": "too_old-03",
@@ -497,7 +506,8 @@
       "data": {
        "text": "В 3 раза больше, чем считалось"
       }
-     }
+     },
+     "pick": "pix:200424"
     },
     {
      "id": "too_old-04",
@@ -508,7 +518,8 @@
       "laboratory microscope",
       "microscope science"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:171626"
     }
    ]
   },
@@ -534,7 +545,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 4.91
+     "dur": 4.92,
+     "pick": "pix:2142"
     },
     {
      "id": "bomb-02",
@@ -562,7 +574,8 @@
        "text": "1950-е – начало 1960-х",
        "sub": "испытания ядерного оружия в атмосфере"
       }
-     }
+     },
+     "pick": "pix:190332"
     },
     {
      "id": "bomb-03",
@@ -598,13 +611,14 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:1844"
     }
    ]
   },
   {
    "scene": "bomb_mark",
-   "duration": 16.58,
+   "duration": 16.59,
    "shots": [
     {
      "id": "bomb_mark-01",
@@ -623,7 +637,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 5.53
+     "dur": 5.53,
+     "pick": "pix:18420"
     },
     {
      "id": "bomb_mark-02",
@@ -642,7 +657,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 5.53
+     "dur": 5.53,
+     "pick": "pix:189813"
     },
     {
      "id": "bomb_mark-03",
@@ -669,7 +685,8 @@
        "text": "«Бомбовый импульс»",
        "sub": "метка начала 1960-х в живых тканях"
       }
-     }
+     },
+     "pick": "pix:253423"
     }
    ]
   },
@@ -679,14 +696,10 @@
    "shots": [
     {
      "id": "bomb_check-01",
-     "type": "stock",
-     "query": "laboratory microscope",
-     "queries": [
-      "microscope slide",
-      "microscope lens",
-      "microscope science"
-     ],
-     "dur": 5.21
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 5.21,
+     "source": "commons:File:Oldest freshwater drum sagittal otolith.jpg"
     },
     {
      "id": "bomb_check-02",
@@ -733,7 +746,8 @@
        "text": "Communications Biology",
        "sub": "ноябрь 2026"
       }
-     }
+     },
+     "pick": "pix:32558"
     },
     {
      "id": "result-02",
@@ -758,7 +772,8 @@
        "value": "до 130",
        "unit": "лет"
       }
-     }
+     },
+     "pick": "pix:10106"
     },
     {
      "id": "result-03",
@@ -809,7 +824,8 @@
         }
        ]
       }
-     }
+     },
+     "pick": "pix:43199"
     },
     {
      "id": "montana_1891-02",
@@ -828,7 +844,8 @@
       "river stones",
       "mountain stream"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:350690"
     }
    ]
   },
@@ -887,7 +904,8 @@
         }
        ]
       }
-     }
+     },
+     "pick": "pix:364783"
     }
    ]
   },
@@ -914,7 +932,7 @@
      "id": "buffalo_2019-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.27,
+     "dur": 6.28,
      "source": "commons:File:Bigmouth Buffalo (Ictiobus cyprinellus) juvenile (52573391196).jpg",
      "caption": "Большеротый буффало · USFWS"
     },
@@ -945,7 +963,8 @@
        "label": "считалось 26",
        "note": "самка · Пеликан-Рапидс, Миннесота"
       }
-     }
+     },
+     "pick": "pix:186405"
     },
     {
      "id": "buffalo_2019-04",
@@ -964,7 +983,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:244839"
     }
    ]
   },
@@ -997,7 +1017,8 @@
       "data": {
        "text": "«Сорная рыба» (trash fish)"
       }
-     }
+     },
+     "pick": "pix:89680"
     },
     {
      "id": "trash_fish-02",
@@ -1017,7 +1038,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 5.12
+     "dur": 5.12,
+     "pick": "pix:179268"
     },
     {
      "id": "trash_fish-03",
@@ -1037,7 +1059,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:37697"
     }
    ]
   },
@@ -1055,7 +1078,8 @@
       "fish river underwater",
       "river current"
      ],
-     "dur": 4.99
+     "dur": 4.99,
+     "pick": "pix:118756"
     },
     {
      "id": "better_with_age-02",
@@ -1073,7 +1097,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 4.99
+     "dur": 4.99,
+     "pick": "pix:40742"
     },
     {
      "id": "better_with_age-03",
@@ -1106,7 +1131,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:85684"
     }
    ]
   },
@@ -1136,7 +1162,8 @@
       "data": {
        "text": "4-й вид чукучановых старше 100 лет"
       }
-     }
+     },
+     "pick": "pix:2263"
     },
     {
      "id": "others-02",
@@ -1185,7 +1212,8 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 2.88
+     "dur": 2.88,
+     "pick": "pix:156466"
     },
     {
      "id": "worry-02",
@@ -1211,7 +1239,8 @@
        "text": "≈30 лет наблюдений",
        "sub": "молодых почти нет"
       }
-     }
+     },
+     "pick": "pix:47213"
     },
     {
      "id": "worry-03",
@@ -1244,7 +1273,8 @@
       "data": {
        "text": "Средний размер вырос"
       }
-     }
+     },
+     "pick": "pix:85516"
     },
     {
      "id": "worry-05",
@@ -1262,7 +1292,8 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:67213"
     }
    ]
   },
@@ -1304,7 +1335,8 @@
        "text": "Крупные плотины середины XX века",
        "sub": "предположение учёных"
       }
-     }
+     },
+     "pick": "pix:203928"
     },
     {
      "id": "dams-03",
@@ -1324,7 +1356,8 @@
        "text": "Весенний нерест вверх по течению",
        "sub": "быстрая вода над камнями"
       }
-     }
+     },
+     "pick": "pix:216052"
     }
    ]
   },
@@ -1347,7 +1380,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 4.79
+     "dur": 4.79,
+     "pick": "pix:216058"
     },
     {
      "id": "status-02",
@@ -1364,7 +1398,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 4.79
+     "dur": 4.79,
+     "pick": "pix:14205"
     },
     {
      "id": "status-03",
@@ -1385,7 +1420,7 @@
   },
   {
    "scene": "future",
-   "duration": 9.09,
+   "duration": 9.08,
    "shots": [
     {
      "id": "future-01",
@@ -1403,7 +1438,8 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 2.79
+     "dur": 2.79,
+     "pick": "pix:50746"
     },
     {
      "id": "future-02",
@@ -1428,13 +1464,14 @@
       "data": {
        "text": "Охрана · соединить реки · наблюдения"
       }
-     }
+     },
+     "pick": "pix:26760"
     }
    ]
   },
   {
    "scene": "finale",
-   "duration": 43.32,
+   "duration": 43.33,
    "shots": [
     {
      "id": "finale-01",
@@ -1454,7 +1491,8 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 6.19
+     "dur": 6.19,
+     "pick": "pix:136390"
     },
     {
      "id": "finale-02",
@@ -1474,7 +1512,8 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 6.19
+     "dur": 6.19,
+     "pick": "pix:377807"
     },
     {
      "id": "finale-03",
@@ -1494,7 +1533,8 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 6.19
+     "dur": 6.19,
+     "pick": "pix:135524"
     },
     {
      "id": "finale-04",
@@ -1514,7 +1554,8 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 6.19
+     "dur": 6.19,
+     "pick": "pix:1154"
     },
     {
      "id": "finale-05",
@@ -1550,7 +1591,8 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:179092"
     }
    ]
   }

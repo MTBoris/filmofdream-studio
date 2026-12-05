@@ -226,13 +226,10 @@
    ]
   },
   "too_old-02": {
-   "query": "microscope slide",
-   "queries": [
-    "microscope slide",
-    "microscope lens",
-    "laboratory microscope",
-    "microscope science"
-   ]
+   "type": "image",
+   "asset_id": "otolith_rings",
+   "motion": "pull-out",
+   "label": "СХЕМА"
   },
   "too_old-04": {
    "query": "microscope lens",
@@ -244,13 +241,9 @@
    ]
   },
   "bomb_check-01": {
-   "query": "laboratory microscope",
-   "queries": [
-    "microscope slide",
-    "microscope lens",
-    "laboratory microscope",
-    "microscope science"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Oldest freshwater drum sagittal otolith.jpg",
+   "motion": "pan-left"
   },
   "rings-02": {
    "query": "tree rings",
@@ -323,7 +316,57 @@
    ]
   }
  },
- "picks": {},
+ "picks": {
+  "meet-03": "pix:174531",
+  "meet-06": "pix:304140",
+  "old_view-01": "pix:182526",
+  "worry-05": "pix:67213",
+  "too_old-04": "pix:171626",
+  "hook-01": "pix:199308",
+  "hook_question-01": "pix:158701",
+  "hook_question-02": "pix:384980",
+  "hook_question-03": "pix:379750",
+  "hook_question-04": "pix:209626",
+  "river-02": "pix:171957",
+  "old_view-02": "pix:5006",
+  "team-02": "pix:74254",
+  "rings-02": "pix:139511",
+  "too_old-03": "pix:200424",
+  "bomb-01": "pix:2142",
+  "bomb-02": "pix:190332",
+  "bomb-05": "pix:1844",
+  "bomb_mark-01": "pix:18420",
+  "bomb_mark-02": "pix:189813",
+  "bomb_mark-03": "pix:253423",
+  "result-01": "pix:32558",
+  "result-02": "pix:10106",
+  "montana_1891-01": "pix:43199",
+  "montana_1891-03": "pix:350690",
+  "titanic-02": "pix:364783",
+  "buffalo_2019-03": "pix:186405",
+  "buffalo_2019-04": "pix:244839",
+  "trash_fish-01": "pix:89680",
+  "trash_fish-02": "pix:179268",
+  "trash_fish-03": "pix:37697",
+  "better_with_age-01": "pix:118756",
+  "better_with_age-02": "pix:40742",
+  "better_with_age-04": "pix:85684",
+  "others-01": "pix:2263",
+  "worry-01": "pix:156466",
+  "worry-02": "pix:47213",
+  "worry-04": "pix:85516",
+  "dams-02": "pix:203928",
+  "dams-03": "pix:216052",
+  "status-01": "pix:216058",
+  "status-02": "pix:14205",
+  "future-01": "pix:50746",
+  "future-02": "pix:26760",
+  "finale-01": "pix:136390",
+  "finale-02": "pix:377807",
+  "finale-03": "pix:135524",
+  "finale-04": "pix:1154",
+  "finale-07": "pix:179092"
+ },
  "scenes": {
   "hook": {
    "queries": [
