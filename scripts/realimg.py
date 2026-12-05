@@ -153,7 +153,7 @@ def commons_resolve(src):
 def _nasa_item(d, href=""):
     who = d.get("photographer") or d.get("secondary_creator") or d.get("center") or ""
     nid = d["nasa_id"]
-    credit_who = f"NASA/{who}" if who and who.upper() != "NASA" else "NASA"
+    credit_who = who if who.upper().startswith("NASA") else f"NASA/{who}" if who else "NASA"
     return {"source": "nasa:" + nid, "title": d.get("title", nid), "author": credit_who, "license": "Public domain (NASA)",
             "page": f"https://images.nasa.gov/details/{urllib.parse.quote(nid)}", "thumb": href,
             "description": strip_html(d.get("description", ""))[:400], "keywords": ", ".join(d.get("keywords") or []),
@@ -168,6 +168,9 @@ def nasa_check(it):
     logo = has_logo_words(it["title"], it.get("keywords", ""))
     if logo:
         why.append("logo/insignia words: " + ", ".join(logo))
+    partner = re.findall(r"(?<![A-Za-z])(ESA|ESO|JAXA|CSA|NOIRLab|STScI/AURA|Hubble Heritage)(?![A-Za-z])", it["author"])
+    if partner:   # partner agencies' pictures are not automatically public domain - take the Commons copy with its licence
+        why.append("partner agency credit (" + ", ".join(dict.fromkeys(partner)) + "): not plain NASA public domain")
     return why
 
 

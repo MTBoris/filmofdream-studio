@@ -69,6 +69,10 @@ def test_nasa_rules(monkeypatch):
     assert realimg.nasa_best_file(["http://x/a~orig.tif", "http://x/a~medium.jpg"]) == "https://x/a~medium.jpg"
     good = realimg._nasa_item({"nasa_id": "PIA1", "title": "Betelgeuse", "center": "JPL", "description": "Image of the star"})
     assert realimg.nasa_check(good) == [] and "public domain" in good["credit"] and "NASA/JPL" in good["credit"]
+    own = realimg._nasa_item({"nasa_id": "A", "title": "Mars", "secondary_creator": "NASA/JPL-Caltech", "description": ""})
+    assert own["author"] == "NASA/JPL-Caltech" and realimg.nasa_check(own) == []
+    esa = realimg._nasa_item({"nasa_id": "B", "title": "Star", "secondary_creator": "ESA/Herschel/PACS", "description": ""})
+    assert "partner agency" in " ".join(realimg.nasa_check(esa))
     bad = realimg._nasa_item({"nasa_id": "X", "title": "Star", "description": "Image © ESO, all rights reserved"})
     assert realimg.nasa_check(bad)
     data = {"collection": {"items": [{"data": [{"nasa_id": "PIA1", "title": "Betelgeuse", "description": "x"}],
