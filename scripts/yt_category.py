@@ -86,7 +86,12 @@ def main(argv=None):
     for i in todo:
         _call(f"{API}?part=snippet", tok, update_body(before[i], a.category), method="PUT")
         print("  updated", i)
-    after = fetch(ids, tok)
+    import time
+    for _ in range(6):  # YouTube may return the old category for a few seconds after the update
+        after = fetch(ids, tok)
+        if all(str(after[i]["snippet"].get("categoryId")) == str(a.category) for i in ids):
+            break
+        time.sleep(10)
     print("AFTER:")
     probs = []
     for i in ids:
