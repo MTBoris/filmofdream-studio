@@ -1,0 +1,9 @@
+{
+ "_note": "Veo pilot (Boris's «да» 2026-12-05). Raising cap_usd_per_month needs Boris's «да». Prices: Gemini API price list (ai.google.dev/gemini-api/docs/pricing), checked 2026-12-05, per second of generated video. If Google renames the models (preview -> GA), change only 'id'.",
+ "cap_usd_per_month": 30,
+ "default_model": "lite",
+ "models": {
+  "lite": {"id": "veo-3.1-lite-generate-preview", "usd_per_second": {"720p": 0.05, "1080p": 0.08}},
+  "fast": {"id": "veo-3.1-fast-generate-preview", "usd_per_second": {"720p": 0.10, "1080p": 0.12}}
+ }
+}

@@ -46,6 +46,8 @@ jobs:
       - run: python scripts/stock2.py fetch picked.json stock
       - name: Real videos (Pexels "video" shots, if any)
         run: python scripts/realimg.py fetch-videos picked.json stock
+      - name: Veo reconstructions (cached clips only; generate them first with the Veo workflow)
+        run: python scripts/veo.py place picked.json "$EP" stock
       - name: Thumbnail by code (if the episode has thumbnail.json)
         run: |
           if [ -f "$EP/thumbnail.json" ]; then
