@@ -591,13 +591,226 @@ def well_section(p):
     _note(d, "схема, пропорции условные; дом — для сравнения глубины")
     return img
 
+# ---------------------------------------------------------------- 011 Centenarian fish (blue sucker)
+def dashed(d, pts, fill, width, dash=18, gap=12):
+    """Dashed straight segments through pts."""
+    for (xa, ya), (xb, yb) in zip(pts, pts[1:]):
+        L = math.hypot(xb - xa, yb - ya)
+        t = 0.0
+        while t < L:
+            t2 = min(L, t + dash)
+            d.line([(xa + (xb - xa) * t / L, ya + (yb - ya) * t / L), (xa + (xb - xa) * t2 / L, ya + (yb - ya) * t2 / L)], fill=fill, width=width)
+            t = t2 + gap
+
+
+def _otolith_shape(cx, cy, rx, ry, k=1.0, n=240, seed=4):
+    """Outline of a sucker otolith (lapillus-like oval with a few soft lobes), scaled by k (0..1) for growth rings."""
+    pts = []
+    for i in range(n):
+        a = 2 * math.pi * i / n
+        r = 1 + 0.05 * math.sin(3 * a + 0.4) + 0.03 * math.sin(7 * a + 1.1) * k
+        pts.append((cx + rx * k * r * math.cos(a), cy + ry * k * r * math.sin(a) * (1 + 0.12 * math.cos(a))))
+    return pts
+
+
+def otolith_ear(p):
+    """Side view of a long river fish (schema) -> inner ear -> otolith «ушной камень», a few mm. SCHEMA, not a photo."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Где рыба хранит свой возраст", 100)
+    # long slender body with a downturned mouth (schematic silhouette)
+    top = [(160, 560), (230, 500), (330, 468), (480, 450), (700, 446), (900, 458), (1040, 480), (1120, 470), (1190, 430),
+           (1230, 440), (1200, 520), (1195, 560)]
+    bot = [(1195, 560), (1200, 600), (1230, 680), (1190, 690), (1120, 640), (1040, 630), (900, 650), (700, 664), (480, 662),
+           (330, 646), (250, 622), (190, 600)]
+    body = [(160 + (x - 160) * 0.85, 560 + (y - 560) * 0.62) for x, y in top + bot]
+    d.polygon(body, fill=(70, 96, 120, 255), outline=(*C["muted"], 255))
+    d.line(body + [body[0]], fill=(*C["muted"], 255), width=4, joint="curve")
+    def T(x, y):
+        return 160 + (x - 160) * 0.85, 560 + (y - 560) * 0.62
+    d.line([T(400, 470), T(420, 520), T(405, 600), T(380, 648)], fill=(*C["muted"], 200), width=4)   # gill cover
+    d.ellipse([T(250, 520), T(276, 546)], fill=(*C["deep"], 255))                                       # eye
+    d.line([T(190, 604), T(210, 626), T(250, 622)], fill=(*C["muted"], 255), width=5)                   # mouth underneath
+    ex, ey = T(330, 545)   # inner ear behind the eye
+    d.ellipse([ex - 26, ey - 26, ex + 26, ey + 26], outline=(*C["accent"], 255), width=6)
+    zx, zy, zr = 1440, 560, 300
+    d.line([(ex + 20, ey - 20), (zx - zr * 0.7, zy - zr * 0.7)], fill=(*C["accent"], 200), width=3)
+    d.line([(ex + 20, ey + 20), (zx - zr * 0.7, zy + zr * 0.7)], fill=(*C["accent"], 200), width=3)
+    d.ellipse([zx - zr, zy - zr, zx + zr, zy + zr], fill=(28, 44, 60, 255), outline=(*C["accent"], 255), width=6)
+    d.polygon(_otolith_shape(zx, zy, 170, 120), fill=(236, 226, 204, 255), outline=(190, 170, 130, 255))
+    for k in (0.25, 0.45, 0.62, 0.76, 0.87, 0.95):
+        d.line(_otolith_shape(zx, zy, 170, 120, k) + [_otolith_shape(zx, zy, 170, 120, k)[0]], fill=(190, 170, 130, 200), width=2)
+    f = font("sans_bold", 40)
+    ctext(d, (ex + 10, ey + 210), "внутреннее ухо", f, C["accent"])
+    ctext(d, (zx, zy + zr + 60), "отолит — «ушной камень»", f, C["text"])
+    ctext(d, (zx, zy - zr - 40), "≈ несколько мм", font("sans", 34), C["muted"])
+    _note(d, "схема, пропорции условные")
+    return img
+
+
+def otolith_rings(p):
+    """Thin section of an otolith: a core and many growth layers, one per year. p["highlight"] = "1960" marks the layer of the
+    early 1960s (bomb pulse) for a fish born about 1891. SCHEMA: real layers are much thinner and fewer can be drawn."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    hl = p.get("highlight")
+    _title(d, "Метка 1960-х — на своём слое" if hl else "Срез отолита: один слой — один год", 100)
+    cx, cy, rx, ry = 860, 545, 580, 300
+    d.polygon(_otolith_shape(cx, cy, rx, ry), fill=(214, 200, 172, 255))
+    years = 130
+    for y in range(years):   # growth slows with age: outer layers are thinner (k ~ log growth)
+        k = 0.12 + 0.88 * math.log1p(y * 0.06) / math.log1p(years * 0.06)
+        dark = y % 2 == 0
+        col = (150, 128, 96, 230) if dark else (226, 214, 188, 230)
+        pts = _otolith_shape(cx, cy, rx, ry, k)
+        d.line(pts + [pts[0]], fill=col, width=3 if y < 30 else 2)
+    d.polygon(_otolith_shape(cx, cy, rx, ry, 0.1), fill=(120, 96, 70, 255))
+    f, fs = font("sans_bold", 38), font("sans", 32)
+    if hl:
+        y = 1963 - 1891
+        k = 0.12 + 0.88 * math.log1p(y * 0.06) / math.log1p(years * 0.06)
+        pts = _otolith_shape(cx, cy, rx, ry, k)
+        d.line(pts + [pts[0]], fill=(*C["accent"], 255), width=10)
+        ax, ay = cx + rx * k * 1.03, cy - 40
+        d.line([(1700, 300), (ax + 12, ay - 6)], fill=(*C["accent"], 255), width=6)
+        d.polygon([(ax + 4, ay - 2), (ax + 40, ay - 30), (ax + 46, ay + 4)], fill=(*C["accent"], 255))
+        ctext(d, (1700, 255), "1960-е", font("sans_bold", 50), C["accent"])
+        ctext(d, (cx, cy), "≈1891", f, C["text"])
+        ctext(d, (cx, 975), "слой, который по счёту приходится на начало 1960-х", fs, C["muted"])
+    else:
+        ctext(d, (cx, cy), "ядро", f, C["text"])
+        d.line([(cx + 70, cy + 20), (cx + rx * 1.02, cy + 120)], fill=(*C["text"], 220), width=4)
+        ctext(d, (1640, cy + 190), "внешний слой —", fs, C["text"])
+        ctext(d, (1640, cy + 232), "последний год", fs, C["text"])
+        ctext(d, (cx, 975), "светлые и тёмные слои: лето и зима", fs, C["muted"])
+    _note(d, "схема; на настоящем срезе слои тоньше волоса")
+    return img
+
+
+def bomb_curve(p):
+    """Carbon-14 in the air (northern hemisphere), 1950-2020: almost double by 1963-64, then a slow decline. SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Углерод-14 в воздухе", 100)
+    x0, x1, y0, y1 = 250, 1720, 230, 860
+    def X(yr):
+        return x0 + (x1 - x0) * (yr - 1950) / 70
+    def Y(v):   # v = excess over the natural level, 1.0 = double
+        return y1 - 60 - (y1 - y0 - 90) * v
+    def level(yr):
+        if yr < 1955:
+            return 0.0
+        if yr < 1963.8:
+            return 0.92 * ((yr - 1955) / 8.8) ** 2.2
+        return 0.92 * math.exp(-(yr - 1963.8) / 16.0)
+    d.line([(x0, y1), (x1, y1)], fill=(*C["muted"], 255), width=3)
+    for yr in range(1950, 2021, 10):
+        d.line([(X(yr), y1), (X(yr), y1 + 12)], fill=(*C["muted"], 255), width=3)
+        ctext(d, (X(yr), y1 + 44), str(yr), font("sans", 30), C["muted"])
+    dashed(d, [(x0, Y(0)), (x1, Y(0))], (*C["muted"], 170), 2)
+    d.text((x0 - 20, Y(0)), "норма", font=font("sans", 30), fill=C["muted"], anchor="rm")
+    dashed(d, [(x0, Y(1)), (x1, Y(1))], (*C["muted"], 120), 2)
+    d.text((x0 - 20, Y(1)), "×2", font=font("sans_bold", 34), fill=C["muted"], anchor="rm")
+    xs = np.linspace(1950, 2020, 400)
+    d.line([(X(t), Y(level(t))) for t in xs], fill=(*C["accent"], 255), width=8, joint="curve")
+    dashed(d, [(X(1963), 170), (X(1963), y1)], (*C["text"], 230), 3)
+    d.text((X(1963) + 18, 180), "1963 · договор", font=font("sans_bold", 40), fill=C["text"], anchor="lm")
+    d.text((X(1963) + 18, 225), "о запрете испытаний в атмосфере", font=font("sans", 32), fill=C["muted"], anchor="lm")
+    d.text((X(1972), Y(0.78)), "почти вдвое", font=font("sans_bold", 44), fill=C["accent"], anchor="lm")
+    _note(d, "схема по измерениям «бомбового импульса» в северном полушарии; форма кривой упрощена")
+    return img
+
+
+def old_young_bars(p):
+    """Montana blue suckers caught over ~30 years: old fish many, young almost none. No numbers (schema)."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Кого находят в реке", 100)
+    base = 860
+    for x, h, col, lab in ((680, 560, C["accent"], "старые рыбы"), (1240, 26, C["text"], "молодые рыбы")):
+        d.rectangle([x - 140, base - h, x + 140, base], fill=(*col, 235))
+        ctext(d, (x, base + 50), lab, font("sans_bold", 44), C["text"])
+    d.line([(420, base), (1500, base)], fill=(*C["muted"], 255), width=3)
+    ctext(d, (1240, base - 110), "почти нет", font("sans_bold", 48), C["accent"])
+    _note(d, "схема без чисел: ≈30 лет наблюдений в Монтане")
+    return img
+
+
+def _albers(lon, lat, lon0=-96.0, lat0=37.5, p1=29.5, p2=45.5):
+    r = math.radians
+    n = (math.sin(r(p1)) + math.sin(r(p2))) / 2
+    c = math.cos(r(p1)) ** 2 + 2 * n * math.sin(r(p1))
+    rho0 = math.sqrt(c - 2 * n * math.sin(r(lat0))) / n
+    rho = math.sqrt(c - 2 * n * math.sin(r(lat))) / n
+    th = n * r(lon - lon0)
+    return rho * math.sin(th), rho0 - rho * math.cos(th)
+
+
+def usa_map(p):
+    """Lower 48 states (Natural Earth, public domain); Montana in the accent colour; the Missouri River with its Montana stretch
+    bright. p["zoom"] = "montana" frames Montana and its neighbours. No point for the catch site (not given in the sources)."""
+    data = json.load(open(os.path.join(ROOT, "data", "maps", "usa_missouri.json"), encoding="utf-8"))
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    zoom = p.get("zoom")
+    if zoom == "montana":
+        bx0, by0 = _albers(-117.5, 49.8)
+        bx1, by1 = _albers(-102.0, 43.6)
+        box = (min(bx0, _albers(-117.5, 43.6)[0]), by1, max(bx1, _albers(-102.0, 49.8)[0]), max(by0, _albers(-102.0, 49.8)[1]))
+        area = (140, 190, W - 140, 990)
+    else:
+        box = (_albers(-124.5, 40)[0], _albers(-98, 24.5)[1], _albers(-67, 45)[0], _albers(-95, 49.5)[1] + 0.005)
+        area = (170, 200, W - 170, 990)
+    sx = (area[2] - area[0]) / (box[2] - box[0])
+    sy = (area[3] - area[1]) / (box[3] - box[1])
+    s = min(sx, sy)
+    ox = (area[0] + area[2]) / 2 - s * (box[0] + box[2]) / 2
+    oy = (area[1] + area[3]) / 2 + s * (box[1] + box[3]) / 2
+    def P(lon, lat):
+        x, y = _albers(lon, lat)
+        return ox + s * x, oy - s * y
+    for polys in data["neighbours"].values():
+        for poly in polys:
+            d.polygon([P(*q) for q in poly], fill=(40, 58, 74, 255), outline=(70, 90, 108, 255))
+    for name, polys in data["states"].items():
+        mt = name == "Montana" and p.get("highlight", True)
+        for poly in polys:
+            d.polygon([P(*q) for q in poly], fill=(*(C["accent"] if mt else C["land"]), 255 if mt else 215))
+    for name, polys in data["states"].items():
+        for poly in polys:
+            pts = [P(*q) for q in poly]
+            d.line(pts + [pts[0]], fill=(*C["deep"], 200), width=2 if zoom != "montana" else 3)
+    for poly in data["lakes"]:
+        d.polygon([P(*q) for q in poly], fill=(16, 29, 43, 255))
+    river_w = 7 if zoom == "montana" else 4
+    for line in data["missouri"]:
+        d.line([P(*q) for q in line], fill=(42, 110, 170, 255), width=river_w + 4, joint="curve")
+    for line in data["missouri"]:
+        d.line([P(*q) for q in line], fill=(120, 196, 255, 255), width=river_w, joint="curve")
+    fb = font("sans_bold", 54 if zoom == "montana" else 40)
+    mx, my = P(-109.6, 46.6) if zoom == "montana" else P(-109.6, 46.9)
+    if p.get("highlight", True):
+        ctext(d, (mx, my), "МОНТАНА", fb, C["deep"])
+    if zoom == "montana":
+        rx, ry = P(-107.6, 48.35)
+        ctext(d, (rx, ry), "р. Миссури", font("sans_bold", 44), C["deep"])
+        _title(d, "Верхнее течение Миссури", 100)
+        d.text((W - 90, 40), "карта: Natural Earth; точное место отлова в источниках не указано", font=font("sans", 24), fill=C["muted"], anchor="rt")
+    else:
+        rx, ry = P(-97.0, 42.0)
+        ctext(d, (rx + 150, ry + 40), "р. Миссури", font("sans_bold", 38), C["deep"])
+        _title(d, p.get("title", "США"), 100)
+        d.text((W - 90, 40), "карта: Natural Earth", font=font("sans", 24), fill=C["muted"], anchor="rt")
+    return img
+
 
 FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery, "spider_eyes": spider_eyes, "night_timeline": night_timeline,
            "spider_vs_rat": spider_vs_rat, "sleep_stages": sleep_stages, "betelgeuse_companion": betelgeuse_companion,
            "betelgeuse_dust": betelgeuse_dust, "brightness_dip": brightness_dip, "two_rhythms": two_rhythms,
            "dice_tiles": dice_tiles, "ceramic_bomb": ceramic_bomb,
            "bone_section": bone_section, "heme_molecule": heme_molecule, "cells_compare": cells_compare,
-           "well_section": well_section}
+           "well_section": well_section, "otolith_ear": otolith_ear, "otolith_rings": otolith_rings, "bomb_curve": bomb_curve,
+           "old_young_bars": old_young_bars, "usa_map": usa_map}
 
 
 def make(name, out, **params):
