@@ -2,8 +2,7 @@
 
 ## Status on 2026-12-04 (from Boris)
 - 001 «Остров Сэнди» — published 2026-11-11.
-- 002 «Озеро Натрон» — **published** (https://youtu.be/jEnvVmabWZk). The old unlisted version fqda4gTNJa0 is replaced; Boris said it may be deleted
-  (run `yt-delete.yml` only after his explicit «да» in the chat for this exact ID).
+- 002 «Озеро Натрон» — published (https://youtu.be/jEnvVmabWZk); старую версию fqda4gTNJa0 Борис удалил сам 2026-12-04
 - **Monetization: do NOT link AdSense (step 2 on the Earn page) until the channel has 5–10 new videos.**
 - 003 «Доггерленд» — text by Claude in `episodes/003-doggerland/` (`narration.txt`, `script.md` with the fact table and map points,
   `meta.json`). Next: Claude Code — storyboard plan, stock (cold North Sea, bog/reeds/forest; no AI, no faces, no museum photos),
@@ -19,8 +18,8 @@
 - Older lines below that say "ChatGPT owns visuals / chooses picks" are history.
 
 ## Episode 002 «Озеро Натрон» — NEW version uploaded UNLISTED (2026-11-22)
-- **Current link: https://youtu.be/jEnvVmabWZk** (unlisted; also in `episodes/002-lake-natron/build/youtube_url.txt`). Public status — only Boris.
-- **https://youtu.be/fqda4gTNJa0 is the REPLACED version** (2026-11-11), still unlisted, not changed. Delete it only after Boris's «да» (`yt-delete.yml`).
+- **Current link: https://youtu.be/jEnvVmabWZk** (published by Boris; also in `episodes/002-lake-natron/build/youtube_url.txt`).
+- https://youtu.be/fqda4gTNJa0 was the replaced version (2026-11-11); Boris deleted it himself on 2026-12-04.
 - Review 2 (Claude's frame-sheet review, fix approved by Boris; PR #22):
   - Hook 0:00–0:21: cormorants on dry branches, a seagull silhouette at sunset, crow silhouettes on bare branches; the whole hook
     is graded muted and cold (`grade` in the plan: saturation 0.35, cool 0.06; new feature in `sb_plan.py` / `sb2.py` / `render3.py`).
