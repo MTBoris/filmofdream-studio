@@ -1,0 +1,372 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 006 spider dreams. Overlays only with facts from the table in script.md. No images from the papers (PNAS, Nature) - schemas are drawn by code (assets/, labelled СХЕМА). Generic spider clips are never captioned as Evarcha or Portia.",
+ "stock_profile": "macro",
+ "max_shot": 7.5,
+ "fallback": [
+  "jumping spider",
+  "spider macro",
+  "spider",
+  "spider web",
+  "dew",
+  "macro insect"
+ ],
+ "shots": {
+  "eyes-02": {
+   "type": "image",
+   "asset_id": "spider_eyes",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "results-02": {
+   "type": "image",
+   "asset_id": "night_timeline",
+   "motion": "pan-right",
+   "label": "СХЕМА"
+  },
+  "rats-03": {
+   "type": "image",
+   "asset_id": "spider_vs_rat",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "portia_test-03": {
+   "type": "image",
+   "asset_id": "sleep_stages",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  }
+ },
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "spider web night",
+    "spider hanging",
+    "jumping spider",
+    "spider macro"
+   ],
+   "grade": {
+    "saturation": 0.8,
+    "cool": 0.05
+   }
+  },
+  "hook_dog": {
+   "queries": [
+    "dog sleeping",
+    "cat sleeping",
+    "sleeping puppy",
+    "sleeping kitten"
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "jumping spider eyes",
+    "jumping spider",
+    "spider macro",
+    "dew web",
+    "spider"
+   ]
+  },
+  "lockdown": {
+   "queries": [
+    "garden grass",
+    "lawn",
+    "germany garden",
+    "grass macro"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Всё началось с карантина",
+     "data": {
+      "text": "2020 · Трир, Германия",
+      "sub": "карантин: лаборатория закрыта"
+     }
+    }
+   ]
+  },
+  "garden": {
+   "queries": [
+    "spider silk",
+    "spider hanging",
+    "grass night",
+    "spider web",
+    "spider thread"
+   ],
+   "grade": {
+    "saturation": 0.8,
+    "cool": 0.05
+   },
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "То, как они дёргались",
+     "data": {
+      "text": "«Сразу напомнило мне, как видят сны собаки и кошки»",
+      "sub": "Даниэла Рёсслер, биолог"
+     }
+    }
+   ]
+  },
+  "jumping_spiders": {
+   "queries": [
+    "jumping spider",
+    "jumping spider eyes",
+    "spider hunting",
+    "salticidae"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "У них восемь глаз",
+     "data": {
+      "value": 8,
+      "label": "глаз · обзор почти 360°"
+     }
+    }
+   ]
+  },
+  "eyes": {
+   "queries": [
+    "jumping spider eyes",
+    "spider eyes",
+    "jumping spider",
+    "spider macro"
+   ]
+  },
+  "transparent": {
+   "queries": [
+    "baby spiders",
+    "spiderlings",
+    "tiny spider",
+    "spider macro"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "у новорождённых паучков",
+     "data": {
+      "text": "Панцирь паучков прозрачный",
+      "sub": "видно, как двигаются трубки глаз"
+     }
+    }
+   ]
+  },
+  "experiment": {
+   "queries": [
+    "infrared camera",
+    "night vision",
+    "laboratory",
+    "microscope",
+    "jumping spider"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "взяли тридцать четыре",
+     "data": {
+      "text": "34 паучка · 1–9 дней · 1–2 мм"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Каждую ночь с семи вечера",
+     "data": {
+      "text": "19:00–07:00 · инфракрасная камера"
+     }
+    }
+   ]
+  },
+  "results": {
+   "queries": [
+    "jumping spider",
+    "spider macro",
+    "night",
+    "spider"
+   ]
+  },
+  "twitch": {
+   "queries": [
+    "spider legs",
+    "spider silk",
+    "spider cleaning",
+    "spider macro"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "поджимали лапки к телу",
+     "data": {
+      "text": "Лапки · брюшко · паутинные бородавки",
+      "sub": "подёргиваются во время серии"
+     }
+    }
+   ]
+  },
+  "adults": {
+   "queries": [
+    "zebra spider",
+    "jumping spider",
+    "spider",
+    "spider macro"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Примерно раз в полчаса",
+     "data": {
+      "text": "Взрослые 7–8 мм: ~84 с · каждые ~28 мин"
+     }
+    }
+   ]
+  },
+  "rem": {
+   "queries": [
+    "sleeping cat",
+    "moon night",
+    "night sky",
+    "sleeping dog"
+   ]
+  },
+  "rats": {
+   "queries": [
+    "rat",
+    "mouse",
+    "mouse sleeping",
+    "rat sleeping"
+   ]
+  },
+  "caution": {
+   "queries": [
+    "microscope",
+    "laboratory",
+    "magnifying glass",
+    "spider macro"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "похожим на быстрый сон",
+     "data": {
+      "text": "«Состояние, похожее на быстрый сон»",
+      "sub": "так осторожно назвали его учёные"
+     }
+    }
+   ]
+  },
+  "sleep_test": {
+   "queries": [
+    "sleeping cat",
+    "alarm clock",
+    "sleeping dog",
+    "night"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Во-первых",
+     "data": {
+      "text": "1. Спящего труднее разбудить"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Во-вторых",
+     "data": {
+      "text": "2. Отдача сна",
+      "sub": "после бессонницы спят дольше"
+     }
+    }
+   ]
+  },
+  "portia": {
+   "queries": [
+    "spider web",
+    "spider hunting",
+    "spider web vibration",
+    "spider"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "в октябре две тысячи двадцать шестого",
+     "data": {
+      "text": "Октябрь 2026 · PNAS",
+      "sub": "Рёсслер и коллеги, в том числе Боннский университет"
+     }
+    }
+   ]
+  },
+  "portia_test": {
+   "queries": [
+    "jumping spider",
+    "spider night",
+    "spider",
+    "spider macro"
+   ]
+  },
+  "octopus": {
+   "queries": [
+    "octopus",
+    "octopus color",
+    "cuttlefish",
+    "octopus underwater"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "В две тысячи двадцать третьем году",
+     "data": {
+      "value": 2023,
+      "label": "Nature · сон осьминогов",
+      "group": false
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Примерно раз в час",
+     "data": {
+      "text": "Раз в час · около минуты",
+      "sub": "кожа меняет цвета и узоры"
+     }
+    }
+   ]
+  },
+  "why": {
+   "queries": [
+    "jumping spider",
+    "octopus",
+    "spider eyes",
+    "night sky"
+   ]
+  },
+  "next": {
+   "queries": [
+    "spider web",
+    "orb weaver",
+    "spider web dew",
+    "garden spider"
+   ]
+  },
+  "finale": {
+   "queries": [
+    "spider web dew",
+    "grass sunrise",
+    "jumping spider",
+    "dog sleeping",
+    "cat sleeping",
+    "dew grass"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "если у пауков и есть сны",
+     "data": {
+      "text": "«Если у пауков и есть сны, они, скорее всего, совсем не похожи на наши»",
+      "sub": "Натан Морхаус, биолог (не участвовал в работе)"
+     }
+    }
+   ]
+  }
+ }
+}
