@@ -71,3 +71,12 @@ def test_azure_word_times_are_shifted_by_trimmed_lead_and_line_start():
     ws = na.line_words("Раз два", [("Раз", 0.30, 0.2), ("два", 0.55, 0.3)], line_start=5.0, lead_trim=0.26, dur=1.0)
     assert ws[0]["start"] == 5.04 and ws[1]["start"] == 5.29
     assert na.line_words("Раз два", [("Раз", 0.0, 0.2)], 5.0, 0.5, 1.0)[0]["start"] == 5.0  # never before the line
+
+
+def test_upload_refuses_anything_but_unlisted():
+    import pytest
+    import yt_upload
+    assert yt_upload.privacy({}) == "unlisted" and yt_upload.privacy({"privacy": "unlisted"}) == "unlisted"
+    for p in ("public", "private"):
+        with pytest.raises(SystemExit):
+            yt_upload.privacy({"privacy": p})
