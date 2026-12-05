@@ -1,12 +1,11 @@
-# HANDOFF — Film of Dream (state on 2026-12-04)
+# HANDOFF — Film of Dream (state on 2026-12-05)
 
 ## Status on 2026-12-04 (from Boris)
 - 001 «Остров Сэнди» — published 2026-11-11.
 - 002 «Озеро Натрон» — published (https://youtu.be/jEnvVmabWZk); старую версию fqda4gTNJa0 Борис удалил сам 2026-12-04
 - **Monetization: do NOT link AdSense (step 2 on the Earn page) until the channel has 5–10 new videos.**
-- 003 «Доггерленд» — text by Claude in `episodes/003-doggerland/` (`narration.txt`, `script.md` with the fact table and map points,
-  `meta.json`). Next: Claude Code — storyboard plan, stock (cold North Sea, bog/reeds/forest; no AI, no faces, no museum photos),
-  code maps (simplified Doggerland reconstruction from bathymetry), build, frame-sheet QA, **unlisted** upload, link here.
+- 003 «Доггерленд» — **uploaded UNLISTED 2026-12-05: https://youtu.be/z46hGO2UZ3w** (also in `episodes/003-doggerland/build/youtube_url.txt`).
+  Public status — only Boris. Details in the section «Episode 003» below.
 
 
 ## Roles from 2026-11-11 (Boris's decision — overrides older notes below)
@@ -16,6 +15,27 @@
 - **ChatGPT** only on request. OpenAI images are not needed by default.
 - **Boris** watches the unlisted video and sets the public status himself.
 - Older lines below that say "ChatGPT owns visuals / chooses picks" are history.
+
+## Episode 003 «Доггерленд» — uploaded UNLISTED (2026-12-05)
+- **Link: https://youtu.be/z46hGO2UZ3w** (unlisted). Uploaded by `upload-built.yml` from the reviewed build run 47491394783
+  (exactly the reviewed file, no re-render). Public status — only Boris.
+- 9:06, 85 Pixabay shots (all different, profile `north-sea`), 36 overlays (facts only from the table in `script.md`), 9 code maps,
+  chapters and sources in the description, thumbnail by code (`thumbnail.json`, map mode: «СТРАНА ПОД МОРЕМ»).
+- Maps from real depths: GEBCO_2020 grid (public domain, citation in the description), subset 50–65° N, 5° W–13° E at 1′ in
+  `data/bathy/north_sea.npz` + Natural Earth 10m land in `north_sea.json` (`bathy-fetch.yml`, NOAA ERDDAP). Former land = today's sea floor
+  above an assumed sea level: −120 m (~20 000 years ago, «more than 100 m lower»), −45 m (~10 000 years ago; Ward, Larcombe & Lillie 2006),
+  animated −45 → −27 m (~9 000 years ago = −45 m + ≈1.8 m per century × 10, Archaeology 2022). No isostasy, no sediment change, no drawn
+  rivers: every such map says «упрощённая реконструкция». Storegga map: modern coasts only, wave rings, «место оползня показано приблизительно».
+- No clip is labelled as Doggerland, Colinda, Brown Bank or Storegga; no museum photos; no faces; no tropical/AI clips; no tsunami footage.
+- Review (Claude Code, frame sheets every 2 s, two builds): build 1 (run 47487421200) had «Мезолит» on screen 0.6 s (sb_plan bug, fixed in
+  PR #38 with a test), boats with Cyrillic numbers under the Dutch fishermen (3:54) and tiny people on a far sandbar (6:00) — both replaced.
+  Also found: QA sheets printed t for the frame at ≈t+1 s (ffmpeg fps filter); fixed in PR #38 — **sheets made before 2026-12-05 are ~1 s off**.
+- Known, for Boris to check while watching:
+  - Subscribe call #1 is at ~1:09 (CLAUDE.md asks for ~30–45 s) — narration text (Claude's part), not changed.
+  - Stress of the names (Доггерленд, Колинда, Сторегга, Брайони Коулз, Гаффни, крылоорешник) was not listened to by a human; homograph guard passed.
+  - «Нефтяники» (4:50) has open sea, not an oil platform: no oil-rig footage passed the filters (Pixabay «oil» = acrylic paint).
+  - The trawler, deer, wetland and forest clips are generic (not from the North Sea / Doggerland); captions name only facts.
+- Files: plan `storyboard.plan.json` (picks + 2 re-searched shots), `storyboard.json`, frame sheets `build/qa/`, candidate sheets `build/candidates/`.
 
 ## Episode 002 «Озеро Натрон» — NEW version uploaded UNLISTED (2026-11-22)
 - **Current link: https://youtu.be/jEnvVmabWZk** (published by Boris; also in `episodes/002-lake-natron/build/youtube_url.txt`).
