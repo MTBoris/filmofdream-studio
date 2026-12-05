@@ -38,6 +38,20 @@ def norm(w):
     return re.sub(r"[^0-9a-zа-я-]", "", w).strip("-")
 
 
+FINAL_DEVOICE = str.maketrans({"б": "п", "в": "ф", "г": "к", "д": "т", "ж": "ш", "з": "с"})
+
+
+def sound_key(text):
+    """Rough 'how it sounds' key, so that spelling noise of the recogniser (горпун/гарпун, сентябр/сентябрь,
+    докгерлент/доггерленд) is not reported: о->а, е/я/э->и, ь/ъ dropped, double letters single, voiced->voiceless before
+    a voiceless consonant and at the end, spaces ignored."""
+    t = text.lower().replace("ё", "е").replace(" ", "").replace("-", "")
+    t = t.translate(str.maketrans({"о": "а", "е": "и", "я": "и", "э": "и", "ы": "и", "ь": None, "ъ": None, "й": "и"}))
+    t = re.sub(r"[бвгджз](?=[пфктшсхцчщ]|$)", lambda m: m.group(0).translate(FINAL_DEVOICE), t)
+    t = re.sub(r"(.)\1+", r"\1", t)
+    return t.replace("тс", "ц").replace("дс", "ц")
+
+
 def is_number(w):
     """Digits (1931, 1931-м, 36%) or a Russian numeral word (тысяча, девятьсот, тридцать, первом...)."""
     return bool(re.match(r"[0-9]", w)) or bool(NUM_RE.fullmatch(w))
@@ -88,13 +102,12 @@ def align(ref, hyp):
         if op == "equal":
             continue
         exp, heard = ref[i1:i2], hyp[j1:j2]
-        if "".join(x[0] for x in exp) == "".join(x[0] for x in heard):   # only spacing/hyphen differs
-            continue
+        minor = sound_key(" ".join(x[0] for x in exp)) == sound_key(" ".join(x[0] for x in heard))
         t = heard[0][1] if heard else (hyp[j1 - 1][1] if j1 > 0 and hyp else 0.0)
         line = exp[0][2] if exp else (ref[i1 - 1][2] if i1 > 0 else "")
         flags = sorted(set().union(*[x[3] for x in exp])) if exp else []
         diffs.append({"t": round(float(t), 1), "op": op, "expected": " ".join(x[1] for x in exp),
-                      "heard": " ".join(x[0] for x in heard), "line": line, "flags": flags})
+                      "heard": " ".join(x[0] for x in heard), "line": line, "flags": flags, "minor": minor})
     return diffs, len(a)
 
 
@@ -118,11 +131,13 @@ def mmss(t):
 
 
 def report(diffs, nref, audio, model):
+    minor = [d for d in diffs if d.get("minor")]
+    diffs = [d for d in diffs if not d.get("minor")]
     pri = [d for d in diffs if d["flags"]]
     rest = [d for d in diffs if not d["flags"]]
     L = ["# ASR check: what the recogniser heard vs narration.txt", "",
          f"Audio `{audio}`, faster-whisper `{model}`, ru. {nref} words compared (numbers and punctuation ignored); "
-         f"**{len(diffs)} differences**, {len(pri)} of them in names / stress-marked words / homographs.", "",
+         f"**{len(diffs)} differences** to listen to, {len(pri)} of them in names / stress-marked words / homographs.", "",
          "Recognition shows wrong words and mangled names, **not stress**: рóга / рогá look the same in text. "
          "A difference is a place to LISTEN to, not always an error (Whisper also mishears).", ""]
 
@@ -135,6 +150,8 @@ def report(diffs, nref, audio, model):
 
     L += ["## Names, stress-marked words, homographs", ""] + (table(pri) if pri else ["none"]) + [""]
     L += ["## Other differences", ""] + (table(rest) if rest else ["none"]) + [""]
+    L += [f"Not listed: {len(minor)} places where only the recogniser's spelling differs but the sound is the same "
+          "(гарпун/горпун, доггер-банка/доггер банка) - see the json.", ""]
     return "\n".join(L)
 
 
@@ -157,7 +174,8 @@ def main(argv):
     open(out, "w", encoding="utf-8").write(report(diffs, nref, audio, model))
     if js:
         json.dump({"heard": [w for w, _ in hyp], "diffs": diffs}, open(js, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"{len(diffs)} differences ({sum(1 for d in diffs if d['flags'])} flagged) -> {out}")
+    real = [d for d in diffs if not d["minor"]]
+    print(f"{len(real)} differences ({sum(1 for d in real if d['flags'])} flagged, {len(diffs) - len(real)} spelling-only) -> {out}")
 
 
 if __name__ == "__main__":
