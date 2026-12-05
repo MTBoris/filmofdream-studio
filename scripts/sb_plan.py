@@ -11,7 +11,9 @@ scene gets one more shot until every shot has at most one overlay. Shot k uses q
 queries and the plan's fallback queries become its alternatives.
 "shots" overrides the query of one shot (its "queries" then REPLACE the alternatives, no fallback): used when a single clip
 is re-picked and the generic fallback (e.g. "lake") would bring off-topic clips. An entry {"type": "image", "asset_id": ...,
-"motion"?} puts a picture drawn by code (episode assets/) on that shot instead of stock; "label" stamps a note on any shot. A scene "grade" (e.g. {"saturation": 0.35,
+"motion"?} puts a picture drawn by code (episode assets/) on that shot instead of stock; {"type": "external-image",
+"source": "commons:File:X.jpg" | "nasa:ID" | "pexels:photo:ID", "caption"?} a real photo; {"type": "video",
+"source": "pexels:video:ID" | "veo:NAME", "veo"?: {"prompt", "seconds"}} a real video or an AI reconstruction; "label" stamps a note on any shot. A scene "grade" (e.g. {"saturation": 0.35,
 "cool": 0.06}) is copied to every shot of the scene; render3 applies it (see sb2.GRADE_KEYS).
 "vessels": true on a scene (or on one entry of "shots") lets boats/trawlers through the stock filter for those shots.
 """
@@ -93,9 +95,17 @@ def scene_shots(name, w0, w1, spec, words, max_shot, fallback, overrides=None):
         if o and o.get("query"):
             q, alts = o["query"], [x for x in o.get("queries", []) if x != o["query"]]
         shot = {"id": sid, "type": "stock", "query": q, "queries": alts, "dur": d if k < n - 1 else "rest"}
-        if (o or {}).get("type") in ("image", "external-image"):   # a picture drawn by code (map, schema) instead of stock
-            shot = {"id": sid, "type": o["type"], "asset_id": o["asset_id"], "motion": o.get("motion", "push-in"),
-                    "dur": shot["dur"]}
+        if (o or {}).get("type") in ("image", "external-image"):   # a picture drawn by code (map, schema) or a real photo
+            shot = {"id": sid, "type": o["type"], "motion": o.get("motion", "push-in"), "dur": shot["dur"]}
+            for key in ("asset_id", "source", "faces_ok"):
+                if o.get(key):
+                    shot[key] = o[key]
+        if (o or {}).get("type") == "video":   # real Pexels video or Veo reconstruction (scripts/realimg.py, scripts/veo.py)
+            shot = {"id": sid, "type": "video", "source": o["source"], "dur": shot["dur"]}
+            if o.get("veo"):
+                shot["veo"] = dict(o["veo"])
+        if (o or {}).get("caption"):   # bottom-left: what / where / whose photo
+            shot["caption"] = o["caption"]
         if (o or {}).get("label"):   # stamped top-left, e.g. ИЛЛЮСТРАЦИЯ / ПОХОЖЕЕ ДЕРЕВО / СХЕМА
             shot["label"] = o["label"]
         if spec.get("grade") and shot["type"] == "stock":

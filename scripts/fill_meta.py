@@ -1,9 +1,11 @@
 """Fill {CHAPTERS} (and image credits) in meta.json from the build.
-python scripts/fill_meta.py META TIMELINE OUT [ASSETS_JSON]
+python scripts/fill_meta.py META TIMELINE OUT [ASSETS_JSON [MORE_CREDITS_JSON ...]]
 
 ASSETS_JSON (from scripts/assets.py): the credit of every external image is printed into the description,
-at {IMAGE_CREDITS} if the description has it, else at the end.
+at {IMAGE_CREDITS} if the description has it, else at the end. MORE_CREDITS_JSON: other {id: {"credit": ...}} files
+(stock/videos.json of Pexels videos); missing files are skipped.
 """
+import os
 import json
 import sys
 
@@ -16,7 +18,10 @@ for i, (scene, title) in enumerate(m.get("chapters", [])):
     rows.append(f"{int(t // 60):02d}:{int(t % 60):02d} {title}")
 m["description"] = m["description"].replace("{CHAPTERS}", "\n".join(rows))
 if len(sys.argv) > 4:
-    assets = json.load(open(sys.argv[4], encoding="utf-8"))
+    assets = {}
+    for k, path in enumerate(sys.argv[4:]):
+        if os.path.exists(path):
+            assets.update({f"{k}:{i}": v for i, v in json.load(open(path, encoding="utf-8")).items()})
     credits = list(dict.fromkeys(a["credit"] for a in assets.values() if a.get("credit")))
     block = "\n".join(credits)
     if "{IMAGE_CREDITS}" in m["description"]:
