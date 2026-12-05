@@ -1,0 +1,1693 @@
+{
+ "version": 2,
+ "stock_profile": "river-fish",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 15.23,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "river underwater",
+     "queries": [
+      "river stones underwater",
+      "fish underwater river",
+      "clear river underwater",
+      "river current"
+     ],
+     "dur": 4.91,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "в американском штате Монтана",
+      "data": {
+       "text": "Монтана, река Миссури",
+       "sub": "США"
+      }
+     },
+     "pick": "pix:199308"
+    },
+    {
+     "id": "hook-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.08,
+     "source": "commons:File:Upper Missouri Breaks NM (8914214495).jpg",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "примерно в тысяча восемьсот",
+      "data": {
+       "value": "≈1891",
+       "group": false,
+       "label": "появилась на свет"
+      }
+     }
+    },
+    {
+     "id": "hook-03",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 3.57,
+     "source": "commons:File:RMS Titanic 3 (cropped to ship).jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Она старше Титаника",
+      "data": {
+       "text": "Старше Титаника на ≈20 лет"
+      }
+     }
+    },
+    {
+     "id": "hook-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Blue sucker.jpg",
+     "caption": "Циклептус · фото USFWS"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 25.54,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "river current",
+     "queries": [
+      "river stones underwater",
+      "prairie river",
+      "river sunrise",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.39,
+     "pick": "pix:158701"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "river stones underwater",
+     "queries": [
+      "river current",
+      "prairie river",
+      "river sunrise",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.38,
+     "pick": "pix:20718"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "prairie river",
+     "queries": [
+      "river current",
+      "river stones underwater",
+      "river sunrise",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.39,
+     "pick": "pix:379750"
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "river sunrise",
+     "queries": [
+      "river current",
+      "river stones underwater",
+      "prairie river",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:209626"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "duration": 31.99,
+   "shots": [
+    {
+     "id": "meet-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.64,
+     "source": "commons:File:Blue Sucker Capture on the Missouri River (51301102646).jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Эту рыбу зовут циклептус",
+      "data": {
+       "text": "Cycleptus elongatus",
+       "sub": "циклептус · blue sucker"
+      }
+     }
+    },
+    {
+     "id": "meet-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.64,
+     "source": "commons:File:Cycleptus elongatus.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Рот у неё снизу",
+      "data": {
+       "text": "Рот снизу"
+      }
+     }
+    },
+    {
+     "id": "meet-03",
+     "type": "stock",
+     "query": "fish underwater",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.64,
+     "pick": "pix:128092"
+    },
+    {
+     "id": "meet-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.64,
+     "source": "commons:File:Blue Sucker.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Обычно она весит",
+      "data": {
+       "text": "2–3 кг · до 84 см"
+      }
+     }
+    },
+    {
+     "id": "meet-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.84,
+     "source": "commons:File:Cycleptus elongatus 57445416.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Весной перед нерестом",
+      "data": {
+       "text": "Весной — сине-чёрный"
+      }
+     }
+    },
+    {
+     "id": "meet-06",
+     "type": "stock",
+     "query": "fish underwater",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:15333"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "duration": 16.81,
+   "shots": [
+    {
+     "id": "river-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.6,
+     "source": "commons:File:Scene by the Missouri River, Montana, 1991.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "в больших реках",
+      "data": {
+       "text": "Большие реки · сильное течение",
+       "sub": "чистая вода, много кислорода"
+      }
+     }
+    },
+    {
+     "id": "river-02",
+     "type": "stock",
+     "query": "prairie river",
+     "queries": [
+      "river prairie",
+      "river valley",
+      "river bluffs",
+      "big river"
+     ],
+     "dur": 5.6,
+     "pick": "pix:171957"
+    },
+    {
+     "id": "river-03",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Upper Missouri River Breaks Oct 2024.jpg",
+     "caption": "Верхняя Миссури, Монтана"
+    }
+   ]
+  },
+  {
+   "scene": "old_view",
+   "duration": 13.49,
+   "shots": [
+    {
+     "id": "old_view-01",
+     "type": "stock",
+     "query": "fish underwater river",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.75,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "живёт около сорока лет",
+      "data": {
+       "value": "≈40",
+       "unit": "лет",
+       "label": "считалось"
+      }
+     },
+     "pick": "pix:20719"
+    },
+    {
+     "id": "old_view-02",
+     "type": "stock",
+     "query": "river current",
+     "queries": [
+      "fish underwater river",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:5006"
+    }
+   ]
+  },
+  {
+   "scene": "team",
+   "duration": 17.22,
+   "shots": [
+    {
+     "id": "team-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.74,
+     "source": "commons:File:Ulm, Montana (2) Missouri River.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Ихтиолог Алек Лакманн",
+      "data": {
+       "text": "Алек Лакманн (UMD) · Люк Холмквист (Montana FWP)",
+       "sub": "Аллен Эндрюс (Гавайский университет)"
+      }
+     }
+    },
+    {
+     "id": "team-02",
+     "type": "stock",
+     "query": "laboratory",
+     "queries": [
+      "microscope laboratory",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.74,
+     "pick": "pix:192281"
+    },
+    {
+     "id": "team-03",
+     "type": "image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "montana_missouri",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "они собрали и изучили",
+      "data": {
+       "text": "≈50 рыб · 2023–2026",
+       "sub": "верхнее течение Миссури"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "ears",
+   "duration": 15.46,
+   "shots": [
+    {
+     "id": "ears-01",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 5.15,
+     "asset_id": "otolith_ear",
+     "label": "СХЕМА"
+    },
+    {
+     "id": "ears-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.15,
+     "source": "commons:File:Oldest freshwater drum sagittal otolith.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "есть крошечные камешки",
+      "data": {
+       "text": "Отолит = «ушной камень»",
+       "sub": "есть у ≈97 % видов рыб"
+      }
+     }
+    },
+    {
+     "id": "ears-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Black rockfish otolith cross section - USGS.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "И каждый год",
+      "data": {
+       "text": "Один слой в год"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "rings",
+   "duration": 16.72,
+   "shots": [
+    {
+     "id": "rings-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.57,
+     "source": "commons:File:Fish otolith on sectioning saw - USGS.jpg",
+     "caption": "Отолит на пиле для срезов · USGS"
+    },
+    {
+     "id": "rings-02",
+     "type": "stock",
+     "query": "tree rings",
+     "queries": [
+      "microscope",
+      "microscope",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.57,
+     "pick": "pix:36962"
+    },
+    {
+     "id": "rings-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Fish otolith on sectioning saw close-up - USGS.jpg",
+     "caption": "Отолит крупным планом · USGS"
+    }
+   ]
+  },
+  {
+   "scene": "too_old",
+   "duration": 22.8,
+   "shots": [
+    {
+     "id": "too_old-01",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 5.88,
+     "asset_id": "otolith_rings",
+     "label": "СХЕМА",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Пятьдесят слоёв",
+      "data": {
+       "value": "≈130",
+       "label": "слоёв"
+      }
+     }
+    },
+    {
+     "id": "too_old-02",
+     "type": "stock",
+     "query": "laboratory glassware",
+     "queries": [
+      "microscope",
+      "microscope slide",
+      "microscope",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 4.18,
+     "pick": "pix:38220"
+    },
+    {
+     "id": "too_old-03",
+     "type": "stock",
+     "query": "microscope slide",
+     "queries": [
+      "microscope",
+      "laboratory glassware",
+      "microscope",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.37,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Это было в три раза больше",
+      "data": {
+       "text": "В 3 раза больше, чем считалось"
+      }
+     },
+     "pick": "pix:74254"
+    },
+    {
+     "id": "too_old-04",
+     "type": "stock",
+     "query": "microscope",
+     "queries": [
+      "laboratory glassware",
+      "microscope slide",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:64935"
+    }
+   ]
+  },
+  {
+   "scene": "bomb",
+   "duration": 29.39,
+   "shots": [
+    {
+     "id": "bomb-01",
+     "type": "stock",
+     "query": "clouds sky",
+     "queries": [
+      "clouds timelapse",
+      "blue sky clouds",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 4.91,
+     "pick": "pix:2142"
+    },
+    {
+     "id": "bomb-02",
+     "type": "stock",
+     "query": "clouds timelapse",
+     "queries": [
+      "clouds sky",
+      "blue sky clouds",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.12,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "В пятидесятых и начале",
+      "data": {
+       "text": "1950-е – начало 1960-х",
+       "sub": "испытания ядерного оружия в атмосфере"
+      }
+     },
+     "pick": "pix:190332"
+    },
+    {
+     "id": "bomb-03",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 6.12,
+     "asset_id": "bomb_curve",
+     "label": "СХЕМА"
+    },
+    {
+     "id": "bomb-04",
+     "type": "image",
+     "motion": "pull-out",
+     "dur": 6.12,
+     "asset_id": "bomb_curve",
+     "label": "СХЕМА"
+    },
+    {
+     "id": "bomb-05",
+     "type": "stock",
+     "query": "clouds timelapse",
+     "queries": [
+      "clouds sky",
+      "blue sky clouds",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:1844"
+    }
+   ]
+  },
+  {
+   "scene": "bomb_mark",
+   "duration": 16.59,
+   "shots": [
+    {
+     "id": "bomb_mark-01",
+     "type": "stock",
+     "query": "forest trees",
+     "queries": [
+      "fish underwater",
+      "tree leaves",
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.53,
+     "pick": "pix:18420"
+    },
+    {
+     "id": "bomb_mark-02",
+     "type": "stock",
+     "query": "fish underwater",
+     "queries": [
+      "forest trees",
+      "tree leaves",
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.53,
+     "pick": "pix:189813"
+    },
+    {
+     "id": "bomb_mark-03",
+     "type": "stock",
+     "query": "tree leaves",
+     "queries": [
+      "forest trees",
+      "fish underwater",
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Учёные называют её",
+      "data": {
+       "text": "«Бомбовый импульс»",
+       "sub": "метка начала 1960-х в живых тканях"
+      }
+     },
+     "pick": "pix:253423"
+    }
+   ]
+  },
+  {
+   "scene": "bomb_check",
+   "duration": 15.62,
+   "shots": [
+    {
+     "id": "bomb_check-01",
+     "type": "stock",
+     "query": "microscope",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.21,
+     "pick": "pix:53774"
+    },
+    {
+     "id": "bomb_check-02",
+     "type": "image",
+     "motion": "pull-out",
+     "dur": 5.21,
+     "asset_id": "otolith_rings",
+     "label": "СХЕМА"
+    },
+    {
+     "id": "bomb_check-03",
+     "type": "image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "otolith_bomb",
+     "label": "СХЕМА"
+    }
+   ]
+  },
+  {
+   "scene": "result",
+   "duration": 15.36,
+   "shots": [
+    {
+     "id": "result-01",
+     "type": "stock",
+     "query": "river current",
+     "queries": [
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.12,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Результат опубликовали",
+      "data": {
+       "text": "Communications Biology",
+       "sub": "ноябрь 2026"
+      }
+     },
+     "pick": "pix:32558"
+    },
+    {
+     "id": "result-02",
+     "type": "stock",
+     "query": "river current",
+     "queries": [
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.12,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Циклептус в Монтане живёт",
+      "data": {
+       "value": "до 130",
+       "unit": "лет"
+      }
+     },
+     "pick": "pix:10106"
+    },
+    {
+     "id": "result-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Blue Sucker Capture on the Missouri River (51301098946).jpg",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "больше шестидесяти процентов",
+      "data": {
+       "value": "> 60 %",
+       "label": "старше 90 лет"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "montana_1891",
+   "duration": 19.92,
+   "shots": [
+    {
+     "id": "montana_1891-01",
+     "type": "stock",
+     "query": "prairie river",
+     "queries": [
+      "river prairie",
+      "grassland river",
+      "river valley aerial",
+      "cottonwood river"
+     ],
+     "dur": 7.43,
+     "overlay": {
+      "template": "ocean-timeline",
+      "cue": "Самая старая из них",
+      "data": {
+       "events": [
+        {
+         "date": "1889",
+         "label": "Монтана стала штатом",
+         "cue": "стала штатом"
+        },
+        {
+         "date": "≈1891",
+         "label": "рыба появилась на свет",
+         "cue": "вылупилась"
+        }
+       ]
+      }
+     },
+     "pick": "pix:43199"
+    },
+    {
+     "id": "montana_1891-02",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.24,
+     "source": "commons:File:Topographical map of Lewis and Clarke County, Montana, 1890 LOC 2011590007.jpg",
+     "caption": "Карта округа Льюис-и-Кларк, Монтана, 1890 · Библиотека Конгресса"
+    },
+    {
+     "id": "montana_1891-03",
+     "type": "stock",
+     "query": "prairie river",
+     "queries": [
+      "prairie",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:209274"
+    }
+   ]
+  },
+  {
+   "scene": "titanic",
+   "duration": 11.72,
+   "shots": [
+    {
+     "id": "titanic-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.86,
+     "source": "commons:File:RMS Titanic sea trials April 2, 1912.jpg",
+     "overlay": {
+      "template": "ocean-timeline",
+      "cue": "Когда в тысяча девятьсот двенадцатом",
+      "data": {
+       "events": [
+        {
+         "date": "≈1891",
+         "label": "рыба появилась на свет"
+        },
+        {
+         "date": "1912",
+         "label": "Титаник · ей ≈20",
+         "cue": "затонул Титаник"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "titanic-02",
+     "type": "stock",
+     "query": "river sunrise",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-timeline",
+      "cue": "человек полетел на Луну",
+      "data": {
+       "events": [
+        {
+         "date": "1969",
+         "label": "человек на Луне",
+         "cue": "на Луну"
+        },
+        {
+         "date": "2026",
+         "label": "она всё ещё плавает",
+         "cue": "появился интернет"
+        }
+       ]
+      }
+     },
+     "pick": "pix:132204"
+    }
+   ]
+  },
+  {
+   "scene": "buffalo_2019",
+   "duration": 25.1,
+   "shots": [
+    {
+     "id": "buffalo_2019-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.27,
+     "source": "commons:File:Bigmouth Buffalo.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "В две тысячи девятнадцатом году",
+      "data": {
+       "text": "2019 · большеротый буффало",
+       "sub": "Ictiobus cyprinellus"
+      }
+     }
+    },
+    {
+     "id": "buffalo_2019-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.27,
+     "source": "commons:File:Bigmouth Buffalo (Ictiobus cyprinellus) juvenile (52573391196).jpg",
+     "caption": "Большеротый буффало · USFWS"
+    },
+    {
+     "id": "buffalo_2019-03",
+     "type": "stock",
+     "query": "lake minnesota",
+     "queries": [
+      "lake",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.28,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Но самой старой рыбе",
+      "data": {
+       "value": "112",
+       "unit": "лет",
+       "label": "считалось 26",
+       "note": "самка · Пеликан-Рапидс, Миннесота"
+      }
+     },
+     "pick": "pix:186405"
+    },
+    {
+     "id": "buffalo_2019-04",
+     "type": "stock",
+     "query": "lake",
+     "queries": [
+      "lake minnesota",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:244839"
+    }
+   ]
+  },
+  {
+   "scene": "trash_fish",
+   "duration": 15.88,
+   "shots": [
+    {
+     "id": "trash_fish-01",
+     "type": "stock",
+     "query": "river night",
+     "queries": [
+      "night river",
+      "lake night",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.64,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "сорной рыбой",
+      "data": {
+       "text": "«Сорная рыба» (trash fish)"
+      }
+     },
+     "pick": "pix:89680"
+    },
+    {
+     "id": "trash_fish-02",
+     "type": "stock",
+     "query": "night river",
+     "queries": [
+      "river night",
+      "lake night",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.12,
+     "pick": "pix:179268"
+    },
+    {
+     "id": "trash_fish-03",
+     "type": "stock",
+     "query": "lake night",
+     "queries": [
+      "river night",
+      "night river",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:37697"
+    }
+   ]
+  },
+  {
+   "scene": "better_with_age",
+   "duration": 19.97,
+   "shots": [
+    {
+     "id": "better_with_age-01",
+     "type": "stock",
+     "query": "fish underwater",
+     "queries": [
+      "lake underwater",
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 4.99,
+     "pick": "pix:85683"
+    },
+    {
+     "id": "better_with_age-02",
+     "type": "stock",
+     "query": "lake underwater",
+     "queries": [
+      "fish underwater",
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 4.99,
+     "pick": "pix:40742"
+    },
+    {
+     "id": "better_with_age-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.99,
+     "source": "commons:File:Bigmouth Buffalo with orange pigmentation.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Их иммунитет",
+      "data": {
+       "text": "Иммунитет и реакция на стресс",
+       "sub": "у 80–90-летних лучше, чем у молодых (2023)"
+      }
+     }
+    },
+    {
+     "id": "better_with_age-04",
+     "type": "stock",
+     "query": "lake underwater",
+     "queries": [
+      "fish underwater",
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:85684"
+    }
+   ]
+  },
+  {
+   "scene": "others",
+   "duration": 18.8,
+   "shots": [
+    {
+     "id": "others-01",
+     "type": "stock",
+     "query": "fish underwater",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.27,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "уже четвёртый вид",
+      "data": {
+       "text": "4-й вид чукучановых старше 100 лет"
+      }
+     },
+     "pick": "pix:2263"
+    },
+    {
+     "id": "others-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.27,
+     "source": "commons:File:Expl9984 (14318817140).jpg",
+     "caption": "Гренландская акула · NOAA"
+    },
+    {
+     "id": "others-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Greenland shark profile.jpg",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "около четырёхсот лет",
+      "data": {
+       "value": "≈400",
+       "unit": "лет",
+       "label": "гренландская акула",
+       "note": "оценка, ± 120 лет"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "worry",
+   "duration": 19.84,
+   "shots": [
+    {
+     "id": "worry-01",
+     "type": "stock",
+     "query": "river dusk",
+     "queries": [
+      "river sunset",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 2.88,
+     "pick": "pix:156466"
+    },
+    {
+     "id": "worry-02",
+     "type": "stock",
+     "query": "river sunset",
+     "queries": [
+      "river dusk",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 4.24,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Почти за тридцать лет",
+      "data": {
+       "text": "≈30 лет наблюдений",
+       "sub": "молодых почти нет"
+      }
+     },
+     "pick": "pix:364783"
+    },
+    {
+     "id": "worry-03",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 4.24,
+     "asset_id": "old_young_bars",
+     "label": "СХЕМА"
+    },
+    {
+     "id": "worry-04",
+     "type": "stock",
+     "query": "river dusk",
+     "queries": [
+      "river sunset",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 4.24,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Средний размер рыб",
+      "data": {
+       "text": "Средний размер вырос"
+      }
+     },
+     "pick": "pix:85516"
+    },
+    {
+     "id": "worry-05",
+     "type": "stock",
+     "query": "river sunset",
+     "queries": [
+      "river dusk",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": "rest",
+     "pick": "pix:47213"
+    }
+   ]
+  },
+  {
+   "scene": "dams",
+   "duration": 17.45,
+   "shots": [
+    {
+     "id": "dams-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 3.4,
+     "source": "commons:File:Fort Peck Dam, on Missouri River, in Montana (72425).jpg",
+     "caption": "Плотина Форт-Пек на Миссури · старая открытка"
+    },
+    {
+     "id": "dams-02",
+     "type": "stock",
+     "query": "concrete dam",
+     "queries": [
+      "dam",
+      "river rapids",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 7.03,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "большие плотины",
+      "data": {
+       "text": "Крупные плотины середины XX века",
+       "sub": "предположение учёных"
+      }
+     },
+     "pick": "pix:203928"
+    },
+    {
+     "id": "dams-03",
+     "type": "stock",
+     "query": "river rapids",
+     "queries": [
+      "fish swimming upstream",
+      "river stones underwater",
+      "mountain river rapids",
+      "river current"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "к быстрой воде над камнями",
+      "data": {
+       "text": "Весенний нерест вверх по течению",
+       "sub": "быстрая вода над камнями"
+      }
+     },
+     "pick": "pix:350690"
+    }
+   ]
+  },
+  {
+   "scene": "status",
+   "duration": 14.38,
+   "shots": [
+    {
+     "id": "status-01",
+     "type": "stock",
+     "query": "river aerial",
+     "queries": [
+      "prairie river",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 4.79,
+     "pick": "pix:216058"
+    },
+    {
+     "id": "status-02",
+     "type": "stock",
+     "query": "prairie river",
+     "queries": [
+      "river aerial",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 4.79,
+     "pick": "pix:14205"
+    },
+    {
+     "id": "status-03",
+     "type": "image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "usa_states",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "в двадцати двух из них",
+      "data": {
+       "value": "22 из 23",
+       "label": "штатов: вид под угрозой"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "future",
+   "duration": 9.08,
+   "shots": [
+    {
+     "id": "future-01",
+     "type": "stock",
+     "query": "river sunrise",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 2.79,
+     "pick": "pix:50746"
+    },
+    {
+     "id": "future-02",
+     "type": "stock",
+     "query": "river sunrise",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "от охраны",
+      "data": {
+       "text": "Охрана · соединить реки · наблюдения"
+      }
+     },
+     "pick": "pix:26760"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 43.32,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "river sunrise",
+     "queries": [
+      "river current",
+      "river stones underwater",
+      "clouds sky",
+      "prairie river",
+      "river sunset",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 6.19,
+     "pick": "pix:136390"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "river current",
+     "queries": [
+      "river sunrise",
+      "river stones underwater",
+      "clouds sky",
+      "prairie river",
+      "river sunset",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 6.19,
+     "pick": "pix:377807"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "river stones underwater",
+     "queries": [
+      "river sunrise",
+      "river current",
+      "clouds sky",
+      "prairie river",
+      "river sunset",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 6.19,
+     "pick": "pix:135524"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "clouds sky",
+     "queries": [
+      "river sunrise",
+      "river current",
+      "river stones underwater",
+      "prairie river",
+      "river sunset",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 6.19,
+     "pick": "pix:1154"
+    },
+    {
+     "id": "finale-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.19,
+     "source": "commons:File:Upper Missouri Wild and Scenic River, Montana (36513998461).jpg",
+     "caption": "Верхняя Миссури, Монтана"
+    },
+    {
+     "id": "finale-06",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.19,
+     "source": "commons:File:Cycleptus elongatus 243402329.jpg",
+     "caption": "Молодой циклептус"
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "river sunrise",
+     "queries": [
+      "river current",
+      "river stones underwater",
+      "clouds sky",
+      "prairie river",
+      "river sunset",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": "rest",
+     "pick": "pix:179092"
+    }
+   ]
+  }
+ ]
+}
