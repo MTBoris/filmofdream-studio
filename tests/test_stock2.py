@@ -173,3 +173,15 @@ def test_nature_lake_drops_crater_lakes_and_calderas():
     banned = ["volcano, crater, lake, water", "quilotoa, ecuador, laguna, lake", "volcano, caldera, island", "crater lake, mountain"]
     assert stock2.filter_hits([hit(i, tags=t) for i, t in enumerate(banned, 1)], "", profile="nature-lake") == []
     assert len(stock2.filter_hits([hit(9, tags="geothermal, steam, volcanic, rock")], "", profile="nature-lake")) == 1
+
+
+def test_north_sea_allows_cold_coast_bog_forest_but_not_tropics_or_people():
+    allowed = ["sea, waves, storm, grey", "dunes, beach, north sea", "bog, marsh, reeds", "forest, oak, fog", "glacier, ice, snow",
+               "red deer, stag, nature", "wild boar, forest", "river, aerial, meander", "wind turbine, offshore, sea"]
+    pool = [hit(i, tags=t) for i, t in enumerate(allowed, 1)]
+    assert len(stock2.filter_hits(pool, "", profile="north-sea")) == len(allowed)
+    banned = ["beach, palm tree, sea", "coral, reef, sea", "tropical, beach", "turquoise, lagoon", "sea, people, beach",
+              "sea, boat", "trawler, fishing, sea", "mammoth, ice age", "tsunami, wave", "beach, surfer", "dunes, desert, camel",
+              "sea, lighthouse", "field, farm, tractor"]
+    assert stock2.filter_hits([hit(i, tags=t) for i, t in enumerate(banned, 1)], "", profile="north-sea") == []
+    assert len(stock2.filter_hits([hit(50, tags="sea, boat, fishing")], "", allow_vessels=True, profile="north-sea")) == 1
