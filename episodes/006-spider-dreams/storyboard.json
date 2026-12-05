@@ -1,0 +1,1554 @@
+{
+ "version": 2,
+ "stock_profile": "macro",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 18.43,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "spider web night",
+     "queries": [
+      "spider hanging",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.14,
+     "grade": {
+      "saturation": 0.8,
+      "cool": 0.05
+     }
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "spider hanging",
+     "queries": [
+      "spider web night",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.14,
+     "grade": {
+      "saturation": 0.8,
+      "cool": 0.05
+     }
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "jumping spider",
+     "queries": [
+      "spider web night",
+      "spider hanging",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.8,
+      "cool": 0.05
+     }
+    }
+   ]
+  },
+  {
+   "scene": "hook_dog",
+   "duration": 12.12,
+   "shots": [
+    {
+     "id": "hook_dog-01",
+     "type": "stock",
+     "query": "dog sleeping",
+     "queries": [
+      "cat sleeping",
+      "sleeping puppy",
+      "sleeping kitten",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.06
+    },
+    {
+     "id": "hook_dog-02",
+     "type": "stock",
+     "query": "cat sleeping",
+     "queries": [
+      "dog sleeping",
+      "sleeping puppy",
+      "sleeping kitten",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 30.47,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "jumping spider eyes",
+     "queries": [
+      "jumping spider",
+      "spider macro",
+      "dew web",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.09
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "jumping spider",
+     "queries": [
+      "jumping spider eyes",
+      "spider macro",
+      "dew web",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.09
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "spider macro",
+     "queries": [
+      "jumping spider eyes",
+      "jumping spider",
+      "dew web",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.09
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "dew web",
+     "queries": [
+      "jumping spider eyes",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.09
+    },
+    {
+     "id": "hook_question-05",
+     "type": "stock",
+     "query": "spider",
+     "queries": [
+      "jumping spider eyes",
+      "jumping spider",
+      "spider macro",
+      "dew web",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "lockdown",
+   "duration": 15.69,
+   "shots": [
+    {
+     "id": "lockdown-01",
+     "type": "stock",
+     "query": "garden grass",
+     "queries": [
+      "lawn",
+      "germany garden",
+      "grass macro",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.23,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Всё началось с карантина",
+      "data": {
+       "text": "2020 · Трир, Германия",
+       "sub": "карантин: лаборатория закрыта"
+      }
+     }
+    },
+    {
+     "id": "lockdown-02",
+     "type": "stock",
+     "query": "lawn",
+     "queries": [
+      "garden grass",
+      "germany garden",
+      "grass macro",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.23
+    },
+    {
+     "id": "lockdown-03",
+     "type": "stock",
+     "query": "germany garden",
+     "queries": [
+      "garden grass",
+      "lawn",
+      "grass macro",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "garden",
+   "duration": 21.55,
+   "shots": [
+    {
+     "id": "garden-01",
+     "type": "stock",
+     "query": "spider silk",
+     "queries": [
+      "spider hanging",
+      "grass night",
+      "spider web",
+      "spider thread",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.79,
+     "grade": {
+      "saturation": 0.8,
+      "cool": 0.05
+     }
+    },
+    {
+     "id": "garden-02",
+     "type": "stock",
+     "query": "spider hanging",
+     "queries": [
+      "spider silk",
+      "grass night",
+      "spider web",
+      "spider thread",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.79,
+     "grade": {
+      "saturation": 0.8,
+      "cool": 0.05
+     }
+    },
+    {
+     "id": "garden-03",
+     "type": "stock",
+     "query": "grass night",
+     "queries": [
+      "spider silk",
+      "spider hanging",
+      "spider web",
+      "spider thread",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.8,
+      "cool": 0.05
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "То, как они дёргались",
+      "data": {
+       "text": "«Сразу напомнило мне, как видят сны собаки и кошки»",
+       "sub": "Даниэла Рёсслер, биолог"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "jumping_spiders",
+   "duration": 22.87,
+   "shots": [
+    {
+     "id": "jumping_spiders-01",
+     "type": "stock",
+     "query": "jumping spider",
+     "queries": [
+      "jumping spider eyes",
+      "spider hunting",
+      "salticidae",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.72
+    },
+    {
+     "id": "jumping_spiders-02",
+     "type": "stock",
+     "query": "jumping spider eyes",
+     "queries": [
+      "jumping spider",
+      "spider hunting",
+      "salticidae",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.72,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "У них восемь глаз",
+      "data": {
+       "value": 8,
+       "label": "глаз · обзор почти 360°"
+      }
+     }
+    },
+    {
+     "id": "jumping_spiders-03",
+     "type": "stock",
+     "query": "spider hunting",
+     "queries": [
+      "jumping spider",
+      "jumping spider eyes",
+      "salticidae",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.72
+    },
+    {
+     "id": "jumping_spiders-04",
+     "type": "stock",
+     "query": "salticidae",
+     "queries": [
+      "jumping spider",
+      "jumping spider eyes",
+      "spider hunting",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "eyes",
+   "duration": 20.02,
+   "shots": [
+    {
+     "id": "eyes-01",
+     "type": "stock",
+     "query": "jumping spider eyes",
+     "queries": [
+      "spider eyes",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.67
+    },
+    {
+     "id": "eyes-02",
+     "type": "image",
+     "asset_id": "spider_eyes",
+     "motion": "push-in",
+     "dur": 6.67,
+     "label": "СХЕМА"
+    },
+    {
+     "id": "eyes-03",
+     "type": "stock",
+     "query": "jumping spider",
+     "queries": [
+      "jumping spider eyes",
+      "spider eyes",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "transparent",
+   "duration": 14.48,
+   "shots": [
+    {
+     "id": "transparent-01",
+     "type": "stock",
+     "query": "baby spiders",
+     "queries": [
+      "spiderlings",
+      "tiny spider",
+      "spider macro",
+      "jumping spider",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.24,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "у новорождённых паучков",
+      "data": {
+       "text": "Панцирь паучков прозрачный",
+       "sub": "видно, как двигаются трубки глаз"
+      }
+     }
+    },
+    {
+     "id": "transparent-02",
+     "type": "stock",
+     "query": "spiderlings",
+     "queries": [
+      "baby spiders",
+      "tiny spider",
+      "spider macro",
+      "jumping spider",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "experiment",
+   "duration": 21.23,
+   "shots": [
+    {
+     "id": "experiment-01",
+     "type": "stock",
+     "query": "infrared camera",
+     "queries": [
+      "night vision",
+      "laboratory",
+      "microscope",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.31,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "взяли тридцать четыре",
+      "data": {
+       "text": "34 паучка · 1–9 дней · 1–2 мм"
+      }
+     }
+    },
+    {
+     "id": "experiment-02",
+     "type": "stock",
+     "query": "night vision",
+     "queries": [
+      "infrared camera",
+      "laboratory",
+      "microscope",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.31
+    },
+    {
+     "id": "experiment-03",
+     "type": "stock",
+     "query": "laboratory",
+     "queries": [
+      "infrared camera",
+      "night vision",
+      "microscope",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.31,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Каждую ночь с семи вечера",
+      "data": {
+       "text": "19:00–07:00 · инфракрасная камера"
+      }
+     }
+    },
+    {
+     "id": "experiment-04",
+     "type": "stock",
+     "query": "microscope",
+     "queries": [
+      "infrared camera",
+      "night vision",
+      "laboratory",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "results",
+   "duration": 15.88,
+   "shots": [
+    {
+     "id": "results-01",
+     "type": "stock",
+     "query": "jumping spider",
+     "queries": [
+      "spider macro",
+      "night",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.29
+    },
+    {
+     "id": "results-02",
+     "type": "image",
+     "asset_id": "night_timeline",
+     "motion": "pan-right",
+     "dur": 5.29,
+     "label": "СХЕМА"
+    },
+    {
+     "id": "results-03",
+     "type": "stock",
+     "query": "night",
+     "queries": [
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "twitch",
+   "duration": 20.64,
+   "shots": [
+    {
+     "id": "twitch-01",
+     "type": "stock",
+     "query": "spider legs",
+     "queries": [
+      "spider silk",
+      "spider cleaning",
+      "spider macro",
+      "jumping spider",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 3.56
+    },
+    {
+     "id": "twitch-02",
+     "type": "stock",
+     "query": "spider silk",
+     "queries": [
+      "spider legs",
+      "spider cleaning",
+      "spider macro",
+      "jumping spider",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.69,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "поджимали лапки к телу",
+      "data": {
+       "text": "Лапки · брюшко · паутинные бородавки",
+       "sub": "подёргиваются во время серии"
+      }
+     }
+    },
+    {
+     "id": "twitch-03",
+     "type": "stock",
+     "query": "spider cleaning",
+     "queries": [
+      "spider legs",
+      "spider silk",
+      "spider macro",
+      "jumping spider",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.69
+    },
+    {
+     "id": "twitch-04",
+     "type": "stock",
+     "query": "spider macro",
+     "queries": [
+      "spider legs",
+      "spider silk",
+      "spider cleaning",
+      "jumping spider",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "adults",
+   "duration": 15.41,
+   "shots": [
+    {
+     "id": "adults-01",
+     "type": "stock",
+     "query": "zebra spider",
+     "queries": [
+      "jumping spider",
+      "spider",
+      "spider macro",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.14
+    },
+    {
+     "id": "adults-02",
+     "type": "stock",
+     "query": "jumping spider",
+     "queries": [
+      "zebra spider",
+      "spider",
+      "spider macro",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.14
+    },
+    {
+     "id": "adults-03",
+     "type": "stock",
+     "query": "spider",
+     "queries": [
+      "zebra spider",
+      "jumping spider",
+      "spider macro",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Примерно раз в полчаса",
+      "data": {
+       "text": "Взрослые 7–8 мм: ~84 с · каждые ~28 мин"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "rem",
+   "duration": 23.76,
+   "shots": [
+    {
+     "id": "rem-01",
+     "type": "stock",
+     "query": "sleeping cat",
+     "queries": [
+      "moon night",
+      "night sky",
+      "sleeping dog",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.94
+    },
+    {
+     "id": "rem-02",
+     "type": "stock",
+     "query": "moon night",
+     "queries": [
+      "sleeping cat",
+      "night sky",
+      "sleeping dog",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.94
+    },
+    {
+     "id": "rem-03",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "sleeping cat",
+      "moon night",
+      "sleeping dog",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.94
+    },
+    {
+     "id": "rem-04",
+     "type": "stock",
+     "query": "sleeping dog",
+     "queries": [
+      "sleeping cat",
+      "moon night",
+      "night sky",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "rats",
+   "duration": 19.19,
+   "shots": [
+    {
+     "id": "rats-01",
+     "type": "stock",
+     "query": "rat",
+     "queries": [
+      "mouse",
+      "mouse sleeping",
+      "rat sleeping",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.4
+    },
+    {
+     "id": "rats-02",
+     "type": "stock",
+     "query": "mouse",
+     "queries": [
+      "rat",
+      "mouse sleeping",
+      "rat sleeping",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.4
+    },
+    {
+     "id": "rats-03",
+     "type": "image",
+     "asset_id": "spider_vs_rat",
+     "motion": "push-in",
+     "dur": "rest",
+     "label": "СХЕМА"
+    }
+   ]
+  },
+  {
+   "scene": "caution",
+   "duration": 22.5,
+   "shots": [
+    {
+     "id": "caution-01",
+     "type": "stock",
+     "query": "microscope",
+     "queries": [
+      "laboratory",
+      "magnifying glass",
+      "spider macro",
+      "jumping spider",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.7
+    },
+    {
+     "id": "caution-02",
+     "type": "stock",
+     "query": "laboratory",
+     "queries": [
+      "microscope",
+      "magnifying glass",
+      "spider macro",
+      "jumping spider",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.7
+    },
+    {
+     "id": "caution-03",
+     "type": "stock",
+     "query": "magnifying glass",
+     "queries": [
+      "microscope",
+      "laboratory",
+      "spider macro",
+      "jumping spider",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.7,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "похожим на быстрый сон",
+      "data": {
+       "text": "«Состояние, похожее на быстрый сон»",
+       "sub": "так осторожно назвали его учёные"
+      }
+     }
+    },
+    {
+     "id": "caution-04",
+     "type": "stock",
+     "query": "spider macro",
+     "queries": [
+      "microscope",
+      "laboratory",
+      "magnifying glass",
+      "jumping spider",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "sleep_test",
+   "duration": 16.84,
+   "shots": [
+    {
+     "id": "sleep_test-01",
+     "type": "stock",
+     "query": "sleeping cat",
+     "queries": [
+      "alarm clock",
+      "sleeping dog",
+      "night",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.77,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Во-первых",
+      "data": {
+       "text": "1. Спящего труднее разбудить"
+      }
+     }
+    },
+    {
+     "id": "sleep_test-02",
+     "type": "stock",
+     "query": "alarm clock",
+     "queries": [
+      "sleeping cat",
+      "sleeping dog",
+      "night",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 5.03,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Во-вторых",
+      "data": {
+       "text": "2. Отдача сна",
+       "sub": "после бессонницы спят дольше"
+      }
+     }
+    },
+    {
+     "id": "sleep_test-03",
+     "type": "stock",
+     "query": "sleeping dog",
+     "queries": [
+      "sleeping cat",
+      "alarm clock",
+      "night",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "portia",
+   "duration": 24.69,
+   "shots": [
+    {
+     "id": "portia-01",
+     "type": "stock",
+     "query": "spider web",
+     "queries": [
+      "spider hunting",
+      "spider web vibration",
+      "spider",
+      "jumping spider",
+      "spider macro",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.17,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "в октябре две тысячи двадцать шестого",
+      "data": {
+       "text": "Октябрь 2026 · PNAS",
+       "sub": "Рёсслер и коллеги, в том числе Боннский университет"
+      }
+     }
+    },
+    {
+     "id": "portia-02",
+     "type": "stock",
+     "query": "spider hunting",
+     "queries": [
+      "spider web",
+      "spider web vibration",
+      "spider",
+      "jumping spider",
+      "spider macro",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.17
+    },
+    {
+     "id": "portia-03",
+     "type": "stock",
+     "query": "spider web vibration",
+     "queries": [
+      "spider web",
+      "spider hunting",
+      "spider",
+      "jumping spider",
+      "spider macro",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.17
+    },
+    {
+     "id": "portia-04",
+     "type": "stock",
+     "query": "spider",
+     "queries": [
+      "spider web",
+      "spider hunting",
+      "spider web vibration",
+      "jumping spider",
+      "spider macro",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "portia_test",
+   "duration": 30.0,
+   "shots": [
+    {
+     "id": "portia_test-01",
+     "type": "stock",
+     "query": "jumping spider",
+     "queries": [
+      "spider night",
+      "spider",
+      "spider macro",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.5
+    },
+    {
+     "id": "portia_test-02",
+     "type": "stock",
+     "query": "spider night",
+     "queries": [
+      "jumping spider",
+      "spider",
+      "spider macro",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.5
+    },
+    {
+     "id": "portia_test-03",
+     "type": "image",
+     "asset_id": "sleep_stages",
+     "motion": "push-in",
+     "dur": 7.5,
+     "label": "СХЕМА"
+    },
+    {
+     "id": "portia_test-04",
+     "type": "stock",
+     "query": "spider macro",
+     "queries": [
+      "jumping spider",
+      "spider night",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "octopus",
+   "duration": 21.9,
+   "shots": [
+    {
+     "id": "octopus-01",
+     "type": "stock",
+     "query": "octopus",
+     "queries": [
+      "octopus color",
+      "cuttlefish",
+      "octopus underwater",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.3,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "В две тысячи двадцать третьем году",
+      "data": {
+       "value": 2023,
+       "label": "Nature · сон осьминогов",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "octopus-02",
+     "type": "stock",
+     "query": "octopus color",
+     "queries": [
+      "octopus",
+      "cuttlefish",
+      "octopus underwater",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.3,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Примерно раз в час",
+      "data": {
+       "text": "Раз в час · около минуты",
+       "sub": "кожа меняет цвета и узоры"
+      }
+     }
+    },
+    {
+     "id": "octopus-03",
+     "type": "stock",
+     "query": "cuttlefish",
+     "queries": [
+      "octopus",
+      "octopus color",
+      "octopus underwater",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "why",
+   "duration": 31.67,
+   "shots": [
+    {
+     "id": "why-01",
+     "type": "stock",
+     "query": "jumping spider",
+     "queries": [
+      "octopus",
+      "spider eyes",
+      "night sky",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.33
+    },
+    {
+     "id": "why-02",
+     "type": "stock",
+     "query": "octopus",
+     "queries": [
+      "jumping spider",
+      "spider eyes",
+      "night sky",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.33
+    },
+    {
+     "id": "why-03",
+     "type": "stock",
+     "query": "spider eyes",
+     "queries": [
+      "jumping spider",
+      "octopus",
+      "night sky",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.33
+    },
+    {
+     "id": "why-04",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "jumping spider",
+      "octopus",
+      "spider eyes",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.33
+    },
+    {
+     "id": "why-05",
+     "type": "stock",
+     "query": "jumping spider",
+     "queries": [
+      "octopus",
+      "spider eyes",
+      "night sky",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "duration": 26.81,
+   "shots": [
+    {
+     "id": "next-01",
+     "type": "stock",
+     "query": "spider web",
+     "queries": [
+      "orb weaver",
+      "spider web dew",
+      "garden spider",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.7
+    },
+    {
+     "id": "next-02",
+     "type": "stock",
+     "query": "orb weaver",
+     "queries": [
+      "spider web",
+      "spider web dew",
+      "garden spider",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.7
+    },
+    {
+     "id": "next-03",
+     "type": "stock",
+     "query": "spider web dew",
+     "queries": [
+      "spider web",
+      "orb weaver",
+      "garden spider",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 6.7
+    },
+    {
+     "id": "next-04",
+     "type": "stock",
+     "query": "garden spider",
+     "queries": [
+      "spider web",
+      "orb weaver",
+      "spider web dew",
+      "jumping spider",
+      "spider macro",
+      "spider",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 58.86,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "spider web dew",
+     "queries": [
+      "grass sunrise",
+      "jumping spider",
+      "dog sleeping",
+      "cat sleeping",
+      "dew grass",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.36
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "grass sunrise",
+     "queries": [
+      "spider web dew",
+      "jumping spider",
+      "dog sleeping",
+      "cat sleeping",
+      "dew grass",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.36
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "jumping spider",
+     "queries": [
+      "spider web dew",
+      "grass sunrise",
+      "dog sleeping",
+      "cat sleeping",
+      "dew grass",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.36
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "dog sleeping",
+     "queries": [
+      "spider web dew",
+      "grass sunrise",
+      "jumping spider",
+      "cat sleeping",
+      "dew grass",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.36,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "если у пауков и есть сны",
+      "data": {
+       "text": "«Если у пауков и есть сны, они, скорее всего, совсем не похожи на наши»",
+       "sub": "Натан Морхаус, биолог (не участвовал в работе)"
+      }
+     }
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "cat sleeping",
+     "queries": [
+      "spider web dew",
+      "grass sunrise",
+      "jumping spider",
+      "dog sleeping",
+      "dew grass",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.36
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "dew grass",
+     "queries": [
+      "spider web dew",
+      "grass sunrise",
+      "jumping spider",
+      "dog sleeping",
+      "cat sleeping",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.36
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "spider web dew",
+     "queries": [
+      "grass sunrise",
+      "jumping spider",
+      "dog sleeping",
+      "cat sleeping",
+      "dew grass",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": 7.36
+    },
+    {
+     "id": "finale-08",
+     "type": "stock",
+     "query": "grass sunrise",
+     "queries": [
+      "spider web dew",
+      "jumping spider",
+      "dog sleeping",
+      "cat sleeping",
+      "dew grass",
+      "spider macro",
+      "spider",
+      "spider web",
+      "dew",
+      "macro insect"
+     ],
+     "dur": "rest"
+    }
+   ]
+  }
+ ]
+}

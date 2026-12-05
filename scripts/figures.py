@@ -163,7 +163,130 @@ def valley_battery(p):
     return img
 
 
-FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery}
+# ---------------------------------------------------------------- 006 spider dreams
+def _title(d, text, y=110):
+    ctext(d, (W / 2, y), text, font("serif", 56), C["text"])
+
+
+def _note(d, text):
+    ctext(d, (W / 2, 1035), text, font("sans", 24), C["muted"])
+
+
+def spider_eyes(p):
+    """Jumping spider: 2 big front eyes (fixed lens, moving retina tube) + 6 small ones; front view and side cut."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Глаза паука-скакуна: 8 штук")
+    # front view of the head (left half)
+    cx, cy = 560, 560
+    d.ellipse([cx - 330, cy - 250, cx + 330, cy + 250], fill=(58, 50, 44, 255), outline=(120, 104, 90, 255), width=4)
+    for dx in (-115, 115):   # anterior median eyes
+        d.ellipse([cx + dx - 95, cy - 70, cx + dx + 95, cy + 120], fill=(12, 14, 18, 255), outline=(200, 190, 170, 255), width=5)
+        d.ellipse([cx + dx - 40, cy - 30, cx + dx - 5, cy + 5], fill=(240, 240, 240, 200))
+    for dx in (-265, 265):   # anterior lateral eyes
+        d.ellipse([cx + dx - 42, cy - 20, cx + dx + 42, cy + 64], fill=(12, 14, 18, 255), outline=(200, 190, 170, 255), width=4)
+    for dx, dy in ((-240, -170), (240, -170), (-150, -205), (150, -205)):   # small posterior eyes
+        d.ellipse([cx + dx - 16, cy + dy - 16, cx + dx + 16, cy + dy + 16], fill=(12, 14, 18, 255), outline=(200, 190, 170, 255), width=3)
+    f, fs = font("sans_bold", 36), font("sans", 28)
+    ctext(d, (cx, cy + 300), "2 больших глаза — как телеобъективы", f, C["accent"])
+    ctext(d, (cx, cy + 345), "6 малых — обзор почти на 360°", fs, C["muted"])
+    # side cut of one big eye (right half): fixed lens + long tube (retina) that moves
+    lx, ly = 1150, 560
+    d.ellipse([lx - 70, ly - 90, lx + 50, ly + 90], fill=(170, 200, 220, 230), outline=(230, 240, 250, 255), width=4)
+    tube_pos = [(-40, 0.35), (0, 1.0), (40, 0.35)]
+    for ang, a in tube_pos:
+        r = math.radians(ang * 0.35)
+        x1, y1 = lx + 60, ly
+        x2, y2 = lx + 520, ly + 460 * math.tan(r)
+        d.line([(x1, y1), (x2, y2)], fill=(*C["accent"], int(255 * a)), width=34 if a == 1.0 else 20)
+        d.ellipse([x2 - 30, y2 - 30, x2 + 30, y2 + 30], fill=(*C["accent"], int(255 * a)))
+    for sgn in (-1, 1):   # arrows: the tube swings up and down
+        ax = lx + 600
+        d.line([(ax, ly + sgn * 40), (ax, ly + sgn * 150)], fill=(*C["text"], 255), width=5)
+        d.polygon([(ax - 14, ly + sgn * 140), (ax + 14, ly + sgn * 140), (ax, ly + sgn * 170)], fill=(*C["text"], 255))
+    ctext(d, (lx - 10, ly - 140), "линза неподвижна", f, C["text"])
+    ctext(d, (lx + 330, ly + 250), "двигается сетчатка —", f, C["accent"])
+    ctext(d, (lx + 330, ly + 295), "длинная трубка внутри головы", fs, C["muted"])
+    d.line([(940, 260), (940, 900)], fill=(*C["muted"], 90), width=2)
+    _note(d, "схема, пропорции условные")
+    return img
+
+
+def night_timeline(p):
+    """One night of a sleeping spiderling: 19:00-07:00, a series of retina movements every ~17 min, ~77 s each, longer by morning."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Ночь спящего паучка: с 19:00 до 07:00")
+    x0, x1, y = 160, 1760, 600
+    d.line([(x0, y), (x1, y)], fill=(*C["muted"], 255), width=4)
+    fs = font("sans", 30)
+    for h in range(0, 13):
+        x = x0 + (x1 - x0) * h / 12
+        d.line([(x, y + 6), (x, y + 26)], fill=(*C["muted"], 255), width=3)
+        if h % 2 == 0:
+            ctext(d, (x, y + 60), f"{(19 + h) % 24:02d}:00", fs, C["muted"])
+    n = int(12 * 60 / 17)
+    for k in range(n):
+        t = (k + 0.5) * 17 / 60   # hours since 19:00
+        x = x0 + (x1 - x0) * t / 12
+        hgt = 150 * (1 + 0.11 * t / 12)   # longer towards morning (+11 %)
+        w = 9 * (1 + 0.11 * t / 12)
+        d.rectangle([x - w / 2, y - hgt, x + w / 2, y - 6], fill=(*C["accent"], 255))
+    f = font("sans_bold", 40)
+    ctext(d, (W / 2, 330), "каждая полоска — серия быстрых движений сетчатки", font("sans", 32), C["text"])
+    ctext(d, (520, 820), "≈ каждые 17 минут", f, C["accent"])
+    ctext(d, (1000, 820), "≈ 77 секунд", f, C["accent"])
+    ctext(d, (1440, 820), "к утру длиннее (+11 %)", f, C["accent"])
+    _note(d, "схема по данным Rößler et al., PNAS 2022; высота полосок условная")
+    return img
+
+
+def spider_vs_rat(p):
+    """Length of one REM-like episode: spiderling ~77 s, rat ~86 s (bars to the same scale)."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Длительность одного эпизода «быстрого сна»")
+    x0, scale = 520, 13.0
+    f, fv = font("sans_bold", 44), font("serif", 64)
+    for k, (name, sec) in enumerate((("паучок-скакун", 77), ("крыса", 86))):
+        y = 430 + k * 260
+        d.text((x0 - 40, y + 50), name, font=f, fill=C["text"], anchor="rm")
+        d.rounded_rectangle([x0, y, x0 + sec * scale, y + 100], 18, fill=(*C["accent"], 255) if k == 0 else (*C["muted"], 255))
+        d.text((x0 + sec * scale + 30, y + 50), f"≈ {sec} с", font=fv, fill=C["text"], anchor="lm")
+    _note(d, "по данным Rößler et al., PNAS 2022")
+    return img
+
+
+def sleep_stages(p):
+    """Two sleep stages of the jumping spider (PNAS 2026): quiet sleep alternating with eye-movement/twitch sleep."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Две стадии сна паука-скакуна")
+    x0, x1 = 620, 1760
+    yq, ya = 640, 440   # quiet / active level
+    pts, x = [], x0
+    rng = np.random.default_rng(3)
+    while x < x1:
+        q = rng.uniform(150, 230)
+        pts += [(x, yq), (min(x + q, x1), yq)]
+        x = min(x + q, x1)
+        if x >= x1:
+            break
+        a = rng.uniform(40, 70)
+        pts += [(x, ya), (min(x + a, x1), ya)]
+        x = min(x + a, x1)
+    d.line(pts, fill=(*C["accent"], 255), width=8)
+    fs = font("sans", 30)
+    d.text((x0 - 20, ya), "сон с движениями глаз", font=fs, fill=C["text"], anchor="rm")
+    d.text((x0 - 20, ya + 40), "и подёргиваниями", font=fs, fill=C["text"], anchor="rm")
+    d.text((x0 - 20, yq), "спокойный сон", font=fs, fill=C["text"], anchor="rm")
+    ctext(d, (W / 2, 820), "время →", fs, C["muted"])
+    _note(d, "схема: чередование условное; PNAS 2026, Боннский университет и коллеги")
+    return img
+
+
+FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery, "spider_eyes": spider_eyes, "night_timeline": night_timeline,
+           "spider_vs_rat": spider_vs_rat, "sleep_stages": sleep_stages}
 
 
 def make(name, out, **params):
