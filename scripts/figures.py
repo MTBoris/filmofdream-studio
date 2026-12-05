@@ -8,7 +8,6 @@ Style: palette and fonts from design/tokens.json (same as the overlays). Every f
 the shot that shows it carries a label (СХЕМА / ГРАФИКА / ИЛЛЮСТРАЦИЯ) in the storyboard.
 """
 import json
-import math
 import os
 import sys
 
