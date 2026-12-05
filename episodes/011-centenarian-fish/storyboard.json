@@ -9,15 +9,15 @@
    "shots": [
     {
      "id": "hook-01",
-     "type": "video",
-     "source": "veo:hook_fish",
+     "type": "stock",
+     "query": "river underwater",
+     "queries": [
+      "river stones underwater",
+      "fish underwater river",
+      "clear river underwater",
+      "river current"
+     ],
      "dur": 4.91,
-     "veo": {
-      "prompt": "Underwater view in a fast clear river, a long slender dark blue-grey fish with a small downturned mouth holding position against the current over large rounded stones, sunlight beams, slow motion",
-      "seconds": 8,
-      "resolution": "720p",
-      "model": "lite"
-     },
      "overlay": {
       "template": "lower-third",
       "cue": "в американском штате Монтана",
@@ -833,15 +833,15 @@
    "shots": [
     {
      "id": "montana_1891-01",
-     "type": "video",
-     "source": "veo:montana_1891",
+     "type": "stock",
+     "query": "prairie river",
+     "queries": [
+      "river prairie",
+      "grassland river",
+      "river valley aerial",
+      "cottonwood river"
+     ],
      "dur": 7.43,
-     "veo": {
-      "prompt": "Slow aerial flight over a wide prairie river in Montana in the 1890s at golden morning light, cottonwood trees on the banks, grassy bluffs, no roads, no modern buildings, people only far away",
-      "seconds": 8,
-      "resolution": "720p",
-      "model": "lite"
-     },
      "overlay": {
       "template": "ocean-timeline",
       "cue": "Самая старая из них",
@@ -1356,15 +1356,15 @@
     },
     {
      "id": "dams-03",
-     "type": "video",
-     "source": "veo:dams_spawning",
+     "type": "stock",
+     "query": "river rapids",
+     "queries": [
+      "fish swimming upstream",
+      "river stones underwater",
+      "mountain river rapids",
+      "river current"
+     ],
      "dur": "rest",
-     "veo": {
-      "prompt": "Underwater view of a school of long slender grey river fish swimming upstream in strong current over rocks in spring, then the water ahead becomes still and dark, calm and sad mood",
-      "seconds": 8,
-      "resolution": "720p",
-      "model": "lite"
-     },
      "overlay": {
       "template": "lower-third",
       "cue": "к быстрой воде над камнями",

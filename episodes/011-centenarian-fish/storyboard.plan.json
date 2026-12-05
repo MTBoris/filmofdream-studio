@@ -16,14 +16,13 @@
  ],
  "shots": {
   "hook-01": {
-   "type": "video",
-   "source": "veo:hook_fish",
-   "veo": {
-    "prompt": "Underwater view in a fast clear river, a long slender dark blue-grey fish with a small downturned mouth holding position against the current over large rounded stones, sunlight beams, slow motion",
-    "seconds": 8,
-    "resolution": "720p",
-    "model": "lite"
-   }
+   "query": "river underwater",
+   "queries": [
+    "river stones underwater",
+    "fish underwater river",
+    "clear river underwater",
+    "river current"
+   ]
   },
   "hook-02": {
    "type": "external-image",
@@ -142,14 +141,13 @@
    "source": "commons:File:Blue Sucker Capture on the Missouri River (51301098946).jpg"
   },
   "montana_1891-01": {
-   "type": "video",
-   "source": "veo:montana_1891",
-   "veo": {
-    "prompt": "Slow aerial flight over a wide prairie river in Montana in the 1890s at golden morning light, cottonwood trees on the banks, grassy bluffs, no roads, no modern buildings, people only far away",
-    "seconds": 8,
-    "resolution": "720p",
-    "model": "lite"
-   }
+   "query": "prairie river",
+   "queries": [
+    "river prairie",
+    "grassland river",
+    "river valley aerial",
+    "cottonwood river"
+   ]
   },
   "montana_1891-02": {
    "type": "external-image",
@@ -198,14 +196,13 @@
    "caption": "Плотина Форт-Пек на Миссури · старая открытка"
   },
   "dams-03": {
-   "type": "video",
-   "source": "veo:dams_spawning",
-   "veo": {
-    "prompt": "Underwater view of a school of long slender grey river fish swimming upstream in strong current over rocks in spring, then the water ahead becomes still and dark, calm and sad mood",
-    "seconds": 8,
-    "resolution": "720p",
-    "model": "lite"
-   }
+   "query": "river rapids",
+   "queries": [
+    "fish swimming upstream",
+    "river stones underwater",
+    "mountain river rapids",
+    "river current"
+   ]
   },
   "status-03": {
    "type": "image",
