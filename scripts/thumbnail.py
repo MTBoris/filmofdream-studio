@@ -188,6 +188,20 @@ def make(spec, source, out):
     img = bg.convert("RGBA")
     if spec.get("map"):
         img.alpha_composite(map_layer(spec["map"]))
+    if spec.get("orb"):   # a glowing ball drawn by code (005: the Hessdalen light is only ever an illustration)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import overlays
+        o = spec["orb"]
+        k = W / overlays.W
+        big = overlays.glow_orb(3.0, 6.0, {"x": o["x"] / k, "y": o["y"] / k, "r": o.get("r", 30) / k, "color": o.get("color", "#FFE9B8"),
+                                           "satellites": o.get("satellites") or []}, {})
+        img.alpha_composite(big.resize((W, H)))
+    if spec.get("ring"):   # a thin accent ring around a point (007: the red shoulder star of Orion)
+        r = spec["ring"]
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(lay).ellipse([r["x"] - r["r"], r["y"] - r["r"], r["x"] + r["r"], r["y"] + r["r"]], outline=(*C["accent"], 255), width=6)
+        img.alpha_composite(glow(lay, 10, 0.7))
+        img.alpha_composite(lay)
     side = spec.get("side") or ("left" if spec.get("bird", "left") == "right" else "right")   # the title goes opposite the bird
     img.alpha_composite(vignette())
     img.alpha_composite(gradient(side))
