@@ -191,7 +191,7 @@
       "river current"
      ],
      "dur": 5.64,
-     "pick": "pix:384976"
+     "pick": "pix:174531"
     },
     {
      "id": "meet-04",
@@ -232,7 +232,7 @@
       "river current"
      ],
      "dur": "rest",
-     "pick": "pix:237538"
+     "pick": "pix:304140"
     }
    ]
   },
@@ -302,7 +302,7 @@
        "label": "считалось"
       }
      },
-     "pick": "pix:384982"
+     "pick": "pix:182526"
     },
     {
      "id": "old_view-02",
@@ -474,15 +474,11 @@
     },
     {
      "id": "too_old-02",
-     "type": "stock",
-     "query": "microscope slide",
-     "queries": [
-      "microscope lens",
-      "laboratory microscope",
-      "microscope science"
-     ],
+     "type": "image",
+     "motion": "pull-out",
      "dur": 4.18,
-     "pick": "pix:86260"
+     "asset_id": "otolith_rings",
+     "label": "СХЕМА"
     },
     {
      "id": "too_old-03",
@@ -523,7 +519,7 @@
       "microscope science"
      ],
      "dur": "rest",
-     "pick": "pix:130460"
+     "pick": "pix:171626"
     }
    ]
   },
@@ -549,7 +545,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 4.91,
+     "dur": 4.92,
      "pick": "pix:2142"
     },
     {
@@ -622,7 +618,7 @@
   },
   {
    "scene": "bomb_mark",
-   "duration": 16.58,
+   "duration": 16.59,
    "shots": [
     {
      "id": "bomb_mark-01",
@@ -700,15 +696,10 @@
    "shots": [
     {
      "id": "bomb_check-01",
-     "type": "stock",
-     "query": "laboratory microscope",
-     "queries": [
-      "microscope slide",
-      "microscope lens",
-      "microscope science"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 5.21,
-     "pick": "pix:197483"
+     "source": "commons:File:Oldest freshwater drum sagittal otolith.jpg"
     },
     {
      "id": "bomb_check-02",
@@ -941,7 +932,7 @@
      "id": "buffalo_2019-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.27,
+     "dur": 6.28,
      "source": "commons:File:Bigmouth Buffalo (Ictiobus cyprinellus) juvenile (52573391196).jpg",
      "caption": "Большеротый буффало · USFWS"
     },
@@ -1302,7 +1293,7 @@
       "flowing river"
      ],
      "dur": "rest",
-     "pick": "pix:21"
+     "pick": "pix:67213"
     }
    ]
   },
@@ -1429,7 +1420,7 @@
   },
   {
    "scene": "future",
-   "duration": 9.09,
+   "duration": 9.08,
    "shots": [
     {
      "id": "future-01",
@@ -1480,7 +1471,7 @@
   },
   {
    "scene": "finale",
-   "duration": 43.32,
+   "duration": 43.33,
    "shots": [
     {
      "id": "finale-01",

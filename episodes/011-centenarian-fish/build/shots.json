@@ -227,7 +227,7 @@
     "river current"
    ],
    "dur": 5.64,
-   "pick": 384976,
+   "pick": 174531,
    "scene": "meet",
    "n": 2,
    "start": 52.05,
@@ -286,7 +286,7 @@
     "river current"
    ],
    "dur": 3.59,
-   "pick": 237538,
+   "pick": 304140,
    "scene": "meet",
    "n": 5,
    "start": 69.17,
@@ -366,7 +366,7 @@
     "start": 92.313,
     "end": 96.32
    },
-   "pick": 384982,
+   "pick": 182526,
    "scene": "old_view",
    "n": 0,
    "start": 89.57,
@@ -388,12 +388,12 @@
     "flowing river",
     "river sunset"
    ],
-   "dur": 6.74,
+   "dur": 6.75,
    "pick": 5006,
    "scene": "old_view",
    "n": 1,
    "start": 96.32,
-   "end": 103.06
+   "end": 103.07
   },
   {
    "id": "team-01",
@@ -408,13 +408,13 @@
      "text": "Алек Лакманн (UMD) · Люк Холмквист (Montana FWP)",
      "sub": "Аллен Эндрюс (Гавайский университет)"
     },
-    "start": 103.06,
-    "end": 108.8
+    "start": 103.07,
+    "end": 108.81
    },
    "scene": "team",
    "n": 0,
-   "start": 103.06,
-   "end": 108.8,
+   "start": 103.07,
+   "end": 108.81,
    "asset_id": "commons-ulm-montana-2-missouri-river"
   },
   {
@@ -431,14 +431,14 @@
    "pick": 74254,
    "scene": "team",
    "n": 1,
-   "start": 108.8,
-   "end": 114.54
+   "start": 108.81,
+   "end": 114.55
   },
   {
    "id": "team-03",
    "type": "image",
    "motion": "push-in",
-   "dur": 5.74,
+   "dur": 5.73,
    "asset_id": "montana_missouri",
    "overlay": {
     "template": "lower-third",
@@ -447,12 +447,12 @@
      "text": "≈50 рыб · 2023–2026",
      "sub": "верхнее течение Миссури"
     },
-    "start": 115.561,
+    "start": 115.567,
     "end": 120.28
    },
    "scene": "team",
    "n": 2,
-   "start": 114.54,
+   "start": 114.55,
    "end": 120.28
   },
   {
@@ -480,7 +480,7 @@
      "text": "Отолит = «ушной камень»",
      "sub": "есть у ≈97 % видов рыб"
     },
-    "start": 126.111,
+    "start": 126.117,
     "end": 130.58
    },
    "scene": "ears",
@@ -501,7 +501,7 @@
     "data": {
      "text": "Один слой в год"
     },
-    "start": 132.315,
+    "start": 132.321,
     "end": 135.74
    },
    "scene": "ears",
@@ -544,13 +544,13 @@
    "id": "rings-03",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 5.58,
+   "dur": 5.59,
    "source": "commons:File:Fish otolith on sectioning saw close-up - USGS.jpg",
    "caption": "Отолит крупным планом · USGS",
    "scene": "rings",
    "n": 2,
    "start": 146.88,
-   "end": 152.46,
+   "end": 152.47,
    "asset_id": "commons-fish-otolith-on-sectioning-saw-close-up-usgs"
   },
   {
@@ -567,29 +567,25 @@
      "value": "≈130",
      "label": "слоёв"
     },
-    "start": 155.344,
-    "end": 158.34
+    "start": 155.349,
+    "end": 158.35
    },
    "scene": "too_old",
    "n": 0,
-   "start": 152.46,
-   "end": 158.34
+   "start": 152.47,
+   "end": 158.35
   },
   {
    "id": "too_old-02",
-   "type": "stock",
-   "query": "microscope slide",
-   "queries": [
-    "microscope lens",
-    "laboratory microscope",
-    "microscope science"
-   ],
+   "type": "image",
+   "motion": "pull-out",
    "dur": 4.18,
-   "pick": 86260,
+   "asset_id": "otolith_rings",
+   "label": "СХЕМА",
    "scene": "too_old",
    "n": 1,
-   "start": 158.34,
-   "end": 162.52
+   "start": 158.35,
+   "end": 162.53
   },
   {
    "id": "too_old-03",
@@ -617,14 +613,14 @@
     "data": {
      "text": "В 3 раза больше, чем считалось"
     },
-    "start": 163.127,
-    "end": 168.89
+    "start": 163.132,
+    "end": 168.9
    },
    "pick": 200424,
    "scene": "too_old",
    "n": 2,
-   "start": 162.52,
-   "end": 168.89
+   "start": 162.53,
+   "end": 168.9
   },
   {
    "id": "too_old-04",
@@ -635,11 +631,11 @@
     "laboratory microscope",
     "microscope science"
    ],
-   "dur": 6.37,
-   "pick": 130460,
+   "dur": 6.36,
+   "pick": 171626,
    "scene": "too_old",
    "n": 3,
-   "start": 168.89,
+   "start": 168.9,
    "end": 175.26
   },
   {
@@ -660,12 +656,12 @@
     "flowing river",
     "river sunset"
    ],
-   "dur": 4.91,
+   "dur": 4.92,
    "pick": 2142,
    "scene": "bomb",
    "n": 0,
    "start": 175.26,
-   "end": 180.17
+   "end": 180.18
   },
   {
    "id": "bomb-02",
@@ -693,14 +689,14 @@
      "text": "1950-е – начало 1960-х",
      "sub": "испытания ядерного оружия в атмосфере"
     },
-    "start": 180.777,
-    "end": 186.29
+    "start": 180.783,
+    "end": 186.3
    },
    "pick": 190332,
    "scene": "bomb",
    "n": 1,
-   "start": 180.17,
-   "end": 186.29
+   "start": 180.18,
+   "end": 186.3
   },
   {
    "id": "bomb-03",
@@ -711,8 +707,8 @@
    "label": "СХЕМА",
    "scene": "bomb",
    "n": 2,
-   "start": 186.29,
-   "end": 192.41
+   "start": 186.3,
+   "end": 192.42
   },
   {
    "id": "bomb-04",
@@ -723,8 +719,8 @@
    "label": "СХЕМА",
    "scene": "bomb",
    "n": 3,
-   "start": 192.41,
-   "end": 198.53
+   "start": 192.42,
+   "end": 198.54
   },
   {
    "id": "bomb-05",
@@ -748,8 +744,8 @@
    "pick": 1844,
    "scene": "bomb",
    "n": 4,
-   "start": 198.53,
-   "end": 204.66
+   "start": 198.54,
+   "end": 204.67
   },
   {
    "id": "bomb_mark-01",
@@ -772,8 +768,8 @@
    "pick": 18420,
    "scene": "bomb_mark",
    "n": 0,
-   "start": 204.66,
-   "end": 210.19
+   "start": 204.67,
+   "end": 210.2
   },
   {
    "id": "bomb_mark-02",
@@ -796,8 +792,8 @@
    "pick": 189813,
    "scene": "bomb_mark",
    "n": 1,
-   "start": 210.19,
-   "end": 215.72
+   "start": 210.2,
+   "end": 215.73
   },
   {
    "id": "bomb_mark-03",
@@ -816,7 +812,7 @@
     "flowing river",
     "river sunset"
    ],
-   "dur": 5.53,
+   "dur": 5.52,
    "overlay": {
     "template": "lower-third",
     "cue": "Учёные называют её",
@@ -824,30 +820,26 @@
      "text": "«Бомбовый импульс»",
      "sub": "метка начала 1960-х в живых тканях"
     },
-    "start": 218.007,
+    "start": 218.012,
     "end": 221.25
    },
    "pick": 253423,
    "scene": "bomb_mark",
    "n": 2,
-   "start": 215.72,
+   "start": 215.73,
    "end": 221.25
   },
   {
    "id": "bomb_check-01",
-   "type": "stock",
-   "query": "laboratory microscope",
-   "queries": [
-    "microscope slide",
-    "microscope lens",
-    "microscope science"
-   ],
+   "type": "external-image",
+   "motion": "pan-left",
    "dur": 5.21,
-   "pick": 197483,
+   "source": "commons:File:Oldest freshwater drum sagittal otolith.jpg",
    "scene": "bomb_check",
    "n": 0,
    "start": 221.25,
-   "end": 226.46
+   "end": 226.46,
+   "asset_id": "commons-oldest-freshwater-drum-sagittal-otolith"
   },
   {
    "id": "bomb_check-02",
@@ -865,13 +857,13 @@
    "id": "bomb_check-03",
    "type": "image",
    "motion": "push-in",
-   "dur": 5.2,
+   "dur": 5.21,
    "asset_id": "otolith_bomb",
    "label": "СХЕМА",
    "scene": "bomb_check",
    "n": 2,
    "start": 231.67,
-   "end": 236.87
+   "end": 236.88
   },
   {
    "id": "result-01",
@@ -896,14 +888,14 @@
      "text": "Communications Biology",
      "sub": "ноябрь 2026"
     },
-    "start": 236.87,
-    "end": 241.99
+    "start": 236.88,
+    "end": 242.0
    },
    "pick": 32558,
    "scene": "result",
    "n": 0,
-   "start": 236.87,
-   "end": 241.99
+   "start": 236.88,
+   "end": 242.0
   },
   {
    "id": "result-02",
@@ -928,20 +920,20 @@
      "value": "до 130",
      "unit": "лет"
     },
-    "start": 243.165,
-    "end": 247.11
+    "start": 243.17,
+    "end": 247.12
    },
    "pick": 10106,
    "scene": "result",
    "n": 1,
-   "start": 241.99,
-   "end": 247.11
+   "start": 242.0,
+   "end": 247.12
   },
   {
    "id": "result-03",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 5.12,
+   "dur": 5.13,
    "source": "commons:File:Blue Sucker Capture on the Missouri River (51301098946).jpg",
    "overlay": {
     "template": "ocean-fact",
@@ -950,13 +942,13 @@
      "value": "> 60 %",
      "label": "старше 90 лет"
     },
-    "start": 247.402,
-    "end": 252.23
+    "start": 247.12,
+    "end": 252.25
    },
    "scene": "result",
    "n": 2,
-   "start": 247.11,
-   "end": 252.23,
+   "start": 247.12,
+   "end": 252.25,
    "asset_id": "commons-blue-sucker-capture-on-the-missouri-river-51301098946"
   },
   {
@@ -979,24 +971,24 @@
        "date": "1889",
        "label": "Монтана стала штатом",
        "cue": "стала штатом",
-       "t": 258.463
+       "t": 258.476
       },
       {
        "date": "≈1891",
        "label": "рыба появилась на свет",
        "cue": "вылупилась",
-       "t": 255.068
+       "t": 255.081
       }
      ]
     },
-    "start": 252.232,
-    "end": 259.66
+    "start": 252.25,
+    "end": 259.68
    },
    "pick": 43199,
    "scene": "montana_1891",
    "n": 0,
-   "start": 252.23,
-   "end": 259.66
+   "start": 252.25,
+   "end": 259.68
   },
   {
    "id": "montana_1891-02",
@@ -1007,8 +999,8 @@
    "caption": "Карта округа Льюис-и-Кларк, Монтана, 1890 · Библиотека Конгресса",
    "scene": "montana_1891",
    "n": 1,
-   "start": 259.66,
-   "end": 265.9,
+   "start": 259.68,
+   "end": 265.92,
    "asset_id": "commons-topographical-map-of-lewis-and-clarke-county-montana-1890-lo"
   },
   {
@@ -1024,8 +1016,8 @@
    "pick": 350690,
    "scene": "montana_1891",
    "n": 2,
-   "start": 265.9,
-   "end": 272.15
+   "start": 265.92,
+   "end": 272.17
   },
   {
    "id": "titanic-01",
@@ -1046,17 +1038,17 @@
        "date": "1912",
        "label": "Титаник · ей ≈20",
        "cue": "затонул Титаник",
-       "t": 274.221
+       "t": 274.235
       }
      ]
     },
-    "start": 272.151,
-    "end": 278.01
+    "start": 272.17,
+    "end": 278.03
    },
    "scene": "titanic",
    "n": 0,
-   "start": 272.15,
-   "end": 278.01,
+   "start": 272.17,
+   "end": 278.03,
    "asset_id": "commons-rms-titanic-sea-trials-april-2-1912"
   },
   {
@@ -1068,7 +1060,7 @@
     "river",
     "river current"
    ],
-   "dur": 5.86,
+   "dur": 5.85,
    "overlay": {
     "template": "ocean-timeline",
     "cue": "человек полетел на Луну",
@@ -1078,24 +1070,24 @@
        "date": "1969",
        "label": "человек на Луне",
        "cue": "на Луну",
-       "t": 280.919
+       "t": 280.932
       },
       {
        "date": "2026",
        "label": "она всё ещё плавает",
        "cue": "появился интернет",
-       "t": 281.59
+       "t": 281.604
       }
      ]
     },
-    "start": 279.971,
-    "end": 283.87
+    "start": 279.985,
+    "end": 283.88
    },
    "pick": 364783,
    "scene": "titanic",
    "n": 1,
-   "start": 278.01,
-   "end": 283.87
+   "start": 278.03,
+   "end": 283.88
   },
   {
    "id": "buffalo_2019-01",
@@ -1110,26 +1102,26 @@
      "text": "2019 · большеротый буффало",
      "sub": "Ictiobus cyprinellus"
     },
-    "start": 286.841,
-    "end": 290.14
+    "start": 286.855,
+    "end": 290.15
    },
    "scene": "buffalo_2019",
    "n": 0,
-   "start": 283.87,
-   "end": 290.14,
+   "start": 283.88,
+   "end": 290.15,
    "asset_id": "commons-bigmouth-buffalo"
   },
   {
    "id": "buffalo_2019-02",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 6.27,
+   "dur": 6.28,
    "source": "commons:File:Bigmouth Buffalo (Ictiobus cyprinellus) juvenile (52573391196).jpg",
    "caption": "Большеротый буффало · USFWS",
    "scene": "buffalo_2019",
    "n": 1,
-   "start": 290.14,
-   "end": 296.41,
+   "start": 290.15,
+   "end": 296.43,
    "asset_id": "commons-bigmouth-buffalo-ictiobus-cyprinellus-juvenile-52573391196"
   },
   {
@@ -1159,14 +1151,14 @@
      "label": "считалось 26",
      "note": "самка · Пеликан-Рапидс, Миннесота"
     },
-    "start": 298.298,
-    "end": 302.69
+    "start": 298.312,
+    "end": 302.71
    },
    "pick": 186405,
    "scene": "buffalo_2019",
    "n": 2,
-   "start": 296.41,
-   "end": 302.69
+   "start": 296.43,
+   "end": 302.71
   },
   {
    "id": "buffalo_2019-04",
@@ -1185,12 +1177,12 @@
     "flowing river",
     "river sunset"
    ],
-   "dur": 6.28,
+   "dur": 6.27,
    "pick": 244839,
    "scene": "buffalo_2019",
    "n": 3,
-   "start": 302.69,
-   "end": 308.97
+   "start": 302.71,
+   "end": 308.98
   },
   {
    "id": "trash_fish-01",
@@ -1217,14 +1209,14 @@
     "data": {
      "text": "«Сорная рыба» (trash fish)"
     },
-    "start": 311.613,
-    "end": 314.61
+    "start": 311.627,
+    "end": 314.62
    },
    "pick": 89680,
    "scene": "trash_fish",
    "n": 0,
-   "start": 308.97,
-   "end": 314.61
+   "start": 308.98,
+   "end": 314.62
   },
   {
    "id": "trash_fish-02",
@@ -1248,8 +1240,8 @@
    "pick": 179268,
    "scene": "trash_fish",
    "n": 1,
-   "start": 314.61,
-   "end": 319.73
+   "start": 314.62,
+   "end": 319.74
   },
   {
    "id": "trash_fish-03",
@@ -1273,8 +1265,8 @@
    "pick": 37697,
    "scene": "trash_fish",
    "n": 2,
-   "start": 319.73,
-   "end": 324.85
+   "start": 319.74,
+   "end": 324.86
   },
   {
    "id": "better_with_age-01",
@@ -1290,8 +1282,8 @@
    "pick": 118756,
    "scene": "better_with_age",
    "n": 0,
-   "start": 324.85,
-   "end": 329.84
+   "start": 324.86,
+   "end": 329.85
   },
   {
    "id": "better_with_age-02",
@@ -1313,8 +1305,8 @@
    "pick": 40742,
    "scene": "better_with_age",
    "n": 1,
-   "start": 329.84,
-   "end": 334.83
+   "start": 329.85,
+   "end": 334.84
   },
   {
    "id": "better_with_age-03",
@@ -1329,13 +1321,13 @@
      "text": "Иммунитет и реакция на стресс",
      "sub": "у 80–90-летних лучше, чем у молодых (2023)"
     },
-    "start": 335.905,
-    "end": 339.82
+    "start": 335.918,
+    "end": 339.83
    },
    "scene": "better_with_age",
    "n": 2,
-   "start": 334.83,
-   "end": 339.82,
+   "start": 334.84,
+   "end": 339.83,
    "asset_id": "commons-bigmouth-buffalo-with-orange-pigmentation"
   },
   {
@@ -1358,8 +1350,8 @@
    "pick": 85684,
    "scene": "better_with_age",
    "n": 3,
-   "start": 339.82,
-   "end": 344.82
+   "start": 339.83,
+   "end": 344.83
   },
   {
    "id": "others-01",
@@ -1383,14 +1375,14 @@
     "data": {
      "text": "4-й вид чукучановых старше 100 лет"
     },
-    "start": 345.822,
-    "end": 351.09
+    "start": 345.836,
+    "end": 351.1
    },
    "pick": 2263,
    "scene": "others",
    "n": 0,
-   "start": 344.82,
-   "end": 351.09
+   "start": 344.83,
+   "end": 351.1
   },
   {
    "id": "others-02",
@@ -1401,15 +1393,15 @@
    "caption": "Гренландская акула · NOAA",
    "scene": "others",
    "n": 1,
-   "start": 351.09,
-   "end": 357.36,
+   "start": 351.1,
+   "end": 357.37,
    "asset_id": "commons-expl9984-14318817140"
   },
   {
    "id": "others-03",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 6.26,
+   "dur": 6.27,
    "source": "commons:File:Greenland shark profile.jpg",
    "overlay": {
     "template": "ocean-fact",
@@ -1420,13 +1412,13 @@
      "label": "гренландская акула",
      "note": "оценка, ± 120 лет"
     },
-    "start": 361.885,
-    "end": 363.62
+    "start": 361.9,
+    "end": 363.64
    },
    "scene": "others",
    "n": 2,
-   "start": 357.36,
-   "end": 363.62,
+   "start": 357.37,
+   "end": 363.64,
    "asset_id": "commons-greenland-shark-profile"
   },
   {
@@ -1449,8 +1441,8 @@
    "pick": 156466,
    "scene": "worry",
    "n": 0,
-   "start": 363.62,
-   "end": 366.5
+   "start": 363.64,
+   "end": 366.52
   },
   {
    "id": "worry-02",
@@ -1476,14 +1468,14 @@
      "text": "≈30 лет наблюдений",
      "sub": "молодых почти нет"
     },
-    "start": 367.1,
-    "end": 370.74
+    "start": 367.115,
+    "end": 370.76
    },
    "pick": 47213,
    "scene": "worry",
    "n": 1,
-   "start": 366.5,
-   "end": 370.74
+   "start": 366.52,
+   "end": 370.76
   },
   {
    "id": "worry-03",
@@ -1494,8 +1486,8 @@
    "label": "СХЕМА",
    "scene": "worry",
    "n": 2,
-   "start": 370.74,
-   "end": 374.98
+   "start": 370.76,
+   "end": 375.0
   },
   {
    "id": "worry-04",
@@ -1520,14 +1512,14 @@
     "data": {
      "text": "Средний размер вырос"
     },
-    "start": 375.31,
-    "end": 379.22
+    "start": 375.325,
+    "end": 379.24
    },
    "pick": 85516,
    "scene": "worry",
    "n": 3,
-   "start": 374.98,
-   "end": 379.22
+   "start": 375.0,
+   "end": 379.24
   },
   {
    "id": "worry-05",
@@ -1545,12 +1537,12 @@
     "river aerial",
     "flowing river"
    ],
-   "dur": 4.24,
-   "pick": 21,
+   "dur": 4.23,
+   "pick": 67213,
    "scene": "worry",
    "n": 4,
-   "start": 379.22,
-   "end": 383.46
+   "start": 379.24,
+   "end": 383.47
   },
   {
    "id": "dams-01",
@@ -1561,8 +1553,8 @@
    "caption": "Плотина Форт-Пек на Миссури · старая открытка",
    "scene": "dams",
    "n": 0,
-   "start": 383.46,
-   "end": 386.86,
+   "start": 383.47,
+   "end": 386.87,
    "asset_id": "commons-fort-peck-dam-on-missouri-river-in-montana-72425"
   },
   {
@@ -1591,14 +1583,14 @@
      "text": "Крупные плотины середины XX века",
      "sub": "предположение учёных"
     },
-    "start": 387.46,
-    "end": 393.89
+    "start": 387.475,
+    "end": 393.9
    },
    "pick": 203928,
    "scene": "dams",
    "n": 1,
-   "start": 386.86,
-   "end": 393.89
+   "start": 386.87,
+   "end": 393.9
   },
   {
    "id": "dams-03",
@@ -1610,7 +1602,7 @@
     "mountain river rapids",
     "river current"
    ],
-   "dur": 7.02,
+   "dur": 7.03,
    "overlay": {
     "template": "lower-third",
     "cue": "к быстрой воде над камнями",
@@ -1618,14 +1610,14 @@
      "text": "Весенний нерест вверх по течению",
      "sub": "быстрая вода над камнями"
     },
-    "start": 395.332,
-    "end": 400.91
+    "start": 395.348,
+    "end": 400.93
    },
    "pick": 216052,
    "scene": "dams",
    "n": 2,
-   "start": 393.89,
-   "end": 400.91
+   "start": 393.9,
+   "end": 400.93
   },
   {
    "id": "status-01",
@@ -1646,8 +1638,8 @@
    "pick": 216058,
    "scene": "status",
    "n": 0,
-   "start": 400.91,
-   "end": 405.7
+   "start": 400.93,
+   "end": 405.72
   },
   {
    "id": "status-02",
@@ -1668,8 +1660,8 @@
    "pick": 14205,
    "scene": "status",
    "n": 1,
-   "start": 405.7,
-   "end": 410.49
+   "start": 405.72,
+   "end": 410.51
   },
   {
    "id": "status-03",
@@ -1684,13 +1676,13 @@
      "value": "22 из 23",
      "label": "штатов: вид под угрозой"
     },
-    "start": 412.081,
-    "end": 415.29
+    "start": 412.097,
+    "end": 415.31
    },
    "scene": "status",
    "n": 2,
-   "start": 410.49,
-   "end": 415.29
+   "start": 410.51,
+   "end": 415.31
   },
   {
    "id": "future-01",
@@ -1712,8 +1704,8 @@
    "pick": 50746,
    "scene": "future",
    "n": 0,
-   "start": 415.29,
-   "end": 418.08
+   "start": 415.31,
+   "end": 418.1
   },
   {
    "id": "future-02",
@@ -1738,14 +1730,14 @@
     "data": {
      "text": "Охрана · соединить реки · наблюдения"
     },
-    "start": 418.678,
-    "end": 424.37
+    "start": 418.694,
+    "end": 424.39
    },
    "pick": 26760,
    "scene": "future",
    "n": 1,
-   "start": 418.08,
-   "end": 424.37
+   "start": 418.1,
+   "end": 424.39
   },
   {
    "id": "finale-01",
@@ -1769,8 +1761,8 @@
    "pick": 136390,
    "scene": "finale",
    "n": 0,
-   "start": 424.37,
-   "end": 430.56
+   "start": 424.39,
+   "end": 430.58
   },
   {
    "id": "finale-02",
@@ -1794,8 +1786,8 @@
    "pick": 377807,
    "scene": "finale",
    "n": 1,
-   "start": 430.56,
-   "end": 436.75
+   "start": 430.58,
+   "end": 436.77
   },
   {
    "id": "finale-03",
@@ -1819,8 +1811,8 @@
    "pick": 135524,
    "scene": "finale",
    "n": 2,
-   "start": 436.75,
-   "end": 442.94
+   "start": 436.77,
+   "end": 442.96
   },
   {
    "id": "finale-04",
@@ -1844,8 +1836,8 @@
    "pick": 1154,
    "scene": "finale",
    "n": 3,
-   "start": 442.94,
-   "end": 449.13
+   "start": 442.96,
+   "end": 449.15
   },
   {
    "id": "finale-05",
@@ -1856,8 +1848,8 @@
    "caption": "Верхняя Миссури, Монтана",
    "scene": "finale",
    "n": 4,
-   "start": 449.13,
-   "end": 455.32,
+   "start": 449.15,
+   "end": 455.34,
    "asset_id": "commons-upper-missouri-wild-and-scenic-river-montana-36513998461"
   },
   {
@@ -1869,8 +1861,8 @@
    "caption": "Молодой циклептус",
    "scene": "finale",
    "n": 5,
-   "start": 455.32,
-   "end": 461.51,
+   "start": 455.34,
+   "end": 461.53,
    "asset_id": "commons-cycleptus-elongatus-243402329"
   },
   {
@@ -1891,12 +1883,12 @@
     "river aerial",
     "flowing river"
    ],
-   "dur": 6.19,
+   "dur": 6.18,
    "pick": 179092,
    "scene": "finale",
    "n": 6,
-   "start": 461.51,
-   "end": 467.7
+   "start": 461.53,
+   "end": 467.71
   }
  ],
  "assets": {}
