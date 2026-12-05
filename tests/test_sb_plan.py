@@ -111,3 +111,27 @@ def test_shot_override_can_put_a_code_picture_and_a_label(tmp_path):
     a0, b0 = sb["scenes"][0]["shots"][0], sb["scenes"][1]["shots"][0]
     assert a0["type"] == "image" and a0["asset_id"] == "well_section" and a0["label"] == "СХЕМА" and "query" not in a0
     assert b0["type"] == "stock" and b0["label"] == "ПОХОЖЕЕ ДЕРЕВО"
+
+
+def test_overlay_given_up_with_fewer_shots_is_retried_after_a_new_split():
+    """003 'dating': with 4 shots the first caption could not be fixed, the scene got a 5th shot, but the caption kept 0.6 s."""
+    words, t = [], 0.0
+    while t < 29.6:
+        words.append({"w": "слово", "start": round(t, 2), "end": round(t + 0.5, 2), "scene": "a"})
+        t += 0.6
+    def put(at, text):
+        i = min(range(len(words)), key=lambda k: abs(words[k]["start"] - at))
+        for j, w in enumerate(text.split()):
+            words[i + j]["w"] = w
+    put(5.28, "это мезолит")
+    put(13.9, "изучили пыльцу")
+    spec = {"queries": ["bog"], "overlays": [{"template": "lower-third", "cue": "это мезолит", "data": {"text": "x"}},
+                                             {"template": "lower-third", "cue": "изучили пыльцу", "data": {"text": "y"}}]}
+    shots = sb_plan.scene_shots("a", 0.0, 29.61, spec, words, 7.5, [])
+    t0 = 0.0
+    for s in shots:
+        d = 29.61 - t0 if s["dur"] == "rest" else s["dur"]
+        if s.get("overlay"):
+            cue = 5.28 if s["overlay"]["cue"] == "это мезолит" else 13.9
+            assert t0 + d - cue >= 2.9, (s["id"], t0, d, cue)
+        t0 += d

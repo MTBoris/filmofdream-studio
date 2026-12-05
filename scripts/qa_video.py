@@ -62,9 +62,10 @@ def make_sheets(video, out_dir):
     os.makedirs(out_dir, exist_ok=True)
     for old in glob.glob(os.path.join(out_dir, "sheet-*.jpg")):
         os.remove(old)
-    vf = (f"fps=1/{STEP:g},scale=320:180,drawtext=text='%{{pts\\:hms}}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,"
+    # select (not fps=1/STEP): the fps filter labels the frame at t+~1 s with t, so overlays looked 1 s early on the sheets
+    vf = (f"select='isnan(prev_selected_t)+gte(t-prev_selected_t\\,{STEP - 0.001:g})',scale=320:180,drawtext=text='%{{pts\\:hms}}':x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,"
           f"tile={COLS}x{ROWS}")
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", video, "-vf", vf, "-q:v", "4", os.path.join(out_dir, "sheet-%02d.jpg")],
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", video, "-vf", vf, "-fps_mode", "vfr", "-q:v", "4", os.path.join(out_dir, "sheet-%02d.jpg")],
                    check=True)
     return sorted(glob.glob(os.path.join(out_dir, "sheet-*.jpg")))
 
