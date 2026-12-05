@@ -63,3 +63,10 @@ def test_spelling_only_differences_are_minor(tmp_path):
     d2, _ = A.align(ref, hyp("В 1931 году траулер Колинда поднял ком торфа. Внутри гарпун из олени врага. "
                              "Доггер банка рядом. Подпишитесь на Фильм оф Дрим."))
     assert d2 and not d2[0]["minor"]   # «олени врага» for «оленьего рога» is a real hit (рогá)
+
+
+def test_single_consonant_junk_is_ignored(tmp_path):
+    ref = A.narration_words(ep(tmp_path))
+    d, _ = A.align(ref, hyp("В 1931 м году траулер Колинда поднял ком торфа. Внутри гарпун из оленьего рога. "
+                            "Доггер банка рядом. Подпишитесь на Фильм оф Дрим."))
+    assert d == []
