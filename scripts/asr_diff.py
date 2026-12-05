@@ -94,7 +94,8 @@ def align(ref, hyp):
     """ref: [(norm, orig, line, flags)], hyp: [(norm, start)]. Numbers dropped on both sides.
     Returns a list of differences {"t", "expected", "heard", "line", "flags"}."""
     ref = [r for r in split_hyphens(ref) if not is_number(r[0])]
-    hyp = [h for h in split_hyphens(hyp) if not is_number(h[0])]
+    junk = re.compile(r"[б-джзй-нп-тф-щ]")   # a lone consonant (e.g. "м" left from "10-м"), except the words в / с / к
+    hyp = [h for h in split_hyphens(hyp) if not is_number(h[0]) and (h[0] in ("в", "с", "к") or not junk.fullmatch(h[0]))]
     a, b = [r[0] for r in ref], [h[0] for h in hyp]
     sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
     diffs = []

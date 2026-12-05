@@ -4,7 +4,7 @@ on:
     inputs:
       episode: {description: "Episode folder", required: true}
       audio: {description: "preview = build/narration-preview.mp3 (the recorded narration); tts = record now with Azure", default: "preview"}
-      model: {description: "Whisper model: small or medium", default: "small"}
+      model: {description: "Whisper model: small or medium", default: "medium"}
 permissions:
   contents: write
 jobs:
