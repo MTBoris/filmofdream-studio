@@ -1,6 +1,6 @@
 """Big review sheets for picking clips by eye: every usable clip of a scene's queries (from the cached pool.json), not only 3.
 
-    python scripts/review_pool.py STORYBOARD.json POOL.json OUTDIR [--scenes a,b] [--max 16] [--queries q1,q2]
+    python scripts/review_pool.py STORYBOARD.json POOL.json OUTDIR [--scenes a,b] [--max 16] [--queries q1,q2] [--unique 1]
 
 For each scene: the clips that pass the stock profile of its shots (stock2.filter_hits: tags, 16:9, size, blocklist) for all
 queries of the scene's shots, best first, up to --max. Each tile: 2 frames (20 % and 65 %) + pix id, length, tags.
@@ -37,8 +37,8 @@ def preview(h, cache):
     return out
 
 
-def scene_clips(shots, pool, maxn, extra_queries=()):
-    seen, out = set(), []
+def scene_clips(shots, pool, maxn, extra_queries=(), shown=None):
+    seen, out = set(shown or ()), []
     qs = []
     for s in shots:   # the shots' own queries first, then their alternatives (fallback last)
         if s["query"] not in qs:
@@ -71,13 +71,15 @@ def main(argv):
     shots = stock2.stock_shots(sb)
     picked = {stock2.sb2.pick_id(s.get("pick")): s["id"] for s in shots if s.get("pick")}
     blocks = []
+    shown = set()   # --unique 1: a clip shown for an earlier scene is not shown again
     for sc in sb["scenes"]:
         if only and sc["scene"] not in only:
             continue
         ss = [s for s in shots if s["scene"] == sc["scene"]]
         if not ss:
             continue
-        clips = scene_clips(ss, pool, maxn, extra)
+        clips = scene_clips(ss, pool, maxn, extra, shown if opts.get("--unique") else None)
+        shown |= {h["id"] for _, h in clips}
         blocks.append((sc["scene"], ss, clips))
     col = 1920 // (2 * TW + 10)
     for bi, (name, ss, clips) in enumerate(blocks):
