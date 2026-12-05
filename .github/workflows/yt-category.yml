@@ -1,0 +1,26 @@
+name: YouTube - change category only
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Video ids (space or comma separated)"
+        default: "pNddJ0PfYSw jEnvVmabWZk z46hGO2UZ3w Uk7orX6RYQg r5vq6vWtMyk XAMMZnVXz5I pBes88nZDAA i-AIjdXcgos"
+      category: {description: "New categoryId (24 = Entertainment)", default: "24"}
+      apply: {description: "yes = change; no = dry run", default: "no"}
+permissions:
+  contents: read
+jobs:
+  category:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IDS: ${{ inputs.ids }}
+          CAT: ${{ inputs.category }}
+        run: |
+          if [ "${{ inputs.apply }}" = "yes" ]; then python3 scripts/yt_category.py --category "$CAT" --apply $IDS
+          else python3 scripts/yt_category.py --category "$CAT" $IDS; fi

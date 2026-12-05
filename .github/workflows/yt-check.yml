@@ -1,5 +1,8 @@
 name: YouTube credentials check
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      video_ids: {description: "Optional: video ids to show (category, status, publishAt)", default: ""}
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -11,3 +14,4 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VIDEO_IDS: ${{ inputs.video_ids }}
