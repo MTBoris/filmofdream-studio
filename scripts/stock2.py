@@ -10,6 +10,8 @@ STOCK PROFILE (storyboard "stock_profile", default "open-water"; a shot may over
                except boats in "research ship" shots (query contains "research ship", or "vessels": true).
   north-sea    cold sea, coast, dunes, bogs, reeds, forest, ice, tundra, deer; no tropics/Africa, towns, roads, farms, water
                sports, "prehistoric" stock or disasters; boats only in "vessels" shots (episode 003 Doggerland).
+  edinburgh, winter-night, macro, night-sky, stormy-sea, fossil-lab, desert: topic profiles of episodes 004-010
+               (TOPIC_PROFILES below: allowed exceptions to the common rule, extra forbidden tags, topical tags).
   nature-lake  salt/soda lakes, flamingos, birds, savanna, dry branches, salt crust, volcanoes, red/pink water are allowed;
                boats, buildings/towns, vehicles, zoos are dropped.
 In every profile clips tagged with people/faces (COMMON_FORBID: people, person, man, woman, couple, girl, boy, ...), smoke
@@ -74,6 +76,89 @@ NORTH_FORBID = {"palm", "palms", "palm tree", "coconut", "tropical", "tropics", 
                 "pyramid", "temple", "mosque", "volcano", "lava"}
 NORTH_ANY = {"sea", "ocean", "water", "waves", "coast", "beach", "dune", "dunes", "marsh", "bog", "moor", "reeds", "reed", "forest",
              "tree", "trees", "river", "lake", "fog", "mist", "ice", "glacier", "tundra", "deer", "boar", "nature", "landscape"}
+# Topic profiles for the daily episodes 004-010 (Boris, 2026-12-05). Each: "allow" = words removed from COMMON_FORBID for this
+# profile (e.g. a city episode needs city/town/houses), "forbid" = extra tags that drop a clip, "any" = topical tags for relaxed
+# autopick, "vessels" = boats allowed in every shot of the profile (otherwise only in "vessels" shots).
+CITY = {"city", "town", "house", "houses", "village", "skyline", "cityscape"}
+FAR_AWAY_CITIES = {"london", "paris", "prague", "venice", "rome", "new york", "amsterdam", "berlin", "vienna", "budapest", "dubai",
+                   "tokyo", "hong kong", "singapore", "bangkok", "istanbul", "barcelona", "lisbon", "moscow", "st petersburg"}
+MODERN = {"car", "cars", "traffic", "vehicle", "bus", "taxi", "truck", "tram", "neon", "advertising", "billboard", "skyscraper",
+          "skyscrapers", "highway", "motorway", "fireworks", "concert", "festival", "wedding", "christmas", "santa", "halloween"}
+TROPICS = {"palm", "palms", "palm tree", "coconut", "tropical", "tropics", "maldives", "caribbean", "hawaii", "thailand", "bali",
+           "turquoise", "lagoon"}
+SPOOKY = {"halloween", "zombie", "horror", "scary", "creepy", "spooky", "skull", "skulls", "skeleton", "ghost", "haunted", "blood",
+          "pumpkin", "witch", "demon", "devil"}
+TOPIC_PROFILES = {
+    "edinburgh": dict(   # 004 Greyfriars Bobby: old Scottish town, cemeteries, terriers, cannon, fog
+        allow=CITY, vessels=False,
+        forbid=MODERN | TROPICS | SPOOKY | FAR_AWAY_CITIES | {"desert", "beach", "statue of liberty", "eiffel", "zoo", "cage",
+                                                              "leash", "dog show", "costume", "toy", "cartoon", "cemetery flowers"},
+        any={"edinburgh", "scotland", "scottish", "cemetery", "graveyard", "grave", "graves", "tombstone", "gravestone", "church",
+             "castle", "old town", "street", "fog", "rain", "lantern", "dog", "terrier", "cannon", "clock", "watch", "harbor",
+             "ship", "statue", "bronze", "moss", "gate", "stone"},
+        note="Edinburgh / old town: Scottish old town, cemeteries, gravestones, terriers, castle, cannon, fog, rain allowed; "
+             "no people/faces, cars, modern ads, other famous cities, tropics, Halloween/horror; 16:9, no black bars"),
+    "winter-night": dict(   # 005 Hessdalen: winter Norway valley, night sky, instruments
+        allow={"car", "cars"}, vessels=False,
+        forbid=TROPICS | {"ufo", "alien", "aliens", "spaceship", "flying saucer", "christmas", "santa", "ski", "skiing", "skier",
+                          "snowboard", "snowboarding", "sled", "sledding", "snowman", "city", "traffic", "fireworks", "desert",
+                          "beach", "halloween", "horror", "explosion", "lava", "volcano", "concert", "disco", "party"},
+        any={"winter", "snow", "night", "sky", "stars", "aurora", "northern lights", "valley", "forest", "spruce", "river",
+             "mountain", "norway", "radar", "antenna", "laboratory", "laser", "crystal", "quartz", "rock", "mine", "light"},
+        note="Winter night: snowy valleys, spruce forest, night sky, stars, aurora (background only), rivers, instruments allowed; "
+             "no people/faces, UFO/sci-fi, ski resorts, Christmas, cities; 16:9, no black bars"),
+    "macro": dict(   # 006 spider dreams: macro spiders, webs, sleeping animals
+        allow=set(), vessels=False,
+        forbid=SPOOKY | {"tarantula", "toy", "cartoon", "costume", "spiderman", "spider-man", "superhero", "insecticide",
+                         "pest control", "zoo", "cage", "pet shop", "eating", "prey", "kill", "dead"},
+        any={"spider", "jumping spider", "web", "cobweb", "dew", "macro", "insect", "grass", "dog", "cat", "sleep", "sleeping",
+             "eye", "eyes", "mouse", "rat", "octopus", "microscope", "laboratory", "night", "leaf", "nature"},
+        note="Macro nature: jumping spiders, webs with dew, grass at night, sleeping pets, eyes, lab without faces allowed; "
+             "no people/faces, tarantulas, Halloween/horror, prey killing; 16:9, no black bars"),
+    "night-sky": dict(   # 007 Betelgeuse: real night sky, observatories
+        allow=set(), vessels=False,
+        forbid={"ufo", "alien", "aliens", "spaceship", "rocket", "astronaut", "nebula", "planet", "planets", "explosion",
+                "supernova", "black hole", "wormhole", "earth from space", "satellite view", "city", "traffic", "fireworks",
+                "concert", "christmas", "halloween", "moon landing", "space station", "iss"},
+        any={"night", "sky", "stars", "star", "milky way", "timelapse", "time lapse", "observatory", "telescope", "astronomy",
+             "orion", "clouds", "sunset", "sunrise", "mountain", "dome", "sun", "boat", "wake"},
+        note="Night sky: real star fields, Milky Way, time-lapses, observatories, mountains above clouds, sunsets allowed; "
+             "no people/faces, CGI space, rockets, planets, cities; 16:9, no black bars"),
+    "stormy-sea": dict(   # 008 Kublai fleet: storm, underwater, wooden ships, Japanese coast and temples
+        allow=set(), vessels=True,
+        forbid=TROPICS | {"cruise", "cargo", "container", "tanker", "yacht", "yachts", "jet ski", "jetski", "speedboat",
+                          "motorboat", "surfing", "surfer", "kitesurfing", "resort", "hotel", "city", "skyscraper", "anime",
+                          "cartoon", "samurai", "ninja", "costume", "cosplay", "warship", "navy", "military", "submarine",
+                          "aircraft carrier", "coral", "reef", "tropical fish", "aquarium", "shark", "fish farm", "fireworks",
+                          "christmas", "halloween", "pirate", "pirates", "oil", "pollution", "plastic", "car", "cars", "traffic"},
+        any={"sea", "ocean", "storm", "typhoon", "waves", "rain", "underwater", "seabed", "sand", "sonar", "ship", "wooden ship",
+             "anchor", "japan", "coast", "temple", "torii", "shrine", "dice", "pottery", "ceramics", "river", "boat", "fog", "wall"},
+        note="Stormy sea / history: storms, waves, underwater sand and mud, wooden ships, anchors, Japanese coast, temples allowed; "
+             "no people/faces, modern ships, warships, anime/samurai shows, tropical reefs; 16:9, no black bars"),
+    "fossil-lab": dict(   # 009 dinosaur blood: fossils, rock layers, labs, badlands
+        allow=set(), vessels=False,
+        forbid={"toy", "toys", "cartoon", "jurassic", "jurassic park", "animatronic", "theme park", "amusement", "fire", "burning",
+                "flames", "hospital", "surgery", "patient", "covid", "coronavirus", "virus", "injection", "syringe", "vaccine",
+                "halloween", "zombie", "horror", "human skull", "crime", "murder", "dead body", "war", "christmas", "city",
+                "traffic", "slaughter", "meat", "butcher"},
+        any={"fossil", "fossils", "bone", "bones", "skeleton", "dinosaur", "rock", "rocks", "layers", "quarry", "stone", "gypsum",
+             "plateau", "swamp", "marsh", "microscope", "laboratory", "lab", "blood", "cells", "badlands", "helicopter", "bird",
+             "crocodile", "canyon", "excavation", "museum"},
+        note="Fossils / lab: fossils, bones in rock, rock layers, quarries, badlands, microscopes, labs, birds, crocodiles allowed; "
+             "no people/faces, toys/theme parks/films, fire, hospitals/injections; 16:9, no black bars"),
+    "desert": dict(   # 010 Tenere tree: Sahara, lone acacia, caravans as silhouettes, savanna animals
+        allow={"camel", "camels", "village"}, vessels=False,
+        forbid=TROPICS | {"crash", "accident", "wreck", "burning", "fire", "war", "military", "tank", "soldier", "gun",
+                          "cactus", "cacti", "joshua tree", "arizona", "utah", "nevada", "california", "mexico", "monument valley",
+                          "death valley", "australia", "kangaroo", "pyramid", "pyramids", "egypt", "dubai", "abu dhabi", "qatar",
+                          "safari jeep", "quad", "atv", "buggy", "dune bashing", "sandboard", "sandboarding", "skyscraper",
+                          "christmas", "halloween", "zoo", "cage", "hotel", "resort", "golf", "camel race", "camel riding"},
+        any={"desert", "sahara", "dune", "dunes", "sand", "acacia", "tree", "camel", "caravan", "well", "roots", "sandstorm",
+             "sunset", "stars", "night", "lake", "savanna", "hippo", "elephant", "giraffe", "truck", "niger", "africa", "spruce",
+             "coast", "mosque"},
+        note="Desert: Sahara, dunes, rocky desert, lone acacias, camel caravans (silhouettes), sandstorms, savanna animals allowed; "
+             "no people/faces, crashes, war, American/Australian deserts, cacti, Egypt/Gulf tourism; 16:9, no black bars"),
+}
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "
                            "16:9 only, no black bars", "label": "open water only"},
@@ -83,6 +168,7 @@ PROFILES = {
                           "no tropics/Africa, people/faces, towns, roads, farms, boats (except 'vessels' shots), 'prehistoric' stock, "
                           "disasters; 16:9 only, no black bars", "label": "north-sea"},
 }
+PROFILES.update({k: {"note": v["note"], "label": k} for k, v in TOPIC_PROFILES.items()})
 DEFAULT_PROFILE = "open-water"
 BLOCKLIST_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "stock_blocklist.json")
 ASPECT = 16 / 9
@@ -167,7 +253,16 @@ def north_sea(h, allow_vessels=False):
     return not (w & COMMON_FORBID) and not (w & NORTH_FORBID) and (allow_vessels or not (w & VESSEL_WORDS))
 
 
+def topic_ok(h, profile, allow_vessels=False):
+    r = TOPIC_PROFILES[profile]
+    w = tag_words(h)
+    return (not (w & (COMMON_FORBID - r["allow"])) and not (w & r["forbid"])
+            and (allow_vessels or r["vessels"] or not (w & VESSEL_WORDS)))
+
+
 def profile_ok(h, profile=DEFAULT_PROFILE, allow_vessels=False):
+    if profile in TOPIC_PROFILES:
+        return topic_ok(h, profile, allow_vessels)
     if profile == "nature-lake":
         return nature_lake(h)
     if profile == "north-sea":
@@ -242,7 +337,8 @@ def assign_candidates(shots, pool, taken=(), n=N_CANDIDATES, accept=None, relaxe
             if got:
                 continue   # relaxed fill only guarantees ONE clip per shot, so the 231-clip pool is not used up by early shots
             prof = profile_of(s)
-            topical = {"sea", "ocean"} if prof == "open-water" else NORTH_ANY if prof == "north-sea" else NATURE_ANY
+            topical = ({"sea", "ocean"} if prof == "open-water" else NORTH_ANY if prof == "north-sea"
+                       else TOPIC_PROFILES[prof]["any"] if prof in TOPIC_PROFILES else NATURE_ANY)
             words = set(query_words(s["query"]))
             ranked = sorted((h for h in everything.values() if h["id"] not in used and h["id"] not in blocked and good(h, []) and (topical & tag_words(h))
                              and rendition(h) and shot_ok(h, s) and (accept is None or accept(h))),

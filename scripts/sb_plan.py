@@ -10,7 +10,8 @@ Each overlay is put on the shot that contains the moment its cue is spoken; if t
 scene gets one more shot until every shot has at most one overlay. Shot k uses query k (cycling); the other scene
 queries and the plan's fallback queries become its alternatives.
 "shots" overrides the query of one shot (its "queries" then REPLACE the alternatives, no fallback): used when a single clip
-is re-picked and the generic fallback (e.g. "lake") would bring off-topic clips. A scene "grade" (e.g. {"saturation": 0.35,
+is re-picked and the generic fallback (e.g. "lake") would bring off-topic clips. An entry {"type": "image", "asset_id": ...,
+"motion"?} puts a picture drawn by code (episode assets/) on that shot instead of stock; "label" stamps a note on any shot. A scene "grade" (e.g. {"saturation": 0.35,
 "cool": 0.06}) is copied to every shot of the scene; render3 applies it (see sb2.GRADE_KEYS).
 "vessels": true on a scene (or on one entry of "shots") lets boats/trawlers through the stock filter for those shots.
 """
@@ -89,10 +90,15 @@ def scene_shots(name, w0, w1, spec, words, max_shot, fallback, overrides=None):
         d = round(bounds[k + 1] - bounds[k], 2)
         sid = f"{name}-{k + 1:02d}"
         o = (overrides or {}).get(sid)
-        if o:
+        if o and o.get("query"):
             q, alts = o["query"], [x for x in o.get("queries", []) if x != o["query"]]
         shot = {"id": sid, "type": "stock", "query": q, "queries": alts, "dur": d if k < n - 1 else "rest"}
-        if spec.get("grade"):
+        if (o or {}).get("type") in ("image", "external-image"):   # a picture drawn by code (map, schema) instead of stock
+            shot = {"id": sid, "type": o["type"], "asset_id": o["asset_id"], "motion": o.get("motion", "push-in"),
+                    "dur": shot["dur"]}
+        if (o or {}).get("label"):   # stamped top-left, e.g. ИЛЛЮСТРАЦИЯ / ПОХОЖЕЕ ДЕРЕВО / СХЕМА
+            shot["label"] = o["label"]
+        if spec.get("grade") and shot["type"] == "stock":
             shot["grade"] = dict(spec["grade"])
         if (o or {}).get("vessels", spec.get("vessels")):   # boats/trawlers allowed in this shot (stock2.vessels_allowed)
             shot["vessels"] = True

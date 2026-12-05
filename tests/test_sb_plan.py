@@ -94,3 +94,20 @@ def test_vessels_flag_from_scene_and_shot_override(tmp_path):
     a, b = sb["scenes"][0]["shots"], sb["scenes"][1]["shots"]
     assert all(s.get("vessels") for s in a) and b[0].get("vessels")
     assert errs_ok(sb, tl)
+
+
+def test_shot_override_can_put_a_code_picture_and_a_label(tmp_path):
+    import json
+    tl = timeline()
+    plan = {"stock_profile": "desert", "max_shot": 7.5, "fallback": ["desert"],
+            "shots": {"a-01": {"type": "image", "asset_id": "well_section", "motion": "none", "label": "СХЕМА"},
+                      "b-01": {"query": "acacia", "label": "ПОХОЖЕЕ ДЕРЕВО"}},
+            "scenes": {"a": {"queries": ["dunes"]}, "b": {"queries": ["acacia tree"]}}}
+    p, t, o = tmp_path / "plan.json", tmp_path / "tl.json", tmp_path / "sb.json"
+    p.write_text(json.dumps(plan, ensure_ascii=False))
+    t.write_text(json.dumps(tl, ensure_ascii=False))
+    sb_plan.main(str(p), str(t), str(o))
+    sb = json.loads(o.read_text())
+    a0, b0 = sb["scenes"][0]["shots"][0], sb["scenes"][1]["shots"][0]
+    assert a0["type"] == "image" and a0["asset_id"] == "well_section" and a0["label"] == "СХЕМА" and "query" not in a0
+    assert b0["type"] == "stock" and b0["label"] == "ПОХОЖЕЕ ДЕРЕВО"

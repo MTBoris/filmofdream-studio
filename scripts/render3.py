@@ -83,7 +83,7 @@ def shot_clip(s, k, nshots, stock_dir, assets_dir, assets, clips_dir):
         cmd += ["-loop", "1", "-i", png]
         chain.append(f"[0:v]{kenburns_filter(s.get('motion', 'push-in'), nf)}[v0]")
     cur = "v0"
-    label = None if s["type"] == "stock" else (s.get("label") or (assets.get(s["asset_id"]) or {}).get("label"))
+    label = s.get("label") or (None if s["type"] == "stock" else (assets.get(s["asset_id"]) or {}).get("label"))
     if label:
         lp = os.path.join(clips_dir, f"label{k:03d}.png")
         label_png(label, lp)
