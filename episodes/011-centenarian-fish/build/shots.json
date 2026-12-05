@@ -111,22 +111,15 @@
   {
    "id": "hook_question-02",
    "type": "stock",
-   "query": "river stones underwater",
+   "query": "river fish",
    "queries": [
-    "river current",
-    "prairie river",
-    "river sunrise",
-    "river water",
-    "river underwater",
-    "fish underwater",
-    "river stones",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "trout underwater",
+    "fish swimming river",
+    "fish river underwater",
+    "river current"
    ],
    "dur": 6.38,
-   "pick": 20718,
+   "pick": 384980,
    "scene": "hook_question",
    "n": 1,
    "start": 21.62,
@@ -226,20 +219,15 @@
   {
    "id": "meet-03",
    "type": "stock",
-   "query": "fish underwater",
+   "query": "river fish",
    "queries": [
-    "river current",
-    "river water",
-    "river underwater",
-    "river stones",
-    "prairie river",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "trout underwater",
+    "fish swimming river",
+    "fish river underwater",
+    "river current"
    ],
    "dur": 5.64,
-   "pick": 128092,
+   "pick": 384976,
    "scene": "meet",
    "n": 2,
    "start": 52.05,
@@ -290,20 +278,15 @@
   {
    "id": "meet-06",
    "type": "stock",
-   "query": "fish underwater",
+   "query": "river fish",
    "queries": [
-    "river current",
-    "river water",
-    "river underwater",
-    "river stones",
-    "prairie river",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "trout underwater",
+    "fish swimming river",
+    "fish river underwater",
+    "river current"
    ],
    "dur": 3.59,
-   "pick": 15333,
+   "pick": 237538,
    "scene": "meet",
    "n": 5,
    "start": 69.17,
@@ -364,18 +347,12 @@
   {
    "id": "old_view-01",
    "type": "stock",
-   "query": "fish underwater river",
+   "query": "river fish",
    "queries": [
-    "river current",
-    "river water",
-    "river underwater",
-    "fish underwater",
-    "river stones",
-    "prairie river",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "trout underwater",
+    "fish swimming river",
+    "fish river underwater",
+    "river current"
    ],
    "dur": 6.75,
    "overlay": {
@@ -389,7 +366,7 @@
     "start": 92.313,
     "end": 96.32
    },
-   "pick": 20719,
+   "pick": 384982,
    "scene": "old_view",
    "n": 0,
    "start": 89.57,
@@ -443,22 +420,15 @@
   {
    "id": "team-02",
    "type": "stock",
-   "query": "laboratory",
+   "query": "microscope",
    "queries": [
-    "microscope laboratory",
-    "river current",
-    "river water",
-    "river underwater",
-    "fish underwater",
-    "river stones",
-    "prairie river",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "microscope slide",
+    "microscope lens",
+    "laboratory microscope",
+    "microscope science"
    ],
    "dur": 5.74,
-   "pick": 192281,
+   "pick": 74254,
    "scene": "team",
    "n": 1,
    "start": 108.8,
@@ -531,7 +501,7 @@
     "data": {
      "text": "Один слой в год"
     },
-    "start": 132.316,
+    "start": 132.315,
     "end": 135.74
    },
    "scene": "ears",
@@ -558,21 +528,13 @@
    "type": "stock",
    "query": "tree rings",
    "queries": [
-    "microscope",
-    "microscope",
-    "river current",
-    "river water",
-    "river underwater",
-    "fish underwater",
-    "river stones",
-    "prairie river",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "tree stump",
+    "wood rings",
+    "tree trunk cross section",
+    "cut tree trunk"
    ],
    "dur": 5.57,
-   "pick": 36962,
+   "pick": 139511,
    "scene": "rings",
    "n": 1,
    "start": 141.31,
@@ -616,24 +578,14 @@
   {
    "id": "too_old-02",
    "type": "stock",
-   "query": "laboratory glassware",
+   "query": "microscope slide",
    "queries": [
-    "microscope",
-    "microscope slide",
-    "microscope",
-    "river current",
-    "river water",
-    "river underwater",
-    "fish underwater",
-    "river stones",
-    "prairie river",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "microscope lens",
+    "laboratory microscope",
+    "microscope science"
    ],
    "dur": 4.18,
-   "pick": 38220,
+   "pick": 86260,
    "scene": "too_old",
    "n": 1,
    "start": 158.34,
@@ -668,7 +620,7 @@
     "start": 163.127,
     "end": 168.89
    },
-   "pick": 74254,
+   "pick": 200424,
    "scene": "too_old",
    "n": 2,
    "start": 162.52,
@@ -677,23 +629,14 @@
   {
    "id": "too_old-04",
    "type": "stock",
-   "query": "microscope",
+   "query": "microscope lens",
    "queries": [
-    "laboratory glassware",
     "microscope slide",
-    "river current",
-    "river water",
-    "river underwater",
-    "fish underwater",
-    "river stones",
-    "prairie river",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "laboratory microscope",
+    "microscope science"
    ],
    "dur": 6.37,
-   "pick": 64935,
+   "pick": 130460,
    "scene": "too_old",
    "n": 3,
    "start": 168.89,
@@ -750,7 +693,7 @@
      "text": "1950-е – начало 1960-х",
      "sub": "испытания ядерного оружия в атмосфере"
     },
-    "start": 180.768,
+    "start": 180.777,
     "end": 186.29
    },
    "pick": 190332,
@@ -873,7 +816,7 @@
     "flowing river",
     "river sunset"
    ],
-   "dur": 5.52,
+   "dur": 5.53,
    "overlay": {
     "template": "lower-third",
     "cue": "Учёные называют её",
@@ -881,37 +824,30 @@
      "text": "«Бомбовый импульс»",
      "sub": "метка начала 1960-х в живых тканях"
     },
-    "start": 217.997,
-    "end": 221.24
+    "start": 218.007,
+    "end": 221.25
    },
    "pick": 253423,
    "scene": "bomb_mark",
    "n": 2,
    "start": 215.72,
-   "end": 221.24
+   "end": 221.25
   },
   {
    "id": "bomb_check-01",
    "type": "stock",
-   "query": "microscope",
+   "query": "laboratory microscope",
    "queries": [
-    "river current",
-    "river water",
-    "river underwater",
-    "fish underwater",
-    "river stones",
-    "prairie river",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "microscope slide",
+    "microscope lens",
+    "microscope science"
    ],
    "dur": 5.21,
-   "pick": 53774,
+   "pick": 197483,
    "scene": "bomb_check",
    "n": 0,
-   "start": 221.24,
-   "end": 226.45
+   "start": 221.25,
+   "end": 226.46
   },
   {
    "id": "bomb_check-02",
@@ -922,8 +858,8 @@
    "label": "СХЕМА",
    "scene": "bomb_check",
    "n": 1,
-   "start": 226.45,
-   "end": 231.66
+   "start": 226.46,
+   "end": 231.67
   },
   {
    "id": "bomb_check-03",
@@ -934,8 +870,8 @@
    "label": "СХЕМА",
    "scene": "bomb_check",
    "n": 2,
-   "start": 231.66,
-   "end": 236.86
+   "start": 231.67,
+   "end": 236.87
   },
   {
    "id": "result-01",
@@ -960,14 +896,14 @@
      "text": "Communications Biology",
      "sub": "ноябрь 2026"
     },
-    "start": 236.861,
-    "end": 241.98
+    "start": 236.87,
+    "end": 241.99
    },
    "pick": 32558,
    "scene": "result",
    "n": 0,
-   "start": 236.86,
-   "end": 241.98
+   "start": 236.87,
+   "end": 241.99
   },
   {
    "id": "result-02",
@@ -992,14 +928,14 @@
      "value": "до 130",
      "unit": "лет"
     },
-    "start": 243.155,
-    "end": 247.1
+    "start": 243.165,
+    "end": 247.11
    },
    "pick": 10106,
    "scene": "result",
    "n": 1,
-   "start": 241.98,
-   "end": 247.1
+   "start": 241.99,
+   "end": 247.11
   },
   {
    "id": "result-03",
@@ -1014,13 +950,13 @@
      "value": "> 60 %",
      "label": "старше 90 лет"
     },
-    "start": 247.393,
-    "end": 252.22
+    "start": 247.402,
+    "end": 252.23
    },
    "scene": "result",
    "n": 2,
-   "start": 247.1,
-   "end": 252.22,
+   "start": 247.11,
+   "end": 252.23,
    "asset_id": "commons-blue-sucker-capture-on-the-missouri-river-51301098946"
   },
   {
@@ -1043,24 +979,24 @@
        "date": "1889",
        "label": "Монтана стала штатом",
        "cue": "стала штатом",
-       "t": 258.453
+       "t": 258.463
       },
       {
        "date": "≈1891",
        "label": "рыба появилась на свет",
        "cue": "вылупилась",
-       "t": 255.058
+       "t": 255.068
       }
      ]
     },
-    "start": 252.222,
-    "end": 259.65
+    "start": 252.232,
+    "end": 259.66
    },
    "pick": 43199,
    "scene": "montana_1891",
    "n": 0,
-   "start": 252.22,
-   "end": 259.65
+   "start": 252.23,
+   "end": 259.66
   },
   {
    "id": "montana_1891-02",
@@ -1071,32 +1007,25 @@
    "caption": "Карта округа Льюис-и-Кларк, Монтана, 1890 · Библиотека Конгресса",
    "scene": "montana_1891",
    "n": 1,
-   "start": 259.65,
-   "end": 265.89,
+   "start": 259.66,
+   "end": 265.9,
    "asset_id": "commons-topographical-map-of-lewis-and-clarke-county-montana-1890-lo"
   },
   {
    "id": "montana_1891-03",
    "type": "stock",
-   "query": "prairie river",
+   "query": "river rapids",
    "queries": [
-    "prairie",
     "river current",
-    "river water",
-    "river underwater",
-    "fish underwater",
     "river stones",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "mountain stream"
    ],
    "dur": 6.25,
-   "pick": 209274,
+   "pick": 350690,
    "scene": "montana_1891",
    "n": 2,
-   "start": 265.89,
-   "end": 272.14
+   "start": 265.9,
+   "end": 272.15
   },
   {
    "id": "titanic-01",
@@ -1117,34 +1046,27 @@
        "date": "1912",
        "label": "Титаник · ей ≈20",
        "cue": "затонул Титаник",
-       "t": 274.212
+       "t": 274.221
       }
      ]
     },
-    "start": 272.142,
-    "end": 278.0
+    "start": 272.151,
+    "end": 278.01
    },
    "scene": "titanic",
    "n": 0,
-   "start": 272.14,
-   "end": 278.0,
+   "start": 272.15,
+   "end": 278.01,
    "asset_id": "commons-rms-titanic-sea-trials-april-2-1912"
   },
   {
    "id": "titanic-02",
    "type": "stock",
-   "query": "river sunrise",
+   "query": "river sunset",
    "queries": [
-    "river current",
-    "river water",
-    "river underwater",
-    "fish underwater",
-    "river stones",
-    "prairie river",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "river evening",
+    "river",
+    "river current"
    ],
    "dur": 5.86,
    "overlay": {
@@ -1156,24 +1078,24 @@
        "date": "1969",
        "label": "человек на Луне",
        "cue": "на Луну",
-       "t": 280.909
+       "t": 280.919
       },
       {
        "date": "2026",
        "label": "она всё ещё плавает",
        "cue": "появился интернет",
-       "t": 281.58
+       "t": 281.59
       }
      ]
     },
-    "start": 279.962,
-    "end": 283.86
+    "start": 279.971,
+    "end": 283.87
    },
-   "pick": 132204,
+   "pick": 364783,
    "scene": "titanic",
    "n": 1,
-   "start": 278.0,
-   "end": 283.86
+   "start": 278.01,
+   "end": 283.87
   },
   {
    "id": "buffalo_2019-01",
@@ -1188,13 +1110,13 @@
      "text": "2019 · большеротый буффало",
      "sub": "Ictiobus cyprinellus"
     },
-    "start": 286.832,
-    "end": 290.13
+    "start": 286.841,
+    "end": 290.14
    },
    "scene": "buffalo_2019",
    "n": 0,
-   "start": 283.86,
-   "end": 290.13,
+   "start": 283.87,
+   "end": 290.14,
    "asset_id": "commons-bigmouth-buffalo"
   },
   {
@@ -1206,8 +1128,8 @@
    "caption": "Большеротый буффало · USFWS",
    "scene": "buffalo_2019",
    "n": 1,
-   "start": 290.13,
-   "end": 296.4,
+   "start": 290.14,
+   "end": 296.41,
    "asset_id": "commons-bigmouth-buffalo-ictiobus-cyprinellus-juvenile-52573391196"
   },
   {
@@ -1237,14 +1159,14 @@
      "label": "считалось 26",
      "note": "самка · Пеликан-Рапидс, Миннесота"
     },
-    "start": 298.288,
-    "end": 302.68
+    "start": 298.298,
+    "end": 302.69
    },
    "pick": 186405,
    "scene": "buffalo_2019",
    "n": 2,
-   "start": 296.4,
-   "end": 302.68
+   "start": 296.41,
+   "end": 302.69
   },
   {
    "id": "buffalo_2019-04",
@@ -1267,8 +1189,8 @@
    "pick": 244839,
    "scene": "buffalo_2019",
    "n": 3,
-   "start": 302.68,
-   "end": 308.96
+   "start": 302.69,
+   "end": 308.97
   },
   {
    "id": "trash_fish-01",
@@ -1295,14 +1217,14 @@
     "data": {
      "text": "«Сорная рыба» (trash fish)"
     },
-    "start": 311.603,
-    "end": 314.6
+    "start": 311.613,
+    "end": 314.61
    },
    "pick": 89680,
    "scene": "trash_fish",
    "n": 0,
-   "start": 308.96,
-   "end": 314.6
+   "start": 308.97,
+   "end": 314.61
   },
   {
    "id": "trash_fish-02",
@@ -1326,8 +1248,8 @@
    "pick": 179268,
    "scene": "trash_fish",
    "n": 1,
-   "start": 314.6,
-   "end": 319.72
+   "start": 314.61,
+   "end": 319.73
   },
   {
    "id": "trash_fish-03",
@@ -1351,31 +1273,25 @@
    "pick": 37697,
    "scene": "trash_fish",
    "n": 2,
-   "start": 319.72,
-   "end": 324.84
+   "start": 319.73,
+   "end": 324.85
   },
   {
    "id": "better_with_age-01",
    "type": "stock",
-   "query": "fish underwater",
+   "query": "river fish",
    "queries": [
-    "lake underwater",
-    "river current",
-    "river water",
-    "river underwater",
-    "river stones",
-    "prairie river",
-    "big river",
-    "river aerial",
-    "flowing river",
-    "river sunset"
+    "trout underwater",
+    "fish swimming river",
+    "fish river underwater",
+    "river current"
    ],
    "dur": 4.99,
-   "pick": 85683,
+   "pick": 118756,
    "scene": "better_with_age",
    "n": 0,
-   "start": 324.84,
-   "end": 329.83
+   "start": 324.85,
+   "end": 329.84
   },
   {
    "id": "better_with_age-02",
@@ -1397,8 +1313,8 @@
    "pick": 40742,
    "scene": "better_with_age",
    "n": 1,
-   "start": 329.83,
-   "end": 334.82
+   "start": 329.84,
+   "end": 334.83
   },
   {
    "id": "better_with_age-03",
@@ -1413,13 +1329,13 @@
      "text": "Иммунитет и реакция на стресс",
      "sub": "у 80–90-летних лучше, чем у молодых (2023)"
     },
-    "start": 335.895,
-    "end": 339.81
+    "start": 335.905,
+    "end": 339.82
    },
    "scene": "better_with_age",
    "n": 2,
-   "start": 334.82,
-   "end": 339.81,
+   "start": 334.83,
+   "end": 339.82,
    "asset_id": "commons-bigmouth-buffalo-with-orange-pigmentation"
   },
   {
@@ -1442,8 +1358,8 @@
    "pick": 85684,
    "scene": "better_with_age",
    "n": 3,
-   "start": 339.81,
-   "end": 344.81
+   "start": 339.82,
+   "end": 344.82
   },
   {
    "id": "others-01",
@@ -1467,14 +1383,14 @@
     "data": {
      "text": "4-й вид чукучановых старше 100 лет"
     },
-    "start": 345.812,
-    "end": 351.08
+    "start": 345.822,
+    "end": 351.09
    },
    "pick": 2263,
    "scene": "others",
    "n": 0,
-   "start": 344.81,
-   "end": 351.08
+   "start": 344.82,
+   "end": 351.09
   },
   {
    "id": "others-02",
@@ -1485,8 +1401,8 @@
    "caption": "Гренландская акула · NOAA",
    "scene": "others",
    "n": 1,
-   "start": 351.08,
-   "end": 357.35,
+   "start": 351.09,
+   "end": 357.36,
    "asset_id": "commons-expl9984-14318817140"
   },
   {
@@ -1504,13 +1420,13 @@
      "label": "гренландская акула",
      "note": "оценка, ± 120 лет"
     },
-    "start": 361.876,
-    "end": 363.61
+    "start": 361.885,
+    "end": 363.62
    },
    "scene": "others",
    "n": 2,
-   "start": 357.35,
-   "end": 363.61,
+   "start": 357.36,
+   "end": 363.62,
    "asset_id": "commons-greenland-shark-profile"
   },
   {
@@ -1533,8 +1449,8 @@
    "pick": 156466,
    "scene": "worry",
    "n": 0,
-   "start": 363.61,
-   "end": 366.49
+   "start": 363.62,
+   "end": 366.5
   },
   {
    "id": "worry-02",
@@ -1560,14 +1476,14 @@
      "text": "≈30 лет наблюдений",
      "sub": "молодых почти нет"
     },
-    "start": 367.09,
-    "end": 370.73
+    "start": 367.1,
+    "end": 370.74
    },
-   "pick": 364783,
+   "pick": 47213,
    "scene": "worry",
    "n": 1,
-   "start": 366.49,
-   "end": 370.73
+   "start": 366.5,
+   "end": 370.74
   },
   {
    "id": "worry-03",
@@ -1578,8 +1494,8 @@
    "label": "СХЕМА",
    "scene": "worry",
    "n": 2,
-   "start": 370.73,
-   "end": 374.97
+   "start": 370.74,
+   "end": 374.98
   },
   {
    "id": "worry-04",
@@ -1604,14 +1520,14 @@
     "data": {
      "text": "Средний размер вырос"
     },
-    "start": 375.3,
-    "end": 379.21
+    "start": 375.31,
+    "end": 379.22
    },
    "pick": 85516,
    "scene": "worry",
    "n": 3,
-   "start": 374.97,
-   "end": 379.21
+   "start": 374.98,
+   "end": 379.22
   },
   {
    "id": "worry-05",
@@ -1630,11 +1546,11 @@
     "flowing river"
    ],
    "dur": 4.24,
-   "pick": 47213,
+   "pick": 21,
    "scene": "worry",
    "n": 4,
-   "start": 379.21,
-   "end": 383.45
+   "start": 379.22,
+   "end": 383.46
   },
   {
    "id": "dams-01",
@@ -1645,8 +1561,8 @@
    "caption": "Плотина Форт-Пек на Миссури · старая открытка",
    "scene": "dams",
    "n": 0,
-   "start": 383.45,
-   "end": 386.85,
+   "start": 383.46,
+   "end": 386.86,
    "asset_id": "commons-fort-peck-dam-on-missouri-river-in-montana-72425"
   },
   {
@@ -1675,14 +1591,14 @@
      "text": "Крупные плотины середины XX века",
      "sub": "предположение учёных"
     },
-    "start": 387.45,
-    "end": 393.88
+    "start": 387.46,
+    "end": 393.89
    },
    "pick": 203928,
    "scene": "dams",
    "n": 1,
-   "start": 386.85,
-   "end": 393.88
+   "start": 386.86,
+   "end": 393.89
   },
   {
    "id": "dams-03",
@@ -1702,14 +1618,14 @@
      "text": "Весенний нерест вверх по течению",
      "sub": "быстрая вода над камнями"
     },
-    "start": 395.323,
-    "end": 400.9
+    "start": 395.332,
+    "end": 400.91
    },
-   "pick": 350690,
+   "pick": 216052,
    "scene": "dams",
    "n": 2,
-   "start": 393.88,
-   "end": 400.9
+   "start": 393.89,
+   "end": 400.91
   },
   {
    "id": "status-01",
@@ -1730,8 +1646,8 @@
    "pick": 216058,
    "scene": "status",
    "n": 0,
-   "start": 400.9,
-   "end": 405.69
+   "start": 400.91,
+   "end": 405.7
   },
   {
    "id": "status-02",
@@ -1752,8 +1668,8 @@
    "pick": 14205,
    "scene": "status",
    "n": 1,
-   "start": 405.69,
-   "end": 410.48
+   "start": 405.7,
+   "end": 410.49
   },
   {
    "id": "status-03",
@@ -1768,13 +1684,13 @@
      "value": "22 из 23",
      "label": "штатов: вид под угрозой"
     },
-    "start": 412.072,
-    "end": 415.28
+    "start": 412.081,
+    "end": 415.29
    },
    "scene": "status",
    "n": 2,
-   "start": 410.48,
-   "end": 415.28
+   "start": 410.49,
+   "end": 415.29
   },
   {
    "id": "future-01",
@@ -1796,8 +1712,8 @@
    "pick": 50746,
    "scene": "future",
    "n": 0,
-   "start": 415.28,
-   "end": 418.07
+   "start": 415.29,
+   "end": 418.08
   },
   {
    "id": "future-02",
@@ -1815,20 +1731,20 @@
     "flowing river",
     "river sunset"
    ],
-   "dur": 6.3,
+   "dur": 6.29,
    "overlay": {
     "template": "lower-third",
     "cue": "от охраны",
     "data": {
      "text": "Охрана · соединить реки · наблюдения"
     },
-    "start": 418.669,
+    "start": 418.678,
     "end": 424.37
    },
    "pick": 26760,
    "scene": "future",
    "n": 1,
-   "start": 418.07,
+   "start": 418.08,
    "end": 424.37
   },
   {
@@ -1975,12 +1891,12 @@
     "river aerial",
     "flowing river"
    ],
-   "dur": 6.18,
+   "dur": 6.19,
    "pick": 179092,
    "scene": "finale",
    "n": 6,
    "start": 461.51,
-   "end": 467.69
+   "end": 467.7
   }
  ],
  "assets": {}
