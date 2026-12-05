@@ -25,6 +25,16 @@ jobs:
           run-id: ${{ inputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: built
+      - name: Redraw the thumbnail from thumbnail.json (so a thumbnail fix does not need a re-render)
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          bash scripts/install_ffmpeg.sh
+          pip install --quiet pillow numpy matplotlib
+          if [ -f "$EP/thumbnail.json" ]; then
+            python scripts/thumb_clip.py "$EP" thumb_src.mp4
+            python scripts/thumbnail.py "$EP/thumbnail.json" thumb_src.mp4 "$EP/thumbnail.jpg"
+          fi
       - name: Check the build belongs to this episode
         run: |
           test -f built/video.mp4
@@ -43,4 +53,5 @@ jobs:
           grep VIDEO_URL upload.log | cut -d' ' -f2 > $d/youtube_url.txt
           echo "${{ inputs.run_id }}" > $d/uploaded_from_run.txt
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add "$EP/thumbnail.jpg" 2>/dev/null || true
           git pull -q; git add $d && git commit -m "Uploaded $EP (unlisted, from run ${{ inputs.run_id }})" && bash scripts/git_push_retry.sh
