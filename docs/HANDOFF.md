@@ -1,5 +1,31 @@
 # HANDOFF — Film of Dream (state on 2026-12-06)
 
+## Reconstructions moved from Veo to Gemini Omni Flash (scheduled run, 2026-12-06, PRs #105 and this one)
+- **Why:** Google switched every Veo model off in the Gemini Developer API (Nov 2026; Google's answer on the AI developers forum).
+  The key works (project `filmofdream-studio`, Tier 1, prepaid $30). Boris (2026-12-06, «ок делай»): reconstructions go to
+  **Gemini Omni Flash**, same cap **$30/month**.
+- **What changed:** `scripts/veo.py` (name kept, so `veo:NAME` shots, the «Реконструкции» table in script.md, the workflow
+  — now called **AI reconstructions** (`veo.yml`) — and the ledger work as before) calls `gemini-omni-1.2-flash` through the
+  Interactions API (`POST /v1beta/interactions`, `response_format`: video, 16:9, 720p, `duration` "5s"–"8s", URI delivery with
+  `store: true`), downloads the clip, **removes the model's sound** (ffmpeg -an). Clip length 5–8 s (was 6|8). Cap check and
+  reservation (pushed before the paid request), cache, РЕКОНСТРУКЦИЯ label and `containsSyntheticMedia: true` — unchanged.
+  `veo.py models` lists all video models of the key; for this key: `gemini-omni-flash-preview`, `gemini-omni-1.1-flash`,
+  `gemini-omni-1.2-flash` (configured one: LISTED). Veo: none.
+- **Price** (`config/veo.json`): Omni 1.2 Flash video output $12.00 per 1M tokens, 720p = 5,792 tokens per second →
+  $0.0695/s, counted as **$0.07/s** (7 s clip = $0.49). The trial answer reported 40,544 output tokens for 7 s = exactly
+  5,792/s → real cost ≈ $0.487 (ledger counts $0.49). Omni 1.1 was $17.50 per 1M (≈ $0.10/s).
+- **$1.20 Veo reservation released:** the three 2026-12-05 Veo entries in `data/veo_spend.json` are now `released`, usd 0
+  (the requests never ran, Google billed nothing). Kept for the record.
+- **Trial clip (one, $0.49):** run 47629753345, prompt from 011 `script.md` scene `montana_1891`, 7 s →
+  `episodes/011-centenarian-fish/assets/veo/montana_1891-d9a82aef0e85.mp4` (1280×720, 24 fps, 7.0 s, no sound).
+  Reviewed frame by frame: wide prairie river at golden light, cottonwoods, grassy bluffs; a small camp on the right bank
+  (covered wagon, horse, tent, campfire smoke, 2–3 tiny people far away — no faces). No distortions/morphing, no text, no
+  logos, no modern objects. Camera is a very slow forward drift rather than the «aerial flight» of the prompt. Looks like a
+  usable insert. Not uploaded anywhere, 011 not rebuilt (trial storyboard: `011-centenarian-fish/omni-trial.storyboard.json`).
+- **Spent in December 2026: $0.49 of $30** (Google: one Omni request). Free checks (generate=no, run 47629596017) cost nothing.
+- Next episode: put up to 2–4 reconstructions (5–8 s) in the storyboard → **AI reconstructions** with generate=no → yes →
+  produce3. If the Google prepaid balance runs out, Boris tops it up; raising the $30 cap only after his «да».
+
 ## Episode 011 «Рыба, которой 130 лет» — uploaded UNLISTED (scheduled run, night 2026-12-05/06)
 - **Link: https://youtu.be/qVYZa93VFT8** (unlisted, category 24 checked by yt-check, thumbnail set). Uploaded by `upload-built.yml` from the
   reviewed build run **47582311071** (exactly the reviewed file). Public status / schedule — only Boris (he wants it out 2026-12-06).
@@ -11,9 +37,8 @@
   New stock profile `river-fish`. Thumbnail on the real blue sucker photo, «ЕЙ 130 ЛЕТ» + badge «1891».
 - **Veo: $0 actually spent, no reconstructions in the video.** Run 1: HTTP 404 for `veo-3.1-lite-generate-preview`; run 2 with the new free
   `veo.py models` step: the key lists **no Veo models at all** → most likely the Google project of GEMINI_API_KEY has no paid tier/billing.
-  Per the rule (Veo fails twice → stock) the 3 shots became stock and the description has no AI line. The ledger `data/veo_spend.json`
-  still counts the $1.20 reservation (Google billed nothing; the cap is conservative). To use Veo later: enable billing (Paid tier) for
-  the key's project in AI Studio, run `Veo reconstructions` with generate=no and read the «Veo models» step for the right `id`.
+  Per the rule (Veo fails twice → stock) the 3 shots became stock and the description has no AI line. The $1.20 reservation in
+  `data/veo_spend.json` was released on 2026-12-06 (Google billed nothing). Veo is gone from the Gemini API → Omni Flash (see top).
 - Review (frame sheets every 2 s, 3 builds): build 1 → 12 clips out (aquarium cichlids, coral reef, two men's faces in a lab, blurred
   grass ×2, forest floor for «tree rings», glass of water, insects on snow, circuit board, steppe road with a cyclist, jungle waterfall,
   aquarium-like shot); build 2 → 7 more (man's face at a microscope, woman's face in a lab, railway bridge/town ×2, koi-like pond, sea
@@ -32,7 +57,7 @@
 ## New tools for «the picture follows the story» (scheduled run, 2026-12-05 night) — PRs #83–#90
 
 ### What Boris needs to do (two free/cheap keys)
-1. **GEMINI_API_KEY** (Veo reconstructions, pilot ≤ $30/month). Without it everything runs as a dry run, nothing is generated or paid.
+1. **GEMINI_API_KEY** (AI reconstructions — Gemini Omni Flash since 2026-12-06 — pilot ≤ $30/month). Done: key set, Tier 1, prepaid. Without it everything runs as a dry run, nothing is generated or paid.
    - Open https://aistudio.google.com/apikey → **Create API key** (pick or create a Google Cloud project; Veo needs the paid tier,
      so the project needs billing). Recommended second safety net: in Google Cloud Billing → Budgets & alerts make a budget of $30.
    - GitHub → repository `filmofdream-studio` → Settings → Secrets and variables → Actions → **New repository secret**:
@@ -77,24 +102,21 @@
   «Betelgeuse»: 8 Commons (CC BY / CC BY-SA / CC0) + 3 NASA candidates; Pexels skipped (no key).
 - Not automatic: whether a picture really shows what the narrator names — the reviewer still checks the contact sheet and the frame sheets.
 
-### 3. Veo reconstructions — pilot (`scripts/veo.py`, workflow **Veo reconstructions** `veo.yml`)
-- Storyboard shot: `{"type": "video", "source": "veo:short_name", "veo": {"prompt": "English prompt", "seconds": 6|8,
-  "resolution"?: "720p"|"1080p", "model"?: "lite"|"fast"}}`. Default Veo 3.1 Lite, 720p, 16:9. 1080p only as 8 s. Max 4 per episode,
-  the same clip twice refused. The renderer stamps **РЕКОНСТРУКЦИЯ** on it, its sound is removed; uploads always send
-  `containsSyntheticMedia: true`.
-- **Hard cap:** `config/veo.json` (`cap_usd_per_month: 30`, price list: Lite $0.05/s 720p, $0.08/s 1080p; Fast $0.10/$0.12 —
-  Gemini API pricing page, 2026-12-05; an 8 s Lite clip = $0.40). Ledger `data/veo_spend.json` (date, month, episode, scene, shot,
-  seconds, model, resolution, USD, status). Before any request: month total + new > $30 → refused, nothing sent. The workflow reserves
-  and **pushes the ledger before the paid request**; `generate` refuses any shot without a reservation; failed generations stay
-  counted. Raising the cap = Boris's «да» + edit `config/veo.json`.
-- Cache: `episodes/<ep>/assets/veo/<name>-<hash>.mp4` (+ .json with the prompt and price) — never paid twice; changing the prompt makes a
-  new clip. Order for an episode: Veo workflow with `generate: no` (shows the cost) → `generate: yes` → produce3 (`veo.py place` copies
-  the cached clips; a missing clip stops the build with a clear message).
-- Model ids are in `config/veo.json` (`veo-3.1-lite-generate-preview`, `veo-3.1-fast-generate-preview`). One Google page says the Lite
-  *preview* was shut down 2026-10-22 while the pricing page still lists it: if the first real run answers HTTP 404, change only the `id`
-  to the current Lite model name from the Gemini API model list — no code change.
-- Dry run tested on CI (`tests/fixtures/veo-demo`): «locator-01: veo:doggerland_plain lite 720p 8s → $0.40; month $0.00, cap $30»;
-  GEMINI_API_KEY: no → nothing reserved, nothing generated, ledger empty.
+### 3. AI reconstructions — pilot (`scripts/veo.py`, workflow **AI reconstructions** `veo.yml`; Gemini Omni Flash since 2026-12-06)
+- Storyboard shot: `{"type": "video", "source": "veo:short_name", "veo": {"prompt": "English prompt", "seconds": 5..8}}`.
+  Model `gemini-omni-1.2-flash` (Interactions API), 720p, 16:9. Max 4 per episode, the same clip twice refused. The renderer
+  stamps **РЕКОНСТРУКЦИЯ** on it, its sound is removed; uploads always send `containsSyntheticMedia: true`.
+- **Hard cap:** `config/veo.json` (`cap_usd_per_month: 30`, price $0.07/s at 720p — see the section at the top).
+  Ledger `data/veo_spend.json` (date, month, episode, scene, shot, seconds, model, resolution, USD, status, model_id,
+  output_tokens). Before any request: month total + new > $30 → refused, nothing sent. The workflow reserves and **pushes the
+  ledger before the paid request**; `generate` refuses any shot without a reservation; failed generations stay counted.
+  Raising the cap = Boris's «да» + edit `config/veo.json`.
+- Cache: `episodes/<ep>/assets/veo/<name>-<hash>.mp4` (+ .json with the prompt, model, interaction id, tokens, price) — never
+  paid twice; changing the prompt makes a new clip. Order for an episode: workflow with `generate: no` (shows the cost and the
+  models the key sees) → `generate: yes` → produce3 (`veo.py place` copies the cached clips; a missing clip stops the build).
+- If Google renames the model (HTTP 404 «model not found»), change only `id` in `config/veo.json` to a name from the
+  «Video models available to the key» step. A 404 is not billed by Google, but the ledger keeps the reservation (conservative);
+  release it by hand with a note, as done on 2026-12-06.
 
 ### 4. Pronunciation check by ear (`scripts/asr_diff.py`, workflow **ASR pronunciation check**)
 - faster-whisper `medium` (free, CI CPU, ~7 min for 9 min of audio) recognises the narration, aligns it with narration.txt (stress marks,
