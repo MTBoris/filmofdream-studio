@@ -3,7 +3,7 @@
 python scripts/yt_upload.py VIDEO.mp4 META.json THUMB.jpg
 Prints the video URL. Never prints tokens.
 """
-import json, os, sys, urllib.parse, urllib.request
+import json, os, sys, urllib.error, urllib.parse, urllib.request
 
 
 def token():
@@ -38,8 +38,11 @@ def main(video, meta_path, thumb):
         data=json.dumps(body).encode(), method="POST",
         headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json; charset=UTF-8",
                  "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
-    with urllib.request.urlopen(req) as r:
-        upload_url = r.headers["Location"]
+    try:
+        with urllib.request.urlopen(req) as r:
+            upload_url = r.headers["Location"]
+    except urllib.error.HTTPError as e:
+        sys.exit(f"YouTube refused the upload request: HTTP {e.code} {e.read()[:600].decode('utf-8', 'replace')}")
     with open(video, "rb") as f:
         req = urllib.request.Request(upload_url, data=f.read(), method="PUT",
                                      headers={"Authorization": "Bearer " + tok, "Content-Type": "video/mp4"})
