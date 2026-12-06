@@ -1,9 +1,10 @@
 {
- "_note": "Veo pilot (Boris's «да» 2026-12-05). Raising cap_usd_per_month needs Boris's «да». Prices: Gemini API price list (ai.google.dev/gemini-api/docs/pricing), checked 2026-12-05, per second of generated video. If Google renames the models (preview -> GA), change only 'id'.",
+ "_note": "AI reconstructions pilot. Veo was switched off in the Gemini Developer API (Nov 2026); Boris moved the pilot to Gemini Omni Flash on 2026-12-06 («ок делай»), same cap. Raising cap_usd_per_month needs Boris's «да». Price: Gemini API pricing, Gemini Omni 1.2 Flash video output $12.00 per 1M tokens, 720p = 5,792 output tokens per second -> $0.0695/s, rounded UP to $0.07/s (checked 2026-12-06; Omni 1.1 Flash was $17.50 per 1M = $0.10/s, and the 1.1 id routes to 1.2 since 2026-12-03). If Google renames the model, change only 'id'.",
  "cap_usd_per_month": 30,
- "default_model": "lite",
+ "default_model": "omni",
  "models": {
-  "lite": {"id": "veo-3.1-lite-generate-preview", "usd_per_second": {"720p": 0.05, "1080p": 0.08}},
-  "fast": {"id": "veo-3.1-fast-generate-preview", "usd_per_second": {"720p": 0.10, "1080p": 0.12}}
+  "omni": {"id": "gemini-omni-1.2-flash", "api": "interactions", "duration_field": true,
+           "usd_per_1m_video_tokens": 12.00, "video_tokens_per_second": {"720p": 5792},
+           "usd_per_second": {"720p": 0.07}}
  }
 }

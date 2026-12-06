@@ -9,7 +9,7 @@ Format (see docs/STORYBOARD.md):
   "external-image" (real photo: either "source": "commons:File:X.jpg" | "nasa:ID" | "pexels:photo:ID" (scripts/realimg.py
   finds url + author + licence; asset_id optional) or asset_id declared in "assets" with url/page/credit),
   "video" (a real video "source": "pexels:video:ID", or an AI reconstruction "source": "veo:NAME" with
-  "veo": {"prompt": "...", "seconds": 6|8} - see scripts/veo.py; always labelled РЕКОНСТРУКЦИЯ).
+  "veo": {"prompt": "...", "seconds": 5..8} - Gemini Omni Flash, see scripts/veo.py; always labelled РЕКОНСТРУКЦИЯ).
   optional "caption": short text bottom-left (e.g. «Торф с гарпуном · Норвичский музей»), "faces_ok": why a face is fine.
   "dur": seconds, or "rest" on the last shot of a scene (takes what is left).
   "overlay": {"template": ..., "data": {...}, "cue": "words from the narration", "nth": 1, "at": seconds, "dur": seconds}
@@ -162,8 +162,8 @@ def validate_structure(sb):
                         errs.append(f"{where}: veo source must look like veo:short_name (a-z 0-9 _ -)")
                     if not (v.get("prompt") or "").strip():
                         errs.append(f"{where}: veo shot needs veo.prompt")
-                    if v.get("seconds", 8) not in (6, 8):
-                        errs.append(f"{where}: veo.seconds must be 6 or 8 (reconstructions are 5-8 s)")
+                    if v.get("seconds", 8) not in (5, 6, 7, 8):
+                        errs.append(f"{where}: veo.seconds must be 5-8 (reconstructions are 5-8 s)")
                 elif not re.fullmatch(r"pexels:video:\d+", src):
                     errs.append(f"{where}: video shot needs source pexels:video:ID or veo:NAME")
             else:
