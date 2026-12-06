@@ -1,4 +1,33 @@
-# HANDOFF — Film of Dream (state on 2026-12-05)
+# HANDOFF — Film of Dream (state on 2026-12-06)
+
+## Episode 011 «Рыба, которой 130 лет» — uploaded UNLISTED (scheduled run, night 2026-12-05/06)
+- **Link: https://youtu.be/qVYZa93VFT8** (unlisted, category 24 checked by yt-check, thumbnail set). Uploaded by `upload-built.yml` from the
+  reviewed build run **47582311071** (exactly the reviewed file). Public status / schedule — only Boris (he wants it out 2026-12-06).
+- **Length 7:47** (narration 467.7 s) — under the 8-minute line of the content rules; the text is Claude's part, not changed.
+- First episode by the new scheme: 85 shots = 49 Pixabay + 25 real Commons photos (blue sucker USFWS photos from the Missouri,
+  Missouri River in Montana, otoliths USGS, Titanic intact 1912, 1890 Lewis and Clarke County map, bigmouth buffalo, Greenland shark,
+  Fort Peck Dam postcard; PD / CC0 / CC BY-SA, credits in the description) + 11 code figures (otolith schema, otolith section and the
+  1960s layer, carbon-14 curve, old/young bars, US and Montana maps from Natural Earth in `data/maps/usa_missouri.json`).
+  New stock profile `river-fish`. Thumbnail on the real blue sucker photo, «ЕЙ 130 ЛЕТ» + badge «1891».
+- **Veo: $0 actually spent, no reconstructions in the video.** Run 1: HTTP 404 for `veo-3.1-lite-generate-preview`; run 2 with the new free
+  `veo.py models` step: the key lists **no Veo models at all** → most likely the Google project of GEMINI_API_KEY has no paid tier/billing.
+  Per the rule (Veo fails twice → stock) the 3 shots became stock and the description has no AI line. The ledger `data/veo_spend.json`
+  still counts the $1.20 reservation (Google billed nothing; the cap is conservative). To use Veo later: enable billing (Paid tier) for
+  the key's project in AI Studio, run `Veo reconstructions` with generate=no and read the «Veo models» step for the right `id`.
+- Review (frame sheets every 2 s, 3 builds): build 1 → 12 clips out (aquarium cichlids, coral reef, two men's faces in a lab, blurred
+  grass ×2, forest floor for «tree rings», glass of water, insects on snow, circuit board, steppe road with a cyclist, jungle waterfall,
+  aquarium-like shot); build 2 → 7 more (man's face at a microscope, woman's face in a lab, railway bridge/town ×2, koi-like pond, sea
+  ice, Swiss lakeside bench); lab shots replaced by the otolith figure / real otolith photo; all reviewed picks frozen in the plan.
+  4 Commons photos were refused by the face detector (false hits on fish/rocks/map) and replaced, faces_ok not used.
+  Checked in the final build: no explosions/weapons/bows/dead fish/sinking Titanic, no faces close (hands at a microscope 1:50–1:54,
+  hair from behind), no logos; subscribe call #1 at 0:32, #2 at 7:39.
+- Known small things for Boris while watching: deer in water under the 1891 timeline (4:14) and a deer by a stump for «годовые кольца»
+  (2:22); German Edersee dam with a white boat for «плотины» (6:28) right after the Fort Peck postcard; Niagara at dawn in the finale
+  (7:42); a herring-like school at 1:10. ASR (`build/qa/asr-diff.md`): «рек+и» heard as «рек» at 1:28 and 7:23 (IPA is right,
+  please listen), «Алек» → «олег» 1:43, «буффало» → «бухфала» 4:52/4:55; «Фильм оф Дрим», Миссури, Монтана, Холмквист, Дулут, отолиты matched.
+- Pipeline fixes from this run (PRs #93–#102): thumbnail from a photo shot (produce3 + upload-built), thumbnail `badge`, `veo.py models`,
+  description limit (YouTube refuses > 5000 chars: the first upload got HTTP 400 with 6340 chars; credits of PD/CC0 pictures are now one
+  compact line when needed), upload step fails visibly (pipefail, YouTube error printed, no empty link committed).
 
 ## New tools for «the picture follows the story» (scheduled run, 2026-12-05 night) — PRs #83–#90
 
