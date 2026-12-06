@@ -283,15 +283,19 @@ def cmd_models():
     if not key:
         print("GEMINI_API_KEY: no - model list skipped")
         return 0
-    page, names = "", []
+    page, names, total, video_like = "", [], 0, []
     for _ in range(10):
         ans = json.loads(_req(f"{API}/models?pageSize=1000" + (f"&pageToken={page}" if page else ""), key))
         for m in ans.get("models", []):
+            total += 1
+            if "predictLongRunning" in m.get("supportedGenerationMethods", []):
+                video_like.append(m["name"].split("/", 1)[-1])
             if "veo" in m.get("name", ""):
                 names.append(f"{m['name'].split('/', 1)[-1]}  methods={','.join(m.get('supportedGenerationMethods', []))}")
         page = ans.get("nextPageToken")
         if not page:
             break
+    print(f"models visible to this key: {total}; long-running (video) models: {', '.join(video_like) or 'none'}")
     print("Veo models for this key:" if names else "no Veo models for this key")
     for n in names:
         print("  " + n)
