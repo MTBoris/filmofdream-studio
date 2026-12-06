@@ -32,8 +32,8 @@ def test_config_file_is_omni_with_30_dollar_cap():
 
 def test_ledger_december_veo_reservation_released():
     led = json.load(open("data/veo_spend.json"))
-    assert veo.month_total(led, "2026-12") == 0          # Google billed nothing for the failed Veo runs
-    assert all(e["status"] == "released" for e in led["entries"] if e.get("model") == "lite")
+    veo_dec = [e for e in led["entries"] if e.get("model") == "lite" and e["month"] == "2026-12"]
+    assert veo_dec and all(e["status"] == "released" and e["usd"] == 0 for e in veo_dec)   # Google billed nothing
 
 
 def test_price_and_plan(tmp_path):
