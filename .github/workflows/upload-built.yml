@@ -32,8 +32,11 @@ jobs:
           bash scripts/install_ffmpeg.sh
           pip install --quiet pillow numpy matplotlib
           if [ -f "$EP/thumbnail.json" ]; then
-            python scripts/thumb_clip.py "$EP" thumb_src.mp4
-            python scripts/thumbnail.py "$EP/thumbnail.json" thumb_src.mp4 "$EP/thumbnail.jpg"
+            if python scripts/thumb_clip.py "$EP" thumb_src.mp4; then
+              python scripts/thumbnail.py "$EP/thumbnail.json" thumb_src.mp4 "$EP/thumbnail.jpg"
+            else
+              echo "thumbnail shot is a picture (real photo / figure), not stock: keeping the reviewed $EP/thumbnail.jpg from the build"
+            fi
           fi
       - name: Check the build belongs to this episode
         run: |
