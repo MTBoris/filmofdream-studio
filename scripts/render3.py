@@ -2,7 +2,7 @@
 
     python scripts/render3.py SHOTS.json STOCK_DIR ASSETS_DIR NARRATION_WAV TIMELINE_JSON OUT_MP4 [--sheet SHEET.jpg]
 
-stock / video   -> STOCK_DIR/<shot id>.mp4, looped/cropped to 1920x1080 (video = Pexels video or Veo reconstruction,
+stock / video   -> STOCK_DIR/<shot id>.mp4, looped/cropped to 1920x1080 (video = Pexels video or AI reconstruction,
                    always without its own sound; a reconstruction gets the label РЕКОНСТРУКЦИЯ)
 caption         -> optional short text bottom-left (what / where / source of a real photo)
 image/external  -> ASSETS_DIR/<asset_id>.png, Ken Burns (push-in / pull-out / pan-left / pan-right / none);

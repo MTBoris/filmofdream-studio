@@ -100,7 +100,7 @@ def scene_shots(name, w0, w1, spec, words, max_shot, fallback, overrides=None):
             for key in ("asset_id", "source", "faces_ok"):
                 if o.get(key):
                     shot[key] = o[key]
-        if (o or {}).get("type") == "video":   # real Pexels video or Veo reconstruction (scripts/realimg.py, scripts/veo.py)
+        if (o or {}).get("type") == "video":   # real Pexels video or AI reconstruction (Omni Flash) (scripts/realimg.py, scripts/veo.py)
             shot = {"id": sid, "type": "video", "source": o["source"], "dur": shot["dur"]}
             if o.get("veo"):
                 shot["veo"] = dict(o["veo"])

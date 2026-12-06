@@ -151,7 +151,7 @@ def test_storyboard_bad_sources():
     errs, _ = sb2.validate_structure(copy.deepcopy(b))
     text = "\n".join(errs)
     assert "bad source" in text and "pexels:video:ID or veo:NAME" in text
-    assert "veo.prompt" in text and "6 or 8" in text
+    assert "veo.prompt" in text and "5-8" in text
 
 
 def test_assets_uses_realimg(monkeypatch, tmp_path):
