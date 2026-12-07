@@ -1,6 +1,6 @@
 """Free REAL pictures for the story: Wikimedia Commons, NASA Images, Pexels (photos and videos).
 
-    python scripts/realimg.py search "QUERY" OUTDIR [--src commons,nasa,pexels] [--n 8]
+    python scripts/realimg.py search "QUERY" OUTDIR [--src commons,nasa,pexels] [--n 8]   # several queries: "q1; q2; q3"
     python scripts/realimg.py from-script EPISODE_DIR/script.md OUTDIR     # every row of the «Реальные изображения» table
     python scripts/realimg.py resolve SOURCE                                # prints url, credit, license of one source
     python scripts/realimg.py fetch-videos STORYBOARD.json STOCK_DIR        # downloads "video" shots with source pexels:video:N
@@ -486,7 +486,8 @@ def main(argv):
         argv = argv[:i] + argv[i + 2:]
     cmd = argv[0]
     if cmd == "search" and len(argv) == 3:
-        cmd_search([("query", argv[1])], argv[2], srcs, n)
+        qs = [q.strip() for q in argv[1].split(";") if q.strip()]
+        cmd_search([(q if len(qs) > 1 else "query", q) for q in qs], argv[2], srcs, n)
     elif cmd == "from-script" and len(argv) == 3:
         rows = script_rows(open(argv[1], encoding="utf-8").read())
         if not rows:
