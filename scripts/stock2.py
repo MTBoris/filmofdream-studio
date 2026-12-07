@@ -174,6 +174,23 @@ TOPIC_PROFILES = {
              "night", "stars", "water", "stones", "pebbles", "riverbed", "fry", "spawning", "trout", "grassland", "bluffs"},
         note="River / fish: big prairie rivers, river fish underwater, stones, cottonwoods, labs and microscopes (no faces), tree "
              "rings, sky, dams allowed; no people/faces, explosions/weapons/hunting/fishing, dead fish, aquariums, reefs; 16:9"),
+    "marsh-birds": dict(   # 012 blackbirds and rattlesnakes: marsh birds, cattails, snakes (no predation), ground squirrels, Oregon
+        allow=set(), vessels=False,
+        forbid=TROPICS | {"dead", "death", "kill", "killed", "killing", "blood", "bloody", "prey", "eat", "eats", "eating", "swallow",
+                          "swallowing", "devour", "attack", "attacking", "bite", "biting", "fight", "fighting", "hunt", "hunting",
+                          "hunter", "gun", "weapon", "roadkill", "injured", "wounded", "carcass", "skull", "skeleton", "cobra",
+                          "python", "mamba", "anaconda", "boa", "king cobra", "snake charmer", "handler", "terrarium", "zoo", "cage",
+                          "pet", "pet shop", "aquarium", "mouse", "rat", "frog", "toad", "egg thief", "cartoon", "toy", "3d",
+                          "animation", "halloween", "horror", "scary", "christmas", "city", "traffic", "car", "cars", "road",
+                          "street", "food", "cooking", "restaurant", "fireworks", "concert", "farm", "chicken", "hen", "duck farm",
+                          "parrot", "peacock", "flamingo", "penguin", "africa", "india", "australia", "fishing", "fisherman"},
+        any={"bird", "birds", "blackbird", "red-winged", "marsh", "wetland", "swamp", "reed", "reeds", "cattail", "cattails",
+             "bulrush", "pond", "lake", "meadow", "grass", "nest", "chick", "chicks", "eggs", "snake", "rattlesnake", "serpent",
+             "squirrel", "ground squirrel", "jay", "cowbird", "warbler", "wren", "sparrow", "oregon", "mountain", "mountains",
+             "forest", "sunrise", "sunset", "dawn", "flight", "flying", "flock", "singing", "song", "horse", "horses", "nature"},
+        note="Marsh / birds / snakes: blackbirds, marsh birds, cattails, reeds, nests and chicks, snakes (calm, coiled, rattling), "
+             "ground squirrels, Oregon mountains and meadows, horses in a meadow allowed; no people/faces, predation, eating, "
+             "attacks, blood, dead animals, captive animals, exotic snakes, cartoons; 16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "
