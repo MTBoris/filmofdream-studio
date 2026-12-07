@@ -804,13 +804,332 @@ def usa_map(p):
     return img
 
 
+# ---------------------------------------------------------------- 012 blackbirds and rattlesnakes
+def _bird(d, cx, cy, s, fill, epaulet=False, facing=1):
+    """Small perching songbird silhouette (schema). epaulet = red shoulder patch with a yellow edge (red-winged blackbird)."""
+    f = facing
+    d.ellipse([cx - 60 * s, cy - 34 * s, cx + 60 * s, cy + 34 * s], fill=fill)                         # body
+    hx = cx + f * 58 * s
+    d.ellipse([hx - 28 * s, cy - 62 * s, hx + 28 * s, cy - 8 * s], fill=fill)                            # head
+    d.polygon([(hx + f * 22 * s, cy - 42 * s), (hx + f * 56 * s, cy - 32 * s), (hx + f * 22 * s, cy - 24 * s)], fill=fill)  # beak
+    d.polygon([(cx - f * 50 * s, cy - 6 * s), (cx - f * 120 * s, cy + 30 * s), (cx - f * 110 * s, cy + 46 * s),
+               (cx - f * 40 * s, cy + 22 * s)], fill=fill)                                                # tail
+    d.line([(cx - 8 * s, cy + 30 * s), (cx - 14 * s, cy + 62 * s)], fill=fill, width=max(2, int(5 * s)))
+    d.line([(cx + 14 * s, cy + 30 * s), (cx + 10 * s, cy + 62 * s)], fill=fill, width=max(2, int(5 * s)))
+    if epaulet:
+        ex = cx + f * 18 * s
+        d.ellipse([ex - 30 * s, cy - 24 * s, ex + 26 * s, cy + 4 * s], fill=(236, 196, 70, 255))
+        d.ellipse([ex - 26 * s, cy - 22 * s, ex + 22 * s, cy - 2 * s], fill=(214, 40, 40, 255))
+
+
+def _coil(d, cx, cy, s, fill, rattle=False, edge=None):
+    """Coiled snake (schema): a thick spiral, a head on top; rattle = segmented tail tip raised."""
+    pts = []
+    for i in range(260):
+        t = i / 259
+        a = 2 * math.pi * 2.2 * t
+        r = (30 + 70 * t) * s
+        pts.append((cx + r * math.cos(a), cy + 0.55 * r * math.sin(a)))
+    w = int(26 * s)
+    if edge:
+        d.line(pts, fill=edge, width=w + 8, joint="curve")
+    d.line(pts, fill=fill, width=w, joint="curve")
+    neck = [(cx + 20 * s, cy - 6 * s), (cx + 26 * s, cy - 50 * s), (cx + 12 * s, cy - 92 * s)]
+    if edge:
+        d.line(neck, fill=edge, width=w + 6, joint="curve")
+    d.line(neck, fill=fill, width=w, joint="curve")
+    hx, hy = neck[-1]
+    if rattle:   # triangular viper head
+        d.polygon([(hx - 30 * s, hy - 14 * s), (hx + 40 * s, hy - 26 * s), (hx + 56 * s, hy - 12 * s), (hx + 34 * s, hy + 6 * s),
+                   (hx - 24 * s, hy + 12 * s)], fill=fill, outline=edge)
+        tx, ty = pts[-1]
+        for k in range(5):
+            y = ty - (14 + 16 * k) * s
+            d.ellipse([tx - 13 * s + k * s, y - 9 * s, tx + 13 * s - k * s, y + 9 * s], fill=(214, 190, 140, 255), outline=(120, 100, 70, 255))
+    else:        # narrow head
+        d.ellipse([hx - 22 * s, hy - 18 * s, hx + 46 * s, hy + 10 * s], fill=fill, outline=edge)
+
+
+def _squirrel(d, cx, cy, s, fill, tail=None):
+    """Ground squirrel sitting up (schema); tail = separate tail colour (heat)."""
+    tcol = tail or fill
+    tail_pts = [(cx - 50 * s, cy + 70 * s), (cx - 120 * s, cy + 40 * s), (cx - 160 * s, cy - 30 * s), (cx - 150 * s, cy - 110 * s),
+                (cx - 110 * s, cy - 150 * s)]
+    d.line(tail_pts, fill=tcol, width=int(54 * s), joint="curve")
+    for x, y in (tail_pts[0], tail_pts[-1]):
+        d.ellipse([x - 27 * s, y - 27 * s, x + 27 * s, y + 27 * s], fill=tcol)
+    d.ellipse([cx - 62 * s, cy - 40 * s, cx + 62 * s, cy + 100 * s], fill=fill)                          # body
+    d.ellipse([cx - 36 * s, cy - 110 * s, cx + 52 * s, cy - 20 * s], fill=fill)                           # head
+    d.ellipse([cx - 22 * s, cy - 130 * s, cx + 2 * s, cy - 96 * s], fill=fill)                            # ear
+    d.ellipse([cx + 12 * s, cy - 80 * s, cx + 24 * s, cy - 68 * s], fill=(16, 29, 43, 255))              # eye
+    d.ellipse([cx - 40 * s, cy + 80 * s, cx + 60 * s, cy + 112 * s], fill=fill)                           # feet
+
+
+def oregon_map(p):
+    """p["zoom"] = "usa": lower 48 with Oregon highlighted. "oregon": Oregon and neighbours, the Cascade crest (approximate, through
+    the big volcanoes) and the part west of it shaded: «гремучие змеи почти истреблены в XIX веке» (EurekAlert, OSU)."""
+    data = json.load(open(os.path.join(ROOT, "data", "maps", "usa_missouri.json"), encoding="utf-8"))
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    zoom = p.get("zoom", "usa")
+    if zoom == "oregon":
+        proj = lambda lon, lat: _albers(lon, lat, lon0=-120.5, lat0=44.0)   # noqa: E731
+        corners = [proj(lon, lat) for lon in (-125.2, -115.8) for lat in (41.5, 46.4)]
+        area = (120, 230, W - 120, 1000)
+    else:
+        proj = _albers
+        corners = [_albers(-124.5, 40), _albers(-98, 24.5), _albers(-67, 45), _albers(-95, 49.5)]
+        area = (170, 200, W - 170, 990)
+    box = (min(c[0] for c in corners), min(c[1] for c in corners), max(c[0] for c in corners), max(c[1] for c in corners))
+    s = min((area[2] - area[0]) / (box[2] - box[0]), (area[3] - area[1]) / (box[3] - box[1]))
+    ox = (area[0] + area[2]) / 2 - s * (box[0] + box[2]) / 2
+    oy = (area[1] + area[3]) / 2 + s * (box[1] + box[3]) / 2
+
+    def P(lon, lat):
+        x, y = proj(lon, lat)
+        return ox + s * x, oy - s * y
+    for polys in data["neighbours"].values():
+        for poly in polys:
+            d.polygon([P(*q) for q in poly], fill=(40, 58, 74, 255), outline=(70, 90, 108, 255))
+    for name, polys in data["states"].items():
+        orr = name == "Oregon"
+        for poly in polys:
+            d.polygon([P(*q) for q in poly], fill=(*(C["accent"] if orr else C["land"]), 255 if orr else (150 if zoom == "oregon" else 215)))
+    crest = [(-121.81, 48.78), (-121.11, 48.11), (-121.76, 46.85), (-121.49, 46.20), (-121.70, 45.37), (-121.80, 44.67),
+             (-121.77, 44.10), (-122.05, 43.40), (-122.11, 42.94), (-122.32, 42.45), (-122.19, 41.41)]
+    if zoom == "oregon":
+        west = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(west).polygon([P(-128, 49), *[P(*q) for q in crest], P(-128, 41)], fill=255)
+        orm = Image.new("L", (W, H), 0)
+        for poly in data["states"]["Oregon"]:
+            ImageDraw.Draw(orm).polygon([P(*q) for q in poly], fill=255)
+        mask = Image.fromarray((np.asarray(west, dtype=np.uint16) * np.asarray(orm, dtype=np.uint16) // 255).astype(np.uint8))
+        hatch = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        hd = ImageDraw.Draw(hatch)
+        for x in range(-H, W, 22):
+            hd.line([(x, H), (x + H, 0)], fill=(16, 29, 43, 120), width=6)
+        a = np.asarray(hatch).copy()
+        a[..., 3] = (a[..., 3].astype(np.uint16) * np.asarray(mask, dtype=np.uint16) // 255).astype(np.uint8)
+        img = Image.alpha_composite(img.convert("RGBA"), Image.fromarray(a, "RGBA")).convert("RGB")
+        d = ImageDraw.Draw(img, "RGBA")
+    for name, polys in data["states"].items():
+        for poly in polys:
+            pts = [P(*q) for q in poly]
+            d.line(pts + [pts[0]], fill=(*C["deep"], 210), width=3 if zoom == "oregon" else 2)
+    if zoom == "oregon":
+        cpts = [P(*q) for q in crest[3:]]
+        d.line(cpts, fill=(*C["text"], 255), width=6, joint="curve")
+        for lon, lat in crest[3:10]:
+            x, y = P(lon, lat)
+            d.polygon([(x - 22, y + 14), (x, y - 26), (x + 22, y + 14)], fill=(*C["text"], 255), outline=(*C["deep"], 255))
+        lx, ly = P(-122.05, 43.40)
+        d.text((lx + 50, ly), "Каскадные горы", font=font("sans_bold", 46), fill=C["deep"], anchor="lm")
+        wx, wy = P(-122.95, 44.3)
+        ctext(d, (wx, wy - 34), "западный", font("sans_bold", 42), C["deep"])
+        ctext(d, (wx, wy + 16), "Орегон", font("sans_bold", 42), C["deep"])
+        ex, ey = P(-118.9, 44.0)
+        ctext(d, (ex, ey), "ОРЕГОН", font("sans_bold", 54), C["deep"])
+        d.rectangle([0, 0, W, 200], fill=(16, 29, 43, 215))
+        _title(d, "Западнее Каскадных гор", 100)
+        ctext(d, (W / 2, 160), "гремучие змеи почти истреблены в XIX веке", font("sans", 36), C["muted"])
+        d.text((W - 90, 40), "карта: Natural Earth; линия гор приблизительная", font=font("sans", 24), fill=C["muted"], anchor="rt")
+    else:
+        ox_, oy_ = P(-120.6, 43.9)
+        ctext(d, (ox_, oy_), "ОРЕГОН", font("sans_bold", 34), C["deep"])
+        _title(d, "США · штат Орегон", 100)
+        d.text((W - 90, 40), "карта: Natural Earth", font=font("sans", 24), fill=C["muted"], anchor="rt")
+    return img
+
+
+def experiment_setup(p):
+    """The experiment as a SCHEMA: a blackbird nest in cattails, a few metres away a lifelike predator model on a small stand."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Опыт: модель хищника у гнезда", 100)
+    ground = 860
+    d.rectangle([0, ground, W, H], fill=(24, 40, 52, 255))
+    for x in range(150, 760, 46):   # cattails
+        hgt = 430 + (x * 37) % 120
+        d.line([(x, ground), (x + 10, ground - hgt)], fill=(120, 140, 90, 255), width=7)
+        d.rounded_rectangle([x + 2, ground - hgt + 30, x + 22, ground - hgt + 120], radius=10, fill=(120, 80, 50, 255))
+    nx, ny = 470, ground - 240
+    d.chord([nx - 110, ny - 70, nx + 110, ny + 90], 0, 180, fill=(150, 120, 80, 255), outline=(110, 85, 55, 255))
+    for k in range(3):
+        d.ellipse([nx - 60 + k * 42, ny - 2, nx - 26 + k * 42, ny + 30], fill=(210, 220, 225, 255))
+    _bird(d, nx + 10, ny - 260, 1.1, (*C["deep"], 255), epaulet=True)
+    sx = 1400
+    d.rectangle([sx - 120, ground - 70, sx + 120, ground - 50], fill=(150, 120, 80, 255))
+    for x in (sx - 100, sx + 100):
+        d.line([(x, ground - 50), (x, ground)], fill=(150, 120, 80, 255), width=10)
+    _coil(d, sx, ground - 140, 1.15, (176, 150, 104, 255), rattle=True, edge=(90, 70, 46, 255))
+    ay = ground + 70
+    d.line([(nx + 140, ay), (sx - 150, ay)], fill=(*C["accent"], 255), width=6)
+    d.polygon([(nx + 120, ay), (nx + 160, ay - 20), (nx + 160, ay + 20)], fill=(*C["accent"], 255))
+    d.polygon([(sx - 130, ay), (sx - 170, ay - 20), (sx - 170, ay + 20)], fill=(*C["accent"], 255))
+    ctext(d, ((nx + sx) / 2, ay + 60), "несколько метров", font("sans_bold", 46), C["accent"])
+    ctext(d, (nx, ny + 150), "гнездо", font("sans_bold", 42), C["text"])
+    ctext(d, (sx, ground - 400), "неподвижная модель", font("sans_bold", 42), C["text"])
+    _note(d, "схема; расстояния и размеры условные")
+    return img
+
+
+def experiment_models(p):
+    """Six predator models of the experiment + the control (song sparrow). SCHEMA icons, not photos."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Какие модели ставили у гнёзд", 100)
+    items = [("гремучая змея", "rattle"), ("гоферова змея", "gopher"), ("сойка", "jay"), ("суслик", "squirrel"),
+             ("коровья птица", "cowbird"), ("певчая мелоспиза", "sparrow")]
+    cw, ch, gap = 500, 330, 60
+    x0 = (W - 3 * cw - 2 * gap) / 2
+    for i, (name, kind) in enumerate(items):
+        x = x0 + (i % 3) * (cw + gap)
+        y = 220 + (i // 3) * (ch + 70)
+        ctrl = kind == "sparrow"
+        d.rounded_rectangle([x, y, x + cw, y + ch], radius=24, fill=(33, 62, 80, 235),
+                            outline=(*(C["muted"] if ctrl else C["accent"]), 255), width=4)
+        cx, cy = x + cw / 2, y + ch / 2 - 30
+        if kind in ("rattle", "gopher"):
+            _coil(d, cx, cy + 30, 0.8, (176, 150, 104, 255) if kind == "rattle" else (196, 170, 90, 255), rattle=kind == "rattle",
+                  edge=(90, 70, 46, 255))
+        elif kind == "squirrel":
+            _squirrel(d, cx + 30, cy + 10, 0.75, (160, 130, 100, 255))
+        else:
+            col = {"jay": (90, 130, 200, 255), "cowbird": (60, 50, 44, 255), "sparrow": (150, 120, 90, 255)}[kind]
+            _bird(d, cx + 20, cy + 20, 1.0, col)
+        ctext(d, (cx, y + ch - 40), name, font("sans_bold", 40), C["text"])
+        if ctrl:
+            ctext(d, (cx, y + ch + 30), "контроль: гнёздам не угрожает", font("sans", 30), C["muted"])
+    _note(d, "значки условные; в опыте были правдоподобные модели")
+    return img
+
+
+def strike_bars(p):
+    """Main shot of 012: strikes at the models - gopher snake more than 80, rattlesnake 1 (Lawson et al. 2026). SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Сколько раз трупиалы ударили модель", 100)
+    base = 840
+    unit = 6.4   # px per strike: 80 -> 512 px
+    for x, n, col, lab, val in ((660, 80, C["accent"], "гоферова змея", "80+ ударов"), (1260, 1, C["text"], "гремучая змея", "1 удар")):
+        h = max(14, n * unit)
+        d.rectangle([x - 150, base - h, x + 150, base], fill=(*col, 240))
+        if n > 10:   # "more than 80": a soft open top
+            for k in range(6):
+                d.rectangle([x - 150, base - h - 12 * (k + 1), x + 150, base - h - 12 * k], fill=(*col, 160 - 26 * k))
+        ctext(d, (x, base - h - 110), val, font("serif", 84 if n > 1 else 76), col)
+        ctext(d, (x, base + 55), lab, font("sans_bold", 46), C["text"])
+    d.line([(400, base), (1520, base)], fill=(*C["muted"], 255), width=3)
+    _note(d, "Lawson et al., Behavioral Ecology, 2026 · западный Орегон")
+    return img
+
+
+def nest_timing(p):
+    """Eggs vs chicks: no strikes at snakes while eggs are in the nest; with chicks real attacks and neighbours help. SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Яйца или птенцы", 100)
+    for cx, kind in ((520, "eggs"), (1400, "chicks")):
+        cy = 470
+        d.chord([cx - 190, cy - 110, cx + 190, cy + 150], 0, 180, fill=(150, 120, 80, 255), outline=(110, 85, 55, 255), width=4)
+        if kind == "eggs":
+            for k in range(3):
+                d.ellipse([cx - 110 + k * 75, cy - 10, cx - 50 + k * 75, cy + 44], fill=(210, 220, 225, 255))
+            ctext(d, (cx, cy + 230), "яйца", font("sans_bold", 52), C["text"])
+            ctext(d, (cx, cy + 330), "0 ударов по змеям", font("serif", 64), C["accent"])
+            ctext(d, (cx, cy + 410), "только отвлекают и прогоняют", font("sans", 34), C["muted"])
+        else:
+            for k in range(3):
+                x = cx - 90 + k * 90
+                d.ellipse([x - 32, cy - 40, x + 32, cy + 20], fill=(222, 170, 150, 255))
+                d.polygon([(x - 18, cy - 44), (x + 18, cy - 44), (x, cy - 100)], fill=(240, 200, 80, 255))
+            ctext(d, (cx, cy + 230), "птенцы", font("sans_bold", 52), C["text"])
+            ctext(d, (cx, cy + 330), "настоящие атаки", font("serif", 64), C["accent"])
+            ctext(d, (cx, cy + 410), "часто помогают соседи", font("sans", 34), C["muted"])
+    d.line([(W / 2, 330), (W / 2, 900)], fill=(*C["muted"], 120), width=2)
+    _note(d, "схема")
+    return img
+
+
+def pit_organ(p):
+    """Rattlesnake head in profile (schema): eye, nostril and the heat-sensing pit between them."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Термоямки гремучей змеи", 100)
+    head = [(380, 640), (560, 470), (900, 420), (1260, 450), (1500, 540), (1560, 610), (1480, 680), (1150, 730), (760, 760), (420, 760)]
+    d.polygon(head, fill=(150, 124, 86, 255), outline=(90, 70, 46, 255))
+    d.line(head + [head[0]], fill=(90, 70, 46, 255), width=6, joint="curve")
+    d.line([(820, 720), (1300, 690), (1500, 640)], fill=(90, 70, 46, 255), width=5)   # mouth line
+    for k in range(9):   # scales
+        x = 520 + k * 100
+        d.arc([x - 40, 470 - (k % 2) * 10, x + 40, 540], 200, 340, fill=(120, 96, 64, 255), width=4)
+    ex, ey = 1110, 545
+    d.ellipse([ex - 48, ey - 40, ex + 48, ey + 40], fill=(214, 180, 90, 255), outline=(60, 44, 28, 255), width=4)
+    d.ellipse([ex - 9, ey - 34, ex + 9, ey + 34], fill=(20, 16, 12, 255))                      # vertical pupil
+    nx, ny = 1470, 575
+    d.ellipse([nx - 14, ny - 10, nx + 14, ny + 10], fill=(40, 30, 20, 255))                       # nostril
+    px, py = 1300, 600
+    d.ellipse([px - 24, py - 20, px + 24, py + 20], fill=(30, 22, 14, 255), outline=(*C["accent"], 255), width=5)  # pit
+    d.line([(px + 10, py + 30), (1380, 860)], fill=(*C["accent"], 255), width=6)
+    ctext(d, (1380, 905), "термоямка", font("sans_bold", 52), C["accent"])
+    ctext(d, (1380, 960), "между глазом и ноздрёй", font("sans", 34), C["muted"])
+    ctext(d, (ex, ey - 110), "глаз", font("sans", 34), C["text"])
+    ctext(d, (nx + 40, ny - 80), "ноздря", font("sans", 34), C["text"])
+    _note(d, "схема; ямки чувствуют тепло — «видят» в инфракрасном свете")
+    return img
+
+
+def thermal_squirrel(p):
+    """How a pit viper may «see» a ground squirrel that heats its tail: false colours, warm tail glowing. SCHEMA."""
+    img = Image.new("RGB", (W, H), (8, 10, 40))
+    y = np.linspace(0, 1, H)[:, None]
+    base = np.zeros((H, W, 3))
+    base[..., 0], base[..., 1], base[..., 2] = 10 + 20 * y, 12 + 10 * y, 50 + 40 * y
+    img = Image.fromarray(base.astype(np.uint8), "RGB")
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    _squirrel(ImageDraw.Draw(glow, "RGBA"), 1000, 640, 2.6, (200, 40, 120, 255), tail=(255, 230, 80, 255))
+    img.paste(glow.filter(ImageFilter.GaussianBlur(28)), (0, 0), glow.filter(ImageFilter.GaussianBlur(28)))
+    img.paste(glow, (0, 0), glow)
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Так змея может «видеть» суслика", 100)
+    d.text((1260, 300), "тёплый хвост", font=font("sans_bold", 50), fill=(255, 230, 80), anchor="lm")
+    bar = [(80, 40, 140), (200, 40, 120), (255, 120, 40), (255, 230, 80)]
+    for i, col in enumerate(bar):
+        d.rectangle([1640, 860 - i * 60, 1700, 920 - i * 60], fill=col)
+    d.text((1720, 680), "теплее", font=font("sans", 30), fill=C["text"], anchor="lm")
+    d.text((1720, 890), "холоднее", font=font("sans", 30), fill=C["text"], anchor="lm")
+    _note(d, "схема в ложных цветах, не съёмка тепловизором")
+    return img
+
+
+def robot_squirrel(p):
+    """2007, UC Davis: a robotic squirrel with a warm, waving tail; rattlesnakes became more cautious. SCHEMA card."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Робот-суслик · 2007", 100)
+    ctext(d, (W / 2, 165), "Калифорнийский университет в Дейвисе", font("sans", 38), C["muted"])
+    _squirrel(d, 620, 640, 1.9, (150, 160, 170, 255), tail=(255, 170, 60, 255))
+    for k in range(3):   # waving marks
+        d.arc([260 - 40 * k, 220 - 40 * k, 520 + 40 * k, 480 + 40 * k], 200, 250, fill=(*C["accent"], 220), width=5)
+    d.rounded_rectangle([450, 780, 790, 830], radius=10, fill=(70, 80, 90, 255))
+    d.text((1100, 420), "тёплый машущий хвост", font=font("sans_bold", 46), fill=C["accent"], anchor="lm")
+    d.text((1100, 520), "змеи становились осторожнее:", font=font("sans", 38), fill=C["text"], anchor="lm")
+    for i, s in enumerate(("дольше в кольце", "оборонительная поза", "треск гремучки")):
+        d.text((1130, 590 + i * 60), "• " + s, font=font("sans", 38), fill=C["text"], anchor="lm")
+    _note(d, "схема; Rundus et al., PNAS, 2007")
+    return img
+
+
 FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery, "spider_eyes": spider_eyes, "night_timeline": night_timeline,
            "spider_vs_rat": spider_vs_rat, "sleep_stages": sleep_stages, "betelgeuse_companion": betelgeuse_companion,
            "betelgeuse_dust": betelgeuse_dust, "brightness_dip": brightness_dip, "two_rhythms": two_rhythms,
            "dice_tiles": dice_tiles, "ceramic_bomb": ceramic_bomb,
            "bone_section": bone_section, "heme_molecule": heme_molecule, "cells_compare": cells_compare,
            "well_section": well_section, "otolith_ear": otolith_ear, "otolith_rings": otolith_rings, "bomb_curve": bomb_curve,
-           "old_young_bars": old_young_bars, "usa_map": usa_map}
+           "old_young_bars": old_young_bars, "usa_map": usa_map,
+           "oregon_map": oregon_map, "experiment_setup": experiment_setup, "experiment_models": experiment_models,
+           "strike_bars": strike_bars, "nest_timing": nest_timing, "pit_organ": pit_organ, "thermal_squirrel": thermal_squirrel,
+           "robot_squirrel": robot_squirrel}
 
 
 def make(name, out, **params):
