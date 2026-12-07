@@ -1,0 +1,550 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 012 blackbirds and rattlesnakes. Real Commons photos of the gopher/bull snake, northern Pacific rattlesnake, blackbird and its nest, cowbird, yellow warbler, song sparrow, California ground squirrel, the Cascades; code figures (Oregon maps, experiment, strike bars 80+ / 1, eggs vs chicks, pit organ, thermal squirrel, robot squirrel); 2 Omni reconstructions (labelled). Overlays only with facts from the script.md table. No predation/eating/attacks/blood/dead animals/faces/logos.",
+ "stock_profile": "marsh-birds",
+ "max_shot": 7.0,
+ "fallback": [
+  "cattail marsh",
+  "reeds wetland",
+  "wetland birds",
+  "marsh sunrise",
+  "blackbird",
+  "bird reeds",
+  "meadow birds",
+  "pond reeds"
+ ],
+ "shots": {
+  "hook-02": {
+   "type": "external-image",
+   "source": "commons:File:Bullsnake (Pituophis catenifer sayi) - 1.jpg",
+   "caption": "Бычья змея — подвид гоферовой"
+  },
+  "hook-03": {
+   "type": "external-image",
+   "source": "commons:File:Crotalus oreganus.jpg",
+   "caption": "Гремучая змея",
+   "motion": "pan-left"
+  },
+  "hook_question-01": {
+   "type": "external-image",
+   "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
+   "caption": "Северная тихоокеанская гремучая змея"
+  },
+  "meet-01": {
+   "type": "external-image",
+   "source": "commons:File:Red-Winged Blackbird 0034.jpg",
+   "caption": "Самец красноплечего трупиала"
+  },
+  "marsh-03": {
+   "type": "external-image",
+   "source": "commons:File:Red-winged Blackbird Nest (11857385834).jpg",
+   "caption": "Гнездо трупиала · фото USFWS"
+  },
+  "enemies-03": {
+   "type": "external-image",
+   "source": "commons:File:Brown-headed cowbird male (71126).jpg",
+   "caption": "Бурая коровья птица · самец"
+  },
+  "enemies-04": {
+   "type": "external-image",
+   "source": "commons:File:Dendroica-aestiva-001.jpg",
+   "caption": "Жёлтая древесница"
+  },
+  "enemies-05": {
+   "type": "external-image",
+   "source": "commons:File:Brown headed cowbird female in JBWR (25487).jpg",
+   "caption": "Коровья птица · самка",
+   "motion": "pan-right"
+  },
+  "oregon-01": {
+   "type": "image",
+   "asset_id": "usa_oregon",
+   "motion": "push-in"
+  },
+  "oregon-02": {
+   "type": "image",
+   "asset_id": "oregon_west",
+   "motion": "push-in"
+  },
+  "oregon-03": {
+   "type": "video",
+   "source": "veo:oregon",
+   "veo": {
+    "prompt": "A wide valley in western Oregon in the 1850s: green meadows, oak trees, wetlands with cattails, mountains of the Cascade Range on the horizon under soft clouds, no buildings, no roads, calm golden light",
+    "seconds": 7
+   }
+  },
+  "oregon-04": {
+   "type": "external-image",
+   "source": "commons:File:Cascade Range near Government Camp.JPG",
+   "caption": "Каскадные горы, Орегон",
+   "motion": "pan-right"
+  },
+  "experiment-01": {
+   "type": "image",
+   "asset_id": "experiment_setup",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "experiment-02": {
+   "type": "video",
+   "source": "veo:experiment",
+   "veo": {
+    "prompt": "Close view in a cattail marsh: a realistic model of a coiled rattlesnake placed on a small wooden platform among reeds, a black bird with red shoulder patches circling above it without touching it, natural daylight, documentary style",
+    "seconds": 7
+   }
+  },
+  "experiment-03": {
+   "type": "image",
+   "asset_id": "experiment_models",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "experiment-04": {
+   "type": "external-image",
+   "source": "commons:File:Song Sparrow Seedskadee NWR (16955809476).jpg",
+   "caption": "Певчая мелоспиза · фото USFWS"
+  },
+  "gopher-01": {
+   "type": "external-image",
+   "source": "commons:File:USFWS Gopher snake (19151013815).jpg",
+   "caption": "Гоферова змея · фото USFWS"
+  },
+  "gopher-04": {
+   "type": "external-image",
+   "source": "commons:File:Summer weather attracts snakes on base (5531971) (cropped).jpeg",
+   "caption": "Бычья змея — подвид гоферовой"
+  },
+  "gopher-05": {
+   "type": "external-image",
+   "source": "commons:File:Bullsnake (Pituophis catenifer sayi) - 1.jpg",
+   "motion": "pull-out"
+  },
+  "gopher-06": {
+   "type": "external-image",
+   "source": "commons:File:Crotalus oreganus concolor 01.jpg",
+   "caption": "А это — гремучая змея"
+  },
+  "results-01": {
+   "type": "image",
+   "asset_id": "strike_bars",
+   "motion": "push-in"
+  },
+  "results-02": {
+   "type": "image",
+   "asset_id": "strike_bars",
+   "motion": "pull-out"
+  },
+  "timing-01": {
+   "type": "image",
+   "asset_id": "nest_timing",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "squirrels-01": {
+   "type": "external-image",
+   "source": "commons:File:California Ground Squirrel on rock Pebble Beach 2 dllu.jpg",
+   "caption": "Калифорнийский суслик"
+  },
+  "squirrels-02": {
+   "type": "external-image",
+   "source": "commons:File:California Ground Squirrel (Otospermophilus Beecheyi) Closeup of Face with Hands.jpg"
+  },
+  "infrared-01": {
+   "type": "image",
+   "asset_id": "pit_organ",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "infrared-02": {
+   "type": "external-image",
+   "source": "commons:File:Crotalus oreganus oreganus 186507137.jpg",
+   "caption": "Гремучая змея"
+  },
+  "infrared-03": {
+   "type": "image",
+   "asset_id": "thermal_squirrel",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "robot-01": {
+   "type": "image",
+   "asset_id": "robot_squirrel",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  }
+ },
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "blackbird marsh",
+    "red-winged blackbird"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Больше восьмидесяти ударов",
+     "data": {
+      "value": "80+",
+      "group": false,
+      "label": "ударов"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "всего один удар",
+     "data": {
+      "value": "1",
+      "group": false,
+      "label": "удар"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "rattlesnake",
+    "red-winged blackbird",
+    "blackbird flying",
+    "marsh sunrise"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "скорее всего, никогда в жизни",
+     "data": {
+      "text": "Гремучих змей здесь почти нет с XIX века"
+     }
+    }
+   ]
+  },
+  "meet": {
+   "queries": [
+    "red-winged blackbird",
+    "blackbird singing",
+    "blackbird reeds",
+    "blackbird flock",
+    "blackbird"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Знакомьтесь",
+     "data": {
+      "text": "Красноплечий трупиал",
+      "sub": "Agelaius phoeniceus"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "около ста пятидесяти миллионов",
+     "data": {
+      "value": "≈150 млн",
+      "group": false,
+      "label": "птиц"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "иногда на месяц раньше",
+     "data": {
+      "text": "Самцы прилетают на месяц раньше самок"
+     }
+    }
+   ]
+  },
+  "marsh": {
+   "queries": [
+    "cattail marsh",
+    "reeds wetland",
+    "blackbird reeds"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "среди камыша и рогоза",
+     "data": {
+      "text": "Болота · рогоз · камыш"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Самки предпочитают",
+     "data": {
+      "text": "Самки выбирают яркие погоны"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "до пятнадцати самок",
+     "data": {
+      "value": "до 15",
+      "group": false,
+      "label": "самок у одного самца"
+     }
+    }
+   ]
+  },
+  "defenders": {
+   "queries": [
+    "blackbird flying",
+    "bird chasing",
+    "horses meadow"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "до четверти дня",
+     "data": {
+      "text": "До ¼ дня — охрана участка"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "и даже на лошадей",
+     "data": {
+      "text": "Пикируют даже на лошадей"
+     }
+    }
+   ]
+  },
+  "enemies": {
+   "queries": [
+    "jay bird",
+    "ground squirrel",
+    "wren",
+    "snake grass",
+    "bird nest eggs"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Врагов у гнезда много",
+     "data": {
+      "text": "Сойки · суслики · коровьи птицы · змеи"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Маленькая жёлтая древесница",
+     "data": {
+      "text": "Жёлтая древесница предупреждает о коровьей птице"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "болотные крапивники",
+     "data": {
+      "text": "Болотные крапивники прокалывают яйца",
+      "sub": "самки строят гнёзда кучнее"
+     }
+    }
+   ]
+  },
+  "oregon": {
+   "queries": [
+    "oregon mountains",
+    "mountain meadow"
+   ],
+   "overlays": []
+  },
+  "team": {
+   "queries": [
+    "red-winged blackbird",
+    "marsh sunrise"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Биолог",
+     "data": {
+      "text": "Шелби Лоусон · Университет штата Орегон"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Результаты вышли",
+     "data": {
+      "text": "Behavioral Ecology · 2026"
+     }
+    }
+   ]
+  },
+  "experiment": {
+   "queries": [
+    "bird nest chicks",
+    "blackbird reeds",
+    "cattail marsh"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Проверили десятки гнёзд",
+     "data": {
+      "text": "Десятки гнёзд",
+      "sub": "½ с яйцами · ½ с птенцами"
+     }
+    }
+   ]
+  },
+  "gopher": {
+   "queries": [
+    "snake grass",
+    "snake"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "крупная неядовитая змея",
+     "data": {
+      "text": "Гоферова змея — неядовитая",
+      "sub": "до ≈1,8 м на северо-западе США"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Она охотится на грызунов",
+     "data": {
+      "text": "Грызуны, ящерицы, птицы"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "сворачивается кольцом",
+     "data": {
+      "text": "Шипит, сплющивает голову, дрожит хвостом"
+     }
+    }
+   ]
+  },
+  "results": {
+   "queries": [
+    "red-winged blackbird"
+   ]
+  },
+  "swoop": {
+   "queries": [
+    "blackbird flying",
+    "bird flying marsh",
+    "bird diving"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Но в последний момент",
+     "data": {
+      "text": "Пикируют — но не касаются"
+     }
+    }
+   ]
+  },
+  "timing": {
+   "queries": [
+    "bird nest chicks",
+    "bird nest eggs"
+   ],
+   "overlays": []
+  },
+  "why_risk": {
+   "queries": [
+    "bird feeding chicks",
+    "rattlesnake rattle",
+    "blackbird"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Учёные объясняют это так",
+     "data": {
+      "text": "Теория родительского вклада"
+     }
+    }
+   ]
+  },
+  "mystery": {
+   "queries": [
+    "blackbird singing",
+    "rattlesnake",
+    "blackbird flock",
+    "marsh sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Лоусон честно говорит",
+     "data": {
+      "text": "Лоусон: «пока не знаем»",
+      "sub": "узнают опасность? или их останавливает гремучка, форма тела?"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "избегают еды",
+     "data": {
+      "text": "Избегают еды, от которой заболели сородичи"
+     }
+    }
+   ]
+  },
+  "squirrels": {
+   "queries": [
+    "ground squirrel",
+    "squirrel tail"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "калифорнийские суслики",
+     "data": {
+      "text": "Калифорнийский суслик"
+     }
+    }
+   ]
+  },
+  "infrared": {
+   "queries": [
+    "rattlesnake"
+   ],
+   "overlays": []
+  },
+  "robot": {
+   "queries": [
+    "rattlesnake",
+    "ground squirrel"
+   ],
+   "overlays": []
+  },
+  "squirrels_choice": {
+   "queries": [
+    "ground squirrel",
+    "squirrel meadow"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Перед гоферовой змеёй",
+     "data": {
+      "text": "Перед гоферовой змеёй хвост не греют"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "умеют обезвреживать яд",
+     "data": {
+      "text": "Умеют обезвреживать яд гремучей змеи"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "marsh sunrise",
+    "blackbird singing",
+    "cattail marsh",
+    "red-winged blackbird",
+    "wetland birds",
+    "blackbird reeds"
+   ]
+  }
+ }
+}
