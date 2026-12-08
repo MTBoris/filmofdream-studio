@@ -1,0 +1,1831 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.94,
+   "source": "commons:File:Red-winged blackbird singing (94019).jpg",
+   "caption": "Красноплечий трупиал",
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 5.94,
+   "asset_id": "commons-red-winged-blackbird-singing-94019"
+  },
+  {
+   "id": "hook-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.94,
+   "source": "commons:File:Bullsnake (Pituophis catenifer sayi) - 1.jpg",
+   "caption": "Бычья змея — подвид гоферовой",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Больше восьмидесяти ударов",
+    "data": {
+     "value": "80+",
+     "group": false,
+     "label": "ударов"
+    },
+    "start": 8.468,
+    "end": 11.88
+   },
+   "scene": "hook",
+   "n": 1,
+   "start": 5.94,
+   "end": 11.88,
+   "asset_id": "commons-bullsnake-pituophis-catenifer-sayi-1"
+  },
+  {
+   "id": "hook-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.95,
+   "source": "commons:File:Crotalus oreganus concolor 01.jpg",
+   "caption": "Гремучая змея",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "всего один удар",
+    "data": {
+     "value": "1",
+     "group": false,
+     "label": "удар"
+    },
+    "start": 16.245,
+    "end": 17.83
+   },
+   "scene": "hook",
+   "n": 2,
+   "start": 11.88,
+   "end": 17.83,
+   "asset_id": "commons-crotalus-oreganus-concolor-01"
+  },
+  {
+   "id": "hook_question-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.77,
+   "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
+   "caption": "Северная тихоокеанская гремучая змея",
+   "scene": "hook_question",
+   "n": 0,
+   "start": 17.83,
+   "end": 21.6,
+   "asset_id": "commons-crotalus-oreganus-oreganus-448009988"
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "red-winged blackbird",
+   "queries": [
+    "rattlesnake",
+    "blackbird flying",
+    "marsh sunrise",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.18,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "скорее всего, никогда в жизни",
+    "data": {
+     "text": "Гремучих змей здесь почти нет с XIX века"
+    },
+    "start": 22.202,
+    "end": 27.78
+   },
+   "pick": 400,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 21.6,
+   "end": 27.78
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "blackbird flying",
+   "queries": [
+    "rattlesnake",
+    "red-winged blackbird",
+    "marsh sunrise",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.18,
+   "pick": 28809,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 27.78,
+   "end": 33.96
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "marsh sunrise",
+   "queries": [
+    "rattlesnake",
+    "red-winged blackbird",
+    "blackbird flying",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.18,
+   "pick": 180929,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 33.96,
+   "end": 40.14
+  },
+  {
+   "id": "hook_question-05",
+   "type": "stock",
+   "query": "rattlesnake",
+   "queries": [
+    "red-winged blackbird",
+    "blackbird flying",
+    "marsh sunrise",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.2,
+   "pick": 31876,
+   "scene": "hook_question",
+   "n": 4,
+   "start": 40.14,
+   "end": 46.34
+  },
+  {
+   "id": "meet-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.72,
+   "source": "commons:File:Red-winged blackbird singing in Montezuma (14674).jpg",
+   "caption": "Самец красноплечего трупиала",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Знакомьтесь",
+    "data": {
+     "text": "Красноплечий трупиал",
+     "sub": "Agelaius phoeniceus"
+    },
+    "start": 46.344,
+    "end": 52.06
+   },
+   "scene": "meet",
+   "n": 0,
+   "start": 46.34,
+   "end": 52.06,
+   "asset_id": "commons-red-winged-blackbird-singing-in-montezuma-14674"
+  },
+  {
+   "id": "meet-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.72,
+   "source": "commons:File:Courtship Display, Red-Winged Blackbird (34175006724).jpg",
+   "caption": "Погоны раскрыты",
+   "scene": "meet",
+   "n": 1,
+   "start": 52.06,
+   "end": 57.78,
+   "asset_id": "commons-courtship-display-red-winged-blackbird-34175006724"
+  },
+  {
+   "id": "meet-03",
+   "type": "stock",
+   "query": "blackbird reeds",
+   "queries": [
+    "red-winged blackbird",
+    "blackbird singing",
+    "blackbird flock",
+    "blackbird",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.72,
+   "pick": 209749,
+   "scene": "meet",
+   "n": 2,
+   "start": 57.78,
+   "end": 63.5
+  },
+  {
+   "id": "meet-04",
+   "type": "stock",
+   "query": "blackbird flock",
+   "queries": [
+    "red-winged blackbird",
+    "blackbird singing",
+    "blackbird reeds",
+    "blackbird",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.72,
+   "pick": 204337,
+   "scene": "meet",
+   "n": 3,
+   "start": 63.5,
+   "end": 69.22
+  },
+  {
+   "id": "meet-05",
+   "type": "stock",
+   "query": "blackbird",
+   "queries": [
+    "red-winged blackbird",
+    "blackbird singing",
+    "blackbird reeds",
+    "blackbird flock",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.72,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "около ста пятидесяти миллионов",
+    "data": {
+     "value": "≈150 млн",
+     "group": false,
+     "label": "птиц"
+    },
+    "start": 70.012,
+    "end": 74.94
+   },
+   "pick": 9819,
+   "scene": "meet",
+   "n": 4,
+   "start": 69.22,
+   "end": 74.94
+  },
+  {
+   "id": "meet-06",
+   "type": "stock",
+   "query": "red-winged blackbird",
+   "queries": [
+    "blackbird singing",
+    "blackbird reeds",
+    "blackbird flock",
+    "blackbird",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 7.02,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "иногда на месяц раньше",
+    "data": {
+     "text": "Самцы прилетают на месяц раньше самок"
+    },
+    "start": 75.518,
+    "end": 81.96
+   },
+   "pick": 346590,
+   "scene": "meet",
+   "n": 5,
+   "start": 74.94,
+   "end": 81.96
+  },
+  {
+   "id": "marsh-01",
+   "type": "stock",
+   "query": "cattail marsh",
+   "queries": [
+    "reeds wetland",
+    "blackbird reeds",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.4,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "среди камыша и рогоза",
+    "data": {
+     "text": "Болота · рогоз · камыш"
+    },
+    "start": 85.357,
+    "end": 88.36
+   },
+   "pick": 211725,
+   "scene": "marsh",
+   "n": 0,
+   "start": 81.96,
+   "end": 88.36
+  },
+  {
+   "id": "marsh-02",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.86,
+   "source": "commons:File:Red-winged blackbird singing (51114282580).jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Самки предпочитают",
+    "data": {
+     "text": "Самки выбирают яркие погоны"
+    },
+    "start": 91.17,
+    "end": 94.22
+   },
+   "scene": "marsh",
+   "n": 1,
+   "start": 88.36,
+   "end": 94.22,
+   "asset_id": "commons-red-winged-blackbird-singing-51114282580"
+  },
+  {
+   "id": "marsh-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.86,
+   "source": "commons:File:Red-Winged Black Bird Chicks (5884201569).jpg",
+   "caption": "Птенцы трупиала в гнезде",
+   "scene": "marsh",
+   "n": 2,
+   "start": 94.22,
+   "end": 100.08,
+   "asset_id": "commons-red-winged-black-bird-chicks-5884201569"
+  },
+  {
+   "id": "marsh-04",
+   "type": "stock",
+   "query": "cattail marsh",
+   "queries": [
+    "reeds wetland",
+    "blackbird reeds",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.87,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "до пятнадцати самок",
+    "data": {
+     "value": "до 15",
+     "group": false,
+     "label": "самок у одного самца"
+    },
+    "start": 101.024,
+    "end": 105.95
+   },
+   "pick": 342307,
+   "scene": "marsh",
+   "n": 3,
+   "start": 100.08,
+   "end": 105.95
+  },
+  {
+   "id": "defenders-01",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.76,
+   "source": "commons:File:Flying Red Winged Blackbirds 1.jpg",
+   "caption": "Трупиалы в полёте",
+   "scene": "defenders",
+   "n": 0,
+   "start": 105.95,
+   "end": 111.71,
+   "asset_id": "commons-flying-red-winged-blackbirds-1"
+  },
+  {
+   "id": "defenders-02",
+   "type": "stock",
+   "query": "bird chasing",
+   "queries": [
+    "blackbird flying",
+    "horses meadow",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.76,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "до четверти дня",
+    "data": {
+     "text": "До ¼ дня — охрана участка"
+    },
+    "start": 113.27,
+    "end": 117.47
+   },
+   "pick": 300126,
+   "scene": "defenders",
+   "n": 1,
+   "start": 111.71,
+   "end": 117.47
+  },
+  {
+   "id": "defenders-03",
+   "type": "stock",
+   "query": "horses meadow",
+   "queries": [
+    "blackbird flying",
+    "bird chasing",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.76,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "и даже на лошадей",
+    "data": {
+     "text": "Пикируют даже на лошадей"
+    },
+    "start": 121.044,
+    "end": 123.23
+   },
+   "pick": 239034,
+   "scene": "defenders",
+   "n": 2,
+   "start": 117.47,
+   "end": 123.23
+  },
+  {
+   "id": "enemies-01",
+   "type": "stock",
+   "query": "jay bird",
+   "queries": [
+    "ground squirrel",
+    "wren",
+    "snake grass",
+    "bird nest eggs",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.06,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Врагов у гнезда много",
+    "data": {
+     "text": "Сойки · суслики · коровьи птицы · змеи"
+    },
+    "start": 123.231,
+    "end": 128.29
+   },
+   "pick": 185456,
+   "scene": "enemies",
+   "n": 0,
+   "start": 123.23,
+   "end": 128.29
+  },
+  {
+   "id": "enemies-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.06,
+   "source": "commons:File:CA Ground Squirrel on rock.jpg",
+   "caption": "Суслик",
+   "scene": "enemies",
+   "n": 1,
+   "start": 128.29,
+   "end": 133.35,
+   "asset_id": "commons-ca-ground-squirrel-on-rock"
+  },
+  {
+   "id": "enemies-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.06,
+   "source": "commons:File:Brown-headed cowbird male (71126).jpg",
+   "caption": "Бурая коровья птица · самец",
+   "scene": "enemies",
+   "n": 2,
+   "start": 133.35,
+   "end": 138.41,
+   "asset_id": "commons-brown-headed-cowbird-male-71126"
+  },
+  {
+   "id": "enemies-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.66,
+   "source": "commons:File:Dendroica-aestiva-001.jpg",
+   "caption": "Жёлтая древесница",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Маленькая жёлтая древесница",
+    "data": {
+     "text": "Жёлтая древесница предупреждает о коровьей птице"
+    },
+    "start": 139.0,
+    "end": 144.07
+   },
+   "scene": "enemies",
+   "n": 3,
+   "start": 138.41,
+   "end": 144.07,
+   "asset_id": "commons-dendroica-aestiva-001"
+  },
+  {
+   "id": "enemies-05",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.66,
+   "source": "commons:File:Brown headed cowbird female in JBWR (25487).jpg",
+   "caption": "Коровья птица · самка",
+   "scene": "enemies",
+   "n": 4,
+   "start": 144.07,
+   "end": 149.73,
+   "asset_id": "commons-brown-headed-cowbird-female-in-jbwr-25487"
+  },
+  {
+   "id": "enemies-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.66,
+   "source": "commons:File:Marsh Wren (Cistothorus palustris) (20163110078).jpg",
+   "caption": "Болотный крапивник",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "болотные крапивники",
+    "data": {
+     "text": "Болотные крапивники прокалывают яйца",
+     "sub": "самки строят гнёзда кучнее"
+    },
+    "start": 150.592,
+    "end": 155.39
+   },
+   "scene": "enemies",
+   "n": 5,
+   "start": 149.73,
+   "end": 155.39,
+   "asset_id": "commons-marsh-wren-cistothorus-palustris-20163110078"
+  },
+  {
+   "id": "enemies-07",
+   "type": "stock",
+   "query": "ground squirrel",
+   "queries": [
+    "jay bird",
+    "wren",
+    "snake grass",
+    "bird nest eggs",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.66,
+   "pick": 111135,
+   "scene": "enemies",
+   "n": 6,
+   "start": 155.39,
+   "end": 161.05
+  },
+  {
+   "id": "enemies-08",
+   "type": "stock",
+   "query": "wren",
+   "queries": [
+    "jay bird",
+    "ground squirrel",
+    "snake grass",
+    "bird nest eggs",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.66,
+   "pick": 121372,
+   "scene": "enemies",
+   "n": 7,
+   "start": 161.05,
+   "end": 166.71
+  },
+  {
+   "id": "oregon-01",
+   "type": "image",
+   "motion": "push-in",
+   "dur": 6.47,
+   "asset_id": "usa_oregon",
+   "scene": "oregon",
+   "n": 0,
+   "start": 166.71,
+   "end": 173.18
+  },
+  {
+   "id": "oregon-02",
+   "type": "image",
+   "motion": "push-in",
+   "dur": 6.46,
+   "asset_id": "oregon_west",
+   "scene": "oregon",
+   "n": 1,
+   "start": 173.18,
+   "end": 179.64
+  },
+  {
+   "id": "oregon-03",
+   "type": "video",
+   "source": "veo:oregon",
+   "dur": 6.47,
+   "veo": {
+    "prompt": "A wide valley in western Oregon in the 1850s: green meadows, oak trees, wetlands with cattails, mountains of the Cascade Range on the horizon under soft clouds, no buildings, no roads, calm golden light",
+    "seconds": 7
+   },
+   "scene": "oregon",
+   "n": 2,
+   "start": 179.64,
+   "end": 186.11,
+   "label": "РЕКОНСТРУКЦИЯ"
+  },
+  {
+   "id": "oregon-04",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.47,
+   "source": "commons:File:Cascade Range near Government Camp.JPG",
+   "caption": "Каскадные горы, Орегон",
+   "scene": "oregon",
+   "n": 3,
+   "start": 186.11,
+   "end": 192.58,
+   "asset_id": "commons-cascade-range-near-government-camp"
+  },
+  {
+   "id": "team-01",
+   "type": "stock",
+   "query": "red-winged blackbird",
+   "queries": [
+    "marsh sunrise",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 3.91,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Биолог",
+    "data": {
+     "text": "Шелби Лоусон · Университет штата Орегон"
+    },
+    "start": 192.58,
+    "end": 196.49
+   },
+   "pick": 184005,
+   "scene": "team",
+   "n": 0,
+   "start": 192.58,
+   "end": 196.49
+  },
+  {
+   "id": "team-02",
+   "type": "stock",
+   "query": "marsh sunrise",
+   "queries": [
+    "red-winged blackbird",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 3.91,
+   "pick": 180757,
+   "scene": "team",
+   "n": 1,
+   "start": 196.49,
+   "end": 200.4
+  },
+  {
+   "id": "team-03",
+   "type": "stock",
+   "query": "red-winged blackbird",
+   "queries": [
+    "marsh sunrise",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.43,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Результаты вышли",
+    "data": {
+     "text": "Behavioral Ecology · 2026"
+    },
+    "start": 200.989,
+    "end": 206.83
+   },
+   "pick": 346583,
+   "scene": "team",
+   "n": 2,
+   "start": 200.4,
+   "end": 206.83
+  },
+  {
+   "id": "experiment-01",
+   "type": "image",
+   "motion": "push-in",
+   "dur": 6.38,
+   "asset_id": "experiment_setup",
+   "label": "СХЕМА",
+   "scene": "experiment",
+   "n": 0,
+   "start": 206.83,
+   "end": 213.21
+  },
+  {
+   "id": "experiment-02",
+   "type": "video",
+   "source": "veo:experiment",
+   "dur": 6.38,
+   "veo": {
+    "prompt": "Medium-wide view of a cattail marsh: a realistic model of a coiled rattlesnake sits still on a small wooden platform among reeds. A single black bird with red shoulder patches flies in a wide circle high above the model, several metres away, and never lands, never touches the model and never comes close to it. Static camera, natural overcast daylight, documentary style",
+    "seconds": 7
+   },
+   "scene": "experiment",
+   "n": 1,
+   "start": 213.21,
+   "end": 219.59,
+   "label": "РЕКОНСТРУКЦИЯ"
+  },
+  {
+   "id": "experiment-03",
+   "type": "image",
+   "motion": "push-in",
+   "dur": 6.38,
+   "asset_id": "experiment_models",
+   "label": "СХЕМА",
+   "scene": "experiment",
+   "n": 2,
+   "start": 219.59,
+   "end": 225.97
+  },
+  {
+   "id": "experiment-04",
+   "type": "stock",
+   "query": "bird nest chicks",
+   "queries": [
+    "blackbird reeds",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.38,
+   "pick": 180930,
+   "scene": "experiment",
+   "n": 3,
+   "start": 225.97,
+   "end": 232.35
+  },
+  {
+   "id": "experiment-05",
+   "type": "stock",
+   "query": "blackbird reeds",
+   "queries": [
+    "bird nest chicks",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.38,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Проверили десятки гнёзд",
+    "data": {
+     "text": "Десятки гнёзд",
+     "sub": "½ с яйцами · ½ с птенцами"
+    },
+    "start": 232.558,
+    "end": 238.73
+   },
+   "pick": 81451,
+   "scene": "experiment",
+   "n": 4,
+   "start": 232.35,
+   "end": 238.73
+  },
+  {
+   "id": "experiment-06",
+   "type": "stock",
+   "query": "cattail marsh",
+   "queries": [
+    "bird nest chicks",
+    "blackbird reeds",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.38,
+   "pick": 929,
+   "scene": "experiment",
+   "n": 5,
+   "start": 238.73,
+   "end": 245.11
+  },
+  {
+   "id": "experiment-07",
+   "type": "stock",
+   "query": "bird nest chicks",
+   "queries": [
+    "blackbird reeds",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.38,
+   "pick": 3443,
+   "scene": "experiment",
+   "n": 6,
+   "start": 245.11,
+   "end": 251.49
+  },
+  {
+   "id": "gopher-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.12,
+   "source": "commons:File:USFWS Gopher snake (19151013815).jpg",
+   "caption": "Гоферова змея · фото USFWS",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "крупная неядовитая змея",
+    "data": {
+     "text": "Гоферова змея — неядовитая",
+     "sub": "до ≈1,8 м на северо-западе США"
+    },
+    "start": 253.076,
+    "end": 257.61
+   },
+   "scene": "gopher",
+   "n": 0,
+   "start": 251.49,
+   "end": 257.61,
+   "asset_id": "commons-usfws-gopher-snake-19151013815"
+  },
+  {
+   "id": "gopher-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.12,
+   "source": "commons:File:Pituophis catenifer sayi 287396115.jpg",
+   "caption": "Гоферова змея (подвид — бычья змея)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Она охотится на грызунов",
+    "data": {
+     "text": "Грызуны, ящерицы, птицы"
+    },
+    "start": 259.883,
+    "end": 263.73
+   },
+   "scene": "gopher",
+   "n": 1,
+   "start": 257.61,
+   "end": 263.73,
+   "asset_id": "commons-pituophis-catenifer-sayi-287396115"
+  },
+  {
+   "id": "gopher-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.12,
+   "source": "commons:File:Bullsnake (Pituophis catenifer sayi).jpg",
+   "scene": "gopher",
+   "n": 2,
+   "start": 263.73,
+   "end": 269.85,
+   "asset_id": "commons-bullsnake-pituophis-catenifer-sayi"
+  },
+  {
+   "id": "gopher-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.12,
+   "source": "commons:File:Pituophis catenifer catenifer 156704492.jpg",
+   "scene": "gopher",
+   "n": 3,
+   "start": 269.85,
+   "end": 275.97,
+   "asset_id": "commons-pituophis-catenifer-catenifer-156704492"
+  },
+  {
+   "id": "gopher-05",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 7.12,
+   "source": "commons:File:Bullsnake (Pituophis catenifer sayi) - 1.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "сворачивается кольцом",
+    "data": {
+     "text": "Шипит, сплющивает голову, дрожит хвостом"
+    },
+    "start": 276.587,
+    "end": 283.09
+   },
+   "scene": "gopher",
+   "n": 4,
+   "start": 275.97,
+   "end": 283.09,
+   "asset_id": "commons-bullsnake-pituophis-catenifer-sayi-1"
+  },
+  {
+   "id": "gopher-06",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 7.13,
+   "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
+   "caption": "А это — гремучая змея",
+   "scene": "gopher",
+   "n": 5,
+   "start": 283.09,
+   "end": 290.22,
+   "asset_id": "commons-crotalus-oreganus-oreganus-448009988"
+  },
+  {
+   "id": "results-01",
+   "type": "image",
+   "motion": "push-in",
+   "dur": 5.38,
+   "asset_id": "strike_bars",
+   "scene": "results",
+   "n": 0,
+   "start": 290.22,
+   "end": 295.6
+  },
+  {
+   "id": "results-02",
+   "type": "image",
+   "motion": "pull-out",
+   "dur": 5.37,
+   "asset_id": "strike_bars",
+   "scene": "results",
+   "n": 1,
+   "start": 295.6,
+   "end": 300.97
+  },
+  {
+   "id": "swoop-01",
+   "type": "stock",
+   "query": "blackbird flying",
+   "queries": [
+    "bird flying marsh",
+    "bird diving",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 3.84,
+   "pick": 179860,
+   "scene": "swoop",
+   "n": 0,
+   "start": 300.97,
+   "end": 304.81
+  },
+  {
+   "id": "swoop-02",
+   "type": "stock",
+   "query": "bird flying marsh",
+   "queries": [
+    "blackbird flying",
+    "bird diving",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 3.84,
+   "pick": 209750,
+   "scene": "swoop",
+   "n": 1,
+   "start": 304.81,
+   "end": 308.65
+  },
+  {
+   "id": "swoop-03",
+   "type": "stock",
+   "query": "bird diving",
+   "queries": [
+    "blackbird flying",
+    "bird flying marsh",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.65,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Но в последний момент",
+    "data": {
+     "text": "Пикируют — но не касаются"
+    },
+    "start": 309.245,
+    "end": 315.3
+   },
+   "pick": 104852,
+   "scene": "swoop",
+   "n": 2,
+   "start": 308.65,
+   "end": 315.3
+  },
+  {
+   "id": "timing-01",
+   "type": "image",
+   "motion": "push-in",
+   "dur": 6.15,
+   "asset_id": "nest_timing",
+   "label": "СХЕМА",
+   "scene": "timing",
+   "n": 0,
+   "start": 315.3,
+   "end": 321.45
+  },
+  {
+   "id": "timing-02",
+   "type": "stock",
+   "query": "bird nest eggs",
+   "queries": [
+    "bird nest chicks",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.15,
+   "pick": 40263,
+   "scene": "timing",
+   "n": 1,
+   "start": 321.45,
+   "end": 327.6
+  },
+  {
+   "id": "timing-03",
+   "type": "stock",
+   "query": "bird nest chicks",
+   "queries": [
+    "bird nest eggs",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.17,
+   "pick": 72525,
+   "scene": "timing",
+   "n": 2,
+   "start": 327.6,
+   "end": 333.77
+  },
+  {
+   "id": "why_risk-01",
+   "type": "stock",
+   "query": "bird feeding chicks",
+   "queries": [
+    "rattlesnake rattle",
+    "blackbird",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.77,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Учёные объясняют это так",
+    "data": {
+     "text": "Теория родительского вклада"
+    },
+    "start": 333.77,
+    "end": 339.54
+   },
+   "pick": 938,
+   "scene": "why_risk",
+   "n": 0,
+   "start": 333.77,
+   "end": 339.54
+  },
+  {
+   "id": "why_risk-02",
+   "type": "stock",
+   "query": "rattlesnake rattle",
+   "queries": [
+    "bird feeding chicks",
+    "blackbird",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.78,
+   "pick": 379274,
+   "scene": "why_risk",
+   "n": 1,
+   "start": 339.54,
+   "end": 345.32
+  },
+  {
+   "id": "why_risk-03",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 5.78,
+   "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
+   "scene": "why_risk",
+   "n": 2,
+   "start": 345.32,
+   "end": 351.1,
+   "asset_id": "commons-crotalus-oreganus-oreganus-448009988"
+  },
+  {
+   "id": "why_risk-04",
+   "type": "stock",
+   "query": "bird feeding chicks",
+   "queries": [
+    "rattlesnake rattle",
+    "blackbird",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.77,
+   "pick": 153530,
+   "scene": "why_risk",
+   "n": 3,
+   "start": 351.1,
+   "end": 356.87
+  },
+  {
+   "id": "mystery-01",
+   "type": "stock",
+   "query": "blackbird singing",
+   "queries": [
+    "rattlesnake",
+    "blackbird flock",
+    "marsh sunset",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.49,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Лоусон честно говорит",
+    "data": {
+     "text": "Лоусон: «пока не знаем»",
+     "sub": "узнают опасность? или их останавливает гремучка, форма тела?"
+    },
+    "start": 359.923,
+    "end": 363.36
+   },
+   "pick": 141781,
+   "scene": "mystery",
+   "n": 0,
+   "start": 356.87,
+   "end": 363.36
+  },
+  {
+   "id": "mystery-02",
+   "type": "stock",
+   "query": "rattlesnake",
+   "queries": [
+    "blackbird singing",
+    "blackbird flock",
+    "marsh sunset",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.49,
+   "pick": 218933,
+   "scene": "mystery",
+   "n": 1,
+   "start": 363.36,
+   "end": 369.85
+  },
+  {
+   "id": "mystery-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.49,
+   "source": "commons:File:USFWS Gopher snake (19151013815).jpg",
+   "scene": "mystery",
+   "n": 2,
+   "start": 369.85,
+   "end": 376.34,
+   "asset_id": "commons-usfws-gopher-snake-19151013815"
+  },
+  {
+   "id": "mystery-04",
+   "type": "stock",
+   "query": "marsh sunset",
+   "queries": [
+    "blackbird singing",
+    "rattlesnake",
+    "blackbird flock",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.49,
+   "pick": 233907,
+   "scene": "mystery",
+   "n": 3,
+   "start": 376.34,
+   "end": 382.83
+  },
+  {
+   "id": "mystery-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.49,
+   "source": "commons:File:Rattlesnake rattler with centimeter scale.jpg",
+   "caption": "Гремучка — погремушка на хвосте",
+   "scene": "mystery",
+   "n": 4,
+   "start": 382.83,
+   "end": 389.32,
+   "asset_id": "commons-rattlesnake-rattler-with-centimeter-scale"
+  },
+  {
+   "id": "mystery-06",
+   "type": "stock",
+   "query": "rattlesnake",
+   "queries": [
+    "blackbird singing",
+    "blackbird flock",
+    "marsh sunset",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.49,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "избегают еды",
+    "data": {
+     "text": "Избегают еды, от которой заболели сородичи"
+    },
+    "start": 389.938,
+    "end": 395.81
+   },
+   "pick": 260010,
+   "scene": "mystery",
+   "n": 5,
+   "start": 389.32,
+   "end": 395.81
+  },
+  {
+   "id": "mystery-07",
+   "type": "stock",
+   "query": "blackbird flock",
+   "queries": [
+    "blackbird singing",
+    "rattlesnake",
+    "marsh sunset",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.49,
+   "pick": 346586,
+   "scene": "mystery",
+   "n": 6,
+   "start": 395.81,
+   "end": 402.3
+  },
+  {
+   "id": "squirrels-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.24,
+   "source": "commons:File:California Ground Squirrel on rock Pebble Beach 2 dllu.jpg",
+   "caption": "Калифорнийский суслик",
+   "scene": "squirrels",
+   "n": 0,
+   "start": 402.3,
+   "end": 407.54,
+   "asset_id": "commons-california-ground-squirrel-on-rock-pebble-beach-2-dllu"
+  },
+  {
+   "id": "squirrels-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.24,
+   "source": "commons:File:Otospermophilus beecheyi.jpg",
+   "caption": "Калифорнийский суслик",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "калифорнийские суслики",
+    "data": {
+     "text": "Калифорнийский суслик"
+    },
+    "start": 408.358,
+    "end": 412.78
+   },
+   "scene": "squirrels",
+   "n": 1,
+   "start": 407.54,
+   "end": 412.78,
+   "asset_id": "commons-otospermophilus-beecheyi"
+  },
+  {
+   "id": "squirrels-03",
+   "type": "stock",
+   "query": "ground squirrel",
+   "queries": [
+    "squirrel tail",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 5.24,
+   "pick": 3352,
+   "scene": "squirrels",
+   "n": 2,
+   "start": 412.78,
+   "end": 418.02
+  },
+  {
+   "id": "infrared-01",
+   "type": "image",
+   "motion": "push-in",
+   "dur": 5.57,
+   "asset_id": "pit_organ",
+   "label": "СХЕМА",
+   "scene": "infrared",
+   "n": 0,
+   "start": 418.02,
+   "end": 423.59
+  },
+  {
+   "id": "infrared-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.57,
+   "source": "commons:File:California ground squirrel at Point Lobos.jpg",
+   "caption": "Калифорнийский суслик",
+   "scene": "infrared",
+   "n": 1,
+   "start": 423.59,
+   "end": 429.16,
+   "asset_id": "commons-california-ground-squirrel-at-point-lobos"
+  },
+  {
+   "id": "infrared-03",
+   "type": "image",
+   "motion": "push-in",
+   "dur": 5.56,
+   "asset_id": "thermal_squirrel",
+   "label": "СХЕМА",
+   "scene": "infrared",
+   "n": 2,
+   "start": 429.16,
+   "end": 434.72
+  },
+  {
+   "id": "robot-01",
+   "type": "image",
+   "motion": "push-in",
+   "dur": 6.46,
+   "asset_id": "robot_squirrel",
+   "label": "СХЕМА",
+   "scene": "robot",
+   "n": 0,
+   "start": 434.72,
+   "end": 441.18
+  },
+  {
+   "id": "robot-02",
+   "type": "stock",
+   "query": "ground squirrel",
+   "queries": [
+    "rattlesnake",
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.46,
+   "pick": 379273,
+   "scene": "robot",
+   "n": 1,
+   "start": 441.18,
+   "end": 447.64
+  },
+  {
+   "id": "robot-03",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 6.48,
+   "source": "commons:File:Crotalus oreganus concolor 01.jpg",
+   "scene": "robot",
+   "n": 2,
+   "start": 447.64,
+   "end": 454.12,
+   "asset_id": "commons-crotalus-oreganus-concolor-01"
+  },
+  {
+   "id": "squirrels_choice-01",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 6.75,
+   "source": "commons:File:Pituophis catenifer sayi 287396115.jpg",
+   "caption": "Гоферова змея",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Перед гоферовой змеёй",
+    "data": {
+     "text": "Перед гоферовой змеёй хвост не греют"
+    },
+    "start": 456.379,
+    "end": 460.87
+   },
+   "scene": "squirrels_choice",
+   "n": 0,
+   "start": 454.12,
+   "end": 460.87,
+   "asset_id": "commons-pituophis-catenifer-sayi-287396115"
+  },
+  {
+   "id": "squirrels_choice-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.75,
+   "source": "commons:File:2018-05-21 USA, CA, Pacific Grove DSC 5242 DxO.jpg",
+   "caption": "Калифорнийский суслик",
+   "scene": "squirrels_choice",
+   "n": 1,
+   "start": 460.87,
+   "end": 467.62,
+   "asset_id": "commons-2018-05-21-usa-ca-pacific-grove-dsc-5242-dxo"
+  },
+  {
+   "id": "squirrels_choice-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.75,
+   "source": "commons:File:California Ground Squirrel on rock Pebble Beach dllu.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "умеют обезвреживать яд",
+    "data": {
+     "text": "Умеют обезвреживать яд гремучей змеи"
+    },
+    "start": 471.526,
+    "end": 474.37
+   },
+   "scene": "squirrels_choice",
+   "n": 2,
+   "start": 467.62,
+   "end": 474.37,
+   "asset_id": "commons-california-ground-squirrel-on-rock-pebble-beach-dllu"
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "marsh sunrise",
+   "queries": [
+    "blackbird singing",
+    "cattail marsh",
+    "red-winged blackbird",
+    "wetland birds",
+    "blackbird reeds",
+    "reeds wetland",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.45,
+   "pick": 331588,
+   "scene": "finale",
+   "n": 0,
+   "start": 474.37,
+   "end": 480.82
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "blackbird singing",
+   "queries": [
+    "marsh sunrise",
+    "cattail marsh",
+    "red-winged blackbird",
+    "wetland birds",
+    "blackbird reeds",
+    "reeds wetland",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.45,
+   "pick": 20804,
+   "scene": "finale",
+   "n": 1,
+   "start": 480.82,
+   "end": 487.27
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "cattail marsh",
+   "queries": [
+    "marsh sunrise",
+    "blackbird singing",
+    "red-winged blackbird",
+    "wetland birds",
+    "blackbird reeds",
+    "reeds wetland",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.45,
+   "pick": 4378,
+   "scene": "finale",
+   "n": 2,
+   "start": 487.27,
+   "end": 493.72
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "red-winged blackbird",
+   "queries": [
+    "marsh sunrise",
+    "blackbird singing",
+    "cattail marsh",
+    "wetland birds",
+    "blackbird reeds",
+    "reeds wetland",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.45,
+   "pick": 64679,
+   "scene": "finale",
+   "n": 3,
+   "start": 493.72,
+   "end": 500.17
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "wetland birds",
+   "queries": [
+    "marsh sunrise",
+    "blackbird singing",
+    "cattail marsh",
+    "red-winged blackbird",
+    "blackbird reeds",
+    "reeds wetland",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.45,
+   "pick": 368712,
+   "scene": "finale",
+   "n": 4,
+   "start": 500.17,
+   "end": 506.62
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "blackbird reeds",
+   "queries": [
+    "marsh sunrise",
+    "blackbird singing",
+    "cattail marsh",
+    "red-winged blackbird",
+    "wetland birds",
+    "reeds wetland",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.45,
+   "pick": 188805,
+   "scene": "finale",
+   "n": 5,
+   "start": 506.62,
+   "end": 513.07
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "marsh sunrise",
+   "queries": [
+    "blackbird singing",
+    "cattail marsh",
+    "red-winged blackbird",
+    "wetland birds",
+    "blackbird reeds",
+    "reeds wetland",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.45,
+   "pick": 323231,
+   "scene": "finale",
+   "n": 6,
+   "start": 513.07,
+   "end": 519.52
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "blackbird singing",
+   "queries": [
+    "marsh sunrise",
+    "cattail marsh",
+    "red-winged blackbird",
+    "wetland birds",
+    "blackbird reeds",
+    "reeds wetland",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
+   "dur": 6.44,
+   "pick": 4450,
+   "scene": "finale",
+   "n": 7,
+   "start": 519.52,
+   "end": 525.96
+  }
+ ],
+ "assets": {}
+}
