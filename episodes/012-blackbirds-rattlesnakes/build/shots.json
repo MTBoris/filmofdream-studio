@@ -46,13 +46,13 @@
    "caption": "Гремучая змея",
    "overlay": {
     "template": "ocean-fact",
-    "cue": "всего один удар",
+    "cue": "За всё время",
     "data": {
      "value": "1",
      "group": false,
      "label": "удар"
     },
-    "start": 16.245,
+    "start": 15.048,
     "end": 17.83
    },
    "scene": "hook",
@@ -938,7 +938,7 @@
     "pond reeds"
    ],
    "dur": 6.38,
-   "pick": 3443,
+   "pick": 248485,
    "scene": "experiment",
    "n": 6,
    "start": 245.11,
@@ -1051,22 +1051,22 @@
    "id": "results-01",
    "type": "image",
    "motion": "push-in",
-   "dur": 5.38,
+   "dur": 5.37,
    "asset_id": "strike_bars",
    "scene": "results",
    "n": 0,
    "start": 290.22,
-   "end": 295.6
+   "end": 295.59
   },
   {
    "id": "results-02",
    "type": "image",
    "motion": "pull-out",
-   "dur": 5.36,
+   "dur": 5.37,
    "asset_id": "strike_bars",
    "scene": "results",
    "n": 1,
-   "start": 295.6,
+   "start": 295.59,
    "end": 300.96
   },
   {
@@ -1218,7 +1218,7 @@
     "meadow birds",
     "pond reeds"
    ],
-   "dur": 5.77,
+   "dur": 5.78,
    "overlay": {
     "template": "lower-third",
     "cue": "Учёные объясняют это так",
@@ -1226,13 +1226,13 @@
      "text": "Теория родительского вклада"
     },
     "start": 333.763,
-    "end": 339.53
+    "end": 339.54
    },
    "pick": 938,
    "scene": "why_risk",
    "n": 0,
    "start": 333.76,
-   "end": 339.53
+   "end": 339.54
   },
   {
    "id": "why_risk-02",
@@ -1253,8 +1253,8 @@
    "pick": 379274,
    "scene": "why_risk",
    "n": 1,
-   "start": 339.53,
-   "end": 345.31
+   "start": 339.54,
+   "end": 345.32
   },
   {
    "id": "why_risk-03",
@@ -1264,8 +1264,8 @@
    "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
    "scene": "why_risk",
    "n": 2,
-   "start": 345.31,
-   "end": 351.09,
+   "start": 345.32,
+   "end": 351.1,
    "asset_id": "commons-crotalus-oreganus-oreganus-448009988"
   },
   {
@@ -1283,11 +1283,11 @@
     "meadow birds",
     "pond reeds"
    ],
-   "dur": 5.78,
+   "dur": 5.77,
    "pick": 153530,
    "scene": "why_risk",
    "n": 3,
-   "start": 351.09,
+   "start": 351.1,
    "end": 356.87
   },
   {
@@ -1469,32 +1469,10 @@
   },
   {
    "id": "squirrels-02",
-   "type": "external-image",
-   "motion": "push-in",
-   "dur": 5.24,
-   "source": "commons:File:Otospermophilus beecheyi.jpg",
-   "caption": "Калифорнийский суслик",
-   "overlay": {
-    "template": "lower-third",
-    "cue": "калифорнийские суслики",
-    "data": {
-     "text": "Калифорнийский суслик"
-    },
-    "start": 408.355,
-    "end": 412.77
-   },
-   "scene": "squirrels",
-   "n": 1,
-   "start": 407.53,
-   "end": 412.77,
-   "asset_id": "commons-otospermophilus-beecheyi"
-  },
-  {
-   "id": "squirrels-03",
    "type": "stock",
-   "query": "ground squirrel",
+   "query": "squirrel tail",
    "queries": [
-    "squirrel tail",
+    "ground squirrel",
     "cattail marsh",
     "reeds wetland",
     "wetland birds",
@@ -1504,12 +1482,33 @@
     "meadow birds",
     "pond reeds"
    ],
-   "dur": 5.25,
+   "dur": 5.24,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "калифорнийские суслики",
+    "data": {
+     "text": "Калифорнийский суслик"
+    },
+    "start": 408.356,
+    "end": 412.77
+   },
    "pick": 3352,
+   "scene": "squirrels",
+   "n": 1,
+   "start": 407.53,
+   "end": 412.77
+  },
+  {
+   "id": "squirrels-03",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 5.25,
+   "source": "commons:File:California ground squirrel at Point Lobos.jpg",
    "scene": "squirrels",
    "n": 2,
    "start": 412.77,
-   "end": 418.02
+   "end": 418.02,
+   "asset_id": "commons-california-ground-squirrel-at-point-lobos"
   },
   {
    "id": "infrared-01",
@@ -1526,15 +1525,15 @@
   {
    "id": "infrared-02",
    "type": "external-image",
-   "motion": "push-in",
+   "motion": "pan-left",
    "dur": 5.57,
-   "source": "commons:File:California ground squirrel at Point Lobos.jpg",
+   "source": "commons:File:California Ground Squirrel on rock Pebble Beach 2 dllu.jpg",
    "caption": "Калифорнийский суслик",
    "scene": "infrared",
    "n": 1,
    "start": 423.59,
    "end": 429.16,
-   "asset_id": "commons-california-ground-squirrel-at-point-lobos"
+   "asset_id": "commons-california-ground-squirrel-on-rock-pebble-beach-2-dllu"
   },
   {
    "id": "infrared-03",
@@ -1675,26 +1674,16 @@
   },
   {
    "id": "finale-02",
-   "type": "stock",
-   "query": "blackbird singing",
-   "queries": [
-    "marsh sunrise",
-    "cattail marsh",
-    "red-winged blackbird",
-    "wetland birds",
-    "blackbird reeds",
-    "reeds wetland",
-    "blackbird",
-    "bird reeds",
-    "meadow birds",
-    "pond reeds"
-   ],
+   "type": "external-image",
+   "motion": "push-in",
    "dur": 6.45,
-   "pick": 20804,
+   "source": "commons:File:Red-winged blackbird at Seedskadee National Wildlife Refuge (46504869475).jpg",
+   "caption": "Красноплечий трупиал",
    "scene": "finale",
    "n": 1,
    "start": 480.81,
-   "end": 487.26
+   "end": 487.26,
+   "asset_id": "commons-red-winged-blackbird-at-seedskadee-national-wildlife-refuge-"
   },
   {
    "id": "finale-03",
@@ -1744,26 +1733,15 @@
   },
   {
    "id": "finale-05",
-   "type": "stock",
-   "query": "wetland birds",
-   "queries": [
-    "marsh sunrise",
-    "blackbird singing",
-    "cattail marsh",
-    "red-winged blackbird",
-    "blackbird reeds",
-    "reeds wetland",
-    "blackbird",
-    "bird reeds",
-    "meadow birds",
-    "pond reeds"
-   ],
+   "type": "external-image",
+   "motion": "push-in",
    "dur": 6.45,
-   "pick": 368712,
+   "source": "commons:File:Agelaius phoeniceus m display.jpg",
    "scene": "finale",
    "n": 4,
    "start": 500.16,
-   "end": 506.61
+   "end": 506.61,
+   "asset_id": "commons-agelaius-phoeniceus-m-display"
   },
   {
    "id": "finale-06",
@@ -1813,26 +1791,15 @@
   },
   {
    "id": "finale-08",
-   "type": "stock",
-   "query": "blackbird singing",
-   "queries": [
-    "marsh sunrise",
-    "cattail marsh",
-    "red-winged blackbird",
-    "wetland birds",
-    "blackbird reeds",
-    "reeds wetland",
-    "blackbird",
-    "bird reeds",
-    "meadow birds",
-    "pond reeds"
-   ],
+   "type": "external-image",
+   "motion": "pull-out",
    "dur": 6.44,
-   "pick": 4450,
+   "source": "commons:File:Red-winged blackbird singing (63493).jpg",
    "scene": "finale",
    "n": 7,
    "start": 519.51,
-   "end": 525.95
+   "end": 525.95,
+   "asset_id": "commons-red-winged-blackbird-singing-63493"
   }
  ],
  "assets": {}
