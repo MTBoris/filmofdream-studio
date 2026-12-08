@@ -380,16 +380,24 @@
   },
   {
    "id": "marsh-03",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "blackbird reeds",
+   "queries": [
+    "cattail marsh",
+    "reeds wetland",
+    "wetland birds",
+    "marsh sunrise",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
    "dur": 5.86,
-   "source": "commons:File:Red-Winged Black Bird Chicks (5884201569).jpg",
-   "caption": "Птенцы трупиала в гнезде",
+   "pick": 346587,
    "scene": "marsh",
    "n": 2,
    "start": 94.22,
-   "end": 100.08,
-   "asset_id": "commons-red-winged-black-bird-chicks-5884201569"
+   "end": 100.08
   },
   {
    "id": "marsh-04",
@@ -709,13 +717,13 @@
    "id": "oregon-04",
    "type": "external-image",
    "motion": "pan-right",
-   "dur": 6.47,
+   "dur": 6.46,
    "source": "commons:File:Cascade Range near Government Camp.JPG",
    "caption": "Каскадные горы, Орегон",
    "scene": "oregon",
    "n": 3,
    "start": 186.11,
-   "end": 192.58,
+   "end": 192.57,
    "asset_id": "commons-cascade-range-near-government-camp"
   },
   {
@@ -739,14 +747,14 @@
     "data": {
      "text": "Шелби Лоусон · Университет штата Орегон"
     },
-    "start": 192.58,
-    "end": 196.49
+    "start": 192.574,
+    "end": 196.48
    },
    "pick": 184005,
    "scene": "team",
    "n": 0,
-   "start": 192.58,
-   "end": 196.49
+   "start": 192.57,
+   "end": 196.48
   },
   {
    "id": "team-02",
@@ -766,8 +774,8 @@
    "pick": 180757,
    "scene": "team",
    "n": 1,
-   "start": 196.49,
-   "end": 200.4
+   "start": 196.48,
+   "end": 200.39
   },
   {
    "id": "team-03",
@@ -783,20 +791,20 @@
     "meadow birds",
     "pond reeds"
    ],
-   "dur": 6.43,
+   "dur": 6.44,
    "overlay": {
     "template": "lower-third",
     "cue": "Результаты вышли",
     "data": {
      "text": "Behavioral Ecology · 2026"
     },
-    "start": 200.989,
+    "start": 200.987,
     "end": 206.83
    },
    "pick": 346583,
    "scene": "team",
    "n": 2,
-   "start": 200.4,
+   "start": 200.39,
    "end": 206.83
   },
   {
@@ -883,7 +891,7 @@
      "text": "Десятки гнёзд",
      "sub": "½ с яйцами · ½ с птенцами"
     },
-    "start": 232.558,
+    "start": 232.555,
     "end": 238.73
    },
    "pick": 81451,
@@ -950,7 +958,7 @@
      "text": "Гоферова змея — неядовитая",
      "sub": "до ≈1,8 м на северо-западе США"
     },
-    "start": 253.076,
+    "start": 253.074,
     "end": 257.61
    },
    "scene": "gopher",
@@ -972,7 +980,7 @@
     "data": {
      "text": "Грызуны, ящерицы, птицы"
     },
-    "start": 259.883,
+    "start": 259.88,
     "end": 263.73
    },
    "scene": "gopher",
@@ -996,14 +1004,14 @@
   {
    "id": "gopher-04",
    "type": "external-image",
-   "motion": "push-in",
+   "motion": "pull-out",
    "dur": 6.12,
-   "source": "commons:File:Pituophis catenifer catenifer 156704492.jpg",
+   "source": "commons:File:USFWS Gopher snake (19151013815).jpg",
    "scene": "gopher",
    "n": 3,
    "start": 269.85,
    "end": 275.97,
-   "asset_id": "commons-pituophis-catenifer-catenifer-156704492"
+   "asset_id": "commons-usfws-gopher-snake-19151013815"
   },
   {
    "id": "gopher-05",
@@ -1017,7 +1025,7 @@
     "data": {
      "text": "Шипит, сплющивает голову, дрожит хвостом"
     },
-    "start": 276.587,
+    "start": 276.584,
     "end": 283.09
    },
    "scene": "gopher",
@@ -1054,12 +1062,12 @@
    "id": "results-02",
    "type": "image",
    "motion": "pull-out",
-   "dur": 5.37,
+   "dur": 5.36,
    "asset_id": "strike_bars",
    "scene": "results",
    "n": 1,
    "start": 295.6,
-   "end": 300.97
+   "end": 300.96
   },
   {
    "id": "swoop-01",
@@ -1081,8 +1089,8 @@
    "pick": 179860,
    "scene": "swoop",
    "n": 0,
-   "start": 300.97,
-   "end": 304.81
+   "start": 300.96,
+   "end": 304.8
   },
   {
    "id": "swoop-02",
@@ -1104,8 +1112,8 @@
    "pick": 209750,
    "scene": "swoop",
    "n": 1,
-   "start": 304.81,
-   "end": 308.65
+   "start": 304.8,
+   "end": 308.64
   },
   {
    "id": "swoop-03",
@@ -1123,20 +1131,20 @@
     "meadow birds",
     "pond reeds"
    ],
-   "dur": 6.65,
+   "dur": 6.66,
    "overlay": {
     "template": "lower-third",
     "cue": "Но в последний момент",
     "data": {
      "text": "Пикируют — но не касаются"
     },
-    "start": 309.245,
+    "start": 309.243,
     "end": 315.3
    },
    "pick": 104852,
    "scene": "swoop",
    "n": 2,
-   "start": 308.65,
+   "start": 308.64,
    "end": 315.3
   },
   {
@@ -1188,12 +1196,12 @@
     "meadow birds",
     "pond reeds"
    ],
-   "dur": 6.17,
+   "dur": 6.16,
    "pick": 72525,
    "scene": "timing",
    "n": 2,
    "start": 327.6,
-   "end": 333.77
+   "end": 333.76
   },
   {
    "id": "why_risk-01",
@@ -1217,14 +1225,14 @@
     "data": {
      "text": "Теория родительского вклада"
     },
-    "start": 333.77,
-    "end": 339.54
+    "start": 333.763,
+    "end": 339.53
    },
    "pick": 938,
    "scene": "why_risk",
    "n": 0,
-   "start": 333.77,
-   "end": 339.54
+   "start": 333.76,
+   "end": 339.53
   },
   {
    "id": "why_risk-02",
@@ -1245,8 +1253,8 @@
    "pick": 379274,
    "scene": "why_risk",
    "n": 1,
-   "start": 339.54,
-   "end": 345.32
+   "start": 339.53,
+   "end": 345.31
   },
   {
    "id": "why_risk-03",
@@ -1256,8 +1264,8 @@
    "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
    "scene": "why_risk",
    "n": 2,
-   "start": 345.32,
-   "end": 351.1,
+   "start": 345.31,
+   "end": 351.09,
    "asset_id": "commons-crotalus-oreganus-oreganus-448009988"
   },
   {
@@ -1275,11 +1283,11 @@
     "meadow birds",
     "pond reeds"
    ],
-   "dur": 5.77,
+   "dur": 5.78,
    "pick": 153530,
    "scene": "why_risk",
    "n": 3,
-   "start": 351.1,
+   "start": 351.09,
    "end": 356.87
   },
   {
@@ -1307,7 +1315,7 @@
      "text": "Лоусон: «пока не знаем»",
      "sub": "узнают опасность? или их останавливает гремучка, форма тела?"
     },
-    "start": 359.923,
+    "start": 359.921,
     "end": 363.36
    },
    "pick": 141781,
@@ -1413,7 +1421,7 @@
     "data": {
      "text": "Избегают еды, от которой заболели сородичи"
     },
-    "start": 389.938,
+    "start": 389.936,
     "end": 395.81
    },
    "pick": 260010,
@@ -1439,12 +1447,12 @@
     "meadow birds",
     "pond reeds"
    ],
-   "dur": 6.49,
+   "dur": 6.48,
    "pick": 346586,
    "scene": "mystery",
    "n": 6,
    "start": 395.81,
-   "end": 402.3
+   "end": 402.29
   },
   {
    "id": "squirrels-01",
@@ -1455,8 +1463,8 @@
    "caption": "Калифорнийский суслик",
    "scene": "squirrels",
    "n": 0,
-   "start": 402.3,
-   "end": 407.54,
+   "start": 402.29,
+   "end": 407.53,
    "asset_id": "commons-california-ground-squirrel-on-rock-pebble-beach-2-dllu"
   },
   {
@@ -1472,13 +1480,13 @@
     "data": {
      "text": "Калифорнийский суслик"
     },
-    "start": 408.358,
-    "end": 412.78
+    "start": 408.355,
+    "end": 412.77
    },
    "scene": "squirrels",
    "n": 1,
-   "start": 407.54,
-   "end": 412.78,
+   "start": 407.53,
+   "end": 412.77,
    "asset_id": "commons-otospermophilus-beecheyi"
   },
   {
@@ -1496,11 +1504,11 @@
     "meadow birds",
     "pond reeds"
    ],
-   "dur": 5.24,
+   "dur": 5.25,
    "pick": 3352,
    "scene": "squirrels",
    "n": 2,
-   "start": 412.78,
+   "start": 412.77,
    "end": 418.02
   },
   {
@@ -1578,12 +1586,12 @@
    "id": "robot-03",
    "type": "external-image",
    "motion": "pull-out",
-   "dur": 6.48,
+   "dur": 6.47,
    "source": "commons:File:Crotalus oreganus concolor 01.jpg",
    "scene": "robot",
    "n": 2,
    "start": 447.64,
-   "end": 454.12,
+   "end": 454.11,
    "asset_id": "commons-crotalus-oreganus-concolor-01"
   },
   {
@@ -1599,13 +1607,13 @@
     "data": {
      "text": "Перед гоферовой змеёй хвост не греют"
     },
-    "start": 456.379,
-    "end": 460.87
+    "start": 456.377,
+    "end": 460.86
    },
    "scene": "squirrels_choice",
    "n": 0,
-   "start": 454.12,
-   "end": 460.87,
+   "start": 454.11,
+   "end": 460.86,
    "asset_id": "commons-pituophis-catenifer-sayi-287396115"
   },
   {
@@ -1617,30 +1625,30 @@
    "caption": "Калифорнийский суслик",
    "scene": "squirrels_choice",
    "n": 1,
-   "start": 460.87,
-   "end": 467.62,
+   "start": 460.86,
+   "end": 467.61,
    "asset_id": "commons-2018-05-21-usa-ca-pacific-grove-dsc-5242-dxo"
   },
   {
    "id": "squirrels_choice-03",
    "type": "external-image",
-   "motion": "push-in",
+   "motion": "pan-left",
    "dur": 6.75,
-   "source": "commons:File:California Ground Squirrel on rock Pebble Beach dllu.jpg",
+   "source": "commons:File:CA Ground Squirrel on rock.jpg",
    "overlay": {
     "template": "lower-third",
     "cue": "умеют обезвреживать яд",
     "data": {
      "text": "Умеют обезвреживать яд гремучей змеи"
     },
-    "start": 471.526,
-    "end": 474.37
+    "start": 471.524,
+    "end": 474.36
    },
    "scene": "squirrels_choice",
    "n": 2,
-   "start": 467.62,
-   "end": 474.37,
-   "asset_id": "commons-california-ground-squirrel-on-rock-pebble-beach-dllu"
+   "start": 467.61,
+   "end": 474.36,
+   "asset_id": "commons-ca-ground-squirrel-on-rock"
   },
   {
    "id": "finale-01",
@@ -1662,8 +1670,8 @@
    "pick": 331588,
    "scene": "finale",
    "n": 0,
-   "start": 474.37,
-   "end": 480.82
+   "start": 474.36,
+   "end": 480.81
   },
   {
    "id": "finale-02",
@@ -1685,8 +1693,8 @@
    "pick": 20804,
    "scene": "finale",
    "n": 1,
-   "start": 480.82,
-   "end": 487.27
+   "start": 480.81,
+   "end": 487.26
   },
   {
    "id": "finale-03",
@@ -1708,8 +1716,8 @@
    "pick": 4378,
    "scene": "finale",
    "n": 2,
-   "start": 487.27,
-   "end": 493.72
+   "start": 487.26,
+   "end": 493.71
   },
   {
    "id": "finale-04",
@@ -1731,8 +1739,8 @@
    "pick": 64679,
    "scene": "finale",
    "n": 3,
-   "start": 493.72,
-   "end": 500.17
+   "start": 493.71,
+   "end": 500.16
   },
   {
    "id": "finale-05",
@@ -1754,8 +1762,8 @@
    "pick": 368712,
    "scene": "finale",
    "n": 4,
-   "start": 500.17,
-   "end": 506.62
+   "start": 500.16,
+   "end": 506.61
   },
   {
    "id": "finale-06",
@@ -1777,8 +1785,8 @@
    "pick": 188805,
    "scene": "finale",
    "n": 5,
-   "start": 506.62,
-   "end": 513.07
+   "start": 506.61,
+   "end": 513.06
   },
   {
    "id": "finale-07",
@@ -1800,8 +1808,8 @@
    "pick": 323231,
    "scene": "finale",
    "n": 6,
-   "start": 513.07,
-   "end": 519.52
+   "start": 513.06,
+   "end": 519.51
   },
   {
    "id": "finale-08",
@@ -1823,8 +1831,8 @@
    "pick": 4450,
    "scene": "finale",
    "n": 7,
-   "start": 519.52,
-   "end": 525.96
+   "start": 519.51,
+   "end": 525.95
   }
  ],
  "assets": {}
