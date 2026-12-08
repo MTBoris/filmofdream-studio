@@ -47,11 +47,21 @@
    "shots": [
     {
      "id": "hook_question-01",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "scorpion",
+     "queries": [
+      "milky way desert",
+      "scorpion sand",
+      "night sky stars",
+      "desert night",
+      "salt flat",
+      "andes volcano",
+      "milky way",
+      "desert landscape",
+      "atacama desert"
+     ],
      "dur": 3.45,
-     "source": "commons:File:Paruroctonus silvestrii 194874009.jpg",
-     "caption": "Скорпион у норы"
+     "pick": "pix:23567"
     },
     {
      "id": "hook_question-02",
@@ -382,11 +392,21 @@
     },
     {
      "id": "expedition-05",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "andes volcano",
+     "queries": [
+      "desert river",
+      "altiplano",
+      "andes mountains",
+      "desert night",
+      "scorpion",
+      "salt flat",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
      "dur": "rest",
-     "source": "commons:File:Paruroctonus becki 201160294.jpg",
-     "caption": "Скорпион в свете УФ-фонаря",
      "overlay": {
       "template": "lower-third",
       "cue": "ультрафиолетовыми фонарями",
@@ -394,7 +414,8 @@
        "text": "Поиск ночью",
        "sub": "с ультрафиолетовыми фонарями"
       }
-     }
+     },
+     "pick": "pix:258132"
     }
    ]
   },
@@ -452,8 +473,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.9,
-     "source": "commons:File:Paruroctonus becki 201160154.jpg",
-     "caption": "Не новый вид: похожий небольшой скорпион (Paruroctonus becki)",
+     "source": "commons:File:Paruroctonus silvestrii 194874009.jpg",
+     "caption": "Не новый вид: похожий скорпион (Paruroctonus silvestrii)",
      "label": "ДРУГОЙ ВИД",
      "overlay": {
       "template": "lower-third",
@@ -554,8 +575,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 7.09,
-     "source": "commons:File:Paruroctonus silvestrii 191070091.jpg",
-     "caption": "Последний сегмент хвоста — перед жалом",
+     "source": "commons:File:Emperor Scorpion Under UV Light.jpg",
+     "caption": "Хвост скорпиона под ультрафиолетом",
      "overlay": {
       "template": "lower-third",
       "cue": "последнего сегмента",
@@ -823,11 +844,22 @@
     },
     {
      "id": "why_glow-03",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "fireflies night",
+     "queries": [
+      "firefly",
+      "scorpion ultraviolet",
+      "desert night",
+      "scorpion",
+      "salt flat",
+      "andes volcano",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
      "dur": 4.41,
-     "source": "commons:File:Emperor Scorpion Under UV Light.jpg",
-     "caption": "Скорпион под ультрафиолетом"
+     "pick": "pix:2145"
     },
     {
      "id": "why_glow-04",
@@ -898,11 +930,20 @@
     },
     {
      "id": "eerie_facts-02",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "scorpion night",
+     "queries": [
+      "scorpion",
+      "scorpion ultraviolet",
+      "desert night",
+      "salt flat",
+      "andes volcano",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
      "dur": 5.34,
-     "source": "commons:File:Paruroctonus silvestrii (6120118449).jpg",
-     "caption": "Скорпион",
      "overlay": {
       "template": "lower-third",
       "cue": "только что сбросил",
@@ -910,23 +951,43 @@
        "text": "После линьки — почти не светится",
        "sub": "пока новый панцирь не затвердеет"
       }
-     }
+     },
+     "pick": "pix:227185"
     },
     {
      "id": "eerie_facts-03",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "scorpion ultraviolet",
+     "queries": [
+      "scorpion",
+      "scorpion night",
+      "desert night",
+      "salt flat",
+      "andes volcano",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
      "dur": 5.34,
-     "source": "commons:File:Scorpion Mom with babies.jpg",
-     "caption": "Самка с детёнышами на спине"
+     "pick": "pix:219754"
     },
     {
      "id": "eerie_facts-04",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "scorpion",
+     "queries": [
+      "scorpion night",
+      "scorpion ultraviolet",
+      "desert night",
+      "salt flat",
+      "andes volcano",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
      "dur": 5.34,
-     "source": "commons:File:Scorpion with babies in UV.jpg",
-     "caption": "Самка с детёнышами · ультрафиолет",
      "overlay": {
       "template": "ocean-fact",
       "cue": "двадцать пять",
@@ -935,7 +996,8 @@
        "label": "детёнышей · на спине матери 1–50 дней",
        "group": true
       }
-     }
+     },
+     "pick": "pix:32585"
     },
     {
      "id": "eerie_facts-05",
@@ -1431,8 +1493,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.89,
-     "source": "commons:File:Parioscorpio fossil.png",
-     "caption": "Parioscorpio venator · окаменелость (Wendruff et al.)",
+     "source": "commons:File:20211029 Parioscorpio venator.png",
+     "caption": "Parioscorpio venator · рисунок-реконструкция",
      "overlay": {
       "template": "lower-third",
       "cue": "четырёхсот тридцати",
@@ -1460,11 +1522,23 @@
     },
     {
      "id": "ancient-04",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "sea waves rocks",
+     "queries": [
+      "fossil",
+      "rock layers",
+      "fossil stone",
+      "desert night",
+      "scorpion",
+      "salt flat",
+      "andes volcano",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
      "dur": 6.89,
-     "source": "commons:File:20211029 Parioscorpio venator.png",
-     "caption": "Parioscorpio venator · рисунок-реконструкция"
+     "pick": "pix:186070"
     },
     {
      "id": "ancient-05",
