@@ -318,11 +318,20 @@
     },
     {
      "id": "marsh-03",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "blackbird reeds",
+     "queries": [
+      "cattail marsh",
+      "reeds wetland",
+      "wetland birds",
+      "marsh sunrise",
+      "blackbird",
+      "bird reeds",
+      "meadow birds",
+      "pond reeds"
+     ],
      "dur": 5.86,
-     "source": "commons:File:Red-Winged Black Bird Chicks (5884201569).jpg",
-     "caption": "Птенцы трупиала в гнезде"
+     "pick": "pix:346587"
     },
     {
      "id": "marsh-04",
@@ -815,9 +824,9 @@
     {
      "id": "gopher-04",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pull-out",
      "dur": 6.12,
-     "source": "commons:File:Pituophis catenifer catenifer 156704492.jpg"
+     "source": "commons:File:USFWS Gopher snake (19151013815).jpg"
     },
     {
      "id": "gopher-05",
@@ -1339,9 +1348,9 @@
     {
      "id": "squirrels_choice-03",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pan-left",
      "dur": "rest",
-     "source": "commons:File:California Ground Squirrel on rock Pebble Beach dllu.jpg",
+     "source": "commons:File:CA Ground Squirrel on rock.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "умеют обезвреживать яд",
