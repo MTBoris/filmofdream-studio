@@ -1,5 +1,35 @@
 # HANDOFF — Film of Dream (state on 2026-12-08)
 
+## Episode 013 «Светящийся скорпион» — uploaded UNLISTED (scheduled run, night 2026-12-07/08)
+- **Link: https://youtu.be/Q2Z_8DEe9ko** (unlisted, category 24, thumbnail set — checked by yt-check). Title: «Ночью в пустыне Атакама
+  загораются огоньки. Учёные подошли ближе — и нашли новый вид». Uploaded by `upload-built.yml` (run 47971382204) from the reviewed build
+  run **47966208061** (exactly the reviewed file). **Length 8:55.** Public status / schedule — only Boris.
+- **Suggested date: 2026-12-15, 14:00 UTC** (yt-check 2026-12-08: 004 → 12-08, 005 → 12-09, 007 → 12-10, 008 → 12-11, 010 → 12-12,
+  009 → 12-14 02:00; 12-13 is still free — 012 has no date yet, so 012 → 12-13 and 013 → 12-15 keeps one a day).
+- Topic: *Brachistosternus ascotan*, new scorpion from the Atacama Altiplano (PLOS ONE 2.12.2026) + why scorpions glow under UV
+  (Gaffin, Kloock), babies that do not glow yet, glowing fossils, Parioscorpio 437 Myr. Mood: eerie → amazing. 1047 words.
+  YouTube checked 2026-12-07 (EN/ES/RU): no video about the species; rejected topics are listed in `script.md`.
+- **Omni Flash: 2 clips × 7 s = $0.98** (night UV search — two people far away from behind; Silurian shore). **December total $2.94 of $30.**
+- Pictures: 36 Commons photos (ESO night skies of the Atacama, Valle de la Luna, Altiplano, Salar de Ascotán with the railway, Loa,
+  Ollagüe, UV scorpions, «juvenile scorpions don't fluoresce», Parioscorpio drawing, Waukesha Biota) + 56 Pixabay clips. Pixabay has
+  practically no scorpion video (2 clips: letterbox / prey), so every scorpion is a photo.
+- **Face detector:** 20 Commons pictures without any people were refused (false hits on scorpions) — among them the PLOS ONE figure
+  of *B. ascotan* itself and the paper's Loa distribution map. faces_ok was NOT used (it is reserved for PD portraits), so **the new
+  species is not shown** (lower-third with its name over a night sky; a code map instead of the paper map). If Boris agrees, a rule like
+  «faces_ok allowed for scientific figures/animal photos after a human-equivalent check of the contact sheet» would let the next
+  episodes show the actual animal.
+- Review (frame sheets every 2 s, 2 rendered builds): build 1 → out: open-pit mine ×2, concrete dam, «fireflies» clip with star trails
+  over a bridge, a clip with a black frame, a map of Chiapas (Commons «plate 01», not a fossil), tiny people on a coast, the
+  «other species» photo under the B. ascotan caption (blocklisted where stock). Build 2 checked: no faces close, no logos, no stings/prey,
+  no mines; subscribe #1 at 0:35, #2 at 8:46; REC labels are stamped by code on both reconstructions.
+- Known small things for Boris while watching: dark night clips at 0:42–0:46 (under the subscribe call), 4:12–4:18, 4:56–5:00,
+  8:16–8:20; Asian rice terraces under a night sky 5:56–6:02; Iceland waterfall under «окаменелости светятся» 5:12–5:20;
+  Monument-Valley-like buttes 7:56; caption «Хвост с жалом» is hidden under the lower-third at 3:08. ASR: «Миньо» → «миня» (1:54),
+  «Аскотан» → «скотан» (2:24), Latin names/«ПЛОС Уан»/«Фильм оф Дрим» heard as Latin — please listen.
+- Pipeline changes (PRs #111–#125): stock profile `andes-night`; realimg-search saves each query in `extra/<query>/` (parallel
+  searches); fill_meta third credit form (one line per author + licence with file names) and a stop on `<`/`>` (YouTube HTTP 400
+  invalidDescription on the first upload try); 8 clips blocklisted.
+
 ## Episode 012 «Птицы, которые знают, кого нельзя трогать» — uploaded UNLISTED (scheduled run, night 2026-12-07/08)
 - **Link: https://youtu.be/SiZpciruKsA** (unlisted, category 24 — checked with yt-check; thumbnail set). Uploaded by `upload-built.yml`
   from the reviewed build run **47958562123** (exactly the reviewed file). Public status / schedule — only Boris.
