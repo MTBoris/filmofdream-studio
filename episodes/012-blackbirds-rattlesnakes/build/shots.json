@@ -1632,7 +1632,7 @@
    "id": "squirrels_choice-03",
    "type": "external-image",
    "motion": "pan-left",
-   "dur": 6.75,
+   "dur": 6.76,
    "source": "commons:File:CA Ground Squirrel on rock.jpg",
    "overlay": {
     "template": "lower-third",
@@ -1640,13 +1640,13 @@
     "data": {
      "text": "Умеют обезвреживать яд гремучей змеи"
     },
-    "start": 471.524,
-    "end": 474.36
+    "start": 471.535,
+    "end": 474.37
    },
    "scene": "squirrels_choice",
    "n": 2,
    "start": 467.61,
-   "end": 474.36,
+   "end": 474.37,
    "asset_id": "commons-ca-ground-squirrel-on-rock"
   },
   {
@@ -1669,21 +1669,20 @@
    "pick": 331588,
    "scene": "finale",
    "n": 0,
-   "start": 474.36,
-   "end": 480.81
+   "start": 474.37,
+   "end": 480.82
   },
   {
    "id": "finale-02",
    "type": "external-image",
-   "motion": "push-in",
+   "motion": "pan-left",
    "dur": 6.45,
-   "source": "commons:File:Red-winged blackbird at Seedskadee National Wildlife Refuge (46504869475).jpg",
-   "caption": "Красноплечий трупиал",
+   "source": "commons:File:Courtship Display, Red-Winged Blackbird (34175006724).jpg",
    "scene": "finale",
    "n": 1,
-   "start": 480.81,
-   "end": 487.26,
-   "asset_id": "commons-red-winged-blackbird-at-seedskadee-national-wildlife-refuge-"
+   "start": 480.82,
+   "end": 487.27,
+   "asset_id": "commons-courtship-display-red-winged-blackbird-34175006724"
   },
   {
    "id": "finale-03",
@@ -1705,8 +1704,8 @@
    "pick": 4378,
    "scene": "finale",
    "n": 2,
-   "start": 487.26,
-   "end": 493.71
+   "start": 487.27,
+   "end": 493.72
   },
   {
    "id": "finale-04",
@@ -1728,20 +1727,31 @@
    "pick": 64679,
    "scene": "finale",
    "n": 3,
-   "start": 493.71,
-   "end": 500.16
+   "start": 493.72,
+   "end": 500.17
   },
   {
    "id": "finale-05",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "wetland birds",
+   "queries": [
+    "marsh sunrise",
+    "blackbird singing",
+    "cattail marsh",
+    "red-winged blackbird",
+    "blackbird reeds",
+    "reeds wetland",
+    "blackbird",
+    "bird reeds",
+    "meadow birds",
+    "pond reeds"
+   ],
    "dur": 6.45,
-   "source": "commons:File:Agelaius phoeniceus m display.jpg",
+   "pick": 218929,
    "scene": "finale",
    "n": 4,
-   "start": 500.16,
-   "end": 506.61,
-   "asset_id": "commons-agelaius-phoeniceus-m-display"
+   "start": 500.17,
+   "end": 506.62
   },
   {
    "id": "finale-06",
@@ -1763,8 +1773,8 @@
    "pick": 188805,
    "scene": "finale",
    "n": 5,
-   "start": 506.61,
-   "end": 513.06
+   "start": 506.62,
+   "end": 513.07
   },
   {
    "id": "finale-07",
@@ -1786,8 +1796,8 @@
    "pick": 323231,
    "scene": "finale",
    "n": 6,
-   "start": 513.06,
-   "end": 519.51
+   "start": 513.07,
+   "end": 519.52
   },
   {
    "id": "finale-08",
@@ -1797,8 +1807,8 @@
    "source": "commons:File:Red-winged blackbird singing (63493).jpg",
    "scene": "finale",
    "n": 7,
-   "start": 519.51,
-   "end": 525.95,
+   "start": 519.52,
+   "end": 525.96,
    "asset_id": "commons-red-winged-blackbird-singing-63493"
   }
  ],
