@@ -13,10 +13,32 @@
   "atacama desert"
  ],
  "shots": {
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Jewels of the Chilean night sky (uhd img 3623p-cc).jpg",
+   "caption": "Ночное небо Атакамы · ESO",
+   "motion": "pan-left"
+  },
   "hook-02": {
    "type": "external-image",
    "source": "commons:File:Hadogenes troglodytes under UV light.jpg",
    "caption": "Скорпион под ультрафиолетом"
+  },
+  "hook-03": {
+   "type": "external-image",
+   "source": "commons:File:Vaejovis sp. - UV.jpg",
+   "caption": "Скорпион под УФ-фонарём"
+  },
+  "hook_question-01": {
+   "type": "external-image",
+   "source": "commons:File:Giant Desert Hairy Scorpion (9403003820).jpg",
+   "caption": "Скорпион · обычный свет"
+  },
+  "atacama-01": {
+   "type": "external-image",
+   "source": "commons:File:Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 149.JPG",
+   "caption": "Долина Луны, пустыня Атакама",
+   "motion": "pan-right"
   },
   "atacama-02": {
    "type": "external-image",
@@ -24,10 +46,25 @@
    "caption": "Пустыня Атакама близ Каламы",
    "motion": "pan-right"
   },
+  "atacama-03": {
+   "type": "external-image",
+   "source": "commons:File:Duna Mayor, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 173-175 HDR.JPG",
+   "caption": "Атакама"
+  },
+  "atacama-04": {
+   "type": "external-image",
+   "source": "commons:File:Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 169.JPG",
+   "caption": "Соль и камень, Атакама"
+  },
   "altiplano-01": {
    "type": "external-image",
    "source": "commons:File:Catedrales de Tara, Chile, 2016-02-07, DD 62.JPG",
    "caption": "Чилийское Альтиплано"
+  },
+  "altiplano-02": {
+   "type": "external-image",
+   "source": "commons:File:Altiplano Landscape in the Andes, Chile.jpg",
+   "caption": "Альтиплано, Чили"
   },
   "altiplano-03": {
    "type": "external-image",
@@ -56,28 +93,61 @@
    "source": "commons:File:Volcán Paniri, Chile, 2016-02-09, DD 23.JPG",
    "caption": "Вулкан Панири, Чили"
   },
-  "glow_search-01": {
-   "type": "video",
-   "source": "veo:night_search",
-   "veo": {
-    "prompt": "Night on a high Andean volcanic plateau, dark volcanic rocks and sparse dry grass, two small figures far away seen from behind holding flashlights with violet ultraviolet light, a few tiny blue-green glowing points among the rocks, clear starry sky, slow forward camera drift, documentary style",
-    "seconds": 7
-   }
+  "expedition-04": {
+   "type": "external-image",
+   "source": "commons:File:Salar de Carcote, Chile, 2016-02-09, DD 53.JPG",
+   "caption": "Солончак Карсоте, Чили",
+   "motion": "pan-left"
+  },
+  "expedition-05": {
+   "type": "external-image",
+   "source": "commons:File:Arabian fat-tailed scorpion (Androctonus crassicauda) in UAQ desert.jpg",
+   "caption": "Скорпион в свете фонаря"
   },
   "glow_search-02": {
    "type": "external-image",
    "source": "commons:File:Scorpion (Parabuthus raudus) (UV Lighting) (6538400175).jpg",
    "caption": "Скорпион под ультрафиолетом"
   },
+  "glow_search-03": {
+   "type": "external-image",
+   "source": "commons:File:Night sky view over Licancabur (uhd img 3623pc-cc).jpg",
+   "caption": "Вулкан Ликанкабур ночью · ESO"
+  },
   "new_species-01": {
    "type": "external-image",
    "source": "commons:File:Brachistosternus ascotan, habitus. (A-B) Male, dorsal and ventral aspect. (C-D) Female, dorsal and ventral aspect.png",
    "caption": "Новый вид: самец и самка (PLOS ONE, 2026)"
   },
+  "new_species-02": {
+   "type": "external-image",
+   "source": "commons:File:Brachistosternus ehrenbergii (10.3897-evolsyst.3.37464) Figure 7.jpg",
+   "caption": "Brachistosternus ehrenbergii — другой вид того же рода"
+  },
+  "new_species-04": {
+   "type": "external-image",
+   "source": "commons:File:Andean Flamingos Laguna Colorada Bolivia Luca Galuzzi 2006.jpg",
+   "caption": "Юг Боливии, лагуна Колорада"
+  },
+  "tail-01": {
+   "type": "external-image",
+   "source": "commons:File:Scorpion, Arkansas, FT, curl 2016-05-10-16.15 (26458167214).jpg",
+   "caption": "Скорпион · фото USGS"
+  },
   "tail-02": {
    "type": "external-image",
    "source": "commons:File:Scorpion's metasoma \"tail\" under UV light.jpg",
    "caption": "Хвост скорпиона: обычный свет и ультрафиолет"
+  },
+  "tail-03": {
+   "type": "external-image",
+   "source": "commons:File:FAT TAILED SCORPION (KUWAIT SALMI DESERT).jpg",
+   "caption": "Хвост с жалом"
+  },
+  "tail-04": {
+   "type": "external-image",
+   "source": "commons:File:FCAB GT22CU-3 2402 and 2401 at Cebollar.jpg",
+   "caption": "Солончак Аскотан"
   },
   "tiny_home-01": {
    "type": "external-image",
@@ -89,28 +159,70 @@
    "source": "commons:File:Volcán de Ollagüe, Chile, 2016-02-09, DD 72.JPG",
    "caption": "Вулкан Ольягуэ"
   },
+  "tiny_home-03": {
+   "type": "external-image",
+   "source": "commons:File:Salar de Carcote, Chile, 2016-02-09, DD 64.JPG",
+   "caption": "Солончаки Альтиплано"
+  },
   "tiny_home-04": {
    "type": "external-image",
    "source": "commons:File:Vista del volcán de Ollagüe desde Ollagüe, Chile, 2016-02-09, DD 79.JPG",
    "caption": "Посёлок Ольягуэ"
+  },
+  "tiny_home-06": {
+   "type": "external-image",
+   "source": "commons:File:Laguna Miscanti, Chile, 2016-02-08, DD 32.JPG",
+   "caption": "Альтиплано, север Чили"
+  },
+  "why_glow-01": {
+   "type": "external-image",
+   "source": "commons:File:Vaejovis sp. - (UV).jpg",
+   "caption": "Скорпион под ультрафиолетом"
   },
   "why_glow-03": {
    "type": "external-image",
    "source": "commons:File:Scorpion euscorpius carpathicus vis-uv.jpg",
    "caption": "Один скорпион: обычный свет и ультрафиолет"
   },
+  "why_glow-04": {
+   "type": "external-image",
+   "source": "commons:File:Scorpion, Arkansas, FT, claw 2016-05-10-16.05 (26495470074).jpg",
+   "caption": "Панцирь скорпиона · фото USGS"
+  },
+  "why_glow-05": {
+   "type": "external-image",
+   "source": "commons:File:Asian forest scorpion in Khao Yai National Park.JPG",
+   "caption": "Панцирь скорпиона"
+  },
+  "eerie_facts-02": {
+   "type": "external-image",
+   "source": "commons:File:Buthus ibericus.jpg",
+   "caption": "Скорпион"
+  },
+  "eerie_facts-03": {
+   "type": "external-image",
+   "source": "commons:File:Scorpion Fluorescence.jpg",
+   "caption": "Самка с детёнышами на спине"
+  },
+  "eerie_facts-04": {
+   "type": "external-image",
+   "source": "commons:File:Scorpion Litter (1).JPG",
+   "caption": "Детёныши на спине матери"
+  },
+  "eerie_facts-05": {
+   "type": "external-image",
+   "source": "commons:File:Juvenile Scorpions Don't Fluoresce.jpg",
+   "caption": "Под ультрафиолетом: мать светится, детёныши — нет"
+  },
   "eerie_facts-06": {
    "type": "external-image",
    "source": "commons:File:Notable fossil scorpion species Dunlop Garwood 2024.png",
    "caption": "Ископаемые скорпионы (Dunlop & Garwood, 2024)"
   },
-  "ancient-01": {
-   "type": "video",
-   "source": "veo:silurian_shore",
-   "veo": {
-    "prompt": "A barren rocky coastline about 437 million years ago: shallow warm tide pool at the base of a dark island cliff, no plants and no trees on land, grey sky, gentle waves, slow camera drift, documentary style",
-    "seconds": 7
-   }
+  "kloock-03": {
+   "type": "external-image",
+   "source": "commons:File:Scorpion found below stone.jpg",
+   "caption": "Скорпион в укрытии под камнем"
   },
   "ancient-02": {
    "type": "external-image",
@@ -120,15 +232,80 @@
   "ancient-03": {
    "type": "external-image",
    "source": "commons:File:Waukesha Biota.jpg",
-   "caption": "Рисунок-реконструкция: жизнь в силурийском море (Висконсин)"
+   "caption": "Рисунок-реконструкция: силурийское море (Висконсин)"
   },
   "ancient-04": {
    "type": "external-image",
    "source": "commons:File:20211029 Parioscorpio venator.png",
    "caption": "Parioscorpio venator · рисунок-реконструкция"
+  },
+  "survivors-02": {
+   "type": "external-image",
+   "source": "commons:File:Scorpiones-01.jpg",
+   "caption": "Разные виды скорпионов"
+  },
+  "glow_search-01": {
+   "type": "video",
+   "source": "veo:night_search",
+   "veo": {
+    "prompt": "Night on a high Andean volcanic plateau, dark volcanic rocks and sparse dry grass, two small figures far away seen from behind holding flashlights with violet ultraviolet light, a few tiny blue-green glowing points among the rocks, clear starry sky, slow forward camera drift, documentary style",
+    "seconds": 7
+   }
+  },
+  "ancient-01": {
+   "type": "video",
+   "source": "veo:silurian_shore",
+   "veo": {
+    "prompt": "A barren rocky coastline about 437 million years ago: shallow warm tide pool at the base of a dark island cliff, no plants and no trees on land, grey sky, gentle waves, slow camera drift, documentary style",
+    "seconds": 7
+   }
   }
  },
- "picks": {},
+ "picks": {
+  "hook_question-02": "pix:232408",
+  "hook_question-03": "pix:1099",
+  "hook_question-04": "pix:35304",
+  "hook_question-05": "pix:50",
+  "atacama-05": "pix:203504",
+  "expedition-01": "pix:9392",
+  "new_species-03": "pix:128114",
+  "new_species-05": "pix:128689",
+  "tail-05": "pix:1096",
+  "tiny_home-05": "pix:89835",
+  "tiny_home-07": "pix:35366",
+  "why_glow-02": "pix:49",
+  "why_glow-06": "pix:49827",
+  "eerie_facts-01": "pix:44703",
+  "eerie_facts-07": "pix:313795",
+  "theories-01": "pix:218016",
+  "theories-02": "pix:122777",
+  "theories-03": "pix:205561",
+  "theories-04": "pix:98395",
+  "gaffin-01": "pix:7215",
+  "gaffin-02": "pix:1407",
+  "gaffin-03": "pix:22555",
+  "gaffin-04": "pix:119213",
+  "experiment-01": "pix:128663",
+  "experiment-02": "pix:284557",
+  "experiment-03": "pix:73517",
+  "experiment-04": "pix:212579",
+  "experiment-05": "pix:304330",
+  "kloock-01": "pix:53315",
+  "kloock-02": "pix:146324",
+  "kloock-04": "pix:137113",
+  "kloock-05": "pix:1040",
+  "ancient-05": "pix:221870",
+  "survivors-01": "pix:2266",
+  "survivors-03": "pix:62816",
+  "survivors-04": "pix:220944",
+  "finale-01": "pix:362806",
+  "finale-02": "pix:135425",
+  "finale-03": "pix:181014",
+  "finale-04": "pix:375594",
+  "finale-05": "pix:35419",
+  "finale-06": "pix:137617",
+  "finale-07": "pix:300187"
+ },
  "scenes": {
   "hook": {
    "queries": [
@@ -590,26 +767,19 @@
    ],
    "overlays": [
     {
-     "template": "ocean-timeline",
+     "template": "lower-third",
      "cue": "четырёхсот тридцати",
      "data": {
-      "events": [
-       {
-        "date": "437 млн лет",
-        "label": "Parioscorpio venator",
-        "cue": "четырёхсот тридцати"
-       },
-       {
-        "date": "1985",
-        "label": "раскопали в Висконсине",
-        "cue": "восемьдесят пятом"
-       },
-       {
-        "date": "2020",
-        "label": "описали",
-        "cue": "молодой исследователь"
-       }
-      ]
+      "text": "≈437 млн лет · Parioscorpio venator",
+      "sub": "Висконсин, США"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "восемьдесят пятом",
+     "data": {
+      "text": "1985 — раскопали",
+      "sub": "больше 30 лет пролежали в музее"
      }
     },
     {
