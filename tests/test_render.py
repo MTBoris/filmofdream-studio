@@ -114,3 +114,4 @@ def test_fill_meta_grouped_credits_when_still_too_long(tmp_path):
     assert desc.count("Diego Delso, CC BY-SA 4.0: ") == 1
     assert "Salar_de_Ascotán_DD_0.JPG; Salar_de_Ascotán_DD_1.JPG" in desc
     assert "Fossil (USGS)" in desc
+    assert "<" not in desc and ">" not in desc
