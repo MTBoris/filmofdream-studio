@@ -86,7 +86,8 @@
       "data": {
        "text": "Гремучих змей здесь почти нет с XIX века"
       }
-     }
+     },
+     "pick": "pix:400"
     },
     {
      "id": "hook_question-03",
@@ -104,7 +105,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.18
+     "dur": 6.18,
+     "pick": "pix:28809"
     },
     {
      "id": "hook_question-04",
@@ -122,7 +124,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.18
+     "dur": 6.18,
+     "pick": "pix:180929"
     },
     {
      "id": "hook_question-05",
@@ -140,7 +143,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:31876"
     }
    ]
   },
@@ -189,7 +193,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 5.72
+     "dur": 5.72,
+     "pick": "pix:209749"
     },
     {
      "id": "meet-04",
@@ -208,7 +213,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 5.72
+     "dur": 5.72,
+     "pick": "pix:204337"
     },
     {
      "id": "meet-05",
@@ -236,7 +242,8 @@
        "group": false,
        "label": "птиц"
       }
-     }
+     },
+     "pick": "pix:9819"
     },
     {
      "id": "meet-06",
@@ -262,7 +269,8 @@
       "data": {
        "text": "Самцы прилетают на месяц раньше самок"
       }
-     }
+     },
+     "pick": "pix:346590"
     }
    ]
   },
@@ -291,7 +299,8 @@
       "data": {
        "text": "Болота · рогоз · камыш"
       }
-     }
+     },
+     "pick": "pix:211725"
     },
     {
      "id": "marsh-02",
@@ -338,7 +347,8 @@
        "group": false,
        "label": "самок у одного самца"
       }
-     }
+     },
+     "pick": "pix:342307"
     }
    ]
   },
@@ -348,21 +358,11 @@
    "shots": [
     {
      "id": "defenders-01",
-     "type": "stock",
-     "query": "blackbird flying",
-     "queries": [
-      "bird chasing",
-      "horses meadow",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
-     "dur": 5.76
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.76,
+     "source": "commons:File:Flying Red Winged Blackbirds 1.jpg",
+     "caption": "Трупиалы в полёте"
     },
     {
      "id": "defenders-02",
@@ -387,7 +387,8 @@
       "data": {
        "text": "До ¼ дня — охрана участка"
       }
-     }
+     },
+     "pick": "pix:300126"
     },
     {
      "id": "defenders-03",
@@ -412,7 +413,8 @@
       "data": {
        "text": "Пикируют даже на лошадей"
       }
-     }
+     },
+     "pick": "pix:239034"
     }
    ]
   },
@@ -437,23 +439,11 @@
     },
     {
      "id": "enemies-02",
-     "type": "stock",
-     "query": "ground squirrel",
-     "queries": [
-      "jay bird",
-      "wren",
-      "snake grass",
-      "bird nest eggs",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
-     "dur": 5.06
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.06,
+     "source": "commons:File:CA Ground Squirrel on rock.jpg",
+     "caption": "Суслик"
     },
     {
      "id": "enemies-03",
@@ -520,7 +510,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 5.66
+     "dur": 5.66,
+     "pick": "pix:111135"
     },
     {
      "id": "enemies-08",
@@ -540,7 +531,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:121372"
     }
    ]
   },
@@ -607,7 +599,8 @@
       "data": {
        "text": "Шелби Лоусон · Университет штата Орегон"
       }
-     }
+     },
+     "pick": "pix:184005"
     },
     {
      "id": "team-02",
@@ -623,7 +616,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 3.91
+     "dur": 3.91,
+     "pick": "pix:180757"
     },
     {
      "id": "team-03",
@@ -646,7 +640,8 @@
       "data": {
        "text": "Behavioral Ecology · 2026"
       }
-     }
+     },
+     "pick": "pix:346583"
     }
    ]
   },
@@ -711,7 +706,8 @@
        "text": "Десятки гнёзд",
        "sub": "½ с яйцами · ½ с птенцами"
       }
-     }
+     },
+     "pick": "pix:81451"
     },
     {
      "id": "experiment-06",
@@ -728,7 +724,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.38
+     "dur": 6.38,
+     "pick": "pix:929"
     },
     {
      "id": "experiment-07",
@@ -745,7 +742,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:3443"
     }
    ]
   },
@@ -771,20 +769,11 @@
     },
     {
      "id": "gopher-02",
-     "type": "stock",
-     "query": "snake",
-     "queries": [
-      "snake grass",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.12,
+     "source": "commons:File:Pituophis catenifer sayi 287396115.jpg",
+     "caption": "Гоферова змея (подвид — бычья змея)",
      "overlay": {
       "template": "lower-third",
       "cue": "Она охотится на грызунов",
@@ -795,20 +784,10 @@
     },
     {
      "id": "gopher-03",
-     "type": "stock",
-     "query": "snake grass",
-     "queries": [
-      "snake",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
-     "dur": 6.12
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.12,
+     "source": "commons:File:Bullsnake (Pituophis catenifer sayi).jpg"
     },
     {
      "id": "gopher-04",
@@ -882,7 +861,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 3.84
+     "dur": 3.84,
+     "pick": "pix:179860"
     },
     {
      "id": "swoop-02",
@@ -900,7 +880,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 3.84
+     "dur": 3.84,
+     "pick": "pix:209750"
     },
     {
      "id": "swoop-03",
@@ -925,7 +906,8 @@
       "data": {
        "text": "Пикируют — но не касаются"
       }
-     }
+     },
+     "pick": "pix:104852"
     }
    ]
   },
@@ -956,7 +938,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.15
+     "dur": 6.15,
+     "pick": "pix:40263"
     },
     {
      "id": "timing-03",
@@ -973,7 +956,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:72525"
     }
    ]
   },
@@ -1003,7 +987,8 @@
       "data": {
        "text": "Теория родительского вклада"
       }
-     }
+     },
+     "pick": "pix:938"
     },
     {
      "id": "why_risk-02",
@@ -1020,24 +1005,15 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 5.78
+     "dur": 5.78,
+     "pick": "pix:379274"
     },
     {
      "id": "why_risk-03",
-     "type": "stock",
-     "query": "blackbird",
-     "queries": [
-      "bird feeding chicks",
-      "rattlesnake rattle",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
-     "dur": 5.78
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 5.78,
+     "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg"
     },
     {
      "id": "why_risk-04",
@@ -1054,7 +1030,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:153530"
     }
    ]
   },
@@ -1087,7 +1064,8 @@
        "text": "Лоусон: «пока не знаем»",
        "sub": "узнают опасность? или их останавливает гремучка, форма тела?"
       }
-     }
+     },
+     "pick": "pix:141781"
     },
     {
      "id": "mystery-02",
@@ -1106,26 +1084,15 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.49
+     "dur": 6.49,
+     "pick": "pix:218933"
     },
     {
      "id": "mystery-03",
-     "type": "stock",
-     "query": "blackbird flock",
-     "queries": [
-      "blackbird singing",
-      "rattlesnake",
-      "marsh sunset",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
-     "dur": 6.49
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.49,
+     "source": "commons:File:USFWS Gopher snake (19151013815).jpg"
     },
     {
      "id": "mystery-04",
@@ -1144,26 +1111,16 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.49
+     "dur": 6.49,
+     "pick": "pix:233907"
     },
     {
      "id": "mystery-05",
-     "type": "stock",
-     "query": "blackbird singing",
-     "queries": [
-      "rattlesnake",
-      "blackbird flock",
-      "marsh sunset",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
-     "dur": 6.49
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.49,
+     "source": "commons:File:Rattlesnake rattler with centimeter scale.jpg",
+     "caption": "Гремучка — погремушка на хвосте"
     },
     {
      "id": "mystery-06",
@@ -1189,7 +1146,8 @@
       "data": {
        "text": "Избегают еды, от которой заболели сородичи"
       }
-     }
+     },
+     "pick": "pix:260010"
     },
     {
      "id": "mystery-07",
@@ -1208,7 +1166,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:346586"
     }
    ]
   },
@@ -1236,24 +1195,15 @@
       "data": {
        "text": "Калифорнийский суслик"
       }
-     }
+     },
+     "pick": "pix:3352"
     },
     {
      "id": "squirrels-03",
-     "type": "stock",
-     "query": "ground squirrel",
-     "queries": [
-      "squirrel tail",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": "rest",
+     "source": "commons:File:Otospermophilus beecheyi Stanford April 2011 002.jpg"
     }
    ]
   },
@@ -1314,24 +1264,15 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.46
+     "dur": 6.46,
+     "pick": "pix:379273"
     },
     {
      "id": "robot-03",
-     "type": "stock",
-     "query": "rattlesnake",
-     "queries": [
-      "ground squirrel",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": "rest",
+     "source": "commons:File:Crotalus oreganus.jpg"
     }
    ]
   },
@@ -1341,20 +1282,11 @@
    "shots": [
     {
      "id": "squirrels_choice-01",
-     "type": "stock",
-     "query": "ground squirrel",
-     "queries": [
-      "squirrel meadow",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
+     "type": "external-image",
+     "motion": "pull-out",
      "dur": 6.75,
+     "source": "commons:File:Pituophis catenifer sayi 287396115.jpg",
+     "caption": "Гоферова змея",
      "overlay": {
       "template": "lower-third",
       "cue": "Перед гоферовой змеёй",
@@ -1365,37 +1297,18 @@
     },
     {
      "id": "squirrels_choice-02",
-     "type": "stock",
-     "query": "squirrel meadow",
-     "queries": [
-      "ground squirrel",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
-     "dur": 6.75
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.75,
+     "source": "commons:File:2018-05-21 USA, CA, Pacific Grove DSC 5242 DxO.jpg",
+     "caption": "Калифорнийский суслик"
     },
     {
      "id": "squirrels_choice-03",
-     "type": "stock",
-     "query": "ground squirrel",
-     "queries": [
-      "squirrel meadow",
-      "cattail marsh",
-      "reeds wetland",
-      "wetland birds",
-      "marsh sunrise",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": "rest",
+     "source": "commons:File:Otospermophilus beecheyi.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "умеют обезвреживать яд",
@@ -1426,7 +1339,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.45
+     "dur": 6.45,
+     "pick": "pix:331588"
     },
     {
      "id": "finale-02",
@@ -1444,7 +1358,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.45
+     "dur": 6.45,
+     "pick": "pix:20804"
     },
     {
      "id": "finale-03",
@@ -1462,7 +1377,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.45
+     "dur": 6.45,
+     "pick": "pix:4378"
     },
     {
      "id": "finale-04",
@@ -1480,7 +1396,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.45
+     "dur": 6.45,
+     "pick": "pix:64679"
     },
     {
      "id": "finale-05",
@@ -1498,7 +1415,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.45
+     "dur": 6.45,
+     "pick": "pix:368712"
     },
     {
      "id": "finale-06",
@@ -1516,7 +1434,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.45
+     "dur": 6.45,
+     "pick": "pix:188805"
     },
     {
      "id": "finale-07",
@@ -1534,7 +1453,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 6.45
+     "dur": 6.45,
+     "pick": "pix:323231"
     },
     {
      "id": "finale-08",
@@ -1552,7 +1472,8 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:4450"
     }
    ]
   }
