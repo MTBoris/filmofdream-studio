@@ -1386,10 +1386,9 @@
     {
      "id": "finale-02",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pan-left",
      "dur": 6.45,
-     "source": "commons:File:Red-winged blackbird at Seedskadee National Wildlife Refuge (46504869475).jpg",
-     "caption": "Красноплечий трупиал"
+     "source": "commons:File:Courtship Display, Red-Winged Blackbird (34175006724).jpg"
     },
     {
      "id": "finale-03",
@@ -1431,10 +1430,22 @@
     },
     {
      "id": "finale-05",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "wetland birds",
+     "queries": [
+      "marsh sunrise",
+      "blackbird singing",
+      "cattail marsh",
+      "red-winged blackbird",
+      "blackbird reeds",
+      "reeds wetland",
+      "blackbird",
+      "bird reeds",
+      "meadow birds",
+      "pond reeds"
+     ],
      "dur": 6.45,
-     "source": "commons:File:Agelaius phoeniceus m display.jpg"
+     "pick": "pix:218929"
     },
     {
      "id": "finale-06",
