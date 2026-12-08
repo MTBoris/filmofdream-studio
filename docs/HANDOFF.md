@@ -22,7 +22,7 @@
 - Review (frame sheets every 2 s, 2 rendered builds): build 1 (48155759650) → Wallace portrait cropped to a headless body (new
   `focus_y` key for tall pictures, PR #133), Tanimbar map crop lost Fordata, 5 overlays on screen < 2.5 s, cuscus shown before it is
   named. Build 2 checked: no people close (two tiny paddlers far away in the raft reconstruction), no logos, no hunting/meat/dead
-  animals, no zoo fences; subscribe #1 ≈ 0:44–0:55, #2 in the finale (≈ 8:35).
+  animals, no zoo fences; subscribe #1: the sentence starts ≈ 0:45, the word «подпишитесь» at 0:51 (a little after the 30–45 s target), #2 at 8:38.
 - Known small things for Boris while watching: «Раскопки под скальным навесом» at 1:19 is another rock shelter (South Africa, captioned
   so); Thai/Chinese limestone and karst stock at 0:06, 1:16, 4:38 (no captions); a goat clip under «точно не коза» (on purpose);
   dig scene uses generic cliffs/caves. ASR: «Фильм оф Дрим» heard as Latin (0:52), «Кахарудин» → «кохоругин» (1:18, 1:57),
