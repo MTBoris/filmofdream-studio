@@ -1,4 +1,33 @@
-# HANDOFF — Film of Dream (state on 2026-12-08)
+# HANDOFF — Film of Dream (state on 2026-12-08, evening)
+
+## Episode 014 «Валлаби, которых везли через море» — uploaded UNLISTED (scheduled run, 2026-12-08 evening)
+- **Link: https://youtu.be/h_n9YIgfvFI** (unlisted, category 24 — checked by yt-check; thumbnail set). Title: «42 000 лет назад люди
+  взяли валлаби в плавание. Археологи до сих пор спорят зачем». Uploaded by `upload-built.yml` from the reviewed build run
+  **48166499518** (exactly the reviewed file). **Length 8:46** (1039 words). Public status / schedule — only Boris.
+- **Suggested date: 2026-12-16, 14:00 UTC** — the next day after the last scheduled one (yt-check 2026-12-08 22:20 UTC: 005 → 12-09,
+  007 → 12-10, 008 → 12-11, 010 → 12-12, 009 → 12-14 02:00, 012 → 12-14 14:00, 013 → 12-15 14:00). Note: **12-13 is still free**.
+- Topic: Science 3.12.2026 (Kaharudin et al., cover): live agile wallabies and pademelons carried by people across 100+ km of sea to
+  Fordata (Tanimbar) ≈42 000 years ago — the oldest known animal transport by sea. Around it: «this is definitely not a goat», Sahul,
+  Wallace line, a wallaby rescued 6.2 km out at sea, cuscuses and boars, «living larder» vs «pets» (Brumm), Bradshaw's doubt,
+  wallabies on Oahu (1916) and Lambay. Mood: funny → touching (after mysterious 012 and eerie 013). Facts and sources: `script.md`.
+- YouTube checked 2026-12-08 (EN/RU/ID): only 2 English Shorts, no long video in any language. Rejected topics are in `script.md`.
+- **Omni Flash: 2 clips × 7 s = $0.98** (raft with wallabies at dawn, two people far away paddling; wallaby on a forested limestone
+  island). Both labelled РЕКОНСТРУКЦИЯ. **December total $3.92 of $30.**
+- Pictures: 21 Commons/NASA pictures (MODIS Yamdena and Timor Sea, ISS Northern Territory, agile wallabies, red-legged pademelons,
+  Wallace portrait + Wallace's own map (PD), Lombok Strait, cuscus, New Ireland engraving, rock wallaby, Lambay from the air) + 69
+  Pixabay clips (new stock profile `wallaby-islands`).
+- **Face detector:** 13 Commons pictures without people were refused (false hits on wallabies, pademelons, cuscuses, a map of the
+  Wallace line, an ISS photo, a relief map) — among them the photo of a wallaby on Lambay itself. Replaced; faces_ok not used. The
+  same proposal as in 013 stands: a rule for animal photos would let the real animals be shown.
+- Review (frame sheets every 2 s, 2 rendered builds): build 1 (48155759650) → Wallace portrait cropped to a headless body (new
+  `focus_y` key for tall pictures, PR #133), Tanimbar map crop lost Fordata, 5 overlays on screen < 2.5 s, cuscus shown before it is
+  named. Build 2 checked: no people close (two tiny paddlers far away in the raft reconstruction), no logos, no hunting/meat/dead
+  animals, no zoo fences; subscribe #1 ≈ 0:44–0:55, #2 in the finale (≈ 8:35).
+- Known small things for Boris while watching: «Раскопки под скальным навесом» at 1:19 is another rock shelter (South Africa, captioned
+  so); Thai/Chinese limestone and karst stock at 0:06, 1:16, 4:38 (no captions); a goat clip under «точно не коза» (on purpose);
+  dig scene uses generic cliffs/caves. ASR: «Фильм оф Дрим» heard as Latin (0:52), «Кахарудин» → «кохоругин» (1:18, 1:57),
+  «Арафурским» → «эрафурским» (1:07), «Бали» → «баль» (3:36) — please listen.
+- Pipeline: stock profile `wallaby-islands` (#128), `focus_y` for external images (#133, test), picks in #130–#134.
 
 ## Episode 013 «Светящийся скорпион» — uploaded UNLISTED (scheduled run, night 2026-12-07/08)
 - **Link: https://youtu.be/Q2Z_8DEe9ko** (unlisted, category 24, thumbnail set — checked by yt-check). Title: «Ночью в пустыне Атакама
