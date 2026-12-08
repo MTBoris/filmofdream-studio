@@ -300,13 +300,13 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 5.5,
-   "source": "commons:File:Peta Kepulauan Tanimbar - Map of Tanimbar Islands.jpg",
-   "caption": "Острова Танимбар · Фордата — на северо-востоке",
+   "source": "commons:File:Banda Sea Islands Moist Deciduous Forests Ecoregion - Relief Map Zoom.png",
+   "caption": "Острова на востоке Индонезии · рельефная карта",
    "scene": "islands",
    "n": 1,
    "start": 63.41,
    "end": 68.91,
-   "asset_id": "commons-peta-kepulauan-tanimbar-map-of-tanimbar-islands"
+   "asset_id": "commons-banda-sea-islands-moist-deciduous-forests-ecoregion-relief-m"
   },
   {
    "id": "islands-03",
@@ -651,7 +651,7 @@
      "text": "Проворный валлаби · Notamacropus agilis",
      "sub": "самцы до 27 кг · север Австралии, юг Новой Гвинеи"
     },
-    "start": 130.431,
+    "start": 130.432,
     "end": 135.51
    },
    "scene": "species",
@@ -697,7 +697,7 @@
      "text": "Падемелон · Thylogale",
      "sub": "краснолапый падемелон: 2,5–7 кг · дождевые леса"
     },
-    "start": 141.8,
+    "start": 141.801,
     "end": 148.02
    },
    "scene": "species",
@@ -771,7 +771,7 @@
     "tropical forest",
     "sunset sea"
    ],
-   "dur": 6.06,
+   "dur": 6.05,
    "overlay": {
     "template": "ocean-fact",
     "cue": "до ста двадцати",
@@ -781,14 +781,14 @@
      "group": false,
      "unit": "м"
     },
-    "start": 169.608,
-    "end": 173.81
+    "start": 169.609,
+    "end": 173.8
    },
    "pick": 22619,
    "scene": "sahul",
    "n": 1,
    "start": 167.75,
-   "end": 173.81
+   "end": 173.8
   },
   {
    "id": "sahul-03",
@@ -815,13 +815,13 @@
      "sub": "Австралия + Новая Гвинея + острова Ару"
     },
     "start": 176.855,
-    "end": 179.87
+    "end": 179.86
    },
    "pick": 135658,
    "scene": "sahul",
    "n": 2,
-   "start": 173.81,
-   "end": 179.87
+   "start": 173.8,
+   "end": 179.86
   },
   {
    "id": "sahul-04",
@@ -847,14 +847,14 @@
      "text": "≥ 65 000 лет назад",
      "sub": "люди приходят на Сахул из Азии"
     },
-    "start": 181.225,
-    "end": 184.9
+    "start": 181.226,
+    "end": 184.89
    },
    "pick": 74888,
    "scene": "sahul",
    "n": 3,
-   "start": 179.87,
-   "end": 184.9
+   "start": 179.86,
+   "end": 184.89
   },
   {
    "id": "sahul-05",
@@ -865,8 +865,8 @@
    "caption": "Тимор и север Австралии · NASA",
    "scene": "sahul",
    "n": 4,
-   "start": 184.9,
-   "end": 189.93,
+   "start": 184.89,
+   "end": 189.92,
    "asset_id": "commons-timor-sea-modis-2019-09-02"
   },
   {
@@ -885,7 +885,7 @@
     "tropical forest",
     "sunset sea"
    ],
-   "dur": 5.01,
+   "dur": 5.02,
    "overlay": {
     "template": "lower-third",
     "cue": "больше ста километров",
@@ -893,13 +893,13 @@
      "text": "> 100 км открытой глубокой воды",
      "sub": "между Сахулом и Танимбаром"
     },
-    "start": 191.111,
+    "start": 191.112,
     "end": 194.94
    },
    "pick": 19368,
    "scene": "sahul",
    "n": 5,
-   "start": 189.93,
+   "start": 189.92,
    "end": 194.94
   },
   {
@@ -909,6 +909,7 @@
    "dur": 6.48,
    "source": "commons:File:Alfred-Russel-Wallace-c1895.jpg",
    "faces_ok": "public-domain portrait of the historical naturalist A. R. Wallace (c. 1895)",
+   "focus_y": 0.08,
    "caption": "Альфред Рассел Уоллес",
    "overlay": {
     "template": "lower-third",
@@ -916,7 +917,7 @@
     "data": {
      "text": "Альфред Рассел Уоллес · 1859"
     },
-    "start": 197.295,
+    "start": 197.296,
     "end": 201.42
    },
    "scene": "wallace",
@@ -975,7 +976,7 @@
      "text": "Ломбокский пролив · ≈35 км",
      "sub": "граница между Бали и Ломбоком"
     },
-    "start": 214.979,
+    "start": 214.98,
     "end": 221.67
    },
    "scene": "wallace",
@@ -1046,7 +1047,7 @@
      "text": "Валлаби плохо плавают",
      "sub": "известны заплывы ≈10 км"
     },
-    "start": 235.893,
+    "start": 235.894,
     "end": 238.9
    },
    "pick": 175024,
@@ -1164,7 +1165,7 @@
      "group": true,
      "unit": "км"
     },
-    "start": 257.221,
+    "start": 257.222,
     "end": 260.24
    },
    "pick": 338904,
@@ -1221,7 +1222,7 @@
      "text": "≈42 000 лет назад",
      "sub": "радиоуглерод · самые ранние следы людей на Фордате"
     },
-    "start": 265.702,
+    "start": 265.703,
     "end": 271.22
    },
    "pick": 221870,
@@ -1277,7 +1278,7 @@
      "text": "Люди здесь — до ≈34 000 лет назад",
      "sub": "каменные орудия · раковины"
     },
-    "start": 279.249,
+    "start": 279.25,
     "end": 282.26
    },
    "pick": 31839,
@@ -1311,23 +1312,10 @@
   },
   {
    "id": "record-01",
-   "type": "external-image",
-   "motion": "push-in",
-   "dur": 5.41,
-   "source": "commons:File:Phalanger orientalis 338747325.jpg",
-   "caption": "Кускус",
-   "scene": "record",
-   "n": 0,
-   "start": 286.66,
-   "end": 292.07,
-   "asset_id": "commons-phalanger-orientalis-338747325"
-  },
-  {
-   "id": "record-02",
    "type": "stock",
-   "query": "forest night",
+   "query": "cuscus",
    "queries": [
-    "cuscus",
+    "forest night",
     "island coast",
     "wild boar",
     "wallaby",
@@ -1339,6 +1327,19 @@
     "sunset sea"
    ],
    "dur": 5.41,
+   "pick": 75635,
+   "scene": "record",
+   "n": 0,
+   "start": 286.66,
+   "end": 292.07
+  },
+  {
+   "id": "record-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.41,
+   "source": "commons:File:Phalanger orientalis 338747325.jpg",
+   "caption": "Кускус",
    "overlay": {
     "template": "lower-third",
     "cue": "Прежний рекорд",
@@ -1348,11 +1349,11 @@
     "start": 292.262,
     "end": 297.48
    },
-   "pick": 75635,
    "scene": "record",
    "n": 1,
    "start": 292.07,
-   "end": 297.48
+   "end": 297.48,
+   "asset_id": "commons-phalanger-orientalis-338747325"
   },
   {
    "id": "record-03",
@@ -1388,10 +1389,10 @@
     "template": "lower-third",
     "cue": "кабанов",
     "data": {
-     "text": "Кускусы → Новая Ирландия",
-     "sub": "кабаны: Тайвань → Япония"
+     "text": "Кабаны: Тайвань → Япония",
+     "sub": "кускусы: Новая Гвинея → Новая Ирландия"
     },
-    "start": 303.715,
+    "start": 303.716,
     "end": 308.3
    },
    "pick": 103364,
@@ -1439,7 +1440,7 @@
      "text": "Лодки не сохранились",
      "sub": "возможно, плот"
     },
-    "start": 313.691,
+    "start": 313.692,
     "end": 319.91
    },
    "scene": "boat",
@@ -1571,12 +1572,12 @@
     "island coast",
     "sunset sea"
    ],
-   "dur": 4.43,
-   "pick": 265271,
+   "dur": 5.69,
+   "pick": 41010,
    "scene": "why_food",
    "n": 0,
    "start": 344.81,
-   "end": 349.24
+   "end": 350.5
   },
   {
    "id": "why_food-02",
@@ -1594,12 +1595,22 @@
     "island coast",
     "sunset sea"
    ],
-   "dur": 4.43,
-   "pick": 41010,
+   "dur": 5.69,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "почти не было",
+    "data": {
+     "text": "На Фордате — почти нет крупных животных",
+     "sub": "в основном ящерицы и крысы"
+    },
+    "start": 351.716,
+    "end": 356.19
+   },
+   "pick": 71320,
    "scene": "why_food",
    "n": 1,
-   "start": 349.24,
-   "end": 353.67
+   "start": 350.5,
+   "end": 356.19
   },
   {
    "id": "why_food-03",
@@ -1617,22 +1628,21 @@
     "island coast",
     "sunset sea"
    ],
-   "dur": 6.94,
+   "dur": 5.69,
    "overlay": {
     "template": "lower-third",
-    "cue": "ящерицы и крысы",
+    "cue": "А стадо",
     "data": {
-     "text": "На Фордате — почти нет крупных животных",
-     "sub": "в основном ящерицы и крысы"
+     "text": "Версия 1: «живая кладовая»"
     },
-    "start": 354.268,
-    "end": 360.61
+    "start": 358.453,
+    "end": 361.88
    },
-   "pick": 71320,
+   "pick": 240501,
    "scene": "why_food",
    "n": 2,
-   "start": 353.67,
-   "end": 360.61
+   "start": 356.19,
+   "end": 361.88
   },
   {
    "id": "why_food-04",
@@ -1650,20 +1660,11 @@
     "island coast",
     "sunset sea"
    ],
-   "dur": 6.94,
-   "overlay": {
-    "template": "lower-third",
-    "cue": "живой кладовой",
-    "data": {
-     "text": "Версия 1: «живая кладовая»"
-    },
-    "start": 366.149,
-    "end": 367.55
-   },
+   "dur": 5.67,
    "pick": 214582,
    "scene": "why_food",
    "n": 3,
-   "start": 360.61,
+   "start": 361.88,
    "end": 367.55
   },
   {
@@ -1718,7 +1719,7 @@
     "tropical forest",
     "sunset sea"
    ],
-   "dur": 5.77,
+   "dur": 5.76,
    "overlay": {
     "template": "lower-third",
     "cue": "домашними любимцами",
@@ -1726,26 +1727,36 @@
      "text": "Версия 2: домашние любимцы?",
      "sub": "Адам Брамм, Университет Гриффита"
     },
-    "start": 378.288,
-    "end": 383.46
+    "start": 378.289,
+    "end": 383.45
    },
    "pick": 283976,
    "scene": "why_pets",
    "n": 2,
    "start": 377.69,
-   "end": 383.46
+   "end": 383.45
   },
   {
    "id": "why_pets-04",
    "type": "external-image",
    "motion": "pan-left",
-   "dur": 5.77,
+   "dur": 5.76,
    "source": "commons:File:Phalanger orientalis 338747325.jpg",
    "caption": "Кускус",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Похожее известно",
+    "data": {
+     "text": "Кускусы живут полуприручёнными",
+     "sub": "Шимона Кили"
+    },
+    "start": 385.191,
+    "end": 389.21
+   },
    "scene": "why_pets",
    "n": 3,
-   "start": 383.46,
-   "end": 389.23,
+   "start": 383.45,
+   "end": 389.21,
    "asset_id": "commons-phalanger-orientalis-338747325"
   },
   {
@@ -1764,21 +1775,11 @@
     "tropical forest",
     "sunset sea"
    ],
-   "dur": 5.75,
-   "overlay": {
-    "template": "lower-third",
-    "cue": "полуприручёнными",
-    "data": {
-     "text": "Кускусы живут полуприручёнными",
-     "sub": "Шимона Кили"
-    },
-    "start": 392.642,
-    "end": 394.98
-   },
+   "dur": 5.77,
    "pick": 289175,
    "scene": "why_pets",
    "n": 4,
-   "start": 389.23,
+   "start": 389.21,
    "end": 394.98
   },
   {
@@ -1804,7 +1805,7 @@
      "text": "Кори Брэдшоу, Университет Флиндерса",
      "sub": "заплыв мог быть короче"
     },
-    "start": 397.623,
+    "start": 397.624,
     "end": 401.84
    },
    "pick": 184069,
@@ -1853,12 +1854,12 @@
    "dur": 6.86,
    "overlay": {
     "template": "lower-third",
-    "cue": "одна яма",
+    "cue": "Спор продолжается",
     "data": {
      "text": "Спор продолжается",
      "sub": "раскопана одна яма"
     },
-    "start": 413.766,
+    "start": 410.819,
     "end": 415.56
    },
    "pick": 138278,
@@ -1899,12 +1900,12 @@
    "dur": 5.58,
    "overlay": {
     "template": "lower-third",
-    "cue": "семнадцатым",
+    "cue": "И исчезли",
     "data": {
      "text": "XVII–XIX века",
      "sub": "валлаби исчезают с островов"
     },
-    "start": 424.334,
+    "start": 421.661,
     "end": 426.71
    },
    "pick": 222154,
@@ -1917,13 +1918,23 @@
    "id": "modern-01",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 3.75,
+   "dur": 7.36,
    "source": "commons:File:Skalniak brązowoogonowy – Brush-tailed rock-wallaby – Petrogale penicillata.jpg",
    "caption": "Кистехвостый скальный валлаби",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "шестнадцатом",
+    "data": {
+     "text": "Оаху, Гавайи · 1916",
+     "sub": "пара скальных валлаби сбежала из частного зверинца"
+    },
+    "start": 431.067,
+    "end": 434.07
+   },
    "scene": "modern",
    "n": 0,
    "start": 426.71,
-   "end": 430.46,
+   "end": 434.07,
    "asset_id": "commons-skalniak-br-zowoogonowy-brush-tailed-rock-wallaby-petrogale-"
   },
   {
@@ -1943,22 +1954,22 @@
     "tropical forest",
     "sunset sea"
    ],
-   "dur": 6.46,
+   "dur": 5.86,
    "overlay": {
     "template": "lower-third",
-    "cue": "шестнадцатом",
+    "cue": "Их потомки",
     "data": {
-     "text": "Оаху, Гавайи · 1916",
-     "sub": "пара скальных валлаби сбежала из частного зверинца"
+     "text": "Потомки живут на Оаху до сих пор",
+     "sub": "< 100 в 1981–82 гг. · охраняются законом штата"
     },
-    "start": 431.067,
-    "end": 436.92
+    "start": 435.978,
+    "end": 439.93
    },
    "pick": 34874,
    "scene": "modern",
    "n": 1,
-   "start": 430.46,
-   "end": 436.92
+   "start": 434.07,
+   "end": 439.93
   },
   {
    "id": "modern-03",
@@ -1977,28 +1988,18 @@
     "tropical forest",
     "sunset sea"
    ],
-   "dur": 6.46,
-   "overlay": {
-    "template": "lower-third",
-    "cue": "меньше сотни",
-    "data": {
-     "text": "< 100 в 1981–82 гг.",
-     "sub": "охраняются законом штата"
-    },
-    "start": 442.246,
-    "end": 443.38
-   },
+   "dur": 5.86,
    "pick": 356398,
    "scene": "modern",
    "n": 2,
-   "start": 436.92,
-   "end": 443.38
+   "start": 439.93,
+   "end": 445.79
   },
   {
    "id": "modern-04",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 6.46,
+   "dur": 5.86,
    "source": "commons:File:Lambay Island, Co. Dublin.jpg",
    "caption": "Остров Ламбей, Ирландия",
    "overlay": {
@@ -2008,26 +2009,26 @@
      "text": "Остров Ламбей, Ирландия · 1980-е",
      "sub": "валлаби из Дублинского зоопарка"
     },
-    "start": 446.805,
-    "end": 449.84
+    "start": 446.806,
+    "end": 451.65
    },
    "scene": "modern",
    "n": 3,
-   "start": 443.38,
-   "end": 449.84,
+   "start": 445.79,
+   "end": 451.65,
    "asset_id": "commons-lambay-island-co-dublin"
   },
   {
    "id": "modern-05",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 6.46,
+   "dur": 5.86,
    "source": "commons:File:Lambay Island northern cape.jpg",
    "caption": "Остров Ламбей с воздуха",
    "scene": "modern",
    "n": 4,
-   "start": 449.84,
-   "end": 456.3,
+   "start": 451.65,
+   "end": 457.51,
    "asset_id": "commons-lambay-island-northern-cape"
   },
   {
@@ -2047,21 +2048,21 @@
     "tropical forest",
     "sunset sea"
    ],
-   "dur": 6.46,
+   "dur": 5.86,
    "overlay": {
     "template": "lower-third",
     "cue": "одичавшие",
     "data": {
      "text": "Новая Зеландия · Англия · Шотландия · Франция · о. Мэн"
     },
-    "start": 458.404,
-    "end": 462.76
+    "start": 458.405,
+    "end": 463.37
    },
    "pick": 4006,
    "scene": "modern",
    "n": 5,
-   "start": 456.3,
-   "end": 462.76
+   "start": 457.51,
+   "end": 463.37
   },
   {
    "id": "modern-07",
@@ -2080,11 +2081,11 @@
     "tropical forest",
     "sunset sea"
    ],
-   "dur": 6.44,
+   "dur": 5.83,
    "pick": 188600,
    "scene": "modern",
    "n": 6,
-   "start": 462.76,
+   "start": 463.37,
    "end": 469.2
   },
   {
@@ -2140,7 +2141,7 @@
      "title": "Скорее всего — люди. Специально",
      "subtitle": "через 100+ км моря · ≈42 000 лет назад"
     },
-    "start": 474.148,
+    "start": 474.149,
     "end": 480.19
    },
    "pick": 186070,
@@ -2176,7 +2177,7 @@
      "text": "«Живых животных через 100 км моря случайно не возят»",
      "sub": "Сери Шиптон, ANU"
     },
-    "start": 482.287,
+    "start": 482.288,
     "end": 486.83
    },
    "pick": 21175,
@@ -2289,7 +2290,7 @@
     "data": {
      "text": "Путь на запад — из Сахула"
     },
-    "start": 509.025,
+    "start": 509.026,
     "end": 513.39
    },
    "pick": 204276,

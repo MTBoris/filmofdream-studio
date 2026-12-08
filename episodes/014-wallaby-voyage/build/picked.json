@@ -267,8 +267,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.5,
-     "source": "commons:File:Peta Kepulauan Tanimbar - Map of Tanimbar Islands.jpg",
-     "caption": "Острова Танимбар · Фордата — на северо-востоке"
+     "source": "commons:File:Banda Sea Islands Moist Deciduous Forests Ecoregion - Relief Map Zoom.png",
+     "caption": "Острова на востоке Индонезии · рельефная карта"
     },
     {
      "id": "islands-03",
@@ -658,7 +658,7 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.06,
+     "dur": 6.05,
      "overlay": {
       "template": "ocean-fact",
       "cue": "до ста двадцати",
@@ -773,6 +773,7 @@
      "dur": 6.48,
      "source": "commons:File:Alfred-Russel-Wallace-c1895.jpg",
      "faces_ok": "public-domain portrait of the historical naturalist A. R. Wallace (c. 1895)",
+     "focus_y": 0.08,
      "caption": "Альфред Рассел Уоллес",
      "overlay": {
       "template": "lower-third",
@@ -1111,18 +1112,10 @@
    "shots": [
     {
      "id": "record-01",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 5.41,
-     "source": "commons:File:Phalanger orientalis 338747325.jpg",
-     "caption": "Кускус"
-    },
-    {
-     "id": "record-02",
      "type": "stock",
-     "query": "forest night",
+     "query": "cuscus",
      "queries": [
-      "cuscus",
+      "forest night",
       "island coast",
       "wild boar",
       "wallaby",
@@ -1134,14 +1127,22 @@
       "sunset sea"
      ],
      "dur": 5.41,
+     "pick": "pix:75635"
+    },
+    {
+     "id": "record-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.41,
+     "source": "commons:File:Phalanger orientalis 338747325.jpg",
+     "caption": "Кускус",
      "overlay": {
       "template": "lower-third",
       "cue": "Прежний рекорд",
       "data": {
        "text": "Прежний рекорд — на ≈20 000 лет позже"
       }
-     },
-     "pick": "pix:75635"
+     }
     },
     {
      "id": "record-03",
@@ -1172,8 +1173,8 @@
       "template": "lower-third",
       "cue": "кабанов",
       "data": {
-       "text": "Кускусы → Новая Ирландия",
-       "sub": "кабаны: Тайвань → Япония"
+       "text": "Кабаны: Тайвань → Япония",
+       "sub": "кускусы: Новая Гвинея → Новая Ирландия"
       }
      },
      "pick": "pix:103364"
@@ -1332,8 +1333,8 @@
       "island coast",
       "sunset sea"
      ],
-     "dur": 4.43,
-     "pick": "pix:265271"
+     "dur": 5.69,
+     "pick": "pix:41010"
     },
     {
      "id": "why_food-02",
@@ -1351,8 +1352,16 @@
       "island coast",
       "sunset sea"
      ],
-     "dur": 4.43,
-     "pick": "pix:41010"
+     "dur": 5.69,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "почти не было",
+      "data": {
+       "text": "На Фордате — почти нет крупных животных",
+       "sub": "в основном ящерицы и крысы"
+      }
+     },
+     "pick": "pix:71320"
     },
     {
      "id": "why_food-03",
@@ -1370,16 +1379,15 @@
       "island coast",
       "sunset sea"
      ],
-     "dur": 6.94,
+     "dur": 5.69,
      "overlay": {
       "template": "lower-third",
-      "cue": "ящерицы и крысы",
+      "cue": "А стадо",
       "data": {
-       "text": "На Фордате — почти нет крупных животных",
-       "sub": "в основном ящерицы и крысы"
+       "text": "Версия 1: «живая кладовая»"
       }
      },
-     "pick": "pix:71320"
+     "pick": "pix:240501"
     },
     {
      "id": "why_food-04",
@@ -1398,20 +1406,13 @@
       "sunset sea"
      ],
      "dur": "rest",
-     "overlay": {
-      "template": "lower-third",
-      "cue": "живой кладовой",
-      "data": {
-       "text": "Версия 1: «живая кладовая»"
-      }
-     },
      "pick": "pix:214582"
     }
    ]
   },
   {
    "scene": "why_pets",
-   "duration": 27.44,
+   "duration": 27.43,
    "shots": [
     {
      "id": "why_pets-01",
@@ -1456,7 +1457,7 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 5.77,
+     "dur": 5.76,
      "overlay": {
       "template": "lower-third",
       "cue": "домашними любимцами",
@@ -1471,9 +1472,17 @@
      "id": "why_pets-04",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 5.77,
+     "dur": 5.76,
      "source": "commons:File:Phalanger orientalis 338747325.jpg",
-     "caption": "Кускус"
+     "caption": "Кускус",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Похожее известно",
+      "data": {
+       "text": "Кускусы живут полуприручёнными",
+       "sub": "Шимона Кили"
+      }
+     }
     },
     {
      "id": "why_pets-05",
@@ -1492,14 +1501,6 @@
       "sunset sea"
      ],
      "dur": "rest",
-     "overlay": {
-      "template": "lower-third",
-      "cue": "полуприручёнными",
-      "data": {
-       "text": "Кускусы живут полуприручёнными",
-       "sub": "Шимона Кили"
-      }
-     },
      "pick": "pix:289175"
     }
    ]
@@ -1570,7 +1571,7 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "одна яма",
+      "cue": "Спор продолжается",
       "data": {
        "text": "Спор продолжается",
        "sub": "раскопана одна яма"
@@ -1611,7 +1612,7 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "семнадцатым",
+      "cue": "И исчезли",
       "data": {
        "text": "XVII–XIX века",
        "sub": "валлаби исчезают с островов"
@@ -1629,9 +1630,17 @@
      "id": "modern-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 3.75,
+     "dur": 7.36,
      "source": "commons:File:Skalniak brązowoogonowy – Brush-tailed rock-wallaby – Petrogale penicillata.jpg",
-     "caption": "Кистехвостый скальный валлаби"
+     "caption": "Кистехвостый скальный валлаби",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "шестнадцатом",
+      "data": {
+       "text": "Оаху, Гавайи · 1916",
+       "sub": "пара скальных валлаби сбежала из частного зверинца"
+      }
+     }
     },
     {
      "id": "modern-02",
@@ -1650,13 +1659,13 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.46,
+     "dur": 5.86,
      "overlay": {
       "template": "lower-third",
-      "cue": "шестнадцатом",
+      "cue": "Их потомки",
       "data": {
-       "text": "Оаху, Гавайи · 1916",
-       "sub": "пара скальных валлаби сбежала из частного зверинца"
+       "text": "Потомки живут на Оаху до сих пор",
+       "sub": "< 100 в 1981–82 гг. · охраняются законом штата"
       }
      },
      "pick": "pix:34874"
@@ -1678,22 +1687,14 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.46,
-     "overlay": {
-      "template": "lower-third",
-      "cue": "меньше сотни",
-      "data": {
-       "text": "< 100 в 1981–82 гг.",
-       "sub": "охраняются законом штата"
-      }
-     },
+     "dur": 5.86,
      "pick": "pix:356398"
     },
     {
      "id": "modern-04",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.46,
+     "dur": 5.86,
      "source": "commons:File:Lambay Island, Co. Dublin.jpg",
      "caption": "Остров Ламбей, Ирландия",
      "overlay": {
@@ -1709,7 +1710,7 @@
      "id": "modern-05",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.46,
+     "dur": 5.86,
      "source": "commons:File:Lambay Island northern cape.jpg",
      "caption": "Остров Ламбей с воздуха"
     },
@@ -1730,7 +1731,7 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.46,
+     "dur": 5.86,
      "overlay": {
       "template": "lower-third",
       "cue": "одичавшие",
