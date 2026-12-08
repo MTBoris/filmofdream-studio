@@ -9,22 +9,11 @@
    "shots": [
     {
      "id": "hook-01",
-     "type": "stock",
-     "query": "scorpion ultraviolet",
-     "queries": [
-      "scorpion glowing",
-      "desert night stars",
-      "scorpion night",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 5.88,
+     "source": "commons:File:Jewels of the Chilean night sky (uhd img 3623p-cc).jpg",
+     "caption": "Ночное небо Атакамы · ESO",
      "overlay": {
       "template": "lower-third",
       "cue": "Пустыня Атакама",
@@ -44,22 +33,11 @@
     },
     {
      "id": "hook-03",
-     "type": "stock",
-     "query": "desert night stars",
-     "queries": [
-      "scorpion ultraviolet",
-      "scorpion glowing",
-      "scorpion night",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Vaejovis sp. - UV.jpg",
+     "caption": "Скорпион под УФ-фонарём"
     }
    ]
   },
@@ -69,20 +47,11 @@
    "shots": [
     {
      "id": "hook_question-01",
-     "type": "stock",
-     "query": "scorpion",
-     "queries": [
-      "milky way desert",
-      "scorpion sand",
-      "night sky stars",
-      "desert night",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "atacama desert"
-     ],
-     "dur": 3.45
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 3.45,
+     "source": "commons:File:Giant Desert Hairy Scorpion (9403003820).jpg",
+     "caption": "Скорпион · обычный свет"
     },
     {
      "id": "hook_question-02",
@@ -106,7 +75,8 @@
       "data": {
        "text": "Новый для науки вид"
       }
-     }
+     },
+     "pick": "pix:232408"
     },
     {
      "id": "hook_question-03",
@@ -123,7 +93,8 @@
       "desert landscape",
       "atacama desert"
      ],
-     "dur": 6.59
+     "dur": 6.59,
+     "pick": "pix:1099"
     },
     {
      "id": "hook_question-04",
@@ -140,7 +111,8 @@
       "desert landscape",
       "atacama desert"
      ],
-     "dur": 6.59
+     "dur": 6.59,
+     "pick": "pix:35304"
     },
     {
      "id": "hook_question-05",
@@ -157,7 +129,8 @@
       "desert landscape",
       "atacama desert"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:50"
     }
    ]
   },
@@ -167,21 +140,11 @@
    "shots": [
     {
      "id": "atacama-01",
-     "type": "stock",
-     "query": "atacama desert",
-     "queries": [
-      "desert chile",
-      "dry desert landscape",
-      "desert mountains",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 5.04,
+     "source": "commons:File:Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 149.JPG",
+     "caption": "Долина Луны, пустыня Атакама",
      "overlay": {
       "template": "ocean-map",
       "cue": "Пустыня Атакама на севере",
@@ -229,21 +192,11 @@
     },
     {
      "id": "atacama-03",
-     "type": "stock",
-     "query": "dry desert landscape",
-     "queries": [
-      "atacama desert",
-      "desert chile",
-      "desert mountains",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.04,
+     "source": "commons:File:Duna Mayor, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 173-175 HDR.JPG",
+     "caption": "Атакама",
      "overlay": {
       "template": "ocean-fact",
       "cue": "десять-пятнадцать",
@@ -257,21 +210,11 @@
     },
     {
      "id": "atacama-04",
-     "type": "stock",
-     "query": "desert mountains",
-     "queries": [
-      "atacama desert",
-      "desert chile",
-      "dry desert landscape",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.04,
+     "source": "commons:File:Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 169.JPG",
+     "caption": "Соль и камень, Атакама",
      "overlay": {
       "template": "lower-third",
       "cue": "Крис Маккей",
@@ -297,7 +240,8 @@
       "desert landscape",
       "night sky stars"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:203504"
     }
    ]
   },
@@ -315,20 +259,11 @@
     },
     {
      "id": "altiplano-02",
-     "type": "stock",
-     "query": "altiplano",
-     "queries": [
-      "salt flat",
-      "andes volcano",
-      "salar",
-      "desert night",
-      "scorpion",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.23,
+     "source": "commons:File:Altiplano Landscape in the Andes, Chile.jpg",
+     "caption": "Альтиплано, Чили",
      "overlay": {
       "template": "lower-third",
       "cue": "на чилийском Альтиплано",
@@ -410,7 +345,8 @@
        "text": "Апрель 2026",
        "sub": "учёные из Чили и Аргентины"
       }
-     }
+     },
+     "pick": "pix:9392"
     },
     {
      "id": "expedition-02",
@@ -438,39 +374,19 @@
     },
     {
      "id": "expedition-04",
-     "type": "stock",
-     "query": "andes mountains",
-     "queries": [
-      "andes volcano",
-      "desert river",
-      "altiplano",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
-     "dur": 6.5
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.5,
+     "source": "commons:File:Salar de Carcote, Chile, 2016-02-09, DD 53.JPG",
+     "caption": "Солончак Карсоте, Чили"
     },
     {
      "id": "expedition-05",
-     "type": "stock",
-     "query": "andes volcano",
-     "queries": [
-      "desert river",
-      "altiplano",
-      "andes mountains",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": "rest",
+     "source": "commons:File:Arabian fat-tailed scorpion (Androctonus crassicauda) in UAQ desert.jpg",
+     "caption": "Скорпион в свете фонаря",
      "overlay": {
       "template": "lower-third",
       "cue": "ультрафиолетовыми фонарями",
@@ -506,21 +422,11 @@
     },
     {
      "id": "glow_search-03",
-     "type": "stock",
-     "query": "scorpion uv light",
-     "queries": [
-      "scorpion ultraviolet",
-      "scorpion glow",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": "rest",
+     "source": "commons:File:Night sky view over Licancabur (uhd img 3623pc-cc).jpg",
+     "caption": "Вулкан Ликанкабур ночью · ESO",
      "overlay": {
       "template": "ocean-fact",
       "cue": "от трёх тысяч",
@@ -559,21 +465,11 @@
     },
     {
      "id": "new_species-02",
-     "type": "stock",
-     "query": "scorpion desert",
-     "queries": [
-      "scorpion",
-      "scorpion sand",
-      "scorpion rock",
-      "desert night",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
-     "dur": 5.9
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.9,
+     "source": "commons:File:Brachistosternus ehrenbergii (10.3897-evolsyst.3.37464) Figure 7.jpg",
+     "caption": "Brachistosternus ehrenbergii — другой вид того же рода"
     },
     {
      "id": "new_species-03",
@@ -600,25 +496,16 @@
        "label": "видов в роду · Южная Америка",
        "group": true
       }
-     }
+     },
+     "pick": "pix:128114"
     },
     {
      "id": "new_species-04",
-     "type": "stock",
-     "query": "scorpion rock",
-     "queries": [
-      "scorpion",
-      "scorpion desert",
-      "scorpion sand",
-      "desert night",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
-     "dur": 5.9
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.9,
+     "source": "commons:File:Andean Flamingos Laguna Colorada Bolivia Luca Galuzzi 2006.jpg",
+     "caption": "Юг Боливии, лагуна Колорада"
     },
     {
      "id": "new_species-05",
@@ -644,7 +531,8 @@
        "text": "Ближайший родственник — B. galianoae",
        "sub": "юг Боливии"
       }
-     }
+     },
+     "pick": "pix:128689"
     }
    ]
   },
@@ -654,21 +542,11 @@
    "shots": [
     {
      "id": "tail-01",
-     "type": "stock",
-     "query": "scorpion close up",
-     "queries": [
-      "scorpion tail",
-      "scorpion macro",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
-     "dur": 3.08
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 3.08,
+     "source": "commons:File:Scorpion, Arkansas, FT, curl 2016-05-10-16.15 (26458167214).jpg",
+     "caption": "Скорпион · фото USGS"
     },
     {
      "id": "tail-02",
@@ -688,39 +566,19 @@
     },
     {
      "id": "tail-03",
-     "type": "stock",
-     "query": "scorpion macro",
-     "queries": [
-      "scorpion close up",
-      "scorpion tail",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
-     "dur": 7.09
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.09,
+     "source": "commons:File:FAT TAILED SCORPION (KUWAIT SALMI DESERT).jpg",
+     "caption": "Хвост с жалом"
     },
     {
      "id": "tail-04",
-     "type": "stock",
-     "query": "scorpion close up",
-     "queries": [
-      "scorpion tail",
-      "scorpion macro",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 7.09,
+     "source": "commons:File:FCAB GT22CU-3 2402 and 2401 at Cebollar.jpg",
+     "caption": "Солончак Аскотан",
      "overlay": {
       "template": "lower-third",
       "cue": "Второго декабря",
@@ -746,7 +604,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:1096"
     }
    ]
   },
@@ -780,20 +639,11 @@
     },
     {
      "id": "tiny_home-03",
-     "type": "stock",
-     "query": "flamingo salt lake",
-     "queries": [
-      "salt flat",
-      "andes volcano",
-      "altiplano",
-      "desert night",
-      "scorpion",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.59,
+     "source": "commons:File:Salar de Carcote, Chile, 2016-02-09, DD 64.JPG",
+     "caption": "Солончаки Альтиплано",
      "overlay": {
       "template": "lower-third",
       "cue": "Возможные угрозы",
@@ -834,24 +684,16 @@
        "text": "Brachistosternus donosoi",
        "sub": "в низовьях Лоа — самый обычный"
       }
-     }
+     },
+     "pick": "pix:89835"
     },
     {
      "id": "tiny_home-06",
-     "type": "stock",
-     "query": "andes volcano",
-     "queries": [
-      "salt flat",
-      "flamingo salt lake",
-      "altiplano",
-      "desert night",
-      "scorpion",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
-     "dur": 6.59
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.59,
+     "source": "commons:File:Laguna Miscanti, Chile, 2016-02-08, DD 32.JPG",
+     "caption": "Альтиплано, север Чили"
     },
     {
      "id": "tiny_home-07",
@@ -868,7 +710,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:35366"
     }
    ]
   },
@@ -878,21 +721,11 @@
    "shots": [
     {
      "id": "why_glow-01",
-     "type": "stock",
-     "query": "firefly",
-     "queries": [
-      "scorpion ultraviolet",
-      "fireflies night",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
-     "dur": 4.41
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.41,
+     "source": "commons:File:Vaejovis sp. - (UV).jpg",
+     "caption": "Скорпион под ультрафиолетом"
     },
     {
      "id": "why_glow-02",
@@ -918,7 +751,8 @@
        "text": "Флуоресценция",
        "sub": "не собственный свет, как у светлячка"
       }
-     }
+     },
+     "pick": "pix:49"
     },
     {
      "id": "why_glow-03",
@@ -930,39 +764,19 @@
     },
     {
      "id": "why_glow-04",
-     "type": "stock",
-     "query": "firefly",
-     "queries": [
-      "scorpion ultraviolet",
-      "fireflies night",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
-     "dur": 4.41
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.41,
+     "source": "commons:File:Scorpion, Arkansas, FT, claw 2016-05-10-16.05 (26495470074).jpg",
+     "caption": "Панцирь скорпиона · фото USGS"
     },
     {
      "id": "why_glow-05",
-     "type": "stock",
-     "query": "scorpion ultraviolet",
-     "queries": [
-      "firefly",
-      "fireflies night",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 4.41,
+     "source": "commons:File:Asian forest scorpion in Khao Yai National Park.JPG",
+     "caption": "Панцирь скорпиона",
      "overlay": {
       "template": "lower-third",
       "cue": "тончайший наружный",
@@ -988,7 +802,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:49827"
     }
    ]
   },
@@ -1011,24 +826,16 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 3.79
+     "dur": 3.79,
+     "pick": "pix:44703"
     },
     {
      "id": "eerie_facts-02",
-     "type": "stock",
-     "query": "scorpion night",
-     "queries": [
-      "scorpion",
-      "scorpion ultraviolet",
-      "desert night",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.34,
+     "source": "commons:File:Buthus ibericus.jpg",
+     "caption": "Скорпион",
      "overlay": {
       "template": "lower-third",
       "cue": "только что сбросил",
@@ -1040,37 +847,19 @@
     },
     {
      "id": "eerie_facts-03",
-     "type": "stock",
-     "query": "scorpion ultraviolet",
-     "queries": [
-      "scorpion",
-      "scorpion night",
-      "desert night",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
-     "dur": 5.34
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.34,
+     "source": "commons:File:Scorpion Fluorescence.jpg",
+     "caption": "Самка с детёнышами на спине"
     },
     {
      "id": "eerie_facts-04",
-     "type": "stock",
-     "query": "scorpion",
-     "queries": [
-      "scorpion night",
-      "scorpion ultraviolet",
-      "desert night",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.34,
+     "source": "commons:File:Scorpion Litter (1).JPG",
+     "caption": "Детёныши на спине матери",
      "overlay": {
       "template": "ocean-fact",
       "cue": "двадцать пять",
@@ -1083,20 +872,11 @@
     },
     {
      "id": "eerie_facts-05",
-     "type": "stock",
-     "query": "scorpion night",
-     "queries": [
-      "scorpion",
-      "scorpion ultraviolet",
-      "desert night",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
-     "dur": 5.34
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.34,
+     "source": "commons:File:Juvenile Scorpions Don't Fluoresce.jpg",
+     "caption": "Под ультрафиолетом: мать светится, детёныши — нет"
     },
     {
      "id": "eerie_facts-06",
@@ -1129,7 +909,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:313795"
     }
    ]
   },
@@ -1154,7 +935,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 6.92
+     "dur": 6.92,
+     "pick": "pix:218016"
     },
     {
      "id": "theories-02",
@@ -1180,7 +962,8 @@
       "data": {
        "text": "Насекомые сторонятся светящихся скорпионов"
       }
-     }
+     },
+     "pick": "pix:122777"
     },
     {
      "id": "theories-03",
@@ -1199,7 +982,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 6.92
+     "dur": 6.92,
+     "pick": "pix:205561"
     },
     {
      "id": "theories-04",
@@ -1225,7 +1009,8 @@
       "data": {
        "text": "Или просто побочный эффект?"
       }
-     }
+     },
+     "pick": "pix:98395"
     }
    ]
   },
@@ -1257,7 +1042,8 @@
        "text": "Гипотеза Гаффина",
        "sub": "Gaffin et al., Animal Behaviour"
       }
-     }
+     },
+     "pick": "pix:7215"
     },
     {
      "id": "gaffin-02",
@@ -1275,7 +1061,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 6.69
+     "dur": 6.69,
+     "pick": "pix:1407"
     },
     {
      "id": "gaffin-03",
@@ -1293,7 +1080,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 6.69
+     "dur": 6.69,
+     "pick": "pix:22555"
     },
     {
      "id": "gaffin-04",
@@ -1319,13 +1107,14 @@
        "text": "Всё тело — один большой глаз?",
        "sub": "гипотеза"
       }
-     }
+     },
+     "pick": "pix:119213"
     }
    ]
   },
   {
    "scene": "experiment",
-   "duration": 29.05,
+   "duration": 29.04,
    "shots": [
     {
      "id": "experiment-01",
@@ -1351,7 +1140,8 @@
        "text": "Paruroctonus utahensis",
        "sub": "песчаный скорпион"
       }
-     }
+     },
+     "pick": "pix:128663"
     },
     {
      "id": "experiment-02",
@@ -1369,7 +1159,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 5.81
+     "dur": 5.81,
+     "pick": "pix:284557"
     },
     {
      "id": "experiment-03",
@@ -1387,7 +1178,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 5.81
+     "dur": 5.81,
+     "pick": "pix:73517"
     },
     {
      "id": "experiment-04",
@@ -1413,7 +1205,8 @@
        "text": "Глаза закрыты фольгой",
        "sub": "реакция на ультрафиолет осталась"
       }
-     }
+     },
+     "pick": "pix:212579"
     },
     {
      "id": "experiment-05",
@@ -1438,7 +1231,8 @@
       "data": {
        "text": "Результаты — предварительные"
       }
-     }
+     },
+     "pick": "pix:304330"
     }
    ]
   },
@@ -1463,7 +1257,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 2.68
+     "dur": 2.68,
+     "pick": "pix:53315"
     },
     {
      "id": "kloock-02",
@@ -1489,26 +1284,16 @@
       "data": {
        "text": "Опыт Карла Клука · 2010"
       }
-     }
+     },
+     "pick": "pix:146324"
     },
     {
      "id": "kloock-03",
-     "type": "stock",
-     "query": "desert grass wind",
-     "queries": [
-      "grass shadow",
-      "dry grass desert",
-      "twig shadow",
-      "desert night",
-      "scorpion",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.13,
+     "source": "commons:File:Scorpion found below stone.jpg",
+     "caption": "Скорпион в укрытии под камнем",
      "overlay": {
       "template": "lower-third",
       "cue": "держались в укрытиях",
@@ -1535,7 +1320,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 6.13
+     "dur": 6.13,
+     "pick": "pix:137113"
     },
     {
      "id": "kloock-05",
@@ -1554,7 +1340,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:1040"
     }
    ]
   },
@@ -1580,26 +1367,11 @@
      "source": "commons:File:Parioscorpio.jpg",
      "caption": "Parioscorpio venator · окаменелость",
      "overlay": {
-      "template": "ocean-timeline",
+      "template": "lower-third",
       "cue": "четырёхсот тридцати",
       "data": {
-       "events": [
-        {
-         "date": "437 млн лет",
-         "label": "Parioscorpio venator",
-         "cue": "четырёхсот тридцати"
-        },
-        {
-         "date": "1985",
-         "label": "раскопали в Висконсине",
-         "cue": "восемьдесят пятом"
-        },
-        {
-         "date": "2020",
-         "label": "описали",
-         "cue": "молодой исследователь"
-        }
-       ]
+       "text": "≈437 млн лет · Parioscorpio venator",
+       "sub": "Висконсин, США"
       }
      }
     },
@@ -1609,7 +1381,15 @@
      "motion": "push-in",
      "dur": 6.89,
      "source": "commons:File:Waukesha Biota.jpg",
-     "caption": "Рисунок-реконструкция: жизнь в силурийском море (Висконсин)"
+     "caption": "Рисунок-реконструкция: силурийское море (Висконсин)",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "восемьдесят пятом",
+      "data": {
+       "text": "1985 — раскопали",
+       "sub": "больше 30 лет пролежали в музее"
+      }
+     }
     },
     {
      "id": "ancient-04",
@@ -1644,7 +1424,8 @@
        "text": "≈2,5 см",
        "sub": "возможно, дышал и в воде, и на суше"
       }
-     }
+     },
+     "pick": "pix:221870"
     }
    ]
   },
@@ -1668,25 +1449,16 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 5.26
+     "dur": 5.26,
+     "pick": "pix:2266"
     },
     {
      "id": "survivors-02",
-     "type": "stock",
-     "query": "snowy mountains",
-     "queries": [
-      "scorpion",
-      "andes snow",
-      "desert rocks",
-      "desert night",
-      "salt flat",
-      "andes volcano",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.26,
+     "source": "commons:File:Scorpiones-01.jpg",
+     "caption": "Разные виды скорпионов",
      "overlay": {
       "template": "ocean-fact",
       "cue": "в десять раз",
@@ -1723,7 +1495,8 @@
        "unit": "мес.",
        "group": true
       }
-     }
+     },
+     "pick": "pix:62816"
     },
     {
      "id": "survivors-04",
@@ -1748,7 +1521,8 @@
       "data": {
        "text": "До 5000 м над уровнем моря"
       }
-     }
+     },
+     "pick": "pix:220944"
     }
    ]
   },
@@ -1779,7 +1553,8 @@
        "title": "Точного ответа пока нет",
        "subtitle": "самая интересная версия — панцирь как датчик света"
       }
-     }
+     },
+     "pick": "pix:362806"
     },
     {
      "id": "finale-02",
@@ -1796,7 +1571,8 @@
       "desert landscape",
       "atacama desert"
      ],
-     "dur": 6.89
+     "dur": 6.89,
+     "pick": "pix:135425"
     },
     {
      "id": "finale-03",
@@ -1813,7 +1589,8 @@
       "desert landscape",
       "atacama desert"
      ],
-     "dur": 6.89
+     "dur": 6.89,
+     "pick": "pix:181014"
     },
     {
      "id": "finale-04",
@@ -1830,7 +1607,8 @@
       "desert landscape",
       "atacama desert"
      ],
-     "dur": 6.89
+     "dur": 6.89,
+     "pick": "pix:375594"
     },
     {
      "id": "finale-05",
@@ -1847,7 +1625,8 @@
       "desert landscape",
       "atacama desert"
      ],
-     "dur": 6.89
+     "dur": 6.89,
+     "pick": "pix:35419"
     },
     {
      "id": "finale-06",
@@ -1864,7 +1643,8 @@
       "desert landscape",
       "atacama desert"
      ],
-     "dur": 6.89
+     "dur": 6.89,
+     "pick": "pix:137617"
     },
     {
      "id": "finale-07",
@@ -1881,7 +1661,8 @@
       "desert landscape",
       "atacama desert"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:300187"
     }
    ]
   }
