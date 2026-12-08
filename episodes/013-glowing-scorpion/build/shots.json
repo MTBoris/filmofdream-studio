@@ -51,16 +51,25 @@
   },
   {
    "id": "hook_question-01",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "scorpion",
+   "queries": [
+    "milky way desert",
+    "scorpion sand",
+    "night sky stars",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
    "dur": 3.45,
-   "source": "commons:File:Paruroctonus silvestrii 194874009.jpg",
-   "caption": "Скорпион у норы",
+   "pick": 23567,
    "scene": "hook_question",
    "n": 0,
    "start": 17.64,
-   "end": 21.09,
-   "asset_id": "commons-paruroctonus-silvestrii-194874009"
+   "end": 21.09
   },
   {
    "id": "hook_question-02",
@@ -359,7 +368,7 @@
      "unit": "км²",
      "group": true
     },
-    "start": 87.56,
+    "start": 87.561,
     "end": 93.96
    },
    "scene": "altiplano",
@@ -382,7 +391,7 @@
      "text": "Железная дорога · > 35 км",
      "sub": "вдоль западного края солончака"
     },
-    "start": 96.822,
+    "start": 96.823,
     "end": 100.95
    },
    "scene": "altiplano",
@@ -438,7 +447,7 @@
      "text": "Река Лоа",
      "sub": "самая длинная река Чили"
     },
-    "start": 110.438,
+    "start": 110.439,
     "end": 113.95
    },
    "scene": "expedition",
@@ -475,11 +484,21 @@
   },
   {
    "id": "expedition-05",
-   "type": "external-image",
-   "motion": "push-in",
-   "dur": 6.51,
-   "source": "commons:File:Paruroctonus becki 201160294.jpg",
-   "caption": "Скорпион в свете УФ-фонаря",
+   "type": "stock",
+   "query": "andes volcano",
+   "queries": [
+    "desert river",
+    "altiplano",
+    "andes mountains",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.52,
    "overlay": {
     "template": "lower-third",
     "cue": "ультрафиолетовыми фонарями",
@@ -487,14 +506,14 @@
      "text": "Поиск ночью",
      "sub": "с ультрафиолетовыми фонарями"
     },
-    "start": 131.537,
-    "end": 133.46
+    "start": 131.539,
+    "end": 133.47
    },
+   "pick": 258132,
    "scene": "expedition",
    "n": 4,
    "start": 126.95,
-   "end": 133.46,
-   "asset_id": "commons-paruroctonus-becki-201160294"
+   "end": 133.47
   },
   {
    "id": "glow_search-01",
@@ -507,8 +526,8 @@
    },
    "scene": "glow_search",
    "n": 0,
-   "start": 133.46,
-   "end": 139.78,
+   "start": 133.47,
+   "end": 139.79,
    "label": "РЕКОНСТРУКЦИЯ"
   },
   {
@@ -520,15 +539,15 @@
    "caption": "Скорпион под ультрафиолетом",
    "scene": "glow_search",
    "n": 1,
-   "start": 139.78,
-   "end": 146.1,
+   "start": 139.79,
+   "end": 146.11,
    "asset_id": "commons-scorpion-parabuthus-raudus-uv-lighting-6538400175"
   },
   {
    "id": "glow_search-03",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 7.24,
+   "dur": 7.23,
    "source": "commons:File:Night sky view over Licancabur (uhd img 3623pc-cc).jpg",
    "caption": "Вулкан Ликанкабур ночью · ESO",
    "overlay": {
@@ -543,12 +562,12 @@
      "unit": "м",
      "group": false
     },
-    "start": 146.704,
+    "start": 146.705,
     "end": 153.34
    },
    "scene": "glow_search",
    "n": 2,
-   "start": 146.1,
+   "start": 146.11,
    "end": 153.34,
    "asset_id": "commons-night-sky-view-over-licancabur-uhd-img-3623pc-cc"
   },
@@ -557,8 +576,8 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 5.9,
-   "source": "commons:File:Paruroctonus becki 201160154.jpg",
-   "caption": "Не новый вид: похожий небольшой скорпион (Paruroctonus becki)",
+   "source": "commons:File:Paruroctonus silvestrii 194874009.jpg",
+   "caption": "Не новый вид: похожий скорпион (Paruroctonus silvestrii)",
    "label": "ДРУГОЙ ВИД",
    "overlay": {
     "template": "lower-third",
@@ -567,14 +586,14 @@
      "text": "Brachistosternus ascotan",
      "sub": "31–41 мм · желтоватый, тёмно-коричневый узор"
     },
-    "start": 153.343,
+    "start": 153.344,
     "end": 159.24
    },
    "scene": "new_species",
    "n": 0,
    "start": 153.34,
    "end": 159.24,
-   "asset_id": "commons-paruroctonus-becki-201160154"
+   "asset_id": "commons-paruroctonus-silvestrii-194874009"
   },
   {
    "id": "new_species-02",
@@ -614,7 +633,7 @@
      "label": "видов в роду · Южная Америка",
      "group": true
     },
-    "start": 167.581,
+    "start": 167.582,
     "end": 171.04
    },
    "pick": 128114,
@@ -660,7 +679,7 @@
      "text": "Ближайший родственник — B. galianoae",
      "sub": "юг Боливии"
     },
-    "start": 177.552,
+    "start": 177.553,
     "end": 184.45
    },
    "pick": 128689,
@@ -687,8 +706,8 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 7.09,
-   "source": "commons:File:Paruroctonus silvestrii 191070091.jpg",
-   "caption": "Последний сегмент хвоста — перед жалом",
+   "source": "commons:File:Emperor Scorpion Under UV Light.jpg",
+   "caption": "Хвост скорпиона под ультрафиолетом",
    "overlay": {
     "template": "lower-third",
     "cue": "последнего сегмента",
@@ -696,14 +715,14 @@
      "text": "Последний сегмент хвоста",
      "sub": "у нового вида — чуть крупнее и другой формы"
     },
-    "start": 188.126,
+    "start": 188.127,
     "end": 194.62
    },
    "scene": "tail",
    "n": 1,
    "start": 187.53,
    "end": 194.62,
-   "asset_id": "commons-paruroctonus-silvestrii-191070091"
+   "asset_id": "commons-emperor-scorpion-under-uv-light"
   },
   {
    "id": "tail-03",
@@ -732,7 +751,7 @@
      "text": "PLOS ONE · 2 декабря 2026",
      "sub": "назван в честь солончака Аскотан"
     },
-    "start": 204.392,
+    "start": 204.393,
     "end": 208.8
    },
    "scene": "tail",
@@ -823,7 +842,7 @@
      "text": "Известен только у Аскотана и Ольягуэ",
      "sub": "микроэндемик"
     },
-    "start": 220.834,
+    "start": 220.835,
     "end": 224.07
    },
    "scene": "tiny_home",
@@ -868,7 +887,7 @@
      "text": "Возможные угрозы",
      "sub": "добыча полезных ископаемых · откачка подземных вод"
     },
-    "start": 228.754,
+    "start": 228.755,
     "end": 233.43
    },
    "pick": 128192,
@@ -913,7 +932,7 @@
      "text": "Brachistosternus donosoi",
      "sub": "в низовьях Лоа — самый обычный"
     },
-    "start": 240.576,
+    "start": 240.577,
     "end": 243.97
    },
    "pick": 89835,
@@ -1016,7 +1035,7 @@
      "text": "Флуоресценция",
      "sub": "не собственный свет, как у светлячка"
     },
-    "start": 265.192,
+    "start": 265.193,
     "end": 268.61
    },
    "pick": 49,
@@ -1027,16 +1046,26 @@
   },
   {
    "id": "why_glow-03",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "fireflies night",
+   "queries": [
+    "firefly",
+    "scorpion ultraviolet",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
    "dur": 4.41,
-   "source": "commons:File:Emperor Scorpion Under UV Light.jpg",
-   "caption": "Скорпион под ультрафиолетом",
+   "pick": 2145,
    "scene": "why_glow",
    "n": 2,
    "start": 268.61,
-   "end": 273.02,
-   "asset_id": "commons-emperor-scorpion-under-uv-light"
+   "end": 273.02
   },
   {
    "id": "why_glow-04",
@@ -1065,7 +1094,7 @@
      "text": "Светится тонкий наружный слой панциря",
      "sub": "вещество до конца не установлено"
     },
-    "start": 278.829,
+    "start": 278.83,
     "end": 281.84
    },
    "scene": "why_glow",
@@ -1121,11 +1150,20 @@
   },
   {
    "id": "eerie_facts-02",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "scorpion night",
+   "queries": [
+    "scorpion",
+    "scorpion ultraviolet",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
    "dur": 5.34,
-   "source": "commons:File:Paruroctonus silvestrii (6120118449).jpg",
-   "caption": "Скорпион",
    "overlay": {
     "template": "lower-third",
     "cue": "только что сбросил",
@@ -1133,35 +1171,53 @@
      "text": "После линьки — почти не светится",
      "sub": "пока новый панцирь не затвердеет"
     },
-    "start": 290.432,
+    "start": 290.433,
     "end": 295.17
    },
+   "pick": 227185,
    "scene": "eerie_facts",
    "n": 1,
    "start": 289.83,
-   "end": 295.17,
-   "asset_id": "commons-paruroctonus-silvestrii-6120118449"
+   "end": 295.17
   },
   {
    "id": "eerie_facts-03",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "scorpion ultraviolet",
+   "queries": [
+    "scorpion",
+    "scorpion night",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
    "dur": 5.34,
-   "source": "commons:File:Scorpion Mom with babies.jpg",
-   "caption": "Самка с детёнышами на спине",
+   "pick": 219754,
    "scene": "eerie_facts",
    "n": 2,
    "start": 295.17,
-   "end": 300.51,
-   "asset_id": "commons-scorpion-mom-with-babies"
+   "end": 300.51
   },
   {
    "id": "eerie_facts-04",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "scorpion",
+   "queries": [
+    "scorpion night",
+    "scorpion ultraviolet",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
    "dur": 5.34,
-   "source": "commons:File:Scorpion with babies in UV.jpg",
-   "caption": "Самка с детёнышами · ультрафиолет",
    "overlay": {
     "template": "ocean-fact",
     "cue": "двадцать пять",
@@ -1170,14 +1226,14 @@
      "label": "детёнышей · на спине матери 1–50 дней",
      "group": true
     },
-    "start": 301.159,
+    "start": 301.161,
     "end": 305.85
    },
+   "pick": 32585,
    "scene": "eerie_facts",
    "n": 3,
    "start": 300.51,
-   "end": 305.85,
-   "asset_id": "commons-scorpion-with-babies-in-uv"
+   "end": 305.85
   },
   {
    "id": "eerie_facts-05",
@@ -1206,7 +1262,7 @@
      "text": "Окаменелости тоже могут светиться",
      "sub": "спустя сотни миллионов лет"
     },
-    "start": 313.533,
+    "start": 313.535,
     "end": 316.53
    },
    "scene": "eerie_facts",
@@ -1285,7 +1341,7 @@
     "data": {
      "text": "Насекомые сторонятся светящихся скорпионов"
     },
-    "start": 328.929,
+    "start": 328.931,
     "end": 334.68
    },
    "pick": 122777,
@@ -1342,7 +1398,7 @@
     "data": {
      "text": "Или просто побочный эффект?"
     },
-    "start": 344.523,
+    "start": 344.526,
     "end": 348.51
    },
    "pick": 98395,
@@ -1375,7 +1431,7 @@
      "text": "Гипотеза Гаффина",
      "sub": "Gaffin et al., Animal Behaviour"
     },
-    "start": 350.846,
+    "start": 350.848,
     "end": 355.2
    },
    "pick": 7215,
@@ -1454,7 +1510,7 @@
      "text": "Всё тело — один большой глаз?",
      "sub": "гипотеза"
     },
-    "start": 373.038,
+    "start": 373.04,
     "end": 375.28
    },
    "pick": 119213,
@@ -1487,7 +1543,7 @@
      "text": "Paruroctonus utahensis",
      "sub": "песчаный скорпион"
     },
-    "start": 376.648,
+    "start": 376.65,
     "end": 381.09
    },
    "pick": 128663,
@@ -1566,7 +1622,7 @@
      "text": "Глаза закрыты фольгой",
      "sub": "реакция на ультрафиолет осталась"
     },
-    "start": 393.777,
+    "start": 393.779,
     "end": 398.52
    },
    "pick": 212579,
@@ -1591,21 +1647,21 @@
     "night sky stars",
     "atacama desert"
    ],
-   "dur": 5.79,
+   "dur": 5.8,
    "overlay": {
     "template": "lower-third",
     "cue": "предварительными",
     "data": {
      "text": "Результаты — предварительные"
     },
-    "start": 403.066,
-    "end": 404.31
+    "start": 403.068,
+    "end": 404.32
    },
    "pick": 304330,
    "scene": "experiment",
    "n": 4,
    "start": 398.52,
-   "end": 404.31
+   "end": 404.32
   },
   {
    "id": "kloock-01",
@@ -1628,8 +1684,8 @@
    "pick": 53315,
    "scene": "kloock",
    "n": 0,
-   "start": 404.31,
-   "end": 406.99
+   "start": 404.32,
+   "end": 407.0
   },
   {
    "id": "kloock-02",
@@ -1655,14 +1711,14 @@
     "data": {
      "text": "Опыт Карла Клука · 2010"
     },
-    "start": 407.594,
-    "end": 413.12
+    "start": 407.596,
+    "end": 413.13
    },
    "pick": 146324,
    "scene": "kloock",
    "n": 1,
-   "start": 406.99,
-   "end": 413.12
+   "start": 407.0,
+   "end": 413.13
   },
   {
    "id": "kloock-03",
@@ -1678,13 +1734,13 @@
      "text": "Светятся → в укрытии",
      "sub": "«погасшие» → на открытом месте"
     },
-    "start": 415.494,
-    "end": 419.25
+    "start": 415.497,
+    "end": 419.26
    },
    "scene": "kloock",
    "n": 2,
-   "start": 413.12,
-   "end": 419.25,
+   "start": 413.13,
+   "end": 419.26,
    "asset_id": "commons-scorpion-found-below-stone"
   },
   {
@@ -1708,8 +1764,8 @@
    "pick": 137113,
    "scene": "kloock",
    "n": 3,
-   "start": 419.25,
-   "end": 425.38
+   "start": 419.26,
+   "end": 425.39
   },
   {
    "id": "kloock-05",
@@ -1728,11 +1784,11 @@
     "night sky stars",
     "atacama desert"
    ],
-   "dur": 6.15,
+   "dur": 6.14,
    "pick": 1040,
    "scene": "kloock",
    "n": 4,
-   "start": 425.38,
+   "start": 425.39,
    "end": 431.53
   },
   {
@@ -1755,8 +1811,8 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.89,
-   "source": "commons:File:Parioscorpio fossil.png",
-   "caption": "Parioscorpio venator · окаменелость (Wendruff et al.)",
+   "source": "commons:File:20211029 Parioscorpio venator.png",
+   "caption": "Parioscorpio venator · рисунок-реконструкция",
    "overlay": {
     "template": "lower-third",
     "cue": "четырёхсот тридцати",
@@ -1764,14 +1820,14 @@
      "text": "≈437 млн лет · Parioscorpio venator",
      "sub": "Висконсин, США"
     },
-    "start": 437.591,
+    "start": 437.593,
     "end": 443.88
    },
    "scene": "ancient",
    "n": 1,
    "start": 436.99,
    "end": 443.88,
-   "asset_id": "commons-parioscorpio-fossil"
+   "asset_id": "commons-20211029-parioscorpio-venator"
   },
   {
    "id": "ancient-03",
@@ -1787,7 +1843,7 @@
      "text": "1985 — раскопали",
      "sub": "больше 30 лет пролежали в музее"
     },
-    "start": 447.167,
+    "start": 447.169,
     "end": 450.77
    },
    "scene": "ancient",
@@ -1798,16 +1854,27 @@
   },
   {
    "id": "ancient-04",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "sea waves rocks",
+   "queries": [
+    "fossil",
+    "rock layers",
+    "fossil stone",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
    "dur": 6.89,
-   "source": "commons:File:20211029 Parioscorpio venator.png",
-   "caption": "Parioscorpio venator · рисунок-реконструкция",
+   "pick": 186070,
    "scene": "ancient",
    "n": 3,
    "start": 450.77,
-   "end": 457.66,
-   "asset_id": "commons-20211029-parioscorpio-venator"
+   "end": 457.66
   },
   {
    "id": "ancient-05",
@@ -1834,7 +1901,7 @@
      "text": "≈2,5 см",
      "sub": "возможно, дышал и в воде, и на суше"
     },
-    "start": 457.858,
+    "start": 457.86,
     "end": 464.54
    },
    "pick": 221870,
@@ -1881,7 +1948,7 @@
      "label": "обмен веществ — от летающих насекомых",
      "group": true
     },
-    "start": 470.079,
+    "start": 470.081,
     "end": 475.06
    },
    "scene": "survivors",
@@ -1916,7 +1983,7 @@
      "unit": "мес.",
      "group": true
     },
-    "start": 475.697,
+    "start": 475.699,
     "end": 480.32
    },
    "pick": 62816,
@@ -1948,7 +2015,7 @@
     "data": {
      "text": "До 5000 м над уровнем моря"
     },
-    "start": 480.924,
+    "start": 480.926,
     "end": 487.24
    },
    "pick": 220944,
@@ -1980,7 +2047,7 @@
      "title": "Точного ответа пока нет",
      "subtitle": "самая интересная версия — панцирь как датчик света"
     },
-    "start": 490.294,
+    "start": 490.297,
     "end": 494.13
    },
    "pick": 362806,
@@ -2114,12 +2181,12 @@
     "desert landscape",
     "atacama desert"
    ],
-   "dur": 6.91,
+   "dur": 6.92,
    "pick": 300187,
    "scene": "finale",
    "n": 6,
    "start": 528.58,
-   "end": 535.49
+   "end": 535.5
   }
  ],
  "assets": {}
