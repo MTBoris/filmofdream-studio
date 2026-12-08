@@ -1,0 +1,2049 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.88,
+   "source": "commons:File:Jewels of the Chilean night sky (uhd img 3623p-cc).jpg",
+   "caption": "Ночное небо Атакамы · ESO",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Пустыня Атакама",
+    "data": {
+     "text": "Пустыня Атакама · ≈4000 м",
+     "sub": "Чили"
+    },
+    "start": 2.027,
+    "end": 5.88
+   },
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 5.88,
+   "asset_id": "commons-jewels-of-the-chilean-night-sky-uhd-img-3623p-cc"
+  },
+  {
+   "id": "hook-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.88,
+   "source": "commons:File:Hadogenes troglodytes under UV light.jpg",
+   "caption": "Скорпион под ультрафиолетом",
+   "scene": "hook",
+   "n": 1,
+   "start": 5.88,
+   "end": 11.76,
+   "asset_id": "commons-hadogenes-troglodytes-under-uv-light"
+  },
+  {
+   "id": "hook-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.88,
+   "source": "commons:File:Vaejovis sp. - UV.jpg",
+   "caption": "Скорпион под УФ-фонарём",
+   "scene": "hook",
+   "n": 2,
+   "start": 11.76,
+   "end": 17.64,
+   "asset_id": "commons-vaejovis-sp-uv"
+  },
+  {
+   "id": "hook_question-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.45,
+   "source": "commons:File:Giant Desert Hairy Scorpion (9403003820).jpg",
+   "caption": "Скорпион · обычный свет",
+   "scene": "hook_question",
+   "n": 0,
+   "start": 17.64,
+   "end": 21.09,
+   "asset_id": "commons-giant-desert-hairy-scorpion-9403003820"
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "milky way desert",
+   "queries": [
+    "scorpion",
+    "scorpion sand",
+    "night sky stars",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
+   "dur": 6.59,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "оказался животным",
+    "data": {
+     "text": "Новый для науки вид"
+    },
+    "start": 21.689,
+    "end": 27.68
+   },
+   "pick": 232408,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 21.09,
+   "end": 27.68
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "scorpion sand",
+   "queries": [
+    "scorpion",
+    "milky way desert",
+    "night sky stars",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
+   "dur": 6.59,
+   "pick": 1099,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 27.68,
+   "end": 34.27
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "night sky stars",
+   "queries": [
+    "scorpion",
+    "milky way desert",
+    "scorpion sand",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
+   "dur": 6.59,
+   "pick": 35304,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 34.27,
+   "end": 40.86
+  },
+  {
+   "id": "hook_question-05",
+   "type": "stock",
+   "query": "scorpion",
+   "queries": [
+    "milky way desert",
+    "scorpion sand",
+    "night sky stars",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
+   "dur": 6.57,
+   "pick": 50,
+   "scene": "hook_question",
+   "n": 4,
+   "start": 40.86,
+   "end": 47.43
+  },
+  {
+   "id": "atacama-01",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.04,
+   "source": "commons:File:Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 149.JPG",
+   "caption": "Долина Луны, пустыня Атакама",
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Пустыня Атакама на севере",
+    "data": {
+     "title": "Пустыня Атакама · север Чили",
+     "center": [
+      -22.5,
+      -69.0
+     ],
+     "span_km": 600,
+     "borders": true,
+     "lakes": true,
+     "marker": {
+      "lat": -21.58,
+      "lon": -68.25,
+      "label": "солончак Аскотан"
+     },
+     "areas": [
+      {
+       "lat": -24.5,
+       "lon": -70.2,
+       "label": "ЧИЛИ"
+      },
+      {
+       "lat": -20.0,
+       "lon": -66.6,
+       "label": "БОЛИВИЯ"
+      },
+      {
+       "lat": -25.5,
+       "lon": -66.5,
+       "label": "АРГЕНТИНА"
+      }
+     ]
+    },
+    "start": 47.43,
+    "end": 52.47
+   },
+   "scene": "atacama",
+   "n": 0,
+   "start": 47.43,
+   "end": 52.47,
+   "asset_id": "commons-anfiteatro-valle-de-la-luna-san-pedro-de-atacama-chile-2016-"
+  },
+  {
+   "id": "atacama-02",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.04,
+   "source": "commons:File:Paisajes cerca de Calama, Chile, 2016-02-01, DD 84.JPG",
+   "caption": "Пустыня Атакама близ Каламы",
+   "scene": "atacama",
+   "n": 1,
+   "start": 52.47,
+   "end": 57.51,
+   "asset_id": "commons-paisajes-cerca-de-calama-chile-2016-02-01-dd-84"
+  },
+  {
+   "id": "atacama-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.04,
+   "source": "commons:File:Duna Mayor, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 173-175 HDR.JPG",
+   "caption": "Атакама",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "десять-пятнадцать",
+    "data": {
+     "value": "10–15",
+     "label": "возраст пустыни (оценка)",
+     "unit": "млн лет",
+     "group": true
+    },
+    "start": 59.103,
+    "end": 62.55
+   },
+   "scene": "atacama",
+   "n": 2,
+   "start": 57.51,
+   "end": 62.55,
+   "asset_id": "commons-duna-mayor-valle-de-la-luna-san-pedro-de-atacama-chile-2016-"
+  },
+  {
+   "id": "atacama-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.04,
+   "source": "commons:File:Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 169.JPG",
+   "caption": "Соль и камень, Атакама",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Крис Маккей",
+    "data": {
+     "text": "«Самые марсианские почвы на Земле»",
+     "sub": "Крис Маккей, NASA"
+    },
+    "start": 64.592,
+    "end": 67.59
+   },
+   "scene": "atacama",
+   "n": 3,
+   "start": 62.55,
+   "end": 67.59,
+   "asset_id": "commons-valle-de-la-luna-san-pedro-de-atacama-chile-2016-02-01-dd-16"
+  },
+  {
+   "id": "atacama-05",
+   "type": "stock",
+   "query": "atacama desert",
+   "queries": [
+    "desert chile",
+    "dry desert landscape",
+    "desert mountains",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars"
+   ],
+   "dur": 4.43,
+   "pick": 203504,
+   "scene": "atacama",
+   "n": 4,
+   "start": 67.59,
+   "end": 72.02
+  },
+  {
+   "id": "altiplano-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.49,
+   "source": "commons:File:Catedrales de Tara, Chile, 2016-02-07, DD 62.JPG",
+   "caption": "Чилийское Альтиплано",
+   "scene": "altiplano",
+   "n": 0,
+   "start": 72.02,
+   "end": 76.51,
+   "asset_id": "commons-catedrales-de-tara-chile-2016-02-07-dd-62"
+  },
+  {
+   "id": "altiplano-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.23,
+   "source": "commons:File:Altiplano Landscape in the Andes, Chile.jpg",
+   "caption": "Альтиплано, Чили",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "на чилийском Альтиплано",
+    "data": {
+     "text": "Альтиплано",
+     "sub": "высокогорное плато у границы с Боливией"
+    },
+    "start": 77.109,
+    "end": 81.74
+   },
+   "scene": "altiplano",
+   "n": 1,
+   "start": 76.51,
+   "end": 81.74,
+   "asset_id": "commons-altiplano-landscape-in-the-andes-chile"
+  },
+  {
+   "id": "altiplano-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.23,
+   "source": "commons:File:Ferrocarril en el salar de Ascotán, Chile, 2016-02-09, DD 45.JPG",
+   "caption": "Солончак Аскотан",
+   "scene": "altiplano",
+   "n": 2,
+   "start": 81.74,
+   "end": 86.97,
+   "asset_id": "commons-ferrocarril-en-el-salar-de-ascot-n-chile-2016-02-09-dd-45"
+  },
+  {
+   "id": "altiplano-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.99,
+   "source": "commons:File:Ferrocarril en el salar de Ascotán, Chile, 2016-02-09, DD 48.JPG",
+   "caption": "Солончак Аскотан",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "двести пятьдесят",
+    "data": {
+     "value": "≈246",
+     "label": "солончак Аскотан",
+     "unit": "км²",
+     "group": true
+    },
+    "start": 87.561,
+    "end": 93.96
+   },
+   "scene": "altiplano",
+   "n": 3,
+   "start": 86.97,
+   "end": 93.96,
+   "asset_id": "commons-ferrocarril-en-el-salar-de-ascot-n-chile-2016-02-09-dd-48"
+  },
+  {
+   "id": "altiplano-05",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.99,
+   "source": "commons:File:Ferrocarril en el salar de Ascotán, Chile, 2016-02-09, DD 46.JPG",
+   "caption": "Железная дорога у солончака Аскотан",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "тянется железная дорога",
+    "data": {
+     "text": "Железная дорога · > 35 км",
+     "sub": "вдоль западного края солончака"
+    },
+    "start": 96.823,
+    "end": 100.95
+   },
+   "scene": "altiplano",
+   "n": 4,
+   "start": 93.96,
+   "end": 100.95,
+   "asset_id": "commons-ferrocarril-en-el-salar-de-ascot-n-chile-2016-02-09-dd-46"
+  },
+  {
+   "id": "expedition-01",
+   "type": "stock",
+   "query": "andes volcano",
+   "queries": [
+    "desert river",
+    "altiplano",
+    "andes mountains",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.5,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "В апреле две тысячи",
+    "data": {
+     "text": "Апрель 2026",
+     "sub": "учёные из Чили и Аргентины"
+    },
+    "start": 100.95,
+    "end": 107.45
+   },
+   "pick": 9392,
+   "scene": "expedition",
+   "n": 0,
+   "start": 100.95,
+   "end": 107.45
+  },
+  {
+   "id": "expedition-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.5,
+   "source": "commons:File:Río Loa, Chiu Chiu, Chile, 2016-02-01, DD 86.JPG",
+   "caption": "Река Лоа, Чиу-Чиу",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "самой длинной",
+    "data": {
+     "text": "Река Лоа",
+     "sub": "самая длинная река Чили"
+    },
+    "start": 110.439,
+    "end": 113.95
+   },
+   "scene": "expedition",
+   "n": 1,
+   "start": 107.45,
+   "end": 113.95,
+   "asset_id": "commons-r-o-loa-chiu-chiu-chile-2016-02-01-dd-86"
+  },
+  {
+   "id": "expedition-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.5,
+   "source": "commons:File:Volcán Paniri, Chile, 2016-02-09, DD 23.JPG",
+   "caption": "Вулкан Панири, Чили",
+   "scene": "expedition",
+   "n": 2,
+   "start": 113.95,
+   "end": 120.45,
+   "asset_id": "commons-volc-n-paniri-chile-2016-02-09-dd-23"
+  },
+  {
+   "id": "expedition-04",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.5,
+   "source": "commons:File:Salar de Carcote, Chile, 2016-02-09, DD 53.JPG",
+   "caption": "Солончак Карсоте, Чили",
+   "scene": "expedition",
+   "n": 3,
+   "start": 120.45,
+   "end": 126.95,
+   "asset_id": "commons-salar-de-carcote-chile-2016-02-09-dd-53"
+  },
+  {
+   "id": "expedition-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.52,
+   "source": "commons:File:Arabian fat-tailed scorpion (Androctonus crassicauda) in UAQ desert.jpg",
+   "caption": "Скорпион в свете фонаря",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "ультрафиолетовыми фонарями",
+    "data": {
+     "text": "Поиск ночью",
+     "sub": "с ультрафиолетовыми фонарями"
+    },
+    "start": 131.539,
+    "end": 133.47
+   },
+   "scene": "expedition",
+   "n": 4,
+   "start": 126.95,
+   "end": 133.47,
+   "asset_id": "commons-arabian-fat-tailed-scorpion-androctonus-crassicauda-in-uaq-d"
+  },
+  {
+   "id": "glow_search-01",
+   "type": "video",
+   "source": "veo:night_search",
+   "dur": 6.32,
+   "veo": {
+    "prompt": "Night on a high Andean volcanic plateau, dark volcanic rocks and sparse dry grass, two small figures far away seen from behind holding flashlights with violet ultraviolet light, a few tiny blue-green glowing points among the rocks, clear starry sky, slow forward camera drift, documentary style",
+    "seconds": 7
+   },
+   "scene": "glow_search",
+   "n": 0,
+   "start": 133.47,
+   "end": 139.79,
+   "label": "РЕКОНСТРУКЦИЯ"
+  },
+  {
+   "id": "glow_search-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.32,
+   "source": "commons:File:Scorpion (Parabuthus raudus) (UV Lighting) (6538400175).jpg",
+   "caption": "Скорпион под ультрафиолетом",
+   "scene": "glow_search",
+   "n": 1,
+   "start": 139.79,
+   "end": 146.11,
+   "asset_id": "commons-scorpion-parabuthus-raudus-uv-lighting-6538400175"
+  },
+  {
+   "id": "glow_search-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.23,
+   "source": "commons:File:Night sky view over Licancabur (uhd img 3623pc-cc).jpg",
+   "caption": "Вулкан Ликанкабур ночью · ESO",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "от трёх тысяч",
+    "data": {
+     "value": [
+      3772,
+      4061
+     ],
+     "label": "высота находок · 2 места у солончака",
+     "unit": "м",
+     "group": false
+    },
+    "start": 146.705,
+    "end": 153.34
+   },
+   "scene": "glow_search",
+   "n": 2,
+   "start": 146.11,
+   "end": 153.34,
+   "asset_id": "commons-night-sky-view-over-licancabur-uhd-img-3623pc-cc"
+  },
+  {
+   "id": "new_species-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.9,
+   "source": "commons:File:Brachistosternus ascotan, habitus. (A-B) Male, dorsal and ventral aspect. (C-D) Female, dorsal and ventral aspect.png",
+   "caption": "Новый вид: самец и самка (PLOS ONE, 2026)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Это был небольшой",
+    "data": {
+     "text": "Brachistosternus ascotan",
+     "sub": "31–41 мм · желтоватый, тёмно-коричневый узор"
+    },
+    "start": 153.344,
+    "end": 159.24
+   },
+   "scene": "new_species",
+   "n": 0,
+   "start": 153.34,
+   "end": 159.24,
+   "asset_id": "commons-brachistosternus-ascotan-habitus-a-b-male-dorsal-and-ventral"
+  },
+  {
+   "id": "new_species-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.9,
+   "source": "commons:File:Brachistosternus ehrenbergii (10.3897-evolsyst.3.37464) Figure 7.jpg",
+   "caption": "Brachistosternus ehrenbergii — другой вид того же рода",
+   "scene": "new_species",
+   "n": 1,
+   "start": 159.24,
+   "end": 165.14,
+   "asset_id": "commons-brachistosternus-ehrenbergii-10-3897-evolsyst-3-37464-figure"
+  },
+  {
+   "id": "new_species-03",
+   "type": "stock",
+   "query": "scorpion sand",
+   "queries": [
+    "scorpion",
+    "scorpion desert",
+    "scorpion rock",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 5.9,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "около пятидесяти",
+    "data": {
+     "value": "≈50",
+     "label": "видов в роду · Южная Америка",
+     "group": true
+    },
+    "start": 167.582,
+    "end": 171.04
+   },
+   "pick": 128114,
+   "scene": "new_species",
+   "n": 2,
+   "start": 165.14,
+   "end": 171.04
+  },
+  {
+   "id": "new_species-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.9,
+   "source": "commons:File:Andean Flamingos Laguna Colorada Bolivia Luca Galuzzi 2006.jpg",
+   "caption": "Юг Боливии, лагуна Колорада",
+   "scene": "new_species",
+   "n": 3,
+   "start": 171.04,
+   "end": 176.94,
+   "asset_id": "commons-andean-flamingos-laguna-colorada-bolivia-luca-galuzzi-2006"
+  },
+  {
+   "id": "new_species-05",
+   "type": "stock",
+   "query": "scorpion",
+   "queries": [
+    "scorpion desert",
+    "scorpion sand",
+    "scorpion rock",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 7.51,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Самый близкий родственник",
+    "data": {
+     "text": "Ближайший родственник — B. galianoae",
+     "sub": "юг Боливии"
+    },
+    "start": 177.553,
+    "end": 184.45
+   },
+   "pick": 128689,
+   "scene": "new_species",
+   "n": 4,
+   "start": 176.94,
+   "end": 184.45
+  },
+  {
+   "id": "tail-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.08,
+   "source": "commons:File:Scorpion, Arkansas, FT, curl 2016-05-10-16.15 (26458167214).jpg",
+   "caption": "Скорпион · фото USGS",
+   "scene": "tail",
+   "n": 0,
+   "start": 184.45,
+   "end": 187.53,
+   "asset_id": "commons-scorpion-arkansas-ft-curl-2016-05-10-16-15-26458167214"
+  },
+  {
+   "id": "tail-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.09,
+   "source": "commons:File:Scorpion's metasoma \"tail\" under UV light.jpg",
+   "caption": "Хвост скорпиона: обычный свет и ультрафиолет",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "последнего сегмента",
+    "data": {
+     "text": "Последний сегмент хвоста",
+     "sub": "у нового вида — чуть крупнее и другой формы"
+    },
+    "start": 188.127,
+    "end": 194.62
+   },
+   "scene": "tail",
+   "n": 1,
+   "start": 187.53,
+   "end": 194.62,
+   "asset_id": "commons-scorpion-s-metasoma-tail-under-uv-light"
+  },
+  {
+   "id": "tail-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.09,
+   "source": "commons:File:FAT TAILED SCORPION (KUWAIT SALMI DESERT).jpg",
+   "caption": "Хвост с жалом",
+   "scene": "tail",
+   "n": 2,
+   "start": 194.62,
+   "end": 201.71,
+   "asset_id": "commons-fat-tailed-scorpion-kuwait-salmi-desert"
+  },
+  {
+   "id": "tail-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.09,
+   "source": "commons:File:FCAB GT22CU-3 2402 and 2401 at Cebollar.jpg",
+   "caption": "Солончак Аскотан",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Второго декабря",
+    "data": {
+     "text": "PLOS ONE · 2 декабря 2026",
+     "sub": "назван в честь солончака Аскотан"
+    },
+    "start": 204.393,
+    "end": 208.8
+   },
+   "scene": "tail",
+   "n": 3,
+   "start": 201.71,
+   "end": 208.8,
+   "asset_id": "commons-fcab-gt22cu-3-2402-and-2401-at-cebollar"
+  },
+  {
+   "id": "tail-05",
+   "type": "stock",
+   "query": "scorpion tail",
+   "queries": [
+    "scorpion close up",
+    "scorpion macro",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 7.1,
+   "pick": 1096,
+   "scene": "tail",
+   "n": 4,
+   "start": 208.8,
+   "end": 215.9
+  },
+  {
+   "id": "tiny_home-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.34,
+   "source": "commons:File:Distribution of several scorpion species recorded in the Loa River basin (Antofagasta Region, Chile).png",
+   "caption": "Скорпионы бассейна Лоа · звезда — новый вид (PLOS ONE)",
+   "scene": "tiny_home",
+   "n": 0,
+   "start": 215.9,
+   "end": 220.24,
+   "asset_id": "commons-distribution-of-several-scorpion-species-recorded-in-the-loa"
+  },
+  {
+   "id": "tiny_home-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.59,
+   "source": "commons:File:Volcán de Ollagüe, Chile, 2016-02-09, DD 72.JPG",
+   "caption": "Вулкан Ольягуэ",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Ольягуэ",
+    "data": {
+     "text": "Известен только у Аскотана и Ольягуэ",
+     "sub": "микроэндемик"
+    },
+    "start": 220.835,
+    "end": 226.83
+   },
+   "scene": "tiny_home",
+   "n": 1,
+   "start": 220.24,
+   "end": 226.83,
+   "asset_id": "commons-volc-n-de-ollag-e-chile-2016-02-09-dd-72"
+  },
+  {
+   "id": "tiny_home-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.59,
+   "source": "commons:File:Salar de Carcote, Chile, 2016-02-09, DD 64.JPG",
+   "caption": "Солончаки Альтиплано",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Возможные угрозы",
+    "data": {
+     "text": "Возможные угрозы",
+     "sub": "добыча полезных ископаемых · откачка подземных вод"
+    },
+    "start": 228.755,
+    "end": 233.42
+   },
+   "scene": "tiny_home",
+   "n": 2,
+   "start": 226.83,
+   "end": 233.42,
+   "asset_id": "commons-salar-de-carcote-chile-2016-02-09-dd-64"
+  },
+  {
+   "id": "tiny_home-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.59,
+   "source": "commons:File:Vista del volcán de Ollagüe desde Ollagüe, Chile, 2016-02-09, DD 79.JPG",
+   "caption": "Посёлок Ольягуэ",
+   "scene": "tiny_home",
+   "n": 3,
+   "start": 233.42,
+   "end": 240.01,
+   "asset_id": "commons-vista-del-volc-n-de-ollag-e-desde-ollag-e-chile-2016-02-09-d"
+  },
+  {
+   "id": "tiny_home-05",
+   "type": "stock",
+   "query": "salt flat",
+   "queries": [
+    "andes volcano",
+    "flamingo salt lake",
+    "altiplano",
+    "desert night",
+    "scorpion",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.59,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Один вид раньше",
+    "data": {
+     "text": "Brachistosternus donosoi",
+     "sub": "в низовьях Лоа — самый обычный"
+    },
+    "start": 240.577,
+    "end": 246.6
+   },
+   "pick": 89835,
+   "scene": "tiny_home",
+   "n": 4,
+   "start": 240.01,
+   "end": 246.6
+  },
+  {
+   "id": "tiny_home-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.59,
+   "source": "commons:File:Laguna Miscanti, Chile, 2016-02-08, DD 32.JPG",
+   "caption": "Альтиплано, север Чили",
+   "scene": "tiny_home",
+   "n": 5,
+   "start": 246.6,
+   "end": 253.19,
+   "asset_id": "commons-laguna-miscanti-chile-2016-02-08-dd-32"
+  },
+  {
+   "id": "tiny_home-07",
+   "type": "stock",
+   "query": "flamingo salt lake",
+   "queries": [
+    "salt flat",
+    "andes volcano",
+    "altiplano",
+    "desert night",
+    "scorpion",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.6,
+   "pick": 35366,
+   "scene": "tiny_home",
+   "n": 6,
+   "start": 253.19,
+   "end": 259.79
+  },
+  {
+   "id": "why_glow-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.41,
+   "source": "commons:File:Vaejovis sp. - (UV).jpg",
+   "caption": "Скорпион под ультрафиолетом",
+   "scene": "why_glow",
+   "n": 0,
+   "start": 259.79,
+   "end": 264.2,
+   "asset_id": "commons-vaejovis-sp-uv"
+  },
+  {
+   "id": "why_glow-02",
+   "type": "stock",
+   "query": "scorpion ultraviolet",
+   "queries": [
+    "firefly",
+    "fireflies night",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 4.41,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Это не собственный",
+    "data": {
+     "text": "Флуоресценция",
+     "sub": "не собственный свет, как у светлячка"
+    },
+    "start": 265.193,
+    "end": 268.61
+   },
+   "pick": 49,
+   "scene": "why_glow",
+   "n": 1,
+   "start": 264.2,
+   "end": 268.61
+  },
+  {
+   "id": "why_glow-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.41,
+   "source": "commons:File:Scorpion euscorpius carpathicus vis-uv.jpg",
+   "caption": "Один скорпион: обычный свет и ультрафиолет",
+   "scene": "why_glow",
+   "n": 2,
+   "start": 268.61,
+   "end": 273.02,
+   "asset_id": "commons-scorpion-euscorpius-carpathicus-vis-uv"
+  },
+  {
+   "id": "why_glow-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.41,
+   "source": "commons:File:Scorpion, Arkansas, FT, claw 2016-05-10-16.05 (26495470074).jpg",
+   "caption": "Панцирь скорпиона · фото USGS",
+   "scene": "why_glow",
+   "n": 3,
+   "start": 273.02,
+   "end": 277.43,
+   "asset_id": "commons-scorpion-arkansas-ft-claw-2016-05-10-16-05-26495470074"
+  },
+  {
+   "id": "why_glow-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.41,
+   "source": "commons:File:Asian forest scorpion in Khao Yai National Park.JPG",
+   "caption": "Панцирь скорпиона",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "тончайший наружный",
+    "data": {
+     "text": "Светится тонкий наружный слой панциря",
+     "sub": "вещество до конца не установлено"
+    },
+    "start": 278.83,
+    "end": 281.84
+   },
+   "scene": "why_glow",
+   "n": 4,
+   "start": 277.43,
+   "end": 281.84,
+   "asset_id": "commons-asian-forest-scorpion-in-khao-yai-national-park"
+  },
+  {
+   "id": "why_glow-06",
+   "type": "stock",
+   "query": "fireflies night",
+   "queries": [
+    "firefly",
+    "scorpion ultraviolet",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 4.2,
+   "pick": 49827,
+   "scene": "why_glow",
+   "n": 5,
+   "start": 281.84,
+   "end": 286.04
+  },
+  {
+   "id": "eerie_facts-01",
+   "type": "stock",
+   "query": "scorpion",
+   "queries": [
+    "scorpion night",
+    "scorpion ultraviolet",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 3.79,
+   "pick": 44703,
+   "scene": "eerie_facts",
+   "n": 0,
+   "start": 286.04,
+   "end": 289.83
+  },
+  {
+   "id": "eerie_facts-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.34,
+   "source": "commons:File:Buthus ibericus.jpg",
+   "caption": "Скорпион",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "только что сбросил",
+    "data": {
+     "text": "После линьки — почти не светится",
+     "sub": "пока новый панцирь не затвердеет"
+    },
+    "start": 290.433,
+    "end": 295.17
+   },
+   "scene": "eerie_facts",
+   "n": 1,
+   "start": 289.83,
+   "end": 295.17,
+   "asset_id": "commons-buthus-ibericus"
+  },
+  {
+   "id": "eerie_facts-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.34,
+   "source": "commons:File:Scorpion Fluorescence.jpg",
+   "caption": "Самка с детёнышами на спине",
+   "scene": "eerie_facts",
+   "n": 2,
+   "start": 295.17,
+   "end": 300.51,
+   "asset_id": "commons-scorpion-fluorescence"
+  },
+  {
+   "id": "eerie_facts-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.34,
+   "source": "commons:File:Scorpion Litter (1).JPG",
+   "caption": "Детёныши на спине матери",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "двадцать пять",
+    "data": {
+     "value": "≈25",
+     "label": "детёнышей · на спине матери 1–50 дней",
+     "group": true
+    },
+    "start": 301.16,
+    "end": 305.85
+   },
+   "scene": "eerie_facts",
+   "n": 3,
+   "start": 300.51,
+   "end": 305.85,
+   "asset_id": "commons-scorpion-litter-1"
+  },
+  {
+   "id": "eerie_facts-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.34,
+   "source": "commons:File:Juvenile Scorpions Don't Fluoresce.jpg",
+   "caption": "Под ультрафиолетом: мать светится, детёныши — нет",
+   "scene": "eerie_facts",
+   "n": 4,
+   "start": 305.85,
+   "end": 311.19,
+   "asset_id": "commons-juvenile-scorpions-don-t-fluoresce"
+  },
+  {
+   "id": "eerie_facts-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.34,
+   "source": "commons:File:Notable fossil scorpion species Dunlop Garwood 2024.png",
+   "caption": "Ископаемые скорпионы (Dunlop & Garwood, 2024)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "окаменелости скорпионов",
+    "data": {
+     "text": "Окаменелости тоже могут светиться",
+     "sub": "спустя сотни миллионов лет"
+    },
+    "start": 313.534,
+    "end": 316.53
+   },
+   "scene": "eerie_facts",
+   "n": 5,
+   "start": 311.19,
+   "end": 316.53,
+   "asset_id": "commons-notable-fossil-scorpion-species-dunlop-garwood-2024"
+  },
+  {
+   "id": "eerie_facts-07",
+   "type": "stock",
+   "query": "scorpion",
+   "queries": [
+    "scorpion night",
+    "scorpion ultraviolet",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 4.31,
+   "pick": 313795,
+   "scene": "eerie_facts",
+   "n": 6,
+   "start": 316.53,
+   "end": 320.84
+  },
+  {
+   "id": "theories-01",
+   "type": "stock",
+   "query": "insects night",
+   "queries": [
+    "moth night",
+    "scorpion desert",
+    "beetle night",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.92,
+   "pick": 218016,
+   "scene": "theories",
+   "n": 0,
+   "start": 320.84,
+   "end": 327.76
+  },
+  {
+   "id": "theories-02",
+   "type": "stock",
+   "query": "moth night",
+   "queries": [
+    "insects night",
+    "scorpion desert",
+    "beetle night",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.92,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "насекомые, наоборот",
+    "data": {
+     "text": "Насекомые сторонятся светящихся скорпионов"
+    },
+    "start": 328.93,
+    "end": 334.68
+   },
+   "pick": 122777,
+   "scene": "theories",
+   "n": 1,
+   "start": 327.76,
+   "end": 334.68
+  },
+  {
+   "id": "theories-03",
+   "type": "stock",
+   "query": "scorpion desert",
+   "queries": [
+    "insects night",
+    "moth night",
+    "beetle night",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.92,
+   "pick": 205561,
+   "scene": "theories",
+   "n": 2,
+   "start": 334.68,
+   "end": 341.6
+  },
+  {
+   "id": "theories-04",
+   "type": "stock",
+   "query": "beetle night",
+   "queries": [
+    "insects night",
+    "moth night",
+    "scorpion desert",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.91,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "побочный эффект",
+    "data": {
+     "text": "Или просто побочный эффект?"
+    },
+    "start": 344.525,
+    "end": 348.51
+   },
+   "pick": 98395,
+   "scene": "theories",
+   "n": 3,
+   "start": 341.6,
+   "end": 348.51
+  },
+  {
+   "id": "gaffin-01",
+   "type": "stock",
+   "query": "moon night sky",
+   "queries": [
+    "stars timelapse",
+    "scorpion night",
+    "milky way",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.69,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Гаффин",
+    "data": {
+     "text": "Гипотеза Гаффина",
+     "sub": "Gaffin et al., Animal Behaviour"
+    },
+    "start": 350.847,
+    "end": 355.2
+   },
+   "pick": 7215,
+   "scene": "gaffin",
+   "n": 0,
+   "start": 348.51,
+   "end": 355.2
+  },
+  {
+   "id": "gaffin-02",
+   "type": "stock",
+   "query": "stars timelapse",
+   "queries": [
+    "moon night sky",
+    "scorpion night",
+    "milky way",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.69,
+   "pick": 1407,
+   "scene": "gaffin",
+   "n": 1,
+   "start": 355.2,
+   "end": 361.89
+  },
+  {
+   "id": "gaffin-03",
+   "type": "stock",
+   "query": "scorpion night",
+   "queries": [
+    "moon night sky",
+    "stars timelapse",
+    "milky way",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.69,
+   "pick": 22555,
+   "scene": "gaffin",
+   "n": 2,
+   "start": 361.89,
+   "end": 368.58
+  },
+  {
+   "id": "gaffin-04",
+   "type": "stock",
+   "query": "milky way",
+   "queries": [
+    "moon night sky",
+    "stars timelapse",
+    "scorpion night",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.7,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "один большой глаз",
+    "data": {
+     "text": "Всё тело — один большой глаз?",
+     "sub": "гипотеза"
+    },
+    "start": 373.039,
+    "end": 375.28
+   },
+   "pick": 119213,
+   "scene": "gaffin",
+   "n": 3,
+   "start": 368.58,
+   "end": 375.28
+  },
+  {
+   "id": "experiment-01",
+   "type": "stock",
+   "query": "scorpion sand",
+   "queries": [
+    "sand dunes night",
+    "scorpion desert",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 5.81,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "на песчаных",
+    "data": {
+     "text": "Paruroctonus utahensis",
+     "sub": "песчаный скорпион"
+    },
+    "start": 376.649,
+    "end": 381.09
+   },
+   "pick": 128663,
+   "scene": "experiment",
+   "n": 0,
+   "start": 375.28,
+   "end": 381.09
+  },
+  {
+   "id": "experiment-02",
+   "type": "stock",
+   "query": "sand dunes night",
+   "queries": [
+    "scorpion sand",
+    "scorpion desert",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 5.81,
+   "pick": 284557,
+   "scene": "experiment",
+   "n": 1,
+   "start": 381.09,
+   "end": 386.9
+  },
+  {
+   "id": "experiment-03",
+   "type": "stock",
+   "query": "scorpion desert",
+   "queries": [
+    "scorpion sand",
+    "sand dunes night",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 5.81,
+   "pick": 73517,
+   "scene": "experiment",
+   "n": 2,
+   "start": 386.9,
+   "end": 392.71
+  },
+  {
+   "id": "experiment-04",
+   "type": "stock",
+   "query": "scorpion sand",
+   "queries": [
+    "sand dunes night",
+    "scorpion desert",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 5.81,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "фольгой",
+    "data": {
+     "text": "Глаза закрыты фольгой",
+     "sub": "реакция на ультрафиолет осталась"
+    },
+    "start": 393.778,
+    "end": 398.52
+   },
+   "pick": 212579,
+   "scene": "experiment",
+   "n": 3,
+   "start": 392.71,
+   "end": 398.52
+  },
+  {
+   "id": "experiment-05",
+   "type": "stock",
+   "query": "sand dunes night",
+   "queries": [
+    "scorpion sand",
+    "scorpion desert",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 5.8,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "предварительными",
+    "data": {
+     "text": "Результаты — предварительные"
+    },
+    "start": 403.068,
+    "end": 404.32
+   },
+   "pick": 304330,
+   "scene": "experiment",
+   "n": 4,
+   "start": 398.52,
+   "end": 404.32
+  },
+  {
+   "id": "kloock-01",
+   "type": "stock",
+   "query": "grass shadow",
+   "queries": [
+    "dry grass desert",
+    "desert grass wind",
+    "twig shadow",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 2.68,
+   "pick": 53315,
+   "scene": "kloock",
+   "n": 0,
+   "start": 404.32,
+   "end": 407.0
+  },
+  {
+   "id": "kloock-02",
+   "type": "stock",
+   "query": "dry grass desert",
+   "queries": [
+    "grass shadow",
+    "desert grass wind",
+    "twig shadow",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.13,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Карл Клук",
+    "data": {
+     "text": "Опыт Карла Клука · 2010"
+    },
+    "start": 407.595,
+    "end": 413.13
+   },
+   "pick": 146324,
+   "scene": "kloock",
+   "n": 1,
+   "start": 407.0,
+   "end": 413.13
+  },
+  {
+   "id": "kloock-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.13,
+   "source": "commons:File:Scorpion found below stone.jpg",
+   "caption": "Скорпион в укрытии под камнем",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "держались в укрытиях",
+    "data": {
+     "text": "Светятся → в укрытии",
+     "sub": "«погасшие» → на открытом месте"
+    },
+    "start": 415.496,
+    "end": 419.26
+   },
+   "scene": "kloock",
+   "n": 2,
+   "start": 413.13,
+   "end": 419.26,
+   "asset_id": "commons-scorpion-found-below-stone"
+  },
+  {
+   "id": "kloock-04",
+   "type": "stock",
+   "query": "twig shadow",
+   "queries": [
+    "grass shadow",
+    "dry grass desert",
+    "desert grass wind",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.13,
+   "pick": 137113,
+   "scene": "kloock",
+   "n": 3,
+   "start": 419.26,
+   "end": 425.39
+  },
+  {
+   "id": "kloock-05",
+   "type": "stock",
+   "query": "grass shadow",
+   "queries": [
+    "dry grass desert",
+    "desert grass wind",
+    "twig shadow",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.14,
+   "pick": 1040,
+   "scene": "kloock",
+   "n": 4,
+   "start": 425.39,
+   "end": 431.53
+  },
+  {
+   "id": "ancient-01",
+   "type": "video",
+   "source": "veo:silurian_shore",
+   "dur": 5.46,
+   "veo": {
+    "prompt": "A barren rocky coastline about 437 million years ago: shallow warm tide pool at the base of a dark island cliff, no plants and no trees on land, grey sky, gentle waves, slow camera drift, documentary style",
+    "seconds": 7
+   },
+   "scene": "ancient",
+   "n": 0,
+   "start": 431.53,
+   "end": 436.99,
+   "label": "РЕКОНСТРУКЦИЯ"
+  },
+  {
+   "id": "ancient-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.89,
+   "source": "commons:File:Parioscorpio.jpg",
+   "caption": "Parioscorpio venator · окаменелость",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "четырёхсот тридцати",
+    "data": {
+     "text": "≈437 млн лет · Parioscorpio venator",
+     "sub": "Висконсин, США"
+    },
+    "start": 437.592,
+    "end": 443.88
+   },
+   "scene": "ancient",
+   "n": 1,
+   "start": 436.99,
+   "end": 443.88,
+   "asset_id": "commons-parioscorpio"
+  },
+  {
+   "id": "ancient-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.89,
+   "source": "commons:File:Waukesha Biota.jpg",
+   "caption": "Рисунок-реконструкция: силурийское море (Висконсин)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "восемьдесят пятом",
+    "data": {
+     "text": "1985 — раскопали",
+     "sub": "больше 30 лет пролежали в музее"
+    },
+    "start": 447.168,
+    "end": 450.77
+   },
+   "scene": "ancient",
+   "n": 2,
+   "start": 443.88,
+   "end": 450.77,
+   "asset_id": "commons-waukesha-biota"
+  },
+  {
+   "id": "ancient-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.89,
+   "source": "commons:File:20211029 Parioscorpio venator.png",
+   "caption": "Parioscorpio venator · рисунок-реконструкция",
+   "scene": "ancient",
+   "n": 3,
+   "start": 450.77,
+   "end": 457.66,
+   "asset_id": "commons-20211029-parioscorpio-venator"
+  },
+  {
+   "id": "ancient-05",
+   "type": "stock",
+   "query": "fossil",
+   "queries": [
+    "rock layers",
+    "fossil stone",
+    "sea waves rocks",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.88,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "двух с половиной",
+    "data": {
+     "text": "≈2,5 см",
+     "sub": "возможно, дышал и в воде, и на суше"
+    },
+    "start": 457.859,
+    "end": 464.54
+   },
+   "pick": 221870,
+   "scene": "ancient",
+   "n": 4,
+   "start": 457.66,
+   "end": 464.54
+  },
+  {
+   "id": "survivors-01",
+   "type": "stock",
+   "query": "scorpion",
+   "queries": [
+    "snowy mountains",
+    "andes snow",
+    "desert rocks",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 5.26,
+   "pick": 2266,
+   "scene": "survivors",
+   "n": 0,
+   "start": 464.54,
+   "end": 469.8
+  },
+  {
+   "id": "survivors-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.26,
+   "source": "commons:File:Scorpiones-01.jpg",
+   "caption": "Разные виды скорпионов",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "в десять раз",
+    "data": {
+     "value": "1/10",
+     "label": "обмен веществ — от летающих насекомых",
+     "group": true
+    },
+    "start": 470.08,
+    "end": 475.06
+   },
+   "scene": "survivors",
+   "n": 1,
+   "start": 469.8,
+   "end": 475.06,
+   "asset_id": "commons-scorpiones-01"
+  },
+  {
+   "id": "survivors-03",
+   "type": "stock",
+   "query": "andes snow",
+   "queries": [
+    "scorpion",
+    "snowy mountains",
+    "desert rocks",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 5.26,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "без еды до года",
+    "data": {
+     "value": "12",
+     "label": "без еды (некоторые виды)",
+     "unit": "мес.",
+     "group": true
+    },
+    "start": 475.699,
+    "end": 480.32
+   },
+   "pick": 62816,
+   "scene": "survivors",
+   "n": 2,
+   "start": 475.06,
+   "end": 480.32
+  },
+  {
+   "id": "survivors-04",
+   "type": "stock",
+   "query": "desert rocks",
+   "queries": [
+    "scorpion",
+    "snowy mountains",
+    "andes snow",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
+   "dur": 6.92,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "до пяти тысяч",
+    "data": {
+     "text": "До 5000 м над уровнем моря"
+    },
+    "start": 480.926,
+    "end": 487.24
+   },
+   "pick": 220944,
+   "scene": "survivors",
+   "n": 3,
+   "start": 480.32,
+   "end": 487.24
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "milky way desert",
+   "queries": [
+    "night sky stars",
+    "desert night",
+    "stars timelapse",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
+   "dur": 6.89,
+   "overlay": {
+    "template": "title-card",
+    "cue": "Честный ответ",
+    "data": {
+     "title": "Точного ответа пока нет",
+     "subtitle": "самая интересная версия — панцирь как датчик света"
+    },
+    "start": 490.296,
+    "end": 494.13
+   },
+   "pick": 362806,
+   "scene": "finale",
+   "n": 0,
+   "start": 487.24,
+   "end": 494.13
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "night sky stars",
+   "queries": [
+    "milky way desert",
+    "desert night",
+    "stars timelapse",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
+   "dur": 6.89,
+   "pick": 135425,
+   "scene": "finale",
+   "n": 1,
+   "start": 494.13,
+   "end": 501.02
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "desert night",
+   "queries": [
+    "milky way desert",
+    "night sky stars",
+    "stars timelapse",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
+   "dur": 6.89,
+   "pick": 181014,
+   "scene": "finale",
+   "n": 2,
+   "start": 501.02,
+   "end": 507.91
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "stars timelapse",
+   "queries": [
+    "milky way desert",
+    "night sky stars",
+    "desert night",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
+   "dur": 6.89,
+   "pick": 375594,
+   "scene": "finale",
+   "n": 3,
+   "start": 507.91,
+   "end": 514.8
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "milky way desert",
+   "queries": [
+    "night sky stars",
+    "desert night",
+    "stars timelapse",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
+   "dur": 6.89,
+   "pick": 35419,
+   "scene": "finale",
+   "n": 4,
+   "start": 514.8,
+   "end": 521.69
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "night sky stars",
+   "queries": [
+    "milky way desert",
+    "desert night",
+    "stars timelapse",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
+   "dur": 6.89,
+   "pick": 137617,
+   "scene": "finale",
+   "n": 5,
+   "start": 521.69,
+   "end": 528.58
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "desert night",
+   "queries": [
+    "milky way desert",
+    "night sky stars",
+    "stars timelapse",
+    "scorpion",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "atacama desert"
+   ],
+   "dur": 6.91,
+   "pick": 300187,
+   "scene": "finale",
+   "n": 6,
+   "start": 528.58,
+   "end": 535.49
+  }
+ ],
+ "assets": {}
+}
