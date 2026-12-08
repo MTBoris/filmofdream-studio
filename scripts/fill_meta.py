@@ -17,9 +17,20 @@ def is_free(lic):
     return "public domain" in lic or lic.startswith("cc0") or lic == "pd"
 
 
-def compact_credits(items):
+def short_credit(a):
+    """Tightest attribution line that still names author, licence and the file page (the file name in the link is the title):
+    'Author, CC BY-SA 4.0 — commons.wikimedia.org/wiki/File:X.jpg'. Used only when the description is still too long."""
+    page = (a.get("page") or "").replace("https://", "").replace("http://", "")
+    who = (a.get("author") or "").replace("( talk · contribs )", "").replace("(talk · contribs)", "").strip(" ,")
+    if not page or not who or not a.get("license"):
+        return a["credit"]
+    return f"{who}, {a['license']} — {page}"
+
+
+def compact_credits(items, tight=False):
     """Attribution licences (CC BY / CC BY-SA) keep their full line (author, licence, link); public-domain and CC0 pictures,
-    which need no attribution, are listed in one short line (title, author) instead of one line with a link each."""
+    which need no attribution, are listed in one short line (title, author) instead of one line with a link each.
+    tight=True: attribution lines in the short form of short_credit() (episode 012: 15 CC BY/BY-SA photos)."""
     full, free = [], []
     for a in items:
         if not a.get("credit"):
@@ -30,7 +41,7 @@ def compact_credits(items):
             who = "" if who.lower().startswith("unknown") else who
             free.append(f"{name} ({who})" if who else name)
         else:
-            full.append(a["credit"])
+            full.append(short_credit(a) if tight else a["credit"])
     out = list(dict.fromkeys(full))
     if free:
         out.append("Общественное достояние / CC0 (Wikimedia Commons, NASA): " + "; ".join(dict.fromkeys(free)) + ".")
@@ -55,6 +66,8 @@ if len(sys.argv) > 4:
     base = len(m["description"].replace("{IMAGE_CREDITS}", ""))
     if base + len(block) > LIMIT:   # YouTube refuses descriptions over 5000 characters (episode 011: 24 photos)
         block = compact_credits(assets.values())
+    if base + len(block) > LIMIT:
+        block = compact_credits(assets.values(), tight=True)
     if "{IMAGE_CREDITS}" in m["description"]:
         m["description"] = m["description"].replace("{IMAGE_CREDITS}", block)
     elif block:

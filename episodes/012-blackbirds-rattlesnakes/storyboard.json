@@ -41,7 +41,7 @@
      "caption": "Гремучая змея",
      "overlay": {
       "template": "ocean-fact",
-      "cue": "всего один удар",
+      "cue": "За всё время",
       "data": {
        "value": "1",
        "group": false,
@@ -669,7 +669,7 @@
   },
   {
    "scene": "experiment",
-   "duration": 44.67,
+   "duration": 44.66,
    "shots": [
     {
      "id": "experiment-01",
@@ -775,7 +775,7 @@
       "pond reeds"
      ],
      "dur": "rest",
-     "pick": "pix:3443"
+     "pick": "pix:248485"
     }
    ]
   },
@@ -854,13 +854,13 @@
   },
   {
    "scene": "results",
-   "duration": 10.75,
+   "duration": 10.74,
    "shots": [
     {
      "id": "results-01",
      "type": "image",
      "motion": "push-in",
-     "dur": 5.38,
+     "dur": 5.37,
      "asset_id": "strike_bars"
     },
     {
@@ -994,7 +994,7 @@
   },
   {
    "scene": "why_risk",
-   "duration": 23.1,
+   "duration": 23.11,
    "shots": [
     {
      "id": "why_risk-01",
@@ -1011,7 +1011,7 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": 5.77,
+     "dur": 5.78,
      "overlay": {
       "template": "lower-third",
       "cue": "Учёные объясняют это так",
@@ -1068,7 +1068,7 @@
   },
   {
    "scene": "mystery",
-   "duration": 45.43,
+   "duration": 45.42,
    "shots": [
     {
      "id": "mystery-01",
@@ -1216,25 +1216,10 @@
     },
     {
      "id": "squirrels-02",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 5.24,
-     "source": "commons:File:Otospermophilus beecheyi.jpg",
-     "caption": "Калифорнийский суслик",
-     "overlay": {
-      "template": "lower-third",
-      "cue": "калифорнийские суслики",
-      "data": {
-       "text": "Калифорнийский суслик"
-      }
-     }
-    },
-    {
-     "id": "squirrels-03",
      "type": "stock",
-     "query": "ground squirrel",
+     "query": "squirrel tail",
      "queries": [
-      "squirrel tail",
+      "ground squirrel",
       "cattail marsh",
       "reeds wetland",
       "wetland birds",
@@ -1244,8 +1229,22 @@
       "meadow birds",
       "pond reeds"
      ],
-     "dur": "rest",
+     "dur": 5.24,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "калифорнийские суслики",
+      "data": {
+       "text": "Калифорнийский суслик"
+      }
+     },
      "pick": "pix:3352"
+    },
+    {
+     "id": "squirrels-03",
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": "rest",
+     "source": "commons:File:California ground squirrel at Point Lobos.jpg"
     }
    ]
   },
@@ -1264,9 +1263,9 @@
     {
      "id": "infrared-02",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pan-left",
      "dur": 5.57,
-     "source": "commons:File:California ground squirrel at Point Lobos.jpg",
+     "source": "commons:File:California Ground Squirrel on rock Pebble Beach 2 dllu.jpg",
      "caption": "Калифорнийский суслик"
     },
     {
@@ -1320,7 +1319,7 @@
   },
   {
    "scene": "squirrels_choice",
-   "duration": 20.26,
+   "duration": 20.25,
    "shots": [
     {
      "id": "squirrels_choice-01",
@@ -1386,22 +1385,11 @@
     },
     {
      "id": "finale-02",
-     "type": "stock",
-     "query": "blackbird singing",
-     "queries": [
-      "marsh sunrise",
-      "cattail marsh",
-      "red-winged blackbird",
-      "wetland birds",
-      "blackbird reeds",
-      "reeds wetland",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.45,
-     "pick": "pix:20804"
+     "source": "commons:File:Red-winged blackbird at Seedskadee National Wildlife Refuge (46504869475).jpg",
+     "caption": "Красноплечий трупиал"
     },
     {
      "id": "finale-03",
@@ -1443,22 +1431,10 @@
     },
     {
      "id": "finale-05",
-     "type": "stock",
-     "query": "wetland birds",
-     "queries": [
-      "marsh sunrise",
-      "blackbird singing",
-      "cattail marsh",
-      "red-winged blackbird",
-      "blackbird reeds",
-      "reeds wetland",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.45,
-     "pick": "pix:368712"
+     "source": "commons:File:Agelaius phoeniceus m display.jpg"
     },
     {
      "id": "finale-06",
@@ -1500,22 +1476,10 @@
     },
     {
      "id": "finale-08",
-     "type": "stock",
-     "query": "blackbird singing",
-     "queries": [
-      "marsh sunrise",
-      "cattail marsh",
-      "red-winged blackbird",
-      "wetland birds",
-      "blackbird reeds",
-      "reeds wetland",
-      "blackbird",
-      "bird reeds",
-      "meadow birds",
-      "pond reeds"
-     ],
+     "type": "external-image",
+     "motion": "pull-out",
      "dur": "rest",
-     "pick": "pix:4450"
+     "source": "commons:File:Red-winged blackbird singing (63493).jpg"
     }
    ]
   }

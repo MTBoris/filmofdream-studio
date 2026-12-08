@@ -78,3 +78,20 @@ def test_fill_meta_image_credits(tmp_path):
                    check=True, capture_output=True)
     desc = json.load(open(tmp_path / "o.json", encoding="utf-8"))["description"]
     assert desc.count("NASA image courtesy Y") == 1 and "{IMAGE_CREDITS}" not in desc
+
+
+def test_fill_meta_tight_credits_when_too_long(tmp_path):
+    meta = {"description": "x" * 4000 + "\n{CHAPTERS}\n{IMAGE_CREDITS}", "chapters": [["a", "Start"]]}
+    tl = {"duration": 10, "scenes": [{"scene": "a", "start": 0}]}
+    assets_json = {f"p{i}": {"credit": f"«Long photo title number {i}» — Author {i} ( talk · contribs ), CC BY-SA 4.0, Wikimedia Commons: "
+                                       f"https://commons.wikimedia.org/wiki/File:Long_photo_title_number_{i}.jpg",
+                             "license": "CC BY-SA 4.0", "author": f"Author {i} ( talk · contribs )",
+                             "page": f"https://commons.wikimedia.org/wiki/File:Long_photo_title_number_{i}.jpg"} for i in range(8)}
+    for n, d in (("m", meta), ("t", tl), ("a", assets_json)):
+        (tmp_path / f"{n}.json").write_text(json.dumps(d), encoding="utf-8")
+    subprocess.run(["python3", "scripts/fill_meta.py", tmp_path / "m.json", tmp_path / "t.json", tmp_path / "o.json", tmp_path / "a.json"],
+                   check=True, capture_output=True)
+    desc = json.load(open(tmp_path / "o.json", encoding="utf-8"))["description"]
+    assert len(desc) <= 5000
+    assert "Author 3, CC BY-SA 4.0 — commons.wikimedia.org/wiki/File:Long_photo_title_number_3.jpg" in desc
+    assert "contribs" not in desc

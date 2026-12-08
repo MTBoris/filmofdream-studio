@@ -135,11 +135,6 @@
    "source": "commons:File:California Ground Squirrel on rock Pebble Beach 2 dllu.jpg",
    "caption": "Калифорнийский суслик"
   },
-  "squirrels-02": {
-   "type": "external-image",
-   "source": "commons:File:Otospermophilus beecheyi.jpg",
-   "caption": "Калифорнийский суслик"
-  },
   "infrared-01": {
    "type": "image",
    "asset_id": "pit_organ",
@@ -148,8 +143,9 @@
   },
   "infrared-02": {
    "type": "external-image",
-   "source": "commons:File:California ground squirrel at Point Lobos.jpg",
-   "caption": "Калифорнийский суслик"
+   "source": "commons:File:California Ground Squirrel on rock Pebble Beach 2 dllu.jpg",
+   "caption": "Калифорнийский суслик",
+   "motion": "pan-left"
   },
   "infrared-03": {
    "type": "image",
@@ -239,6 +235,25 @@
    "type": "external-image",
    "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
    "motion": "pull-out"
+  },
+  "squirrels-03": {
+   "type": "external-image",
+   "source": "commons:File:California ground squirrel at Point Lobos.jpg",
+   "motion": "pull-out"
+  },
+  "finale-02": {
+   "type": "external-image",
+   "source": "commons:File:Red-winged blackbird at Seedskadee National Wildlife Refuge (46504869475).jpg",
+   "caption": "Красноплечий трупиал"
+  },
+  "finale-05": {
+   "type": "external-image",
+   "source": "commons:File:Agelaius phoeniceus m display.jpg"
+  },
+  "finale-08": {
+   "type": "external-image",
+   "source": "commons:File:Red-winged blackbird singing (63493).jpg",
+   "motion": "pull-out"
   }
  },
  "picks": {
@@ -261,7 +276,7 @@
   "team-03": "pix:346583",
   "experiment-05": "pix:81451",
   "experiment-06": "pix:929",
-  "experiment-07": "pix:3443",
+  "experiment-07": "pix:248485",
   "swoop-01": "pix:179860",
   "swoop-02": "pix:209750",
   "swoop-03": "pix:104852",
@@ -277,17 +292,14 @@
   "mystery-07": "pix:346586",
   "robot-02": "pix:379273",
   "finale-01": "pix:331588",
-  "finale-02": "pix:20804",
   "finale-03": "pix:4378",
   "finale-04": "pix:64679",
-  "finale-05": "pix:368712",
   "finale-06": "pix:188805",
   "finale-07": "pix:323231",
-  "finale-08": "pix:4450",
   "enemies-01": "pix:185456",
   "experiment-04": "pix:180930",
-  "squirrels-03": "pix:3352",
-  "marsh-03": "pix:346587"
+  "marsh-03": "pix:346587",
+  "squirrels-02": "pix:3352"
  },
  "scenes": {
   "hook": {
@@ -307,7 +319,7 @@
     },
     {
      "template": "ocean-fact",
-     "cue": "всего один удар",
+     "cue": "За всё время",
      "data": {
       "value": "1",
       "group": false,
