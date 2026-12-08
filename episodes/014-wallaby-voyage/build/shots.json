@@ -651,7 +651,7 @@
      "text": "Проворный валлаби · Notamacropus agilis",
      "sub": "самцы до 27 кг · север Австралии, юг Новой Гвинеи"
     },
-    "start": 130.432,
+    "start": 130.431,
     "end": 135.51
    },
    "scene": "species",
@@ -697,7 +697,7 @@
      "text": "Падемелон · Thylogale",
      "sub": "краснолапый падемелон: 2,5–7 кг · дождевые леса"
     },
-    "start": 141.801,
+    "start": 141.8,
     "end": 148.02
    },
    "scene": "species",
@@ -781,7 +781,7 @@
      "group": false,
      "unit": "м"
     },
-    "start": 169.609,
+    "start": 169.608,
     "end": 173.81
    },
    "pick": 22619,
@@ -814,7 +814,7 @@
      "text": "Сахул",
      "sub": "Австралия + Новая Гвинея + острова Ару"
     },
-    "start": 176.856,
+    "start": 176.855,
     "end": 179.87
    },
    "pick": 135658,
@@ -847,7 +847,7 @@
      "text": "≥ 65 000 лет назад",
      "sub": "люди приходят на Сахул из Азии"
     },
-    "start": 181.226,
+    "start": 181.225,
     "end": 184.9
    },
    "pick": 74888,
@@ -893,7 +893,7 @@
      "text": "> 100 км открытой глубокой воды",
      "sub": "между Сахулом и Танимбаром"
     },
-    "start": 191.112,
+    "start": 191.111,
     "end": 194.94
    },
    "pick": 19368,
@@ -916,7 +916,7 @@
     "data": {
      "text": "Альфред Рассел Уоллес · 1859"
     },
-    "start": 197.296,
+    "start": 197.295,
     "end": 201.42
    },
    "scene": "wallace",
@@ -940,16 +940,26 @@
   },
   {
    "id": "wallace-03",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "strait sea",
+   "queries": [
+    "indonesia sea",
+    "island volcano sea",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
    "dur": 6.48,
-   "source": "commons:File:ISS002-E-9162 - View of the Banda Sea.jpg",
-   "caption": "Острова моря Банда · фото с МКС, NASA",
+   "pick": 202318,
    "scene": "wallace",
    "n": 2,
    "start": 207.9,
-   "end": 214.38,
-   "asset_id": "commons-iss002-e-9162-view-of-the-banda-sea"
+   "end": 214.38
   },
   {
    "id": "wallace-04",
@@ -965,7 +975,7 @@
      "text": "Ломбокский пролив · ≈35 км",
      "sub": "граница между Бали и Ломбоком"
     },
-    "start": 214.98,
+    "start": 214.979,
     "end": 221.67
    },
    "scene": "wallace",
@@ -1036,7 +1046,7 @@
      "text": "Валлаби плохо плавают",
      "sub": "известны заплывы ≈10 км"
     },
-    "start": 235.894,
+    "start": 235.893,
     "end": 238.9
    },
    "pick": 175024,
@@ -1154,7 +1164,7 @@
      "group": true,
      "unit": "км"
     },
-    "start": 257.222,
+    "start": 257.221,
     "end": 260.24
    },
    "pick": 338904,
@@ -1211,7 +1221,7 @@
      "text": "≈42 000 лет назад",
      "sub": "радиоуглерод · самые ранние следы людей на Фордате"
     },
-    "start": 265.703,
+    "start": 265.702,
     "end": 271.22
    },
    "pick": 221870,
@@ -1267,7 +1277,7 @@
      "text": "Люди здесь — до ≈34 000 лет назад",
      "sub": "каменные орудия · раковины"
     },
-    "start": 279.25,
+    "start": 279.249,
     "end": 282.26
    },
    "pick": 31839,
@@ -1381,7 +1391,7 @@
      "text": "Кускусы → Новая Ирландия",
      "sub": "кабаны: Тайвань → Япония"
     },
-    "start": 303.717,
+    "start": 303.715,
     "end": 308.3
    },
    "pick": 103364,
@@ -1429,7 +1439,7 @@
      "text": "Лодки не сохранились",
      "sub": "возможно, плот"
     },
-    "start": 313.693,
+    "start": 313.691,
     "end": 319.91
    },
    "scene": "boat",
@@ -1512,7 +1522,7 @@
      "label": "животных — минимум · нужна хотя бы пара каждого вида",
      "group": true
     },
-    "start": 333.502,
+    "start": 333.501,
     "end": 338.57
    },
    "pick": 147246,
@@ -1615,7 +1625,7 @@
      "text": "На Фордате — почти нет крупных животных",
      "sub": "в основном ящерицы и крысы"
     },
-    "start": 354.27,
+    "start": 354.268,
     "end": 360.61
    },
    "pick": 71320,
@@ -1647,7 +1657,7 @@
     "data": {
      "text": "Версия 1: «живая кладовая»"
     },
-    "start": 366.151,
+    "start": 366.149,
     "end": 367.55
    },
    "pick": 214582,
@@ -1716,7 +1726,7 @@
      "text": "Версия 2: домашние любимцы?",
      "sub": "Адам Брамм, Университет Гриффита"
     },
-    "start": 378.29,
+    "start": 378.288,
     "end": 383.46
    },
    "pick": 283976,
@@ -1728,23 +1738,33 @@
   {
    "id": "why_pets-04",
    "type": "external-image",
-   "motion": "push-in",
+   "motion": "pan-left",
    "dur": 5.77,
-   "source": "commons:File:Phalanger orientalis - Museo Civico di Storia Naturale Giacomo Doria - Genoa, Italy - DSC03004.JPG",
-   "caption": "Кускус · музейный экспонат",
+   "source": "commons:File:Phalanger orientalis 338747325.jpg",
+   "caption": "Кускус",
    "scene": "why_pets",
    "n": 3,
    "start": 383.46,
    "end": 389.23,
-   "asset_id": "commons-phalanger-orientalis-museo-civico-di-storia-naturale-giacomo"
+   "asset_id": "commons-phalanger-orientalis-338747325"
   },
   {
    "id": "why_pets-05",
-   "type": "external-image",
-   "motion": "push-in",
-   "dur": 5.76,
-   "source": "commons:File:Macropus rufogriseus with joey in pouch grazing.jpg",
-   "caption": "Валлаби с детёнышем",
+   "type": "stock",
+   "query": "wallaby joey",
+   "queries": [
+    "wallaby",
+    "kangaroo joey",
+    "cuscus",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.75,
    "overlay": {
     "template": "lower-third",
     "cue": "полуприручёнными",
@@ -1752,14 +1772,14 @@
      "text": "Кускусы живут полуприручёнными",
      "sub": "Шимона Кили"
     },
-    "start": 392.65,
-    "end": 394.99
+    "start": 392.642,
+    "end": 394.98
    },
+   "pick": 289175,
    "scene": "why_pets",
    "n": 4,
    "start": 389.23,
-   "end": 394.99,
-   "asset_id": "commons-macropus-rufogriseus-with-joey-in-pouch-grazing"
+   "end": 394.98
   },
   {
    "id": "doubt-01",
@@ -1784,14 +1804,14 @@
      "text": "Кори Брэдшоу, Университет Флиндерса",
      "sub": "заплыв мог быть короче"
     },
-    "start": 397.631,
-    "end": 401.85
+    "start": 397.623,
+    "end": 401.84
    },
    "pick": 184069,
    "scene": "doubt",
    "n": 0,
-   "start": 394.99,
-   "end": 401.85
+   "start": 394.98,
+   "end": 401.84
   },
   {
    "id": "doubt-02",
@@ -1812,8 +1832,8 @@
    "pick": 153976,
    "scene": "doubt",
    "n": 1,
-   "start": 401.85,
-   "end": 408.71
+   "start": 401.84,
+   "end": 408.7
   },
   {
    "id": "doubt-03",
@@ -1838,14 +1858,14 @@
      "text": "Спор продолжается",
      "sub": "раскопана одна яма"
     },
-    "start": 413.774,
-    "end": 415.57
+    "start": 413.766,
+    "end": 415.56
    },
    "pick": 138278,
    "scene": "doubt",
    "n": 2,
-   "start": 408.71,
-   "end": 415.57
+   "start": 408.7,
+   "end": 415.56
   },
   {
    "id": "long_life-01",
@@ -1858,8 +1878,8 @@
    },
    "scene": "long_life",
    "n": 0,
-   "start": 415.57,
-   "end": 421.14,
+   "start": 415.56,
+   "end": 421.13,
    "label": "РЕКОНСТРУКЦИЯ"
   },
   {
@@ -1884,26 +1904,26 @@
      "text": "XVII–XIX века",
      "sub": "валлаби исчезают с островов"
     },
-    "start": 424.342,
-    "end": 426.72
+    "start": 424.334,
+    "end": 426.71
    },
    "pick": 222154,
    "scene": "long_life",
    "n": 1,
-   "start": 421.14,
-   "end": 426.72
+   "start": 421.13,
+   "end": 426.71
   },
   {
    "id": "modern-01",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 3.76,
+   "dur": 3.75,
    "source": "commons:File:Skalniak brązowoogonowy – Brush-tailed rock-wallaby – Petrogale penicillata.jpg",
    "caption": "Кистехвостый скальный валлаби",
    "scene": "modern",
    "n": 0,
-   "start": 426.72,
-   "end": 430.48,
+   "start": 426.71,
+   "end": 430.46,
    "asset_id": "commons-skalniak-br-zowoogonowy-brush-tailed-rock-wallaby-petrogale-"
   },
   {
@@ -1931,22 +1951,33 @@
      "text": "Оаху, Гавайи · 1916",
      "sub": "пара скальных валлаби сбежала из частного зверинца"
     },
-    "start": 431.075,
-    "end": 436.94
+    "start": 431.067,
+    "end": 436.92
    },
    "pick": 34874,
    "scene": "modern",
    "n": 1,
-   "start": 430.48,
-   "end": 436.94
+   "start": 430.46,
+   "end": 436.92
   },
   {
    "id": "modern-03",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "ireland island",
+   "queries": [
+    "rock wallaby",
+    "hawaii forest",
+    "wallaby",
+    "kangaroo",
+    "sea",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
    "dur": 6.46,
-   "source": "commons:File:Petrogale penicillata 163958025.jpg",
-   "caption": "Скальный валлаби",
    "overlay": {
     "template": "lower-third",
     "cue": "меньше сотни",
@@ -1954,14 +1985,14 @@
      "text": "< 100 в 1981–82 гг.",
      "sub": "охраняются законом штата"
     },
-    "start": 442.254,
-    "end": 443.4
+    "start": 442.246,
+    "end": 443.38
    },
+   "pick": 356398,
    "scene": "modern",
    "n": 2,
-   "start": 436.94,
-   "end": 443.4,
-   "asset_id": "commons-petrogale-penicillata-163958025"
+   "start": 436.92,
+   "end": 443.38
   },
   {
    "id": "modern-04",
@@ -1977,13 +2008,13 @@
      "text": "Остров Ламбей, Ирландия · 1980-е",
      "sub": "валлаби из Дублинского зоопарка"
     },
-    "start": 446.813,
-    "end": 449.86
+    "start": 446.805,
+    "end": 449.84
    },
    "scene": "modern",
    "n": 3,
-   "start": 443.4,
-   "end": 449.86,
+   "start": 443.38,
+   "end": 449.84,
    "asset_id": "commons-lambay-island-co-dublin"
   },
   {
@@ -1995,8 +2026,8 @@
    "caption": "Остров Ламбей с воздуха",
    "scene": "modern",
    "n": 4,
-   "start": 449.86,
-   "end": 456.32,
+   "start": 449.84,
+   "end": 456.3,
    "asset_id": "commons-lambay-island-northern-cape"
   },
   {
@@ -2023,14 +2054,14 @@
     "data": {
      "text": "Новая Зеландия · Англия · Шотландия · Франция · о. Мэн"
     },
-    "start": 458.412,
-    "end": 462.78
+    "start": 458.404,
+    "end": 462.76
    },
    "pick": 4006,
    "scene": "modern",
    "n": 5,
-   "start": 456.32,
-   "end": 462.78
+   "start": 456.3,
+   "end": 462.76
   },
   {
    "id": "modern-07",
@@ -2049,12 +2080,12 @@
     "tropical forest",
     "sunset sea"
    ],
-   "dur": 6.43,
+   "dur": 6.44,
    "pick": 188600,
    "scene": "modern",
    "n": 6,
-   "start": 462.78,
-   "end": 469.21
+   "start": 462.76,
+   "end": 469.2
   },
   {
    "id": "finale-01",
@@ -2079,8 +2110,8 @@
    "pick": 180671,
    "scene": "finale",
    "n": 0,
-   "start": 469.21,
-   "end": 473.56
+   "start": 469.2,
+   "end": 473.55
   },
   {
    "id": "finale-02",
@@ -2109,14 +2140,14 @@
      "title": "Скорее всего — люди. Специально",
      "subtitle": "через 100+ км моря · ≈42 000 лет назад"
     },
-    "start": 474.156,
-    "end": 480.2
+    "start": 474.148,
+    "end": 480.19
    },
    "pick": 186070,
    "scene": "finale",
    "n": 1,
-   "start": 473.56,
-   "end": 480.2
+   "start": 473.55,
+   "end": 480.19
   },
   {
    "id": "finale-03",
@@ -2145,14 +2176,14 @@
      "text": "«Живых животных через 100 км моря случайно не возят»",
      "sub": "Сери Шиптон, ANU"
     },
-    "start": 482.295,
-    "end": 486.84
+    "start": 482.287,
+    "end": 486.83
    },
    "pick": 21175,
    "scene": "finale",
    "n": 2,
-   "start": 480.2,
-   "end": 486.84
+   "start": 480.19,
+   "end": 486.83
   },
   {
    "id": "finale-04",
@@ -2177,8 +2208,8 @@
    "pick": 348116,
    "scene": "finale",
    "n": 3,
-   "start": 486.84,
-   "end": 493.48
+   "start": 486.83,
+   "end": 493.47
   },
   {
    "id": "finale-05",
@@ -2203,8 +2234,8 @@
    "pick": 86456,
    "scene": "finale",
    "n": 4,
-   "start": 493.48,
-   "end": 500.12
+   "start": 493.47,
+   "end": 500.11
   },
   {
    "id": "finale-06",
@@ -2229,8 +2260,8 @@
    "pick": 174691,
    "scene": "finale",
    "n": 5,
-   "start": 500.12,
-   "end": 506.76
+   "start": 500.11,
+   "end": 506.75
   },
   {
    "id": "finale-07",
@@ -2258,14 +2289,14 @@
     "data": {
      "text": "Путь на запад — из Сахула"
     },
-    "start": 509.033,
-    "end": 513.4
+    "start": 509.025,
+    "end": 513.39
    },
    "pick": 204276,
    "scene": "finale",
    "n": 6,
-   "start": 506.76,
-   "end": 513.4
+   "start": 506.75,
+   "end": 513.39
   },
   {
    "id": "finale-08",
@@ -2290,8 +2321,8 @@
    "pick": 383541,
    "scene": "finale",
    "n": 7,
-   "start": 513.4,
-   "end": 520.04
+   "start": 513.39,
+   "end": 520.03
   },
   {
    "id": "finale-09",
@@ -2316,8 +2347,8 @@
    "pick": 261489,
    "scene": "finale",
    "n": 8,
-   "start": 520.04,
-   "end": 526.69
+   "start": 520.03,
+   "end": 526.68
   }
  ],
  "assets": {}
