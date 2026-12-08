@@ -264,11 +264,22 @@
     },
     {
      "id": "islands-02",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "indonesia island",
+     "queries": [
+      "tropical island aerial",
+      "island coast forest",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
      "dur": 5.5,
-     "source": "commons:File:Banda Sea Islands Moist Deciduous Forests Ecoregion - Relief Map Zoom.png",
-     "caption": "Острова на востоке Индонезии · рельефная карта"
+     "pick": "pix:10785"
     },
     {
      "id": "islands-03",
