@@ -1,0 +1,710 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 014 wallaby voyage. Real Commons photos where the narrator names an animal/place; Pixabay (profile wallaby-islands); 2 Omni Flash reconstructions (raft 42 000 years ago, wallaby on a forested island). Overlays only with facts from the table in script.md. No people/faces, no hunting/meat/dead animals.",
+ "stock_profile": "wallaby-islands",
+ "max_shot": 7.0,
+ "fallback": [
+  "wallaby",
+  "kangaroo",
+  "tropical island",
+  "sea horizon",
+  "ocean waves",
+  "island coast",
+  "tropical forest",
+  "sunset sea"
+ ],
+ "shots": {
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Yamdena (MODIS 2019-08-15).jpg",
+   "caption": "Острова Танимбар из космоса · NASA",
+   "motion": "push-in"
+  },
+  "hook_question-01": {
+   "type": "external-image",
+   "source": "commons:File:Agile wallabies (Notamacropus agilis) male and juvenile Fogg Dam.jpg",
+   "caption": "Проворные валлаби"
+  },
+  "islands-02": {
+   "type": "external-image",
+   "source": "commons:File:Peta Kepulauan Tanimbar - Map of Tanimbar Islands.jpg",
+   "caption": "Острова Танимбар · Фордата — на северо-востоке",
+   "motion": "push-in"
+  },
+  "dig-02": {
+   "type": "external-image",
+   "source": "commons:File:Archaeological Excavation, Diep Kloof Rock Shelter, Elands Bay, Western Cape.jpg",
+   "caption": "Раскопки под скальным навесом (другой навес, ЮАР)",
+   "motion": "pan-right"
+  },
+  "goat-03": {
+   "type": "external-image",
+   "source": "commons:File:Agile Wallaby at Fogg Dam.jpg",
+   "caption": "Проворный валлаби"
+  },
+  "species-01": {
+   "type": "external-image",
+   "source": "commons:File:Macropus agilis.jpg",
+   "caption": "Проворный валлаби"
+  },
+  "species-04": {
+   "type": "external-image",
+   "source": "commons:File:Red-legged pademelon (Thylogale stigmatica stigmatica) Atherton.jpg",
+   "caption": "Краснолапый падемелон"
+  },
+  "species-05": {
+   "type": "external-image",
+   "source": "commons:File:Thylogale stigmatica SF25326-6.jpg",
+   "caption": "Краснолапые падемелоны"
+  },
+  "sahul-01": {
+   "type": "external-image",
+   "source": "commons:File:ISS052-E-53588 lrg (Northern Territory).jpg",
+   "caption": "Север Австралии · фото с МКС, NASA",
+   "motion": "pan-left"
+  },
+  "sahul-05": {
+   "type": "external-image",
+   "source": "commons:File:Timor Sea (MODIS 2019-09-02).jpg",
+   "caption": "Тимор и север Австралии · NASA",
+   "motion": "push-in"
+  },
+  "wallace-01": {
+   "type": "external-image",
+   "source": "commons:File:Alfred-Russel-Wallace-c1895.jpg",
+   "caption": "Альфред Рассел Уоллес",
+   "faces_ok": "public-domain portrait of the historical naturalist A. R. Wallace (c. 1895)"
+  },
+  "wallace-02": {
+   "type": "external-image",
+   "source": "commons:File:Wallace-line1.jpg",
+   "caption": "Карта Уоллеса",
+   "motion": "push-in"
+  },
+  "wallace-03": {
+   "type": "external-image",
+   "source": "commons:File:Wallace Linie.jpg",
+   "caption": "Линия Уоллеса",
+   "motion": "push-in"
+  },
+  "wallace-04": {
+   "type": "external-image",
+   "source": "commons:File:Clouds, cloudscape over Lombok Strait, West Nusa Tenggara, Indonesia.jpg",
+   "caption": "Ломбокский пролив",
+   "motion": "pan-right"
+  },
+  "wallace-05": {
+   "type": "external-image",
+   "source": "commons:File:Gili Trawangan Island, View of Bali and Agung Volcano, Sunset over Lombok Strait, Indonesia.jpg",
+   "caption": "Вид на Бали через Ломбокский пролив"
+  },
+  "record-01": {
+   "type": "external-image",
+   "source": "commons:File:Phalanger orientalis 338747325.jpg",
+   "caption": "Кускус"
+  },
+  "record-03": {
+   "type": "external-image",
+   "source": "commons:File:AMH-7223-KB Five views of the coast of New Ireland.jpg",
+   "caption": "Берега Новой Ирландии · старинная гравюра",
+   "motion": "pan-left"
+  },
+  "boat-01": {
+   "type": "video",
+   "source": "veo:raft_voyage",
+   "veo": {
+    "prompt": "A simple bamboo raft with a small woven shelter drifting on a calm open tropical sea at dawn, two small wallabies sitting in a woven basket on the raft, a few people far away seen from behind paddling, distant island on the horizon, documentary style, slow camera drift",
+    "seconds": 7
+   }
+  },
+  "why_pets-01": {
+   "type": "external-image",
+   "source": "commons:File:Macropus rufogriseus with joey looking out from pouch.jpg",
+   "caption": "Валлаби с детёнышем в сумке"
+  },
+  "why_pets-04": {
+   "type": "external-image",
+   "source": "commons:File:CuscusOrientalisWolf.jpg",
+   "caption": "Кускусы · рисунок Джозефа Вольфа"
+  },
+  "why_pets-05": {
+   "type": "external-image",
+   "source": "commons:File:Wallaby with joey.jpg",
+   "caption": "Валлаби с детёнышем"
+  },
+  "long_life-01": {
+   "type": "video",
+   "source": "veo:island_wallaby",
+   "veo": {
+    "prompt": "A forested limestone island in eastern Indonesia about 40,000 years ago, a small wallaby grazing at the edge of a tropical forest near a rocky overhang, no people, morning light, slow camera drift, documentary style",
+    "seconds": 7
+   }
+  },
+  "modern-01": {
+   "type": "external-image",
+   "source": "commons:File:Skalniak brązowoogonowy – Brush-tailed rock-wallaby – Petrogale penicillata.jpg",
+   "caption": "Кистехвостый скальный валлаби"
+  },
+  "modern-03": {
+   "type": "external-image",
+   "source": "commons:File:Petrogale penicillata 75866147.jpg",
+   "caption": "Скальный валлаби"
+  },
+  "modern-04": {
+   "type": "external-image",
+   "source": "commons:File:Lambay Island, Co. Dublin.jpg",
+   "caption": "Остров Ламбей, Ирландия",
+   "motion": "push-in"
+  },
+  "modern-05": {
+   "type": "external-image",
+   "source": "commons:File:Lambay Island Wallaby.jpg",
+   "caption": "Валлаби на острове Ламбей"
+  },
+  "finale-01": {
+   "type": "external-image",
+   "source": "commons:File:Macropus agilis 166370370.jpg"
+  }
+ },
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "tropical island aerial",
+    "limestone cliff sea",
+    "rock cave"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "кости козы",
+     "data": {
+      "text": "Сначала решили: коза?"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "wallaby",
+    "sea horizon",
+    "tropical sea",
+    "ocean waves",
+    "island sunset",
+    "wallaby grass"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Похоже, их привезли",
+     "data": {
+      "text": "Привезли люди? По морю",
+      "sub": "≈42 000 лет назад"
+     }
+    }
+   ]
+  },
+  "islands": {
+   "queries": [
+    "tropical island aerial",
+    "indonesia island",
+    "island coast forest"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Остров называется",
+     "data": {
+      "title": "Острова Танимбар",
+      "center": [
+       -8.5,
+       133.0
+      ],
+      "span_km": 1500,
+      "marker": {
+       "lat": -7.975,
+       "lon": 131.3075,
+       "label": "о-ва Танимбар"
+      },
+      "areas": [
+       {
+        "lat": -15.5,
+        "lon": 133.5,
+        "label": "АВСТРАЛИЯ"
+       },
+       {
+        "lat": -4.6,
+        "lon": 138.5,
+        "label": "НОВАЯ ГВИНЕЯ"
+       },
+       {
+        "lat": -5.6,
+        "lon": 128.3,
+        "label": "море Банда",
+        "size": 26
+       },
+       {
+        "lat": -9.6,
+        "lon": 135.4,
+        "label": "Арафурское море",
+        "size": 26
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "пятистах пятидесяти",
+     "data": {
+      "text": "Фордата · ≈550 км к северу от Дарвина"
+     }
+    }
+   ]
+  },
+  "dig": {
+   "queries": [
+    "limestone rock",
+    "cave rock",
+    "stone tools",
+    "rock overhang",
+    "tropical forest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "В две тысячи двадцать втором",
+     "data": {
+      "text": "2022 · Хендри Кахарудин",
+      "sub": "Австралийский национальный университет"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "пробную яму",
+     "data": {
+      "text": "Пробная яма · 1 × 1 м",
+      "sub": "навес Эливаван · первые раскопки на Фордате"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "почти две тысячи",
+     "data": {
+      "value": 923,
+      "label": "костей валлаби · из 1973 костей позвоночных",
+      "group": true
+     }
+    }
+   ]
+  },
+  "goat": {
+   "queries": [
+    "goat",
+    "wallaby",
+    "kangaroo"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "точно не коза",
+     "data": {
+      "text": "«Ну, это точно не коза»",
+      "sub": "Шимона Кили, ANU и Австралийский музей"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Мы не ожидали",
+     "data": {
+      "text": "«Мы не ожидали найти валлаби»",
+      "sub": "Хендри Кахарудин"
+     }
+    }
+   ]
+  },
+  "species": {
+   "queries": [
+    "wallaby",
+    "wallaby grass",
+    "kangaroo",
+    "pademelon",
+    "rainforest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "проворный валлаби",
+     "data": {
+      "text": "Проворный валлаби · Notamacropus agilis",
+      "sub": "самцы до 27 кг · север Австралии, юг Новой Гвинеи"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Второй — падемелон",
+     "data": {
+      "text": "Падемелон · Thylogale",
+      "sub": "краснолапый падемелон: 2,5–7 кг · дождевые леса"
+     }
+    }
+   ]
+  },
+  "sahul": {
+   "queries": [
+    "ice age sea",
+    "coast cliffs",
+    "ocean waves",
+    "sea horizon",
+    "australia coast"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "до ста двадцати",
+     "data": {
+      "value": "−120",
+      "label": "уровень моря в ледниковый период (до)",
+      "group": false,
+      "unit": "м"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "называют её",
+     "data": {
+      "text": "Сахул",
+      "sub": "Австралия + Новая Гвинея + острова Ару"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "шестьдесят пять",
+     "data": {
+      "text": "≥ 65 000 лет назад",
+      "sub": "люди приходят на Сахул из Азии"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "больше ста километров",
+     "data": {
+      "text": "> 100 км открытой глубокой воды",
+      "sub": "между Сахулом и Танимбаром"
+     }
+    }
+   ]
+  },
+  "wallace": {
+   "queries": [
+    "indonesia sea",
+    "island volcano sea",
+    "strait sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "натуралист Альфред",
+     "data": {
+      "text": "Альфред Рассел Уоллес · 1859"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "тридцать пять",
+     "data": {
+      "text": "Ломбокский пролив · ≈35 км",
+      "sub": "граница между Бали и Ломбоком"
+     }
+    }
+   ]
+  },
+  "swim": {
+   "queries": [
+    "kangaroo",
+    "wallaby",
+    "sea waves",
+    "ocean",
+    "beach",
+    "coast"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "плохо плавают",
+     "data": {
+      "text": "Валлаби плохо плавают",
+      "sub": "известны заплывы ≈10 км"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "в шести километрах",
+     "data": {
+      "text": "6,2 км от берега Квинсленда",
+      "sub": "валлаби спасла водная полиция · её назвали «Дони»"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "Сто километров",
+     "data": {
+      "value": "100+",
+      "label": "до Танимбара",
+      "group": true,
+      "unit": "км"
+     }
+    }
+   ]
+  },
+  "dating": {
+   "queries": [
+    "stone tools",
+    "sea shells",
+    "limestone"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Радиоуглеродный",
+     "data": {
+      "text": "≈42 000 лет назад",
+      "sub": "радиоуглерод · самые ранние следы людей на Фордате"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "тридцати четырёх",
+     "data": {
+      "text": "Люди здесь — до ≈34 000 лет назад",
+      "sub": "каменные орудия · раковины"
+     }
+    }
+   ]
+  },
+  "record": {
+   "queries": [
+    "cuscus",
+    "forest night",
+    "island coast",
+    "wild boar"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Прежний рекорд",
+     "data": {
+      "text": "Прежний рекорд — на ≈20 000 лет позже"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "кабанов",
+     "data": {
+      "text": "Кускусы → Новая Ирландия",
+      "sub": "кабаны: Тайвань → Япония"
+     }
+    }
+   ]
+  },
+  "boat": {
+   "queries": [
+    "bamboo raft",
+    "ocean",
+    "sea horizon",
+    "waves",
+    "island horizon"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Самих лодок",
+     "data": {
+      "text": "Лодки не сохранились",
+      "sub": "возможно, плот"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "шесть разных",
+     "data": {
+      "value": 6,
+      "label": "животных — минимум · нужна хотя бы пара каждого вида",
+      "group": true
+     }
+    }
+   ]
+  },
+  "why_food": {
+   "queries": [
+    "lizard",
+    "tropical forest",
+    "wallaby grass",
+    "island"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "ящерицы и крысы",
+     "data": {
+      "text": "На Фордате — почти нет крупных животных",
+      "sub": "в основном ящерицы и крысы"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "живой кладовой",
+     "data": {
+      "text": "Версия 1: «живая кладовая»"
+     }
+    }
+   ]
+  },
+  "why_pets": {
+   "queries": [
+    "wallaby joey",
+    "wallaby",
+    "kangaroo joey",
+    "cuscus"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "домашними любимцами",
+     "data": {
+      "text": "Версия 2: домашние любимцы?",
+      "sub": "Адам Брамм, Университет Гриффита"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "полуприручёнными",
+     "data": {
+      "text": "Кускусы живут полуприручёнными",
+      "sub": "Шимона Кили"
+     }
+    }
+   ]
+  },
+  "doubt": {
+   "queries": [
+    "ocean waves",
+    "sea",
+    "coast"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Эколог Кори",
+     "data": {
+      "text": "Кори Брэдшоу, Университет Флиндерса",
+      "sub": "заплыв мог быть короче"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "одна яма",
+     "data": {
+      "text": "Спор продолжается",
+      "sub": "раскопана одна яма"
+     }
+    }
+   ]
+  },
+  "long_life": {
+   "queries": [
+    "tropical forest",
+    "island"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "семнадцатым",
+     "data": {
+      "text": "XVII–XIX века",
+      "sub": "валлаби исчезают с островов"
+     }
+    }
+   ]
+  },
+  "modern": {
+   "queries": [
+    "rock wallaby",
+    "hawaii forest",
+    "ireland island",
+    "wallaby",
+    "kangaroo",
+    "sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "шестнадцатом",
+     "data": {
+      "text": "Оаху, Гавайи · 1916",
+      "sub": "пара скальных валлаби сбежала из частного зверинца"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "меньше сотни",
+     "data": {
+      "text": "< 100 в 1981–82 гг.",
+      "sub": "охраняются законом штата"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "есть остров",
+     "data": {
+      "text": "Остров Ламбей, Ирландия · 1980-е",
+      "sub": "валлаби из Дублинского зоопарка"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "одичавшие",
+     "data": {
+      "text": "Новая Зеландия · Англия · Шотландия · Франция · о. Мэн"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "wallaby",
+    "sea sunset",
+    "ocean",
+    "wallaby sunset",
+    "island sunset",
+    "kangaroo",
+    "beach sunset",
+    "sea horizon",
+    "waves sunset"
+   ],
+   "overlays": [
+    {
+     "template": "title-card",
+     "cue": "Скорее всего, их привезли",
+     "data": {
+      "title": "Скорее всего — люди. Специально",
+      "subtitle": "через 100+ км моря · ≈42 000 лет назад"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Сери Шиптон",
+     "data": {
+      "text": "«Живых животных через 100 км моря случайно не возят»",
+      "sub": "Сери Шиптон, ANU"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "обратно",
+     "data": {
+      "text": "Путь на запад — из Сахула"
+     }
+    }
+   ]
+  }
+ }
+}
