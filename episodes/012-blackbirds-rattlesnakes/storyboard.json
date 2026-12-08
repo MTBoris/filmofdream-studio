@@ -35,9 +35,9 @@
     {
      "id": "hook-03",
      "type": "external-image",
-     "motion": "pan-left",
+     "motion": "push-in",
      "dur": "rest",
-     "source": "commons:File:Crotalus oreganus.jpg",
+     "source": "commons:File:Crotalus oreganus concolor 01.jpg",
      "caption": "Гремучая змея",
      "overlay": {
       "template": "ocean-fact",
@@ -321,8 +321,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.86,
-     "source": "commons:File:Red-winged Blackbird Nest (11857385834).jpg",
-     "caption": "Гнездо трупиала · фото USFWS"
+     "source": "commons:File:Red-Winged Black Bird Chicks (5884201569).jpg",
+     "caption": "Птенцы трупиала в гнезде"
     },
     {
      "id": "marsh-04",
@@ -424,18 +424,31 @@
    "shots": [
     {
      "id": "enemies-01",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "jay bird",
+     "queries": [
+      "ground squirrel",
+      "wren",
+      "snake grass",
+      "bird nest eggs",
+      "cattail marsh",
+      "reeds wetland",
+      "wetland birds",
+      "marsh sunrise",
+      "blackbird",
+      "bird reeds",
+      "meadow birds",
+      "pond reeds"
+     ],
      "dur": 5.06,
-     "source": "commons:File:California Scrub-Jay (Aphelocoma Californica) perched in a Toyon shrub.jpg",
-     "caption": "Калифорнийская кустарниковая сойка",
      "overlay": {
       "template": "lower-third",
       "cue": "Врагов у гнезда много",
       "data": {
        "text": "Сойки · суслики · коровьи птицы · змеи"
       }
-     }
+     },
+     "pick": "pix:185456"
     },
     {
      "id": "enemies-02",
@@ -677,11 +690,21 @@
     },
     {
      "id": "experiment-04",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "bird nest chicks",
+     "queries": [
+      "blackbird reeds",
+      "cattail marsh",
+      "reeds wetland",
+      "wetland birds",
+      "marsh sunrise",
+      "blackbird",
+      "bird reeds",
+      "meadow birds",
+      "pond reeds"
+     ],
      "dur": 6.38,
-     "source": "commons:File:Song Sparrow Seedskadee NWR (16955809476).jpg",
-     "caption": "Певчая мелоспиза · фото USFWS"
+     "pick": "pix:180930"
     },
     {
      "id": "experiment-05",
@@ -794,8 +817,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.12,
-     "source": "commons:File:Summer weather attracts snakes on base (5531971) (cropped).jpeg",
-     "caption": "Бычья змея — подвид гоферовой"
+     "source": "commons:File:Pituophis catenifer catenifer 156704492.jpg"
     },
     {
      "id": "gopher-05",
@@ -814,9 +836,9 @@
     {
      "id": "gopher-06",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pan-right",
      "dur": "rest",
-     "source": "commons:File:Crotalus oreganus concolor 01.jpg",
+     "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
      "caption": "А это — гремучая змея"
     }
    ]
@@ -1188,22 +1210,33 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.24,
-     "source": "commons:File:California Ground Squirrel (Otospermophilus Beecheyi) Closeup of Face with Hands.jpg",
+     "source": "commons:File:Otospermophilus beecheyi.jpg",
+     "caption": "Калифорнийский суслик",
      "overlay": {
       "template": "lower-third",
       "cue": "калифорнийские суслики",
       "data": {
        "text": "Калифорнийский суслик"
       }
-     },
-     "pick": "pix:3352"
+     }
     },
     {
      "id": "squirrels-03",
-     "type": "external-image",
-     "motion": "pan-right",
+     "type": "stock",
+     "query": "ground squirrel",
+     "queries": [
+      "squirrel tail",
+      "cattail marsh",
+      "reeds wetland",
+      "wetland birds",
+      "marsh sunrise",
+      "blackbird",
+      "bird reeds",
+      "meadow birds",
+      "pond reeds"
+     ],
      "dur": "rest",
-     "source": "commons:File:Otospermophilus beecheyi Stanford April 2011 002.jpg"
+     "pick": "pix:3352"
     }
    ]
   },
@@ -1224,8 +1257,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.57,
-     "source": "commons:File:Crotalus oreganus oreganus 186507137.jpg",
-     "caption": "Гремучая змея"
+     "source": "commons:File:California ground squirrel at Point Lobos.jpg",
+     "caption": "Калифорнийский суслик"
     },
     {
      "id": "infrared-03",
@@ -1272,7 +1305,7 @@
      "type": "external-image",
      "motion": "pull-out",
      "dur": "rest",
-     "source": "commons:File:Crotalus oreganus.jpg"
+     "source": "commons:File:Crotalus oreganus concolor 01.jpg"
     }
    ]
   },
@@ -1308,7 +1341,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": "rest",
-     "source": "commons:File:Otospermophilus beecheyi.jpg",
+     "source": "commons:File:California Ground Squirrel on rock Pebble Beach dllu.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "умеют обезвреживать яд",

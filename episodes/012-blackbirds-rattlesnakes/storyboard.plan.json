@@ -20,9 +20,8 @@
   },
   "hook-03": {
    "type": "external-image",
-   "source": "commons:File:Crotalus oreganus.jpg",
-   "caption": "Гремучая змея",
-   "motion": "pan-left"
+   "source": "commons:File:Crotalus oreganus concolor 01.jpg",
+   "caption": "Гремучая змея"
   },
   "hook_question-01": {
    "type": "external-image",
@@ -36,8 +35,8 @@
   },
   "marsh-03": {
    "type": "external-image",
-   "source": "commons:File:Red-winged Blackbird Nest (11857385834).jpg",
-   "caption": "Гнездо трупиала · фото USFWS"
+   "source": "commons:File:Red-Winged Black Bird Chicks (5884201569).jpg",
+   "caption": "Птенцы трупиала в гнезде"
   },
   "enemies-03": {
    "type": "external-image",
@@ -99,11 +98,6 @@
    "motion": "push-in",
    "label": "СХЕМА"
   },
-  "experiment-04": {
-   "type": "external-image",
-   "source": "commons:File:Song Sparrow Seedskadee NWR (16955809476).jpg",
-   "caption": "Певчая мелоспиза · фото USFWS"
-  },
   "gopher-01": {
    "type": "external-image",
    "source": "commons:File:USFWS Gopher snake (19151013815).jpg",
@@ -111,8 +105,7 @@
   },
   "gopher-04": {
    "type": "external-image",
-   "source": "commons:File:Summer weather attracts snakes on base (5531971) (cropped).jpeg",
-   "caption": "Бычья змея — подвид гоферовой"
+   "source": "commons:File:Pituophis catenifer catenifer 156704492.jpg"
   },
   "gopher-05": {
    "type": "external-image",
@@ -121,8 +114,9 @@
   },
   "gopher-06": {
    "type": "external-image",
-   "source": "commons:File:Crotalus oreganus concolor 01.jpg",
-   "caption": "А это — гремучая змея"
+   "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
+   "caption": "А это — гремучая змея",
+   "motion": "pan-right"
   },
   "results-01": {
    "type": "image",
@@ -147,7 +141,8 @@
   },
   "squirrels-02": {
    "type": "external-image",
-   "source": "commons:File:California Ground Squirrel (Otospermophilus Beecheyi) Closeup of Face with Hands.jpg"
+   "source": "commons:File:Otospermophilus beecheyi.jpg",
+   "caption": "Калифорнийский суслик"
   },
   "infrared-01": {
    "type": "image",
@@ -157,8 +152,8 @@
   },
   "infrared-02": {
    "type": "external-image",
-   "source": "commons:File:Crotalus oreganus oreganus 186507137.jpg",
-   "caption": "Гремучая змея"
+   "source": "commons:File:California ground squirrel at Point Lobos.jpg",
+   "caption": "Калифорнийский суслик"
   },
   "infrared-03": {
    "type": "image",
@@ -186,11 +181,6 @@
    "type": "external-image",
    "source": "commons:File:Red-winged blackbird singing (51114282580).jpg",
    "motion": "pan-left"
-  },
-  "enemies-01": {
-   "type": "external-image",
-   "source": "commons:File:California Scrub-Jay (Aphelocoma Californica) perched in a Toyon shrub.jpg",
-   "caption": "Калифорнийская кустарниковая сойка"
   },
   "enemies-06": {
    "type": "external-image",
@@ -228,14 +218,9 @@
    "source": "commons:File:Rattlesnake rattler with centimeter scale.jpg",
    "caption": "Гремучка — погремушка на хвосте"
   },
-  "squirrels-03": {
-   "type": "external-image",
-   "source": "commons:File:Otospermophilus beecheyi Stanford April 2011 002.jpg",
-   "motion": "pan-right"
-  },
   "robot-03": {
    "type": "external-image",
-   "source": "commons:File:Crotalus oreganus.jpg",
+   "source": "commons:File:Crotalus oreganus concolor 01.jpg",
    "motion": "pull-out"
   },
   "squirrels_choice-01": {
@@ -251,7 +236,7 @@
   },
   "squirrels_choice-03": {
    "type": "external-image",
-   "source": "commons:File:Otospermophilus beecheyi.jpg"
+   "source": "commons:File:California Ground Squirrel on rock Pebble Beach dllu.jpg"
   },
   "why_risk-03": {
    "type": "external-image",
@@ -293,7 +278,6 @@
   "mystery-04": "pix:233907",
   "mystery-06": "pix:260010",
   "mystery-07": "pix:346586",
-  "squirrels-02": "pix:3352",
   "robot-02": "pix:379273",
   "finale-01": "pix:331588",
   "finale-02": "pix:20804",
@@ -302,7 +286,10 @@
   "finale-05": "pix:368712",
   "finale-06": "pix:188805",
   "finale-07": "pix:323231",
-  "finale-08": "pix:4450"
+  "finale-08": "pix:4450",
+  "enemies-01": "pix:185456",
+  "experiment-04": "pix:180930",
+  "squirrels-03": "pix:3352"
  },
  "scenes": {
   "hook": {
