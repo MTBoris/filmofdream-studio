@@ -21,7 +21,7 @@
 - Review (frame sheets every 2 s, 2 rendered builds): build 1 → out: open-pit mine ×2, concrete dam, «fireflies» clip with star trails
   over a bridge, a clip with a black frame, a map of Chiapas (Commons «plate 01», not a fossil), tiny people on a coast, the
   «other species» photo under the B. ascotan caption (blocklisted where stock). Build 2 checked: no faces close, no logos, no stings/prey,
-  no mines; subscribe #1 at 0:35, #2 at 8:46; REC labels are stamped by code on both reconstructions.
+  no mines; subscribe #1 at 0:35, #2 at 8:46; both reconstructions carry the label РЕКОНСТРУКЦИЯ in shots.json (render3 stamps it top-left; on the QA sheets that corner is under the timestamp, so it was not seen by eye — please glance at 2:14 and 7:12).
 - Known small things for Boris while watching: dark night clips at 0:42–0:46 (under the subscribe call), 4:12–4:18, 4:56–5:00,
   8:16–8:20; Asian rice terraces under a night sky 5:56–6:02; Iceland waterfall under «окаменелости светятся» 5:12–5:20;
   Monument-Valley-like buttes 7:56; caption «Хвост с жалом» is hidden under the lower-third at 3:08. ASR: «Миньо» → «миня» (1:54),
