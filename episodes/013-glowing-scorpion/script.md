@@ -57,10 +57,10 @@
 | gaffin | скорпион ночью под луной | scorpion night | |
 
 ## Реконструкции
+(Озеро на месте солончака — снято с плана 2026-12-07: в тексте нет датировки озера, кадр был бы домыслом; хватает двух вставок.)
 | Сцена | Промпт | Сек | Почему нет съёмок |
 |---|---|---|---|
 | glow_search | Night on a high Andean volcanic plateau, dark volcanic rocks and sparse dry grass, two small figures far away seen from behind holding flashlights with violet ultraviolet light, a few tiny blue-green glowing points among the rocks, clear starry sky, slow forward camera drift, documentary style | 7 | ночной поиск экспедиции в апреле 2026 — съёмок нет |
-| altiplano | A wide calm shallow lake on a high Andean plateau in the distant past, surrounded by brown volcanoes under a deep blue sky, white salt along the shore, no people, no buildings, no roads, slow aerial flight | 7 | озеро на месте солончака — прошлое, съёмок нет |
 | ancient | A barren rocky coastline about 437 million years ago: shallow warm tide pool at the base of a dark island cliff, no plants and no trees on land, grey sky, gentle waves, slow camera drift, documentary style | 7 | силур, 437 млн лет назад |
 
 ## Сцены, факты и источники

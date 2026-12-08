@@ -174,6 +174,25 @@ TOPIC_PROFILES = {
              "night", "stars", "water", "stones", "pebbles", "riverbed", "fry", "spawning", "trout", "grassland", "bluffs"},
         note="River / fish: big prairie rivers, river fish underwater, stones, cottonwoods, labs and microscopes (no faces), tree "
              "rings, sky, dams allowed; no people/faces, explosions/weapons/hunting/fishing, dead fish, aquariums, reefs; 16:9"),
+    "andes-night": dict(   # 013 glowing scorpion: Atacama / Altiplano, salt flats, volcanoes, night sky, scorpions (no stings/prey)
+        allow=set(), vessels=False,
+        forbid={"palm", "palms", "palm tree", "coconut", "tropical", "maldives", "caribbean", "hawaii", "thailand", "bali",
+                "turquoise", "sting", "stinging", "stung", "bite", "biting", "prey", "eat", "eats", "eating", "kill", "killed",
+                "killing", "dead", "death", "blood", "fight", "fighting", "attack", "tarantula", "spider", "spiders", "cobweb",
+                "hand", "hands", "finger", "pet", "pet shop", "terrarium", "zoo", "cage", "aquarium", "toy", "cartoon", "3d",
+                "animation", "halloween", "horror", "scary", "creepy", "monster", "zodiac", "horoscope", "tattoo", "jewelry",
+                "food", "street food", "fried", "skewer", "market", "christmas", "city", "traffic", "car", "cars", "road",
+                "highway", "truck", "jeep", "4x4", "motorbike", "bicycle", "tourist", "tourists", "hotel", "resort", "arizona",
+                "utah", "nevada", "california", "texas", "mexico", "saguaro", "joshua tree", "monument valley", "death valley",
+                "sahara", "egypt", "dubai", "morocco", "camel", "camels", "australia", "uluru", "india", "fireworks", "concert",
+                "ufo", "alien", "spaceship", "planet", "nebula", "explosion", "eruption", "lava", "mining", "mine", "excavator"},
+        any={"scorpion", "scorpions", "desert", "atacama", "chile", "bolivia", "uyuni", "salar", "salt", "salt flat", "altiplano",
+             "andes", "volcano", "volcanoes", "flamingo", "flamingos", "vicuna", "llama", "night", "stars", "milky way", "sky",
+             "moon", "ultraviolet", "uv", "fluorescence", "glow", "firefly", "fireflies", "sand", "rock", "rocks", "stones",
+             "mountain", "mountains", "railway", "train", "river", "canyon", "grass", "sunset", "sunrise", "fossil", "nature"},
+        note="Andes night / desert: Atacama and Altiplano, salt flats, volcanoes, flamingos, vicunas, rocks, night sky, scorpions "
+             "(calm, glowing under UV, mother with young) allowed; no people/faces, hands, stings/prey/fights, spiders/tarantulas, "
+             "pets/terrariums, horror, US/Sahara deserts, cars/roads, eruptions, mining; 16:9, no black bars"),
     "marsh-birds": dict(   # 012 blackbirds and rattlesnakes: marsh birds, cattails, snakes (no predation), ground squirrels, Oregon
         allow=set(), vessels=False,
         forbid=TROPICS | {"dead", "death", "kill", "killed", "killing", "blood", "bloody", "prey", "eat", "eats", "eating", "swallow",

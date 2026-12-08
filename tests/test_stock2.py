@@ -206,6 +206,9 @@ def test_north_sea_allows_cold_coast_bog_forest_but_not_tropics_or_people():
      ["explosion, nuclear", "fishing, fish, river", "aquarium, fish", "bow, arrow", "dead fish", "river, people"]),
     ("marsh-birds", ["blackbird, red-winged, marsh", "rattlesnake, snake, desert", "squirrel, ground squirrel", "horse, meadow"],
      ["snake, eating, egg", "snake, mouse, prey", "cobra, snake", "bird, dead", "snake, terrarium", "bird, man, marsh"]),
+    ("andes-night", ["scorpion, ultraviolet, glow", "salt flat, uyuni, bolivia", "volcano, andes, altiplano", "milky way, stars, desert"],
+     ["scorpion, hand, pet", "tarantula, spider", "scorpion, sting, prey", "desert, arizona, saguaro", "volcano, eruption, lava",
+      "desert, jeep, road", "scorpion, street food, skewer"]),
 ])
 def test_topic_profiles(profile, ok, bad):
     assert len(stock2.filter_hits([hit(i, tags=t) for i, t in enumerate(ok, 1)], "", profile=profile)) == len(ok)

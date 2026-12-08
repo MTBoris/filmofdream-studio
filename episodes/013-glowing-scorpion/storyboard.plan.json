@@ -1,0 +1,680 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 013 glowing scorpion. Real Commons photos where the narrator names a place/animal; Pixabay (profile andes-night); 3 Omni Flash reconstructions (night UV search, ancient lake at Ascotán, Silurian shore). Overlays only with facts from the table in script.md. No stings/prey/faces/spiders.",
+ "stock_profile": "andes-night",
+ "max_shot": 7.0,
+ "fallback": [
+  "desert night",
+  "scorpion",
+  "salt flat",
+  "andes volcano",
+  "milky way",
+  "desert landscape",
+  "night sky stars",
+  "atacama desert"
+ ],
+ "shots": {
+  "hook-02": {
+   "type": "external-image",
+   "source": "commons:File:Hadogenes troglodytes under UV light.jpg",
+   "caption": "Скорпион под ультрафиолетом"
+  },
+  "atacama-02": {
+   "type": "external-image",
+   "source": "commons:File:Paisajes cerca de Calama, Chile, 2016-02-01, DD 84.JPG",
+   "caption": "Пустыня Атакама близ Каламы",
+   "motion": "pan-right"
+  },
+  "altiplano-01": {
+   "type": "external-image",
+   "source": "commons:File:Catedrales de Tara, Chile, 2016-02-07, DD 62.JPG",
+   "caption": "Чилийское Альтиплано"
+  },
+  "altiplano-03": {
+   "type": "external-image",
+   "source": "commons:File:Ferrocarril en el salar de Ascotán, Chile, 2016-02-09, DD 45.JPG",
+   "caption": "Солончак Аскотан",
+   "motion": "pan-left"
+  },
+  "altiplano-04": {
+   "type": "external-image",
+   "source": "commons:File:Ferrocarril en el salar de Ascotán, Chile, 2016-02-09, DD 48.JPG",
+   "caption": "Солончак Аскотан"
+  },
+  "altiplano-05": {
+   "type": "external-image",
+   "source": "commons:File:Ferrocarril en el salar de Ascotán, Chile, 2016-02-09, DD 46.JPG",
+   "caption": "Железная дорога у солончака Аскотан",
+   "motion": "pan-right"
+  },
+  "expedition-02": {
+   "type": "external-image",
+   "source": "commons:File:Río Loa, Chiu Chiu, Chile, 2016-02-01, DD 86.JPG",
+   "caption": "Река Лоа, Чиу-Чиу"
+  },
+  "expedition-03": {
+   "type": "external-image",
+   "source": "commons:File:Volcán Paniri, Chile, 2016-02-09, DD 23.JPG",
+   "caption": "Вулкан Панири, Чили"
+  },
+  "glow_search-01": {
+   "type": "video",
+   "source": "veo:night_search",
+   "veo": {
+    "prompt": "Night on a high Andean volcanic plateau, dark volcanic rocks and sparse dry grass, two small figures far away seen from behind holding flashlights with violet ultraviolet light, a few tiny blue-green glowing points among the rocks, clear starry sky, slow forward camera drift, documentary style",
+    "seconds": 7
+   }
+  },
+  "glow_search-02": {
+   "type": "external-image",
+   "source": "commons:File:Scorpion (Parabuthus raudus) (UV Lighting) (6538400175).jpg",
+   "caption": "Скорпион под ультрафиолетом"
+  },
+  "new_species-01": {
+   "type": "external-image",
+   "source": "commons:File:Brachistosternus ascotan, habitus. (A-B) Male, dorsal and ventral aspect. (C-D) Female, dorsal and ventral aspect.png",
+   "caption": "Новый вид: самец и самка (PLOS ONE, 2026)"
+  },
+  "tail-02": {
+   "type": "external-image",
+   "source": "commons:File:Scorpion's metasoma \"tail\" under UV light.jpg",
+   "caption": "Хвост скорпиона: обычный свет и ультрафиолет"
+  },
+  "tiny_home-01": {
+   "type": "external-image",
+   "source": "commons:File:Distribution of several scorpion species recorded in the Loa River basin (Antofagasta Region, Chile).png",
+   "caption": "Скорпионы бассейна Лоа · звезда — новый вид (PLOS ONE)"
+  },
+  "tiny_home-02": {
+   "type": "external-image",
+   "source": "commons:File:Volcán de Ollagüe, Chile, 2016-02-09, DD 72.JPG",
+   "caption": "Вулкан Ольягуэ"
+  },
+  "tiny_home-04": {
+   "type": "external-image",
+   "source": "commons:File:Vista del volcán de Ollagüe desde Ollagüe, Chile, 2016-02-09, DD 79.JPG",
+   "caption": "Посёлок Ольягуэ"
+  },
+  "why_glow-03": {
+   "type": "external-image",
+   "source": "commons:File:Scorpion euscorpius carpathicus vis-uv.jpg",
+   "caption": "Один скорпион: обычный свет и ультрафиолет"
+  },
+  "eerie_facts-06": {
+   "type": "external-image",
+   "source": "commons:File:Notable fossil scorpion species Dunlop Garwood 2024.png",
+   "caption": "Ископаемые скорпионы (Dunlop & Garwood, 2024)"
+  },
+  "ancient-01": {
+   "type": "video",
+   "source": "veo:silurian_shore",
+   "veo": {
+    "prompt": "A barren rocky coastline about 437 million years ago: shallow warm tide pool at the base of a dark island cliff, no plants and no trees on land, grey sky, gentle waves, slow camera drift, documentary style",
+    "seconds": 7
+   }
+  },
+  "ancient-02": {
+   "type": "external-image",
+   "source": "commons:File:Parioscorpio.jpg",
+   "caption": "Parioscorpio venator · окаменелость"
+  },
+  "ancient-03": {
+   "type": "external-image",
+   "source": "commons:File:Waukesha Biota.jpg",
+   "caption": "Рисунок-реконструкция: жизнь в силурийском море (Висконсин)"
+  },
+  "ancient-04": {
+   "type": "external-image",
+   "source": "commons:File:20211029 Parioscorpio venator.png",
+   "caption": "Parioscorpio venator · рисунок-реконструкция"
+  }
+ },
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "scorpion ultraviolet",
+    "scorpion glowing",
+    "desert night stars",
+    "scorpion night"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Пустыня Атакама",
+     "data": {
+      "text": "Пустыня Атакама · ≈4000 м",
+      "sub": "Чили"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "scorpion",
+    "milky way desert",
+    "scorpion sand",
+    "night sky stars"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "оказался животным",
+     "data": {
+      "text": "Новый для науки вид"
+     }
+    }
+   ]
+  },
+  "atacama": {
+   "queries": [
+    "atacama desert",
+    "desert chile",
+    "dry desert landscape",
+    "desert mountains"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Пустыня Атакама на севере",
+     "data": {
+      "title": "Пустыня Атакама · север Чили",
+      "center": [
+       -22.5,
+       -69.0
+      ],
+      "span_km": 600,
+      "borders": true,
+      "lakes": true,
+      "marker": {
+       "lat": -21.58,
+       "lon": -68.25,
+       "label": "солончак Аскотан"
+      },
+      "areas": [
+       {
+        "lat": -24.5,
+        "lon": -70.2,
+        "label": "ЧИЛИ"
+       },
+       {
+        "lat": -20.0,
+        "lon": -66.6,
+        "label": "БОЛИВИЯ"
+       },
+       {
+        "lat": -25.5,
+        "lon": -66.5,
+        "label": "АРГЕНТИНА"
+       }
+      ]
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "десять-пятнадцать",
+     "data": {
+      "value": "10–15",
+      "label": "возраст пустыни (оценка)",
+      "unit": "млн лет",
+      "group": true
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Крис Маккей",
+     "data": {
+      "text": "«Самые марсианские почвы на Земле»",
+      "sub": "Крис Маккей, NASA"
+     }
+    }
+   ]
+  },
+  "altiplano": {
+   "queries": [
+    "salt flat",
+    "altiplano",
+    "andes volcano",
+    "salar"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "на чилийском Альтиплано",
+     "data": {
+      "text": "Альтиплано",
+      "sub": "высокогорное плато у границы с Боливией"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "двести пятьдесят",
+     "data": {
+      "value": "≈246",
+      "label": "солончак Аскотан",
+      "unit": "км²",
+      "group": true
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "тянется железная дорога",
+     "data": {
+      "text": "Железная дорога · > 35 км",
+      "sub": "вдоль западного края солончака"
+     }
+    }
+   ]
+  },
+  "expedition": {
+   "queries": [
+    "andes volcano",
+    "desert river",
+    "altiplano",
+    "andes mountains"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "В апреле две тысячи",
+     "data": {
+      "text": "Апрель 2026",
+      "sub": "учёные из Чили и Аргентины"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "самой длинной",
+     "data": {
+      "text": "Река Лоа",
+      "sub": "самая длинная река Чили"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "ультрафиолетовыми фонарями",
+     "data": {
+      "text": "Поиск ночью",
+      "sub": "с ультрафиолетовыми фонарями"
+     }
+    }
+   ]
+  },
+  "glow_search": {
+   "queries": [
+    "scorpion ultraviolet",
+    "scorpion glow",
+    "scorpion uv light"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "от трёх тысяч",
+     "data": {
+      "value": [
+       3772,
+       4061
+      ],
+      "label": "высота находок · 2 места у солончака",
+      "unit": "м",
+      "group": false
+     }
+    }
+   ]
+  },
+  "new_species": {
+   "queries": [
+    "scorpion",
+    "scorpion desert",
+    "scorpion sand",
+    "scorpion rock"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Это был небольшой",
+     "data": {
+      "text": "Brachistosternus ascotan",
+      "sub": "31–41 мм · желтоватый, тёмно-коричневый узор"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "около пятидесяти",
+     "data": {
+      "value": "≈50",
+      "label": "видов в роду · Южная Америка",
+      "group": true
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Самый близкий родственник",
+     "data": {
+      "text": "Ближайший родственник — B. galianoae",
+      "sub": "юг Боливии"
+     }
+    }
+   ]
+  },
+  "tail": {
+   "queries": [
+    "scorpion close up",
+    "scorpion tail",
+    "scorpion macro"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "последнего сегмента",
+     "data": {
+      "text": "Последний сегмент хвоста",
+      "sub": "у нового вида — чуть крупнее и другой формы"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Второго декабря",
+     "data": {
+      "text": "PLOS ONE · 2 декабря 2026",
+      "sub": "назван в честь солончака Аскотан"
+     }
+    }
+   ]
+  },
+  "tiny_home": {
+   "queries": [
+    "salt flat",
+    "andes volcano",
+    "flamingo salt lake",
+    "altiplano"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Ольягуэ",
+     "data": {
+      "text": "Известен только у Аскотана и Ольягуэ",
+      "sub": "микроэндемик"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Возможные угрозы",
+     "data": {
+      "text": "Возможные угрозы",
+      "sub": "добыча полезных ископаемых · откачка подземных вод"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Один вид раньше",
+     "data": {
+      "text": "Brachistosternus donosoi",
+      "sub": "в низовьях Лоа — самый обычный"
+     }
+    }
+   ]
+  },
+  "why_glow": {
+   "queries": [
+    "firefly",
+    "scorpion ultraviolet",
+    "fireflies night"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Это не собственный",
+     "data": {
+      "text": "Флуоресценция",
+      "sub": "не собственный свет, как у светлячка"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "тончайший наружный",
+     "data": {
+      "text": "Светится тонкий наружный слой панциря",
+      "sub": "вещество до конца не установлено"
+     }
+    }
+   ]
+  },
+  "eerie_facts": {
+   "queries": [
+    "scorpion",
+    "scorpion night",
+    "scorpion ultraviolet"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "только что сбросил",
+     "data": {
+      "text": "После линьки — почти не светится",
+      "sub": "пока новый панцирь не затвердеет"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "двадцать пять",
+     "data": {
+      "value": "≈25",
+      "label": "детёнышей · на спине матери 1–50 дней",
+      "group": true
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "окаменелости скорпионов",
+     "data": {
+      "text": "Окаменелости тоже могут светиться",
+      "sub": "спустя сотни миллионов лет"
+     }
+    }
+   ]
+  },
+  "theories": {
+   "queries": [
+    "insects night",
+    "moth night",
+    "scorpion desert",
+    "beetle night"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "насекомые, наоборот",
+     "data": {
+      "text": "Насекомые сторонятся светящихся скорпионов"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "побочный эффект",
+     "data": {
+      "text": "Или просто побочный эффект?"
+     }
+    }
+   ]
+  },
+  "gaffin": {
+   "queries": [
+    "moon night sky",
+    "stars timelapse",
+    "scorpion night",
+    "milky way"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Гаффин",
+     "data": {
+      "text": "Гипотеза Гаффина",
+      "sub": "Gaffin et al., Animal Behaviour"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "один большой глаз",
+     "data": {
+      "text": "Всё тело — один большой глаз?",
+      "sub": "гипотеза"
+     }
+    }
+   ]
+  },
+  "experiment": {
+   "queries": [
+    "scorpion sand",
+    "sand dunes night",
+    "scorpion desert"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "на песчаных",
+     "data": {
+      "text": "Paruroctonus utahensis",
+      "sub": "песчаный скорпион"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "фольгой",
+     "data": {
+      "text": "Глаза закрыты фольгой",
+      "sub": "реакция на ультрафиолет осталась"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "предварительными",
+     "data": {
+      "text": "Результаты — предварительные"
+     }
+    }
+   ]
+  },
+  "kloock": {
+   "queries": [
+    "grass shadow",
+    "dry grass desert",
+    "desert grass wind",
+    "twig shadow"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Карл Клук",
+     "data": {
+      "text": "Опыт Карла Клука · 2010"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "держались в укрытиях",
+     "data": {
+      "text": "Светятся → в укрытии",
+      "sub": "«погасшие» → на открытом месте"
+     }
+    }
+   ]
+  },
+  "ancient": {
+   "queries": [
+    "fossil",
+    "rock layers",
+    "fossil stone",
+    "sea waves rocks"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-timeline",
+     "cue": "четырёхсот тридцати",
+     "data": {
+      "events": [
+       {
+        "date": "437 млн лет",
+        "label": "Parioscorpio venator",
+        "cue": "четырёхсот тридцати"
+       },
+       {
+        "date": "1985",
+        "label": "раскопали в Висконсине",
+        "cue": "восемьдесят пятом"
+       },
+       {
+        "date": "2020",
+        "label": "описали",
+        "cue": "молодой исследователь"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "двух с половиной",
+     "data": {
+      "text": "≈2,5 см",
+      "sub": "возможно, дышал и в воде, и на суше"
+     }
+    }
+   ]
+  },
+  "survivors": {
+   "queries": [
+    "scorpion",
+    "snowy mountains",
+    "andes snow",
+    "desert rocks"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "в десять раз",
+     "data": {
+      "value": "1/10",
+      "label": "обмен веществ — от летающих насекомых",
+      "group": true
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "без еды до года",
+     "data": {
+      "value": "12",
+      "label": "без еды (некоторые виды)",
+      "unit": "мес.",
+      "group": true
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "до пяти тысяч",
+     "data": {
+      "text": "До 5000 м над уровнем моря"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "milky way desert",
+    "night sky stars",
+    "desert night",
+    "stars timelapse"
+   ],
+   "overlays": [
+    {
+     "template": "title-card",
+     "cue": "Честный ответ",
+     "data": {
+      "title": "Точного ответа пока нет",
+      "subtitle": "самая интересная версия — панцирь как датчик света"
+     }
+    }
+   ]
+  }
+ }
+}
