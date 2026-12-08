@@ -1,0 +1,2324 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.08,
+   "source": "commons:File:Yamdena (MODIS 2019-08-15).jpg",
+   "caption": "Острова Танимбар из космоса · NASA",
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 5.08,
+   "asset_id": "commons-yamdena-modis-2019-08-15"
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "limestone cliff sea",
+   "queries": [
+    "tropical island aerial",
+    "rock cave",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.08,
+   "pick": 15533,
+   "scene": "hook",
+   "n": 1,
+   "start": 5.08,
+   "end": 10.16
+  },
+  {
+   "id": "hook-03",
+   "type": "stock",
+   "query": "rock cave",
+   "queries": [
+    "tropical island aerial",
+    "limestone cliff sea",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.08,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "кости козы",
+    "data": {
+     "text": "Сначала решили: коза?"
+    },
+    "start": 11.426,
+    "end": 15.24
+   },
+   "pick": 85106,
+   "scene": "hook",
+   "n": 2,
+   "start": 10.16,
+   "end": 15.24
+  },
+  {
+   "id": "hook-04",
+   "type": "stock",
+   "query": "tropical island aerial",
+   "queries": [
+    "limestone cliff sea",
+    "rock cave",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.06,
+   "pick": 2119,
+   "scene": "hook",
+   "n": 3,
+   "start": 15.24,
+   "end": 20.3
+  },
+  {
+   "id": "hook_question-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.27,
+   "source": "commons:File:Agile wallabies (Notamacropus agilis) male and juvenile Fogg Dam.jpg",
+   "caption": "Проворные валлаби",
+   "scene": "hook_question",
+   "n": 0,
+   "start": 20.3,
+   "end": 26.57,
+   "asset_id": "commons-agile-wallabies-notamacropus-agilis-male-and-juvenile-fogg-d"
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "sea horizon",
+   "queries": [
+    "wallaby",
+    "tropical sea",
+    "ocean waves",
+    "island sunset",
+    "wallaby grass",
+    "kangaroo",
+    "tropical island",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.27,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Похоже, их привезли",
+    "data": {
+     "text": "Привезли люди? По морю",
+     "sub": "≈42 000 лет назад"
+    },
+    "start": 28.841,
+    "end": 32.84
+   },
+   "pick": 388064,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 26.57,
+   "end": 32.84
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "tropical sea",
+   "queries": [
+    "wallaby",
+    "sea horizon",
+    "ocean waves",
+    "island sunset",
+    "wallaby grass",
+    "kangaroo",
+    "tropical island",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.27,
+   "pick": 183960,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 32.84,
+   "end": 39.11
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "ocean waves",
+   "queries": [
+    "wallaby",
+    "sea horizon",
+    "tropical sea",
+    "island sunset",
+    "wallaby grass",
+    "kangaroo",
+    "tropical island",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.27,
+   "pick": 217115,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 39.11,
+   "end": 45.38
+  },
+  {
+   "id": "hook_question-05",
+   "type": "stock",
+   "query": "island sunset",
+   "queries": [
+    "wallaby",
+    "sea horizon",
+    "tropical sea",
+    "ocean waves",
+    "wallaby grass",
+    "kangaroo",
+    "tropical island",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.27,
+   "pick": 275633,
+   "scene": "hook_question",
+   "n": 4,
+   "start": 45.38,
+   "end": 51.65
+  },
+  {
+   "id": "hook_question-06",
+   "type": "stock",
+   "query": "wallaby grass",
+   "queries": [
+    "wallaby",
+    "sea horizon",
+    "tropical sea",
+    "ocean waves",
+    "island sunset",
+    "kangaroo",
+    "tropical island",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.26,
+   "pick": 261764,
+   "scene": "hook_question",
+   "n": 5,
+   "start": 51.65,
+   "end": 57.91
+  },
+  {
+   "id": "islands-01",
+   "type": "stock",
+   "query": "tropical island aerial",
+   "queries": [
+    "indonesia island",
+    "island coast forest",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.5,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Остров называется",
+    "data": {
+     "title": "Острова Танимбар",
+     "center": [
+      -8.5,
+      133.0
+     ],
+     "span_km": 1500,
+     "marker": {
+      "lat": -7.975,
+      "lon": 131.3075,
+      "label": "о-ва Танимбар"
+     },
+     "areas": [
+      {
+       "lat": -15.5,
+       "lon": 133.5,
+       "label": "АВСТРАЛИЯ"
+      },
+      {
+       "lat": -4.6,
+       "lon": 138.5,
+       "label": "НОВАЯ ГВИНЕЯ"
+      },
+      {
+       "lat": -5.6,
+       "lon": 128.3,
+       "label": "море Банда",
+       "size": 26
+      },
+      {
+       "lat": -9.6,
+       "lon": 135.4,
+       "label": "Арафурское море",
+       "size": 26
+      }
+     ]
+    },
+    "start": 57.91,
+    "end": 63.41
+   },
+   "pick": 38461,
+   "scene": "islands",
+   "n": 0,
+   "start": 57.91,
+   "end": 63.41
+  },
+  {
+   "id": "islands-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.5,
+   "source": "commons:File:Peta Kepulauan Tanimbar - Map of Tanimbar Islands.jpg",
+   "caption": "Острова Танимбар · Фордата — на северо-востоке",
+   "scene": "islands",
+   "n": 1,
+   "start": 63.41,
+   "end": 68.91,
+   "asset_id": "commons-peta-kepulauan-tanimbar-map-of-tanimbar-islands"
+  },
+  {
+   "id": "islands-03",
+   "type": "stock",
+   "query": "island coast forest",
+   "queries": [
+    "tropical island aerial",
+    "indonesia island",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.51,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "пятистах пятидесяти",
+    "data": {
+     "text": "Фордата · ≈550 км к северу от Дарвина"
+    },
+    "start": 70.021,
+    "end": 74.42
+   },
+   "pick": 86369,
+   "scene": "islands",
+   "n": 2,
+   "start": 68.91,
+   "end": 74.42
+  },
+  {
+   "id": "dig-01",
+   "type": "stock",
+   "query": "limestone rock",
+   "queries": [
+    "cave rock",
+    "stone tools",
+    "rock overhang",
+    "tropical forest",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "sunset sea"
+   ],
+   "dur": 4.91,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "В две тысячи двадцать втором",
+    "data": {
+     "text": "2022 · Хендри Кахарудин",
+     "sub": "Австралийский национальный университет"
+    },
+    "start": 74.42,
+    "end": 79.33
+   },
+   "pick": 15526,
+   "scene": "dig",
+   "n": 0,
+   "start": 74.42,
+   "end": 79.33
+  },
+  {
+   "id": "dig-02",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 4.91,
+   "source": "commons:File:Archaeological Excavation, Diep Kloof Rock Shelter, Elands Bay, Western Cape.jpg",
+   "caption": "Раскопки под скальным навесом (другой навес, ЮАР)",
+   "scene": "dig",
+   "n": 1,
+   "start": 79.33,
+   "end": 84.24,
+   "asset_id": "commons-archaeological-excavation-diep-kloof-rock-shelter-elands-bay"
+  },
+  {
+   "id": "dig-03",
+   "type": "stock",
+   "query": "stone tools",
+   "queries": [
+    "limestone rock",
+    "cave rock",
+    "rock overhang",
+    "tropical forest",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "sunset sea"
+   ],
+   "dur": 4.91,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "пробную яму",
+    "data": {
+     "text": "Пробная яма · 1 × 1 м",
+     "sub": "навес Эливаван · первые раскопки на Фордате"
+    },
+    "start": 86.161,
+    "end": 89.15
+   },
+   "pick": 20302,
+   "scene": "dig",
+   "n": 2,
+   "start": 84.24,
+   "end": 89.15
+  },
+  {
+   "id": "dig-04",
+   "type": "stock",
+   "query": "rock overhang",
+   "queries": [
+    "limestone rock",
+    "cave rock",
+    "stone tools",
+    "tropical forest",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "sunset sea"
+   ],
+   "dur": 4.3,
+   "pick": 40062,
+   "scene": "dig",
+   "n": 3,
+   "start": 89.15,
+   "end": 93.45
+  },
+  {
+   "id": "dig-05",
+   "type": "stock",
+   "query": "tropical forest",
+   "queries": [
+    "limestone rock",
+    "cave rock",
+    "stone tools",
+    "rock overhang",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "sunset sea"
+   ],
+   "dur": 4.3,
+   "pick": 239088,
+   "scene": "dig",
+   "n": 4,
+   "start": 93.45,
+   "end": 97.75
+  },
+  {
+   "id": "dig-06",
+   "type": "stock",
+   "query": "limestone rock",
+   "queries": [
+    "cave rock",
+    "stone tools",
+    "rock overhang",
+    "tropical forest",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "sunset sea"
+   ],
+   "dur": 4.3,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "почти две тысячи",
+    "data": {
+     "value": 923,
+     "label": "костей валлаби · из 1973 костей позвоночных",
+     "group": true
+    },
+    "start": 99.047,
+    "end": 102.05
+   },
+   "pick": 265188,
+   "scene": "dig",
+   "n": 5,
+   "start": 97.75,
+   "end": 102.05
+  },
+  {
+   "id": "dig-07",
+   "type": "stock",
+   "query": "cave rock",
+   "queries": [
+    "limestone rock",
+    "stone tools",
+    "rock overhang",
+    "tropical forest",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "sunset sea"
+   ],
+   "dur": 4.08,
+   "pick": 12634,
+   "scene": "dig",
+   "n": 6,
+   "start": 102.05,
+   "end": 106.13
+  },
+  {
+   "id": "goat-01",
+   "type": "stock",
+   "query": "goat",
+   "queries": [
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.03,
+   "pick": 113681,
+   "scene": "goat",
+   "n": 0,
+   "start": 106.13,
+   "end": 112.16
+  },
+  {
+   "id": "goat-02",
+   "type": "stock",
+   "query": "wallaby",
+   "queries": [
+    "goat",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.04,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "точно не коза",
+    "data": {
+     "text": "«Ну, это точно не коза»",
+     "sub": "Шимона Кили, ANU и Австралийский музей"
+    },
+    "start": 115.2,
+    "end": 118.2
+   },
+   "pick": 128697,
+   "scene": "goat",
+   "n": 1,
+   "start": 112.16,
+   "end": 118.2
+  },
+  {
+   "id": "goat-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.23,
+   "source": "commons:File:Agile Wallaby at Fogg Dam.jpg",
+   "caption": "Проворный валлаби",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Мы не ожидали",
+    "data": {
+     "text": "«Мы не ожидали найти валлаби»",
+     "sub": "Хендри Кахарудин"
+    },
+    "start": 119.064,
+    "end": 122.43
+   },
+   "scene": "goat",
+   "n": 2,
+   "start": 118.2,
+   "end": 122.43,
+   "asset_id": "commons-agile-wallaby-at-fogg-dam"
+  },
+  {
+   "id": "goat-04",
+   "type": "stock",
+   "query": "goat",
+   "queries": [
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 4.22,
+   "pick": 240662,
+   "scene": "goat",
+   "n": 3,
+   "start": 122.43,
+   "end": 126.65
+  },
+  {
+   "id": "species-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.18,
+   "source": "commons:File:Macropus agilis.jpg",
+   "caption": "Проворный валлаби",
+   "scene": "species",
+   "n": 0,
+   "start": 126.65,
+   "end": 129.83,
+   "asset_id": "commons-macropus-agilis"
+  },
+  {
+   "id": "species-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.68,
+   "source": "commons:File:Macropus agilis 166370370.jpg",
+   "caption": "Проворный валлаби",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "проворный валлаби",
+    "data": {
+     "text": "Проворный валлаби · Notamacropus agilis",
+     "sub": "самцы до 27 кг · север Австралии, юг Новой Гвинеи"
+    },
+    "start": 130.432,
+    "end": 135.51
+   },
+   "scene": "species",
+   "n": 1,
+   "start": 129.83,
+   "end": 135.51,
+   "asset_id": "commons-macropus-agilis-166370370"
+  },
+  {
+   "id": "species-03",
+   "type": "stock",
+   "query": "kangaroo",
+   "queries": [
+    "wallaby",
+    "wallaby grass",
+    "pademelon",
+    "rainforest",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.68,
+   "pick": 85659,
+   "scene": "species",
+   "n": 2,
+   "start": 135.51,
+   "end": 141.19
+  },
+  {
+   "id": "species-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.83,
+   "source": "commons:File:Red-legged pademelon (Thylogale stigmatica stigmatica) Atherton.jpg",
+   "caption": "Краснолапый падемелон",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Второй — падемелон",
+    "data": {
+     "text": "Падемелон · Thylogale",
+     "sub": "краснолапый падемелон: 2,5–7 кг · дождевые леса"
+    },
+    "start": 141.801,
+    "end": 148.02
+   },
+   "scene": "species",
+   "n": 3,
+   "start": 141.19,
+   "end": 148.02,
+   "asset_id": "commons-red-legged-pademelon-thylogale-stigmatica-stigmatica-atherto"
+  },
+  {
+   "id": "species-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.83,
+   "source": "commons:File:Thylogale stigmatica SF25326-6.jpg",
+   "caption": "Краснолапые падемелоны",
+   "scene": "species",
+   "n": 4,
+   "start": 148.02,
+   "end": 154.85,
+   "asset_id": "commons-thylogale-stigmatica-sf25326-6"
+  },
+  {
+   "id": "species-06",
+   "type": "stock",
+   "query": "wallaby",
+   "queries": [
+    "wallaby grass",
+    "kangaroo",
+    "pademelon",
+    "rainforest",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.84,
+   "pick": 215490,
+   "scene": "species",
+   "n": 5,
+   "start": 154.85,
+   "end": 161.69
+  },
+  {
+   "id": "sahul-01",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.06,
+   "source": "commons:File:ISS052-E-53588 lrg (Northern Territory).jpg",
+   "caption": "Север Австралии · фото с МКС, NASA",
+   "scene": "sahul",
+   "n": 0,
+   "start": 161.69,
+   "end": 167.75,
+   "asset_id": "commons-iss052-e-53588-lrg-northern-territory"
+  },
+  {
+   "id": "sahul-02",
+   "type": "stock",
+   "query": "coast cliffs",
+   "queries": [
+    "ice age sea",
+    "ocean waves",
+    "sea horizon",
+    "australia coast",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.06,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "до ста двадцати",
+    "data": {
+     "value": "−120",
+     "label": "уровень моря в ледниковый период (до)",
+     "group": false,
+     "unit": "м"
+    },
+    "start": 169.609,
+    "end": 173.81
+   },
+   "pick": 22619,
+   "scene": "sahul",
+   "n": 1,
+   "start": 167.75,
+   "end": 173.81
+  },
+  {
+   "id": "sahul-03",
+   "type": "stock",
+   "query": "ocean waves",
+   "queries": [
+    "ice age sea",
+    "coast cliffs",
+    "sea horizon",
+    "australia coast",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.06,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "называют её",
+    "data": {
+     "text": "Сахул",
+     "sub": "Австралия + Новая Гвинея + острова Ару"
+    },
+    "start": 176.856,
+    "end": 179.87
+   },
+   "pick": 135658,
+   "scene": "sahul",
+   "n": 2,
+   "start": 173.81,
+   "end": 179.87
+  },
+  {
+   "id": "sahul-04",
+   "type": "stock",
+   "query": "sea horizon",
+   "queries": [
+    "ice age sea",
+    "coast cliffs",
+    "ocean waves",
+    "australia coast",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.03,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "шестьдесят пять",
+    "data": {
+     "text": "≥ 65 000 лет назад",
+     "sub": "люди приходят на Сахул из Азии"
+    },
+    "start": 181.226,
+    "end": 184.9
+   },
+   "pick": 74888,
+   "scene": "sahul",
+   "n": 3,
+   "start": 179.87,
+   "end": 184.9
+  },
+  {
+   "id": "sahul-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.03,
+   "source": "commons:File:Timor Sea (MODIS 2019-09-02).jpg",
+   "caption": "Тимор и север Австралии · NASA",
+   "scene": "sahul",
+   "n": 4,
+   "start": 184.9,
+   "end": 189.93,
+   "asset_id": "commons-timor-sea-modis-2019-09-02"
+  },
+  {
+   "id": "sahul-06",
+   "type": "stock",
+   "query": "ice age sea",
+   "queries": [
+    "coast cliffs",
+    "ocean waves",
+    "sea horizon",
+    "australia coast",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.01,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "больше ста километров",
+    "data": {
+     "text": "> 100 км открытой глубокой воды",
+     "sub": "между Сахулом и Танимбаром"
+    },
+    "start": 191.112,
+    "end": 194.94
+   },
+   "pick": 19368,
+   "scene": "sahul",
+   "n": 5,
+   "start": 189.93,
+   "end": 194.94
+  },
+  {
+   "id": "wallace-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.48,
+   "source": "commons:File:Alfred-Russel-Wallace-c1895.jpg",
+   "faces_ok": "public-domain portrait of the historical naturalist A. R. Wallace (c. 1895)",
+   "caption": "Альфред Рассел Уоллес",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "натуралист Альфред",
+    "data": {
+     "text": "Альфред Рассел Уоллес · 1859"
+    },
+    "start": 197.296,
+    "end": 201.42
+   },
+   "scene": "wallace",
+   "n": 0,
+   "start": 194.94,
+   "end": 201.42,
+   "asset_id": "commons-alfred-russel-wallace-c1895"
+  },
+  {
+   "id": "wallace-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.48,
+   "source": "commons:File:Wallace-line1.jpg",
+   "caption": "Карта Уоллеса",
+   "scene": "wallace",
+   "n": 1,
+   "start": 201.42,
+   "end": 207.9,
+   "asset_id": "commons-wallace-line1"
+  },
+  {
+   "id": "wallace-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.48,
+   "source": "commons:File:Wallace Linie.jpg",
+   "caption": "Линия Уоллеса",
+   "scene": "wallace",
+   "n": 2,
+   "start": 207.9,
+   "end": 214.38,
+   "asset_id": "commons-wallace-linie"
+  },
+  {
+   "id": "wallace-04",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 7.29,
+   "source": "commons:File:Clouds, cloudscape over Lombok Strait, West Nusa Tenggara, Indonesia.jpg",
+   "caption": "Ломбокский пролив",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "тридцать пять",
+    "data": {
+     "text": "Ломбокский пролив · ≈35 км",
+     "sub": "граница между Бали и Ломбоком"
+    },
+    "start": 214.98,
+    "end": 221.67
+   },
+   "scene": "wallace",
+   "n": 3,
+   "start": 214.38,
+   "end": 221.67,
+   "asset_id": "commons-clouds-cloudscape-over-lombok-strait-west-nusa-tenggara-indo"
+  },
+  {
+   "id": "wallace-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.29,
+   "source": "commons:File:Gili Trawangan Island, View of Bali and Agung Volcano, Sunset over Lombok Strait, Indonesia.jpg",
+   "caption": "Вид на Бали через Ломбокский пролив",
+   "scene": "wallace",
+   "n": 4,
+   "start": 221.67,
+   "end": 228.96,
+   "asset_id": "commons-gili-trawangan-island-view-of-bali-and-agung-volcano-sunset-"
+  },
+  {
+   "id": "swim-01",
+   "type": "stock",
+   "query": "kangaroo",
+   "queries": [
+    "wallaby",
+    "sea waves",
+    "ocean",
+    "beach",
+    "coast",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 4.97,
+   "pick": 186094,
+   "scene": "swim",
+   "n": 0,
+   "start": 228.96,
+   "end": 233.93
+  },
+  {
+   "id": "swim-02",
+   "type": "stock",
+   "query": "wallaby",
+   "queries": [
+    "kangaroo",
+    "sea waves",
+    "ocean",
+    "beach",
+    "coast",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 4.97,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "плохо плавают",
+    "data": {
+     "text": "Валлаби плохо плавают",
+     "sub": "известны заплывы ≈10 км"
+    },
+    "start": 235.894,
+    "end": 238.9
+   },
+   "pick": 175024,
+   "scene": "swim",
+   "n": 1,
+   "start": 233.93,
+   "end": 238.9
+  },
+  {
+   "id": "swim-03",
+   "type": "stock",
+   "query": "sea waves",
+   "queries": [
+    "kangaroo",
+    "wallaby",
+    "ocean",
+    "beach",
+    "coast",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 4.24,
+   "pick": 70796,
+   "scene": "swim",
+   "n": 2,
+   "start": 238.9,
+   "end": 243.14
+  },
+  {
+   "id": "swim-04",
+   "type": "stock",
+   "query": "ocean",
+   "queries": [
+    "kangaroo",
+    "wallaby",
+    "sea waves",
+    "beach",
+    "coast",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.7,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "в шести километрах",
+    "data": {
+     "text": "6,2 км от берега Квинсленда",
+     "sub": "валлаби спасла водная полиция · её назвали «Дони»"
+    },
+    "start": 243.731,
+    "end": 248.84
+   },
+   "pick": 283533,
+   "scene": "swim",
+   "n": 3,
+   "start": 243.14,
+   "end": 248.84
+  },
+  {
+   "id": "swim-05",
+   "type": "stock",
+   "query": "beach",
+   "queries": [
+    "kangaroo",
+    "wallaby",
+    "sea waves",
+    "ocean",
+    "coast",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.7,
+   "pick": 204565,
+   "scene": "swim",
+   "n": 4,
+   "start": 248.84,
+   "end": 254.54
+  },
+  {
+   "id": "swim-06",
+   "type": "stock",
+   "query": "coast",
+   "queries": [
+    "kangaroo",
+    "wallaby",
+    "sea waves",
+    "ocean",
+    "beach",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.7,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Сто километров",
+    "data": {
+     "value": "100+",
+     "label": "до Танимбара",
+     "group": true,
+     "unit": "км"
+    },
+    "start": 257.222,
+    "end": 260.24
+   },
+   "pick": 338904,
+   "scene": "swim",
+   "n": 5,
+   "start": 254.54,
+   "end": 260.24
+  },
+  {
+   "id": "swim-07",
+   "type": "stock",
+   "query": "kangaroo",
+   "queries": [
+    "wallaby",
+    "sea waves",
+    "ocean",
+    "beach",
+    "coast",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.46,
+   "pick": 191125,
+   "scene": "swim",
+   "n": 6,
+   "start": 260.24,
+   "end": 265.7
+  },
+  {
+   "id": "dating-01",
+   "type": "stock",
+   "query": "stone tools",
+   "queries": [
+    "sea shells",
+    "limestone",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.52,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Радиоуглеродный",
+    "data": {
+     "text": "≈42 000 лет назад",
+     "sub": "радиоуглерод · самые ранние следы людей на Фордате"
+    },
+    "start": 265.703,
+    "end": 271.22
+   },
+   "pick": 221870,
+   "scene": "dating",
+   "n": 0,
+   "start": 265.7,
+   "end": 271.22
+  },
+  {
+   "id": "dating-02",
+   "type": "stock",
+   "query": "sea shells",
+   "queries": [
+    "stone tools",
+    "limestone",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.52,
+   "pick": 122640,
+   "scene": "dating",
+   "n": 1,
+   "start": 271.22,
+   "end": 276.74
+  },
+  {
+   "id": "dating-03",
+   "type": "stock",
+   "query": "limestone",
+   "queries": [
+    "stone tools",
+    "sea shells",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.52,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "тридцати четырёх",
+    "data": {
+     "text": "Люди здесь — до ≈34 000 лет назад",
+     "sub": "каменные орудия · раковины"
+    },
+    "start": 279.25,
+    "end": 282.26
+   },
+   "pick": 31839,
+   "scene": "dating",
+   "n": 2,
+   "start": 276.74,
+   "end": 282.26
+  },
+  {
+   "id": "dating-04",
+   "type": "stock",
+   "query": "stone tools",
+   "queries": [
+    "sea shells",
+    "limestone",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 4.4,
+   "pick": 68055,
+   "scene": "dating",
+   "n": 3,
+   "start": 282.26,
+   "end": 286.66
+  },
+  {
+   "id": "record-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.41,
+   "source": "commons:File:Phalanger orientalis 338747325.jpg",
+   "caption": "Кускус",
+   "scene": "record",
+   "n": 0,
+   "start": 286.66,
+   "end": 292.07,
+   "asset_id": "commons-phalanger-orientalis-338747325"
+  },
+  {
+   "id": "record-02",
+   "type": "stock",
+   "query": "forest night",
+   "queries": [
+    "cuscus",
+    "island coast",
+    "wild boar",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.41,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Прежний рекорд",
+    "data": {
+     "text": "Прежний рекорд — на ≈20 000 лет позже"
+    },
+    "start": 292.262,
+    "end": 297.48
+   },
+   "pick": 75635,
+   "scene": "record",
+   "n": 1,
+   "start": 292.07,
+   "end": 297.48
+  },
+  {
+   "id": "record-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.41,
+   "source": "commons:File:AMH-7223-KB Five views of the coast of New Ireland.jpg",
+   "caption": "Берега Новой Ирландии · старинная гравюра",
+   "scene": "record",
+   "n": 2,
+   "start": 297.48,
+   "end": 302.89,
+   "asset_id": "commons-amh-7223-kb-five-views-of-the-coast-of-new-ireland"
+  },
+  {
+   "id": "record-04",
+   "type": "stock",
+   "query": "wild boar",
+   "queries": [
+    "cuscus",
+    "forest night",
+    "island coast",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.41,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "кабанов",
+    "data": {
+     "text": "Кускусы → Новая Ирландия",
+     "sub": "кабаны: Тайвань → Япония"
+    },
+    "start": 303.72,
+    "end": 308.3
+   },
+   "pick": 103364,
+   "scene": "record",
+   "n": 3,
+   "start": 302.89,
+   "end": 308.3
+  },
+  {
+   "id": "record-05",
+   "type": "stock",
+   "query": "cuscus",
+   "queries": [
+    "forest night",
+    "island coast",
+    "wild boar",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.4,
+   "pick": 42396,
+   "scene": "record",
+   "n": 4,
+   "start": 308.3,
+   "end": 313.7
+  },
+  {
+   "id": "boat-01",
+   "type": "video",
+   "source": "veo:raft_voyage",
+   "dur": 6.22,
+   "veo": {
+    "prompt": "A simple bamboo raft with a small woven shelter drifting on a calm open tropical sea at dawn, two small wallabies sitting in a woven basket on the raft, a few people far away seen from behind paddling, distant island on the horizon, documentary style, slow camera drift",
+    "seconds": 7
+   },
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Самих лодок",
+    "data": {
+     "text": "Лодки не сохранились",
+     "sub": "возможно, плот"
+    },
+    "start": 313.7,
+    "end": 319.92
+   },
+   "scene": "boat",
+   "n": 0,
+   "start": 313.7,
+   "end": 319.92,
+   "label": "РЕКОНСТРУКЦИЯ"
+  },
+  {
+   "id": "boat-02",
+   "type": "stock",
+   "query": "ocean",
+   "queries": [
+    "bamboo raft",
+    "sea horizon",
+    "waves",
+    "island horizon",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.22,
+   "pick": 71122,
+   "scene": "boat",
+   "n": 1,
+   "start": 319.92,
+   "end": 326.14
+  },
+  {
+   "id": "boat-03",
+   "type": "stock",
+   "query": "sea horizon",
+   "queries": [
+    "bamboo raft",
+    "ocean",
+    "waves",
+    "island horizon",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.22,
+   "pick": 33194,
+   "scene": "boat",
+   "n": 2,
+   "start": 326.14,
+   "end": 332.36
+  },
+  {
+   "id": "boat-04",
+   "type": "stock",
+   "query": "waves",
+   "queries": [
+    "bamboo raft",
+    "ocean",
+    "sea horizon",
+    "island horizon",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.22,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "шесть разных",
+    "data": {
+     "value": 6,
+     "label": "животных — минимум · нужна хотя бы пара каждого вида",
+     "group": true
+    },
+    "start": 333.505,
+    "end": 338.58
+   },
+   "pick": 147246,
+   "scene": "boat",
+   "n": 3,
+   "start": 332.36,
+   "end": 338.58
+  },
+  {
+   "id": "boat-05",
+   "type": "stock",
+   "query": "island horizon",
+   "queries": [
+    "bamboo raft",
+    "ocean",
+    "sea horizon",
+    "waves",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.23,
+   "pick": 184864,
+   "scene": "boat",
+   "n": 4,
+   "start": 338.58,
+   "end": 344.81
+  },
+  {
+   "id": "why_food-01",
+   "type": "stock",
+   "query": "lizard",
+   "queries": [
+    "tropical forest",
+    "wallaby grass",
+    "island",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "sunset sea"
+   ],
+   "dur": 4.43,
+   "pick": 265271,
+   "scene": "why_food",
+   "n": 0,
+   "start": 344.81,
+   "end": 349.24
+  },
+  {
+   "id": "why_food-02",
+   "type": "stock",
+   "query": "tropical forest",
+   "queries": [
+    "lizard",
+    "wallaby grass",
+    "island",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "sunset sea"
+   ],
+   "dur": 4.43,
+   "pick": 41010,
+   "scene": "why_food",
+   "n": 1,
+   "start": 349.24,
+   "end": 353.67
+  },
+  {
+   "id": "why_food-03",
+   "type": "stock",
+   "query": "wallaby grass",
+   "queries": [
+    "lizard",
+    "tropical forest",
+    "island",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "sunset sea"
+   ],
+   "dur": 6.95,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "ящерицы и крысы",
+    "data": {
+     "text": "На Фордате — почти нет крупных животных",
+     "sub": "в основном ящерицы и крысы"
+    },
+    "start": 354.272,
+    "end": 360.62
+   },
+   "pick": 71320,
+   "scene": "why_food",
+   "n": 2,
+   "start": 353.67,
+   "end": 360.62
+  },
+  {
+   "id": "why_food-04",
+   "type": "stock",
+   "query": "island",
+   "queries": [
+    "lizard",
+    "tropical forest",
+    "wallaby grass",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "sunset sea"
+   ],
+   "dur": 6.93,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "живой кладовой",
+    "data": {
+     "text": "Версия 1: «живая кладовая»"
+    },
+    "start": 366.154,
+    "end": 367.55
+   },
+   "pick": 214582,
+   "scene": "why_food",
+   "n": 3,
+   "start": 360.62,
+   "end": 367.55
+  },
+  {
+   "id": "why_pets-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.07,
+   "source": "commons:File:Macropus rufogriseus with joey looking out from pouch.jpg",
+   "caption": "Валлаби с детёнышем в сумке",
+   "scene": "why_pets",
+   "n": 0,
+   "start": 367.55,
+   "end": 372.62,
+   "asset_id": "commons-macropus-rufogriseus-with-joey-looking-out-from-pouch"
+  },
+  {
+   "id": "why_pets-02",
+   "type": "stock",
+   "query": "wallaby",
+   "queries": [
+    "wallaby joey",
+    "kangaroo joey",
+    "cuscus",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.07,
+   "pick": 286566,
+   "scene": "why_pets",
+   "n": 1,
+   "start": 372.62,
+   "end": 377.69
+  },
+  {
+   "id": "why_pets-03",
+   "type": "stock",
+   "query": "kangaroo joey",
+   "queries": [
+    "wallaby joey",
+    "wallaby",
+    "cuscus",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 5.77,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "домашними любимцами",
+    "data": {
+     "text": "Версия 2: домашние любимцы?",
+     "sub": "Адам Брамм, Университет Гриффита"
+    },
+    "start": 378.292,
+    "end": 383.46
+   },
+   "pick": 283976,
+   "scene": "why_pets",
+   "n": 2,
+   "start": 377.69,
+   "end": 383.46
+  },
+  {
+   "id": "why_pets-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.77,
+   "source": "commons:File:CuscusOrientalisWolf.jpg",
+   "caption": "Кускусы · рисунок Джозефа Вольфа",
+   "scene": "why_pets",
+   "n": 3,
+   "start": 383.46,
+   "end": 389.23,
+   "asset_id": "commons-cuscusorientaliswolf"
+  },
+  {
+   "id": "why_pets-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.76,
+   "source": "commons:File:Wallaby with joey.jpg",
+   "caption": "Валлаби с детёнышем",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "полуприручёнными",
+    "data": {
+     "text": "Кускусы живут полуприручёнными",
+     "sub": "Шимона Кили"
+    },
+    "start": 392.653,
+    "end": 394.99
+   },
+   "scene": "why_pets",
+   "n": 4,
+   "start": 389.23,
+   "end": 394.99,
+   "asset_id": "commons-wallaby-with-joey"
+  },
+  {
+   "id": "doubt-01",
+   "type": "stock",
+   "query": "ocean waves",
+   "queries": [
+    "sea",
+    "coast",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.86,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Эколог Кори",
+    "data": {
+     "text": "Кори Брэдшоу, Университет Флиндерса",
+     "sub": "заплыв мог быть короче"
+    },
+    "start": 397.634,
+    "end": 401.85
+   },
+   "pick": 184069,
+   "scene": "doubt",
+   "n": 0,
+   "start": 394.99,
+   "end": 401.85
+  },
+  {
+   "id": "doubt-02",
+   "type": "stock",
+   "query": "sea",
+   "queries": [
+    "ocean waves",
+    "coast",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.86,
+   "pick": 153976,
+   "scene": "doubt",
+   "n": 1,
+   "start": 401.85,
+   "end": 408.71
+  },
+  {
+   "id": "doubt-03",
+   "type": "stock",
+   "query": "coast",
+   "queries": [
+    "ocean waves",
+    "sea",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.86,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "одна яма",
+    "data": {
+     "text": "Спор продолжается",
+     "sub": "раскопана одна яма"
+    },
+    "start": 413.777,
+    "end": 415.57
+   },
+   "pick": 138278,
+   "scene": "doubt",
+   "n": 2,
+   "start": 408.71,
+   "end": 415.57
+  },
+  {
+   "id": "long_life-01",
+   "type": "video",
+   "source": "veo:island_wallaby",
+   "dur": 5.57,
+   "veo": {
+    "prompt": "A forested limestone island in eastern Indonesia about 40,000 years ago, a small wallaby grazing at the edge of a tropical forest near a rocky overhang, no people, morning light, slow camera drift, documentary style",
+    "seconds": 7
+   },
+   "scene": "long_life",
+   "n": 0,
+   "start": 415.57,
+   "end": 421.14,
+   "label": "РЕКОНСТРУКЦИЯ"
+  },
+  {
+   "id": "long_life-02",
+   "type": "stock",
+   "query": "island",
+   "queries": [
+    "tropical forest",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "sunset sea"
+   ],
+   "dur": 5.58,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "семнадцатым",
+    "data": {
+     "text": "XVII–XIX века",
+     "sub": "валлаби исчезают с островов"
+    },
+    "start": 424.345,
+    "end": 426.72
+   },
+   "pick": 222154,
+   "scene": "long_life",
+   "n": 1,
+   "start": 421.14,
+   "end": 426.72
+  },
+  {
+   "id": "modern-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.75,
+   "source": "commons:File:Skalniak brązowoogonowy – Brush-tailed rock-wallaby – Petrogale penicillata.jpg",
+   "caption": "Кистехвостый скальный валлаби",
+   "scene": "modern",
+   "n": 0,
+   "start": 426.72,
+   "end": 430.47,
+   "asset_id": "commons-skalniak-br-zowoogonowy-brush-tailed-rock-wallaby-petrogale-"
+  },
+  {
+   "id": "modern-02",
+   "type": "stock",
+   "query": "hawaii forest",
+   "queries": [
+    "rock wallaby",
+    "ireland island",
+    "wallaby",
+    "kangaroo",
+    "sea",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.46,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "шестнадцатом",
+    "data": {
+     "text": "Оаху, Гавайи · 1916",
+     "sub": "пара скальных валлаби сбежала из частного зверинца"
+    },
+    "start": 431.077,
+    "end": 436.93
+   },
+   "pick": 34874,
+   "scene": "modern",
+   "n": 1,
+   "start": 430.47,
+   "end": 436.93
+  },
+  {
+   "id": "modern-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.46,
+   "source": "commons:File:Petrogale penicillata 75866147.jpg",
+   "caption": "Скальный валлаби",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "меньше сотни",
+    "data": {
+     "text": "< 100 в 1981–82 гг.",
+     "sub": "охраняются законом штата"
+    },
+    "start": 442.256,
+    "end": 443.39
+   },
+   "scene": "modern",
+   "n": 2,
+   "start": 436.93,
+   "end": 443.39,
+   "asset_id": "commons-petrogale-penicillata-75866147"
+  },
+  {
+   "id": "modern-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.46,
+   "source": "commons:File:Lambay Island, Co. Dublin.jpg",
+   "caption": "Остров Ламбей, Ирландия",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "есть остров",
+    "data": {
+     "text": "Остров Ламбей, Ирландия · 1980-е",
+     "sub": "валлаби из Дублинского зоопарка"
+    },
+    "start": 446.816,
+    "end": 449.85
+   },
+   "scene": "modern",
+   "n": 3,
+   "start": 443.39,
+   "end": 449.85,
+   "asset_id": "commons-lambay-island-co-dublin"
+  },
+  {
+   "id": "modern-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.46,
+   "source": "commons:File:Lambay Island Wallaby.jpg",
+   "caption": "Валлаби на острове Ламбей",
+   "scene": "modern",
+   "n": 4,
+   "start": 449.85,
+   "end": 456.31,
+   "asset_id": "commons-lambay-island-wallaby"
+  },
+  {
+   "id": "modern-06",
+   "type": "stock",
+   "query": "sea",
+   "queries": [
+    "rock wallaby",
+    "hawaii forest",
+    "ireland island",
+    "wallaby",
+    "kangaroo",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.46,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "одичавшие",
+    "data": {
+     "text": "Новая Зеландия · Англия · Шотландия · Франция · о. Мэн"
+    },
+    "start": 458.415,
+    "end": 462.77
+   },
+   "pick": 4006,
+   "scene": "modern",
+   "n": 5,
+   "start": 456.31,
+   "end": 462.77
+  },
+  {
+   "id": "modern-07",
+   "type": "stock",
+   "query": "rock wallaby",
+   "queries": [
+    "hawaii forest",
+    "ireland island",
+    "wallaby",
+    "kangaroo",
+    "sea",
+    "tropical island",
+    "sea horizon",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.44,
+   "pick": 188600,
+   "scene": "modern",
+   "n": 6,
+   "start": 462.77,
+   "end": 469.21
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "wallaby",
+   "queries": [
+    "sea sunset",
+    "ocean",
+    "wallaby sunset",
+    "island sunset",
+    "kangaroo",
+    "beach sunset",
+    "sea horizon",
+    "waves sunset",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 4.35,
+   "pick": 180671,
+   "scene": "finale",
+   "n": 0,
+   "start": 469.21,
+   "end": 473.56
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "sea sunset",
+   "queries": [
+    "wallaby",
+    "ocean",
+    "wallaby sunset",
+    "island sunset",
+    "kangaroo",
+    "beach sunset",
+    "sea horizon",
+    "waves sunset",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.64,
+   "overlay": {
+    "template": "title-card",
+    "cue": "Скорее всего, их привезли",
+    "data": {
+     "title": "Скорее всего — люди. Специально",
+     "subtitle": "через 100+ км моря · ≈42 000 лет назад"
+    },
+    "start": 474.159,
+    "end": 480.2
+   },
+   "pick": 186070,
+   "scene": "finale",
+   "n": 1,
+   "start": 473.56,
+   "end": 480.2
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "ocean",
+   "queries": [
+    "wallaby",
+    "sea sunset",
+    "wallaby sunset",
+    "island sunset",
+    "kangaroo",
+    "beach sunset",
+    "sea horizon",
+    "waves sunset",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.64,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Сери Шиптон",
+    "data": {
+     "text": "«Живых животных через 100 км моря случайно не возят»",
+     "sub": "Сери Шиптон, ANU"
+    },
+    "start": 482.298,
+    "end": 486.84
+   },
+   "pick": 21175,
+   "scene": "finale",
+   "n": 2,
+   "start": 480.2,
+   "end": 486.84
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "wallaby sunset",
+   "queries": [
+    "wallaby",
+    "sea sunset",
+    "ocean",
+    "island sunset",
+    "kangaroo",
+    "beach sunset",
+    "sea horizon",
+    "waves sunset",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.64,
+   "pick": 348116,
+   "scene": "finale",
+   "n": 3,
+   "start": 486.84,
+   "end": 493.48
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "island sunset",
+   "queries": [
+    "wallaby",
+    "sea sunset",
+    "ocean",
+    "wallaby sunset",
+    "kangaroo",
+    "beach sunset",
+    "sea horizon",
+    "waves sunset",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.64,
+   "pick": 86456,
+   "scene": "finale",
+   "n": 4,
+   "start": 493.48,
+   "end": 500.12
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "kangaroo",
+   "queries": [
+    "wallaby",
+    "sea sunset",
+    "ocean",
+    "wallaby sunset",
+    "island sunset",
+    "beach sunset",
+    "sea horizon",
+    "waves sunset",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.64,
+   "pick": 174691,
+   "scene": "finale",
+   "n": 5,
+   "start": 500.12,
+   "end": 506.76
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "beach sunset",
+   "queries": [
+    "wallaby",
+    "sea sunset",
+    "ocean",
+    "wallaby sunset",
+    "island sunset",
+    "kangaroo",
+    "sea horizon",
+    "waves sunset",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.64,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "обратно",
+    "data": {
+     "text": "Путь на запад — из Сахула"
+    },
+    "start": 509.036,
+    "end": 513.4
+   },
+   "pick": 204276,
+   "scene": "finale",
+   "n": 6,
+   "start": 506.76,
+   "end": 513.4
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "sea horizon",
+   "queries": [
+    "wallaby",
+    "sea sunset",
+    "ocean",
+    "wallaby sunset",
+    "island sunset",
+    "kangaroo",
+    "beach sunset",
+    "waves sunset",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.64,
+   "pick": 383541,
+   "scene": "finale",
+   "n": 7,
+   "start": 513.4,
+   "end": 520.04
+  },
+  {
+   "id": "finale-09",
+   "type": "stock",
+   "query": "waves sunset",
+   "queries": [
+    "wallaby",
+    "sea sunset",
+    "ocean",
+    "wallaby sunset",
+    "island sunset",
+    "kangaroo",
+    "beach sunset",
+    "sea horizon",
+    "tropical island",
+    "ocean waves",
+    "island coast",
+    "tropical forest",
+    "sunset sea"
+   ],
+   "dur": 6.65,
+   "pick": 261489,
+   "scene": "finale",
+   "n": 8,
+   "start": 520.04,
+   "end": 526.69
+  }
+ ],
+ "assets": {}
+}
