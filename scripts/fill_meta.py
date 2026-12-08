@@ -72,7 +72,7 @@ def grouped_credits(items):
         groups.setdefault((who, a["license"]), []).append(name)
     out = []
     if groups:
-        out.append("Фото Wikimedia Commons (commons.wikimedia.org/wiki/File:<имя файла>):")
+        out.append("Фото Wikimedia Commons (страница фото: commons.wikimedia.org/wiki/File: + имя файла):")
         out += [f"{w}, {lic}: " + "; ".join(dict.fromkeys(names)) for (w, lic), names in groups.items()]
     out += list(dict.fromkeys(other))
     if free:
@@ -108,6 +108,8 @@ if len(sys.argv) > 4:
         m["description"] = m["description"].rstrip() + "\n\n" + block
 else:
     m["description"] = m["description"].replace("{IMAGE_CREDITS}", "")
+if "<" in m["description"] or ">" in m["description"]:   # YouTube refuses them: HTTP 400 invalidDescription (013, 2026-12-08)
+    sys.exit("description contains < or >: YouTube refuses such descriptions (invalidDescription)")
 if len(m["description"]) > 5000:
     sys.exit(f"description is {len(m['description'])} characters, YouTube allows 5000: shorten meta.json")
 json.dump(m, open(sys.argv[3], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
