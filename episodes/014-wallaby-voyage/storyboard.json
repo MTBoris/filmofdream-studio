@@ -31,7 +31,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 5.08
+     "dur": 5.08,
+     "pick": "pix:15533"
     },
     {
      "id": "hook-03",
@@ -56,7 +57,8 @@
       "data": {
        "text": "Сначала решили: коза?"
       }
-     }
+     },
+     "pick": "pix:85106"
     },
     {
      "id": "hook-04",
@@ -74,7 +76,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:2119"
     }
    ]
   },
@@ -114,7 +117,8 @@
        "text": "Привезли люди? По морю",
        "sub": "≈42 000 лет назад"
       }
-     }
+     },
+     "pick": "pix:388064"
     },
     {
      "id": "hook_question-03",
@@ -132,7 +136,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.27
+     "dur": 6.27,
+     "pick": "pix:183960"
     },
     {
      "id": "hook_question-04",
@@ -150,7 +155,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.27
+     "dur": 6.27,
+     "pick": "pix:217115"
     },
     {
      "id": "hook_question-05",
@@ -168,7 +174,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.27
+     "dur": 6.27,
+     "pick": "pix:275633"
     },
     {
      "id": "hook_question-06",
@@ -186,7 +193,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:261764"
     }
    ]
   },
@@ -251,7 +259,8 @@
         }
        ]
       }
-     }
+     },
+     "pick": "pix:38461"
     },
     {
      "id": "islands-02",
@@ -284,7 +293,8 @@
       "data": {
        "text": "Фордата · ≈550 км к северу от Дарвина"
       }
-     }
+     },
+     "pick": "pix:86369"
     }
    ]
   },
@@ -317,7 +327,8 @@
        "text": "2022 · Хендри Кахарудин",
        "sub": "Австралийский национальный университет"
       }
-     }
+     },
+     "pick": "pix:15526"
     },
     {
      "id": "dig-02",
@@ -352,7 +363,8 @@
        "text": "Пробная яма · 1 × 1 м",
        "sub": "навес Эливаван · первые раскопки на Фордате"
       }
-     }
+     },
+     "pick": "pix:20302"
     },
     {
      "id": "dig-04",
@@ -371,7 +383,8 @@
       "island coast",
       "sunset sea"
      ],
-     "dur": 4.3
+     "dur": 4.3,
+     "pick": "pix:40062"
     },
     {
      "id": "dig-05",
@@ -390,7 +403,8 @@
       "island coast",
       "sunset sea"
      ],
-     "dur": 4.3
+     "dur": 4.3,
+     "pick": "pix:239088"
     },
     {
      "id": "dig-06",
@@ -418,7 +432,8 @@
        "label": "костей валлаби · из 1973 костей позвоночных",
        "group": true
       }
-     }
+     },
+     "pick": "pix:265188"
     },
     {
      "id": "dig-07",
@@ -437,7 +452,8 @@
       "island coast",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:12634"
     }
    ]
   },
@@ -459,7 +475,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.03
+     "dur": 6.03,
+     "pick": "pix:113681"
     },
     {
      "id": "goat-02",
@@ -483,7 +500,8 @@
        "text": "«Ну, это точно не коза»",
        "sub": "Шимона Кили, ANU и Австралийский музей"
       }
-     }
+     },
+     "pick": "pix:128697"
     },
     {
      "id": "goat-03",
@@ -515,7 +533,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:240662"
     }
    ]
   },
@@ -533,21 +552,11 @@
     },
     {
      "id": "species-02",
-     "type": "stock",
-     "query": "wallaby grass",
-     "queries": [
-      "wallaby",
-      "kangaroo",
-      "pademelon",
-      "rainforest",
-      "tropical island",
-      "sea horizon",
-      "ocean waves",
-      "island coast",
-      "tropical forest",
-      "sunset sea"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.68,
+     "source": "commons:File:Macropus agilis 166370370.jpg",
+     "caption": "Проворный валлаби",
      "overlay": {
       "template": "lower-third",
       "cue": "проворный валлаби",
@@ -573,7 +582,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 5.68
+     "dur": 5.68,
+     "pick": "pix:85659"
     },
     {
      "id": "species-04",
@@ -615,7 +625,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:215490"
     }
    ]
   },
@@ -657,7 +668,8 @@
        "group": false,
        "unit": "м"
       }
-     }
+     },
+     "pick": "pix:22619"
     },
     {
      "id": "sahul-03",
@@ -683,7 +695,8 @@
        "text": "Сахул",
        "sub": "Австралия + Новая Гвинея + острова Ару"
       }
-     }
+     },
+     "pick": "pix:135658"
     },
     {
      "id": "sahul-04",
@@ -709,7 +722,8 @@
        "text": "≥ 65 000 лет назад",
        "sub": "люди приходят на Сахул из Азии"
       }
-     }
+     },
+     "pick": "pix:74888"
     },
     {
      "id": "sahul-05",
@@ -743,7 +757,8 @@
        "text": "> 100 км открытой глубокой воды",
        "sub": "между Сахулом и Танимбаром"
       }
-     }
+     },
+     "pick": "pix:19368"
     }
    ]
   },
@@ -830,7 +845,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 4.97
+     "dur": 4.97,
+     "pick": "pix:186094"
     },
     {
      "id": "swim-02",
@@ -857,7 +873,8 @@
        "text": "Валлаби плохо плавают",
        "sub": "известны заплывы ≈10 км"
       }
-     }
+     },
+     "pick": "pix:175024"
     },
     {
      "id": "swim-03",
@@ -876,7 +893,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 4.24
+     "dur": 4.24,
+     "pick": "pix:70796"
     },
     {
      "id": "swim-04",
@@ -903,7 +921,8 @@
        "text": "6,2 км от берега Квинсленда",
        "sub": "валлаби спасла водная полиция · её назвали «Дони»"
       }
-     }
+     },
+     "pick": "pix:283533"
     },
     {
      "id": "swim-05",
@@ -922,7 +941,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 5.7
+     "dur": 5.7,
+     "pick": "pix:204565"
     },
     {
      "id": "swim-06",
@@ -951,7 +971,8 @@
        "group": true,
        "unit": "км"
       }
-     }
+     },
+     "pick": "pix:338904"
     },
     {
      "id": "swim-07",
@@ -970,7 +991,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:191125"
     }
    ]
   },
@@ -1002,7 +1024,8 @@
        "text": "≈42 000 лет назад",
        "sub": "радиоуглерод · самые ранние следы людей на Фордате"
       }
-     }
+     },
+     "pick": "pix:221870"
     },
     {
      "id": "dating-02",
@@ -1020,7 +1043,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 5.52
+     "dur": 5.52,
+     "pick": "pix:122640"
     },
     {
      "id": "dating-03",
@@ -1046,7 +1070,8 @@
        "text": "Люди здесь — до ≈34 000 лет назад",
        "sub": "каменные орудия · раковины"
       }
-     }
+     },
+     "pick": "pix:31839"
     },
     {
      "id": "dating-04",
@@ -1064,7 +1089,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:68055"
     }
    ]
   },
@@ -1103,7 +1129,8 @@
       "data": {
        "text": "Прежний рекорд — на ≈20 000 лет позже"
       }
-     }
+     },
+     "pick": "pix:75635"
     },
     {
      "id": "record-03",
@@ -1137,7 +1164,8 @@
        "text": "Кускусы → Новая Ирландия",
        "sub": "кабаны: Тайвань → Япония"
       }
-     }
+     },
+     "pick": "pix:103364"
     },
     {
      "id": "record-05",
@@ -1155,7 +1183,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:42396"
     }
    ]
   },
@@ -1198,7 +1227,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.22
+     "dur": 6.22,
+     "pick": "pix:71122"
     },
     {
      "id": "boat-03",
@@ -1217,7 +1247,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.22
+     "dur": 6.22,
+     "pick": "pix:33194"
     },
     {
      "id": "boat-04",
@@ -1245,7 +1276,8 @@
        "label": "животных — минимум · нужна хотя бы пара каждого вида",
        "group": true
       }
-     }
+     },
+     "pick": "pix:147246"
     },
     {
      "id": "boat-05",
@@ -1264,7 +1296,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:184864"
     }
    ]
   },
@@ -1288,7 +1321,8 @@
       "island coast",
       "sunset sea"
      ],
-     "dur": 4.43
+     "dur": 4.43,
+     "pick": "pix:265271"
     },
     {
      "id": "why_food-02",
@@ -1306,7 +1340,8 @@
       "island coast",
       "sunset sea"
      ],
-     "dur": 4.43
+     "dur": 4.43,
+     "pick": "pix:41010"
     },
     {
      "id": "why_food-03",
@@ -1332,7 +1367,8 @@
        "text": "На Фордате — почти нет крупных животных",
        "sub": "в основном ящерицы и крысы"
       }
-     }
+     },
+     "pick": "pix:71320"
     },
     {
      "id": "why_food-04",
@@ -1357,7 +1393,8 @@
       "data": {
        "text": "Версия 1: «живая кладовая»"
       }
-     }
+     },
+     "pick": "pix:214582"
     }
    ]
   },
@@ -1389,7 +1426,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 5.07
+     "dur": 5.07,
+     "pick": "pix:286566"
     },
     {
      "id": "why_pets-03",
@@ -1415,7 +1453,8 @@
        "text": "Версия 2: домашние любимцы?",
        "sub": "Адам Брамм, Университет Гриффита"
       }
-     }
+     },
+     "pick": "pix:283976"
     },
     {
      "id": "why_pets-04",
@@ -1470,7 +1509,8 @@
        "text": "Кори Брэдшоу, Университет Флиндерса",
        "sub": "заплыв мог быть короче"
       }
-     }
+     },
+     "pick": "pix:184069"
     },
     {
      "id": "doubt-02",
@@ -1487,7 +1527,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.86
+     "dur": 6.86,
+     "pick": "pix:153976"
     },
     {
      "id": "doubt-03",
@@ -1512,7 +1553,8 @@
        "text": "Спор продолжается",
        "sub": "раскопана одна яма"
       }
-     }
+     },
+     "pick": "pix:138278"
     }
    ]
   },
@@ -1552,7 +1594,8 @@
        "text": "XVII–XIX века",
        "sub": "валлаби исчезают с островов"
       }
-     }
+     },
+     "pick": "pix:222154"
     }
    ]
   },
@@ -1593,7 +1636,8 @@
        "text": "Оаху, Гавайи · 1916",
        "sub": "пара скальных валлаби сбежала из частного зверинца"
       }
-     }
+     },
+     "pick": "pix:34874"
     },
     {
      "id": "modern-03",
@@ -1659,7 +1703,8 @@
       "data": {
        "text": "Новая Зеландия · Англия · Шотландия · Франция · о. Мэн"
       }
-     }
+     },
+     "pick": "pix:4006"
     },
     {
      "id": "modern-07",
@@ -1678,7 +1723,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:188600"
     }
    ]
   },
@@ -1688,10 +1734,25 @@
    "shots": [
     {
      "id": "finale-01",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "wallaby",
+     "queries": [
+      "sea sunset",
+      "ocean",
+      "wallaby sunset",
+      "island sunset",
+      "kangaroo",
+      "beach sunset",
+      "sea horizon",
+      "waves sunset",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
      "dur": 4.35,
-     "source": "commons:File:Macropus agilis 166370370.jpg"
+     "pick": "pix:180671"
     },
     {
      "id": "finale-02",
@@ -1720,7 +1781,8 @@
        "title": "Скорее всего — люди. Специально",
        "subtitle": "через 100+ км моря · ≈42 000 лет назад"
       }
-     }
+     },
+     "pick": "pix:186070"
     },
     {
      "id": "finale-03",
@@ -1749,7 +1811,8 @@
        "text": "«Живых животных через 100 км моря случайно не возят»",
        "sub": "Сери Шиптон, ANU"
       }
-     }
+     },
+     "pick": "pix:21175"
     },
     {
      "id": "finale-04",
@@ -1770,7 +1833,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.64
+     "dur": 6.64,
+     "pick": "pix:348116"
     },
     {
      "id": "finale-05",
@@ -1791,7 +1855,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.64
+     "dur": 6.64,
+     "pick": "pix:86456"
     },
     {
      "id": "finale-06",
@@ -1812,7 +1877,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.64
+     "dur": 6.64,
+     "pick": "pix:174691"
     },
     {
      "id": "finale-07",
@@ -1840,7 +1906,8 @@
       "data": {
        "text": "Путь на запад — из Сахула"
       }
-     }
+     },
+     "pick": "pix:204276"
     },
     {
      "id": "finale-08",
@@ -1861,7 +1928,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": 6.64
+     "dur": 6.64,
+     "pick": "pix:383541"
     },
     {
      "id": "finale-09",
@@ -1882,7 +1950,8 @@
       "tropical forest",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:261489"
     }
    ]
   }
