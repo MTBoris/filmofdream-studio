@@ -257,7 +257,7 @@
   },
   {
    "scene": "altiplano",
-   "duration": 28.93,
+   "duration": 28.92,
    "shots": [
     {
      "id": "altiplano-01",
@@ -271,7 +271,7 @@
      "id": "altiplano-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.23,
+     "dur": 5.22,
      "source": "commons:File:Altiplano Landscape in the Andes, Chile.jpg",
      "caption": "Альтиплано, Чили",
      "overlay": {
@@ -287,7 +287,7 @@
      "id": "altiplano-03",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 5.23,
+     "dur": 5.22,
      "source": "commons:File:Ferrocarril en el salar de Ascotán, Chile, 2016-02-09, DD 45.JPG",
      "caption": "Солончак Аскотан"
     },
@@ -421,7 +421,7 @@
   },
   {
    "scene": "glow_search",
-   "duration": 19.87,
+   "duration": 19.88,
    "shots": [
     {
      "id": "glow_search-01",
@@ -466,7 +466,7 @@
   },
   {
    "scene": "new_species",
-   "duration": 31.11,
+   "duration": 31.1,
    "shots": [
     {
      "id": "new_species-01",
@@ -633,7 +633,7 @@
   },
   {
    "scene": "tiny_home",
-   "duration": 43.89,
+   "duration": 43.9,
    "shots": [
     {
      "id": "tiny_home-01",
@@ -677,7 +677,7 @@
      "id": "tiny_home-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 4.08,
+     "dur": 4.09,
      "source": "commons:File:Volcán de Ollagüe, Chile, 2016-02-09, DD 72.JPG",
      "caption": "Вулкан Ольягуэ",
      "overlay": {
@@ -691,11 +691,21 @@
     },
     {
      "id": "tiny_home-03",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "flamingo salt lake",
+     "queries": [
+      "salt flat",
+      "andes volcano",
+      "altiplano",
+      "desert night",
+      "scorpion",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
      "dur": 4.09,
-     "source": "commons:File:Salar de Carcote, Chile, 2016-02-09, DD 64.JPG",
-     "caption": "Солончаки Альтиплано"
+     "pick": "pix:134913"
     },
     {
      "id": "tiny_home-04",
@@ -759,11 +769,21 @@
     },
     {
      "id": "tiny_home-07",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "flamingo salt lake",
+     "queries": [
+      "salt flat",
+      "andes volcano",
+      "altiplano",
+      "desert night",
+      "scorpion",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
      "dur": 5.27,
-     "source": "commons:File:Laguna Miscanti, Chile, 2016-02-08, DD 32.JPG",
-     "caption": "Альтиплано, север Чили"
+     "pick": "pix:37697"
     },
     {
      "id": "tiny_home-08",
@@ -805,7 +825,7 @@
   },
   {
    "scene": "why_glow",
-   "duration": 26.25,
+   "duration": 26.24,
    "shots": [
     {
      "id": "why_glow-01",
@@ -925,7 +945,7 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 3.79,
+     "dur": 3.8,
      "pick": "pix:44703"
     },
     {
@@ -1367,7 +1387,7 @@
   },
   {
    "scene": "kloock",
-   "duration": 27.21,
+   "duration": 27.22,
    "shots": [
     {
      "id": "kloock-01",
@@ -1420,7 +1440,7 @@
      "id": "kloock-03",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.13,
+     "dur": 6.14,
      "source": "commons:File:Scorpion found below stone.jpg",
      "caption": "Скорпион в укрытии под камнем",
      "overlay": {
@@ -1572,7 +1592,7 @@
   },
   {
    "scene": "survivors",
-   "duration": 22.7,
+   "duration": 22.69,
    "shots": [
     {
      "id": "survivors-01",

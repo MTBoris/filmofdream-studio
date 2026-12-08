@@ -95,3 +95,22 @@ def test_fill_meta_tight_credits_when_too_long(tmp_path):
     assert len(desc) <= 5000
     assert "Author 3, CC BY-SA 4.0 — commons.wikimedia.org/wiki/File:Long_photo_title_number_3.jpg" in desc
     assert "contribs" not in desc
+
+
+def test_fill_meta_grouped_credits_when_still_too_long(tmp_path):
+    meta = {"description": "x" * 4300 + "\n{CHAPTERS}\n{IMAGE_CREDITS}", "chapters": [["a", "Start"]]}
+    tl = {"duration": 10, "scenes": [{"scene": "a", "start": 0}]}
+    assets_json = {f"p{i}": {"credit": f"«Salar {i}» — Diego Delso, CC BY-SA 4.0, Wikimedia Commons: "
+                                       f"https://commons.wikimedia.org/wiki/File:Salar_de_Ascot%C3%A1n_DD_{i}.JPG",
+                             "license": "CC BY-SA 4.0", "author": "Diego Delso",
+                             "page": f"https://commons.wikimedia.org/wiki/File:Salar_de_Ascot%C3%A1n_DD_{i}.JPG"} for i in range(10)}
+    assets_json["pd"] = {"credit": "«Fossil» — USGS, Public domain, Wikimedia Commons: https://x", "license": "Public domain", "author": "USGS"}
+    for n, d in (("m", meta), ("t", tl), ("a", assets_json)):
+        (tmp_path / f"{n}.json").write_text(json.dumps(d), encoding="utf-8")
+    subprocess.run(["python3", "scripts/fill_meta.py", tmp_path / "m.json", tmp_path / "t.json", tmp_path / "o.json", tmp_path / "a.json"],
+                   check=True, capture_output=True)
+    desc = json.load(open(tmp_path / "o.json", encoding="utf-8"))["description"]
+    assert len(desc) <= 5000
+    assert desc.count("Diego Delso, CC BY-SA 4.0: ") == 1
+    assert "Salar_de_Ascotán_DD_0.JPG; Salar_de_Ascotán_DD_1.JPG" in desc
+    assert "Fossil (USGS)" in desc
