@@ -162,7 +162,7 @@
     "atacama desert"
    ],
    "dur": 6.57,
-   "pick": 50,
+   "pick": 134252,
    "scene": "hook_question",
    "n": 4,
    "start": 40.86,
@@ -297,7 +297,7 @@
     "night sky stars"
    ],
    "dur": 4.43,
-   "pick": 203504,
+   "pick": 384608,
    "scene": "atacama",
    "n": 4,
    "start": 67.59,
@@ -320,7 +320,7 @@
    "id": "altiplano-02",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 5.23,
+   "dur": 5.22,
    "source": "commons:File:Altiplano Landscape in the Andes, Chile.jpg",
    "caption": "Альтиплано, Чили",
    "overlay": {
@@ -331,25 +331,25 @@
      "sub": "высокогорное плато у границы с Боливией"
     },
     "start": 77.109,
-    "end": 81.74
+    "end": 81.73
    },
    "scene": "altiplano",
    "n": 1,
    "start": 76.51,
-   "end": 81.74,
+   "end": 81.73,
    "asset_id": "commons-altiplano-landscape-in-the-andes-chile"
   },
   {
    "id": "altiplano-03",
    "type": "external-image",
    "motion": "pan-left",
-   "dur": 5.23,
+   "dur": 5.22,
    "source": "commons:File:Ferrocarril en el salar de Ascotán, Chile, 2016-02-09, DD 45.JPG",
    "caption": "Солончак Аскотан",
    "scene": "altiplano",
    "n": 2,
-   "start": 81.74,
-   "end": 86.97,
+   "start": 81.73,
+   "end": 86.95,
    "asset_id": "commons-ferrocarril-en-el-salar-de-ascot-n-chile-2016-02-09-dd-45"
   },
   {
@@ -368,20 +368,20 @@
      "unit": "км²",
      "group": true
     },
-    "start": 87.555,
-    "end": 93.96
+    "start": 87.561,
+    "end": 93.94
    },
    "scene": "altiplano",
    "n": 3,
-   "start": 86.97,
-   "end": 93.96,
+   "start": 86.95,
+   "end": 93.94,
    "asset_id": "commons-ferrocarril-en-el-salar-de-ascot-n-chile-2016-02-09-dd-48"
   },
   {
    "id": "altiplano-05",
    "type": "external-image",
    "motion": "pan-right",
-   "dur": 6.98,
+   "dur": 7.01,
    "source": "commons:File:Ferrocarril en el salar de Ascotán, Chile, 2016-02-09, DD 46.JPG",
    "caption": "Железная дорога у солончака Аскотан",
    "overlay": {
@@ -391,13 +391,13 @@
      "text": "Железная дорога · > 35 км",
      "sub": "вдоль западного края солончака"
     },
-    "start": 96.817,
-    "end": 100.94
+    "start": 96.823,
+    "end": 100.95
    },
    "scene": "altiplano",
    "n": 4,
-   "start": 93.96,
-   "end": 100.94,
+   "start": 93.94,
+   "end": 100.95,
    "asset_id": "commons-ferrocarril-en-el-salar-de-ascot-n-chile-2016-02-09-dd-46"
   },
   {
@@ -424,14 +424,14 @@
      "text": "Апрель 2026",
      "sub": "учёные из Чили и Аргентины"
     },
-    "start": 100.943,
-    "end": 107.44
+    "start": 100.95,
+    "end": 107.45
    },
    "pick": 9392,
    "scene": "expedition",
    "n": 0,
-   "start": 100.94,
-   "end": 107.44
+   "start": 100.95,
+   "end": 107.45
   },
   {
    "id": "expedition-02",
@@ -447,13 +447,13 @@
      "text": "Река Лоа",
      "sub": "самая длинная река Чили"
     },
-    "start": 110.433,
-    "end": 113.94
+    "start": 110.439,
+    "end": 113.95
    },
    "scene": "expedition",
    "n": 1,
-   "start": 107.44,
-   "end": 113.94,
+   "start": 107.45,
+   "end": 113.95,
    "asset_id": "commons-r-o-loa-chiu-chiu-chile-2016-02-01-dd-86"
   },
   {
@@ -465,8 +465,8 @@
    "caption": "Вулкан Панири, Чили",
    "scene": "expedition",
    "n": 2,
-   "start": 113.94,
-   "end": 120.44,
+   "start": 113.95,
+   "end": 120.45,
    "asset_id": "commons-volc-n-paniri-chile-2016-02-09-dd-23"
   },
   {
@@ -478,8 +478,8 @@
    "caption": "Солончак Карсоте, Чили",
    "scene": "expedition",
    "n": 3,
-   "start": 120.44,
-   "end": 126.94,
+   "start": 120.45,
+   "end": 126.95,
    "asset_id": "commons-salar-de-carcote-chile-2016-02-09-dd-53"
   },
   {
@@ -506,14 +506,14 @@
      "text": "Поиск ночью",
      "sub": "с ультрафиолетовыми фонарями"
     },
-    "start": 131.533,
-    "end": 133.46
+    "start": 131.539,
+    "end": 133.47
    },
    "pick": 258132,
    "scene": "expedition",
    "n": 4,
-   "start": 126.94,
-   "end": 133.46
+   "start": 126.95,
+   "end": 133.47
   },
   {
    "id": "glow_search-01",
@@ -526,8 +526,8 @@
    },
    "scene": "glow_search",
    "n": 0,
-   "start": 133.46,
-   "end": 139.78,
+   "start": 133.47,
+   "end": 139.79,
    "label": "РЕКОНСТРУКЦИЯ"
   },
   {
@@ -539,15 +539,15 @@
    "caption": "Скорпион под ультрафиолетом",
    "scene": "glow_search",
    "n": 1,
-   "start": 139.78,
-   "end": 146.1,
+   "start": 139.79,
+   "end": 146.11,
    "asset_id": "commons-scorpion-parabuthus-raudus-uv-lighting-6538400175"
   },
   {
    "id": "glow_search-03",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 7.24,
+   "dur": 7.23,
    "source": "commons:File:Night sky view over Licancabur (uhd img 3623pc-cc).jpg",
    "caption": "Вулкан Ликанкабур ночью · ESO",
    "overlay": {
@@ -562,23 +562,32 @@
      "unit": "м",
      "group": false
     },
-    "start": 146.699,
+    "start": 146.705,
     "end": 153.34
    },
    "scene": "glow_search",
    "n": 2,
-   "start": 146.1,
+   "start": 146.11,
    "end": 153.34,
    "asset_id": "commons-night-sky-view-over-licancabur-uhd-img-3623pc-cc"
   },
   {
    "id": "new_species-01",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "scorpion",
+   "queries": [
+    "scorpion desert",
+    "scorpion sand",
+    "scorpion rock",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
    "dur": 5.9,
-   "source": "commons:File:Paruroctonus silvestrii 194874009.jpg",
-   "caption": "Не новый вид: похожий скорпион (Paruroctonus silvestrii)",
-   "label": "ДРУГОЙ ВИД",
    "overlay": {
     "template": "lower-third",
     "cue": "Это был небольшой",
@@ -586,14 +595,14 @@
      "text": "Brachistosternus ascotan",
      "sub": "31–41 мм · желтоватый, тёмно-коричневый узор"
     },
-    "start": 153.34,
+    "start": 153.344,
     "end": 159.24
    },
+   "pick": 375595,
    "scene": "new_species",
    "n": 0,
    "start": 153.34,
-   "end": 159.24,
-   "asset_id": "commons-paruroctonus-silvestrii-194874009"
+   "end": 159.24
   },
   {
    "id": "new_species-02",
@@ -633,7 +642,7 @@
      "label": "видов в роду · Южная Америка",
      "group": true
     },
-    "start": 167.577,
+    "start": 167.582,
     "end": 171.04
    },
    "pick": 128114,
@@ -671,7 +680,7 @@
     "night sky stars",
     "atacama desert"
    ],
-   "dur": 7.5,
+   "dur": 7.51,
    "overlay": {
     "template": "lower-third",
     "cue": "Самый близкий родственник",
@@ -679,14 +688,14 @@
      "text": "Ближайший родственник — B. galianoae",
      "sub": "юг Боливии"
     },
-    "start": 177.548,
-    "end": 184.44
+    "start": 177.553,
+    "end": 184.45
    },
    "pick": 128689,
    "scene": "new_species",
    "n": 4,
    "start": 176.94,
-   "end": 184.44
+   "end": 184.45
   },
   {
    "id": "tail-01",
@@ -697,8 +706,8 @@
    "caption": "Скорпион · фото USGS",
    "scene": "tail",
    "n": 0,
-   "start": 184.44,
-   "end": 187.52,
+   "start": 184.45,
+   "end": 187.53,
    "asset_id": "commons-scorpion-arkansas-ft-curl-2016-05-10-16-15-26458167214"
   },
   {
@@ -706,8 +715,8 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 7.09,
-   "source": "commons:File:Emperor Scorpion Under UV Light.jpg",
-   "caption": "Хвост скорпиона под ультрафиолетом",
+   "source": "commons:File:FAT TAILED SCORPION (KUWAIT SALMI DESERT).jpg",
+   "caption": "Хвост с жалом",
    "overlay": {
     "template": "lower-third",
     "cue": "последнего сегмента",
@@ -715,27 +724,27 @@
      "text": "Последний сегмент хвоста",
      "sub": "у нового вида — чуть крупнее и другой формы"
     },
-    "start": 188.121,
-    "end": 194.61
+    "start": 188.127,
+    "end": 194.62
    },
    "scene": "tail",
    "n": 1,
-   "start": 187.52,
-   "end": 194.61,
-   "asset_id": "commons-emperor-scorpion-under-uv-light"
+   "start": 187.53,
+   "end": 194.62,
+   "asset_id": "commons-fat-tailed-scorpion-kuwait-salmi-desert"
   },
   {
    "id": "tail-03",
    "type": "external-image",
    "motion": "push-in",
    "dur": 7.09,
-   "source": "commons:File:FAT TAILED SCORPION (KUWAIT SALMI DESERT).jpg",
-   "caption": "Хвост с жалом",
+   "source": "commons:File:Emperor Scorpion Under UV Light.jpg",
+   "caption": "Скорпион под ультрафиолетом",
    "scene": "tail",
    "n": 2,
-   "start": 194.61,
-   "end": 201.7,
-   "asset_id": "commons-fat-tailed-scorpion-kuwait-salmi-desert"
+   "start": 194.62,
+   "end": 201.71,
+   "asset_id": "commons-emperor-scorpion-under-uv-light"
   },
   {
    "id": "tail-04",
@@ -751,13 +760,13 @@
      "text": "PLOS ONE · 2 декабря 2026",
      "sub": "назван в честь солончака Аскотан"
     },
-    "start": 204.388,
-    "end": 208.79
+    "start": 204.393,
+    "end": 208.8
    },
    "scene": "tail",
    "n": 3,
-   "start": 201.7,
-   "end": 208.79,
+   "start": 201.71,
+   "end": 208.8,
    "asset_id": "commons-fcab-gt22cu-3-2402-and-2401-at-cebollar"
   },
   {
@@ -780,8 +789,8 @@
    "pick": 1096,
    "scene": "tail",
    "n": 4,
-   "start": 208.79,
-   "end": 215.89
+   "start": 208.8,
+   "end": 215.9
   },
   {
    "id": "tiny_home-01",
@@ -819,20 +828,20 @@
       }
      ]
     },
-    "start": 215.892,
-    "end": 219.98
+    "start": 215.9,
+    "end": 219.99
    },
    "scene": "tiny_home",
    "n": 0,
-   "start": 215.89,
-   "end": 219.98,
+   "start": 215.9,
+   "end": 219.99,
    "asset_id": "commons-salar-de-carcote-chile-2016-02-09-dd-52"
   },
   {
    "id": "tiny_home-02",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 4.08,
+   "dur": 4.09,
    "source": "commons:File:Volcán de Ollagüe, Chile, 2016-02-09, DD 72.JPG",
    "caption": "Вулкан Ольягуэ",
    "overlay": {
@@ -842,27 +851,36 @@
      "text": "Известен только у Аскотана и Ольягуэ",
      "sub": "микроэндемик"
     },
-    "start": 220.829,
-    "end": 224.06
+    "start": 220.835,
+    "end": 224.08
    },
    "scene": "tiny_home",
    "n": 1,
-   "start": 219.98,
-   "end": 224.06,
+   "start": 219.99,
+   "end": 224.08,
    "asset_id": "commons-volc-n-de-ollag-e-chile-2016-02-09-dd-72"
   },
   {
    "id": "tiny_home-03",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "flamingo salt lake",
+   "queries": [
+    "salt flat",
+    "andes volcano",
+    "altiplano",
+    "desert night",
+    "scorpion",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
    "dur": 4.09,
-   "source": "commons:File:Salar de Carcote, Chile, 2016-02-09, DD 64.JPG",
-   "caption": "Солончаки Альтиплано",
+   "pick": 134913,
    "scene": "tiny_home",
    "n": 2,
-   "start": 224.06,
-   "end": 228.15,
-   "asset_id": "commons-salar-de-carcote-chile-2016-02-09-dd-64"
+   "start": 224.08,
+   "end": 228.17
   },
   {
    "id": "tiny_home-04",
@@ -887,14 +905,14 @@
      "text": "Возможные угрозы",
      "sub": "добыча полезных ископаемых · откачка подземных вод"
     },
-    "start": 228.749,
-    "end": 233.42
+    "start": 228.755,
+    "end": 233.44
    },
    "pick": 128192,
    "scene": "tiny_home",
    "n": 3,
-   "start": 228.15,
-   "end": 233.42
+   "start": 228.17,
+   "end": 233.44
   },
   {
    "id": "tiny_home-05",
@@ -905,8 +923,8 @@
    "caption": "Посёлок Ольягуэ",
    "scene": "tiny_home",
    "n": 4,
-   "start": 233.42,
-   "end": 238.69,
+   "start": 233.44,
+   "end": 238.71,
    "asset_id": "commons-vista-del-volc-n-de-ollag-e-desde-ollag-e-chile-2016-02-09-d"
   },
   {
@@ -932,27 +950,36 @@
      "text": "Brachistosternus donosoi",
      "sub": "в низовьях Лоа — самый обычный"
     },
-    "start": 240.571,
-    "end": 243.96
+    "start": 240.577,
+    "end": 243.98
    },
    "pick": 89835,
    "scene": "tiny_home",
    "n": 5,
-   "start": 238.69,
-   "end": 243.96
+   "start": 238.71,
+   "end": 243.98
   },
   {
    "id": "tiny_home-07",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "flamingo salt lake",
+   "queries": [
+    "salt flat",
+    "andes volcano",
+    "altiplano",
+    "desert night",
+    "scorpion",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
    "dur": 5.27,
-   "source": "commons:File:Laguna Miscanti, Chile, 2016-02-08, DD 32.JPG",
-   "caption": "Альтиплано, север Чили",
+   "pick": 37697,
    "scene": "tiny_home",
    "n": 6,
-   "start": 243.96,
-   "end": 249.23,
-   "asset_id": "commons-laguna-miscanti-chile-2016-02-08-dd-32"
+   "start": 243.98,
+   "end": 249.25
   },
   {
    "id": "tiny_home-08",
@@ -973,8 +1000,8 @@
    "pick": 35366,
    "scene": "tiny_home",
    "n": 7,
-   "start": 249.23,
-   "end": 254.5
+   "start": 249.25,
+   "end": 254.52
   },
   {
    "id": "tiny_home-09",
@@ -991,11 +1018,11 @@
     "night sky stars",
     "atacama desert"
    ],
-   "dur": 5.29,
+   "dur": 5.27,
    "pick": 104597,
    "scene": "tiny_home",
    "n": 8,
-   "start": 254.5,
+   "start": 254.52,
    "end": 259.79
   },
   {
@@ -1035,10 +1062,10 @@
      "text": "Флуоресценция",
      "sub": "не собственный свет, как у светлячка"
     },
-    "start": 265.188,
+    "start": 265.193,
     "end": 268.61
    },
-   "pick": 49,
+   "pick": 75635,
    "scene": "why_glow",
    "n": 1,
    "start": 264.2,
@@ -1094,7 +1121,7 @@
      "text": "Светится тонкий наружный слой панциря",
      "sub": "вещество до конца не установлено"
     },
-    "start": 278.825,
+    "start": 278.83,
     "end": 281.84
    },
    "scene": "why_glow",
@@ -1119,12 +1146,12 @@
     "night sky stars",
     "atacama desert"
    ],
-   "dur": 4.19,
+   "dur": 4.2,
    "pick": 49827,
    "scene": "why_glow",
    "n": 5,
    "start": 281.84,
-   "end": 286.03
+   "end": 286.04
   },
   {
    "id": "eerie_facts-01",
@@ -1141,12 +1168,12 @@
     "night sky stars",
     "atacama desert"
    ],
-   "dur": 3.79,
+   "dur": 3.8,
    "pick": 44703,
    "scene": "eerie_facts",
    "n": 0,
-   "start": 286.03,
-   "end": 289.82
+   "start": 286.04,
+   "end": 289.84
   },
   {
    "id": "eerie_facts-02",
@@ -1171,14 +1198,14 @@
      "text": "После линьки — почти не светится",
      "sub": "пока новый панцирь не затвердеет"
     },
-    "start": 290.427,
-    "end": 295.16
+    "start": 290.433,
+    "end": 295.18
    },
    "pick": 227185,
    "scene": "eerie_facts",
    "n": 1,
-   "start": 289.82,
-   "end": 295.16
+   "start": 289.84,
+   "end": 295.18
   },
   {
    "id": "eerie_facts-03",
@@ -1199,8 +1226,8 @@
    "pick": 219754,
    "scene": "eerie_facts",
    "n": 2,
-   "start": 295.16,
-   "end": 300.5
+   "start": 295.18,
+   "end": 300.52
   },
   {
    "id": "eerie_facts-04",
@@ -1226,14 +1253,14 @@
      "label": "детёнышей · на спине матери 1–50 дней",
      "group": true
     },
-    "start": 301.155,
-    "end": 305.84
+    "start": 301.161,
+    "end": 305.86
    },
    "pick": 128010,
    "scene": "eerie_facts",
    "n": 3,
-   "start": 300.5,
-   "end": 305.84
+   "start": 300.52,
+   "end": 305.86
   },
   {
    "id": "eerie_facts-05",
@@ -1244,17 +1271,26 @@
    "caption": "Под ультрафиолетом: мать светится, детёныши — нет",
    "scene": "eerie_facts",
    "n": 4,
-   "start": 305.84,
-   "end": 311.18,
+   "start": 305.86,
+   "end": 311.2,
    "asset_id": "commons-juvenile-scorpions-don-t-fluoresce"
   },
   {
    "id": "eerie_facts-06",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "scorpion ultraviolet",
+   "queries": [
+    "scorpion",
+    "scorpion night",
+    "desert night",
+    "salt flat",
+    "andes volcano",
+    "milky way",
+    "desert landscape",
+    "night sky stars",
+    "atacama desert"
+   ],
    "dur": 5.34,
-   "source": "commons:File:Tityus apozonalli plosone plate 01.jpg",
-   "caption": "Ископаемый скорпион в янтаре (Tityus apozonalli)",
    "overlay": {
     "template": "lower-third",
     "cue": "окаменелости скорпионов",
@@ -1262,14 +1298,14 @@
      "text": "Окаменелости тоже могут светиться",
      "sub": "спустя сотни миллионов лет"
     },
-    "start": 313.529,
-    "end": 316.52
+    "start": 313.535,
+    "end": 316.54
    },
+   "pick": 85207,
    "scene": "eerie_facts",
    "n": 5,
-   "start": 311.18,
-   "end": 316.52,
-   "asset_id": "commons-tityus-apozonalli-plosone-plate-01"
+   "start": 311.2,
+   "end": 316.54
   },
   {
    "id": "eerie_facts-07",
@@ -1286,12 +1322,12 @@
     "night sky stars",
     "atacama desert"
    ],
-   "dur": 4.31,
-   "pick": 203503,
+   "dur": 4.3,
+   "pick": 348057,
    "scene": "eerie_facts",
    "n": 6,
-   "start": 316.52,
-   "end": 320.83
+   "start": 316.54,
+   "end": 320.84
   },
   {
    "id": "theories-01",
@@ -1314,8 +1350,8 @@
    "pick": 218016,
    "scene": "theories",
    "n": 0,
-   "start": 320.83,
-   "end": 327.75
+   "start": 320.84,
+   "end": 327.76
   },
   {
    "id": "theories-02",
@@ -1341,14 +1377,14 @@
     "data": {
      "text": "Насекомые сторонятся светящихся скорпионов"
     },
-    "start": 328.926,
-    "end": 334.67
+    "start": 328.931,
+    "end": 334.68
    },
    "pick": 89769,
    "scene": "theories",
    "n": 1,
-   "start": 327.75,
-   "end": 334.67
+   "start": 327.76,
+   "end": 334.68
   },
   {
    "id": "theories-03",
@@ -1371,8 +1407,8 @@
    "pick": 205561,
    "scene": "theories",
    "n": 2,
-   "start": 334.67,
-   "end": 341.59
+   "start": 334.68,
+   "end": 341.6
   },
   {
    "id": "theories-04",
@@ -1398,14 +1434,14 @@
     "data": {
      "text": "Или просто побочный эффект?"
     },
-    "start": 344.52,
-    "end": 348.5
+    "start": 344.526,
+    "end": 348.51
    },
    "pick": 62005,
    "scene": "theories",
    "n": 3,
-   "start": 341.59,
-   "end": 348.5
+   "start": 341.6,
+   "end": 348.51
   },
   {
    "id": "gaffin-01",
@@ -1431,14 +1467,14 @@
      "text": "Гипотеза Гаффина",
      "sub": "Gaffin et al., Animal Behaviour"
     },
-    "start": 350.843,
-    "end": 355.19
+    "start": 350.848,
+    "end": 355.2
    },
    "pick": 7215,
    "scene": "gaffin",
    "n": 0,
-   "start": 348.5,
-   "end": 355.19
+   "start": 348.51,
+   "end": 355.2
   },
   {
    "id": "gaffin-02",
@@ -1457,11 +1493,11 @@
     "atacama desert"
    ],
    "dur": 6.69,
-   "pick": 1407,
+   "pick": 281618,
    "scene": "gaffin",
    "n": 1,
-   "start": 355.19,
-   "end": 361.88
+   "start": 355.2,
+   "end": 361.89
   },
   {
    "id": "gaffin-03",
@@ -1483,8 +1519,8 @@
    "pick": 300186,
    "scene": "gaffin",
    "n": 2,
-   "start": 361.88,
-   "end": 368.57
+   "start": 361.89,
+   "end": 368.58
   },
   {
    "id": "gaffin-04",
@@ -1510,14 +1546,14 @@
      "text": "Всё тело — один большой глаз?",
      "sub": "гипотеза"
     },
-    "start": 373.034,
-    "end": 375.27
+    "start": 373.04,
+    "end": 375.28
    },
    "pick": 119213,
    "scene": "gaffin",
    "n": 3,
-   "start": 368.57,
-   "end": 375.27
+   "start": 368.58,
+   "end": 375.28
   },
   {
    "id": "experiment-01",
@@ -1543,14 +1579,14 @@
      "text": "Paruroctonus utahensis",
      "sub": "песчаный скорпион"
     },
-    "start": 376.644,
-    "end": 381.08
+    "start": 376.65,
+    "end": 381.09
    },
    "pick": 6538,
    "scene": "experiment",
    "n": 0,
-   "start": 375.27,
-   "end": 381.08
+   "start": 375.28,
+   "end": 381.09
   },
   {
    "id": "experiment-02",
@@ -1572,8 +1608,8 @@
    "pick": 158350,
    "scene": "experiment",
    "n": 1,
-   "start": 381.08,
-   "end": 386.89
+   "start": 381.09,
+   "end": 386.9
   },
   {
    "id": "experiment-03",
@@ -1595,8 +1631,8 @@
    "pick": 130431,
    "scene": "experiment",
    "n": 2,
-   "start": 386.89,
-   "end": 392.7
+   "start": 386.9,
+   "end": 392.71
   },
   {
    "id": "experiment-04",
@@ -1622,14 +1658,14 @@
      "text": "Глаза закрыты фольгой",
      "sub": "реакция на ультрафиолет осталась"
     },
-    "start": 393.773,
-    "end": 398.51
+    "start": 393.779,
+    "end": 398.52
    },
    "pick": 203406,
    "scene": "experiment",
    "n": 3,
-   "start": 392.7,
-   "end": 398.51
+   "start": 392.71,
+   "end": 398.52
   },
   {
    "id": "experiment-05",
@@ -1654,14 +1690,14 @@
     "data": {
      "text": "Результаты — предварительные"
     },
-    "start": 403.063,
-    "end": 404.31
+    "start": 403.068,
+    "end": 404.32
    },
    "pick": 373507,
    "scene": "experiment",
    "n": 4,
-   "start": 398.51,
-   "end": 404.31
+   "start": 398.52,
+   "end": 404.32
   },
   {
    "id": "kloock-01",
@@ -1684,8 +1720,8 @@
    "pick": 249447,
    "scene": "kloock",
    "n": 0,
-   "start": 404.31,
-   "end": 406.99
+   "start": 404.32,
+   "end": 407.0
   },
   {
    "id": "kloock-02",
@@ -1711,20 +1747,20 @@
     "data": {
      "text": "Опыт Карла Клука · 2010"
     },
-    "start": 407.59,
-    "end": 413.12
+    "start": 407.596,
+    "end": 413.13
    },
-   "pick": 89838,
+   "pick": 329281,
    "scene": "kloock",
    "n": 1,
-   "start": 406.99,
-   "end": 413.12
+   "start": 407.0,
+   "end": 413.13
   },
   {
    "id": "kloock-03",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 6.13,
+   "dur": 6.14,
    "source": "commons:File:Scorpion found below stone.jpg",
    "caption": "Скорпион в укрытии под камнем",
    "overlay": {
@@ -1734,13 +1770,13 @@
      "text": "Светятся → в укрытии",
      "sub": "«погасшие» → на открытом месте"
     },
-    "start": 415.491,
-    "end": 419.25
+    "start": 415.497,
+    "end": 419.27
    },
    "scene": "kloock",
    "n": 2,
-   "start": 413.12,
-   "end": 419.25,
+   "start": 413.13,
+   "end": 419.27,
    "asset_id": "commons-scorpion-found-below-stone"
   },
   {
@@ -1764,8 +1800,8 @@
    "pick": 79894,
    "scene": "kloock",
    "n": 3,
-   "start": 419.25,
-   "end": 425.38
+   "start": 419.27,
+   "end": 425.4
   },
   {
    "id": "kloock-05",
@@ -1784,11 +1820,11 @@
     "night sky stars",
     "atacama desert"
    ],
-   "dur": 6.15,
+   "dur": 6.13,
    "pick": 248632,
    "scene": "kloock",
    "n": 4,
-   "start": 425.38,
+   "start": 425.4,
    "end": 431.53
   },
   {
@@ -1820,7 +1856,7 @@
      "text": "≈437 млн лет · Parioscorpio venator",
      "sub": "Висконсин, США"
     },
-    "start": 437.587,
+    "start": 437.593,
     "end": 443.88
    },
    "scene": "ancient",
@@ -1843,7 +1879,7 @@
      "text": "1985 — раскопали",
      "sub": "больше 30 лет пролежали в музее"
     },
-    "start": 447.164,
+    "start": 447.169,
     "end": 450.77
    },
    "scene": "ancient",
@@ -1870,7 +1906,7 @@
     "atacama desert"
    ],
    "dur": 6.89,
-   "pick": 218791,
+   "pick": 221870,
    "scene": "ancient",
    "n": 3,
    "start": 450.77,
@@ -1901,10 +1937,10 @@
      "text": "≈2,5 см",
      "sub": "возможно, дышал и в воде, и на суше"
     },
-    "start": 457.854,
+    "start": 457.86,
     "end": 464.54
    },
-   "pick": 221870,
+   "pick": 367099,
    "scene": "ancient",
    "n": 4,
    "start": 457.66,
@@ -1948,7 +1984,7 @@
      "label": "обмен веществ — от летающих насекомых",
      "group": true
     },
-    "start": 470.075,
+    "start": 470.081,
     "end": 475.06
    },
    "scene": "survivors",
@@ -1983,7 +2019,7 @@
      "unit": "мес.",
      "group": true
     },
-    "start": 475.694,
+    "start": 475.699,
     "end": 480.32
    },
    "pick": 62816,
@@ -2008,21 +2044,21 @@
     "night sky stars",
     "atacama desert"
    ],
-   "dur": 6.91,
+   "dur": 6.92,
    "overlay": {
     "template": "lower-third",
     "cue": "до пяти тысяч",
     "data": {
      "text": "До 5000 м над уровнем моря"
     },
-    "start": 480.921,
-    "end": 487.23
+    "start": 480.926,
+    "end": 487.24
    },
    "pick": 191181,
    "scene": "survivors",
    "n": 3,
    "start": 480.32,
-   "end": 487.23
+   "end": 487.24
   },
   {
    "id": "finale-01",
@@ -2047,14 +2083,14 @@
      "title": "Точного ответа пока нет",
      "subtitle": "самая интересная версия — панцирь как датчик света"
     },
-    "start": 490.291,
-    "end": 494.12
+    "start": 490.297,
+    "end": 494.13
    },
    "pick": 362806,
    "scene": "finale",
    "n": 0,
-   "start": 487.23,
-   "end": 494.12
+   "start": 487.24,
+   "end": 494.13
   },
   {
    "id": "finale-02",
@@ -2075,8 +2111,8 @@
    "pick": 135425,
    "scene": "finale",
    "n": 1,
-   "start": 494.12,
-   "end": 501.01
+   "start": 494.13,
+   "end": 501.02
   },
   {
    "id": "finale-03",
@@ -2097,8 +2133,8 @@
    "pick": 181014,
    "scene": "finale",
    "n": 2,
-   "start": 501.01,
-   "end": 507.9
+   "start": 501.02,
+   "end": 507.91
   },
   {
    "id": "finale-04",
@@ -2119,8 +2155,8 @@
    "pick": 375594,
    "scene": "finale",
    "n": 3,
-   "start": 507.9,
-   "end": 514.79
+   "start": 507.91,
+   "end": 514.8
   },
   {
    "id": "finale-05",
@@ -2141,8 +2177,8 @@
    "pick": 14955,
    "scene": "finale",
    "n": 4,
-   "start": 514.79,
-   "end": 521.68
+   "start": 514.8,
+   "end": 521.69
   },
   {
    "id": "finale-06",
@@ -2163,8 +2199,8 @@
    "pick": 137617,
    "scene": "finale",
    "n": 5,
-   "start": 521.68,
-   "end": 528.57
+   "start": 521.69,
+   "end": 528.58
   },
   {
    "id": "finale-07",
@@ -2185,8 +2221,8 @@
    "pick": 300187,
    "scene": "finale",
    "n": 6,
-   "start": 528.57,
-   "end": 535.49
+   "start": 528.58,
+   "end": 535.5
   }
  ],
  "assets": {}
