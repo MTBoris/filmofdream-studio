@@ -209,6 +209,9 @@ def test_north_sea_allows_cold_coast_bog_forest_but_not_tropics_or_people():
     ("andes-night", ["scorpion, ultraviolet, glow", "salt flat, uyuni, bolivia", "volcano, andes, altiplano", "milky way, stars, desert"],
      ["scorpion, hand, pet", "tarantula, spider", "scorpion, sting, prey", "desert, arizona, saguaro", "volcano, eruption, lava",
       "desert, jeep, road", "scorpion, street food, skewer"]),
+    ("wallaby-islands", ["wallaby, kangaroo, australia", "joey, pouch, kangaroo", "island, tropical, sea", "limestone, cliff, coast"],
+     ["kangaroo, road sign", "wallaby, zoo, fence", "kangaroo, boxing, fight", "kangaroo, dead, roadkill", "island, resort, pool",
+      "beach, people, island", "kangaroo, meat, food"]),
 ])
 def test_topic_profiles(profile, ok, bad):
     assert len(stock2.filter_hits([hit(i, tags=t) for i, t in enumerate(ok, 1)], "", profile=profile)) == len(ok)

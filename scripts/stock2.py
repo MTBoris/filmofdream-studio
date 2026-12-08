@@ -210,6 +210,31 @@ TOPIC_PROFILES = {
         note="Marsh / birds / snakes: blackbirds, marsh birds, cattails, reeds, nests and chicks, snakes (calm, coiled, rattling), "
              "ground squirrels, Oregon mountains and meadows, horses in a meadow allowed; no people/faces, predation, eating, "
              "attacks, blood, dead animals, captive animals, exotic snakes, cartoons; 16:9, no black bars"),
+    "wallaby-islands": dict(   # 014 wallaby voyage: wallabies/kangaroos, tropical islands and sea, limestone, rafts (no people)
+        allow=set(), vessels=True,
+        forbid={"dead", "death", "kill", "killed", "killing", "blood", "bloody", "roadkill", "road kill", "injured", "wounded",
+                "carcass", "skull", "skeleton", "hunt", "hunting", "hunter", "gun", "rifle", "weapon", "meat", "butcher", "food",
+                "cooking", "restaurant", "grill", "bbq", "barbecue", "fight", "fighting", "boxing", "attack", "zoo", "cage",
+                "fence", "enclosure", "petting", "feeding", "hand", "hands", "toy", "cartoon", "3d", "animation", "plush",
+                "costume", "mascot", "sign", "road sign", "traffic sign", "road", "street", "highway", "car", "cars", "traffic",
+                "truck", "jeep", "motorbike", "motorboat", "speedboat", "jet ski", "jetski", "yacht", "yachts", "cruise",
+                "cargo", "tanker", "ferry", "warship", "navy", "military", "surfing", "surfer", "kitesurfing", "diver",
+                "diving", "snorkeling", "swimmer", "swimming pool", "resort", "hotel", "pool", "bungalow", "golf", "christmas",
+                "halloween", "horror", "fireworks", "concert", "festival", "wedding", "flag", "police", "rescue", "pollution",
+                "plastic", "garbage", "trash", "tsunami", "flood", "disaster", "storm damage", "volcano", "eruption", "lava",
+                "africa", "safari", "elephant", "lion", "giraffe", "zebra", "camel", "dubai", "maldives", "caribbean",
+                "mexico", "florida", "cactus", "desert", "snow", "winter", "ice", "skiing"},
+        any={"wallaby", "wallabies", "kangaroo", "kangaroos", "joey", "pademelon", "marsupial", "quokka", "cuscus", "possum",
+             "australia", "queensland", "outback", "bush", "eucalyptus", "grass", "grassland", "savanna", "woodland",
+             "rainforest", "jungle", "forest", "tropical", "island", "islands", "indonesia", "maluku", "moluccas", "papua",
+             "sea", "ocean", "waves", "coast", "beach", "shore", "reef", "lagoon", "limestone", "rock", "rocks", "cliff",
+             "cave", "overhang", "raft", "bamboo", "canoe", "outrigger", "sail", "boat", "horizon", "sunset", "sunrise",
+             "dawn", "clouds", "sky", "stars", "night", "shell", "shells", "seashell", "sand", "mangrove", "palm", "palms",
+             "hawaii", "oahu", "ireland", "irish", "valley", "map", "globe", "nature", "wildlife", "landscape"},
+        note="Wallabies / islands: wallabies, kangaroos, joeys, pademelons, Australian bush, tropical islands and sea, limestone "
+             "rocks, beaches, shells, rafts/canoes without people allowed; no people/faces, hands, zoo/fences/feeding, hunting, "
+             "meat, dead animals/roadkill, boxing kangaroos, toys/cartoons, cars/roads/road signs, motorboats/cruise, resorts, "
+             "Africa/deserts; 16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "
