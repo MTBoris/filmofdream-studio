@@ -140,7 +140,7 @@
       "atacama desert"
      ],
      "dur": "rest",
-     "pick": "pix:50"
+     "pick": "pix:134252"
     }
    ]
   },
@@ -251,7 +251,7 @@
       "night sky stars"
      ],
      "dur": "rest",
-     "pick": "pix:203504"
+     "pick": "pix:384608"
     }
    ]
   },
@@ -470,12 +470,21 @@
    "shots": [
     {
      "id": "new_species-01",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "scorpion",
+     "queries": [
+      "scorpion desert",
+      "scorpion sand",
+      "scorpion rock",
+      "desert night",
+      "salt flat",
+      "andes volcano",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
      "dur": 5.9,
-     "source": "commons:File:Paruroctonus silvestrii 194874009.jpg",
-     "caption": "Не новый вид: похожий скорпион (Paruroctonus silvestrii)",
-     "label": "ДРУГОЙ ВИД",
      "overlay": {
       "template": "lower-third",
       "cue": "Это был небольшой",
@@ -483,7 +492,8 @@
        "text": "Brachistosternus ascotan",
        "sub": "31–41 мм · желтоватый, тёмно-коричневый узор"
       }
-     }
+     },
+     "pick": "pix:375595"
     },
     {
      "id": "new_species-02",
@@ -575,8 +585,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 7.09,
-     "source": "commons:File:Emperor Scorpion Under UV Light.jpg",
-     "caption": "Хвост скорпиона под ультрафиолетом",
+     "source": "commons:File:FAT TAILED SCORPION (KUWAIT SALMI DESERT).jpg",
+     "caption": "Хвост с жалом",
      "overlay": {
       "template": "lower-third",
       "cue": "последнего сегмента",
@@ -591,8 +601,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 7.09,
-     "source": "commons:File:FAT TAILED SCORPION (KUWAIT SALMI DESERT).jpg",
-     "caption": "Хвост с жалом"
+     "source": "commons:File:Emperor Scorpion Under UV Light.jpg",
+     "caption": "Скорпион под ультрафиолетом"
     },
     {
      "id": "tail-04",
@@ -860,7 +870,7 @@
        "sub": "не собственный свет, как у светлячка"
       }
      },
-     "pick": "pix:49"
+     "pick": "pix:75635"
     },
     {
      "id": "why_glow-03",
@@ -1029,11 +1039,20 @@
     },
     {
      "id": "eerie_facts-06",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "scorpion ultraviolet",
+     "queries": [
+      "scorpion",
+      "scorpion night",
+      "desert night",
+      "salt flat",
+      "andes volcano",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
      "dur": 5.34,
-     "source": "commons:File:Tityus apozonalli plosone plate 01.jpg",
-     "caption": "Ископаемый скорпион в янтаре (Tityus apozonalli)",
      "overlay": {
       "template": "lower-third",
       "cue": "окаменелости скорпионов",
@@ -1041,7 +1060,8 @@
        "text": "Окаменелости тоже могут светиться",
        "sub": "спустя сотни миллионов лет"
       }
-     }
+     },
+     "pick": "pix:85207"
     },
     {
      "id": "eerie_facts-07",
@@ -1059,7 +1079,7 @@
       "atacama desert"
      ],
      "dur": "rest",
-     "pick": "pix:203503"
+     "pick": "pix:348057"
     }
    ]
   },
@@ -1211,7 +1231,7 @@
       "atacama desert"
      ],
      "dur": 6.69,
-     "pick": "pix:1407"
+     "pick": "pix:281618"
     },
     {
      "id": "gaffin-03",
@@ -1434,7 +1454,7 @@
        "text": "Опыт Карла Клука · 2010"
       }
      },
-     "pick": "pix:89838"
+     "pick": "pix:329281"
     },
     {
      "id": "kloock-03",
@@ -1558,7 +1578,7 @@
       "atacama desert"
      ],
      "dur": 6.89,
-     "pick": "pix:218791"
+     "pick": "pix:221870"
     },
     {
      "id": "ancient-05",
@@ -1586,7 +1606,7 @@
        "sub": "возможно, дышал и в воде, и на суше"
       }
      },
-     "pick": "pix:221870"
+     "pick": "pix:367099"
     }
    ]
   },
