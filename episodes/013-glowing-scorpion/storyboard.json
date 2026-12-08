@@ -28,7 +28,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.88,
-     "source": "commons:File:Hadogenes troglodytes under UV light.jpg",
+     "source": "commons:File:Paruroctonus bantai bantai 182522359.jpg",
      "caption": "Скорпион под ультрафиолетом"
     },
     {
@@ -50,8 +50,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 3.45,
-     "source": "commons:File:Giant Desert Hairy Scorpion (9403003820).jpg",
-     "caption": "Скорпион · обычный свет"
+     "source": "commons:File:Paruroctonus silvestrii 194874009.jpg",
+     "caption": "Скорпион у норы"
     },
     {
      "id": "hook_question-02",
@@ -385,8 +385,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": "rest",
-     "source": "commons:File:Arabian fat-tailed scorpion (Androctonus crassicauda) in UAQ desert.jpg",
-     "caption": "Скорпион в свете фонаря",
+     "source": "commons:File:Paruroctonus becki 201160294.jpg",
+     "caption": "Скорпион в свете УФ-фонаря",
      "overlay": {
       "template": "lower-third",
       "cue": "ультрафиолетовыми фонарями",
@@ -452,8 +452,9 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.9,
-     "source": "commons:File:Brachistosternus ascotan, habitus. (A-B) Male, dorsal and ventral aspect. (C-D) Female, dorsal and ventral aspect.png",
-     "caption": "Новый вид: самец и самка (PLOS ONE, 2026)",
+     "source": "commons:File:Paruroctonus becki 201160154.jpg",
+     "caption": "Не новый вид: похожий небольшой скорпион (Paruroctonus becki)",
+     "label": "ДРУГОЙ ВИД",
      "overlay": {
       "template": "lower-third",
       "cue": "Это был небольшой",
@@ -553,8 +554,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 7.09,
-     "source": "commons:File:Scorpion's metasoma \"tail\" under UV light.jpg",
-     "caption": "Хвост скорпиона: обычный свет и ультрафиолет",
+     "source": "commons:File:Paruroctonus silvestrii 191070091.jpg",
+     "caption": "Последний сегмент хвоста — перед жалом",
      "overlay": {
       "template": "lower-third",
       "cue": "последнего сегмента",
@@ -617,15 +618,45 @@
      "id": "tiny_home-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 4.34,
-     "source": "commons:File:Distribution of several scorpion species recorded in the Loa River basin (Antofagasta Region, Chile).png",
-     "caption": "Скорпионы бассейна Лоа · звезда — новый вид (PLOS ONE)"
+     "dur": 4.09,
+     "source": "commons:File:Salar de Carcote, Chile, 2016-02-09, DD 52.JPG",
+     "caption": "Альтиплано у Ольягуэ",
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Пока этот скорпион",
+      "data": {
+       "title": "Весь известный дом нового вида",
+       "center": [
+        -21.45,
+        -68.25
+       ],
+       "span_km": 70,
+       "borders": true,
+       "marker": {
+        "lat": -21.58,
+        "lon": -68.25,
+        "label": "солончак Аскотан"
+       },
+       "areas": [
+        {
+         "lat": -21.75,
+         "lon": -68.55,
+         "label": "ЧИЛИ"
+        },
+        {
+         "lat": -21.2,
+         "lon": -67.85,
+         "label": "БОЛИВИЯ"
+        }
+       ]
+      }
+     }
     },
     {
      "id": "tiny_home-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.59,
+     "dur": 4.08,
      "source": "commons:File:Volcán de Ollagüe, Chile, 2016-02-09, DD 72.JPG",
      "caption": "Вулкан Ольягуэ",
      "overlay": {
@@ -641,9 +672,26 @@
      "id": "tiny_home-03",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.59,
+     "dur": 4.09,
      "source": "commons:File:Salar de Carcote, Chile, 2016-02-09, DD 64.JPG",
-     "caption": "Солончаки Альтиплано",
+     "caption": "Солончаки Альтиплано"
+    },
+    {
+     "id": "tiny_home-04",
+     "type": "stock",
+     "query": "altiplano",
+     "queries": [
+      "salt flat",
+      "andes volcano",
+      "flamingo salt lake",
+      "desert night",
+      "scorpion",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
+     "dur": 5.27,
      "overlay": {
       "template": "lower-third",
       "cue": "Возможные угрозы",
@@ -651,18 +699,71 @@
        "text": "Возможные угрозы",
        "sub": "добыча полезных ископаемых · откачка подземных вод"
       }
-     }
+     },
+     "pick": "pix:128192"
     },
     {
-     "id": "tiny_home-04",
+     "id": "tiny_home-05",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.59,
+     "dur": 5.27,
      "source": "commons:File:Vista del volcán de Ollagüe desde Ollagüe, Chile, 2016-02-09, DD 79.JPG",
      "caption": "Посёлок Ольягуэ"
     },
     {
-     "id": "tiny_home-05",
+     "id": "tiny_home-06",
+     "type": "stock",
+     "query": "andes volcano",
+     "queries": [
+      "salt flat",
+      "flamingo salt lake",
+      "altiplano",
+      "desert night",
+      "scorpion",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
+     "dur": 5.27,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Один вид раньше",
+      "data": {
+       "text": "Brachistosternus donosoi",
+       "sub": "в низовьях Лоа — самый обычный"
+      }
+     },
+     "pick": "pix:89835"
+    },
+    {
+     "id": "tiny_home-07",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.27,
+     "source": "commons:File:Laguna Miscanti, Chile, 2016-02-08, DD 32.JPG",
+     "caption": "Альтиплано, север Чили"
+    },
+    {
+     "id": "tiny_home-08",
+     "type": "stock",
+     "query": "altiplano",
+     "queries": [
+      "salt flat",
+      "andes volcano",
+      "flamingo salt lake",
+      "desert night",
+      "scorpion",
+      "milky way",
+      "desert landscape",
+      "night sky stars",
+      "atacama desert"
+     ],
+     "dur": 5.27,
+     "pick": "pix:35366"
+    },
+    {
+     "id": "tiny_home-09",
      "type": "stock",
      "query": "salt flat",
      "queries": [
@@ -676,42 +777,8 @@
       "night sky stars",
       "atacama desert"
      ],
-     "dur": 6.59,
-     "overlay": {
-      "template": "lower-third",
-      "cue": "Один вид раньше",
-      "data": {
-       "text": "Brachistosternus donosoi",
-       "sub": "в низовьях Лоа — самый обычный"
-      }
-     },
-     "pick": "pix:89835"
-    },
-    {
-     "id": "tiny_home-06",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 6.59,
-     "source": "commons:File:Laguna Miscanti, Chile, 2016-02-08, DD 32.JPG",
-     "caption": "Альтиплано, север Чили"
-    },
-    {
-     "id": "tiny_home-07",
-     "type": "stock",
-     "query": "flamingo salt lake",
-     "queries": [
-      "salt flat",
-      "andes volcano",
-      "altiplano",
-      "desert night",
-      "scorpion",
-      "milky way",
-      "desert landscape",
-      "night sky stars",
-      "atacama desert"
-     ],
      "dur": "rest",
-     "pick": "pix:35366"
+     "pick": "pix:104597"
     }
    ]
   },
@@ -759,8 +826,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 4.41,
-     "source": "commons:File:Scorpion euscorpius carpathicus vis-uv.jpg",
-     "caption": "Один скорпион: обычный свет и ультрафиолет"
+     "source": "commons:File:Emperor Scorpion Under UV Light.jpg",
+     "caption": "Скорпион под ультрафиолетом"
     },
     {
      "id": "why_glow-04",
@@ -834,7 +901,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.34,
-     "source": "commons:File:Buthus ibericus.jpg",
+     "source": "commons:File:Paruroctonus silvestrii (6120118449).jpg",
      "caption": "Скорпион",
      "overlay": {
       "template": "lower-third",
@@ -850,7 +917,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.34,
-     "source": "commons:File:Scorpion Fluorescence.jpg",
+     "source": "commons:File:Scorpion Mom with babies.jpg",
      "caption": "Самка с детёнышами на спине"
     },
     {
@@ -858,8 +925,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.34,
-     "source": "commons:File:Scorpion Litter (1).JPG",
-     "caption": "Детёныши на спине матери",
+     "source": "commons:File:Scorpion with babies in UV.jpg",
+     "caption": "Самка с детёнышами · ультрафиолет",
      "overlay": {
       "template": "ocean-fact",
       "cue": "двадцать пять",
@@ -883,8 +950,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.34,
-     "source": "commons:File:Notable fossil scorpion species Dunlop Garwood 2024.png",
-     "caption": "Ископаемые скорпионы (Dunlop & Garwood, 2024)",
+     "source": "commons:File:Tityus apozonalli plosone plate 01.jpg",
+     "caption": "Ископаемый скорпион в янтаре (Tityus apozonalli)",
      "overlay": {
       "template": "lower-third",
       "cue": "окаменелости скорпионов",
@@ -1364,8 +1431,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.89,
-     "source": "commons:File:Parioscorpio.jpg",
-     "caption": "Parioscorpio venator · окаменелость",
+     "source": "commons:File:Parioscorpio fossil.png",
+     "caption": "Parioscorpio venator · окаменелость (Wendruff et al.)",
      "overlay": {
       "template": "lower-third",
       "cue": "четырёхсот тридцати",
@@ -1457,8 +1524,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.26,
-     "source": "commons:File:Scorpiones-01.jpg",
-     "caption": "Разные виды скорпионов",
+     "source": "commons:File:Yellow fat-tailed scorpion (Androctonus australis).jpg",
+     "caption": "Скорпион",
      "overlay": {
       "template": "ocean-fact",
       "cue": "в десять раз",
@@ -1528,7 +1595,7 @@
   },
   {
    "scene": "finale",
-   "duration": 48.26,
+   "duration": 48.25,
    "shots": [
     {
      "id": "finale-01",
