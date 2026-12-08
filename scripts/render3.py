@@ -42,8 +42,10 @@ def label_png(text, path, caption=None):
     plt.close(fig)
 
 
-def kenburns_filter(motion, nf):
-    base = "scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160,"
+def kenburns_filter(motion, nf, focus_y=0.5):
+    """focus_y: where the 16:9 crop sits on a taller picture (0 = top, 0.5 = centre, 1 = bottom), e.g. 0.15 keeps the head of a portrait."""
+    fy = min(max(float(focus_y), 0.0), 1.0)
+    base = f"scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160:(iw-3840)/2:(ih-2160)*{fy:.3f},"
     if motion == "pull-out":
         z, x = f"max(1.08-0.08*on/{nf},1.0)", "iw/2-(iw/zoom/2)"
     elif motion == "pan-right":
@@ -87,7 +89,7 @@ def shot_clip(s, k, nshots, stock_dir, assets_dir, assets, clips_dir):
         if not os.path.exists(png):
             raise SystemExit(f"missing image for shot {s['id']}: {png}")
         cmd += ["-loop", "1", "-i", png]
-        chain.append(f"[0:v]{kenburns_filter(s.get('motion', 'push-in'), nf)}[v0]")
+        chain.append(f"[0:v]{kenburns_filter(s.get('motion', 'push-in'), nf, s.get('focus_y', 0.5))}[v0]")
     cur = "v0"
     label = s.get("label") or (None if s["type"] in ("stock", "video") else (assets.get(s["asset_id"]) or {}).get("label"))
     if label or s.get("caption"):

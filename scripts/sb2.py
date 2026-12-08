@@ -180,6 +180,9 @@ def validate_structure(sb):
                         errs.append(f"{where}: external-image asset {aid!r} must be declared in 'assets' with url/page and credit")
                 if s.get("motion", "push-in") not in MOTIONS:
                     errs.append(f"{where}: motion must be one of {MOTIONS}")
+                fy = s.get("focus_y")
+                if fy is not None and (not isinstance(fy, (int, float)) or not 0 <= fy <= 1):
+                    errs.append(f"{where}: focus_y must be a number 0..1 (0 = top of the picture)")
             g = s.get("grade")
             if g is not None:
                 if not isinstance(g, dict) or not g:

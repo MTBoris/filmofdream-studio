@@ -27,8 +27,8 @@
   },
   "islands-02": {
    "type": "external-image",
-   "source": "commons:File:Peta Kepulauan Tanimbar - Map of Tanimbar Islands.jpg",
-   "caption": "Острова Танимбар · Фордата — на северо-востоке",
+   "source": "commons:File:Banda Sea Islands Moist Deciduous Forests Ecoregion - Relief Map Zoom.png",
+   "caption": "Острова на востоке Индонезии · рельефная карта",
    "motion": "push-in"
   },
   "dig-02": {
@@ -73,7 +73,8 @@
    "type": "external-image",
    "source": "commons:File:Alfred-Russel-Wallace-c1895.jpg",
    "caption": "Альфред Рассел Уоллес",
-   "faces_ok": "public-domain portrait of the historical naturalist A. R. Wallace (c. 1895)"
+   "faces_ok": "public-domain portrait of the historical naturalist A. R. Wallace (c. 1895)",
+   "focus_y": 0.08
   },
   "wallace-02": {
    "type": "external-image",
@@ -91,11 +92,6 @@
    "type": "external-image",
    "source": "commons:File:Gili Trawangan Island, View of Bali and Agung Volcano, Sunset over Lombok Strait, Indonesia.jpg",
    "caption": "Вид на Бали через Ломбокский пролив"
-  },
-  "record-01": {
-   "type": "external-image",
-   "source": "commons:File:Phalanger orientalis 338747325.jpg",
-   "caption": "Кускус"
   },
   "record-03": {
    "type": "external-image",
@@ -152,6 +148,11 @@
    "source": "commons:File:Agile wallaby Macropus agilis canefields Ingham Queensland 1985 IMG 0086.jpg",
    "caption": "Проворный валлаби · Квинсленд",
    "motion": "push-in"
+  },
+  "record-02": {
+   "type": "external-image",
+   "source": "commons:File:Phalanger orientalis 338747325.jpg",
+   "caption": "Кускус"
   }
  },
  "picks": {
@@ -191,16 +192,15 @@
   "dating-02": "pix:122640",
   "dating-03": "pix:31839",
   "dating-04": "pix:68055",
-  "record-02": "pix:75635",
   "record-04": "pix:103364",
   "record-05": "pix:42396",
   "boat-02": "pix:71122",
   "boat-03": "pix:33194",
   "boat-04": "pix:147246",
   "boat-05": "pix:184864",
-  "why_food-01": "pix:265271",
-  "why_food-02": "pix:41010",
-  "why_food-03": "pix:71320",
+  "why_food-01": "pix:41010",
+  "why_food-02": "pix:71320",
+  "why_food-03": "pix:240501",
   "why_food-04": "pix:214582",
   "why_pets-02": "pix:286566",
   "why_pets-03": "pix:283976",
@@ -222,7 +222,8 @@
   "finale-09": "pix:261489",
   "wallace-03": "pix:202318",
   "why_pets-05": "pix:289175",
-  "modern-03": "pix:356398"
+  "modern-03": "pix:356398",
+  "record-01": "pix:75635"
  },
  "scenes": {
   "hook": {
@@ -557,8 +558,8 @@
      "template": "lower-third",
      "cue": "кабанов",
      "data": {
-      "text": "Кускусы → Новая Ирландия",
-      "sub": "кабаны: Тайвань → Япония"
+      "text": "Кабаны: Тайвань → Япония",
+      "sub": "кускусы: Новая Гвинея → Новая Ирландия"
      }
     }
    ]
@@ -601,7 +602,7 @@
    "overlays": [
     {
      "template": "lower-third",
-     "cue": "ящерицы и крысы",
+     "cue": "почти не было",
      "data": {
       "text": "На Фордате — почти нет крупных животных",
       "sub": "в основном ящерицы и крысы"
@@ -609,7 +610,7 @@
     },
     {
      "template": "lower-third",
-     "cue": "живой кладовой",
+     "cue": "А стадо",
      "data": {
       "text": "Версия 1: «живая кладовая»"
      }
@@ -634,7 +635,7 @@
     },
     {
      "template": "lower-third",
-     "cue": "полуприручёнными",
+     "cue": "Похожее известно",
      "data": {
       "text": "Кускусы живут полуприручёнными",
       "sub": "Шимона Кили"
@@ -659,7 +660,7 @@
     },
     {
      "template": "lower-third",
-     "cue": "одна яма",
+     "cue": "Спор продолжается",
      "data": {
       "text": "Спор продолжается",
       "sub": "раскопана одна яма"
@@ -675,7 +676,7 @@
    "overlays": [
     {
      "template": "lower-third",
-     "cue": "семнадцатым",
+     "cue": "И исчезли",
      "data": {
       "text": "XVII–XIX века",
       "sub": "валлаби исчезают с островов"
@@ -703,10 +704,10 @@
     },
     {
      "template": "lower-third",
-     "cue": "меньше сотни",
+     "cue": "Их потомки",
      "data": {
-      "text": "< 100 в 1981–82 гг.",
-      "sub": "охраняются законом штата"
+      "text": "Потомки живут на Оаху до сих пор",
+      "sub": "< 100 в 1981–82 гг. · охраняются законом штата"
      }
     },
     {
