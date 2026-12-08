@@ -1,4 +1,41 @@
-# HANDOFF — Film of Dream (state on 2026-12-06)
+# HANDOFF — Film of Dream (state on 2026-12-08)
+
+## Episode 012 «Птицы, которые знают, кого нельзя трогать» — uploaded UNLISTED (scheduled run, night 2026-12-07/08)
+- **Link: https://youtu.be/SiZpciruKsA** (unlisted, category 24 — checked with yt-check; thumbnail set). Uploaded by `upload-built.yml`
+  from the reviewed build run **47958562123** (exactly the reviewed file). Public status / schedule — only Boris.
+  `containsSyntheticMedia: true` is sent by `yt_upload.py` on every upload (yt-check does not print this field).
+- **Length 8:45** (narration 526.0 s, 1011 words) — over the 8-minute line. Text unpacked unchanged from Claude's archive
+  (sha256 ef97e2544de9ab49…), homograph guard passed with no extra `+` marks (PR #107).
+- 88 shots = 44 Pixabay (profile `marsh-birds`, new) + 33 real Commons photos (PD / CC0 / CC BY / CC BY-SA, credits in the
+  description) + 9 code figures (US map with Oregon, western Oregon with the Cascade crest, experiment schema, the 6 models,
+  **strike bars «80+ ударов / 1 удар» at 4:50–5:01**, eggs vs chicks, pit organ, thermal squirrel, robot squirrel) + 2 Omni
+  reconstructions with the РЕКОНСТРУКЦИЯ label (Oregon valley 1850s at 3:00, model rattlesnake in the marsh at 3:33).
+- **Omni Flash spent on 012: $1.47** (3 clips × 7 s): `oregon` OK; `experiment` clip 1 rejected after frame review — the bird
+  landed on the model's rattle (the story says they never touch it), so the prompt in `storyboard.plan.json` was changed
+  (bird circles high, never lands) and the clip regenerated once — clip 2 OK. The rejected clip stays in `assets/veo/` (unused).
+  **December 2026: $1.96 of $30.**
+- Review (frame sheets every 2 s, 2 full builds): build 1 → corn-like reeds (4:06), squirrel photo cropped to its back (6:48),
+  «1 удар» overlay only 1.6 s, finale without a blackbird → fixed; finale now ends on a singing red-winged blackbird.
+  13 Commons photos were refused by the face detector (false hits on snakes, birds, squirrels, a nest) and replaced; faces_ok
+  not used. Checked in the final build: no predation/eating/attacks, no blood or dead animals, no people, no logos/text in clips.
+  Subscribe call #1 at 0:38, #2 at 8:38.
+- ASR (`build/qa/asr-diff.md`): трупиал, Шелби Лоусон, мелоспиза, гоферова, Каскадные, Дейвис matched; «Фильм оф Дрим» heard as
+  Latin «film of dream» (0:38, 8:38 — as in earlier episodes, please listen); «Лоусон» → «лоусен» 6:00; «гремучка» → «гремочка»
+  6:10 and 8:17; «гнёзд» → «гнест» 5:32.
+- Known small things for Boris while watching: Eurasian-looking stock is avoided, but a few clips are generic marsh/reeds not from
+  Oregon; a Steller's jay (stock, 2:04) for «сойки» while the models were scrub jays; robin and dipper at nests (3:54–4:04) for
+  «десятки гнёзд»; a fan-palm-like leaf in the pond shot at 4:06; ducks/grebe shots in the marsh; several photos are shown twice
+  (gopher snake USFWS, two rattlesnake photos, ground squirrels, courtship blackbird) — Commons has few usable ones that pass the
+  face detector. The pecking blackbird on a wooden rail (5:10) sits under «Пикируют — но не касаются».
+- Robot card (7:16) shows only what the narration says (warm waving tail; snakes stayed coiled, took a defensive posture, rattled).
+  The «тело 31 °C, хвост 28 °C» numbers from the script.md graphic note were **not** put on screen: this run could not open
+  PMC1950100 to check them (and a heated tail cooler than the body looks doubtful) — Claude, please re-check before using them.
+- Thumbnail: real photo of a singing male, «80 : 1» + badge «почему?». The rattlesnake silhouette from the script note is not
+  there (`thumbnail.py` has no silhouette layer).
+- Pipeline changes in this run: `realimg-search` takes several `;`-separated queries and, with an episode, commits the sheets to
+  `build/realimg/extra/` (artifacts cannot be downloaded from the Claude Code sandbox); `fill_meta.py` second compaction stage
+  (author, licence, file link) when CC BY/BY-SA credits push the description over 5000 chars (012: 5420 → 4426); produce3
+  «Save build info» no longer fails when the build stopped before the thumbnail; stock profile `marsh-birds`; 9 new figures.
 
 ## Reconstructions moved from Veo to Gemini Omni Flash (scheduled run, 2026-12-06, PRs #105 and this one)
 - **Why:** Google switched every Veo model off in the Gemini Developer API (Nov 2026; Google's answer on the AI developers forum).
