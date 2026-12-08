@@ -38,7 +38,7 @@ jobs:
           EP: ${{ inputs.episode }}
           Q: ${{ inputs.query }}
         run: |
-          dst="$EP/build/realimg"; [ -n "$Q" ] && dst="$EP/build/realimg/extra"
+          dst="$EP/build/realimg"; [ -n "$Q" ] && dst="$EP/build/realimg/extra/$(echo "$Q" | tr '[:upper:]' '[:lower:]' | tr -cs 'a-z0-9' '-' | sed 's/^-//;s/-$//')"   # one folder per query: parallel runs do not overwrite each other
           mkdir -p "$dst"; cp realimg/* "$dst/"
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
           git pull -q; git add "$EP/build/realimg" && git commit -m "Real image candidates for $EP" && bash scripts/git_push_retry.sh || true
