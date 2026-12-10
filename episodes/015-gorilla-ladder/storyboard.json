@@ -1,0 +1,1973 @@
+{
+ "version": 2,
+ "stock_profile": "great-apes",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 15.91,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 5.3,
+     "asset_id": "living_ladder_plain",
+     "label": "СХЕМА"
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "gorilla tree",
+     "queries": [
+      "gorilla",
+      "gorilla leaves",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.3
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "gorilla leaves",
+     "queries": [
+      "gorilla",
+      "gorilla tree",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "на высоте",
+      "data": {
+       "text": "≈ 4,5 метра",
+       "sub": "ветка над землёй"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 32.87,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.57,
+     "source": "commons:File:Silverback western lowland gorilla monitoring his surroundings.jpg",
+     "caption": "Западная равнинная горилла",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Это две сестры",
+      "data": {
+       "text": "Сводные сёстры",
+       "sub": "никто их этому не учил"
+      }
+     }
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "gorillas",
+     "queries": [
+      "gorilla",
+      "gorilla sitting",
+      "gorilla eating",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.57,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "трижды",
+      "data": {
+       "text": "Записи: 2021 · 2024 · 2025"
+      }
+     }
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "gorilla sitting",
+     "queries": [
+      "gorilla",
+      "gorillas",
+      "gorilla eating",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.57
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "gorilla eating",
+     "queries": [
+      "gorilla",
+      "gorillas",
+      "gorilla sitting",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.57
+    },
+    {
+     "id": "hook_question-05",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "gorillas",
+      "gorilla sitting",
+      "gorilla eating",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "safari",
+   "duration": 25.24,
+   "shots": [
+    {
+     "id": "safari-01",
+     "type": "stock",
+     "query": "safari park",
+     "queries": [
+      "lake animals",
+      "gorilla",
+      "savanna trees",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.07,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Эта история",
+      "data": {
+       "title": "Сафари-парк Рамат-Ган",
+       "center": [
+        31.9,
+        35.0
+       ],
+       "span_km": 420,
+       "borders": true,
+       "marker": {
+        "lat": 32.046,
+        "lon": 34.822,
+        "label": "Рамат-Ган"
+       },
+       "areas": [
+        {
+         "lat": 30.8,
+         "lon": 34.9,
+         "label": "ИЗРАИЛЬ"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "safari-02",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.07,
+     "source": "commons:File:Lake and animals at Zoological Center of Tel Aviv-Ramat Gan.JPG",
+     "caption": "Сафари-парк Рамат-Ган",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "семьдесят четвёртом",
+      "data": {
+       "text": "Открыт в 1974",
+       "sub": "≈100 га · ≈1550 животных · ≈200 видов"
+      }
+     }
+    },
+    {
+     "id": "safari-03",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "safari park",
+      "lake animals",
+      "savanna trees",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.07
+    },
+    {
+     "id": "safari-04",
+     "type": "stock",
+     "query": "savanna trees",
+     "queries": [
+      "safari park",
+      "lake animals",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Нынешняя группа",
+      "data": {
+       "text": "Группа горилл — с 1997 года"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "gorillas",
+   "duration": 37.28,
+   "shots": [
+    {
+     "id": "gorillas-01",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "silverback",
+      "rainforest",
+      "gorilla family",
+      "gorilla eating leaves",
+      "gorilla climbing",
+      "gorillas",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.21,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "В природе они",
+      "data": {
+       "title": "Западная равнинная горилла",
+       "center": [
+        0.5,
+        15.0
+       ],
+       "span_km": 2600,
+       "borders": true,
+       "areas": [
+        {
+         "lat": 5.5,
+         "lon": 12.5,
+         "label": "КАМЕРУН"
+        },
+        {
+         "lat": -0.8,
+         "lon": 11.6,
+         "label": "ГАБОН"
+        },
+        {
+         "lat": -0.5,
+         "lon": 15.5,
+         "label": "РЕСП. КОНГО"
+        },
+        {
+         "lat": 6.5,
+         "lon": 20.5,
+         "label": "ЦАР"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "gorillas-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.21,
+     "source": "commons:File:Silverback western lowland gorilla eating figs in the wild.jpg",
+     "caption": "Серебристоспинный самец в природе",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Взрослая горилла весит",
+      "data": {
+       "text": "70–180 кг",
+       "sub": "группы до 30 · во главе — серебристоспинный самец"
+      }
+     }
+    },
+    {
+     "id": "gorillas-03",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.21,
+     "source": "commons:File:Tropical rainforest along the Likouala-aux-Herbes River.jpg",
+     "caption": "Лес на севере Республики Конго"
+    },
+    {
+     "id": "gorillas-04",
+     "type": "stock",
+     "query": "gorilla family",
+     "queries": [
+      "gorilla",
+      "silverback",
+      "rainforest",
+      "gorilla eating leaves",
+      "gorilla climbing",
+      "gorillas",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.21
+    },
+    {
+     "id": "gorillas-05",
+     "type": "stock",
+     "query": "gorilla eating leaves",
+     "queries": [
+      "gorilla",
+      "silverback",
+      "rainforest",
+      "gorilla family",
+      "gorilla climbing",
+      "gorillas",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.21
+    },
+    {
+     "id": "gorillas-06",
+     "type": "stock",
+     "query": "gorilla climbing",
+     "queries": [
+      "gorilla",
+      "silverback",
+      "rainforest",
+      "gorilla family",
+      "gorilla eating leaves",
+      "gorillas",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Международный союз",
+      "data": {
+       "text": "На грани исчезновения",
+       "sub": "МСОП: critically endangered"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "sisters",
+   "duration": 22.57,
+   "shots": [
+    {
+     "id": "sisters-01",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "gorilla female",
+      "gorillas sitting",
+      "gorilla resting",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.11,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Амелия и Лиша",
+      "data": {
+       "text": "Амелия и Лиша",
+       "sub": "сводные сёстры · одна группа с рождения"
+      }
+     }
+    },
+    {
+     "id": "sisters-02",
+     "type": "stock",
+     "query": "gorilla female",
+     "queries": [
+      "gorilla",
+      "gorillas sitting",
+      "gorilla resting",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 2.99
+    },
+    {
+     "id": "sisters-03",
+     "type": "stock",
+     "query": "gorillas sitting",
+     "queries": [
+      "gorilla",
+      "gorilla female",
+      "gorilla resting",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.74,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "подругами",
+      "data": {
+       "text": "Редко вместе",
+       "sub": "почти не вычёсывают друг друга · спят в разных комнатах"
+      }
+     }
+    },
+    {
+     "id": "sisters-04",
+     "type": "stock",
+     "query": "gorilla resting",
+     "queries": [
+      "gorilla",
+      "gorilla female",
+      "gorillas sitting",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "главная",
+      "data": {
+       "text": "Амелия — главная · Лиша — подчинённая"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "tree",
+   "duration": 20.78,
+   "shots": [
+    {
+     "id": "tree-01",
+     "type": "stock",
+     "query": "tree branch leaves",
+     "queries": [
+      "tree bark",
+      "gorilla eating leaves",
+      "tree trunk",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.19,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "В сентябре",
+      "data": {
+       "text": "Сентябрь 2024"
+      }
+     }
+    },
+    {
+     "id": "tree-02",
+     "type": "stock",
+     "query": "tree bark",
+     "queries": [
+      "tree branch leaves",
+      "gorilla eating leaves",
+      "tree trunk",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.19
+    },
+    {
+     "id": "tree-03",
+     "type": "stock",
+     "query": "gorilla eating leaves",
+     "queries": [
+      "tree branch leaves",
+      "tree bark",
+      "tree trunk",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.2,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "электрический барьер",
+      "data": {
+       "text": "Электрический барьер вокруг ствола"
+      }
+     }
+    },
+    {
+     "id": "tree-04",
+     "type": "stock",
+     "query": "tree trunk",
+     "queries": [
+      "tree branch leaves",
+      "tree bark",
+      "gorilla eating leaves",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "ladder",
+   "duration": 16.73,
+   "shots": [
+    {
+     "id": "ladder-01",
+     "type": "image",
+     "motion": "none",
+     "dur": 5.58,
+     "asset_id": "living_ladder",
+     "label": "СХЕМА"
+    },
+    {
+     "id": "ladder-02",
+     "type": "stock",
+     "query": "gorilla standing",
+     "queries": [
+      "gorilla",
+      "tree leaves",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.58
+    },
+    {
+     "id": "ladder-03",
+     "type": "stock",
+     "query": "tree leaves",
+     "queries": [
+      "gorilla",
+      "gorilla standing",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "three_times",
+   "duration": 20.33,
+   "shots": [
+    {
+     "id": "three_times-01",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "gorillas",
+      "gorilla climbing",
+      "forest",
+      "rainforest",
+      "chimpanzee",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 2.73
+    },
+    {
+     "id": "three_times-02",
+     "type": "stock",
+     "query": "gorillas",
+     "queries": [
+      "gorilla",
+      "gorilla climbing",
+      "forest",
+      "rainforest",
+      "chimpanzee",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.87,
+     "overlay": {
+      "template": "ocean-timeline",
+      "cue": "Камеры",
+      "data": {
+       "events": [
+        {
+         "date": "2021",
+         "label": "первая запись"
+        },
+        {
+         "date": "2024",
+         "label": "«живая лестница», сентябрь"
+        },
+        {
+         "date": "2025",
+         "label": "ещё раз, июнь",
+         "cue": "двадцать пятом"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "three_times-03",
+     "type": "stock",
+     "query": "gorilla climbing",
+     "queries": [
+      "gorilla",
+      "gorillas",
+      "forest",
+      "rainforest",
+      "chimpanzee",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.87
+    },
+    {
+     "id": "three_times-04",
+     "type": "stock",
+     "query": "forest",
+     "queries": [
+      "gorilla",
+      "gorillas",
+      "gorilla climbing",
+      "rainforest",
+      "chimpanzee",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "offer",
+   "duration": 21.1,
+   "shots": [
+    {
+     "id": "offer-01",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "gorilla back",
+      "gorilla walking",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 4.84,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "июньская",
+      "data": {
+       "text": "Июнь 2025",
+       "sub": "Лиша сама поворачивается спиной"
+      }
+     }
+    },
+    {
+     "id": "offer-02",
+     "type": "stock",
+     "query": "gorilla back",
+     "queries": [
+      "gorilla",
+      "gorilla walking",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 4.66
+    },
+    {
+     "id": "offer-03",
+     "type": "stock",
+     "query": "gorilla walking",
+     "queries": [
+      "gorilla",
+      "gorilla back",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 4.66
+    },
+    {
+     "id": "offer-04",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "gorilla back",
+      "gorilla walking",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Никто её",
+      "data": {
+       "text": "Без принуждения",
+       "sub": "по крайней мере, на видео"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "sharing",
+   "duration": 23.16,
+   "shots": [
+    {
+     "id": "sharing-01",
+     "type": "stock",
+     "query": "gorilla eating",
+     "queries": [
+      "gorilla leaves",
+      "gorillas",
+      "gorilla",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 2.57
+    },
+    {
+     "id": "sharing-02",
+     "type": "stock",
+     "query": "gorilla leaves",
+     "queries": [
+      "gorilla eating",
+      "gorillas",
+      "gorilla",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 2.57
+    },
+    {
+     "id": "sharing-03",
+     "type": "stock",
+     "query": "gorillas",
+     "queries": [
+      "gorilla eating",
+      "gorilla leaves",
+      "gorilla",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 2.57,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "спокойно",
+      "data": {
+       "text": "2024: ели вместе"
+      }
+     }
+    },
+    {
+     "id": "sharing-04",
+     "type": "stock",
+     "query": "gorilla eating",
+     "queries": [
+      "gorilla leaves",
+      "gorillas",
+      "gorilla",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 2.57,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "съела листья",
+      "data": {
+       "text": "2025: Амелия ела одна"
+      }
+     }
+    },
+    {
+     "id": "sharing-05",
+     "type": "stock",
+     "query": "gorilla leaves",
+     "queries": [
+      "gorilla eating",
+      "gorillas",
+      "gorilla",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 2.57,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Учёные делают",
+      "data": {
+       "text": "Сотрудничать ≠ делиться"
+      }
+     }
+    },
+    {
+     "id": "sharing-06",
+     "type": "stock",
+     "query": "gorillas",
+     "queries": [
+      "gorilla eating",
+      "gorilla leaves",
+      "gorilla",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 2.57
+    },
+    {
+     "id": "sharing-07",
+     "type": "stock",
+     "query": "gorilla eating",
+     "queries": [
+      "gorilla leaves",
+      "gorillas",
+      "gorilla",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 2.57
+    },
+    {
+     "id": "sharing-08",
+     "type": "stock",
+     "query": "gorilla leaves",
+     "queries": [
+      "gorilla eating",
+      "gorillas",
+      "gorilla",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 2.57
+    },
+    {
+     "id": "sharing-09",
+     "type": "stock",
+     "query": "gorillas",
+     "queries": [
+      "gorilla eating",
+      "gorilla leaves",
+      "gorilla",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "tool_or_partner",
+   "duration": 29.54,
+   "shots": [
+    {
+     "id": "tool_or_partner-01",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "gorilla thinking",
+      "gorilla portrait",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.91
+    },
+    {
+     "id": "tool_or_partner-02",
+     "type": "image",
+     "motion": "none",
+     "dur": 5.91,
+     "asset_id": "tool_vs_team",
+     "label": "СХЕМА"
+    },
+    {
+     "id": "tool_or_partner-03",
+     "type": "stock",
+     "query": "gorilla portrait",
+     "queries": [
+      "gorilla",
+      "gorilla thinking",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.91,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Михаэль",
+      "data": {
+       "text": "Михаэль Левицкий",
+       "sub": "Тель-Авивский университет · Primates, 2026"
+      }
+     }
+    },
+    {
+     "id": "tool_or_partner-04",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "gorilla thinking",
+      "gorilla portrait",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.91
+    },
+    {
+     "id": "tool_or_partner-05",
+     "type": "stock",
+     "query": "gorilla thinking",
+     "queries": [
+      "gorilla",
+      "gorilla portrait",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "underrated",
+   "duration": 20.43,
+   "shots": [
+    {
+     "id": "underrated-01",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "silverback",
+      "rainforest",
+      "gorillas",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.81
+    },
+    {
+     "id": "underrated-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.81,
+     "source": "commons:File:Profile of wild western lowland silverback gorilla.jpg",
+     "caption": "Дикая западная равнинная горилла"
+    },
+    {
+     "id": "underrated-03",
+     "type": "stock",
+     "query": "rainforest",
+     "queries": [
+      "gorilla",
+      "silverback",
+      "gorillas",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Первые такие",
+      "data": {
+       "text": "2005 · первые случаи орудий у диких горилл",
+       "sub": "Breuer et al., PLoS Biology"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "leah",
+   "duration": 37.86,
+   "shots": [
+    {
+     "id": "leah-01",
+     "type": "stock",
+     "query": "swamp forest",
+     "queries": [
+      "forest pond",
+      "rainforest water",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.43,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Это было на",
+      "data": {
+       "title": "Мбели-Бай",
+       "center": [
+        1.0,
+        15.5
+       ],
+       "span_km": 1500,
+       "borders": true,
+       "marker": {
+        "lat": 2.26,
+        "lon": 16.41,
+        "label": "Мбели-Бай"
+       },
+       "areas": [
+        {
+         "lat": -0.8,
+         "lon": 15.0,
+         "label": "РЕСП. КОНГО"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "leah-02",
+     "type": "stock",
+     "query": "forest pond",
+     "queries": [
+      "swamp forest",
+      "rainforest water"
+     ],
+     "dur": 5.43
+    },
+    {
+     "id": "leah-03",
+     "type": "external-image",
+     "motion": "none",
+     "dur": 5.43,
+     "source": "commons:File:Gorilla tool use-Leah.jpg",
+     "caption": "Лия проверяет воду палкой · Breuer et al. 2005",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Тогда Лия",
+      "data": {
+       "text": "9 октября 2004 · Лия",
+       "sub": "палка ≈1 м — как посох"
+      }
+     }
+    },
+    {
+     "id": "leah-04",
+     "type": "stock",
+     "query": "swamp forest",
+     "queries": [
+      "forest pond",
+      "rainforest water",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.39
+    },
+    {
+     "id": "leah-05",
+     "type": "stock",
+     "query": "forest pond",
+     "queries": [
+      "swamp forest",
+      "rainforest water",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.39,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Через полтора",
+      "data": {
+       "text": "21 ноября 2004 · Эфи",
+       "sub": "сухой ствол ≈1,3 м — опора, потом «мостик»"
+      }
+     }
+    },
+    {
+     "id": "leah-06",
+     "type": "external-image",
+     "motion": "none",
+     "dur": 5.39,
+     "source": "commons:File:Gorrila tool use-Efi.jpg",
+     "caption": "Эфи и сухой ствол · Breuer et al. 2005"
+    },
+    {
+     "id": "leah-07",
+     "type": "stock",
+     "query": "swamp forest",
+     "queries": [
+      "forest pond",
+      "rainforest water",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "kohler",
+   "duration": 32.63,
+   "shots": [
+    {
+     "id": "kohler-01",
+     "type": "stock",
+     "query": "chimpanzee",
+     "queries": [
+      "wooden crates",
+      "bananas",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.53
+    },
+    {
+     "id": "kohler-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.77,
+     "source": "commons:File:Creation by Evolution (1928) p300 face chimpanzee piling boxes (sepia tone).jpg",
+     "caption": "Шимпанзе ставит ящики · иллюстрация 1928 г.",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "С тысяча девятьсот",
+      "data": {
+       "text": "Вольфганг Кёлер · Тенерифе",
+       "sub": "станция с шимпанзе, 1914–1920"
+      }
+     }
+    },
+    {
+     "id": "kohler-03",
+     "type": "video",
+     "source": "veo:kohler_crates",
+     "dur": 6.77,
+     "veo": {
+      "prompt": "A sunny dusty research yard on a subtropical island around 1915, wooden crates stacked unevenly under a bunch of bananas hanging high on a rope between two posts, a young chimpanzee carefully climbing the stacked crates, seen from a distance, warm faded early-film colours, no people, slow camera drift",
+      "seconds": 7
+     }
+    },
+    {
+     "id": "kohler-04",
+     "type": "stock",
+     "query": "chimpanzee",
+     "queries": [
+      "wooden crates",
+      "bananas",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.77,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Султан",
+      "data": {
+       "text": "Султан: две палки в одну"
+      }
+     }
+    },
+    {
+     "id": "kohler-05",
+     "type": "stock",
+     "query": "wooden crates",
+     "queries": [
+      "chimpanzee",
+      "bananas",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "rope",
+   "duration": 50.76,
+   "shots": [
+    {
+     "id": "rope-01",
+     "type": "stock",
+     "query": "chimpanzee",
+     "queries": [
+      "chimpanzees",
+      "lake victoria",
+      "chimpanzee eating",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.3
+    },
+    {
+     "id": "rope-02",
+     "type": "stock",
+     "query": "chimpanzees",
+     "queries": [
+      "chimpanzee",
+      "lake victoria",
+      "chimpanzee eating",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.3,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "В две тысячи шестом",
+      "data": {
+       "text": "2006 · Институт Макса Планка",
+       "sub": "шимпанзе, Уганда"
+      }
+     }
+    },
+    {
+     "id": "rope-03",
+     "type": "stock",
+     "query": "lake victoria",
+     "queries": [
+      "chimpanzee",
+      "chimpanzees",
+      "chimpanzee eating",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.1
+    },
+    {
+     "id": "rope-04",
+     "type": "image",
+     "motion": "none",
+     "dur": 5.1,
+     "asset_id": "rope_task",
+     "label": "СХЕМА"
+    },
+    {
+     "id": "rope-05",
+     "type": "stock",
+     "query": "chimpanzee",
+     "queries": [
+      "chimpanzees",
+      "lake victoria",
+      "chimpanzee eating",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.1
+    },
+    {
+     "id": "rope-06",
+     "type": "stock",
+     "query": "chimpanzees",
+     "queries": [
+      "chimpanzee",
+      "lake victoria",
+      "chimpanzee eating",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.1
+    },
+    {
+     "id": "rope-07",
+     "type": "stock",
+     "query": "lake victoria",
+     "queries": [
+      "chimpanzee",
+      "chimpanzees",
+      "chimpanzee eating",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.1
+    },
+    {
+     "id": "rope-08",
+     "type": "stock",
+     "query": "chimpanzee eating",
+     "queries": [
+      "chimpanzee",
+      "chimpanzees",
+      "lake victoria",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.1,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Главный самец",
+      "data": {
+       "text": "Мава — не ждал"
+      }
+     }
+    },
+    {
+     "id": "rope-09",
+     "type": "stock",
+     "query": "chimpanzee",
+     "queries": [
+      "chimpanzees",
+      "lake victoria",
+      "chimpanzee eating",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 5.1,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "А Бвамбале",
+      "data": {
+       "text": "Бвамбале — ждал",
+       "sub": "его и стали звать"
+      }
+     }
+    },
+    {
+     "id": "rope-10",
+     "type": "stock",
+     "query": "chimpanzees",
+     "queries": [
+      "chimpanzee",
+      "lake victoria",
+      "chimpanzee eating",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "elephants",
+   "duration": 34.13,
+   "shots": [
+    {
+     "id": "elephants-01",
+     "type": "stock",
+     "query": "asian elephant",
+     "queries": [
+      "elephants",
+      "elephant eating",
+      "thailand forest",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.83
+    },
+    {
+     "id": "elephants-02",
+     "type": "image",
+     "motion": "none",
+     "dur": 6.83,
+     "asset_id": "rope_elephants",
+     "label": "СХЕМА"
+    },
+    {
+     "id": "elephants-03",
+     "type": "stock",
+     "query": "elephant eating",
+     "queries": [
+      "asian elephant",
+      "elephants",
+      "thailand forest",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.83,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "ждать напарника",
+      "data": {
+       "text": "Ждали до 45 секунд"
+      }
+     }
+    },
+    {
+     "id": "elephants-04",
+     "type": "stock",
+     "query": "thailand forest",
+     "queries": [
+      "asian elephant",
+      "elephants",
+      "elephant eating",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.83,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "придумала хитрость",
+      "data": {
+       "text": "Наступала на верёвку",
+       "sub": "и тянуть приходилось напарнику"
+      }
+     }
+    },
+    {
+     "id": "elephants-05",
+     "type": "stock",
+     "query": "asian elephant",
+     "queries": [
+      "elephants",
+      "elephant eating",
+      "thailand forest",
+      "gorilla",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "caveats",
+   "duration": 24.67,
+   "shots": [
+    {
+     "id": "caveats-01",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "gorilla resting",
+      "forest",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.17,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "всего двух",
+      "data": {
+       "text": "2 гориллы · 3 случая"
+      }
+     }
+    },
+    {
+     "id": "caveats-02",
+     "type": "stock",
+     "query": "gorilla resting",
+     "queries": [
+      "gorilla",
+      "forest",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.17,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "нет звука",
+      "data": {
+       "text": "Записи без звука",
+       "sub": "сигналы и план неизвестны"
+      }
+     }
+    },
+    {
+     "id": "caveats-03",
+     "type": "stock",
+     "query": "forest",
+     "queries": [
+      "gorilla",
+      "gorilla resting",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.17
+    },
+    {
+     "id": "caveats-04",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "gorilla resting",
+      "forest",
+      "gorillas",
+      "rainforest",
+      "chimpanzee",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 64.82,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "gorillas",
+     "queries": [
+      "gorilla family",
+      "gorilla",
+      "rainforest",
+      "savanna sunset",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "gorilla family",
+     "queries": [
+      "gorillas",
+      "gorilla",
+      "rainforest",
+      "savanna sunset",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "gorillas",
+      "gorilla family",
+      "rainforest",
+      "savanna sunset",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "rainforest",
+     "queries": [
+      "gorillas",
+      "gorilla family",
+      "gorilla",
+      "savanna sunset",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.48,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Профессор",
+      "data": {
+       "text": "Исраэль Гершковиц",
+       "sub": "сотрудничество возможно без языка и плана"
+      }
+     }
+    },
+    {
+     "id": "finale-05",
+     "type": "video",
+     "source": "veo:savanna_team",
+     "dur": 6.48,
+     "veo": {
+      "prompt": "An African savanna about two million years ago at golden evening light, a lone acacia tree, a small group of early humans seen far away from behind near the tree, one helping another climb up to reach the branches, no faces visible, documentary style, slow camera drift",
+      "seconds": 7
+     }
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "gorillas",
+     "queries": [
+      "gorilla family",
+      "gorilla",
+      "rainforest",
+      "savanna sunset",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "gorilla family",
+     "queries": [
+      "gorillas",
+      "gorilla",
+      "rainforest",
+      "savanna sunset",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "finale-08",
+     "type": "stock",
+     "query": "gorilla",
+     "queries": [
+      "gorillas",
+      "gorilla family",
+      "rainforest",
+      "savanna sunset",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "finale-09",
+     "type": "stock",
+     "query": "rainforest",
+     "queries": [
+      "gorillas",
+      "gorilla family",
+      "gorilla",
+      "savanna sunset",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": 6.48,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Напишите в комментариях",
+      "data": {
+       "text": "А вы бы подставили спину?"
+      }
+     }
+    },
+    {
+     "id": "finale-10",
+     "type": "stock",
+     "query": "savanna sunset",
+     "queries": [
+      "gorillas",
+      "gorilla family",
+      "gorilla",
+      "rainforest",
+      "chimpanzee",
+      "forest",
+      "tree leaves",
+      "jungle",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  }
+ ]
+}
