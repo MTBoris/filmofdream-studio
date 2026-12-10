@@ -235,6 +235,27 @@ TOPIC_PROFILES = {
              "rocks, beaches, shells, rafts/canoes without people allowed; no people/faces, hands, zoo/fences/feeding, hunting, "
              "meat, dead animals/roadkill, boxing kangaroos, toys/cartoons, cars/roads/road signs, motorboats/cruise, resorts, "
              "Africa/deserts; 16:9, no black bars"),
+    "great-apes": dict(   # 015 gorilla ladder: gorillas, chimpanzees, elephants, forest, swamp, crates/ropes, savanna (no people)
+        allow=set(), vessels=False,
+        forbid={"dead", "death", "kill", "killed", "blood", "bloody", "injured", "wounded", "carcass", "skull", "skeleton",
+                "hunt", "hunting", "hunter", "poacher", "poaching", "gun", "rifle", "weapon", "meat", "bushmeat", "fight",
+                "fighting", "attack", "attacking", "aggressive", "angry", "roar", "roaring", "scream", "screaming", "chest",
+                "teeth", "cage", "caged", "prison", "bars", "chain", "chained", "circus", "show", "performance", "trick",
+                "costume", "mask", "suit", "toy", "toys", "plush", "doll", "cartoon", "3d", "animation", "king kong", "kong",
+                "ladder", "glue", "tape", "brand", "mahout", "riding", "ride", "rider", "tourist", "trekking", "saddle",
+                "painting", "elephant painting", "ivory", "tusk", "poop", "feces", "mating", "sex", "halloween", "horror",
+                "scary", "christmas", "car", "cars", "road", "street", "traffic", "truck", "jeep", "safari jeep", "city",
+                "building", "hotel", "resort", "pool", "food", "cooking", "restaurant", "beer", "flag", "military"},
+        any={"gorilla", "gorillas", "silverback", "ape", "apes", "primate", "primates", "chimpanzee", "chimpanzees", "chimp",
+             "bonobo", "monkey", "elephant", "elephants", "asian elephant", "forest", "rainforest", "rain forest", "jungle",
+             "leaves", "leaf", "branch", "branches", "tree", "trees", "bark", "canopy", "savanna", "savannah", "acacia",
+             "swamp", "marsh", "pond", "lake", "river", "water", "rope", "box", "boxes", "crate", "crates", "wooden",
+             "banana", "bananas", "fruit", "grass", "africa", "african", "congo", "uganda", "gabon", "cameroon", "thailand",
+             "nature", "wildlife", "sunset", "sunrise", "sky", "clouds", "island", "rock", "stone", "landscape", "mountain"},
+        note="Great apes: gorillas (calm: sitting, eating leaves, climbing, mothers with young), chimpanzees, Asian elephants, "
+             "rainforest, swamp clearings, branches, crates, ropes, bananas, savanna allowed; no people/faces, fights/roaring/"
+             "chest beating, cages/bars, circus/costumes/toys/King Kong, elephant riding/mahouts/chains, ladders (brand), "
+             "dead animals; 16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "

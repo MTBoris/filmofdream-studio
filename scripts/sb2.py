@@ -28,7 +28,8 @@ OVERLAY_DELAY = 0.4  # overlay without cue/at appears this long after its shot s
 TYPES = ("stock", "image", "external-image", "video")
 VEO_LABEL = "РЕКОНСТРУКЦИЯ"  # stamped on every AI reconstruction (CLAUDE.md, 2026-12-05)
 STOCK_PROFILES = ("open-water", "nature-lake", "north-sea", "edinburgh", "winter-night", "macro", "night-sky", "stormy-sea",
-                  "fossil-lab", "desert", "river-fish", "marsh-birds", "andes-night", "wallaby-islands")  # stock filter profiles, see scripts/stock2.py
+                  "fossil-lab", "desert", "river-fish", "marsh-birds", "andes-night", "wallaby-islands",
+                  "great-apes")  # stock filter profiles, see scripts/stock2.py
 MOTIONS = ("push-in", "pull-out", "pan-left", "pan-right", "none")
 # optional colour grade of a shot: saturation 0-1.5 (render default 0.92), cool 0-0.3 (shifts mids/shadows to blue),
 # brightness -0.3-0.3
