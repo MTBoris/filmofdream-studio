@@ -3,7 +3,8 @@
 ## ⚠️ Episode 015 «Гориллы и живая лестница» — STOPPED: Azure Speech key refused (scheduled run, 2026-12-10)
 - **Blocker:** every Azure TTS call fails with **401 Authentication error** (Speech SDK: `CancellationErrorCode.AuthenticationFailure —
   WebSocket upgrade failed: Authentication error (401). Please check subscription information and region name`; REST: HTTP 401).
-  Narration timeline runs 48644404542, 48645005365, 48645886744 — all three the same. 014 was voiced fine on 2026-12-08, so the key
+  Narration timeline runs 48644404542, 48645005365, 48645886744 and, after the GitHub write access was fixed, 48647234048 — all the same.
+  (GitHub push works; the blocker is only the Azure key.) 014 was voiced fine on 2026-12-08, so the key
   or the Azure resource/subscription changed after that (key regenerated, resource deleted, or the Azure subscription disabled).
   Nothing can be voiced until Boris fixes it (steps in the final report of this run). `narrate_azure.py` now prints the reason of
   a cancellation/refusal (PR #138), never the key.
@@ -23,7 +24,7 @@
   branch at ≈4.5 m behind an electric barrier (2021, 2024, 2025). Around it: wild gorilla tool use (Leah/Efi 2005), Köhler's chimps
   on Tenerife, Melis 2006 rope test (Mawa/Bwambale), Plotnik 2011 elephants. Mood: amazing (with a smile). YouTube 2026-12-10:
   only 1 English Short, nothing long in EN/RU/HE (details and rejected topics in `script.md`).
-- Suggested date once uploaded: **2026-12-13** is still free (yt-check 2026-12-08), otherwise the day after 014 (2026-12-17).
+- Suggested date once uploaded: **2026-12-17** (the manual run of 2026-12-10 says everything up to 12-16 is scheduled, 014 → 12-16).
 
 ## Episode 014 «Валлаби, которых везли через море» — uploaded UNLISTED (scheduled run, 2026-12-08 evening)
 - **Link: https://youtu.be/h_n9YIgfvFI** (unlisted, category 24 — checked by yt-check; thumbnail set). Title: «42 000 лет назад люди
