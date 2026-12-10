@@ -1,5 +1,5 @@
 {
- "_comment": "Scene plan for scripts/sb_plan.py, episode 015 gorilla ladder. DRAFT written before the narration timeline (Azure 401 on 2026-12-10): shot ids beyond -01/-02 may need shifting once build/timeline.json exists. Real Commons photos where the narrator names a place/experiment; code schemas for the living ladder and the rope test; Pixabay (profile great-apes); 2 Omni Flash reconstructions (Köhler-style yard ~1915, early humans in the savanna). The zoo's own security footage is NOT used. No people/faces, no fights, cages, circus or elephant riding.",
+ "_comment": "Scene plan for scripts/sb_plan.py, episode 015 gorilla ladder. Shot ids checked against build/timeline.json (2026-12-10 22:33). Real Commons photos where the narrator names a place/experiment; code schemas for the living ladder and the rope test; Pixabay (profile great-apes); 2 Omni Flash reconstructions (Köhler-style yard ~1915, early humans in the savanna). The zoo's own security footage is NOT used. No people/faces, no fights, cages, circus or elephant riding.",
  "stock_profile": "great-apes",
  "max_shot": 7.0,
  "fallback": [
@@ -61,18 +61,6 @@
    "caption": "Дикая западная равнинная горилла",
    "motion": "push-in"
   },
-  "leah-02": {
-   "type": "external-image",
-   "source": "commons:File:Gorilla tool use-Leah.jpg",
-   "caption": "Лия проверяет воду палкой · Breuer et al. 2005",
-   "motion": "none"
-  },
-  "leah-03": {
-   "type": "external-image",
-   "source": "commons:File:Gorrila tool use-Efi.jpg",
-   "caption": "Эфи и сухой ствол · Breuer et al. 2005",
-   "motion": "none"
-  },
   "kohler-02": {
    "type": "external-image",
    "source": "commons:File:Creation by Evolution (1928) p300 face chimpanzee piling boxes (sepia tone).jpg",
@@ -87,25 +75,45 @@
     "seconds": 7
    }
   },
-  "rope-02": {
-   "type": "image",
-   "asset_id": "rope_task",
-   "motion": "none",
-   "label": "СХЕМА"
-  },
   "elephants-02": {
    "type": "image",
    "asset_id": "rope_elephants",
    "motion": "none",
    "label": "СХЕМА"
   },
-  "finale-03": {
+  "leah-03": {
+   "type": "external-image",
+   "source": "commons:File:Gorilla tool use-Leah.jpg",
+   "caption": "Лия проверяет воду палкой · Breuer et al. 2005",
+   "motion": "none"
+  },
+  "leah-06": {
+   "type": "external-image",
+   "source": "commons:File:Gorrila tool use-Efi.jpg",
+   "caption": "Эфи и сухой ствол · Breuer et al. 2005",
+   "motion": "none"
+  },
+  "leah-02": {
+   "query": "forest pond",
+   "queries": [
+    "forest pond",
+    "swamp forest",
+    "rainforest water"
+   ]
+  },
+  "finale-05": {
    "type": "video",
    "source": "veo:savanna_team",
    "veo": {
     "prompt": "An African savanna about two million years ago at golden evening light, a lone acacia tree, a small group of early humans seen far away from behind near the tree, one helping another climb up to reach the branches, no faces visible, documentary style, slow camera drift",
     "seconds": 7
    }
+  },
+  "rope-04": {
+   "type": "image",
+   "asset_id": "rope_task",
+   "motion": "none",
+   "label": "СХЕМА"
   }
  },
  "scenes": {
@@ -528,7 +536,7 @@
     "chimpanzee",
     "chimpanzees",
     "lake victoria",
-    "rope"
+    "chimpanzee eating"
    ],
    "overlays": [
     {
