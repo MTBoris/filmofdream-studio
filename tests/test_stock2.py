@@ -212,6 +212,10 @@ def test_north_sea_allows_cold_coast_bog_forest_but_not_tropics_or_people():
     ("wallaby-islands", ["wallaby, kangaroo, australia", "joey, pouch, kangaroo", "island, tropical, sea", "limestone, cliff, coast"],
      ["kangaroo, road sign", "wallaby, zoo, fence", "kangaroo, boxing, fight", "kangaroo, dead, roadkill", "island, resort, pool",
       "beach, people, island", "kangaroo, meat, food"]),
+    ("great-apes", ["gorilla, ape, zoo", "chimpanzee, primate, tree", "elephant, asian elephant, thailand", "wooden, crate, box",
+                    "rainforest, congo, leaves"],
+     ["gorilla, cage, bars", "gorilla, costume, halloween", "gorilla, ladder, aluminum", "elephant, riding, tourist",
+      "chimpanzee, circus, show", "gorilla, fight, angry", "gorilla, man, keeper"]),
 ])
 def test_topic_profiles(profile, ok, bad):
     assert len(stock2.filter_hits([hit(i, tags=t) for i, t in enumerate(ok, 1)], "", profile=profile)) == len(ok)

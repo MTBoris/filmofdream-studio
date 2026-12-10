@@ -1120,6 +1120,122 @@ def robot_squirrel(p):
     return img
 
 
+# ---------------------------------------------------------------- 015 gorilla ladder
+def _limb(d, a, b, w, fill):
+    d.line([a, b], fill=fill, width=int(w))
+    for (x, y) in (a, b):
+        d.ellipse([x - w / 2, y - w / 2, x + w / 2, y + w / 2], fill=fill)
+
+
+def _gorilla_on_fours(d, cx, ground, m, fill):
+    """Side view of a gorilla on all fours, facing right; m = px per metre. Returns the (x, y) of the middle of its back."""
+    back = ground - 0.95 * m
+    d.ellipse([cx - 0.72 * m, back + 0.08 * m, cx + 0.40 * m, back + 0.58 * m], fill=fill)            # body (low rump)
+    d.ellipse([cx + 0.05 * m, back - 0.14 * m, cx + 0.80 * m, back + 0.45 * m], fill=fill)            # high shoulders
+    d.ellipse([cx + 0.66 * m, back - 0.02 * m, cx + 1.00 * m, back + 0.32 * m], fill=fill)            # head
+    for x0, x1 in ((-0.55, -0.60), (-0.30, -0.34)):                                                    # short hind legs
+        _limb(d, (cx + x0 * m, back + 0.45 * m), (cx + x1 * m, ground - 0.06 * m), 0.20 * m, fill)
+    for x0, x1 in ((0.45, 0.55), (0.62, 0.74)):                                                        # arms on knuckles
+        _limb(d, (cx + x0 * m, back + 0.25 * m), (cx + x1 * m, ground - 0.07 * m), 0.21 * m, fill)
+    return cx - 0.05 * m, back
+
+
+def _gorilla_standing(d, cx, feet, m, fill, hand=None):
+    """A gorilla standing upright on (cx, feet); one arm reaches up to `hand` (x, y) if given. m = px per metre."""
+    hip, sh = feet - 0.55 * m, feet - 1.25 * m
+    _limb(d, (cx - 0.14 * m, hip), (cx - 0.18 * m, feet - 0.06 * m), 0.22 * m, fill)                    # legs
+    _limb(d, (cx + 0.14 * m, hip), (cx + 0.18 * m, feet - 0.06 * m), 0.22 * m, fill)
+    d.ellipse([cx - 0.36 * m, sh - 0.08 * m, cx + 0.36 * m, hip + 0.12 * m], fill=fill)                # torso
+    d.ellipse([cx - 0.17 * m, sh - 0.40 * m, cx + 0.17 * m, sh - 0.02 * m], fill=fill)                 # head
+    _limb(d, (cx - 0.28 * m, sh + 0.08 * m), (cx - 0.40 * m, hip + 0.05 * m), 0.17 * m, fill)          # arm down
+    if hand:
+        _limb(d, (cx + 0.26 * m, sh + 0.05 * m), hand, 0.17 * m, fill)                                  # arm up
+
+
+def living_ladder(p):
+    """015: the 'living ladder' as a SCHEMA: rock, Lisha on all fours, Amelia standing on her back and breaking a branch at about
+    4.5 m; the tree trunk has an electric barrier (TAU press release 16.11.2026). Figures and proportions are conventional."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, p.get("title", "«Живая лестница»"), 80)
+    ground, m = 975, 150.0
+    d.rectangle([0, ground, W, H], fill=(24, 40, 52, 255))
+    tx = 1380
+    d.polygon([(tx - 48, ground), (tx + 48, ground), (tx + 30, 170), (tx - 30, 170)], fill=(110, 84, 60, 255))
+    by = ground - 4.5 * m                       # branch at 4.5 m
+    d.line([(tx - 20, by + 20), (700, by - 40)], fill=(110, 84, 60, 255), width=20)
+    for k in range(12):
+        lx = 700 + k * 52
+        d.ellipse([lx - 46, by - 95 - (k % 3) * 16, lx + 46, by - 25 - (k % 3) * 16], fill=(96, 140, 92, 255))
+    bar = ground - 1.0 * m
+    for k in range(3):
+        d.line([(tx - 95, bar + k * 34), (tx + 95, bar + k * 34)], fill=(*C["accent"], 255), width=6)
+    for x in (tx - 95, tx + 95):
+        d.line([(x, ground), (x, bar - 25)], fill=(*C["muted"], 255), width=6)
+    ctext(d, (tx + 270, bar + 10), "электрический", font("sans_bold", 40), C["accent"])
+    ctext(d, (tx + 270, bar + 58), "барьер", font("sans_bold", 40), C["accent"])
+    rx = 760
+    rock = ground - 1.45 * m
+    d.polygon([(rx - 330, ground), (rx - 240, rock + 30), (rx - 80, rock), (rx + 160, rock + 12), (rx + 320, ground)], fill=(112, 114, 112, 255))
+    lisha = (150, 140, 132, 255)
+    amelia = (196, 184, 170, 255)
+    bx, back = _gorilla_on_fours(d, rx - 30, rock, m, lisha)
+    _gorilla_standing(d, bx, back + 0.04 * m, m, amelia, hand=(bx + 0.30 * m, by - 12))
+    if p.get("labels", True):
+        ctext(d, (rx - 430, back + 40), "Лиша", font("sans_bold", 48), C["text"])
+        ctext(d, (rx - 430, back + 92), "опора", font("sans", 36), C["muted"])
+        ctext(d, (rx - 360, back - 1.1 * m), "Амелия", font("sans_bold", 48), C["text"])
+        ctext(d, (rx - 360, back - 1.1 * m + 52), "тянется к ветке", font("sans", 36), C["muted"])
+    ax = 110
+    d.line([(ax, ground), (ax, by)], fill=(*C["accent"], 255), width=5)
+    d.polygon([(ax, by - 6), (ax - 18, by + 30), (ax + 18, by + 30)], fill=(*C["accent"], 255))
+    d.line([(ax - 30, by), (690, by)], fill=(*C["accent"], 150), width=2)
+    ctext(d, (ax + 30, by - 50), "≈ 4,5 м", font("serif", 60), C["accent"], anchor="lm")
+    _note(d, "схема по описанию Тель-Авивского университета; фигуры и пропорции условные")
+    return img
+
+
+def rope_task(p):
+    """015: the cooperation test as a SCHEMA (Melis et al. 2006 for chimpanzees, Plotnik et al. 2011 for elephants): a tray/table
+    with food, one rope threaded around it; it moves only if both ends are pulled at the same time."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, p.get("title", "Опыт с верёвкой"), 95)
+    tx0, tx1, ty0, ty1 = 660, 1260, 300, 460
+    d.rounded_rectangle([tx0, ty0, tx1, ty1], radius=14, fill=(150, 120, 80, 255), outline=(110, 85, 55, 255), width=4)
+    for x in (tx0 + 110, tx1 - 110):
+        d.ellipse([x - 60, ty0 + 40, x + 60, ty0 + 120], fill=(210, 190, 90, 255))
+    rope = (*C["muted"], 255)
+    d.line([(tx0 - 20, ty1 + 20), (tx1 + 20, ty1 + 20)], fill=rope, width=8)
+    d.line([(tx0 - 20, ty1 + 20), (tx0 - 20, 600), (560, 720)], fill=rope, width=8, joint="curve")
+    d.line([(tx1 + 20, ty1 + 20), (tx1 + 20, 600), (1360, 720)], fill=rope, width=8, joint="curve")
+    for x in (560, 1360):
+        d.ellipse([x - 22, 698, x + 22, 742], fill=(*C["accent"], 255))
+    ctext(d, (560, 790), "конец 1", font("sans_bold", 40), C["text"])
+    ctext(d, (1360, 790), "конец 2", font("sans_bold", 40), C["text"])
+    ctext(d, (W / 2, 890), p.get("rule", "тянуть оба конца одновременно"), font("serif", 52), C["accent"])
+    ctext(d, (W / 2, 960), p.get("rule2", "потянешь один — верёвка выскользнет"), font("sans", 38), C["muted"])
+    _note(d, p.get("note", "схема; размеры условные"))
+    return img
+
+
+def tool_vs_team(p):
+    """015: two columns - another individual used as a tool (a step) vs cooperation (each has a role). Typography SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Ступенька или напарник?", 110)
+    cols = ((W / 2 - 430, "ИНСТРУМЕНТ", ["другого используют", "как вещь, как ступеньку"], C["muted"]),
+            (W / 2 + 430, "СОТРУДНИЧЕСТВО", ["оба работают на одну цель,", "у каждого своя роль"], C["accent"]))
+    for x, head, lines, col in cols:
+        d.rounded_rectangle([x - 380, 260, x + 380, 820], radius=26, fill=(33, 62, 80, 235), outline=(*col, 255), width=5)
+        ctext(d, (x, 360), head, font("serif", 56), col)
+        for k, ln in enumerate(lines):
+            ctext(d, (x, 520 + k * 64), ln, font("sans", 44), C["text"])
+    ctext(d, (W / 2, 540), "или", font("sans_bold", 44), C["muted"])
+    _note(d, "по словам Михаэля Левицкого, Тель-Авивский университет")
+    return img
+
+
 FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery, "spider_eyes": spider_eyes, "night_timeline": night_timeline,
            "spider_vs_rat": spider_vs_rat, "sleep_stages": sleep_stages, "betelgeuse_companion": betelgeuse_companion,
            "betelgeuse_dust": betelgeuse_dust, "brightness_dip": brightness_dip, "two_rhythms": two_rhythms,
@@ -1129,7 +1245,8 @@ FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery, "spid
            "old_young_bars": old_young_bars, "usa_map": usa_map,
            "oregon_map": oregon_map, "experiment_setup": experiment_setup, "experiment_models": experiment_models,
            "strike_bars": strike_bars, "nest_timing": nest_timing, "pit_organ": pit_organ, "thermal_squirrel": thermal_squirrel,
-           "robot_squirrel": robot_squirrel}
+           "robot_squirrel": robot_squirrel,
+           "living_ladder": living_ladder, "rope_task": rope_task, "tool_vs_team": tool_vs_team}
 
 
 def make(name, out, **params):
