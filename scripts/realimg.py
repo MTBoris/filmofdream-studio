@@ -4,6 +4,7 @@
     python scripts/realimg.py from-script EPISODE_DIR/script.md OUTDIR     # every row of the «Реальные изображения» table
     python scripts/realimg.py resolve SOURCE                                # prints url, credit, license of one source
     python scripts/realimg.py fetch-videos STORYBOARD.json STOCK_DIR        # downloads "video" shots with source pexels:video:N
+    python scripts/realimg.py check "SRC1; SRC2" OUT.txt                    # pre-check chosen pictures (download, size, faces)
 
 Sources (storyboard field "source"):
   commons:File:Name.jpg   Wikimedia Commons. ONLY Public domain, CC0, CC BY, CC BY-SA (no NC/ND, no "fair use").
@@ -471,6 +472,23 @@ def cmd_fetch_videos(sb_path, stock_dir):
         sys.exit("VIDEO SOURCE PROBLEMS:\n" + "\n".join(problems))
 
 
+def cmd_check(srcs, out_path):
+    """Runs the same download + size + face checks as the build on each source and writes one line per source
+    («OK» or the reason), so refused pictures are found before a 20-minute build. Never stops on a refusal."""
+    lines = []
+    for src in srcs:
+        try:
+            if not valid_source(src):
+                raise SourceError(f"bad source {src!r}")
+            img, it = download_image(src)
+            lines.append(f"OK      {src}  ({img.width}x{img.height}, {it.get('license', '')})")
+        except (SourceError, OSError) as e:
+            lines.append(f"REFUSED {src}  -- {e}")
+        print(lines[-1])
+    open(out_path, "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    return lines
+
+
 def main(argv):
     if not argv:
         sys.exit(__doc__)
@@ -502,6 +520,8 @@ def main(argv):
         print(json.dumps({k: it.get(k) for k in ("source", "url", "page", "license", "author", "credit")}, ensure_ascii=False, indent=1))
     elif cmd == "fetch-videos" and len(argv) == 3:
         cmd_fetch_videos(argv[1], argv[2])
+    elif cmd == "check" and len(argv) == 3:
+        cmd_check([q.strip() for q in argv[1].split(";") if q.strip()], argv[2])
     else:
         sys.exit(__doc__)
 
