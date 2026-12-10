@@ -179,3 +179,20 @@ def test_fill_meta_merges_credit_files(tmp_path):
                     str(tmp_path / "missing.json")], check=True)
     d = json.load(open(tmp_path / "out.json", encoding="utf-8"))["description"]
     assert d.count("Фото A") == 1 and "Видео B / Pexels" in d and "{IMAGE_CREDITS}" not in d
+
+
+def test_check_writes_one_line_per_source(tmp_path, monkeypatch):
+    from PIL import Image
+
+    def fake_download(src, faces_ok=None):
+        if "Face" in src:
+            raise realimg.SourceError(f"{src}: 1 face(s) detected - refused")
+        return Image.new("RGB", (2000, 1500)), {"license": "CC0"}
+
+    monkeypatch.setattr(realimg, "download_image", fake_download)
+    out = tmp_path / "check.txt"
+    lines = realimg.cmd_check(["commons:File:Gorilla.jpg", "commons:File:Face.jpg", "bad"], str(out))
+    assert lines[0].startswith("OK") and "2000x1500" in lines[0]
+    assert lines[1].startswith("REFUSED") and "face" in lines[1]
+    assert lines[2].startswith("REFUSED") and "bad source" in lines[2]
+    assert out.read_text(encoding="utf-8").count("\n") == 3

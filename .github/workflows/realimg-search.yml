@@ -5,6 +5,7 @@ on:
       episode: {description: "Episode folder (uses the «Реальные изображения» table of its script.md)", default: ""}
       query: {description: "Or search queries, separated by ';' (English works best). With an episode too: sheets go to build/realimg/extra/", default: ""}
       sources: {description: "commons,nasa,pexels,pexels-video", default: "commons,nasa,pexels"}
+      check: {description: "yes = the query is a ';'-list of chosen sources: download + size + face check only (report to build/realimg/check.txt)", default: "no"}
 permissions:
   contents: write
 jobs:
@@ -17,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
-      - run: pip install --quiet pillow
+      - run: pip install --quiet pillow numpy "opencv-python-headless<5"   # OpenCV: the face check of «check: yes» (same as the build)
       - name: Which optional keys exist (prints only yes/no)
         run: |
           echo "PEXELS_API_KEY set: $([ -n "$PEXELS_API_KEY" ] && echo yes || echo no)"
@@ -26,8 +27,11 @@ jobs:
           EP: ${{ inputs.episode }}
           Q: ${{ inputs.query }}
           SRC: ${{ inputs.sources }}
+          CHECK: ${{ inputs.check }}
         run: |
-          if [ -n "$EP" ] && [ -n "$Q" ]; then python scripts/realimg.py search "$Q" realimg --src "$SRC"
+          mkdir -p realimg
+          if [ "$CHECK" = "yes" ]; then python scripts/realimg.py check "$Q" realimg/check.txt
+          elif [ -n "$EP" ] && [ -n "$Q" ]; then python scripts/realimg.py search "$Q" realimg --src "$SRC"
           elif [ -n "$EP" ]; then python scripts/realimg.py from-script "$EP/script.md" realimg --src "$SRC"
           else python scripts/realimg.py search "$Q" realimg --src "$SRC"; fi
       - uses: actions/upload-artifact@v4
@@ -37,8 +41,9 @@ jobs:
         env:
           EP: ${{ inputs.episode }}
           Q: ${{ inputs.query }}
+          CHECK: ${{ inputs.check }}
         run: |
-          dst="$EP/build/realimg"; [ -n "$Q" ] && dst="$EP/build/realimg/extra/$(echo "$Q" | tr '[:upper:]' '[:lower:]' | tr -cs 'a-z0-9' '-' | sed 's/^-//;s/-$//')"   # one folder per query: parallel runs do not overwrite each other
+          dst="$EP/build/realimg"; [ -n "$Q" ] && [ "$CHECK" != "yes" ] && dst="$EP/build/realimg/extra/$(echo "$Q" | tr '[:upper:]' '[:lower:]' | tr -cs 'a-z0-9' '-' | sed 's/^-//;s/-$//')"   # one folder per query: parallel runs do not overwrite each other
           mkdir -p "$dst"; cp realimg/* "$dst/"
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
           git pull -q; git add "$EP/build/realimg" && git commit -m "Real image candidates for $EP" && bash scripts/git_push_retry.sh || true
