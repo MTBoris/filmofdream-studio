@@ -1,7 +1,7 @@
 {
- "_comment": "Scene plan for scripts/sb_plan.py, episode 015 gorilla ladder. Shot ids checked against build/timeline.json (2026-12-10 22:33). Real Commons photos where the narrator names a place/experiment; code schemas for the living ladder and the rope test; Pixabay (profile great-apes); 2 Omni Flash reconstructions (Köhler-style yard ~1915, early humans in the savanna). The zoo's own security footage is NOT used. No people/faces, no fights, cages, circus or elephant riding.",
+ "_comment": "Scene plan for sb_plan.py, episode 015. Shot ids from build/timeline.json (8:51), max_shot 9 s (Pixabay has only ~17 real gorilla clips). Every Commons picture here passed `realimg.py check` (faces/size) on 2026-12-11; 40+ gorilla/chimp photos were refused by the face detector. The zoo's own security footage is NOT used: the living ladder is a code schema. 2 Omni Flash reconstructions. No people/faces, fights, cages, circus or elephant riding.",
  "stock_profile": "great-apes",
- "max_shot": 7.0,
+ "max_shot": 9.0,
  "fallback": [
   "gorilla",
   "gorillas",
@@ -21,27 +21,50 @@
   },
   "hook_question-01": {
    "type": "external-image",
-   "source": "commons:File:Silverback western lowland gorilla monitoring his surroundings.jpg",
-   "caption": "Западная равнинная горилла",
-   "motion": "push-in"
+   "source": "commons:File:Gorilla gorilla gorilla (Gorille des plaines de l'Ouest) - 458.jpg",
+   "motion": "push-in",
+   "caption": "Западная равнинная горилла"
+  },
+  "hook_question-03": {
+   "type": "external-image",
+   "source": "commons:File:N'Tami, Western Gorilla.jpg",
+   "motion": "pan-left"
   },
   "safari-02": {
    "type": "external-image",
    "source": "commons:File:Lake and animals at Zoological Center of Tel Aviv-Ramat Gan.JPG",
-   "caption": "Сафари-парк Рамат-Ган",
-   "motion": "pan-right"
+   "motion": "pan-right",
+   "caption": "Сафари-парк Рамат-Ган"
   },
-  "gorillas-02": {
+  "safari-04": {
    "type": "external-image",
-   "source": "commons:File:Silverback western lowland gorilla eating figs in the wild.jpg",
-   "caption": "Серебристоспинный самец в природе",
-   "motion": "push-in"
+   "source": "commons:File:Artis Zoo - Baby Gorilla and Mother (7517072800).jpg",
+   "motion": "push-in",
+   "caption": "Мать и детёныш (зоопарк Артис, Амстердам)"
   },
   "gorillas-03": {
    "type": "external-image",
+   "source": "commons:File:Group of Western lowland gorillas in forest nest - DPLA - b3d4bec8de844fadb217a4a0b990a305.jpg",
+   "motion": "push-in",
+   "caption": "Группа западных равнинных горилл в лесу"
+  },
+  "gorillas-04": {
+   "type": "external-image",
+   "source": "commons:File:Mountain Gorilla on a tree, Volcanoes Park, Rwanda.jpg",
+   "motion": "pan-right",
+   "caption": "Горная горилла на дереве, Руанда"
+  },
+  "gorillas-05": {
+   "type": "external-image",
    "source": "commons:File:Tropical rainforest along the Likouala-aux-Herbes River.jpg",
-   "caption": "Лес на севере Республики Конго",
-   "motion": "pan-left"
+   "motion": "pan-left",
+   "caption": "Лес на севере Республики Конго"
+  },
+  "sisters-03": {
+   "type": "external-image",
+   "source": "commons:File:Kamba, gorilla resting female in zoo Prague.jpg",
+   "motion": "pan-left",
+   "caption": "Отдыхающая самка (зоопарк Праги)"
   },
   "ladder-01": {
    "type": "image",
@@ -49,22 +72,78 @@
    "motion": "none",
    "label": "СХЕМА"
   },
+  "three_times-03": {
+   "type": "image",
+   "asset_id": "living_ladder_roles",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "offer-01": {
+   "type": "image",
+   "asset_id": "living_ladder_2025",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "offer-03": {
+   "type": "external-image",
+   "source": "commons:File:Male Gorilla gorilla gorilla Apenheul 2023.jpg",
+   "motion": "pan-right"
+  },
+  "sharing-01": {
+   "type": "external-image",
+   "source": "commons:File:Two Western Lowland gorilla eating - DPLA - 7c8cdb8471e37e9f1e1cad586946e617.jpg",
+   "motion": "push-in"
+  },
+  "sharing-02": {
+   "type": "external-image",
+   "source": "commons:File:Western lowland gorilla (Gorilla gorilla gorilla) closeup eating.jpg",
+   "motion": "push-in"
+  },
   "tool_or_partner-02": {
    "type": "image",
    "asset_id": "tool_vs_team",
    "motion": "none",
    "label": "СХЕМА"
   },
-  "underrated-02": {
+  "tool_or_partner-04": {
+   "type": "external-image",
+   "source": "commons:File:Silverback Western lowland gorilla in forest - DPLA - be25be22ec7b3f6f17fc2c3c4571dfc1.jpg",
+   "motion": "push-in"
+  },
+  "underrated-01": {
    "type": "external-image",
    "source": "commons:File:Profile of wild western lowland silverback gorilla.jpg",
+   "motion": "push-in",
    "caption": "Дикая западная равнинная горилла",
-   "motion": "push-in"
+   "focus_y": 0.45
+  },
+  "leah-01": {
+   "type": "external-image",
+   "source": "commons:File:Forest elephants (6841454698).jpg",
+   "motion": "pan-right"
+  },
+  "leah-02": {
+   "type": "external-image",
+   "source": "commons:File:African elephant, Mbeli-Bai, Republic of Congo (18320426684).jpg",
+   "motion": "push-in",
+   "caption": "Мбели-Бай, Республика Конго · USFWS"
+  },
+  "leah-03": {
+   "type": "external-image",
+   "source": "commons:File:Gorilla tool use.png",
+   "motion": "push-in",
+   "caption": "Лия проверяет воду палкой · Breuer et al. 2005"
+  },
+  "kohler-01": {
+   "type": "external-image",
+   "source": "commons:File:Common chimpanzee (Pan troglodytes schweinfurthii) grooming Kibale.jpg",
+   "motion": "pan-left",
+   "caption": "Шимпанзе"
   },
   "kohler-02": {
    "type": "external-image",
-   "source": "commons:File:Creation by Evolution (1928) p300 face chimpanzee piling boxes (sepia tone).jpg",
-   "caption": "Шимпанзе ставит ящики · иллюстрация 1928 г.",
+   "source": "nasa:iss013e23272",
+   "caption": "Тенерифе из космоса · NASA",
    "motion": "push-in"
   },
   "kohler-03": {
@@ -75,31 +154,68 @@
     "seconds": 7
    }
   },
+  "kohler-04": {
+   "type": "external-image",
+   "source": "commons:File:Coast at Chinamada - Tenerife 04.jpg",
+   "motion": "pan-right",
+   "caption": "Тенерифе"
+  },
+  "rope-03": {
+   "type": "image",
+   "asset_id": "rope_task",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "rope-04": {
+   "type": "image",
+   "asset_id": "rope_partner",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "rope-05": {
+   "type": "image",
+   "asset_id": "rope_choice",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "rope-06": {
+   "type": "external-image",
+   "source": "commons:File:Two chimpanzees grooming - DPLA - 0dce4dbb7f80c56377a343c50df46ff6.jpg",
+   "motion": "push-in"
+  },
+  "elephants-01": {
+   "type": "external-image",
+   "source": "commons:File:Asian elephant walking in Tad Lo river at golden hour, Bolaven Plateau, Laos.jpg",
+   "motion": "pan-left",
+   "caption": "Азиатский слон"
+  },
   "elephants-02": {
    "type": "image",
    "asset_id": "rope_elephants",
    "motion": "none",
    "label": "СХЕМА"
   },
-  "leah-03": {
+  "caveats-01": {
    "type": "external-image",
-   "source": "commons:File:Gorilla tool use-Leah.jpg",
-   "caption": "Лия проверяет воду палкой · Breuer et al. 2005",
-   "motion": "none"
+   "source": "commons:File:Gorilla gorilla gorilla - Loro Parque 01.jpg",
+   "motion": "push-in"
   },
-  "leah-06": {
+  "caveats-02": {
    "type": "external-image",
-   "source": "commons:File:Gorrila tool use-Efi.jpg",
-   "caption": "Эфи и сухой ствол · Breuer et al. 2005",
-   "motion": "none"
+   "source": "commons:File:Mountain gorilla (Gorilla beringei beringei) female eating root.jpg",
+   "motion": "pan-left"
   },
-  "leah-02": {
-   "query": "forest pond",
-   "queries": [
-    "forest pond",
-    "swamp forest",
-    "rainforest water"
-   ]
+  "finale-01": {
+   "type": "external-image",
+   "source": "commons:File:Western lowland gorilla passes behind silverback.jpg",
+   "motion": "push-in",
+   "focus_y": 0.5
+  },
+  "finale-02": {
+   "type": "image",
+   "asset_id": "living_ladder_team",
+   "motion": "none",
+   "label": "СХЕМА"
   },
   "finale-05": {
    "type": "video",
@@ -109,11 +225,15 @@
     "seconds": 7
    }
   },
-  "rope-04": {
-   "type": "image",
-   "asset_id": "rope_task",
-   "motion": "none",
-   "label": "СХЕМА"
+  "finale-06": {
+   "type": "external-image",
+   "source": "commons:File:Western Lowland silverback gorilla walking away - DPLA - 93f49d9f18df5827a9d0ba0a26dfff66.jpg",
+   "motion": "push-in"
+  },
+  "finale-07": {
+   "type": "external-image",
+   "source": "commons:File:Mountain gorilla, 2-year-old, Mubare Group, Buhoma, Bwindi Impenetrable Forest, Uganda.jpg",
+   "motion": "push-in"
   }
  },
  "scenes": {
@@ -411,14 +531,8 @@
      "template": "lower-third",
      "cue": "съела листья",
      "data": {
-      "text": "2025: Амелия ела одна"
-     }
-    },
-    {
-     "template": "lower-third",
-     "cue": "Учёные делают",
-     "data": {
-      "text": "Сотрудничать ≠ делиться"
+      "text": "2025: Амелия ела одна",
+      "sub": "сотрудничать ≠ делиться"
      }
     }
    ]
@@ -546,21 +660,6 @@
       "text": "2006 · Институт Макса Планка",
       "sub": "шимпанзе, Уганда"
      }
-    },
-    {
-     "template": "lower-third",
-     "cue": "Главный самец",
-     "data": {
-      "text": "Мава — не ждал"
-     }
-    },
-    {
-     "template": "lower-third",
-     "cue": "А Бвамбале",
-     "data": {
-      "text": "Бвамбале — ждал",
-      "sub": "его и стали звать"
-     }
     }
    ]
   },
@@ -639,5 +738,41 @@
     }
    ]
   }
+ },
+ "picks": {
+  "hook-02": "pix:199413",
+  "hook_question-02": "pix:82885",
+  "hook_question-04": "pix:128698",
+  "hook_question-05": "pix:148042",
+  "safari-01": "pix:31773",
+  "safari-03": "pix:4104",
+  "gorillas-01": "pix:86173",
+  "gorillas-02": "pix:85379",
+  "sisters-01": "pix:164569",
+  "sisters-02": "pix:164519",
+  "tree-01": "pix:9491",
+  "tree-02": "pix:343366",
+  "tree-03": "pix:44791",
+  "ladder-02": "pix:216419",
+  "three_times-01": "pix:49785",
+  "three_times-02": "pix:94008",
+  "offer-02": "pix:164571",
+  "sharing-03": "pix:112427",
+  "tool_or_partner-01": "pix:131811",
+  "tool_or_partner-03": "pix:136435",
+  "underrated-02": "pix:90029",
+  "underrated-03": "pix:29584",
+  "leah-04": "pix:86180",
+  "leah-05": "pix:216137",
+  "kohler-05": "pix:134320",
+  "rope-01": "pix:127591",
+  "rope-02": "pix:234735",
+  "elephants-03": "pix:76607",
+  "elephants-04": "pix:112696",
+  "caveats-03": "pix:216130",
+  "finale-03": "pix:164517",
+  "finale-04": "pix:167124",
+  "finale-08": "pix:87157",
+  "finale-09": "pix:79747"
  }
 }
