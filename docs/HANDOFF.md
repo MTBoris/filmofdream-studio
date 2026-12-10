@@ -1,30 +1,30 @@
-# HANDOFF — Film of Dream (state on 2026-12-10, evening)
+# HANDOFF — Film of Dream (state on 2026-12-11, night)
 
-## ⚠️ Episode 015 «Гориллы и живая лестница» — STOPPED: Azure Speech key refused (scheduled run, 2026-12-10)
-- **Blocker:** every Azure TTS call fails with **401 Authentication error** (Speech SDK: `CancellationErrorCode.AuthenticationFailure —
-  WebSocket upgrade failed: Authentication error (401). Please check subscription information and region name`; REST: HTTP 401).
-  Narration timeline runs 48644404542, 48645005365, 48645886744 and, after the GitHub write access was fixed, 48647234048 — all the same.
-  (GitHub push works; the blocker is only the Azure key.) 014 was voiced fine on 2026-12-08, so the key
-  or the Azure resource/subscription changed after that (key regenerated, resource deleted, or the Azure subscription disabled).
-  Nothing can be voiced until Boris fixes it (steps in the final report of this run). `narrate_azure.py` now prints the reason of
-  a cancellation/refusal (PR #138), never the key.
-- **Done (merged):** text by Claude — `narration.txt` (1080 words, homograph guard passes), `script.md` (sources, facts table,
-  rejected topics, «Реальные изображения», 2 reconstructions), `meta.json` (PR #137); stock profile `great-apes`, 3 code figures
-  (`living_ladder`, `rope_task`, `tool_vs_team`) (PR #138); real-image candidate sheets `build/realimg/` (run 48644441851);
-  **draft** `storyboard.plan.json` + `figures.json` + figure PNGs (this PR). Draft shot ids beyond -01/-02 were chosen without a
-  timeline — check them against `build/timeline.json` before `sb_plan.py`.
-- **Not done:** timeline, storyboard.json, stock candidates, reconstructions (**nothing spent on Omni Flash; December total
-  still $3.92 of $30**), build, QA, upload, `thumbnail.json` (needs a shot id).
-- **Next run, once the key works:** narrate-timeline → fix shot ids in the plan → sb_plan/sb2 check → stock-candidates (profile
-  `great-apes`) → picks → AI reconstructions generate=no → yes (2 × 7 s ≈ $0.98) → produce3 upload=no → frame sheets + asr-diff →
-  upload-built → HANDOFF. Good real pictures found: CC BY 2.5 photos of Leah and Efi (Breuer 2005), CC0 wild silverbacks, Ramat Gan
-  lake (CC BY-SA 4.0), a 1928 PD book illustration of a chimpanzee piling boxes (preview failed — check it), Thai Elephant
-  Conservation Center (avoid the mahout/riding ones).
-- Topic: Levitzky & Hershkovitz, *Primates* 2026 — half-sisters Amelia and Lisha (Ramat Gan Safari) form a «living ladder» to a
-  branch at ≈4.5 m behind an electric barrier (2021, 2024, 2025). Around it: wild gorilla tool use (Leah/Efi 2005), Köhler's chimps
-  on Tenerife, Melis 2006 rope test (Mawa/Bwambale), Plotnik 2011 elephants. Mood: amazing (with a smile). YouTube 2026-12-10:
-  only 1 English Short, nothing long in EN/RU/HE (details and rejected topics in `script.md`).
-- Suggested date once uploaded: **2026-12-17** (the manual run of 2026-12-10 says everything up to 12-16 is scheduled, 014 → 12-16).
+## Episode 015 «Гориллы и живая лестница» — uploaded UNLISTED (scheduled run, night 2026-12-10/11)
+- **Link: https://youtu.be/vRDxk_r3oW8** (unlisted, category 24 — checked by yt-check). Title: «Горилла встала сестре на спину — и учёные
+  заговорили о настоящей командной работе». Uploaded by `upload-built.yml` (run 48674602269) from the reviewed build run **48670899030**
+  (exactly the reviewed file). **Length 8:50** (1080 words). Public status / schedule — only Boris.
+- **Suggested date: 2026-12-17, 14:00 UTC** (next day after 014 → 12-16; 12-13 was still free on 12-08 — please check).
+- The Azure 401 blocker is gone (the timeline run of 22:30 UTC and both builds voiced fine; one build saw three 429 «Too many requests»
+  retries that recovered by themselves).
+- **Omni Flash: 2 clips × 7 s = $0.98** (Köhler-style yard with a chimp on crates ≈1915 at 5:38; early humans at an acacia, silhouettes,
+  8:16). Both labelled РЕКОНСТРУКЦИЯ. **December total $4.90 of $30.**
+- Pictures: Pixabay has only ~17 real gorilla clips (the rest are CGI / AI / cartoon / green screen), so max_shot = 9 s (72 shots) and
+  the gaps are filled with 21 Commons/NASA pictures + 9 code schemas. **New tool `realimg.py check`** (workflow «Real images - search»,
+  input `check: yes`, report `build/realimg/check.txt`): runs the build's face/size checks on chosen pictures before a build. Of ~70
+  gorilla/chimp photos checked, 40+ were refused by the face detector (animal faces) — among them the Breuer 2005 photo of Efi and the
+  Leah montage, the 1928 Köhler-book chimp illustration. faces_ok not used.
+- Review (frame sheets every 2 s, build 2; build 1 stopped on a letterboxed clip): no people (only silhouettes far away in the savanna
+  reconstruction), no fights/teeth-baring, no cages, no riding/mahouts, no logos; subscribe #1 starts ≈0:35 («подпишитесь» 0:42), #2 at 8:43.
+- Known small things for Boris while watching: most gorilla clips are silverbacks/zoo gorillas while the story is about two females;
+  mountain gorillas (not western lowland) at 1:38, 4:00 (cyan-tinted clip), 7:30, 8:30; the «living ladder» schema appears 5 times
+  (0:00, 2:36, 3:04, 3:12, 7:54) because the zoo footage is not ours; Tenerife coast under «Султан…» (5:44); dim old slide at 8:24;
+  one picture credit in the description is long («Another one of my pictures: … Medium69 (William Crochot)» — the author's own text).
+  ASR: «Фильм оф Дрим» heard as Latin (0:43, 8:43), «Мбели-Бай» → «белия» (4:47), «Тель-Авив» → «теляев» (0:53, 7:50), «Тенерифе» →
+  «тенерфи» (5:38), «Гершковиц» → «гершковец» (8:08) — please listen.
+- Topic: Levitzky & Hershkovitz, *Primates* 2026 (Ramat Gan Safari, half-sisters Amelia and Lisha). YouTube 2026-12-10: only 1 English
+  Short, nothing long in EN/RU/HE (details and rejected topics in `script.md`).
+- This run made no new episode 016: finishing the blocked 015 was the day's episode.
 
 ## Episode 014 «Валлаби, которых везли через море» — uploaded UNLISTED (scheduled run, 2026-12-08 evening)
 - **Link: https://youtu.be/h_n9YIgfvFI** (unlisted, category 24 — checked by yt-check; thumbnail set). Title: «42 000 лет назад люди
