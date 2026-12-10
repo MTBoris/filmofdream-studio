@@ -115,8 +115,10 @@ def synth(inner_ssml):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read()
-        except Exception:
+        except Exception as ex:
             if attempt == 3:
+                body = ex.read()[:300].decode("utf-8", "replace") if hasattr(ex, "read") else ""
+                print("Azure REST error:", ex, body, flush=True)
                 raise
             import time; time.sleep(3 * (attempt + 1))
 
@@ -145,6 +147,9 @@ def synth_words(inner_ssml):
             if res.reason == speechsdk.ResultReason.SynthesizingAudioCompleted and words:
                 return res.audio_data, words, "azure"
             print("Speech SDK gave no word boundaries:", res.reason, flush=True)
+            if res.reason == speechsdk.ResultReason.Canceled:   # say WHY (auth / quota / region) - never prints the key
+                cd = res.cancellation_details
+                print("  cancelled:", cd.reason, getattr(cd, "error_code", ""), (cd.error_details or "")[:300], flush=True)
         except Exception as ex:  # noqa: BLE001
             print("Speech SDK error:", type(ex).__name__, str(ex)[:120], flush=True)
         time.sleep(2 * (attempt + 1))
