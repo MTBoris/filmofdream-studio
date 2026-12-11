@@ -3,20 +3,27 @@
  "stock_profile": "deep-sea",
  "max_shot": 7.0,
  "fallback": [
-  "deep sea",
   "underwater",
-  "ocean",
-  "sea floor",
+  "deep sea",
   "jellyfish",
-  "dark water"
+  "underwater bubbles",
+  "plankton",
+  "ocean waves",
+  "sea anemone",
+  "octopus",
+  "crab underwater",
+  "starfish underwater",
+  "sea cucumber",
+  "underwater particles",
+  "sunbeams underwater"
  ],
  "scenes": {
   "hook": {
    "queries": [
-    "deep sea dark",
     "underwater dark",
-    "ocean deep",
-    "sea floor"
+    "deep sea",
+    "underwater particles",
+    "dark water"
    ],
    "overlays": [
     {
@@ -47,11 +54,11 @@
   },
   "hook_question": {
    "queries": [
-    "bacteria microscope",
-    "deep sea",
-    "underwater dark",
-    "jellyfish deep sea",
-    "ocean waves"
+    "jellyfish",
+    "underwater bubbles",
+    "microorganism",
+    "underwater light",
+    "deep sea"
    ],
    "overlays": [
     {
@@ -66,10 +73,10 @@
   },
   "seep": {
    "queries": [
-    "bubbles underwater",
-    "sea floor",
+    "underwater bubbles",
     "seabed",
-    "deep sea"
+    "sea floor",
+    "bubbles"
    ],
    "overlays": [
     {
@@ -115,10 +122,10 @@
   "vents_1977": {
    "queries": [
     "ocean waves",
-    "research vessel",
-    "deep sea",
+    "open ocean",
     "underwater dark",
-    "sea floor"
+    "deep sea",
+    "seabed"
    ],
    "overlays": [
     {
@@ -179,9 +186,9 @@
   },
   "chemosynthesis": {
    "queries": [
-    "bacteria microscope",
-    "deep sea",
-    "underwater light"
+    "microorganism",
+    "bacteria",
+    "underwater particles"
    ],
    "overlays": [
     {
@@ -196,10 +203,9 @@
   },
   "riftia": {
    "queries": [
-    "tube worm",
-    "deep sea",
-    "underwater dark",
-    "microscope"
+    "sea anemone",
+    "tentacles underwater",
+    "underwater dark"
    ],
    "overlays": [
     {
@@ -230,9 +236,9 @@
   },
   "seeps_found": {
    "queries": [
+    "seabed",
     "sea floor",
-    "deep sea",
-    "underwater dark"
+    "deep sea"
    ],
    "overlays": [
     {
@@ -257,9 +263,9 @@
    "queries": [
     "research vessel",
     "ship ocean",
-    "underwater robot",
-    "sea floor",
-    "mud"
+    "ocean waves",
+    "seabed",
+    "sand underwater"
    ],
    "overlays": [
     {
@@ -290,11 +296,11 @@
   },
   "caudofoveata": {
    "queries": [
-    "shells",
+    "sea snail",
+    "shells underwater",
+    "seabed",
     "sand underwater",
-    "sea floor",
-    "worm",
-    "mud"
+    "sea cucumber"
    ],
    "overlays": [
     {
@@ -324,10 +330,10 @@
   },
   "name": {
    "queries": [
-    "deep sea",
-    "underwater dark",
+    "underwater light",
+    "jellyfish",
     "clouds rain",
-    "ocean"
+    "deep sea"
    ],
    "overlays": [
     {
@@ -358,19 +364,19 @@
   },
   "body": {
    "queries": [
-    "deep sea",
-    "bacteria microscope",
-    "underwater dark"
+    "microorganism",
+    "underwater particles",
+    "deep sea"
    ],
    "overlays": []
   },
   "dracosphera": {
    "queries": [
-    "microscope",
-    "cells microscope",
-    "bacteria microscope",
-    "onion",
-    "deep sea"
+    "microscopy",
+    "microorganism",
+    "cells",
+    "algae microscope",
+    "plankton"
    ],
    "overlays": [
     {
@@ -401,17 +407,16 @@
   },
   "why_layers": {
    "queries": [
-    "deep sea",
-    "mud",
-    "underwater dark"
+    "seabed",
+    "underwater dark",
+    "underwater bubbles"
    ],
    "overlays": []
   },
   "snail": {
    "queries": [
-    "snail",
-    "deep sea",
-    "shells"
+    "sea snail",
+    "deep sea"
    ],
    "overlays": [
     {
@@ -434,10 +439,11 @@
   },
   "mitochondria": {
    "queries": [
-    "microscope",
-    "cells microscope",
-    "bacteria microscope",
-    "laboratory"
+    "microscopy",
+    "microorganism",
+    "cells",
+    "plankton",
+    "algae"
    ],
    "overlays": [
     {
@@ -466,9 +472,9 @@
   },
   "caveats": {
    "queries": [
-    "deep sea",
     "underwater light",
-    "sea floor"
+    "deep sea",
+    "jellyfish"
    ],
    "overlays": [
     {
@@ -491,11 +497,11 @@
   },
   "finale": {
    "queries": [
-    "deep sea",
     "underwater light rays",
-    "ocean",
-    "sea floor",
-    "jellyfish"
+    "deep sea",
+    "jellyfish",
+    "ocean waves",
+    "underwater dark"
    ],
    "overlays": [
     {
@@ -606,11 +612,11 @@
    "label": "СХЕМА"
   },
   "dracosphera-05": {
-   "query": "onion",
+   "query": "onion cut",
    "queries": [
-    "onion cut",
-    "onion layers",
-    "onion slice"
+    "sliced onion",
+    "onion rings",
+    "onion half"
    ]
   },
   "why_layers-02": {
@@ -657,19 +663,10 @@
    "motion": "pull-out"
   },
   "snail-01": {
-   "query": "snail",
+   "query": "sea snail",
    "queries": [
-    "sea snail",
     "snail shell",
-    "shells"
-   ]
-  },
-  "riftia-03": {
-   "query": "sulfur",
-   "queries": [
-    "sulphur",
-    "yellow crystals",
-    "crystals"
+    "snail underwater"
    ]
   }
  },

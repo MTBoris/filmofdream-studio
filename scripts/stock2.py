@@ -268,14 +268,16 @@ TOPIC_PROFILES = {
                 "jet ski", "jetski", "speedboat", "dragon", "anime", "cartoon", "toy", "toys", "3d", "animation", "render",
                 "cgi", "virus", "covid", "coronavirus", "hospital", "syringe", "vaccine", "medical", "doctor", "nurse",
                 "halloween", "horror", "monster", "alien", "ufo", "christmas", "fireworks", "city", "traffic", "car", "cars",
-                "tsunami", "storm damage", "flood", "disaster", "lava", "eruption", "volcano", "explosion"},
+                "tsunami", "storm damage", "flood", "disaster", "lava", "eruption", "volcano", "explosion", "flower", "flowers",
+                "allium", "ornamental onion", "church", "cathedral", "salad", "vegetable", "pig", "boar", "birch", "autumn",
+                "forest", "garden", "bridge", "container", "container-ship", "cargo-ship", "hand", "hands", "finger"},
         any={"deep sea", "deep", "ocean", "sea", "underwater", "seabed", "sea floor", "seafloor", "ocean floor", "bottom",
              "sand", "mud", "sediment", "bubbles", "bubble", "gas", "dark", "darkness", "abyss", "light", "rays",
              "sunbeams", "jellyfish", "medusa", "ctenophore", "comb jelly", "plankton", "squid", "octopus", "crab", "shrimp",
              "starfish", "sea cucumber", "clam", "clams", "mussel", "mussels", "shell", "shells", "snail", "worm", "worms",
              "tube worm", "anemone", "sponge", "rov", "robot", "research", "research vessel", "ship", "vessel", "waves",
-             "horizon", "microscope", "microscopy", "bacteria", "cells", "cell", "laboratory", "lab", "onion", "layers",
-             "drop", "water", "blue", "night", "sunset", "clouds", "rain", "sky", "nature"},
+             "horizon", "microscope", "microscopy", "bacteria", "cells", "cell", "microorganism", "plankton", "algae",
+             "onion"},
         note="Deep sea: dark deep water, seabed, mud and sand, gas bubbles, real deep-sea animals (jellyfish, crabs, shrimp, "
              "octopus, clams, mussels, snails, worms), ROVs and research ships (no crew close), microscopes and real "
              "microscopy, onions cut open allowed; no people/faces, divers, coral reefs/tropical fish/aquariums, sharks, "
