@@ -59,7 +59,7 @@
      "label": "СХЕМА",
      "overlay": {
       "template": "lower-third",
-      "cue": "живёт моллюск",
+      "cue": "этом иле",
       "data": {
        "text": "Длина — больше 15 см",
        "sub": "живёт в иле на глубине ≈ 40 см"
@@ -101,7 +101,7 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "двадцать слоёв",
+      "cue": "клетках",
       "data": {
        "text": "Больше 20 слоёв",
        "sub": "вокруг каждого шарика"
@@ -282,7 +282,7 @@
      "dur": 8.34,
      "overlay": {
       "template": "ocean-map",
-      "cue": "Наш сип",
+      "cue": "Вода",
       "data": {
        "title": "Сип «Хайма»",
        "center": [
@@ -366,7 +366,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.17,
+     "dur": 6.16,
      "pick": "pix:237249"
     },
     {
@@ -445,38 +445,10 @@
     },
     {
      "id": "vents_1977-04",
-     "type": "stock",
-     "query": "deep sea",
-     "queries": [
-      "ocean waves",
-      "open ocean",
-      "underwater dark",
-      "seabed",
-      "underwater",
-      "jellyfish",
-      "plankton",
-      "sea anemone",
-      "octopus",
-      "crab underwater",
-      "starfish",
-      "brittle star",
-      "sea cucumber",
-      "ctenophore",
-      "squid",
-      "underwater bubbles",
-      "underwater sand",
-      "sunbeams underwater",
-      "night ocean",
-      "diatoms",
-      "amoeba",
-      "euglena",
-      "rotifer",
-      "volvox",
-      "algae cells",
-      "microscope slide",
-      "bioluminescence"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 7.06,
+     "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "только на тринадцати",
@@ -484,8 +456,7 @@
        "text": "13 снимков из 3000",
        "sub": "на остальных — голая лава"
       }
-     },
-     "pick": "pix:226759"
+     }
     },
     {
      "id": "vents_1977-05",
@@ -528,7 +499,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.36,
+     "dur": 8.37,
      "overlay": {
       "template": "lower-third",
       "cue": "Раковины длиной",
@@ -602,19 +573,19 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "хемосинтез",
+      "cue": "энергию",
       "data": {
        "text": "Хемосинтез",
        "sub": "энергия из химических реакций — без солнца"
       }
      },
-     "pick": "pix:26350"
+     "pick": "pix:35506"
     }
    ]
   },
   {
    "scene": "riftia",
-   "duration": 35.29,
+   "duration": 35.28,
    "shots": [
     {
      "id": "riftia-01",
@@ -743,37 +714,11 @@
     },
     {
      "id": "riftia-05",
-     "type": "stock",
-     "query": "tentacles underwater",
-     "queries": [
-      "sea anemone",
-      "underwater dark",
-      "underwater",
-      "deep sea",
-      "jellyfish",
-      "plankton",
-      "octopus",
-      "crab underwater",
-      "starfish",
-      "brittle star",
-      "sea cucumber",
-      "ctenophore",
-      "squid",
-      "underwater bubbles",
-      "underwater sand",
-      "sunbeams underwater",
-      "night ocean",
-      "diatoms",
-      "amoeba",
-      "euglena",
-      "rotifer",
-      "volvox",
-      "algae cells",
-      "microscope slide",
-      "bioluminescence"
-     ],
+     "type": "image",
+     "motion": "none",
      "dur": 5.6,
-     "pick": "pix:191084"
+     "asset_id": "riftia_scheme",
+     "label": "СХЕМА"
     },
     {
      "id": "riftia-06",
@@ -815,7 +760,7 @@
        "sub": "бактерии внутри червя"
       }
      },
-     "pick": "pix:327100"
+     "pick": "pix:191084"
     },
     {
      "id": "riftia-07",
@@ -901,11 +846,37 @@
     },
     {
      "id": "seeps_found-02",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "sea floor",
+     "queries": [
+      "seabed",
+      "deep sea",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
      "dur": 8.15,
-     "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg",
-     "caption": "Холодный сип (NOAA)"
+     "pick": "pix:232309"
     },
     {
      "id": "seeps_found-03",
@@ -941,7 +912,7 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "двухсот пятидесяти",
+      "cue": "долгожителями",
       "data": {
        "text": "Больше 250 лет",
        "sub": "возраст некоторых трубчатых червей (оценка)"
@@ -1253,7 +1224,7 @@
   },
   {
    "scene": "name",
-   "duration": 31.04,
+   "duration": 31.05,
    "shots": [
     {
      "id": "name-01",
@@ -1286,7 +1257,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.97,
+     "dur": 6.98,
      "overlay": {
       "template": "lower-third",
       "cue": "Новый вид",
@@ -1301,7 +1272,7 @@
      "id": "name-02",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 6.97,
+     "dur": 6.98,
      "source": "commons:File:Herc underwater hires.jpg"
     },
     {
@@ -1474,7 +1445,7 @@
   },
   {
    "scene": "dracosphera",
-   "duration": 44.7,
+   "duration": 44.69,
    "shots": [
     {
      "id": "dracosphera-01",
@@ -1545,7 +1516,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 7.94,
+     "dur": 7.93,
      "overlay": {
       "template": "lower-third",
       "cue": "журнале",
@@ -1560,7 +1531,7 @@
      "id": "dracosphera-03",
      "type": "image",
      "motion": "none",
-     "dur": 7.94,
+     "dur": 7.93,
      "asset_id": "dracosphera_cell",
      "label": "СХЕМА"
     },
@@ -1597,7 +1568,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 7.94,
+     "dur": 7.93,
      "pick": "pix:120729"
     },
     {
@@ -1633,7 +1604,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 7.94,
+     "dur": 7.93,
      "overlay": {
       "template": "lower-third",
       "cue": "ни ядра",
@@ -1725,21 +1696,21 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.38,
+     "dur": 6.39,
      "pick": "pix:227502"
     },
     {
      "id": "why_layers-02",
      "type": "video",
      "source": "veo:mud_dragon",
-     "dur": 6.38,
+     "dur": 6.39,
      "veo": {
       "prompt": "Cross-section of dark deep-sea mud at a methane seep, a long slender pale worm-like mollusc covered in tiny glistening scales lies buried deep in black sediment, its rear end reaching up toward the seafloor surface where white clams sit, dim bluish light, scientific documentary style, slow camera push-in, no text",
       "seconds": 7
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "задним",
+      "cue": "Моллюск",
       "data": {
        "text": "Жабры — на заднем конце",
        "sub": "скорее всего, тянутся к кислороду"
@@ -1777,7 +1748,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.38,
+     "dur": 6.37,
      "overlay": {
       "template": "lower-third",
       "cue": "Слои",
@@ -1792,7 +1763,7 @@
      "id": "why_layers-04",
      "type": "image",
      "motion": "none",
-     "dur": 6.38,
+     "dur": 6.37,
      "asset_id": "oxygen_layers",
      "label": "СХЕМА"
     },
@@ -1834,7 +1805,7 @@
   },
   {
    "scene": "snail",
-   "duration": 17.7,
+   "duration": 17.69,
    "shots": [
     {
      "id": "snail-01",
@@ -1877,7 +1848,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.81,
+     "dur": 6.8,
      "overlay": {
       "template": "lower-third",
       "cue": "Улитка с",
@@ -2332,7 +2303,7 @@
      "id": "finale-01",
      "type": "image",
      "motion": "none",
-     "dur": 5.36,
+     "dur": 5.37,
      "asset_id": "dracosphera_cell",
      "label": "СХЕМА"
     },

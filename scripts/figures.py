@@ -1372,22 +1372,49 @@ def oxygen_layers(p):
 
 
 def size_compare(p):
-    """016: a typical caudofoveate (about 10 mm, burrows 2-3 cm; preprint) vs C. shenloong (154 mm holotype, about 40 cm deep).
-    Bars to scale of each other within the figure."""
+    """016: length of a typical caudofoveate (about 10 mm, burrows 2-3 cm; preprint) vs the C. shenloong holotype (154 x 20 mm,
+    about 40 cm deep; Chen et al. 2024). Lengths drawn to the same scale."""
     img = background()
     d = ImageDraw.Draw(img, "RGBA")
     _title(d, p.get("title", "Обычный каудофовеат и «дракон»"), 100)
-    top, m = 300, 14.0
-    d.rectangle([0, top, W, H], fill=MUD)
-    d.rectangle([0, top, W, top + 8], fill=(70, 58, 44, 255))
-    _worm(d, [(420, top + 2.5 * m), (420 + 1.0 * m * 1.0, top + 2.5 * m)], 10)
-    ctext(d, (440, top + 2.5 * m + 70), "обычный: ≈ 1 см", font("sans_bold", 38), C["text"])
-    ctext(d, (440, top + 2.5 * m + 118), "зарывается на 2–3 см", font("sans", 34), C["muted"])
-    y = top + 40 * m
-    _worm(d, [(1060, y), (1060 + 15.4 * m * 0.5, y - 10), (1060 + 15.4 * m, y)], 24)
-    ctext(d, (1170, y - 110), "«дракон»: 15,4 см", font("sans_bold", 40), C["accent"])
-    ctext(d, (1170, y - 60), "живёт на глубине ≈ 40 см", font("sans", 34), C["text"])
-    _note(d, "по Chen et al. 2024 и препринту статьи; толщина тел условная")
+    m, x0 = 80.0, 260                               # px per cm
+    for k in range(0, 17):
+        x = x0 + k * m
+        d.line([(x, 860), (x, 880 if k % 5 else 895)], fill=(*C["muted"], 255), width=3)
+        if k % 5 == 0:
+            ctext(d, (x, 925), f"{k} см", font("sans", 30), C["muted"])
+    d.line([(x0, 860), (x0 + 16 * m, 860)], fill=(*C["muted"], 255), width=3)
+    _worm(d, [(x0, 380), (x0 + 1.0 * m, 380)], int(0.25 * m))
+    ctext(d, (x0 + 1.5 * m, 380), "обычный каудофовеат: ≈ 1 см · зарывается на 2–3 см", font("sans_bold", 40), C["text"], anchor="lm")
+    _worm(d, [(x0, 650), (x0 + 5 * m, 630), (x0 + 10 * m, 660), (x0 + 15.4 * m, 640)], int(2.0 * m * 0.6))
+    ctext(d, (x0, 540), "«дракон»: 15,4 см × 2 см · живёт на глубине ≈ 40 см", font("sans_bold", 42), C["accent"], anchor="lm")
+    _note(d, "по Chen et al. 2024 и препринту статьи; длины в одном масштабе, форма тел условная")
+    return img
+
+
+def riftia_scheme(p):
+    """016: giant tubeworm (Riftia) as a SCHEMA: white tube, red plume, no mouth and no gut; inside, the trophosome full of
+    bacteria (WHOI Oceanus); Cavanaugh 1981 (Science) proposed the bacteria."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, p.get("title", "Как живёт червь без рта"), 100)
+    cx, top, bot = 700, 300, 980
+    d.rounded_rectangle([cx - 70, top, cx + 70, bot], radius=30, fill=(226, 222, 206, 255))
+    d.rounded_rectangle([cx - 46, top + 40, cx + 46, bot - 30], radius=24, fill=(150, 110, 90, 255))
+    rng = np.random.default_rng(5)
+    for _ in range(160):
+        x, y = rng.uniform(cx - 36, cx + 36), rng.uniform(top + 120, bot - 50)
+        d.ellipse([x - 5, y - 5, x + 5, y + 5], fill=(*C["accent"], 235))
+    for k in range(9):
+        a = math.radians(-160 + k * 17.5)
+        d.line([(cx, top + 10), (cx + 150 * math.cos(a), top - 40 + 120 * math.sin(a))], fill=(200, 50, 50, 255), width=16)
+    lx = 900
+    rows = [("красный «плюмаж»", top - 10), ("нет рта, нет кишечника", top + 170), ("внутри — орган, полный бактерий", top + 400)]
+    for text, y in rows:
+        d.line([(cx + 80, y), (lx - 20, y)], fill=(*C["muted"], 200), width=3)
+        ctext(d, (lx, y), text, font("sans_bold", 44), C["accent"] if "бактерий" in text else C["text"], anchor="lm")
+    ctext(d, (lx, top + 470), "бактерии кормят червя, червь даёт им дом", font("sans", 36), C["muted"], anchor="lm")
+    _note(d, p.get("note", "схема по WHOI (Oceanus) и статье Каванаф и др. (Science, 1981); пропорции условные"))
     return img
 
 
@@ -1403,7 +1430,7 @@ FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery, "spid
            "robot_squirrel": robot_squirrel,
            "living_ladder": living_ladder, "rope_task": rope_task, "tool_vs_team": tool_vs_team,
            "mud_section": mud_section, "body_plan": body_plan, "dracosphera": dracosphera, "oxygen_layers": oxygen_layers,
-           "size_compare": size_compare}
+           "size_compare": size_compare, "riftia_scheme": riftia_scheme}
 
 
 def make(name, out, **params):

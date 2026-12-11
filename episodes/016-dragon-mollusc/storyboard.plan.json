@@ -47,7 +47,7 @@
     },
     {
      "template": "lower-third",
-     "cue": "живёт моллюск",
+     "cue": "этом иле",
      "data": {
       "text": "Длина — больше 15 см",
       "sub": "живёт в иле на глубине ≈ 40 см"
@@ -55,7 +55,7 @@
     },
     {
      "template": "lower-third",
-     "cue": "двадцать слоёв",
+     "cue": "клетках",
      "data": {
       "text": "Больше 20 слоёв",
       "sub": "вокруг каждого шарика"
@@ -92,7 +92,7 @@
    "overlays": [
     {
      "template": "ocean-map",
-     "cue": "Наш сип",
+     "cue": "Вода",
      "data": {
       "title": "Сип «Хайма»",
       "center": [
@@ -204,7 +204,7 @@
    "overlays": [
     {
      "template": "lower-third",
-     "cue": "хемосинтез",
+     "cue": "энергию",
      "data": {
       "text": "Хемосинтез",
       "sub": "энергия из химических реакций — без солнца"
@@ -262,7 +262,7 @@
     },
     {
      "template": "lower-third",
-     "cue": "двухсот пятидесяти",
+     "cue": "долгожителями",
      "data": {
       "text": "Больше 250 лет",
       "sub": "возраст некоторых трубчатых червей (оценка)"
@@ -425,7 +425,7 @@
    "overlays": [
     {
      "template": "lower-third",
-     "cue": "задним",
+     "cue": "Моллюск",
      "data": {
       "text": "Жабры — на заднем конце",
       "sub": "скорее всего, тянутся к кислороду"
@@ -605,12 +605,6 @@
    "source": "commons:File:Expl0048 - Flickr - NOAA Photo Library.jpg",
    "motion": "push-in"
   },
-  "seeps_found-02": {
-   "type": "external-image",
-   "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg",
-   "motion": "push-in",
-   "caption": "Холодный сип (NOAA)"
-  },
   "found-02": {
    "type": "external-image",
    "source": "commons:File:Expl1208 - Flickr - NOAA Photo Library.jpg",
@@ -701,6 +695,17 @@
    "asset_id": "mud_hook",
    "motion": "none",
    "label": "СХЕМА"
+  },
+  "vents_1977-04": {
+   "type": "external-image",
+   "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg",
+   "motion": "push-in"
+  },
+  "riftia-05": {
+   "type": "image",
+   "asset_id": "riftia_scheme",
+   "motion": "none",
+   "label": "СХЕМА"
   }
  },
  "picks": {
@@ -712,14 +717,12 @@
   "seep-02": "pix:13864",
   "vents_1977-01": "pix:237249",
   "vents_1977-02": "pix:50643",
-  "vents_1977-04": "pix:226759",
   "vents_1977-06": "pix:1198",
-  "chemosynthesis-02": "pix:26350",
+  "chemosynthesis-02": "pix:35506",
   "riftia-02": "pix:128014",
   "riftia-03": "pix:134169",
   "riftia-04": "pix:136996",
-  "riftia-05": "pix:191084",
-  "riftia-06": "pix:327100",
+  "riftia-06": "pix:191084",
   "riftia-07": "pix:191078",
   "seeps_found-01": "pix:147107",
   "seeps_found-03": "pix:244839",
@@ -756,6 +759,7 @@
   "caveats-04": "pix:387821",
   "finale-02": "pix:39220",
   "finale-03": "pix:148100",
-  "finale-04": "pix:95447"
+  "finale-04": "pix:95447",
+  "seeps_found-02": "pix:232309"
  }
 }
