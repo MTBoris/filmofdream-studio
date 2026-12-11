@@ -196,8 +196,7 @@
      "type": "external-image",
      "motion": "pan-right",
      "dur": 5.51,
-     "source": "commons:File:Gas hydrate under carbonate rock.jpg",
-     "caption": "Газовый гидрат под карбонатной плитой (USGS)"
+     "source": "commons:File:Expl1751 - Flickr - NOAA Photo Library.jpg"
     },
     {
      "id": "seep-03",
@@ -348,8 +347,8 @@
      "type": "external-image",
      "motion": "pan-right",
      "dur": 5.68,
-     "source": "commons:File:Possible hydrothermal activity, Galapagos Rift (Expl6435 9783854802).jpg",
-     "caption": "Галапагосский рифт: лава на дне (NOAA)"
+     "source": "commons:File:Brachyuran crabs on hydrothermal vents, Galapagos Rift (Expl6510 9784126816).jpg",
+     "caption": "Галапагосский рифт (NOAA)"
     },
     {
      "id": "vents_1977-04",
@@ -417,10 +416,19 @@
     },
     {
      "id": "vents_1977-08",
-     "type": "external-image",
-     "motion": "pan-left",
-     "dur": 5.68,
-     "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg"
+     "type": "stock",
+     "query": "deep sea",
+     "queries": [
+      "ocean waves",
+      "research vessel",
+      "underwater dark",
+      "sea floor",
+      "underwater",
+      "ocean",
+      "jellyfish",
+      "dark water"
+     ],
+     "dur": 5.68
     },
     {
      "id": "vents_1977-09",
@@ -454,10 +462,18 @@
    "shots": [
     {
      "id": "chemosynthesis-01",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 6.45,
-     "source": "commons:File:Expl1741 - Flickr - NOAA Photo Library.jpg"
+     "type": "stock",
+     "query": "bacteria microscope",
+     "queries": [
+      "deep sea",
+      "underwater light",
+      "underwater",
+      "ocean",
+      "sea floor",
+      "jellyfish",
+      "dark water"
+     ],
+     "dur": 6.45
     },
     {
      "id": "chemosynthesis-02",
@@ -493,8 +509,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 4.93,
-     "source": "commons:File:Nur04505.jpg",
-     "caption": "Рифтии — гигантские трубчатые черви (NOAA)"
+     "source": "commons:File:Expl0048 - Flickr - NOAA Photo Library.jpg"
     },
     {
      "id": "riftia-02",
@@ -523,16 +538,11 @@
     {
      "id": "riftia-03",
      "type": "stock",
-     "query": "underwater dark",
+     "query": "sulfur",
      "queries": [
-      "tube worm",
-      "deep sea",
-      "microscope",
-      "underwater",
-      "ocean",
-      "sea floor",
-      "jellyfish",
-      "dark water"
+      "sulphur",
+      "yellow crystals",
+      "crystals"
      ],
      "dur": 3.09
     },
@@ -602,10 +612,19 @@
     },
     {
      "id": "riftia-07",
-     "type": "external-image",
-     "motion": "pan-right",
-     "dur": "rest",
-     "source": "commons:File:Expl1771 - Flickr - NOAA Photo Library.jpg"
+     "type": "stock",
+     "query": "underwater dark",
+     "queries": [
+      "tube worm",
+      "deep sea",
+      "microscope",
+      "underwater",
+      "ocean",
+      "sea floor",
+      "jellyfish",
+      "dark water"
+     ],
+     "dur": "rest"
     }
    ]
   },
@@ -640,15 +659,22 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.12,
-     "source": "commons:File:Expl1767 - Flickr - NOAA Photo Library.jpg",
-     "caption": "Трубчатые черви у сипа, Мексиканский залив (NOAA)"
+     "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg",
+     "caption": "Холодный сип (NOAA)"
     },
     {
      "id": "seeps_found-03",
-     "type": "external-image",
-     "motion": "pan-left",
-     "dur": 6.12,
-     "source": "commons:File:Expl2365 - Flickr - NOAA Photo Library.jpg"
+     "type": "stock",
+     "query": "underwater dark",
+     "queries": [
+      "sea floor",
+      "deep sea",
+      "underwater",
+      "ocean",
+      "jellyfish",
+      "dark water"
+     ],
+     "dur": 6.12
     },
     {
      "id": "seeps_found-04",
@@ -771,20 +797,10 @@
     },
     {
      "id": "found-06",
-     "type": "stock",
-     "query": "research vessel",
-     "queries": [
-      "ship ocean",
-      "underwater robot",
-      "sea floor",
-      "mud",
-      "deep sea",
-      "underwater",
-      "ocean",
-      "jellyfish",
-      "dark water"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Herc underwater hires.jpg"
     }
    ]
   },
@@ -1330,11 +1346,14 @@
    "shots": [
     {
      "id": "snail-01",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 4.08,
-     "source": "commons:File:Three populations of Chrysomallon squamiferum.jpg",
-     "caption": "Улитка с чешуйчатой ногой (фото: Chong Chen)"
+     "type": "stock",
+     "query": "snail",
+     "queries": [
+      "sea snail",
+      "snail shell",
+      "shells"
+     ],
+     "dur": 4.08
     },
     {
      "id": "snail-02",
@@ -1729,31 +1748,17 @@
     },
     {
      "id": "finale-07",
-     "type": "stock",
-     "query": "underwater light rays",
-     "queries": [
-      "deep sea",
-      "ocean",
-      "sea floor",
-      "jellyfish",
-      "underwater",
-      "dark water"
-     ],
-     "dur": 6.21
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.21,
+     "source": "commons:File:Expl2278 - Flickr - NOAA Photo Library.jpg"
     },
     {
      "id": "finale-08",
-     "type": "stock",
-     "query": "ocean",
-     "queries": [
-      "deep sea",
-      "underwater light rays",
-      "sea floor",
-      "jellyfish",
-      "underwater",
-      "dark water"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": "rest",
+     "source": "commons:File:Expl2280 - Flickr - NOAA Photo Library.jpg"
     }
    ]
   }

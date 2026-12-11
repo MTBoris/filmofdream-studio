@@ -537,9 +537,8 @@
   },
   "seep-02": {
    "type": "external-image",
-   "source": "commons:File:Gas hydrate under carbonate rock.jpg",
-   "motion": "pan-right",
-   "caption": "Газовый гидрат под карбонатной плитой (USGS)"
+   "source": "commons:File:Expl1751 - Flickr - NOAA Photo Library.jpg",
+   "motion": "pan-right"
   },
   "seep-05": {
    "type": "external-image",
@@ -549,9 +548,9 @@
   },
   "vents_1977-03": {
    "type": "external-image",
-   "source": "commons:File:Possible hydrothermal activity, Galapagos Rift (Expl6435 9783854802).jpg",
+   "source": "commons:File:Brachyuran crabs on hydrothermal vents, Galapagos Rift (Expl6510 9784126816).jpg",
    "motion": "pan-right",
-   "caption": "Галапагосский рифт: лава на дне (NOAA)"
+   "caption": "Галапагосский рифт (NOAA)"
   },
   "vents_1977-04": {
    "type": "external-image",
@@ -565,37 +564,16 @@
    "motion": "push-in",
    "caption": "Аппарат «Элвин» (архив ВМС США)"
   },
-  "vents_1977-08": {
-   "type": "external-image",
-   "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg",
-   "motion": "pan-left"
-  },
-  "chemosynthesis-01": {
-   "type": "external-image",
-   "source": "commons:File:Expl1741 - Flickr - NOAA Photo Library.jpg",
-   "motion": "push-in"
-  },
   "riftia-01": {
    "type": "external-image",
-   "source": "commons:File:Nur04505.jpg",
-   "motion": "push-in",
-   "caption": "Рифтии — гигантские трубчатые черви (NOAA)"
-  },
-  "riftia-07": {
-   "type": "external-image",
-   "source": "commons:File:Expl1771 - Flickr - NOAA Photo Library.jpg",
-   "motion": "pan-right"
+   "source": "commons:File:Expl0048 - Flickr - NOAA Photo Library.jpg",
+   "motion": "push-in"
   },
   "seeps_found-02": {
    "type": "external-image",
-   "source": "commons:File:Expl1767 - Flickr - NOAA Photo Library.jpg",
+   "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg",
    "motion": "push-in",
-   "caption": "Трубчатые черви у сипа, Мексиканский залив (NOAA)"
-  },
-  "seeps_found-03": {
-   "type": "external-image",
-   "source": "commons:File:Expl2365 - Flickr - NOAA Photo Library.jpg",
-   "motion": "pan-left"
+   "caption": "Холодный сип (NOAA)"
   },
   "found-02": {
    "type": "external-image",
@@ -649,12 +627,6 @@
    "motion": "none",
    "label": "СХЕМА"
   },
-  "snail-01": {
-   "type": "external-image",
-   "source": "commons:File:Three populations of Chrysomallon squamiferum.jpg",
-   "motion": "push-in",
-   "caption": "Улитка с чешуйчатой ногой (фото: Chong Chen)"
-  },
   "mitochondria-05": {
    "type": "video",
    "source": "veo:first_symbiosis",
@@ -668,6 +640,37 @@
    "asset_id": "dracosphera_cell",
    "motion": "none",
    "label": "СХЕМА"
+  },
+  "found-06": {
+   "type": "external-image",
+   "source": "commons:File:Herc underwater hires.jpg",
+   "motion": "pan-left"
+  },
+  "finale-07": {
+   "type": "external-image",
+   "source": "commons:File:Expl2278 - Flickr - NOAA Photo Library.jpg",
+   "motion": "push-in"
+  },
+  "finale-08": {
+   "type": "external-image",
+   "source": "commons:File:Expl2280 - Flickr - NOAA Photo Library.jpg",
+   "motion": "pull-out"
+  },
+  "snail-01": {
+   "query": "snail",
+   "queries": [
+    "sea snail",
+    "snail shell",
+    "shells"
+   ]
+  },
+  "riftia-03": {
+   "query": "sulfur",
+   "queries": [
+    "sulphur",
+    "yellow crystals",
+    "crystals"
+   ]
   }
  },
  "picks": {}
