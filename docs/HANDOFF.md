@@ -1,4 +1,36 @@
-# HANDOFF — Film of Dream (state on 2026-12-11, night)
+# HANDOFF — Film of Dream (state on 2026-12-11, late night)
+
+## Episode 016 «Моллюск-дракон и драконьи шары» — uploaded UNLISTED (scheduled run, 2026-12-11)
+- **Link: https://youtu.be/4x2wnu2B8G8** (unlisted, category 24 — checked by yt-check; thumbnail set). Title: «На дне моря нашли
+  моллюска-«дракона». В его клетках — шары в 20 с лишним слоёв». Uploaded by `upload-built.yml` (run 48895737356) from the reviewed
+  build run **48889000098** (exactly the reviewed file). **Length 9:11** (1072 words). Public status / schedule — only Boris.
+- **Suggested date: 2026-12-18, 14:00 UTC** (the day after 015 → 12-17; 12-13 may still be free — please check).
+- Topic: *Chaetoderma shenloong* («божественный дракон», Haima cold seep, South China Sea, 1385 m; Chen et al. 2024) and the new
+  organelle **dracosphera** (>20 membrane layers, >1600 bacteria per cell; Li, Chen et al., *Nature Communications* 30.10.2026, HKUST
+  release 11.11.2026, ScienceDaily 29.11.2026). Around it: cold seeps (1983), Galápagos vents 1977, Riftia and Cavanaugh 1981,
+  scaly-foot snail, Mereschkowski 1905 / Margulis 1967 and mitochondria. Mood: mysterious (after amazing 015). Paper is 6 weeks old,
+  but YouTube 2026-12-11 had only Shorts (EN/JA), nothing long in EN/RU. Rejected topics (TOI-2535 b, Galileo telescope, Westminster
+  coffin, Sutton Hoo sand body, «Lizzie», 500 000-year souvenirs, 1885 diary, Roman frogs) are in `script.md`.
+- **Omni Flash: 2 clips × 7 s = $0.98** (mollusc in seep mud with its rear end at the surface, 6:24; a cell taking in a bacterium,
+  7:46). Both labelled РЕКОНСТРУКЦИЯ. **December total $5.88 of $30.**
+- Pictures: 12 NOAA/USGS/OOI/US Navy Commons photos (seep mussels and clams, Galápagos rift, archive Alvin, ROVs), 8 code schemas
+  (mud section, tubeworm, body plan, dracosphera ×2, oxygen hypothesis, size), 52 Pixabay clips. **Pixabay has almost no real
+  deep-sea footage**: dark sea surfaces, jellyfish, anemones, bubbles, ink in water and one paramecium under a microscope fill the gaps.
+  17 Commons photos were refused by the face detector (false hits on mussels, tubeworms, crabs, the scaly-foot snail by Chong Chen),
+  faces_ok not used → the snail and real Riftia are not shown. Ifremer Riftia photos (CC BY 4.0) skipped: no author in Commons data.
+- Review (frame sheets every 2 s, 3 rendered builds; build 1 stopped on a letterboxed clip): build 2 → map on screen 2 s, river
+  bed under «белые моллюски», clownfish anemone, near-black chemosynthesis clip, 3 overlays < 2.5 s → fixed (photo of real seep clams,
+  new tubeworm schema, cues moved); build 3 → fishing vessels (tags «trawler») under «исследовательское судно» and a swimming-pool clip
+  → replaced. Build 4 checked: no people, no divers/reefs/fishing, no logos (letters «URI» on a ROV in the Galápagos photo at 1:38,
+  «ALVIN» on the sub), no dead animals; subscribe #1 at ≈0:47–0:52, #2 at 9:03.
+- Known small things for Boris while watching: many sea-surface shots (no deep-sea stock); jellyfish on a green background (6:10) under
+  «Dracosphera»; the reconstruction shows a clam sitting on the mollusc's tail tip (6:24–6:30); the 1905/1967 timeline shows «1967»
+  a few seconds before it is spoken (7:22); the ship at 3:28 is a generic white ship, not the Chinese research vessel.
+  ASR: «Фильм оф Дрим» heard as Latin (0:52, 9:03), «каудофовеатов» → «каодофавиатов» (4:02, 4:10), «Маргулис развила» → «марбулес
+  развела» (7:30), «Нейчер Коммюникейшнс» heard as English — please listen.
+- Pipeline: stock profile `deep-sea`; figures `mud_section`, `body_plan`, `dracosphera`, `oxygen_layers`, `size_compare`,
+  `riftia_scheme`.
+
 
 ## Episode 015 «Гориллы и живая лестница» — uploaded UNLISTED (scheduled run, night 2026-12-10/11)
 - **Link: https://youtu.be/vRDxk_r3oW8** (unlisted, category 24 — checked by yt-check). Title: «Горилла встала сестре на спину — и учёные
