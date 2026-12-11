@@ -1236,6 +1236,188 @@ def tool_vs_team(p):
     return img
 
 
+# ---------------------------------------------------------------- 016 dragon mollusc (Chaetoderma shenloong)
+MUD = (30, 26, 24, 255)
+WORM = (214, 200, 168, 255)
+
+
+def _worm(d, pts, width, fill=WORM):
+    """A long slender mollusc body drawn as a thick rounded polyline (schematic, not a portrait of the animal)."""
+    d.line(pts, fill=fill, width=width, joint="curve")
+    for x, y in (pts[0], pts[-1]):
+        d.ellipse([x - width / 2, y - width / 2, x + width / 2, y + width / 2], fill=fill)
+
+
+def mud_section(p):
+    """016: cross-section of the seep mud: oxygen gone 3 mm below the surface (bioRxiv preprint), the animal about 40 cm deep,
+    the 60 cm push-core tube (Chen et al. 2024), clams on the surface. SCHEMA, proportions conventional."""
+    img = background(top=(10, 24, 40), bottom=(6, 12, 20))
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, p.get("title", "Ил у холодного сипа"), 80)
+    top, m = 250, 12.0                            # surface y, px per cm (60 cm -> 720 px)
+    d.rectangle([0, top, W, H], fill=MUD)
+    for k in range(40):
+        y = top + 18 + k * 20
+        d.line([(0, y), (W, y + (k % 3 - 1) * 6)], fill=(38, 33, 30, 255), width=2)
+    d.rectangle([0, top, W, top + 10], fill=(70, 58, 44, 255))
+    for x in (980, 1060, 1150, 1240, 1330):
+        d.ellipse([x - 34, top - 26, x + 34, top + 8], fill=(226, 222, 210, 255), outline=(150, 140, 120, 255), width=2)
+    ax = 170
+    d.line([(ax, top), (ax, top + 60 * m)], fill=(*C["muted"], 255), width=3)
+    for cm in (0, 10, 20, 30, 40, 50, 60):
+        y = top + cm * m
+        d.line([(ax - 14, y), (ax + 14, y)], fill=(*C["muted"], 255), width=3)
+        ctext(d, (ax - 30, y), f"{cm} см", font("sans", 30), C["muted"], anchor="rm")
+    d.line([(ax + 20, top + 6), (900, top + 6)], fill=(*C["accent"], 255), width=4)
+    ctext(d, (330, top + 40), p.get("o2", "уже через 3 мм — кислорода нет"), font("sans_bold", 36), C["accent"], anchor="lm")
+    if p.get("animal", True):
+        y = top + 40 * m
+        _worm(d, [(640, y + 20), (760, y - 10), (900, y + 10), (1020, y - 20), (1120, y - 120), (1160, y - 260)], 26)
+        ctext(d, (640, y + 80), p.get("animal_label", "≈ 40 см — моллюск"), font("sans_bold", 40), C["text"], anchor="lm")
+    if p.get("core", True):
+        cx = 1560
+        d.rectangle([cx - 60, top - 110, cx + 60, top + 60 * m - 110], outline=(*C["text"], 220), width=5)
+        ctext(d, (cx, top + 60 * m - 60), "трубка 60 см", font("sans_bold", 36), C["text"])
+    _note(d, p.get("note", "схема по описанию Chen et al. 2024 и препринта статьи; пропорции условные"))
+    return img
+
+
+def body_plan(p):
+    """016: what happened to the gut (HKUST release 11.11.2026): radula strongly reduced, mid- and hindgut nearly gone, a huge
+    digestive gland full of symbiotic bacteria; gill at the rear end (preprint). SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, p.get("title", "Что внутри «дракона»"), 100)
+    y0 = 560
+    d.rounded_rectangle([240, y0 - 120, 1680, y0 + 120], radius=120, fill=(196, 182, 150, 255), outline=(240, 230, 200, 255), width=4)
+    d.rounded_rectangle([520, y0 - 85, 1400, y0 + 85], radius=85, fill=(150, 110, 80, 255))
+    rng = np.random.default_rng(3)
+    for _ in range(260):
+        x, y = rng.uniform(540, 1380), rng.uniform(y0 - 70, y0 + 70)
+        d.ellipse([x - 5, y - 5, x + 5, y + 5], fill=(*C["accent"], 230))
+    d.ellipse([268, y0 - 18, 300, y0 + 14], fill=(120, 90, 70, 255))
+    for k in range(5):
+        d.line([(1680, y0 - 60 + k * 30), (1760, y0 - 90 + k * 45)], fill=(200, 120, 110, 255), width=6)
+    ctext(d, (300, y0 - 190), "тёрка — совсем маленькая", font("sans_bold", 38), C["text"], anchor="lm")
+    d.line([(300, y0 - 160), (284, y0 - 20)], fill=(*C["text"], 200), width=3)
+    ctext(d, (960, y0 + 190), "огромная пищеварительная железа, полная бактерий", font("sans_bold", 40), C["accent"])
+    ctext(d, (1450, y0 - 190), "кишечник почти исчез", font("sans_bold", 38), C["text"])
+    ctext(d, (1730, y0 + 170), "жабры", font("sans", 34), C["muted"])
+    _note(d, "схема по пресс-релизу HKUST (11.11.2026); пропорции условные")
+    return img
+
+
+def _dracosphere(d, cx, cy, r, layers=8, dots=40, seed=0):
+    rng = np.random.default_rng(seed)
+    for k in range(layers):
+        rr = r - k * (r * 0.42 / layers)
+        d.ellipse([cx - rr, cy - rr, cx + rr, cy + rr], outline=(230, 214, 170, 170 + k * 8), width=2)
+    inner = r * 0.55
+    for _ in range(dots):
+        a, s = rng.uniform(0, 2 * math.pi), inner * math.sqrt(rng.uniform(0, 1))
+        x, y = cx + s * math.cos(a), cy + s * math.sin(a)
+        d.rounded_rectangle([x - 7, y - 3, x + 7, y + 3], radius=3, fill=(*C["accent"], 235))
+
+
+def dracosphera(p):
+    """016: the dracosphera (Nature Communications 30.10.2026; HKUST release): spheres 10-15 um wrapped in >20 membrane layers,
+    hundreds to thousands of sulfur-oxidizing bacteria inside, no nucleus, no lysosomes; >1600 symbionts per host cell. SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, p.get("title", "Дракосфера — «драконий шар»"), 90)
+    if p.get("cell", False):
+        d.ellipse([260, 220, 1100, 960], fill=(60, 86, 104, 255), outline=(150, 180, 200, 255), width=5)
+        for k, (x, y, r) in enumerate(((460, 430, 120), (760, 380, 105), (560, 700, 130), (880, 680, 115), (700, 560, 70))):
+            _dracosphere(d, x, y, r, layers=7, dots=26, seed=k)
+        ctext(d, (680, 990), "клетка железы (схема)", font("sans", 28), C["muted"])
+        lines = p.get("lines", ["больше 20 слоёв мембран", "10–15 мкм", "больше 1600 бактерий на клетку", "нет ядра · нет лизосом"])
+        x0 = 1180
+    else:
+        _dracosphere(d, 680, 580, 360, layers=22, dots=150, seed=7)
+        lines = p.get("lines", ["больше 20 слоёв мембран", "внутри — сотни и тысячи бактерий", "диаметр 10–15 мкм"])
+        x0 = 1150
+    for k, ln in enumerate(lines):
+        ctext(d, (x0, 400 + k * 110), ln, font("sans_bold" if k == 0 else "sans", 48 if k == 0 else 42),
+              C["accent"] if k == 0 else C["text"], anchor="lm")
+    _note(d, p.get("note", "схема по статье Li, Chen et al., Nature Communications, 2026; размеры условные"))
+    return img
+
+
+def oxygen_layers(p):
+    """016: the authors' HYPOTHESIS (HKUST release; preprint Fig. 4b): the many membranes slow oxygen down so that scarce oxygen goes
+    preferentially to the host cell's own mitochondria rather than to the symbionts. SCHEMA."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, "Зачем столько слоёв?", 90)
+    d.rounded_rectangle([W / 2 - 150, 160, W / 2 + 150, 220], radius=18, fill=(*C["accent"], 255))
+    ctext(d, (W / 2, 190), "ГИПОТЕЗА", font("sans_bold", 36), (10, 20, 30))
+    _dracosphere(d, 1350, 760, 190, layers=20, dots=60, seed=11)
+    ctext(d, (1350, 980), "дракосфера: слои замедляют кислород", font("sans", 34), C["muted"])
+    d.rounded_rectangle([1080, 270, 1620, 470], radius=24, fill=(33, 62, 80, 235), outline=(*C["text"], 200), width=4)
+    ctext(d, (1350, 340), "клетка моллюска", font("sans_bold", 42), C["text"])
+    ctext(d, (1350, 405), "получает больше кислорода", font("sans", 36), C["accent"])
+    blue = (130, 200, 255, 255)
+    for k in range(3):
+        y = 320 + k * 60
+        d.line([(330, y), (1040, y)], fill=blue, width=8)
+        d.polygon([(1040, y - 18), (1078, y), (1040, y + 18)], fill=blue)
+        ctext(d, (300, y), "O₂", font("sans_bold", 44), blue[:3], anchor="rm")
+    d.line([(330, 760), (1080, 760)], fill=(130, 200, 255, 110), width=8)
+    d.line([(1080, 735), (1120, 785)], fill=(*C["accent"], 255), width=8)
+    d.line([(1080, 785), (1120, 735)], fill=(*C["accent"], 255), width=8)
+    ctext(d, (300, 760), "O₂", font("sans_bold", 44), (130, 200, 255), anchor="rm")
+    ctext(d, (700, 830), "к бактериям — меньше", font("sans", 36), C["muted"])
+    _note(d, "предположение авторов статьи; пока не проверено")
+    return img
+
+
+def size_compare(p):
+    """016: length of a typical caudofoveate (about 10 mm, burrows 2-3 cm; preprint) vs the C. shenloong holotype (154 x 20 mm,
+    about 40 cm deep; Chen et al. 2024). Lengths drawn to the same scale."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, p.get("title", "Обычный каудофовеат и «дракон»"), 100)
+    m, x0 = 80.0, 260                               # px per cm
+    for k in range(0, 17):
+        x = x0 + k * m
+        d.line([(x, 860), (x, 880 if k % 5 else 895)], fill=(*C["muted"], 255), width=3)
+        if k % 5 == 0:
+            ctext(d, (x, 925), f"{k} см", font("sans", 30), C["muted"])
+    d.line([(x0, 860), (x0 + 16 * m, 860)], fill=(*C["muted"], 255), width=3)
+    _worm(d, [(x0, 380), (x0 + 1.0 * m, 380)], int(0.25 * m))
+    ctext(d, (x0 + 1.5 * m, 380), "обычный каудофовеат: ≈ 1 см · зарывается на 2–3 см", font("sans_bold", 40), C["text"], anchor="lm")
+    _worm(d, [(x0, 650), (x0 + 5 * m, 630), (x0 + 10 * m, 660), (x0 + 15.4 * m, 640)], int(2.0 * m * 0.6))
+    ctext(d, (x0, 540), "«дракон»: 15,4 см × 2 см · живёт на глубине ≈ 40 см", font("sans_bold", 42), C["accent"], anchor="lm")
+    _note(d, "по Chen et al. 2024 и препринту статьи; длины в одном масштабе, форма тел условная")
+    return img
+
+
+def riftia_scheme(p):
+    """016: giant tubeworm (Riftia) as a SCHEMA: white tube, red plume, no mouth and no gut; inside, the trophosome full of
+    bacteria (WHOI Oceanus); Cavanaugh 1981 (Science) proposed the bacteria."""
+    img = background()
+    d = ImageDraw.Draw(img, "RGBA")
+    _title(d, p.get("title", "Как живёт червь без рта"), 100)
+    cx, top, bot = 700, 300, 980
+    d.rounded_rectangle([cx - 70, top, cx + 70, bot], radius=30, fill=(226, 222, 206, 255))
+    d.rounded_rectangle([cx - 46, top + 40, cx + 46, bot - 30], radius=24, fill=(150, 110, 90, 255))
+    rng = np.random.default_rng(5)
+    for _ in range(160):
+        x, y = rng.uniform(cx - 36, cx + 36), rng.uniform(top + 120, bot - 50)
+        d.ellipse([x - 5, y - 5, x + 5, y + 5], fill=(*C["accent"], 235))
+    for k in range(9):
+        a = math.radians(-160 + k * 17.5)
+        d.line([(cx, top + 10), (cx + 150 * math.cos(a), top - 40 + 120 * math.sin(a))], fill=(200, 50, 50, 255), width=16)
+    lx = 900
+    rows = [("красный «плюмаж»", top - 10), ("нет рта, нет кишечника", top + 170), ("внутри — орган, полный бактерий", top + 400)]
+    for text, y in rows:
+        d.line([(cx + 80, y), (lx - 20, y)], fill=(*C["muted"], 200), width=3)
+        ctext(d, (lx, y), text, font("sans_bold", 44), C["accent"] if "бактерий" in text else C["text"], anchor="lm")
+    ctext(d, (lx, top + 470), "бактерии кормят червя, червь даёт им дом", font("sans", 36), C["muted"], anchor="lm")
+    _note(d, p.get("note", "схема по WHOI (Oceanus) и статье Каванаф и др. (Science, 1981); пропорции условные"))
+    return img
+
+
 FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery, "spider_eyes": spider_eyes, "night_timeline": night_timeline,
            "spider_vs_rat": spider_vs_rat, "sleep_stages": sleep_stages, "betelgeuse_companion": betelgeuse_companion,
            "betelgeuse_dust": betelgeuse_dust, "brightness_dip": brightness_dip, "two_rhythms": two_rhythms,
@@ -1246,7 +1428,9 @@ FIGURES = {"collar_plate": collar_plate, "valley_battery": valley_battery, "spid
            "oregon_map": oregon_map, "experiment_setup": experiment_setup, "experiment_models": experiment_models,
            "strike_bars": strike_bars, "nest_timing": nest_timing, "pit_organ": pit_organ, "thermal_squirrel": thermal_squirrel,
            "robot_squirrel": robot_squirrel,
-           "living_ladder": living_ladder, "rope_task": rope_task, "tool_vs_team": tool_vs_team}
+           "living_ladder": living_ladder, "rope_task": rope_task, "tool_vs_team": tool_vs_team,
+           "mud_section": mud_section, "body_plan": body_plan, "dracosphera": dracosphera, "oxygen_layers": oxygen_layers,
+           "size_compare": size_compare, "riftia_scheme": riftia_scheme}
 
 
 def make(name, out, **params):

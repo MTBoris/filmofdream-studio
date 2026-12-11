@@ -256,6 +256,32 @@ TOPIC_PROFILES = {
              "rainforest, swamp clearings, branches, crates, ropes, bananas, savanna allowed; no people/faces, fights/roaring/"
              "chest beating, cages/bars, circus/costumes/toys/King Kong, elephant riding/mahouts/chains, ladders (brand), "
              "dead animals; 16:9, no black bars"),
+    "deep-sea": dict(   # 016 dragon mollusc: deep sea, dark water, seabed mud, bubbles, deep-sea animals, ROVs, microscopes (no people)
+        allow=set(), vessels=True,
+        forbid={"diver", "diving", "scuba", "snorkel", "snorkeling", "snorkelling", "swimmer", "swimming", "freediving",
+                "mermaid", "coral reef", "reef", "tropical fish", "clownfish", "nemo", "aquarium", "fish tank", "tank", "pet",
+                "zoo", "shark", "sharks", "orca", "killer whale", "dead", "death", "kill", "killed", "blood", "prey", "hunt",
+                "hunting", "eat", "eating", "food", "seafood", "sushi", "cooking", "restaurant", "market", "fishing",
+                "fisherman", "fishing boat", "trawler", "net", "oil", "oil rig", "platform", "pollution", "plastic", "garbage",
+                "trash", "spill", "shipwreck", "wreck", "sunken", "titanic", "military", "navy", "warship", "submarine",
+                "torpedo", "beach", "resort", "hotel", "pool", "swimming pool", "surfing", "surfer", "yacht", "cruise",
+                "jet ski", "jetski", "speedboat", "dragon", "anime", "cartoon", "toy", "toys", "3d", "animation", "render",
+                "cgi", "virus", "covid", "coronavirus", "hospital", "syringe", "vaccine", "medical", "doctor", "nurse",
+                "halloween", "horror", "monster", "alien", "ufo", "christmas", "fireworks", "city", "traffic", "car", "cars",
+                "tsunami", "storm damage", "flood", "disaster", "lava", "eruption", "volcano", "explosion", "flower", "flowers",
+                "allium", "ornamental onion", "church", "cathedral", "salad", "vegetable", "pig", "boar", "birch", "autumn",
+                "forest", "garden", "bridge", "container", "container-ship", "cargo-ship", "hand", "hands", "finger"},
+        any={"deep sea", "deep", "ocean", "sea", "underwater", "seabed", "sea floor", "seafloor", "ocean floor", "bottom",
+             "sand", "mud", "sediment", "bubbles", "bubble", "gas", "dark", "darkness", "abyss", "light", "rays",
+             "sunbeams", "jellyfish", "medusa", "ctenophore", "comb jelly", "plankton", "squid", "octopus", "crab", "shrimp",
+             "starfish", "sea cucumber", "clam", "clams", "mussel", "mussels", "shell", "shells", "snail", "worm", "worms",
+             "tube worm", "anemone", "sponge", "rov", "robot", "research", "research vessel", "ship", "vessel", "waves",
+             "horizon", "microscope", "microscopy", "bacteria", "cells", "cell", "microorganism", "plankton", "algae",
+             "onion"},
+        note="Deep sea: dark deep water, seabed, mud and sand, gas bubbles, real deep-sea animals (jellyfish, crabs, shrimp, "
+             "octopus, clams, mussels, snails, worms), ROVs and research ships (no crew close), microscopes and real "
+             "microscopy, onions cut open allowed; no people/faces, divers, coral reefs/tropical fish/aquariums, sharks, "
+             "fishing/seafood, oil rigs, wrecks, submarines, dragons/anime/CGI, medical/virus stock; 16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "

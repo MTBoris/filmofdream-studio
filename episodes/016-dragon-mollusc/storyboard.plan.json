@@ -1,0 +1,765 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 016. Shot ids from build/timeline.json (9:12), max_shot 8.5 s (Pixabay has almost no real deep-sea footage: dark sea surfaces, jellyfish, anemones, bubbles and microscopy instead). Real pictures: NOAA/USGS/OOI Commons photos that passed `realimg.py check` 2026-12-11 (11 others refused by the face detector, faces_ok not used). 7 code schemas, 2 Omni Flash reconstructions (mud_dragon, first_symbiosis). Picks chosen from Pixabay thumbnails by Claude Code; no people, divers, reefs, fishing, CGI.",
+ "stock_profile": "deep-sea",
+ "max_shot": 8.5,
+ "fallback": [
+  "underwater",
+  "deep sea",
+  "jellyfish",
+  "plankton",
+  "sea anemone",
+  "octopus",
+  "crab underwater",
+  "starfish",
+  "brittle star",
+  "sea cucumber",
+  "ctenophore",
+  "squid",
+  "underwater bubbles",
+  "underwater sand",
+  "sunbeams underwater",
+  "night ocean",
+  "diatoms",
+  "amoeba",
+  "euglena",
+  "rotifer",
+  "volvox",
+  "algae cells",
+  "microscope slide",
+  "bioluminescence"
+ ],
+ "scenes": {
+  "hook": {
+   "queries": [
+    "underwater dark",
+    "deep sea",
+    "underwater particles",
+    "dark water"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Почти полтора",
+     "data": {
+      "text": "≈ 1,4 км под поверхностью",
+      "sub": "Южно-Китайское море"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "этом иле",
+     "data": {
+      "text": "Длина — больше 15 см",
+      "sub": "живёт в иле на глубине ≈ 40 см"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "клетках",
+     "data": {
+      "text": "Больше 20 слоёв",
+      "sub": "вокруг каждого шарика"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "jellyfish",
+    "underwater bubbles",
+    "microorganism",
+    "underwater light",
+    "deep sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Внутри каждого",
+     "data": {
+      "text": "Сотни и тысячи бактерий",
+      "sub": "в одном шарике"
+     }
+    }
+   ]
+  },
+  "seep": {
+   "queries": [
+    "underwater bubbles",
+    "seabed",
+    "sea floor",
+    "bubbles"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Вода",
+     "data": {
+      "title": "Сип «Хайма»",
+      "center": [
+       16.5,
+       112.5
+      ],
+      "span_km": 1600,
+      "borders": false,
+      "marker": {
+       "lat": 16.732,
+       "lon": 110.461,
+       "label": "Хайма · 1385 м"
+      },
+      "areas": [
+       {
+        "lat": 19.2,
+        "lon": 109.6,
+        "label": "ХАЙНАНЬ"
+       },
+       {
+        "lat": 14.5,
+        "lon": 114.5,
+        "label": "ЮЖНО-КИТАЙСКОЕ МОРЕ"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "пятнадцатом",
+     "data": {
+      "text": "Открыт в 2015 году",
+      "sub": "глубина ≈ 1380–1390 м"
+     }
+    }
+   ]
+  },
+  "vents_1977": {
+   "queries": [
+    "ocean waves",
+    "open ocean",
+    "underwater dark",
+    "deep sea",
+    "seabed"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Американская экспедиция",
+     "data": {
+      "title": "Галапагосский рифт, 1977",
+      "center": [
+       0.5,
+       -87.0
+      ],
+      "span_km": 2600,
+      "borders": true,
+      "marker": {
+       "lat": 0.8,
+       "lon": -86.1,
+       "label": "рифт · ≈ 2500 м"
+      },
+      "areas": [
+       {
+        "lat": -1.4,
+        "lon": -79.0,
+        "label": "ЭКВАДОР"
+       },
+       {
+        "lat": -0.6,
+        "lon": -90.6,
+        "label": "ГАЛАПАГОСЫ"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "только на тринадцати",
+     "data": {
+      "text": "13 снимков из 3000",
+      "sub": "на остальных — голая лава"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Раковины длиной",
+     "data": {
+      "text": "Раковины до 30 см",
+      "sub": "крабы, осьминог, рыбы"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "разве глубокий",
+     "data": {
+      "text": "Джек Корлисс, 1977",
+      "sub": "«Разве глубокий океан не должен быть пустыней?»"
+     }
+    }
+   ]
+  },
+  "chemosynthesis": {
+   "queries": [
+    "microorganism",
+    "bacteria",
+    "underwater particles"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "энергию",
+     "data": {
+      "text": "Хемосинтез",
+      "sub": "энергия из химических реакций — без солнца"
+     }
+    }
+   ]
+  },
+  "riftia": {
+   "queries": [
+    "sea anemone",
+    "tentacles underwater",
+    "underwater dark"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "ни рта",
+     "data": {
+      "text": "Нет рта, нет кишечника",
+      "sub": "высотой ≈ в рост человека"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "аспирантка",
+     "data": {
+      "text": "Коллин Каванаф",
+      "sub": "аспирантка Гарвардского университета"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "восемьдесят первом",
+     "data": {
+      "text": "1981 · статья в Science",
+      "sub": "бактерии внутри червя"
+     }
+    }
+   ]
+  },
+  "seeps_found": {
+   "queries": [
+    "seabed",
+    "sea floor",
+    "deep sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "восемьдесят третьем",
+     "data": {
+      "text": "1983 · Мексиканский залив",
+      "sub": "холодные сипы · ≈ 3200 м"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "долгожителями",
+     "data": {
+      "text": "Больше 250 лет",
+      "sub": "возраст некоторых трубчатых червей (оценка)"
+     }
+    }
+   ]
+  },
+  "found": {
+   "queries": [
+    "research vessel",
+    "ship ocean",
+    "ocean waves",
+    "seabed",
+    "sand underwater"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Двадцатого сентября",
+     "data": {
+      "text": "20 сентября 2022",
+      "sub": "сип «Хайма» · 1385 м"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "трубку длиной",
+     "data": {
+      "text": "Трубка 60 см",
+      "sub": "рядом с колонией двустворчатых моллюсков"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Самое крупное",
+     "data": {
+      "text": "154 × 20 мм",
+      "sub": "4 экземпляра · новый вид"
+     }
+    }
+   ]
+  },
+  "caudofoveata": {
+   "queries": [
+    "sea snail",
+    "shells underwater",
+    "seabed",
+    "sand underwater",
+    "sea cucumber"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "относится",
+     "data": {
+      "text": "Каудофовеаты",
+      "sub": "моллюски без раковины, в известковых чешуйках"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "знают",
+     "data": {
+      "text": "≈ 140 видов"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Это первый",
+     "data": {
+      "text": "Первый — у хемосинтеза",
+      "sub": "родственник — в Мексиканском заливе, > 10 000 км"
+     }
+    }
+   ]
+  },
+  "name": {
+   "queries": [
+    "underwater light",
+    "jellyfish",
+    "clouds rain",
+    "deep sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Новый вид",
+     "data": {
+      "text": "Chaetoderma shenloong",
+      "sub": "Shén — божественный · Loong — дракон"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "повелевает",
+     "data": {
+      "text": "Дракон китайских легенд",
+      "sub": "повелевает облаками и дождём"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "десятку",
+     "data": {
+      "text": "WoRMS: 10 примечательных",
+      "sub": "новых морских видов 2024 года"
+     }
+    }
+   ]
+  },
+  "body": {
+   "queries": [
+    "microorganism",
+    "underwater particles",
+    "deep sea"
+   ],
+   "overlays": []
+  },
+  "dracosphera": {
+   "queries": [
+    "microscopy",
+    "microorganism",
+    "cells",
+    "algae microscope",
+    "plankton"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "журнале",
+     "data": {
+      "text": "Nature Communications",
+      "sub": "30 октября 2026 · Гонконг, Китай, Япония"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "ни ядра",
+     "data": {
+      "text": "Нет ядра, нет лизосом",
+      "sub": "не клетка и не «желудок»"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Учёные назвали",
+     "data": {
+      "text": "Dracosphera",
+      "sub": "draco — дракон · sphera — шар"
+     }
+    }
+   ]
+  },
+  "why_layers": {
+   "queries": [
+    "seabed",
+    "underwater dark",
+    "underwater bubbles"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Моллюск",
+     "data": {
+      "text": "Жабры — на заднем конце",
+      "sub": "скорее всего, тянутся к кислороду"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Слои",
+     "data": {
+      "text": "ГИПОТЕЗА",
+      "sub": "слои замедляют кислород"
+     }
+    }
+   ]
+  },
+  "snail": {
+   "queries": [
+    "sea snail",
+    "deep sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Улитка с",
+     "data": {
+      "text": "Улитка с чешуйчатой ногой",
+      "sub": "горячие источники Индийского океана"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "сердце",
+     "data": {
+      "text": "Сердце ≈ 4 % тела",
+      "sub": "взрослой не ест"
+     }
+    }
+   ]
+  },
+  "mitochondria": {
+   "queries": [
+    "microscopy",
+    "microorganism",
+    "cells",
+    "plankton",
+    "algae"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "собственная",
+     "data": {
+      "text": "Своя ДНК",
+      "sub": "делятся почти как бактерии"
+     }
+    },
+    {
+     "template": "ocean-timeline",
+     "cue": "Ещё в",
+     "data": {
+      "events": [
+       {
+        "date": "1905",
+        "label": "Мережковский: части клеток — бывшие организмы"
+       },
+       {
+        "date": "1967",
+        "label": "Маргулис развивает идею"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "произошли",
+     "data": {
+      "text": "Митохондрии — от бактерий",
+      "sub": "> 1,6 млрд лет назад"
+     }
+    }
+   ]
+  },
+  "caveats": {
+   "queries": [
+    "underwater light",
+    "deep sea",
+    "jellyfish"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "не митохондрия",
+     "data": {
+      "text": "Дракосфера ≠ митохондрия",
+      "sub": "колония бактерий внутри клетки"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Вопросов",
+     "data": {
+      "text": "Пока не известно:",
+      "sub": "как образуются слои · как бактерии попадают внутрь"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "underwater light rays",
+    "deep sea",
+    "jellyfish",
+    "ocean waves",
+    "underwater dark"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "всё сразу",
+     "data": {
+      "text": "Ферма за двадцатью стенами"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "одной трубке",
+     "data": {
+      "text": "Трубка ила · 1385 м",
+      "sub": "20 сентября 2022"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook_question-02": {
+   "type": "image",
+   "asset_id": "dracosphera_single",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "seep-01": {
+   "type": "external-image",
+   "source": "commons:File:Expl1801 - Flickr - NOAA Photo Library.jpg",
+   "motion": "push-in",
+   "caption": "Мидии у холодного сипа (NOAA)"
+  },
+  "seep-03": {
+   "type": "external-image",
+   "source": "commons:File:The Southern Hydrate Ridge is rich in animals (OOI 285).jpg",
+   "motion": "pan-left"
+  },
+  "vents_1977-03": {
+   "type": "external-image",
+   "source": "commons:File:Brachyuran crabs on hydrothermal vents, Galapagos Rift (Expl6510 9784126816).jpg",
+   "motion": "pan-right",
+   "caption": "Галапагосский рифт (NOAA)"
+  },
+  "vents_1977-05": {
+   "type": "external-image",
+   "source": "commons:File:330-PSA-139-64 (USN 1097019) (22754473376).jpg",
+   "motion": "push-in",
+   "caption": "Аппарат «Элвин» (архив ВМС США)"
+  },
+  "vents_1977-07": {
+   "type": "external-image",
+   "source": "commons:File:Inactive hydrothermal vents, Galapagos Rift (Expl6488 9667229132).jpg",
+   "motion": "push-in"
+  },
+  "chemosynthesis-01": {
+   "type": "external-image",
+   "source": "commons:File:Expl1751 - Flickr - NOAA Photo Library.jpg",
+   "motion": "pan-right"
+  },
+  "riftia-01": {
+   "type": "external-image",
+   "source": "commons:File:Expl0048 - Flickr - NOAA Photo Library.jpg",
+   "motion": "push-in"
+  },
+  "found-02": {
+   "type": "external-image",
+   "source": "commons:File:Expl1208 - Flickr - NOAA Photo Library.jpg",
+   "motion": "push-in"
+  },
+  "found-03": {
+   "type": "image",
+   "asset_id": "mud_core",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "caudofoveata-03": {
+   "type": "image",
+   "asset_id": "size_compare",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "name-02": {
+   "type": "external-image",
+   "source": "commons:File:Herc underwater hires.jpg",
+   "motion": "pan-left"
+  },
+  "body-02": {
+   "type": "image",
+   "asset_id": "body_plan",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "dracosphera-03": {
+   "type": "image",
+   "asset_id": "dracosphera_cell",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "why_layers-02": {
+   "type": "video",
+   "source": "veo:mud_dragon",
+   "veo": {
+    "prompt": "Cross-section of dark deep-sea mud at a methane seep, a long slender pale worm-like mollusc covered in tiny glistening scales lies buried deep in black sediment, its rear end reaching up toward the seafloor surface where white clams sit, dim bluish light, scientific documentary style, slow camera push-in, no text",
+    "seconds": 7
+   }
+  },
+  "why_layers-04": {
+   "type": "image",
+   "asset_id": "oxygen_layers",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "snail-01": {
+   "query": "sea snail",
+   "queries": [
+    "snail shell",
+    "snail underwater"
+   ]
+  },
+  "mitochondria-07": {
+   "type": "video",
+   "source": "veo:first_symbiosis",
+   "veo": {
+    "prompt": "Microscopic view of a primordial ocean about two billion years ago, a large translucent single cell slowly enfolding a small rod-shaped bacterium that stays alive inside it, soft greenish light, scientific documentary style, slow camera drift, no text",
+    "seconds": 7
+   }
+  },
+  "caveats-02": {
+   "type": "image",
+   "asset_id": "dracosphera_single",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "finale-01": {
+   "type": "image",
+   "asset_id": "dracosphera_cell",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "finale-05": {
+   "type": "external-image",
+   "source": "commons:File:Expl2278 - Flickr - NOAA Photo Library.jpg",
+   "motion": "push-in"
+  },
+  "finale-06": {
+   "type": "external-image",
+   "source": "commons:File:Expl2280 - Flickr - NOAA Photo Library.jpg",
+   "motion": "pull-out"
+  },
+  "hook-02": {
+   "type": "image",
+   "asset_id": "mud_hook",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "vents_1977-04": {
+   "type": "external-image",
+   "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg",
+   "motion": "push-in"
+  },
+  "riftia-05": {
+   "type": "image",
+   "asset_id": "riftia_scheme",
+   "motion": "none",
+   "label": "СХЕМА"
+  }
+ },
+ "picks": {
+  "hook-01": "pix:304019",
+  "hook-03": "pix:99555",
+  "hook_question-01": "pix:200424",
+  "hook_question-03": "pix:71122",
+  "hook_question-04": "pix:63560",
+  "seep-02": "pix:13864",
+  "vents_1977-01": "pix:8809",
+  "vents_1977-02": "pix:50643",
+  "vents_1977-06": "pix:1198",
+  "chemosynthesis-02": "pix:35506",
+  "riftia-02": "pix:128014",
+  "riftia-03": "pix:134169",
+  "riftia-04": "pix:136996",
+  "riftia-06": "pix:191084",
+  "riftia-07": "pix:191078",
+  "seeps_found-01": "pix:147107",
+  "seeps_found-03": "pix:244839",
+  "found-01": "pix:237249",
+  "found-04": "pix:80111",
+  "caudofoveata-01": "pix:29490",
+  "caudofoveata-02": "pix:29549",
+  "caudofoveata-04": "pix:117385",
+  "caudofoveata-05": "pix:152883",
+  "name-01": "pix:374784",
+  "name-03": "pix:218658",
+  "name-04": "pix:230029",
+  "body-01": "pix:349452",
+  "body-03": "pix:254450",
+  "dracosphera-01": "pix:205704",
+  "dracosphera-02": "pix:228697",
+  "dracosphera-04": "pix:120729",
+  "dracosphera-05": "pix:127035",
+  "dracosphera-06": "pix:240239",
+  "why_layers-01": "pix:227502",
+  "why_layers-03": "pix:112667",
+  "why_layers-05": "pix:1085",
+  "snail-01": "pix:128011",
+  "snail-02": "pix:32141",
+  "snail-03": "pix:218177",
+  "mitochondria-01": "pix:99550",
+  "mitochondria-02": "pix:7710",
+  "mitochondria-03": "pix:221693",
+  "mitochondria-04": "pix:233692",
+  "mitochondria-05": "pix:234450",
+  "mitochondria-06": "pix:134511",
+  "caveats-01": "pix:130231",
+  "caveats-03": "pix:16160",
+  "caveats-04": "pix:387821",
+  "finale-02": "pix:39220",
+  "finale-03": "pix:148100",
+  "finale-04": "pix:95447",
+  "seeps_found-02": "pix:232309"
+ }
+}
