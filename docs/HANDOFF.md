@@ -16,13 +16,13 @@
 - Pictures: 12 NOAA/USGS/OOI/US Navy Commons photos (seep mussels and clams, Galápagos rift, archive Alvin, ROVs), 8 code schemas
   (mud section, tubeworm, body plan, dracosphera ×2, oxygen hypothesis, size), 52 Pixabay clips. **Pixabay has almost no real
   deep-sea footage**: dark sea surfaces, jellyfish, anemones, bubbles, ink in water and one paramecium under a microscope fill the gaps.
-  17 Commons photos were refused by the face detector (false hits on mussels, tubeworms, crabs, the scaly-foot snail by Chong Chen),
+  15 Commons photos were refused by the face detector (false hits on mussels, tubeworms, crabs, the scaly-foot snail by Chong Chen),
   faces_ok not used → the snail and real Riftia are not shown. Ifremer Riftia photos (CC BY 4.0) skipped: no author in Commons data.
 - Review (frame sheets every 2 s, 3 rendered builds; build 1 stopped on a letterboxed clip): build 2 → map on screen 2 s, river
   bed under «белые моллюски», clownfish anemone, near-black chemosynthesis clip, 3 overlays < 2.5 s → fixed (photo of real seep clams,
   new tubeworm schema, cues moved); build 3 → fishing vessels (tags «trawler») under «исследовательское судно» and a swimming-pool clip
   → replaced. Build 4 checked: no people, no divers/reefs/fishing, no logos (letters «URI» on a ROV in the Galápagos photo at 1:38,
-  «ALVIN» on the sub), no dead animals; subscribe #1 at ≈0:47–0:52, #2 at 9:03.
+  «ALVIN» on the sub), no dead animals; subscribe #1: the sentence starts at 0:47, «подпишитесь» at 0:51 (a little after the 30–45 s target), #2 at 9:03.
 - Known small things for Boris while watching: many sea-surface shots (no deep-sea stock); jellyfish on a green background (6:10) under
   «Dracosphera»; the reconstruction shows a clam sitting on the mollusc's tail tip (6:24–6:30); the 1905/1967 timeline shows «1967»
   a few seconds before it is spoken (7:22); the ship at 3:28 is a generic white ship, not the Chinese research vessel.
