@@ -1,21 +1,32 @@
 {
  "_comment": "Scene plan for sb_plan.py, episode 016. Shot ids from build/timeline.json (9:12).",
  "stock_profile": "deep-sea",
- "max_shot": 7.0,
+ "max_shot": 8.5,
  "fallback": [
   "underwater",
   "deep sea",
   "jellyfish",
-  "underwater bubbles",
   "plankton",
-  "ocean waves",
   "sea anemone",
   "octopus",
   "crab underwater",
-  "starfish underwater",
+  "starfish",
+  "brittle star",
   "sea cucumber",
-  "underwater particles",
-  "sunbeams underwater"
+  "ctenophore",
+  "squid",
+  "underwater bubbles",
+  "underwater sand",
+  "sunbeams underwater",
+  "night ocean",
+  "diatoms",
+  "amoeba",
+  "euglena",
+  "rotifer",
+  "volvox",
+  "algae cells",
+  "microscope slide",
+  "bioluminescence"
  ],
  "scenes": {
   "hook": {
@@ -411,7 +422,24 @@
     "underwater dark",
     "underwater bubbles"
    ],
-   "overlays": []
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "задним",
+     "data": {
+      "text": "Жабры — на заднем конце",
+      "sub": "скорее всего, тянутся к кислороду"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Слои",
+     "data": {
+      "text": "ГИПОТЕЗА",
+      "sub": "слои замедляют кислород"
+     }
+    }
+   ]
   },
   "snail": {
    "queries": [
@@ -447,6 +475,14 @@
    ],
    "overlays": [
     {
+     "template": "lower-third",
+     "cue": "собственная",
+     "data": {
+      "text": "Своя ДНК",
+      "sub": "делятся почти как бактерии"
+     }
+    },
+    {
      "template": "ocean-timeline",
      "cue": "Ещё в",
      "data": {
@@ -466,6 +502,14 @@
         "cue": "Сегодня"
        }
       ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "произошли",
+     "data": {
+      "text": "Митохондрии — от бактерий",
+      "sub": "> 1,6 млрд лет назад"
      }
     }
    ]
@@ -523,12 +567,6 @@
   }
  },
  "shots": {
-  "hook-02": {
-   "type": "image",
-   "asset_id": "mud_hook",
-   "motion": "none",
-   "label": "СХЕМА"
-  },
   "hook_question-02": {
    "type": "image",
    "asset_id": "dracosphera_single",
@@ -541,16 +579,10 @@
    "motion": "push-in",
    "caption": "Мидии у холодного сипа (NOAA)"
   },
-  "seep-02": {
-   "type": "external-image",
-   "source": "commons:File:Expl1751 - Flickr - NOAA Photo Library.jpg",
-   "motion": "pan-right"
-  },
-  "seep-05": {
+  "seep-03": {
    "type": "external-image",
    "source": "commons:File:The Southern Hydrate Ridge is rich in animals (OOI 285).jpg",
-   "motion": "pan-left",
-   "caption": "Дно у холодного сипа (OOI)"
+   "motion": "pan-left"
   },
   "vents_1977-03": {
    "type": "external-image",
@@ -558,17 +590,21 @@
    "motion": "pan-right",
    "caption": "Галапагосский рифт (NOAA)"
   },
-  "vents_1977-04": {
-   "type": "external-image",
-   "source": "commons:File:Inactive hydrothermal vents, Galapagos Rift (Expl6488 9667229132).jpg",
-   "motion": "push-in",
-   "caption": "Галапагосский рифт (NOAA)"
-  },
-  "vents_1977-06": {
+  "vents_1977-05": {
    "type": "external-image",
    "source": "commons:File:330-PSA-139-64 (USN 1097019) (22754473376).jpg",
    "motion": "push-in",
    "caption": "Аппарат «Элвин» (архив ВМС США)"
+  },
+  "vents_1977-07": {
+   "type": "external-image",
+   "source": "commons:File:Inactive hydrothermal vents, Galapagos Rift (Expl6488 9667229132).jpg",
+   "motion": "push-in"
+  },
+  "chemosynthesis-01": {
+   "type": "external-image",
+   "source": "commons:File:Expl1751 - Flickr - NOAA Photo Library.jpg",
+   "motion": "pan-right"
   },
   "riftia-01": {
    "type": "external-image",
@@ -584,10 +620,9 @@
   "found-02": {
    "type": "external-image",
    "source": "commons:File:Expl1208 - Flickr - NOAA Photo Library.jpg",
-   "motion": "push-in",
-   "caption": "Подводный робот над дном (NOAA)"
+   "motion": "push-in"
   },
-  "found-04": {
+  "found-03": {
    "type": "image",
    "asset_id": "mud_core",
    "motion": "none",
@@ -598,6 +633,11 @@
    "asset_id": "size_compare",
    "motion": "none",
    "label": "СХЕМА"
+  },
+  "name-02": {
+   "type": "external-image",
+   "source": "commons:File:Herc underwater hires.jpg",
+   "motion": "pan-left"
   },
   "body-02": {
    "type": "image",
@@ -610,14 +650,6 @@
    "asset_id": "dracosphera_cell",
    "motion": "none",
    "label": "СХЕМА"
-  },
-  "dracosphera-05": {
-   "query": "onion cut",
-   "queries": [
-    "sliced onion",
-    "onion rings",
-    "onion half"
-   ]
   },
   "why_layers-02": {
    "type": "video",
@@ -633,7 +665,14 @@
    "motion": "none",
    "label": "СХЕМА"
   },
-  "mitochondria-05": {
+  "snail-01": {
+   "query": "sea snail",
+   "queries": [
+    "snail shell",
+    "snail underwater"
+   ]
+  },
+  "mitochondria-07": {
    "type": "video",
    "source": "veo:first_symbiosis",
    "veo": {
@@ -641,33 +680,33 @@
     "seconds": 7
    }
   },
+  "caveats-02": {
+   "type": "image",
+   "asset_id": "dracosphera_single",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
   "finale-01": {
    "type": "image",
    "asset_id": "dracosphera_cell",
    "motion": "none",
    "label": "СХЕМА"
   },
-  "found-06": {
-   "type": "external-image",
-   "source": "commons:File:Herc underwater hires.jpg",
-   "motion": "pan-left"
-  },
-  "finale-07": {
+  "finale-05": {
    "type": "external-image",
    "source": "commons:File:Expl2278 - Flickr - NOAA Photo Library.jpg",
    "motion": "push-in"
   },
-  "finale-08": {
+  "finale-06": {
    "type": "external-image",
    "source": "commons:File:Expl2280 - Flickr - NOAA Photo Library.jpg",
    "motion": "pull-out"
   },
-  "snail-01": {
-   "query": "sea snail",
-   "queries": [
-    "snail shell",
-    "snail underwater"
-   ]
+  "hook-02": {
+   "type": "image",
+   "asset_id": "mud_hook",
+   "motion": "none",
+   "label": "СХЕМА"
   }
  },
  "picks": {}
