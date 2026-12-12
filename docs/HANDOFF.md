@@ -1,4 +1,33 @@
-# HANDOFF — Film of Dream (state on 2026-12-11, late night)
+# HANDOFF — Film of Dream (state on 2026-12-12, evening)
+
+## Episode 017 «Белла и кожистые черепахи Эквадора» — uploaded UNLISTED (scheduled run, 2026-12-12)
+- **Link: https://youtu.be/oQgC3xDL2_c** (unlisted, category 24 — checked by yt-check; thumbnail set). Title: «Самая большая черепаха на
+  Земле приплыла туда, где её почти не ждали. Учёные пытаются понять почему». Uploaded by `upload-built.yml` (run 49033069023) from the
+  reviewed build run **49030050454** (exactly the reviewed file). **Length 8:31** (1034 words). Public status / schedule — only Boris.
+- **Suggested date: 2026-12-19, 14:00 UTC** (yt-check 2026-12-12: 009 → 12-14 02:00, 012 → 12-14, 013 → 12-15, 014 → 12-16, 015 → 12-17,
+  016 → 12-18; none of the checked videos is on 12-13).
+- Topic: record leatherback nesting in Ecuador, season 2025–26, > 1600 km from Mexico/Costa Rica (Alava et al., *Chelonian Conservation and
+  Biology* 19.10.2026; SFU 9.11.2026; Tico Times 9.12.2026); the turtle Bella (streetlights spoiled her first try at Crucita, 146 eggs →
+  134 hatchlings). Around it: leatherback records (size, 1200 m dives, jellyfish), how hatchlings find the sea and why lamps confuse them,
+  Las Baulas decline, La Niña hypothesis (stated as a hypothesis), Darién (Panama) nests 2026. Mood: touching (after amazing 015, mysterious 016).
+- YouTube 2026-12-12: nothing in EN/RU about the Ecuador nests; one Spanish local news clip («Nacen más de 50 tortugas laúd…»). Rejected
+  topics (whale-shark cameras, Auparoparo frogs, Colosseum inscription, Picts, Croatian foundation, narwhal tusk, Song melons) are in `script.md`.
+- **Omni Flash: 3 clips × 7 s = $1.47** (hook: night beach with street lamps — first clip showed a hard-shelled turtle with scutes, rejected
+  and regenerated with a sharper prompt; decline: Las Baulas beach in the 1980s). Both used clips labelled РЕКОНСТРУКЦИЯ. **December total $7.35 of $30.**
+- Pictures: 22 Commons/NASA photos (real leatherbacks, eggs/hatchlings, Las Baulas, Crucita, Manabí, Darién, STS-7 Ecuador), 62 Pixabay
+  clips (new stock profile `sea-turtles`), code overlays (map, facts, timeline). Pixabay has only ~6 real sea-turtle clips (green/hawksbill),
+  never captioned as leatherbacks. Face detector refused 5 turtle photos (false hits), faces_ok not used.
+- Review (frame sheets every 2 s, 2 rendered builds; build 1 stopped on an overlay cue): build 2 → car on a beach (1:26), daytime beach under
+  «Фонарь ярче моря» (4:02), AI-tagged hatchling clip (8:06), map title cut off → fixed. Build 3 checked: no people, no AI stock, no logos,
+  no dead/injured turtles, no nets; subscribe #1: sentence starts 0:48, «подпишитесь» 0:53 (a little after the 30–45 s target), #2 at 8:24.
+- Known small things for Boris while watching: stock turtles are green/hawksbill, not leatherbacks (0:06, 0:54, 5:48 hatchery pile, 7:36);
+  a pier at night under «Фонарь ярче моря» (4:02); Oregon/other coasts in the Ecuador and «why» scenes (4:54, 6:14) without captions;
+  map labels on the 0:36 map are small; the hatchling count overlay counts up (129 → 134) at 6:08.
+  ASR: «Крусита» → «круста/крусто» (0:05, 5:21), «Манаби» → «манноб» (5:22), «Сан-Хасинто» → «хестнта» (5:58), «теплее вод+ы» heard as
+  «вода» (1:43), «Фильм оф Дрим» heard as Latin (8:24) — please listen.
+- Pipeline: stock profile `sea-turtles` (+ test that `stock2.PROFILES` and `sb2.STOCK_PROFILES` match, #149); `realimg._get` retries HTTP
+  429/503 (Wikimedia rate limit, #148); `stock2 fetch` stops on AI/CGI-tagged picks (#154).
+
 
 ## Episode 016 «Моллюск-дракон и драконьи шары» — uploaded UNLISTED (scheduled run, 2026-12-11)
 - **Link: https://youtu.be/4x2wnu2B8G8** (unlisted, category 24 — checked by yt-check; thumbnail set). Title: «На дне моря нашли
