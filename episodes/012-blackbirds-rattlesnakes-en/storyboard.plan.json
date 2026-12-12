@@ -1,0 +1,674 @@
+{
+ "_comment": "English remake of 012 (Boris 2026-12-12): same picks, photos, figures and reconstructions as episodes/012-blackbirds-rattlesnakes; captions/overlays in English. storyboard.json was retimed from the Russian storyboard to the English scene lengths (scripts/sb_retime.py).",
+ "stock_profile": "marsh-birds",
+ "max_shot": 7.0,
+ "fallback": [
+  "cattail marsh",
+  "reeds wetland",
+  "wetland birds",
+  "marsh sunrise",
+  "blackbird",
+  "bird reeds",
+  "meadow birds",
+  "pond reeds"
+ ],
+ "shots": {
+  "hook-02": {
+   "type": "external-image",
+   "source": "commons:File:Bullsnake (Pituophis catenifer sayi) - 1.jpg",
+   "caption": "Bullsnake, a gopher snake subspecies"
+  },
+  "hook-03": {
+   "type": "external-image",
+   "source": "commons:File:Crotalus oreganus concolor 01.jpg",
+   "caption": "Rattlesnake"
+  },
+  "hook_question-01": {
+   "type": "external-image",
+   "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
+   "caption": "Northern Pacific rattlesnake"
+  },
+  "meet-01": {
+   "type": "external-image",
+   "source": "commons:File:Red-winged blackbird singing in Montezuma (14674).jpg",
+   "caption": "Male red-winged blackbird"
+  },
+  "enemies-03": {
+   "type": "external-image",
+   "source": "commons:File:Brown-headed cowbird male (71126).jpg",
+   "caption": "Brown-headed cowbird · male"
+  },
+  "enemies-04": {
+   "type": "external-image",
+   "source": "commons:File:Dendroica-aestiva-001.jpg",
+   "caption": "Yellow warbler"
+  },
+  "enemies-05": {
+   "type": "external-image",
+   "source": "commons:File:Brown headed cowbird female in JBWR (25487).jpg",
+   "caption": "Cowbird · female",
+   "motion": "pan-right"
+  },
+  "oregon-01": {
+   "type": "image",
+   "asset_id": "usa_oregon",
+   "motion": "push-in"
+  },
+  "oregon-02": {
+   "type": "image",
+   "asset_id": "oregon_west",
+   "motion": "push-in"
+  },
+  "oregon-03": {
+   "type": "video",
+   "source": "veo:oregon",
+   "veo": {
+    "prompt": "A wide valley in western Oregon in the 1850s: green meadows, oak trees, wetlands with cattails, mountains of the Cascade Range on the horizon under soft clouds, no buildings, no roads, calm golden light",
+    "seconds": 7
+   }
+  },
+  "oregon-04": {
+   "type": "external-image",
+   "source": "commons:File:Cascade Range near Government Camp.JPG",
+   "caption": "Cascade Range, Oregon",
+   "motion": "pan-right"
+  },
+  "experiment-01": {
+   "type": "image",
+   "asset_id": "experiment_setup",
+   "motion": "push-in",
+   "label": "SCHEMA"
+  },
+  "experiment-02": {
+   "type": "video",
+   "source": "veo:experiment",
+   "veo": {
+    "prompt": "Medium-wide view of a cattail marsh: a realistic model of a coiled rattlesnake sits still on a small wooden platform among reeds. A single black bird with red shoulder patches flies in a wide circle high above the model, several metres away, and never lands, never touches the model and never comes close to it. Static camera, natural overcast daylight, documentary style",
+    "seconds": 7
+   }
+  },
+  "experiment-03": {
+   "type": "image",
+   "asset_id": "experiment_models",
+   "motion": "push-in",
+   "label": "SCHEMA"
+  },
+  "gopher-01": {
+   "type": "external-image",
+   "source": "commons:File:USFWS Gopher snake (19151013815).jpg",
+   "caption": "Gopher snake · photo USFWS"
+  },
+  "gopher-04": {
+   "type": "external-image",
+   "source": "commons:File:USFWS Gopher snake (19151013815).jpg",
+   "motion": "pull-out"
+  },
+  "gopher-05": {
+   "type": "external-image",
+   "source": "commons:File:Bullsnake (Pituophis catenifer sayi) - 1.jpg",
+   "motion": "pull-out"
+  },
+  "gopher-06": {
+   "type": "external-image",
+   "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
+   "caption": "And this is a rattlesnake",
+   "motion": "pan-right"
+  },
+  "results-01": {
+   "type": "image",
+   "asset_id": "strike_bars",
+   "motion": "push-in"
+  },
+  "results-02": {
+   "type": "image",
+   "asset_id": "strike_bars",
+   "motion": "pull-out"
+  },
+  "timing-01": {
+   "type": "image",
+   "asset_id": "nest_timing",
+   "motion": "push-in",
+   "label": "SCHEMA"
+  },
+  "squirrels-01": {
+   "type": "external-image",
+   "source": "commons:File:California Ground Squirrel on rock Pebble Beach 2 dllu.jpg",
+   "caption": "California ground squirrel"
+  },
+  "infrared-01": {
+   "type": "image",
+   "asset_id": "pit_organ",
+   "motion": "push-in",
+   "label": "SCHEMA"
+  },
+  "infrared-02": {
+   "type": "external-image",
+   "source": "commons:File:California Ground Squirrel on rock Pebble Beach 2 dllu.jpg",
+   "caption": "California ground squirrel",
+   "motion": "pan-left"
+  },
+  "infrared-03": {
+   "type": "image",
+   "asset_id": "thermal_squirrel",
+   "motion": "push-in",
+   "label": "SCHEMA"
+  },
+  "robot-01": {
+   "type": "image",
+   "asset_id": "robot_squirrel",
+   "motion": "push-in",
+   "label": "SCHEMA"
+  },
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Red-winged blackbird singing (94019).jpg",
+   "caption": "Red-winged blackbird"
+  },
+  "meet-02": {
+   "type": "external-image",
+   "source": "commons:File:Courtship Display, Red-Winged Blackbird (34175006724).jpg",
+   "caption": "Epaulets on display"
+  },
+  "marsh-02": {
+   "type": "external-image",
+   "source": "commons:File:Red-winged blackbird singing (51114282580).jpg",
+   "motion": "pan-left"
+  },
+  "enemies-06": {
+   "type": "external-image",
+   "source": "commons:File:Marsh Wren (Cistothorus palustris) (20163110078).jpg",
+   "caption": "Marsh wren"
+  },
+  "defenders-01": {
+   "type": "external-image",
+   "source": "commons:File:Flying Red Winged Blackbirds 1.jpg",
+   "caption": "Red-wings in flight",
+   "motion": "pan-right"
+  },
+  "enemies-02": {
+   "type": "external-image",
+   "source": "commons:File:CA Ground Squirrel on rock.jpg",
+   "caption": "Ground squirrel"
+  },
+  "gopher-02": {
+   "type": "external-image",
+   "source": "commons:File:Pituophis catenifer sayi 287396115.jpg",
+   "caption": "Gopher snake (bullsnake subspecies)"
+  },
+  "gopher-03": {
+   "type": "external-image",
+   "source": "commons:File:Bullsnake (Pituophis catenifer sayi).jpg",
+   "motion": "pan-left"
+  },
+  "mystery-03": {
+   "type": "external-image",
+   "source": "commons:File:USFWS Gopher snake (19151013815).jpg",
+   "motion": "pan-left"
+  },
+  "mystery-05": {
+   "type": "external-image",
+   "source": "commons:File:Rattlesnake rattler with centimeter scale.jpg",
+   "caption": "The rattle at the tip of the tail"
+  },
+  "robot-03": {
+   "type": "external-image",
+   "source": "commons:File:Crotalus oreganus concolor 01.jpg",
+   "motion": "pull-out"
+  },
+  "squirrels_choice-01": {
+   "type": "external-image",
+   "source": "commons:File:Pituophis catenifer sayi 287396115.jpg",
+   "caption": "Gopher snake",
+   "motion": "pull-out"
+  },
+  "squirrels_choice-02": {
+   "type": "external-image",
+   "source": "commons:File:2018-05-21 USA, CA, Pacific Grove DSC 5242 DxO.jpg",
+   "caption": "California ground squirrel"
+  },
+  "squirrels_choice-03": {
+   "type": "external-image",
+   "source": "commons:File:CA Ground Squirrel on rock.jpg",
+   "motion": "pan-left"
+  },
+  "why_risk-03": {
+   "type": "external-image",
+   "source": "commons:File:Crotalus oreganus oreganus 448009988.jpg",
+   "motion": "pull-out"
+  },
+  "squirrels-03": {
+   "type": "external-image",
+   "source": "commons:File:California ground squirrel at Point Lobos.jpg",
+   "motion": "pull-out"
+  },
+  "finale-02": {
+   "type": "external-image",
+   "source": "commons:File:Courtship Display, Red-Winged Blackbird (34175006724).jpg",
+   "motion": "pan-left"
+  },
+  "finale-08": {
+   "type": "external-image",
+   "source": "commons:File:Red-winged blackbird singing (63493).jpg",
+   "motion": "pull-out"
+  }
+ },
+ "picks": {
+  "hook_question-02": "pix:400",
+  "hook_question-03": "pix:28809",
+  "hook_question-04": "pix:180929",
+  "hook_question-05": "pix:31876",
+  "meet-03": "pix:209749",
+  "meet-04": "pix:204337",
+  "meet-05": "pix:9819",
+  "meet-06": "pix:346590",
+  "marsh-01": "pix:211725",
+  "marsh-04": "pix:342307",
+  "defenders-02": "pix:300126",
+  "defenders-03": "pix:239034",
+  "enemies-07": "pix:111135",
+  "enemies-08": "pix:121372",
+  "team-01": "pix:184005",
+  "team-02": "pix:180757",
+  "team-03": "pix:346583",
+  "experiment-05": "pix:81451",
+  "experiment-06": "pix:929",
+  "experiment-07": "pix:248485",
+  "swoop-01": "pix:179860",
+  "swoop-02": "pix:209750",
+  "swoop-03": "pix:104852",
+  "timing-02": "pix:40263",
+  "timing-03": "pix:72525",
+  "why_risk-01": "pix:938",
+  "why_risk-02": "pix:379274",
+  "why_risk-04": "pix:153530",
+  "mystery-01": "pix:141781",
+  "mystery-02": "pix:218933",
+  "mystery-04": "pix:233907",
+  "mystery-06": "pix:260010",
+  "mystery-07": "pix:346586",
+  "robot-02": "pix:379273",
+  "finale-01": "pix:331588",
+  "finale-03": "pix:4378",
+  "finale-04": "pix:64679",
+  "finale-06": "pix:188805",
+  "finale-07": "pix:323231",
+  "enemies-01": "pix:185456",
+  "experiment-04": "pix:180930",
+  "marsh-03": "pix:346587",
+  "squirrels-02": "pix:3352",
+  "finale-05": "pix:218929"
+ },
+ "scenes": {
+  "hook": {
+   "queries": [
+    "blackbird marsh",
+    "red-winged blackbird"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "More than eighty strikes",
+     "data": {
+      "value": "80+",
+      "group": false,
+      "label": "strikes"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "In the whole experiment",
+     "data": {
+      "value": "1",
+      "group": false,
+      "label": "strike"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "rattlesnake",
+    "red-winged blackbird",
+    "blackbird flying",
+    "marsh sunrise"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "almost certainly never seen",
+     "data": {
+      "text": "Rattlesnakes almost gone here since the 1800s"
+     }
+    }
+   ]
+  },
+  "meet": {
+   "queries": [
+    "red-winged blackbird",
+    "blackbird singing",
+    "blackbird reeds",
+    "blackbird flock",
+    "blackbird"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Meet the red-winged blackbird",
+     "data": {
+      "text": "Red-winged blackbird",
+      "sub": "Agelaius phoeniceus"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "around one hundred and fifty million",
+     "data": {
+      "value": "≈150 million",
+      "group": false,
+      "label": "birds"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "up to a month later",
+     "data": {
+      "text": "Females arrive up to a month after the males"
+     }
+    }
+   ]
+  },
+  "marsh": {
+   "queries": [
+    "cattail marsh",
+    "reeds wetland",
+    "blackbird reeds"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "among the reeds and cattails",
+     "data": {
+      "text": "Marshes · cattails · reeds"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The females tend to choose",
+     "data": {
+      "text": "Females choose the brightest epaulets"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "Up to fifteen females",
+     "data": {
+      "value": "up to 15",
+      "group": false,
+      "label": "females per male"
+     }
+    }
+   ]
+  },
+  "defenders": {
+   "queries": [
+    "blackbird flying",
+    "bird chasing",
+    "horses meadow"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "up to a quarter of his day",
+     "data": {
+      "text": "Up to ¼ of the day guarding the territory"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "even a horse",
+     "data": {
+      "text": "They dive-bomb even horses"
+     }
+    }
+   ]
+  },
+  "enemies": {
+   "queries": [
+    "jay bird",
+    "ground squirrel",
+    "wren",
+    "snake grass",
+    "bird nest eggs"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "A nest has plenty of enemies",
+     "data": {
+      "text": "Jays · ground squirrels · cowbirds · snakes"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The little yellow warbler",
+     "data": {
+      "text": "Yellow warblers warn of cowbirds"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "marsh wrens",
+     "data": {
+      "text": "Marsh wrens puncture eggs",
+      "sub": "females clump their nests together"
+     }
+    }
+   ]
+  },
+  "oregon": {
+   "queries": [
+    "oregon mountains",
+    "mountain meadow"
+   ],
+   "overlays": []
+  },
+  "team": {
+   "queries": [
+    "red-winged blackbird",
+    "marsh sunrise"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Biologist Shelby Lawson",
+     "data": {
+      "text": "Shelby Lawson · Oregon State University"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Their results came out",
+     "data": {
+      "text": "Behavioral Ecology · 2026"
+     }
+    }
+   ]
+  },
+  "experiment": {
+   "queries": [
+    "bird nest chicks",
+    "blackbird reeds",
+    "cattail marsh"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "They tested dozens of nests",
+     "data": {
+      "text": "Dozens of nests",
+      "sub": "½ with eggs · ½ with chicks"
+     }
+    }
+   ]
+  },
+  "gopher": {
+   "queries": [
+    "snake grass",
+    "snake"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "a big snake with no venom",
+     "data": {
+      "text": "Gopher snake: no venom",
+      "sub": "up to about 6 feet in the Pacific Northwest"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "It hunts rodents",
+     "data": {
+      "text": "Rodents, lizards, birds"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "it coils up",
+     "data": {
+      "text": "Hisses, flattens its head, vibrates its tail"
+     }
+    }
+   ]
+  },
+  "results": {
+   "queries": [
+    "red-winged blackbird"
+   ]
+  },
+  "swoop": {
+   "queries": [
+    "blackbird flying",
+    "bird flying marsh",
+    "bird diving"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "But at the very last moment",
+     "data": {
+      "text": "They dive, but never touch"
+     }
+    }
+   ]
+  },
+  "timing": {
+   "queries": [
+    "bird nest chicks",
+    "bird nest eggs"
+   ],
+   "overlays": []
+  },
+  "why_risk": {
+   "queries": [
+    "bird feeding chicks",
+    "rattlesnake rattle",
+    "blackbird"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "parental investment",
+     "data": {
+      "text": "Parental investment theory"
+     }
+    }
+   ]
+  },
+  "mystery": {
+   "queries": [
+    "blackbird singing",
+    "rattlesnake",
+    "blackbird flock",
+    "marsh sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Lawson is honest about it",
+     "data": {
+      "text": "Lawson: \"we don't know yet\"",
+      "sub": "recognizing danger? or the rattle, the body shape?"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "it will avoid that food",
+     "data": {
+      "text": "They avoid food that made a companion sick"
+     }
+    }
+   ]
+  },
+  "squirrels": {
+   "queries": [
+    "ground squirrel",
+    "squirrel tail"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "California ground squirrel",
+     "data": {
+      "text": "California ground squirrel"
+     }
+    }
+   ]
+  },
+  "infrared": {
+   "queries": [
+    "rattlesnake"
+   ],
+   "overlays": []
+  },
+  "robot": {
+   "queries": [
+    "rattlesnake",
+    "ground squirrel"
+   ],
+   "overlays": []
+  },
+  "squirrels_choice": {
+   "queries": [
+    "ground squirrel",
+    "squirrel meadow"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "In front of a gopher snake",
+     "data": {
+      "text": "No tail heating for a gopher snake"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "can even neutralize rattlesnake venom",
+     "data": {
+      "text": "They can neutralize rattlesnake venom"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "marsh sunrise",
+    "blackbird singing",
+    "cattail marsh",
+    "red-winged blackbird",
+    "wetland birds",
+    "blackbird reeds"
+   ]
+  }
+ }
+}

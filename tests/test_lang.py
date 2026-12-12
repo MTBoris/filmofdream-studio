@@ -22,7 +22,7 @@ def test_english_episode(tmp_path):
 def test_existing_episodes_stay_russian():
     root = os.path.join(os.path.dirname(__file__), "..", "episodes")
     for d in sorted(os.listdir(root)):
-        if d[:3].isdigit() and int(d[:3]) <= 17:
+        if d[:3].isdigit() and int(d[:3]) <= 17 and not d.endswith("-en"):   # NNN-name-en = English remake
             assert lang.code_of(os.path.join(root, d)) == "ru", d
 
 
@@ -34,3 +34,10 @@ def test_narration_language_switch(tmp_path, tmp_path_factory, monkeypatch):
     assert na.VOICE == "en-US-AndrewNeural" and 'xml:lang="en-US"' in na.build_ssml("Hello.") and not st["stress_marks"]
     na.use_language(str(tmp_path_factory.mktemp("ru_ep")))
     assert na.VOICE == "ru-RU-DmitryNeural" and 'xml:lang="ru-RU"' in na.build_ssml("Привет.")
+
+
+def test_english_remakes_are_english():
+    root = os.path.join(os.path.dirname(__file__), "..", "episodes")
+    for d in sorted(os.listdir(root)):
+        if d.endswith("-en"):
+            assert lang.code_of(os.path.join(root, d)) == "en", d
