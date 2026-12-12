@@ -1,4 +1,4 @@
-"""Narrate an episode with Azure Neural TTS (channel voice: ru-RU-DmitryNeural).
+"""Narrate an episode with Azure Neural TTS (voice from meta.json "language": ru-RU-DmitryNeural / en-US-AndrewNeural).
 
 python scripts/narrate_azure.py EPISODE_DIR   -> out/narration.wav (48 kHz) + out/timeline.json + out/ssml_log.txt
 
@@ -30,8 +30,22 @@ def parse(ep):
         l["idx"] = n
     return items, lines
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lang as _lang  # noqa: E402
+
 VOICE = os.environ.get("VOICE", "ru-RU-DmitryNeural")
 RATE = os.environ.get("RATE", "-5%")
+XML_LANG = "ru-RU"
+
+
+def use_language(ep):
+    """Set voice / rate / SSML language from the episode's meta.json (VOICE / RATE env still win)."""
+    global VOICE, RATE, XML_LANG
+    st = _lang.settings(ep)
+    VOICE = os.environ.get("VOICE") or st["voice"]
+    RATE = os.environ.get("RATE") or st["rate"]
+    XML_LANG = st["xml_lang"]
+    return st
 LEX = {k: v for k, v in json.load(open("voices/pronunciations.json", encoding="utf-8")).items() if not k.startswith("_")}
 
 VOW = "аоуыэяёюие"
@@ -100,7 +114,7 @@ def to_ssml(text):
 
 
 def build_ssml(inner_ssml):
-    return (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ru-RU">'
+    return (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{XML_LANG}">'
             f'<voice name="{VOICE}"><prosody rate="{RATE}">{inner_ssml}</prosody></voice></speak>')
 
 
@@ -195,8 +209,11 @@ def check_homographs(lines):
 
 def main(ep):
     import numpy as np
+    st = use_language(ep)
+    print(f"language {st['code']}: voice {VOICE}, rate {RATE}", flush=True)
     items, lines = parse(ep)
-    check_homographs(lines)  # always on the whole text
+    if st["stress_marks"]:
+        check_homographs(lines)  # always on the whole text (Russian only)
     only = [x.strip() for x in os.environ.get("ONLY_SCENES", "").split(",") if x.strip()]
     if only:  # scene preview: narrate just these scenes
         keep, on = [], False

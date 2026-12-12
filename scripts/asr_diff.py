@@ -112,10 +112,10 @@ def align(ref, hyp):
     return diffs, len(a)
 
 
-def transcribe(audio, model="small"):
+def transcribe(audio, model="small", language="ru"):
     from faster_whisper import WhisperModel
     m = WhisperModel(model, device="cpu", compute_type="int8")
-    segs, _ = m.transcribe(audio, language="ru", word_timestamps=True, beam_size=5, vad_filter=False,
+    segs, _ = m.transcribe(audio, language=language, word_timestamps=True, beam_size=5, vad_filter=False,
                            condition_on_previous_text=False)
     words = []
     for s in segs:
@@ -169,7 +169,9 @@ def main(argv):
     if len(argv) != 3:
         sys.exit(__doc__)
     audio, ep, out = argv
-    hyp = transcribe(audio, model)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import lang
+    hyp = transcribe(audio, model, lang.settings(ep)["whisper"])
     diffs, nref = align(narration_words(ep), hyp)
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     open(out, "w", encoding="utf-8").write(report(diffs, nref, audio, model))
