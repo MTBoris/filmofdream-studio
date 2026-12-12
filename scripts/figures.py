@@ -44,7 +44,46 @@ def background(top=(16, 29, 43), bottom=(8, 14, 22), vignette=0.55, seed=1):
     return Image.fromarray(np.clip(img, 0, 255).astype(np.uint8), "RGB")
 
 
+LANG = "ru"   # set from the episode's meta.json "language" in --episode mode (scripts/lang.py)
+# English text of the figures, keyed by the Russian text (English remakes of 001-017, Boris 2026-12-12)
+EN = {
+    # 012 blackbirds and rattlesnakes
+    "Каскадные горы": "Cascade Range", "западный": "western", "Орегон": "Oregon", "ОРЕГОН": "OREGON",
+    "Западнее Каскадных гор": "West of the Cascades", "гремучие змеи почти истреблены в XIX веке": "rattlesnakes almost wiped out in the 1800s",
+    "карта: Natural Earth; линия гор приблизительная": "map: Natural Earth; mountain line approximate", "карта: Natural Earth": "map: Natural Earth",
+    "США · штат Орегон": "USA · State of Oregon",
+    "Опыт: модель хищника у гнезда": "The experiment: a predator model near the nest", "несколько метров": "a few meters",
+    "гнездо": "nest", "неподвижная модель": "motionless model", "схема; расстояния и размеры условные": "schema; distances and sizes not to scale",
+    "Какие модели ставили у гнёзд": "The models placed near the nests", "гремучая змея": "rattlesnake", "гоферова змея": "gopher snake",
+    "сойка": "scrub jay", "суслик": "ground squirrel", "коровья птица": "cowbird", "певчая мелоспиза": "song sparrow",
+    "контроль: гнёздам не угрожает": "control: no threat to nests", "значки условные; в опыте были правдоподобные модели": "icons only; the experiment used lifelike models",
+    "Сколько раз трупиалы ударили модель": "How many times the blackbirds struck", "80+ ударов": "80+ strikes", "1 удар": "1 strike",
+    "Lawson et al., Behavioral Ecology, 2026 · западный Орегон": "Lawson et al., Behavioral Ecology, 2026 · western Oregon",
+    "Яйца или птенцы": "Eggs or chicks", "яйца": "eggs", "0 ударов по змеям": "0 strikes at snakes",
+    "только отвлекают и прогоняют": "only distract and drive away", "птенцы": "chicks", "настоящие атаки": "real attacks",
+    "часто помогают соседи": "neighbors often join in", "схема": "schema",
+    "Термоямки гремучей змеи": "A rattlesnake's heat-sensing pits", "термоямка": "heat pit", "между глазом и ноздрёй": "between the eye and the nostril",
+    "глаз": "eye", "ноздря": "nostril", "схема; ямки чувствуют тепло — «видят» в инфракрасном свете": 'schema; the pits sense heat, "seeing" in infrared',
+    "Так змея может «видеть» суслика": 'How a snake may "see" a ground squirrel', "тёплый хвост": "warm tail", "теплее": "warmer",
+    "холоднее": "cooler", "схема в ложных цветах, не съёмка тепловизором": "false-colour schema, not a thermal camera image",
+    "Робот-суслик · 2007": "Robot squirrel · 2007", "Калифорнийский университет в Дейвисе": "University of California, Davis",
+    "тёплый машущий хвост": "warm, waving tail", "змеи становились осторожнее:": "the snakes became more cautious:",
+    "• дольше в кольце": "• stayed coiled longer", "• оборонительная поза": "• defensive posture", "• треск гремучки": "• rattling",
+    "схема; Rundus et al., PNAS, 2007": "schema; Rundus et al., PNAS, 2007",
+}
+
+
+def tr(s):
+    """Text of a figure in the episode language; an English figure never shows Cyrillic (stops instead)."""
+    if LANG == "ru" or not any("\u0400" <= ch <= "\u04ff" for ch in s):
+        return s
+    if s not in EN:
+        raise SystemExit(f"figures.py: no English text for {s!r} - add it to EN")
+    return EN[s]
+
+
 def ctext(d, xy, s, f, fill, anchor="mm", spacing=0):
+    s = tr(s)
     if spacing:
         total = sum(d.textlength(ch, font=f) for ch in s) + spacing * (len(s) - 1)
         x = xy[0] - total / 2 if anchor[0] == "m" else xy[0]
@@ -923,7 +962,7 @@ def oregon_map(p):
             x, y = P(lon, lat)
             d.polygon([(x - 22, y + 14), (x, y - 26), (x + 22, y + 14)], fill=(*C["text"], 255), outline=(*C["deep"], 255))
         lx, ly = P(-122.05, 43.40)
-        d.text((lx + 50, ly), "Каскадные горы", font=font("sans_bold", 46), fill=C["deep"], anchor="lm")
+        d.text((lx + 50, ly), tr("Каскадные горы"), font=font("sans_bold", 46), fill=C["deep"], anchor="lm")
         wx, wy = P(-122.95, 44.3)
         ctext(d, (wx, wy - 34), "западный", font("sans_bold", 42), C["deep"])
         ctext(d, (wx, wy + 16), "Орегон", font("sans_bold", 42), C["deep"])
@@ -932,12 +971,12 @@ def oregon_map(p):
         d.rectangle([0, 0, W, 200], fill=(16, 29, 43, 215))
         _title(d, "Западнее Каскадных гор", 100)
         ctext(d, (W / 2, 160), "гремучие змеи почти истреблены в XIX веке", font("sans", 36), C["muted"])
-        d.text((W - 90, 40), "карта: Natural Earth; линия гор приблизительная", font=font("sans", 24), fill=C["muted"], anchor="rt")
+        d.text((W - 90, 40), tr("карта: Natural Earth; линия гор приблизительная"), font=font("sans", 24), fill=C["muted"], anchor="rt")
     else:
         ox_, oy_ = P(-120.6, 43.9)
         ctext(d, (ox_, oy_), "ОРЕГОН", font("sans_bold", 34), C["deep"])
         _title(d, "США · штат Орегон", 100)
-        d.text((W - 90, 40), "карта: Natural Earth", font=font("sans", 24), fill=C["muted"], anchor="rt")
+        d.text((W - 90, 40), tr("карта: Natural Earth"), font=font("sans", 24), fill=C["muted"], anchor="rt")
     return img
 
 
@@ -1092,12 +1131,12 @@ def thermal_squirrel(p):
     img.paste(glow, (0, 0), glow)
     d = ImageDraw.Draw(img, "RGBA")
     _title(d, "Так змея может «видеть» суслика", 100)
-    d.text((1260, 300), "тёплый хвост", font=font("sans_bold", 50), fill=(255, 230, 80), anchor="lm")
+    d.text((1260, 300), tr("тёплый хвост"), font=font("sans_bold", 50), fill=(255, 230, 80), anchor="lm")
     bar = [(80, 40, 140), (200, 40, 120), (255, 120, 40), (255, 230, 80)]
     for i, col in enumerate(bar):
         d.rectangle([1640, 860 - i * 60, 1700, 920 - i * 60], fill=col)
-    d.text((1720, 680), "теплее", font=font("sans", 30), fill=C["text"], anchor="lm")
-    d.text((1720, 890), "холоднее", font=font("sans", 30), fill=C["text"], anchor="lm")
+    d.text((1720, 680), tr("теплее"), font=font("sans", 30), fill=C["text"], anchor="lm")
+    d.text((1720, 890), tr("холоднее"), font=font("sans", 30), fill=C["text"], anchor="lm")
     _note(d, "схема в ложных цветах, не съёмка тепловизором")
     return img
 
@@ -1112,10 +1151,10 @@ def robot_squirrel(p):
     for k in range(3):   # waving marks
         d.arc([260 - 40 * k, 220 - 40 * k, 520 + 40 * k, 480 + 40 * k], 200, 250, fill=(*C["accent"], 220), width=5)
     d.rounded_rectangle([450, 780, 790, 830], radius=10, fill=(70, 80, 90, 255))
-    d.text((1100, 420), "тёплый машущий хвост", font=font("sans_bold", 46), fill=C["accent"], anchor="lm")
-    d.text((1100, 520), "змеи становились осторожнее:", font=font("sans", 38), fill=C["text"], anchor="lm")
+    d.text((1100, 420), tr("тёплый машущий хвост"), font=font("sans_bold", 46), fill=C["accent"], anchor="lm")
+    d.text((1100, 520), tr("змеи становились осторожнее:"), font=font("sans", 38), fill=C["text"], anchor="lm")
     for i, s in enumerate(("дольше в кольце", "оборонительная поза", "треск гремучки")):
-        d.text((1130, 590 + i * 60), "• " + s, font=font("sans", 38), fill=C["text"], anchor="lm")
+        d.text((1130, 590 + i * 60), tr("• " + s), font=font("sans", 38), fill=C["text"], anchor="lm")
     _note(d, "схема; Rundus et al., PNAS, 2007")
     return img
 
@@ -1445,6 +1484,10 @@ def make(name, out, **params):
 def main(argv):
     if len(argv) == 2 and argv[0] == "--episode":
         ep = argv[1]
+        global LANG
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import lang
+        LANG = lang.code_of(ep)
         spec = json.load(open(os.path.join(ep, "figures.json"), encoding="utf-8"))
         os.makedirs(os.path.join(ep, "assets"), exist_ok=True)
         for aid, f in spec.items():
