@@ -651,6 +651,9 @@ def cmd_fetch(sb_path, stockdir):
         h = hits[0]
         if pid in blocklist():
             sys.exit(f"{s['id']}: pix:{pid} is on the blocklist ({blocklist()[pid]}) - pick another clip")
+        bad = [b for b in BAD if b in h.get("tags", "").lower()]
+        if bad:   # a hand pick from the pool skips the candidate filter (017: pix:307220 «ai generated» was picked)
+            sys.exit(f"{s['id']}: pix:{pid} is tagged {', '.join(bad)} (AI/CGI stock is not allowed) - pick another clip")
         r = rendition(h)
         if not r:
             sys.exit(f"{s['id']}: pix:{pid} has no 1280+ wide rendition")
