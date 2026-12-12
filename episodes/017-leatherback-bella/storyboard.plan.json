@@ -1,0 +1,703 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 017 (leatherback turtles in Ecuador).",
+ "stock_profile": "sea-turtles",
+ "max_shot": 7.0,
+ "fallback": [
+  "sea turtle",
+  "turtle underwater",
+  "ocean waves",
+  "beach",
+  "jellyfish",
+  "ocean",
+  "sea",
+  "waves",
+  "sand",
+  "sunset sea",
+  "underwater"
+ ],
+ "scenes": {
+  "hook": {
+   "queries": [
+    "beach night",
+    "ocean waves night",
+    "sea turtle",
+    "moon sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Январь",
+     "data": {
+      "text": "Январь 2026 · пляж Крусита",
+      "sub": "побережье Эквадора"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "уличные",
+     "data": {
+      "text": "Фонари сбили её с пути",
+      "sub": "первая попытка не удалась"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "beach sand waves",
+    "sea turtle swimming",
+    "turtle ocean",
+    "ocean sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "сорок",
+     "data": {
+      "text": "47 яиц",
+      "sub": "через две ночи, на участке потише"
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "Обычно",
+     "data": {
+      "title": "Где гнездятся восточные кожистые черепахи",
+      "center": [
+       6.0,
+       -88.0
+      ],
+      "span_km": 2600,
+      "borders": true,
+      "marker": {
+       "lat": -0.85,
+       "lon": -80.53,
+       "label": "Крусита, Эквадор"
+      },
+      "areas": [
+       {
+        "lat": 17.5,
+        "lon": -101.5,
+        "label": "МЕКСИКА"
+       },
+       {
+        "lat": 10.2,
+        "lon": -84.0,
+        "label": "КОСТА-РИКА"
+       },
+       {
+        "lat": -1.5,
+        "lon": -78.3,
+        "label": "ЭКВАДОР"
+       },
+       {
+        "lat": 4.0,
+        "lon": -92.0,
+        "label": "ТИХИЙ ОКЕАН"
+       }
+      ],
+      "lines": [
+       {
+        "points": [
+         [
+          10.3,
+          -85.9
+         ],
+         [
+          0.5,
+          -81.5
+         ],
+         [
+          -0.85,
+          -80.53
+         ]
+        ],
+        "label": "> 1600 км",
+        "label_at": [
+         5.0,
+         -86.5
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "giant": {
+   "queries": [
+    "sea turtle",
+    "turtle beach",
+    "turtle swimming"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "самая крупная",
+     "data": {
+      "text": "Кожистая черепаха",
+      "sub": "Dermochelys coriacea · крупнейшая из живущих черепах"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "весят",
+     "data": {
+      "value": "907",
+      "unit": "кг",
+      "label": "до",
+      "note": "длина — почти 2 м"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "семью",
+     "data": {
+      "text": "Нет твёрдого панциря",
+      "sub": "кожа как резина · 7 продольных гребней"
+     }
+    }
+   ]
+  },
+  "diver": {
+   "queries": [
+    "sea turtle underwater",
+    "deep blue ocean",
+    "underwater light rays",
+    "turtle swimming"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "тысячу двести",
+     "data": {
+      "value": "≈ 1200",
+      "unit": "м",
+      "label": "глубина ныряния",
+      "note": "без вдоха — до 85 минут"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "теплее",
+     "data": {
+      "text": "Теплее воды вокруг",
+      "sub": "по оценкам — до ≈ 18 °C"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "ареал",
+     "data": {
+      "text": "Самый большой ареал среди рептилий",
+      "sub": "от тропиков до Канады"
+     }
+    }
+   ]
+  },
+  "jelly": {
+   "queries": [
+    "jellyfish",
+    "jellyfish underwater",
+    "salp",
+    "jellyfish ocean"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "медузами",
+     "data": {
+      "text": "Еда — медузы и сальпы"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "почти три четверти",
+     "data": {
+      "value": "≈ 3/4",
+      "label": "своего веса в день",
+      "note": "одна из оценок · медуза ≈ на 95 % вода"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "шипы",
+     "data": {
+      "text": "Шипы в горле",
+      "sub": "чтобы добыча не выскользнула"
+     }
+    }
+   ]
+  },
+  "travel": {
+   "queries": [
+    "open ocean",
+    "ocean waves",
+    "sea turtle swimming",
+    "ocean horizon"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "шестнадцати тысяч",
+     "data": {
+      "value": "16 000+",
+      "unit": "км",
+      "label": "за год",
+      "note": "у некоторых черепах"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "одиннадцать тысяч",
+     "data": {
+      "text": "≈ 11 000 км через Тихий океан",
+      "sub": "у западных черепах · до года пути"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "уплывают на юг",
+     "data": {
+      "text": "После гнездования — на юг",
+      "sub": "к холодной глубинной воде"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Британской Колумбии",
+     "data": {
+      "text": "Больше 150 встреч у Британской Колумбии",
+      "sub": "Канада · с 1931 года"
+     }
+    }
+   ]
+  },
+  "nesting": {
+   "queries": [
+    "turtle eggs",
+    "turtle nest beach",
+    "sand beach",
+    "beach night"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-timeline",
+     "cue": "Каждые",
+     "data": {
+      "events": [
+       {
+        "date": "2–4 года",
+        "event": "между сезонами",
+        "cue": "Каждые"
+       },
+       {
+        "date": "8–12 дней",
+        "event": "между кладками",
+        "cue": "За сезон"
+       },
+       {
+        "date": "≈ 100",
+        "event": "яиц в кладке",
+        "cue": "сотни"
+       },
+       {
+        "date": "≈ 2 мес.",
+        "event": "в песке",
+        "cue": "два месяца"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "температуры песка",
+     "data": {
+      "text": "Температура песка",
+      "sub": "меняет соотношение самцов и самок"
+     }
+    }
+   ]
+  },
+  "lights": {
+   "queries": [
+    "baby turtles",
+    "turtle hatchling",
+    "baby sea turtle beach",
+    "street lamp night sea",
+    "beach night lights"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "самую светлую",
+     "data": {
+      "text": "Ползут в самую светлую сторону",
+      "sub": "на диком пляже — к небу над морем"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "фонарь",
+     "data": {
+      "text": "Фонарь ярче моря",
+      "sub": "малыши ползут к нему"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "отпугивает",
+     "data": {
+      "text": "Свет отпугивает и самок"
+     }
+    }
+   ]
+  },
+  "decline": {
+   "queries": [
+    "beach sunset",
+    "ocean waves sunset",
+    "sea turtle",
+    "empty beach"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "трудные",
+     "data": {
+      "value": "−90 %",
+      "label": "с 1980-х",
+      "note": "восточная часть Тихого океана"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "национальном парке",
+     "data": {
+      "text": "Лас-Баулас, Коста-Рика",
+      "sub": "конец 1980-х: > 1000 гнездований · теперь: ≤ 20"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Причины",
+     "data": {
+      "text": "Снасти, пластик, суда, сбор яиц",
+      "sub": "и разрушенные пляжи"
+     }
+    }
+   ]
+  },
+  "ecuador": {
+   "queries": [
+    "ecuador beach",
+    "pacific coast",
+    "beach waves",
+    "sea turtle swimming",
+    "ocean coast"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "статья",
+     "data": {
+      "text": "Chelonian Conservation and Biology",
+      "sub": "19 октября 2026"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Хуан",
+     "data": {
+      "text": "Хуан Хосе Алава",
+      "sub": "Университет Саймона Фрейзера (Канада) · 21 автор"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "сорок пять",
+     "data": {
+      "text": "Больше 45 лет записей",
+      "sub": "встречи, гнёзда, вылупление"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "рекордное",
+     "data": {
+      "text": "Рекорд гнёзд: сезон 2025–26",
+      "sub": "несколько пляжей Эквадора"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "примерно столько",
+     "data": {
+      "text": "Гнёзда не хуже северных",
+      "sub": "некоторые — даже лучше обычного"
+     }
+    }
+   ]
+  },
+  "bella": {
+   "queries": [
+    "baby turtles",
+    "turtle hatchling",
+    "sea turtle",
+    "beach sand"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Белла",
+     "data": {
+      "text": "Белла",
+      "sub": "помечена учёными"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "четыре или пять",
+     "data": {
+      "text": "4–5 гнёзд за 2026 год",
+      "sub": "одно — на месте, остальные — в питомник Сан-Хасинто"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "сто тридцать четыре",
+     "data": {
+      "value": "134 / 146",
+      "label": "черепашки из яиц",
+      "note": "91,8 % — почти 92 %"
+     }
+    }
+   ]
+  },
+  "why": {
+   "queries": [
+    "ocean waves",
+    "pacific ocean",
+    "sea turtle swimming",
+    "ocean horizon"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "закономерность",
+     "data": {
+      "text": "Ла-Нинья: вода прохладнее",
+      "sub": "в эти годы гнёзд больше"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "приспосабливаются",
+     "data": {
+      "text": "ГИПОТЕЗА",
+      "sub": "черепахи ищут берега попрохладнее"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "четыре года",
+     "data": {
+      "text": "≈ раз в 4 года?",
+      "sub": "данных пока мало"
+     }
+    }
+   ]
+  },
+  "panama": {
+   "queries": [
+    "tropical coast",
+    "beach waves",
+    "jungle coast"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "августе",
+     "data": {
+      "text": "Дарьен, Панама · август 2026",
+      "sub": "3 самки · 178 яиц · впервые почти за 10 лет"
+     }
+    }
+   ]
+  },
+  "hope": {
+   "queries": [
+    "beach sunrise",
+    "baby turtles sea",
+    "turtle hatchling",
+    "ocean waves"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "надеждой",
+     "data": {
+      "text": "«Новая надежда»",
+      "sub": "Хуан Хосе Алава"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "выключить",
+     "data": {
+      "text": "Свет с пляжа — выключить или прикрыть",
+      "sub": "на время сезона гнёзд"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "sea turtle swimming",
+    "baby turtles sea",
+    "ocean sunset",
+    "beach night",
+    "turtle ocean"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "сто тридцать четыре",
+     "data": {
+      "text": "134 черепашки Беллы",
+      "sub": "их путь только начался"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook-03": {
+   "type": "video",
+   "source": "veo:bella_night",
+   "veo": {
+    "prompt": "Night on a wide sandy Pacific beach, a huge dark leatherback sea turtle slowly crawls out of the surf, behind the beach a row of orange street lamps glows and casts glare over the sand, the turtle turns toward the lights, gentle waves, no people, documentary style, slow camera drift",
+    "seconds": 7
+   }
+  },
+  "hook-05": {
+   "type": "external-image",
+   "source": "commons:File:Leatherback Turtle Nesting at San Miguel Beach.JPG",
+   "motion": "pan-left"
+  },
+  "hook_question-02": {
+   "type": "external-image",
+   "source": "commons:File:Leatherback Turtle Nesting.JPG",
+   "motion": "push-in"
+  },
+  "giant-02": {
+   "type": "external-image",
+   "source": "commons:File:Leatherback turtlle nesting dermochelys coriacea.jpg",
+   "motion": "push-in",
+   "caption": "Кожистая черепаха (USFWS)"
+  },
+  "giant-03": {
+   "type": "external-image",
+   "source": "commons:File:Close up of dermochelys coriacea leatherback turtle.jpg",
+   "motion": "push-in"
+  },
+  "giant-05": {
+   "type": "external-image",
+   "source": "commons:File:Leatherback Turtle near Galibi.jpg",
+   "motion": "pan-right"
+  },
+  "jelly-02": {
+   "type": "external-image",
+   "source": "commons:File:Jellyfish (55064233378).jpg",
+   "motion": "push-in"
+  },
+  "jelly-04": {
+   "type": "external-image",
+   "source": "commons:File:Jellyfish - Flickr - NOAA Ocean Exploration ^ Research.jpg",
+   "motion": "pan-left"
+  },
+  "nesting-01": {
+   "type": "external-image",
+   "source": "commons:File:Leatherback Sea Turtle (Dermochelys coriacea) (10628948135).jpg",
+   "motion": "pan-left"
+  },
+  "nesting-02": {
+   "type": "external-image",
+   "source": "commons:File:Leatherback Sea Turtle (Dermochelys coriacea) (10630312543).jpg",
+   "motion": "push-in"
+  },
+  "nesting-04": {
+   "type": "external-image",
+   "source": "commons:File:Dermochelys coriacea Leatherback Turtle returning to the sea after laying - panoramio.jpg",
+   "motion": "push-in"
+  },
+  "lights-01": {
+   "type": "external-image",
+   "source": "commons:File:Sea turtle hatchling making its way to the ocean near South Beach Road (51353193479).jpg",
+   "motion": "push-in"
+  },
+  "lights-02": {
+   "type": "external-image",
+   "source": "commons:File:Baby Green Sea Turtle.jpg",
+   "motion": "push-in"
+  },
+  "decline-01": {
+   "type": "external-image",
+   "source": "commons:File:Playa Grande Sonnenuntergang.jpg",
+   "motion": "pan-right"
+  },
+  "decline-03": {
+   "type": "video",
+   "source": "veo:baulas_1980s",
+   "veo": {
+    "prompt": "Night on a tropical Pacific beach in the late 1980s under a full moon, dozens of large dark leatherback sea turtles crawling up the sand and digging nests at the edge of dry forest, no people, no buildings, documentary style, slow aerial drift",
+    "seconds": 7
+   }
+  },
+  "decline-05": {
+   "type": "external-image",
+   "source": "commons:File:Parque Nacional Marino Las Baulas CRC 07 2009 6270.jpg",
+   "motion": "pan-left",
+   "caption": "Лас-Баулас, Коста-Рика"
+  },
+  "ecuador-01": {
+   "type": "external-image",
+   "source": "commons:File:STS007-21-1096 - View of Ecuador.jpg",
+   "motion": "push-in",
+   "caption": "Побережье Эквадора из космоса (NASA, 1983)"
+  },
+  "ecuador-03": {
+   "type": "external-image",
+   "source": "commons:File:Crucita, Manabí, Ecuador - panoramio.jpg",
+   "motion": "pan-right",
+   "caption": "Крусита, провинция Манаби"
+  },
+  "ecuador-06": {
+   "type": "external-image",
+   "source": "commons:File:Canoa, Manabí, Ecuador South.JPG",
+   "motion": "pan-left",
+   "caption": "Побережье Манаби, Эквадор"
+  },
+  "bella-05": {
+   "type": "external-image",
+   "source": "commons:File:Leatherback Turtle eggs hatching at Eagle Beach, Aruba (cropped).jpg",
+   "motion": "push-in"
+  },
+  "panama-01": {
+   "type": "external-image",
+   "source": "commons:File:Darien Gap on Pacific Coast of Panama - panoramio (6).jpg",
+   "motion": "pan-right",
+   "caption": "Побережье Дарьена, Панама"
+  },
+  "panama-02": {
+   "type": "external-image",
+   "source": "commons:File:Darien Gap on Pacific Coast of Panama - panoramio (5).jpg",
+   "motion": "push-in"
+  },
+  "panama-03": {
+   "type": "external-image",
+   "source": "commons:File:Darien Gap on Pacific Coast of Panama - panoramio (1).jpg",
+   "motion": "pan-left"
+  }
+ },
+ "picks": {}
+}
