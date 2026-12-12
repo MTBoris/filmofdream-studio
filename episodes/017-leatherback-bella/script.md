@@ -62,7 +62,7 @@
 ## Реконструкции
 | Сцена | Промпт | Сек | Почему нет съёмок |
 |---|---|---|---|
-| hook | Night on a wide sandy Pacific beach, a huge dark leatherback sea turtle slowly crawls out of the surf, behind the beach a row of orange street lamps glows and casts glare over the sand, the turtle turns toward the lights, gentle waves, no people, documentary style, slow camera drift | 7 | ночь Беллы в январе 2026 года никто не снимал |
+| hook | Night on a wide sandy Pacific beach, a huge leatherback sea turtle slowly crawls out of the surf, its back is smooth black leathery skin with white speckles and seven long ridges running from head to tail, no scutes, no hard shell plates, very long front flippers, behind the beach a row of orange street lamps glows and casts glare over the sand, the turtle turns toward the lights, gentle waves, no people, documentary style, slow camera drift | 7 | ночь Беллы в январе 2026 года никто не снимал |
 | decline | Night on a tropical Pacific beach in the late 1980s under a full moon, dozens of large dark leatherback sea turtles crawling up the sand and digging nests at the edge of dry forest, no people, no buildings, documentary style, slow aerial drift | 7 | прошлое: массовые гнездования Лас-Баулас конца 1980-х |
 
 ## Сцены, факты и источники
