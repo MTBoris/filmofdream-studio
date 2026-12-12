@@ -177,3 +177,9 @@ def test_image_pin_rules():
     b = pin_board()
     b["scenes"][0]["shots"][0]["overlay"]["data"] = {"x": 2500, "y": 540}
     assert any("data.x" in e for e in sb2.validate_structure(b)[0])
+
+
+def test_every_stock2_profile_is_accepted_by_sb2():
+    """A new stock profile must be added both in stock2.PROFILES and in sb2.STOCK_PROFILES (017: 'sea-turtles' was refused)."""
+    import stock2
+    assert set(stock2.PROFILES) == set(sb2.STOCK_PROFILES)
