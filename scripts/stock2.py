@@ -256,6 +256,27 @@ TOPIC_PROFILES = {
              "rainforest, swamp clearings, branches, crates, ropes, bananas, savanna allowed; no people/faces, fights/roaring/"
              "chest beating, cages/bars, circus/costumes/toys/King Kong, elephant riding/mahouts/chains, ladders (brand), "
              "dead animals; 16:9, no black bars"),
+    "sea-turtles": dict(   # 017 leatherback turtles in Ecuador: sea turtles, hatchlings, night beaches, waves, jellyfish (no people)
+        allow=set(), vessels=False,
+        forbid={"dead", "death", "kill", "killed", "blood", "bloody", "injured", "wounded", "carcass", "skull", "skeleton",
+                "shell only", "soup", "meat", "food", "cooking", "restaurant", "market", "seafood", "hunt", "hunting", "prey",
+                "predator", "bird", "birds", "seagull", "gull", "frigatebird", "crab", "crabs", "net", "nets", "fishing",
+                "fisherman", "fishing net", "ghost net", "hook", "plastic", "garbage", "trash", "pollution", "litter", "bottle",
+                "aquarium", "zoo", "cage", "tank", "pool", "swimming pool", "pet", "pets", "tortoise", "tortoises",
+                "land turtle", "terrapin", "red-eared", "slider", "pond", "hand", "hands", "holding", "toy", "toys", "cartoon",
+                "3d", "animation", "plush", "costume", "statue", "sculpture", "souvenir", "diver", "divers", "scuba diver",
+                "snorkeler", "snorkeling", "snorkelling", "swimmer", "surfing", "surfer", "kitesurfing", "jet ski", "jetski",
+                "speedboat", "yacht", "cruise", "resort", "hotel", "bungalow", "sunbed", "umbrella", "beach umbrella",
+                "lounger", "flag", "sign", "christmas", "halloween", "horror", "fireworks", "concert", "festival", "party",
+                "wedding", "tsunami", "flood", "disaster", "storm damage", "volcano", "lava", "snow", "winter", "ice"},
+        any={"turtle", "turtles", "sea turtle", "sea turtles", "hatchling", "hatchlings", "baby turtle", "leatherback", "ocean",
+             "sea", "beach", "sand", "waves", "wave", "surf", "shore", "coast", "night", "moon", "moonlight", "dusk", "dawn",
+             "sunrise", "sunset", "horizon", "jellyfish", "medusa", "salp", "underwater", "deep", "blue", "lamp", "street lamp",
+             "streetlight", "lights", "pacific"},
+        note="Sea turtles: sea turtles underwater and on sand, hatchlings crawling to the sea, night and dawn beaches, waves, "
+             "jellyfish, open ocean, beach lamps at night allowed; no people/faces, divers/snorkelers, hands holding turtles, "
+             "dead turtles, nets/fishing/plastic, birds or crabs (predation), aquariums/zoos/pools, tortoises and pond "
+             "turtles, resorts, CGI/toys; 16:9, no black bars"),
     "deep-sea": dict(   # 016 dragon mollusc: deep sea, dark water, seabed mud, bubbles, deep-sea animals, ROVs, microscopes (no people)
         allow=set(), vessels=True,
         forbid={"diver", "diving", "scuba", "snorkel", "snorkeling", "snorkelling", "swimmer", "swimming", "freediving",

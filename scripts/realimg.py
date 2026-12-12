@@ -26,6 +26,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -51,10 +53,20 @@ class SourceError(Exception):
 
 # ---------------------------------------------------------------- helpers
 
+RETRY_WAITS = (10, 30, 60)   # s: Wikimedia answers HTTP 429 "too many requests" when many files are fetched in a row (017)
+
+
 def _get(url, headers=None, timeout=60):
     req = urllib.request.Request(url, headers=dict(UA, **(headers or {})))
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for wait in RETRY_WAITS + (None,):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or wait is None:
+                raise
+            ra = e.headers.get("Retry-After") if e.headers else None
+            time.sleep(min(120, int(ra)) if ra and ra.isdigit() else wait)
 
 
 def _json(url, headers=None):
