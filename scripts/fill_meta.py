@@ -10,6 +10,11 @@ import json
 import sys
 import urllib.parse
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lang  # noqa: E402
+
+TXT = lang.SETTINGS["ru"]   # replaced below by the language of the meta.json being filled
+
 LIMIT = 4900   # YouTube's limit is 5000 characters; keep a margin
 
 
@@ -45,7 +50,7 @@ def compact_credits(items, tight=False):
             full.append(short_credit(a) if tight else a["credit"])
     out = list(dict.fromkeys(full))
     if free:
-        out.append("Общественное достояние / CC0 (Wikimedia Commons, NASA): " + "; ".join(dict.fromkeys(free)) + ".")
+        out.append(TXT["pd_line"] + "; ".join(dict.fromkeys(free)) + ".")
     return "\n".join(out)
 
 
@@ -72,15 +77,16 @@ def grouped_credits(items):
         groups.setdefault((who, a["license"]), []).append(name)
     out = []
     if groups:
-        out.append("Фото Wikimedia Commons (страница фото: commons.wikimedia.org/wiki/File: + имя файла):")
+        out.append(TXT["commons_line"])
         out += [f"{w}, {lic}: " + "; ".join(dict.fromkeys(names)) for (w, lic), names in groups.items()]
     out += list(dict.fromkeys(other))
     if free:
-        out.append("Общественное достояние / CC0 (Wikimedia Commons, NASA): " + "; ".join(dict.fromkeys(free)) + ".")
+        out.append(TXT["pd_line"] + "; ".join(dict.fromkeys(free)) + ".")
     return "\n".join(out)
 
 
 m = json.load(open(sys.argv[1], encoding="utf-8"))
+TXT = lang.settings(code=(m.get("language") or "ru").lower())
 tl = json.load(open(sys.argv[2]))
 starts = {s["scene"]: s["start"] for s in tl["scenes"]}
 rows = []

@@ -270,6 +270,12 @@ def cmd_plan(sb_path, ep_dir, do_reserve=False):
     return 0
 
 
+def _recon_label(ep_dir):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import lang
+    return lang.settings(ep_dir)["recon_label"]
+
+
 def cmd_generate(sb_path, ep_dir):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
@@ -298,7 +304,7 @@ def cmd_generate(sb_path, ep_dir):
             json.dump({"prompt": s["prompt"], "sent_prompt": prompt_text(s), "model": info["model_id"],
                        "interaction": info.get("interaction"), "output_tokens": info.get("output_tokens"),
                        "resolution": s["resolution"], "seconds": s["seconds"], "usd": entry["usd"], "date": entry["date"],
-                       "synthetic": True, "label": "РЕКОНСТРУКЦИЯ"},
+                       "synthetic": True, "label": _recon_label(ep_dir)},
                       open(out[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             print(f"{sh['id']}: generated -> {out}")
         except VeoError as e:

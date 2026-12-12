@@ -693,7 +693,7 @@ def ocean_map(t, D, data, ctx):
         ld.line([(sx + dx, sy - 9), (sx + dx, sy + 9)], fill=(*C["text"], int(255 * sa)), width=3)
     ld.line([(sx, sy), (sx + bar, sy)], fill=(*C["text"], int(255 * sa)), width=3)
     comp(img, layer, 0, 0)
-    put_text(img, (sx + bar + 14, sy + 9), f"{fmt_num(km)}{NBSP}км", "sans_bold", 26, C["text"], sa)
+    put_text(img, (sx + bar + 14, sy + 9), f"{fmt_num(km)}{NBSP}{data.get('km_label', 'км')}", "sans_bold", 26, C["text"], sa)
     if data.get("note"):
         put_text(img, (px0 + pw, py0 + ph + 44), data["note"], "sans", sz["note"], C["muted"], appear(t, 0.6) * env, anchor="rs")
     return img

@@ -18,6 +18,7 @@ The scene time comes from the narration timeline, so re-recording the voice does
 the sum of the shot durations may differ from the real scene length by TOL seconds (it is then stretched to fit).
 """
 import copy
+import os
 import json
 import re
 import sys
@@ -325,6 +326,11 @@ def main(argv):
     if len(argv) < 2 or argv[0] not in ("check", "resolve"):
         print(__doc__); return 2
     sb = load(argv[1])
+    global VEO_LABEL
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import lang
+    st = lang.settings(os.path.dirname(os.path.abspath(argv[1])))
+    VEO_LABEL = st["recon_label"]
     try:
         if argv[0] == "check":
             errs, warns = validate_structure(sb)
@@ -345,6 +351,9 @@ def main(argv):
             print("storyboard OK" if not errs else f"{len(errs)} problem(s)")
             return 1 if errs else 0
         shots, warns = resolve(sb, load(argv[2]))
+        for sh in shots:   # fixed words inside templates follow the episode language
+            if isinstance(sh.get("overlay"), dict) and isinstance(sh["overlay"].get("data"), dict):
+                sh["overlay"]["data"].setdefault("km_label", st["km"])
         for w in warns:
             print("WARN:", w)
         json.dump({"shots": shots, "assets": sb.get("assets") or {}}, open(argv[3], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
