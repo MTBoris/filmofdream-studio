@@ -684,7 +684,7 @@
   },
   {
    "scene": "travel",
-   "duration": 38.08,
+   "duration": 38.09,
    "shots": [
     {
      "id": "travel-01",
@@ -862,7 +862,7 @@
      "id": "nesting-01",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 6.88,
+     "dur": 6.26,
      "source": "commons:File:Leatherback Sea Turtle (Dermochelys coriacea) (10628948135).jpg",
      "overlay": {
       "template": "ocean-timeline",
@@ -878,16 +878,6 @@
          "date": "8–12 дней",
          "event": "между кладками",
          "cue": "За сезон"
-        },
-        {
-         "date": "≈ 100",
-         "event": "яиц в кладке",
-         "cue": "сотни"
-        },
-        {
-         "date": "≈ 2 мес.",
-         "event": "в песке",
-         "cue": "два месяца"
         }
        ]
       }
@@ -897,7 +887,7 @@
      "id": "nesting-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.88,
+     "dur": 6.26,
      "source": "commons:File:Leatherback Sea Turtle (Dermochelys coriacea) (10630312543).jpg"
     },
     {
@@ -920,7 +910,15 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.88,
+     "dur": 7.49,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "сотни",
+      "data": {
+       "text": "≈ 100 яиц в кладке",
+       "sub": "≈ 2 месяца в песке"
+      }
+     },
      "pick": "pix:186115"
     },
     {
@@ -1081,7 +1079,7 @@
   },
   {
    "scene": "decline",
-   "duration": 30.53,
+   "duration": 30.52,
    "shots": [
     {
      "id": "decline-01",
@@ -1203,7 +1201,7 @@
   },
   {
    "scene": "ecuador",
-   "duration": 53.64,
+   "duration": 53.67,
    "shots": [
     {
      "id": "ecuador-01",
@@ -1290,7 +1288,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.94,
+     "dur": 5.95,
      "pick": "pix:313296"
     },
     {
@@ -1314,7 +1312,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.94,
+     "dur": 5.95,
      "pick": "pix:31377"
     },
     {
@@ -1354,7 +1352,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 7.34,
+     "dur": 7.35,
      "overlay": {
       "template": "lower-third",
       "cue": "примерно столько",
@@ -1695,7 +1693,7 @@
      "id": "panama-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 7.1,
+     "dur": 7.11,
      "source": "commons:File:Darien Gap on Pacific Coast of Panama - panoramio (5).jpg",
      "overlay": {
       "template": "lower-third",
