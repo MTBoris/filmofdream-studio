@@ -218,7 +218,7 @@
   "here",
   "lies",
   "the",
-  "saladuriscotin",
+  "saladuascoten",
   "it",
   "s",
   "a",
@@ -906,7 +906,6 @@
   "a",
   "side",
   "effect",
-  "of",
   "a",
   "special",
   "kind",
@@ -1036,7 +1035,8 @@
   "green",
   "then",
   "the",
-  "scorpions",
+  "scorpion",
+  "s",
   "eyes",
   "were",
   "covered",
@@ -1070,7 +1070,7 @@
   "too",
   "biologist",
   "karl",
-  "kluck",
+  "kluc",
   "exposed",
   "scorpions",
   "to",
@@ -1221,13 +1221,14 @@
   "masters",
   "of",
   "survival",
+  "well",
   "some",
   "of",
   "them",
   "have",
   "a",
   "metabolism",
-  "10",
+  "ten",
   "times",
   "slower",
   "than",
@@ -1437,7 +1438,7 @@
    "t": 78.1,
    "op": "replace",
    "expected": "Salar de Ascot n",
-   "heard": "saladuriscotin",
+   "heard": "saladuascoten",
    "line": "Here lies the Salar de Ascotán. It's a white plain of salt, nearly two hundred and fifty square kilometers across. Long ago, it was a lake.",
    "flags": [
     "name"
@@ -1445,7 +1446,7 @@
    "minor": false
   },
   {
-   "t": 81.2,
+   "t": 81.5,
    "op": "delete",
    "expected": "two hundred and fifty",
    "heard": "",
@@ -1483,7 +1484,7 @@
    "minor": false
   },
   {
-   "t": 135.7,
+   "t": 135.8,
    "op": "replace",
    "expected": "Salar de Ascot n",
    "heard": "saladoa scotum",
@@ -1657,10 +1658,28 @@
    "minor": false
   },
   {
+   "t": 326.6,
+   "op": "delete",
+   "expected": "of",
+   "heard": "",
+   "line": "And some experts think the glow is simply a side effect of a special kind of shell, with no purpose at all.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 372.5,
+   "op": "replace",
+   "expected": "scorpions",
+   "heard": "scorpion s",
+   "line": "Then the scorpions' eyes were covered with foil. Their response to blue-green light got weaker, but their response to ultraviolet did not. Gaffin himself calls these results preliminary.",
+   "flags": [],
+   "minor": true
+  },
+  {
    "t": 386.1,
    "op": "replace",
    "expected": "Carl Kloock",
-   "heard": "karl kluck",
+   "heard": "karl kluc",
    "line": "There was another experiment, too. Biologist Carl Kloock exposed scorpions to ultraviolet light for so long that their glow started to fade.",
    "flags": [
     "name"
@@ -1695,10 +1714,10 @@
    "minor": false
   },
   {
-   "t": 440.8,
-   "op": "delete",
-   "expected": "ten",
-   "heard": "",
+   "t": 439.5,
+   "op": "insert",
+   "expected": "",
+   "heard": "well",
    "line": "Scorpions are masters of survival. Some of them have a metabolism ten times slower than that of flying insects. Some can go without food for up to a whole year.",
    "flags": [],
    "minor": false
