@@ -1,5 +1,7 @@
 # 006 — Снятся ли паукам сны
 
+> **English remake (006-en, 2026-12-13):** narration rewritten in English from the same fact table (same `@scene` names/order). Added sourced details (re-checked 2026-12-13): species *Evarcha arcuata*, legs curled in 100 % of retinal-movement bouts, adults ≈84 s every ≈28 min, rats 86 s (PNAS 2022, PMC9388130); Rößler's fieldwork normally as far as the Brazilian Amazon, lockdown search limited to a scrubby patch of grass near her home in Trier, spinnerets «go nuts» like a sleeping puppy's feet, Morehouse: six small eyes ≈360°, main eyes sharp «similar in acuity to a house cat's», spider dreams «in most ways completely different from our own», Rößler «maybe they're dreaming [in] vibrations», «You cannot smush a spider that dreams» (National Geographic 2022); 2026: *Portia fimbriata*, 12 cm dishes, acoustic arousal stimulus, sleep rebound, «the first comprehensive confirmation of sleep behavior in a spider» (University of Bonn via EurekAlert); octopus active sleep ≈once an hour ≈1 min, waking patterns incl. camouflage, Reiter: «We currently don't know which of these explanations, if any, could be correct» (OIST 2023). Lockdown overlay changed from «lab closed» to «no fieldwork far from home» (National Geographic describes the lost Amazon fieldwork). No reconstructions in this episode.
+
 **Настроение:** удивительное, с улыбкой (после «загадочного» 005)
 **Длина:** ~8,5 минуты (≈970 слов; у пилота 969 слов = 8:16)
 **Текст для озвучки:** `narration.txt` (источник истины для текста; этот файл — план и проверка фактов).

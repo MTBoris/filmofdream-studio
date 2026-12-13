@@ -140,6 +140,20 @@ EN = {
     "порох": "gunpowder", "железные осколки": "iron fragments",
     "их метали катапультами · древнейшие известные морские бомбы": "thrown by catapults · the oldest known naval bombs",
     "схема, не фото находки": "schema, not a photo of the find",
+    # 006 spider dreams
+    "Глаза паука-скакуна: 8 штук": "A jumping spider's eyes: 8 of them",
+    "2 больших глаза — как телеобъективы": "2 big eyes, like telephoto lenses", "6 малых — обзор почти на 360°": "6 small ones: an almost 360° view",
+    "линза неподвижна": "the lens stays still", "двигается сетчатка —": "the retina moves:",
+    "длинная трубка внутри головы": "a long tube inside the head",
+    "Ночь спящего паучка: с 19:00 до 07:00": "A sleeping spiderling's night: 7 PM to 7 AM",
+    "каждая полоска — серия быстрых движений сетчатки": "each bar is a burst of rapid retina movements",
+    "≈ каждые 17 минут": "≈ every 17 minutes", "≈ 77 секунд": "≈ 77 seconds", "к утру длиннее (+11 %)": "longer by morning (+11%)",
+    "схема по данным Rößler et al., PNAS 2022; высота полосок условная": "schema after Rößler et al., PNAS 2022; bar heights not to scale",
+    "Длительность одного эпизода «быстрого сна»": "Length of one REM-like episode", "паучок-скакун": "jumping spiderling", "крыса": "rat",
+    "по данным Rößler et al., PNAS 2022": "data: Rößler et al., PNAS 2022",
+    "Две стадии сна паука-скакуна": "A jumping spider's two sleep stages", "сон с движениями глаз": "sleep with eye movements",
+    "и подёргиваниями": "and twitches", "спокойный сон": "quiet sleep", "время →": "time →",
+    "схема: чередование условное; PNAS 2026, Боннский университет и коллеги": "schema: the alternation is approximate; PNAS 2026, University of Bonn and colleagues",
     # 007 Betelgeuse
     "Сиварха": "Siwarha", "спутник · ≈1,5 массы Солнца": "companion · ≈1.5 solar masses",
     "Бетельгейзе · красный сверхгигант": "Betelgeuse · red supergiant", "оборот ≈ 6 лет": "one orbit ≈ 6 years",
@@ -371,9 +385,9 @@ def spider_vs_rat(p):
     f, fv = font("sans_bold", 44), font("serif", 64)
     for k, (name, sec) in enumerate((("паучок-скакун", 77), ("крыса", 86))):
         y = 430 + k * 260
-        d.text((x0 - 40, y + 50), name, font=f, fill=C["text"], anchor="rm")
+        d.text((x0 - 40, y + 50), tr(name), font=f, fill=C["text"], anchor="rm")
         d.rounded_rectangle([x0, y, x0 + sec * scale, y + 100], 18, fill=(*C["accent"], 255) if k == 0 else (*C["muted"], 255))
-        d.text((x0 + sec * scale + 30, y + 50), f"≈ {sec} с", font=fv, fill=C["text"], anchor="lm")
+        d.text((x0 + sec * scale + 30, y + 50), f"≈ {sec} " + ("s" if LANG == "en" else "с"), font=fv, fill=C["text"], anchor="lm")
     _note(d, "по данным Rößler et al., PNAS 2022")
     return img
 
@@ -398,9 +412,9 @@ def sleep_stages(p):
         x = min(x + a, x1)
     d.line(pts, fill=(*C["accent"], 255), width=8)
     fs = font("sans", 30)
-    d.text((x0 - 20, ya), "сон с движениями глаз", font=fs, fill=C["text"], anchor="rm")
-    d.text((x0 - 20, ya + 40), "и подёргиваниями", font=fs, fill=C["text"], anchor="rm")
-    d.text((x0 - 20, yq), "спокойный сон", font=fs, fill=C["text"], anchor="rm")
+    d.text((x0 - 20, ya), tr("сон с движениями глаз"), font=fs, fill=C["text"], anchor="rm")
+    d.text((x0 - 20, ya + 40), tr("и подёргиваниями"), font=fs, fill=C["text"], anchor="rm")
+    d.text((x0 - 20, yq), tr("спокойный сон"), font=fs, fill=C["text"], anchor="rm")
     ctext(d, (W / 2, 820), "время →", fs, C["muted"])
     _note(d, "схема: чередование условное; PNAS 2026, Боннский университет и коллеги")
     return img
