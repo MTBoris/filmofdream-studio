@@ -1,5 +1,27 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 008-en (English remake of 008 «Kublai Khan's fleet») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/58otLdwoed0** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/008-kublai-fleet-en`.
+  Title: «Kublai Khan's Lost Invasion Fleet Is Still on the Seabed. Inside One Ship: His Soldiers' Dice». Uploaded by `upload-built.yml`
+  (run 49096427803) from the reviewed build run **49093602164** (exactly the reviewed file). **Length 8:38** (1395 words,
+  en-US-AndrewNeural). Russian 008 (https://youtu.be/i-AIjdXcgos) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 008 fact table, plus sourced details re-checked 2026-12-13
+  (World History Encyclopedia: 1268 letter/«king»/tribute, Hojo Tokimune, Tsushima and Iki first, gongs/drums and catapult bombs, wall
+  begun 1275, Song navy, night attacks from small boats, no spoils for the samurai; Nippon.com: southern fleet «said to have had 3,500
+  ships», four wooden anchors pointing south found in 1994, Ikeda's iron bar; Medievalists.net 2011: first wreck 20–25 m deep, ≈1 m under
+  the seabed; Archaeology Magazine 2026: third ship «about 100 feet», Ikeda quote «offer a glimpse into life during wartime»). No deaths or
+  executions described. Stronger hook. Subscribe call #1: word «subscribe» at 0:45, #2 at 8:32.
+- Pictures: the same reviewed picks (no reconstructions and no Commons photos in 008, **$0**); both schemas (dice/tiles, ceramic bomb)
+  redrawn in English (`figures.py` EN table, labels through `tr()`); captions/overlays/map labels translated, cues on English words, `sb_retime.py`.
+- Review (frame sheets every 2 s, 2 builds): build 1 → the count-up overlay read «up to 4 000+» (Russian thousands space) →
+  **`overlays.fmt_num` now uses the episode language** (English `4,000` / `2.8`, Russian unchanged; PR #190 — earlier English remakes had
+  no grouped numbers in count-up overlays except where noted in their own sections). Build 2: «up to 4,000+», no Cyrillic in any frame,
+  in shots.json, in the description or on the thumbnail («STOPPED BY THE GODS?»). Known small things are the same as in the Russian 008
+  (Great Wall for Kublai's empire 1:02, Kinkaku-ji 1:14, Taiwanese-style/Japanese shrines and a temple bell, a modern ferry/harbour with
+  tiny people 2:50, a reservoir with a dam 6:34, a tourist river boat in a gorge 6:26 for the Yangtze, meadow/grass under «navy» 6:56).
+  ASR: Tokimune → «tokumyan» (1:19), koppai → «kapai» (7:34), «rowed» → «rode» (3:25) — please listen; the rest are numbers.
+- Remakes status: 008–017 done; 007 was being built by a parallel run; next by the order: 006, 005, 004, 003, 002, 001.
+
 ## Episode 009-en (English remake of 009 «dinosaur blood») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/0oL2ep0e8o4** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/009-dinosaur-blood-en`.
   Title: «Scientists Found Traces of Blood in a 115-Million-Year-Old Dinosaur Bone. Not Everyone Believes It». Uploaded by `upload-built.yml`
