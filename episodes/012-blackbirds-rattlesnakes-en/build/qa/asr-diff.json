@@ -1300,9 +1300,9 @@
   "stop",
   "maybe",
   "the",
-  "birds",
+  "bird",
   "somehow",
-  "recognize",
+  "recognized",
   "the",
   "danger",
   "or",
@@ -1562,6 +1562,24 @@
    "expected": "rattlesnakes",
    "heard": "rattlesnake",
    "line": "When the rattlesnakes saw that warm tail, they became more cautious. They stayed coiled up longer, they took a defensive posture, and they rattled.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 466.2,
+   "op": "replace",
+   "expected": "birds",
+   "heard": "bird",
+   "line": "Maybe the birds somehow recognize the danger. Or maybe it's the features of a venomous snake itself, the rattle or the shape of its body, that holds them back. That's the next question the scientists will have to solve.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 467.0,
+   "op": "replace",
+   "expected": "recognize",
+   "heard": "recognized",
+   "line": "Maybe the birds somehow recognize the danger. Or maybe it's the features of a venomous snake itself, the rattle or the shape of its body, that holds them back. That's the next question the scientists will have to solve.",
    "flags": [],
    "minor": false
   }
