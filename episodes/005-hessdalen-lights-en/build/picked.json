@@ -1,0 +1,2442 @@
+{
+ "version": 2,
+ "stock_profile": "winter-night",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 19.03,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "snowy forest night",
+     "queries": [
+      "winter valley night",
+      "night sky forest",
+      "snowy mountains night",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 3.55,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:36084"
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "winter valley night",
+     "queries": [
+      "snowy forest night",
+      "night sky forest",
+      "winter night"
+     ],
+     "dur": 8.47,
+     "label": "ILLUSTRATION",
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "overlay": {
+      "template": "glow-orb",
+      "cue": "Above the forest a bright",
+      "data": {
+       "x": 760,
+       "y": 360,
+       "drift": [
+        260,
+        -40
+       ],
+       "r": 22
+      }
+     },
+     "pick": "pix:14955"
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "night sky forest",
+     "queries": [
+      "snowy mountains night",
+      "winter night",
+      "night sky"
+     ],
+     "dur": "rest",
+     "label": "ILLUSTRATION",
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "overlay": {
+      "template": "glow-orb",
+      "cue": "Then it shoots away",
+      "data": {
+       "x": 900,
+       "y": 330,
+       "drift": [
+        1300,
+        -260
+       ],
+       "r": 20,
+       "dart": true
+      }
+     },
+     "pick": "pix:205427"
+    }
+   ]
+  },
+  {
+   "scene": "hook_count",
+   "duration": 11.4,
+   "shots": [
+    {
+     "id": "hook_count-01",
+     "type": "stock",
+     "query": "snowy forest",
+     "queries": [
+      "winter night",
+      "snow mountains",
+      "radio telescope",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 2.57,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:65322"
+    },
+    {
+     "id": "hook_count-02",
+     "type": "stock",
+     "query": "winter night",
+     "queries": [
+      "snowy forest",
+      "snow mountains",
+      "radio telescope",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 4.41,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "up to twenty times a week",
+      "data": {
+       "value": 20,
+       "label": "times a week, in the early 1980s",
+       "prefix": "up to "
+      }
+     },
+     "pick": "pix:103581"
+    },
+    {
+     "id": "hook_count-03",
+     "type": "stock",
+     "query": "snow mountains",
+     "queries": [
+      "snowy forest",
+      "winter night",
+      "radio telescope",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:66453"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 19.24,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "norway valley winter",
+     "queries": [
+      "starry sky",
+      "aurora",
+      "snowy forest",
+      "night sky",
+      "winter night",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "frozen river"
+     ],
+     "dur": 6.41,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:64600"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "starry sky",
+     "queries": [
+      "norway valley winter",
+      "aurora",
+      "snowy forest",
+      "night sky",
+      "winter night",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "frozen river"
+     ],
+     "dur": 6.41,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:137617"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "aurora",
+     "queries": [
+      "norway valley winter",
+      "starry sky",
+      "snowy forest",
+      "night sky",
+      "winter night",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:166292"
+    }
+   ]
+  },
+  {
+   "scene": "valley",
+   "duration": 26.72,
+   "shots": [
+    {
+     "id": "valley-01",
+     "type": "stock",
+     "query": "norway valley",
+     "queries": [
+      "snowy valley",
+      "mountain river winter",
+      "spruce forest snow",
+      "norway winter",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.81,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Hessdalen is a small valley",
+      "data": {
+       "title": "Norway · Trøndelag",
+       "center": [
+        63.2,
+        11.4
+       ],
+       "span_km": 560,
+       "borders": true,
+       "lakes": true,
+       "marker": {
+        "lat": 62.8,
+        "lon": 11.18,
+        "label": "Hessdalen valley"
+       },
+       "points": [
+        {
+         "lat": 62.57,
+         "lon": 11.38,
+         "label": "Røros"
+        }
+       ],
+       "areas": [
+        {
+         "lat": 64.2,
+         "lon": 9.6,
+         "label": "NORWAY"
+        },
+        {
+         "lat": 63.0,
+         "lon": 14.3,
+         "label": "SWEDEN"
+        }
+       ],
+       "note": "≈40 km (25 mi) north of Røros"
+      }
+     },
+     "pick": "pix:15643"
+    },
+    {
+     "id": "valley-02",
+     "type": "stock",
+     "query": "snowy valley",
+     "queries": [
+      "norway valley",
+      "mountain river winter",
+      "spruce forest snow",
+      "norway winter",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 6.46,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "About a hundred and forty people",
+      "data": {
+       "value": "≈140",
+       "label": "residents"
+      }
+     },
+     "pick": "pix:30957"
+    },
+    {
+     "id": "valley-03",
+     "type": "stock",
+     "query": "mountain river winter",
+     "queries": [
+      "norway valley",
+      "snowy valley",
+      "spruce forest snow",
+      "norway winter",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.66,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "roughly seven hundred meters",
+      "data": {
+       "value": "≈700",
+       "label": "above sea level",
+       "unit": "m"
+      }
+     },
+     "pick": "pix:246613"
+    },
+    {
+     "id": "valley-04",
+     "type": "stock",
+     "query": "spruce forest snow",
+     "queries": [
+      "norway valley",
+      "snowy valley",
+      "mountain river winter",
+      "norway winter",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 4.35,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "about twelve kilometers long",
+      "data": {
+       "value": 12,
+       "label": "length of the valley",
+       "unit": "km"
+      }
+     },
+     "pick": "pix:72908"
+    },
+    {
+     "id": "valley-05",
+     "type": "stock",
+     "query": "norway winter",
+     "queries": [
+      "norway valley",
+      "snowy valley",
+      "mountain river winter",
+      "spruce forest snow",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "pick": "pix:328411"
+    }
+   ]
+  },
+  {
+   "scene": "old_reports",
+   "duration": 10.02,
+   "shots": [
+    {
+     "id": "old_reports-01",
+     "type": "stock",
+     "query": "winter night",
+     "queries": [
+      "snowy cabin night",
+      "night sky stars",
+      "frozen lake night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.39,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "at least to the nineteen-thirties",
+      "data": {
+       "text": "Since the 1930s",
+       "sub": "stories of strange lights"
+      }
+     },
+     "pick": "pix:236537"
+    },
+    {
+     "id": "old_reports-02",
+     "type": "stock",
+     "query": "snowy cabin night",
+     "queries": [
+      "winter night",
+      "night sky stars",
+      "frozen lake night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "December of nineteen eighty-one",
+      "data": {
+       "text": "December 1981",
+       "sub": "the wave begins"
+      }
+     },
+     "pick": "pix:1096"
+    }
+   ]
+  },
+  {
+   "scene": "wave",
+   "duration": 24.13,
+   "shots": [
+    {
+     "id": "wave-01",
+     "type": "stock",
+     "query": "winter night sky",
+     "queries": [
+      "night snow",
+      "moonlight forest",
+      "starry sky winter",
+      "night mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 6.11,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Fifteen twenty times a week",
+      "data": {
+       "value": [
+        15,
+        20
+       ],
+       "label": "times a week"
+      }
+     },
+     "pick": "pix:36085"
+    },
+    {
+     "id": "wave-02",
+     "type": "stock",
+     "query": "night snow",
+     "queries": [
+      "winter night sky",
+      "moonlight forest",
+      "starry sky winter",
+      "night mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 2.5,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:22555"
+    },
+    {
+     "id": "wave-03",
+     "type": "stock",
+     "query": "moonlight forest",
+     "queries": [
+      "winter night sky",
+      "night snow",
+      "starry sky winter",
+      "night mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.93,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Sometimes they flashed",
+      "data": {
+       "text": "From seconds to over an hour",
+       "sub": "how long the lights lasted"
+      }
+     },
+     "pick": "pix:6718"
+    },
+    {
+     "id": "wave-04",
+     "type": "stock",
+     "query": "starry sky winter",
+     "queries": [
+      "winter night sky",
+      "night snow",
+      "moonlight forest",
+      "night mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:181014"
+    }
+   ]
+  },
+  {
+   "scene": "tourists",
+   "duration": 15.55,
+   "shots": [
+    {
+     "id": "tourists-01",
+     "type": "stock",
+     "query": "snowy road",
+     "queries": [
+      "winter road",
+      "starry sky winter",
+      "snowfall night",
+      "winter forest",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.19,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:29726"
+    },
+    {
+     "id": "tourists-02",
+     "type": "stock",
+     "query": "winter road",
+     "queries": [
+      "snowy road",
+      "starry sky winter",
+      "snowfall night",
+      "winter forest",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.19,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:74317"
+    },
+    {
+     "id": "tourists-03",
+     "type": "stock",
+     "query": "starry sky winter",
+     "queries": [
+      "snowy road",
+      "winter road",
+      "snowfall night",
+      "winter forest",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:142334"
+    }
+   ]
+  },
+  {
+   "scene": "project",
+   "duration": 12.05,
+   "shots": [
+    {
+     "id": "project-01",
+     "type": "stock",
+     "query": "snowy mountains",
+     "queries": [
+      "winter landscape",
+      "snow forest aerial",
+      "winter evening",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 6.03,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "In nineteen eighty-three",
+      "data": {
+       "value": 1983,
+       "label": "\"Project Hessdalen\"",
+       "group": false
+      }
+     },
+     "pick": "pix:143672"
+    },
+    {
+     "id": "project-02",
+     "type": "stock",
+     "query": "winter landscape",
+     "queries": [
+      "snowy mountains",
+      "snow forest aerial",
+      "winter evening",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "pick": "pix:192649"
+    }
+   ]
+  },
+  {
+   "scene": "field_1984",
+   "duration": 20.68,
+   "shots": [
+    {
+     "id": "field_1984-01",
+     "type": "stock",
+     "query": "radio telescope",
+     "queries": [
+      "antenna",
+      "compass",
+      "snowy slope",
+      "frozen river",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora"
+     ],
+     "dur": 5.16,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "On January twenty-first",
+      "data": {
+       "text": "Jan 21 – Feb 26, 1984",
+       "sub": "40 participants"
+      }
+     },
+     "pick": "pix:144178"
+    },
+    {
+     "id": "field_1984-02",
+     "type": "stock",
+     "query": "antenna",
+     "queries": [
+      "radio telescope",
+      "compass",
+      "snowy slope",
+      "frozen river",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora"
+     ],
+     "dur": 5.18,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "They brought a radar",
+      "data": {
+       "text": "Radar · seismograph · magnetometer",
+       "sub": "Geiger counter · spectrum analyzer · cameras"
+      }
+     },
+     "pick": "pix:172110"
+    },
+    {
+     "id": "field_1984-03",
+     "type": "stock",
+     "query": "compass",
+     "queries": [
+      "radio telescope",
+      "antenna",
+      "snowy slope",
+      "frozen river",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora"
+     ],
+     "dur": 5.16,
+     "pick": "pix:28446"
+    },
+    {
+     "id": "field_1984-04",
+     "type": "stock",
+     "query": "snowy slope",
+     "queries": [
+      "radio telescope",
+      "antenna",
+      "compass",
+      "frozen river",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora"
+     ],
+     "dur": "rest",
+     "pick": "pix:330261"
+    }
+   ]
+  },
+  {
+   "scene": "results",
+   "duration": 21.08,
+   "shots": [
+    {
+     "id": "results-01",
+     "type": "stock",
+     "query": "compass",
+     "queries": [
+      "snow mountains night",
+      "winter night",
+      "frozen lake",
+      "snowy trees",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.38,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "fifty-three events",
+      "data": {
+       "value": 53,
+       "label": "events in one field season"
+      }
+     },
+     "pick": "pix:21"
+    },
+    {
+     "id": "results-02",
+     "type": "stock",
+     "query": "snow mountains night",
+     "queries": [
+      "compass",
+      "winter night",
+      "frozen lake",
+      "snowy trees",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.38,
+     "pick": "pix:3146"
+    },
+    {
+     "id": "results-03",
+     "type": "stock",
+     "query": "winter night",
+     "queries": [
+      "compass",
+      "snow mountains night",
+      "frozen lake",
+      "snowy trees",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.49,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "about forty percent of cases",
+      "data": {
+       "value": 40,
+       "label": "of cases: magnetic field pulsations",
+       "unit": "%"
+      }
+     },
+     "pick": "pix:65036"
+    },
+    {
+     "id": "results-04",
+     "type": "stock",
+     "query": "frozen lake",
+     "queries": [
+      "compass",
+      "snow mountains night",
+      "winter night",
+      "snowy trees",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "pick": "pix:211797"
+    }
+   ]
+  },
+  {
+   "scene": "radar",
+   "duration": 17.57,
+   "shots": [
+    {
+     "id": "radar-01",
+     "type": "stock",
+     "query": "radio telescope",
+     "queries": [
+      "antenna dish",
+      "radar",
+      "night sky stars",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.86,
+     "pick": "pix:210745"
+    },
+    {
+     "id": "radar-02",
+     "type": "stock",
+     "query": "antenna dish",
+     "queries": [
+      "radio telescope",
+      "radar",
+      "night sky stars",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.86,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "around thirty thousand kilometers an hour",
+      "data": {
+       "value": "≈30,000",
+       "label": "radar data · 1984 · ≈18,600 mph",
+       "unit": "km/h"
+      }
+     },
+     "pick": "pix:112055"
+    },
+    {
+     "id": "radar-03",
+     "type": "stock",
+     "query": "radar",
+     "queries": [
+      "radio telescope",
+      "antenna dish",
+      "night sky stars",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "pick": "pix:246647"
+    }
+   ]
+  },
+  {
+   "scene": "laser",
+   "duration": 24.04,
+   "shots": [
+    {
+     "id": "laser-01",
+     "type": "stock",
+     "query": "laser",
+     "queries": [
+      "laser light",
+      "green laser",
+      "night forest",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 3.18,
+     "pick": "pix:90453"
+    },
+    {
+     "id": "laser-02",
+     "type": "stock",
+     "query": "night forest",
+     "queries": [
+      "winter night",
+      "night sky forest",
+      "snowy forest night"
+     ],
+     "dur": 6.95,
+     "label": "ILLUSTRATION",
+     "overlay": {
+      "template": "glow-orb",
+      "cue": "One light was flashing",
+      "data": {
+       "x": 960,
+       "y": 380,
+       "r": 20,
+       "blink": 1.0
+      }
+     },
+     "pick": "pix:219754"
+    },
+    {
+     "id": "laser-03",
+     "type": "stock",
+     "query": "green laser",
+     "queries": [
+      "laser",
+      "laser light",
+      "night forest",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 6.95,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "flash twice as fast",
+      "data": {
+       "value": "×2",
+       "label": "flash rate after the laser"
+      }
+     },
+     "pick": "pix:88226"
+    },
+    {
+     "id": "laser-04",
+     "type": "stock",
+     "query": "night forest",
+     "queries": [
+      "laser",
+      "laser light",
+      "green laser",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "pick": "pix:21554"
+    }
+   ]
+  },
+  {
+   "scene": "decline",
+   "duration": 12.49,
+   "shots": [
+    {
+     "id": "decline-01",
+     "type": "stock",
+     "query": "summer night",
+     "queries": [
+      "midnight sun",
+      "norway summer",
+      "sunset mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 6.25,
+     "pick": "pix:41282"
+    },
+    {
+     "id": "decline-02",
+     "type": "stock",
+     "query": "midnight sun",
+     "queries": [
+      "summer night",
+      "norway summer",
+      "sunset mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "about twenty a year",
+      "data": {
+       "value": "≈20",
+       "label": "a year, instead of 20 a week"
+      }
+     },
+     "pick": "pix:59291"
+    }
+   ]
+  },
+  {
+   "scene": "station",
+   "duration": 26.59,
+   "shots": [
+    {
+     "id": "station-01",
+     "type": "stock",
+     "query": "radio telescope",
+     "queries": [
+      "antenna",
+      "weather station",
+      "snowy mountain",
+      "winter cabin",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.33,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "In nineteen ninety-eight",
+      "data": {
+       "value": 1998,
+       "label": "automatic measurement station",
+       "group": false
+      }
+     },
+     "pick": "pix:83995"
+    },
+    {
+     "id": "station-02",
+     "type": "stock",
+     "query": "antenna",
+     "queries": [
+      "radio telescope",
+      "weather station",
+      "snowy mountain",
+      "winter cabin",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 4.25,
+     "pick": "pix:380565"
+    },
+    {
+     "id": "station-03",
+     "type": "stock",
+     "query": "weather station",
+     "queries": [
+      "radio telescope",
+      "antenna",
+      "snowy mountain",
+      "winter cabin",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 8.58,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The leading research groups",
+      "data": {
+       "text": "Østfold + CNR (Italy)",
+       "sub": "Østfold University College · Italian National Research Council"
+      }
+     },
+     "pick": "pix:32840"
+    },
+    {
+     "id": "station-04",
+     "type": "stock",
+     "query": "snowy mountain",
+     "queries": [
+      "radio telescope",
+      "antenna",
+      "weather station",
+      "winter cabin",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "pick": "pix:202840"
+    }
+   ]
+  },
+  {
+   "scene": "triangle",
+   "duration": 29.16,
+   "shots": [
+    {
+     "id": "triangle-01",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "granite",
+      "rock",
+      "stone",
+      "winter night",
+      "snowy forest",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.29,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "in nineteen ninety-seven and ninety-eight",
+      "data": {
+       "text": "1997–1998",
+       "sub": "lights lined up in a pyramid"
+      }
+     },
+     "pick": "pix:232408"
+    },
+    {
+     "id": "triangle-02",
+     "type": "stock",
+     "query": "granite",
+     "queries": [
+      "night sky",
+      "rock",
+      "stone",
+      "winter night",
+      "snowy forest",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.29,
+     "pick": "pix:44998"
+    },
+    {
+     "id": "triangle-03",
+     "type": "stock",
+     "query": "rock",
+     "queries": [
+      "night sky",
+      "granite",
+      "stone",
+      "winter night",
+      "snowy forest",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.29,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "In two thousand four",
+      "data": {
+       "value": 2004,
+       "label": "rocks more radioactive than normal",
+       "group": false
+      }
+     },
+     "pick": "pix:217850"
+    },
+    {
+     "id": "triangle-04",
+     "type": "stock",
+     "query": "stone",
+     "queries": [
+      "night sky",
+      "granite",
+      "rock",
+      "winter night",
+      "snowy forest",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "pick": "pix:258982"
+    }
+   ]
+  },
+  {
+   "scene": "properties",
+   "duration": 31.75,
+   "shots": [
+    {
+     "id": "properties-01",
+     "type": "stock",
+     "query": "winter night",
+     "queries": [
+      "snowy forest",
+      "night sky",
+      "winter evening",
+      "snow night",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 2.57,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:331277"
+    },
+    {
+     "id": "properties-02",
+     "type": "stock",
+     "query": "snowy forest",
+     "queries": [
+      "winter night",
+      "night sky",
+      "winter evening",
+      "snow night",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.47,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "seen most often in winter",
+      "data": {
+       "text": "Mostly in winter",
+       "sub": "but also in daylight"
+      }
+     },
+     "pick": "pix:145052"
+    },
+    {
+     "id": "properties-03",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "winter night",
+      "snowy forest",
+      "winter evening",
+      "snow night",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.47,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:92858"
+    },
+    {
+     "id": "properties-04",
+     "type": "stock",
+     "query": "snowy forest night",
+     "queries": [
+      "winter night",
+      "night forest",
+      "night valley"
+     ],
+     "dur": 7.12,
+     "label": "ILLUSTRATION",
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "overlay": {
+      "template": "glow-orb",
+      "cue": "a central white ball",
+      "data": {
+       "x": 960,
+       "y": 420,
+       "r": 26,
+       "satellites": [
+        {
+         "angle": 30,
+         "dist": 170
+        },
+        {
+         "angle": 150,
+         "dist": 150
+        },
+        {
+         "angle": 260,
+         "dist": 130
+        }
+       ]
+      }
+     },
+     "pick": "pix:238727"
+    },
+    {
+     "id": "properties-05",
+     "type": "stock",
+     "query": "snow night",
+     "queries": [
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "winter evening",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "about five thousand kelvin",
+      "data": {
+       "value": "≈5000",
+       "label": "estimated from the spectrum of the glow",
+       "unit": "K"
+      }
+     },
+     "pick": "pix:320297"
+    }
+   ]
+  },
+  {
+   "scene": "mistakes",
+   "duration": 18.66,
+   "shots": [
+    {
+     "id": "mistakes-01",
+     "type": "stock",
+     "query": "car headlights night",
+     "queries": [
+      "road night",
+      "airplane night sky",
+      "bright stars",
+      "night traffic snow",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 4.42,
+     "pick": "pix:8943"
+    },
+    {
+     "id": "mistakes-02",
+     "type": "stock",
+     "query": "road night",
+     "queries": [
+      "car headlights night",
+      "airplane night sky",
+      "bright stars",
+      "night traffic snow",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.12,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "some turned out to be car headlights",
+      "data": {
+       "text": "Headlights · airplanes · stars · mirages",
+       "sub": "some of the lights were explained"
+      }
+     },
+     "pick": "pix:8562"
+    },
+    {
+     "id": "mistakes-03",
+     "type": "stock",
+     "query": "airplane night sky",
+     "queries": [
+      "car headlights night",
+      "road night",
+      "bright stars",
+      "night traffic snow",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "pick": "pix:35419"
+    }
+   ]
+  },
+  {
+   "scene": "dust",
+   "duration": 29.37,
+   "shots": [
+    {
+     "id": "dust-01",
+     "type": "stock",
+     "query": "mineral",
+     "queries": [
+      "rock",
+      "crystal",
+      "mountain rock",
+      "prism light",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.19,
+     "pick": "pix:150875"
+    },
+    {
+     "id": "dust-02",
+     "type": "stock",
+     "query": "rock",
+     "queries": [
+      "mineral",
+      "crystal",
+      "mountain rock",
+      "prism light",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 8.06,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "An analysis of the spectrum",
+      "data": {
+       "text": "2007 · oxygen, hydrogen, titanium",
+       "sub": "theory: burning dust; the mountains hold scandium"
+      }
+     },
+     "pick": "pix:258855"
+    },
+    {
+     "id": "dust-03",
+     "type": "stock",
+     "query": "crystal",
+     "queries": [
+      "mineral",
+      "rock",
+      "mountain rock",
+      "prism light",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 8.06,
+     "pick": "pix:112115"
+    },
+    {
+     "id": "dust-04",
+     "type": "stock",
+     "query": "mountain rock",
+     "queries": [
+      "mineral",
+      "rock",
+      "crystal",
+      "prism light",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "pick": "pix:112903"
+    }
+   ]
+  },
+  {
+   "scene": "plasma",
+   "duration": 30.55,
+   "shots": [
+    {
+     "id": "plasma-01",
+     "type": "stock",
+     "query": "quartz",
+     "queries": [
+      "crystal",
+      "granite",
+      "rock",
+      "mountain snow",
+      "crystals",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.22,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "In twenty-ten",
+      "data": {
+       "value": 2010,
+       "label": "theory: radon and dusty plasma",
+       "group": false
+      }
+     },
+     "pick": "pix:222632"
+    },
+    {
+     "id": "plasma-02",
+     "type": "stock",
+     "query": "crystal",
+     "queries": [
+      "quartz",
+      "granite",
+      "rock",
+      "mountain snow",
+      "crystals",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 4.23,
+     "pick": "pix:3220"
+    },
+    {
+     "id": "plasma-03",
+     "type": "stock",
+     "query": "granite",
+     "queries": [
+      "quartz",
+      "crystal",
+      "rock",
+      "mountain snow",
+      "crystals",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 4.23,
+     "pick": "pix:289775"
+    },
+    {
+     "id": "plasma-04",
+     "type": "stock",
+     "query": "rock",
+     "queries": [
+      "quartz",
+      "crystal",
+      "granite",
+      "mountain snow",
+      "crystals",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 4.23,
+     "pick": "pix:112371"
+    },
+    {
+     "id": "plasma-05",
+     "type": "stock",
+     "query": "mountain snow",
+     "queries": [
+      "quartz",
+      "crystal",
+      "granite",
+      "rock",
+      "crystals",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 4.23,
+     "pick": "pix:144754"
+    },
+    {
+     "id": "plasma-06",
+     "type": "stock",
+     "query": "crystals",
+     "queries": [
+      "quartz",
+      "crystal",
+      "granite",
+      "rock",
+      "mountain snow",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 4.87,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "This is called piezoelectricity",
+      "data": {
+       "text": "Piezoelectricity",
+       "sub": "squeezed quartz produces a charge"
+      }
+     },
+     "pick": "pix:255501"
+    },
+    {
+     "id": "plasma-07",
+     "type": "stock",
+     "query": "quartz",
+     "queries": [
+      "crystal",
+      "granite",
+      "rock",
+      "mountain snow",
+      "crystals",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "pick": "pix:142698"
+    }
+   ]
+  },
+  {
+   "scene": "battery",
+   "duration": 43.81,
+   "shots": [
+    {
+     "id": "battery-01",
+     "type": "stock",
+     "query": "mountain valley winter",
+     "queries": [
+      "battery",
+      "snowy valley",
+      "winter river",
+      "abandoned mine",
+      "light bulb",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.3,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "And in twenty-fourteen",
+      "data": {
+       "value": 2014,
+       "label": "Jader Monari's hypothesis: a valley-sized battery",
+       "group": false
+      }
+     },
+     "pick": "pix:126315"
+    },
+    {
+     "id": "battery-02",
+     "type": "stock",
+     "query": "battery",
+     "queries": [
+      "mountain valley winter",
+      "snowy valley",
+      "winter river",
+      "abandoned mine",
+      "light bulb",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.3,
+     "pick": "pix:369792"
+    },
+    {
+     "id": "battery-03",
+     "type": "image",
+     "asset_id": "valley_battery",
+     "motion": "push-in",
+     "dur": 7.3,
+     "label": "SCHEMA"
+    },
+    {
+     "id": "battery-04",
+     "type": "stock",
+     "query": "winter river",
+     "queries": [
+      "mountain valley winter",
+      "battery",
+      "snowy valley",
+      "abandoned mine",
+      "light bulb",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.3,
+     "pick": "pix:3155"
+    },
+    {
+     "id": "battery-05",
+     "type": "stock",
+     "query": "abandoned mine",
+     "queries": [
+      "mountain valley winter",
+      "battery",
+      "snowy valley",
+      "winter river",
+      "light bulb",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 7.3,
+     "pick": "pix:151088"
+    },
+    {
+     "id": "battery-06",
+     "type": "stock",
+     "query": "light bulb",
+     "queries": [
+      "mountain valley winter",
+      "battery",
+      "snowy valley",
+      "winter river",
+      "abandoned mine",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "pick": "pix:154331"
+    }
+   ]
+  },
+  {
+   "scene": "critic",
+   "duration": 18.95,
+   "shots": [
+    {
+     "id": "critic-01",
+     "type": "stock",
+     "query": "ice",
+     "queries": [
+      "frozen",
+      "frost",
+      "ice crystals",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 6.32,
+     "pick": "pix:204362"
+    },
+    {
+     "id": "critic-02",
+     "type": "stock",
+     "query": "frozen",
+     "queries": [
+      "ice",
+      "frost",
+      "ice crystals",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": 5.3,
+     "pick": "pix:258981"
+    },
+    {
+     "id": "critic-03",
+     "type": "stock",
+     "query": "frost",
+     "queries": [
+      "ice",
+      "frozen",
+      "ice crystals",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "aurora",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Cold plasma",
+      "data": {
+       "text": "\"Cold plasma is a self-contradiction in my book, almost like hot ice\"",
+       "sub": "Bjørn Samset, physicist"
+      }
+     },
+     "pick": "pix:250738"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 48.86,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "aurora",
+     "queries": [
+      "night sky norway",
+      "winter valley",
+      "snowy forest night",
+      "stars timelapse",
+      "norway mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "frozen river"
+     ],
+     "dur": 6.98,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The honest answer",
+      "data": {
+       "text": "No answer yet",
+       "sub": "but every serious theory looks for the cause in the valley itself"
+      }
+     },
+     "pick": "pix:213425"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "night sky norway",
+     "queries": [
+      "aurora",
+      "winter valley",
+      "snowy forest night",
+      "stars timelapse",
+      "norway mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "frozen river"
+     ],
+     "dur": 6.98,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:375594"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "winter valley",
+     "queries": [
+      "aurora",
+      "night sky norway",
+      "snowy forest night",
+      "stars timelapse",
+      "norway mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "frozen river"
+     ],
+     "dur": 6.98,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:277842"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "snowy forest night",
+     "queries": [
+      "aurora",
+      "night sky norway",
+      "winter valley",
+      "stars timelapse",
+      "norway mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "frozen river"
+     ],
+     "dur": 6.98,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:266206"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "stars timelapse",
+     "queries": [
+      "aurora",
+      "night sky norway",
+      "winter valley",
+      "snowy forest night",
+      "norway mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "frozen river"
+     ],
+     "dur": 6.98,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:144597"
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "norway mountains",
+     "queries": [
+      "aurora",
+      "night sky norway",
+      "winter valley",
+      "snowy forest night",
+      "stars timelapse",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "frozen river"
+     ],
+     "dur": 6.98,
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:277847"
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "aurora",
+     "queries": [
+      "night sky norway",
+      "winter valley",
+      "snowy forest night",
+      "stars timelapse",
+      "norway mountains",
+      "winter night",
+      "snowy forest",
+      "night sky",
+      "snow valley",
+      "norway winter",
+      "stars",
+      "winter landscape",
+      "snow mountains",
+      "frozen river"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.7,
+      "cool": 0.08
+     },
+     "pick": "pix:90877"
+    }
+   ]
+  }
+ ]
+}
