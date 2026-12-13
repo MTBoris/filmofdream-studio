@@ -5,7 +5,7 @@
  "scenes": [
   {
    "scene": "hook",
-   "duration": 13.22,
+   "duration": 15.25,
    "shots": [
     {
      "id": "hook-01",
@@ -21,7 +21,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.61,
+     "dur": 7.62,
      "grade": {
       "saturation": 0.6,
       "cool": 0.07
@@ -61,7 +61,7 @@
   },
   {
    "scene": "hook_who",
-   "duration": 15.79,
+   "duration": 13.09,
    "shots": [
     {
      "id": "hook_who-01",
@@ -77,7 +77,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.27,
+     "dur": 5.21,
      "grade": {
       "saturation": 0.6,
       "cool": 0.07
@@ -107,7 +107,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.26,
+     "dur": 3.52,
      "grade": {
       "saturation": 0.6,
       "cool": 0.07
@@ -139,7 +139,7 @@
   },
   {
    "scene": "hook_question",
-   "duration": 25.56,
+   "duration": 22.47,
    "shots": [
     {
      "id": "hook_question-01",
@@ -154,7 +154,7 @@
       "dark sea",
       "sea"
      ],
-     "dur": 6.39,
+     "dur": 5.62,
      "grade": {
       "saturation": 0.6,
       "cool": 0.07
@@ -174,7 +174,7 @@
       "dark sea",
       "sea"
      ],
-     "dur": 6.39,
+     "dur": 5.62,
      "grade": {
       "saturation": 0.6,
       "cool": 0.07
@@ -194,7 +194,7 @@
       "dark sea",
       "sea"
      ],
-     "dur": 6.39,
+     "dur": 5.62,
      "grade": {
       "saturation": 0.6,
       "cool": 0.07
@@ -225,7 +225,7 @@
   },
   {
    "scene": "empire",
-   "duration": 21.78,
+   "duration": 32.03,
    "shots": [
     {
      "id": "empire-01",
@@ -242,7 +242,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.26,
+     "dur": 10.68,
      "overlay": {
       "template": "ocean-map",
       "cue": "The Mongol Empire",
@@ -294,7 +294,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.26,
+     "dur": 10.68,
      "pick": "pix:199127"
     },
     {
@@ -319,7 +319,7 @@
   },
   {
    "scene": "first_try",
-   "duration": 16.97,
+   "duration": 29.66,
    "shots": [
     {
      "id": "first_try-01",
@@ -336,7 +336,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.66,
+     "dur": 9.89,
      "vessels": true,
      "overlay": {
       "template": "lower-third",
@@ -363,7 +363,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.66,
+     "dur": 9.89,
      "vessels": true,
      "pick": "pix:214942"
     },
@@ -390,7 +390,7 @@
   },
   {
    "scene": "first_storm",
-   "duration": 15.56,
+   "duration": 16.6,
    "shots": [
     {
      "id": "first_storm-01",
@@ -405,7 +405,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.19,
+     "dur": 5.54,
      "grade": {
       "saturation": 0.6,
       "cool": 0.07
@@ -433,7 +433,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.19,
+     "dur": 5.54,
      "grade": {
       "saturation": 0.6,
       "cool": 0.07
@@ -464,7 +464,7 @@
   },
   {
    "scene": "wall",
-   "duration": 18.62,
+   "duration": 21.58,
    "shots": [
     {
      "id": "wall-01",
@@ -481,7 +481,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.21,
+     "dur": 7.2,
      "pick": "pix:254303"
     },
     {
@@ -499,7 +499,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.21,
+     "dur": 7.2,
      "overlay": {
       "template": "ocean-fact",
       "cue": "nineteen kilometers long",
@@ -533,7 +533,7 @@
   },
   {
    "scene": "second_fleet",
-   "duration": 24.27,
+   "duration": 24.91,
    "shots": [
     {
      "id": "second_fleet-01",
@@ -550,7 +550,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.07,
+     "dur": 6.23,
      "pick": "pix:341601"
     },
     {
@@ -568,7 +568,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.07,
+     "dur": 6.23,
      "pick": "pix:338901"
     },
     {
@@ -586,7 +586,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.07,
+     "dur": 6.23,
      "overlay": {
       "template": "ocean-fact",
       "cue": "up to four thousand ships",
@@ -628,7 +628,7 @@
   },
   {
    "scene": "two_routes",
-   "duration": 18.13,
+   "duration": 20.76,
    "shots": [
     {
      "id": "two_routes-01",
@@ -645,7 +645,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.04,
+     "dur": 6.92,
      "overlay": {
       "template": "ocean-map",
       "cue": "The fleet sailed by two routes",
@@ -728,7 +728,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.04,
+     "dur": 6.92,
      "pick": "pix:233333"
     },
     {
@@ -760,7 +760,7 @@
   },
   {
    "scene": "hakata",
-   "duration": 17.33,
+   "duration": 18.73,
    "shots": [
     {
      "id": "hakata-01",
@@ -777,7 +777,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.78,
+     "dur": 6.25,
      "pick": "pix:191649"
     },
     {
@@ -795,7 +795,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.78,
+     "dur": 6.25,
      "pick": "pix:215363"
     },
     {
@@ -827,7 +827,7 @@
   },
   {
    "scene": "typhoon",
-   "duration": 19.45,
+   "duration": 19.7,
    "shots": [
     {
      "id": "typhoon-01",
@@ -845,7 +845,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.48,
+     "dur": 6.56,
      "grade": {
       "saturation": 0.6,
       "cool": 0.07
@@ -898,7 +898,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.48,
+     "dur": 6.56,
      "grade": {
       "saturation": 0.6,
       "cool": 0.07
@@ -940,7 +940,7 @@
   },
   {
    "scene": "kamikaze",
-   "duration": 36.95,
+   "duration": 34.5,
    "shots": [
     {
      "id": "kamikaze-01",
@@ -958,7 +958,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.39,
+     "dur": 6.9,
      "pick": "pix:240841"
     },
     {
@@ -977,7 +977,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.39,
+     "dur": 6.9,
      "overlay": {
       "template": "lower-third",
       "cue": "They called it kamikaze",
@@ -1003,7 +1003,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.39,
+     "dur": 2.5,
      "pick": "pix:147520"
     },
     {
@@ -1022,7 +1022,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.39,
+     "dur": 11.3,
      "overlay": {
       "template": "ocean-fact",
       "cue": "For about thirty years",
@@ -1066,7 +1066,7 @@
   },
   {
    "scene": "fishermen",
-   "duration": 16.98,
+   "duration": 24.89,
    "shots": [
     {
      "id": "fishermen-01",
@@ -1083,7 +1083,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.66,
+     "dur": 8.3,
      "pick": "pix:134382"
     },
     {
@@ -1101,7 +1101,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.66,
+     "dur": 3.85,
      "pick": "pix:347948"
     },
     {
@@ -1136,7 +1136,7 @@
   },
   {
    "scene": "survey",
-   "duration": 20.91,
+   "duration": 24.5,
    "shots": [
     {
      "id": "survey-01",
@@ -1153,7 +1153,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.97,
+     "dur": 8.17,
      "overlay": {
       "template": "lower-third",
       "cue": "began a full survey",
@@ -1179,7 +1179,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.97,
+     "dur": 8.17,
      "pick": "pix:340813"
     },
     {
@@ -1204,7 +1204,7 @@
   },
   {
    "scene": "wrecks",
-   "duration": 24.37,
+   "duration": 29.02,
    "shots": [
     {
      "id": "wrecks-01",
@@ -1221,7 +1221,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 4.88,
+     "dur": 5.81,
      "overlay": {
       "template": "lower-third",
       "cue": "they found the first ship",
@@ -1246,7 +1246,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 4.88,
+     "dur": 9.04,
      "overlay": {
       "template": "lower-third",
       "cue": "a second one",
@@ -1271,7 +1271,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 4.87,
+     "dur": 4.63,
      "overlay": {
       "template": "lower-third",
       "cue": "this patch of seabed",
@@ -1297,7 +1297,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 4.87,
+     "dur": 3.74,
      "pick": "pix:276781"
     },
     {
@@ -1322,7 +1322,7 @@
   },
   {
    "scene": "bombs",
-   "duration": 14.37,
+   "duration": 11.9,
    "shots": [
     {
      "id": "bombs-01",
@@ -1338,7 +1338,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.19,
+     "dur": 5.95,
      "pick": "pix:353078"
     },
     {
@@ -1353,7 +1353,7 @@
   },
   {
    "scene": "anchors",
-   "duration": 10.78,
+   "duration": 11.61,
    "shots": [
     {
      "id": "anchors-01",
@@ -1369,7 +1369,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 2.93,
+     "dur": 3.16,
      "pick": "pix:204699"
     },
     {
@@ -1401,7 +1401,7 @@
   },
   {
    "scene": "ships_question",
-   "duration": 10.13,
+   "duration": 8.58,
    "shots": [
     {
      "id": "ships_question-01",
@@ -1416,7 +1416,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.06,
+     "dur": 4.29,
      "grade": {
       "saturation": 0.6,
       "cool": 0.07
@@ -1447,7 +1447,7 @@
   },
   {
    "scene": "river_boats",
-   "duration": 28.5,
+   "duration": 25.05,
    "shots": [
     {
      "id": "river_boats-01",
@@ -1465,7 +1465,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.12,
+     "dur": 6.26,
      "pick": "pix:173739"
     },
     {
@@ -1484,7 +1484,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.12,
+     "dur": 6.26,
      "overlay": {
       "template": "lower-third",
       "cue": "small river boats",
@@ -1511,7 +1511,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.12,
+     "dur": 6.26,
      "pick": "pix:147803"
     },
     {
@@ -1537,7 +1537,7 @@
   },
   {
    "scene": "chains",
-   "duration": 11.94,
+   "duration": 10.02,
    "shots": [
     {
      "id": "chains-01",
@@ -1553,7 +1553,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 3.03,
+     "dur": 2.5,
      "pick": "pix:349452"
     },
     {
@@ -1570,7 +1570,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 4.46,
+     "dur": 3.79,
      "overlay": {
       "template": "lower-third",
       "cue": "chained to one another",
@@ -1601,7 +1601,7 @@
   },
   {
    "scene": "navy",
-   "duration": 15.0,
+   "duration": 15.57,
    "shots": [
     {
      "id": "navy-01",
@@ -1617,7 +1617,7 @@
       "dark sea",
       "rough sea"
      ],
-     "dur": 7.5,
+     "dur": 7.78,
      "pick": "pix:355522"
     },
     {
@@ -1641,7 +1641,7 @@
   },
   {
    "scene": "third",
-   "duration": 14.34,
+   "duration": 14.68,
    "shots": [
     {
      "id": "third-01",
@@ -1658,7 +1658,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.17,
+     "dur": 7.34,
      "overlay": {
       "template": "lower-third",
       "cue": "traces of a third ship",
@@ -1691,7 +1691,7 @@
   },
   {
    "scene": "cards",
-   "duration": 31.48,
+   "duration": 28.86,
    "shots": [
     {
      "id": "cards-01",
@@ -1708,7 +1708,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.75,
+     "dur": 5.27,
      "pick": "pix:197564"
     },
     {
@@ -1716,7 +1716,7 @@
      "type": "image",
      "asset_id": "dice_tiles",
      "motion": "push-in",
-     "dur": 5.75,
+     "dur": 5.27,
      "label": "SCHEMA"
     },
     {
@@ -1734,7 +1734,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 5.75,
+     "dur": 5.27,
      "pick": "pix:7102"
     },
     {
@@ -1752,7 +1752,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 7.12,
+     "dur": 6.53,
      "overlay": {
       "template": "lower-third",
       "cue": "offer a glimpse",
@@ -1785,7 +1785,7 @@
   },
   {
    "scene": "finale",
-   "duration": 52.1,
+   "duration": 44.87,
    "shots": [
     {
      "id": "finale-01",
@@ -1805,7 +1805,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.51,
+     "dur": 5.61,
      "pick": "pix:220593"
     },
     {
@@ -1826,7 +1826,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.51,
+     "dur": 5.61,
      "pick": "pix:217848"
     },
     {
@@ -1847,7 +1847,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.51,
+     "dur": 5.61,
      "pick": "pix:214197"
     },
     {
@@ -1868,7 +1868,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.51,
+     "dur": 5.61,
      "pick": "pix:222154"
     },
     {
@@ -1889,7 +1889,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.51,
+     "dur": 5.61,
      "overlay": {
       "template": "lower-third",
       "cue": "Researchers even hope",
@@ -1917,7 +1917,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.51,
+     "dur": 5.61,
      "pick": "pix:289855"
     },
     {
@@ -1938,7 +1938,7 @@
       "rough sea",
       "sea"
      ],
-     "dur": 6.51,
+     "dur": 5.61,
      "pick": "pix:319751"
     },
     {
