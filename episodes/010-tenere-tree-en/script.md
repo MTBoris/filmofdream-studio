@@ -1,5 +1,7 @@
 # 010 — Дерево Тенере
 
+> **English remake (010-en, 2026-12-13):** narration rewritten in English from the same fact table; quotes re-checked 2026-12-13 against Cabinet Magazine (Lesourd: «living lighthouse», «first or the last landmark for the azalai», camels/Tuareg/tea questions, «One must see the Tree to believe its existence»; Lhote 1959: «Before, this tree was green and with flowers; now it is a colorless thorn tree and naked», «Simply, a lorry going to Bilma has struck it») and Wikipedia (Lhote 1934 «degenerative trunk», 33–36 m, 1:4,000,000 map, Arbre Perdu to the north, Niamey museum 8 Nov 1973). Dropped vs the Russian text: the renaming of the Arbre Perdu (not in our sources) and «неизвестный автор» of the sculpture. No reconstructions in this episode.
+
 **Настроение:** трогательное (после «удивительного» 009)
 **Длина:** ~8,2 минуты (≈950 слов; у пилота 969 слов = 8:16)
 **Текст для озвучки:** `narration.txt` (источник истины для текста; этот файл — план и проверка фактов).

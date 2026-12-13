@@ -17,7 +17,7 @@
       "tree desert"
      ],
      "dur": 4.9,
-     "label": "ПОХОЖЕЕ ДЕРЕВО",
+     "label": "SIMILAR TREE",
      "pick": "pix:147663"
     },
     {
@@ -50,11 +50,11 @@
      "dur": 4.9,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "Ближайшее другое дерево",
+      "cue": "nearest other tree",
       "data": {
        "value": 400,
-       "label": "км до ближайшего дерева",
-       "unit": "км"
+       "label": "to the nearest tree · about 250 miles",
+       "unit": "km"
       }
      },
      "pick": "pix:284557"
@@ -127,7 +127,7 @@
      "dur": 8.18,
      "overlay": {
       "template": "ocean-map",
-      "cue": "Это дерево было отмечено на картах",
+      "cue": "Think about that",
       "data": {
        "center": [
         17.0,
@@ -135,29 +135,29 @@
        ],
        "span_km": 1500,
        "borders": true,
-       "title": "Нигер · пустыня Тенере",
+       "title": "Niger · Ténéré desert",
        "marker": {
         "lat": 17.75,
         "lon": 10.07,
-        "label": "дерево Тенере"
+        "label": "Tree of Ténéré"
        },
        "points": [
         {
          "lat": 16.97,
          "lon": 7.99,
-         "label": "Агадес"
+         "label": "Agadez"
         },
         {
          "lat": 18.69,
          "lon": 12.92,
-         "label": "Бильма"
+         "label": "Bilma"
         }
        ],
        "areas": [
         {
          "lat": 15.0,
          "lon": 5.5,
-         "label": "НИГЕР"
+         "label": "NIGER"
         }
        ]
       }
@@ -329,10 +329,10 @@
      "dur": 7.77,
      "overlay": {
       "template": "lower-third",
-      "cue": "Тенере это часть Сахары",
+      "cue": "part of the Sahara",
       "data": {
-       "text": "Тенере",
-       "sub": "северо-восток Нигера"
+       "text": "Ténéré",
+       "sub": "northeastern Niger"
       }
      },
      "pick": "pix:70875"
@@ -407,10 +407,10 @@
      "dur": 8.05,
      "overlay": {
       "template": "lower-third",
-      "cue": "Примерно от одиннадцати до пяти тысяч",
+      "cue": "eleven thousand",
       "data": {
-       "text": "11 000–5 000 лет назад",
-       "sub": "зелёная Сахара"
+       "text": "11,000–5,000 years ago",
+       "sub": "the Green Sahara"
       }
      },
      "pick": "pix:82210"
@@ -520,9 +520,9 @@
      "dur": 7.06,
      "overlay": {
       "template": "lower-third",
-      "cue": "всего за одно-два столетия",
+      "cue": "two centuries",
       "data": {
-       "text": "За 1–2 столетия"
+       "text": "In 1–2 centuries"
       }
      },
      "pick": "pix:89769"
@@ -560,10 +560,10 @@
      "dur": 7.06,
      "overlay": {
       "template": "lower-third",
-      "cue": "в пять раз меньше пыли",
+      "cue": "five times less",
       "data": {
-       "text": "Пыли в 5 раз меньше",
-       "sub": "в эпоху зелёной Сахары"
+       "text": "5 times less dust",
+       "sub": "in the Green Sahara era"
       }
      },
      "pick": "pix:69307"
@@ -675,9 +675,9 @@
      "dur": 7.16,
      "overlay": {
       "template": "lower-third",
-      "cue": "Её вид называют акацией зонтичной",
+      "cue": "umbrella thorn",
       "data": {
-       "text": "Акация зонтичная"
+       "text": "Umbrella thorn acacia"
       }
      },
      "pick": "pix:290531"
@@ -716,11 +716,11 @@
      "dur": 8.48,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "до пятидесяти градусов",
+      "cue": "fifty degrees",
       "data": {
        "value": 50,
-       "label": "°C выдерживает",
-       "prefix": "до "
+       "label": "°C it can withstand",
+       "prefix": "up to "
       }
      },
      "pick": "pix:87059"
@@ -759,9 +759,9 @@
      "dur": 8.48,
      "overlay": {
       "template": "lower-third",
-      "cue": "около двух с половиной сантиметров",
+      "cue": "about an inch",
       "data": {
-       "text": "Листья ≈2,5 см"
+       "text": "Leaves ≈2.5 cm (1 in)"
       }
      },
      "pick": "pix:290533"
@@ -834,10 +834,10 @@
      "dur": "rest",
      "overlay": {
       "template": "ocean-fact",
-      "cue": "около трёхсот лет",
+      "cue": "three hundred years",
       "data": {
        "value": "≈300",
-       "label": "лет было дереву"
+       "label": "years old"
       }
      },
      "pick": "pix:385422"
@@ -912,7 +912,7 @@
      "dur": 6.35,
      "overlay": {
       "template": "ocean-map",
-      "cue": "Сотни верблюдов",
+      "cue": "Hundreds of camels",
       "data": {
        "center": [
         17.0,
@@ -920,22 +920,22 @@
        ],
        "span_km": 1500,
        "borders": true,
-       "title": "Азалай: Агадес — Бильма",
+       "title": "Azalai: Agadez — Bilma",
        "marker": {
         "lat": 17.75,
         "lon": 10.07,
-        "label": "дерево"
+        "label": "the tree"
        },
        "points": [
         {
          "lat": 16.97,
          "lon": 7.99,
-         "label": "Агадес"
+         "label": "Agadez"
         },
         {
          "lat": 18.69,
          "lon": 12.92,
-         "label": "Бильма"
+         "label": "Bilma"
         }
        ],
        "lines": [
@@ -954,7 +954,7 @@
            12.92
           ]
          ],
-         "label": "соляной путь",
+         "label": "salt road",
          "label_at": [
           19.6,
           9.0
@@ -1065,10 +1065,10 @@
      "dur": 5.17,
      "overlay": {
       "template": "lower-third",
-      "cue": "живой маяк",
+      "cue": "living lighthouse",
       "data": {
-       "text": "«Живой маяк»",
-       "sub": "Мишель Лесурд"
+       "text": "“A living lighthouse”",
+       "sub": "Michel Lesourd"
       }
      },
      "pick": "pix:345751"
@@ -1142,10 +1142,10 @@
      "dur": 6.85,
      "overlay": {
       "template": "lower-third",
-      "cue": "оно было неприкосновенным",
+      "cue": "untouchable",
       "data": {
-       "text": "Табу",
-       "sub": "ветки не ломали, верблюдов не подпускали"
+       "text": "Taboo",
+       "sub": "no branches cut, no camels let near"
       }
      },
      "pick": "pix:149780"
@@ -1220,10 +1220,10 @@
      "dur": 8.07,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "В тысяча девятьсот тридцать девятом году",
+      "cue": "came out to the tree",
       "data": {
        "value": 1939,
-       "label": "Мишель Лесурд у дерева",
+       "label": "Michel Lesourd at the tree",
        "group": false
       }
      },
@@ -1305,7 +1305,7 @@
      "asset_id": "well_section",
      "motion": "push-in",
      "dur": 8.45,
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "roots-02",
@@ -1338,10 +1338,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "Нужно увидеть",
+      "cue": "One must see",
       "data": {
-       "text": "«Нужно увидеть это Дерево, чтобы поверить в его существование»",
-       "sub": "Мишель Лесурд"
+       "text": "“One must see the Tree to believe its existence”",
+       "sub": "Michel Lesourd"
       }
      },
      "pick": "pix:30682"
@@ -1484,10 +1484,10 @@
      "dur": 7.06,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "В тысяча девятьсот тридцать четвёртом году",
+      "cue": "already old",
       "data": {
        "value": 1934,
-       "label": "Анри Лот: дерево старое, но живое",
+       "label": "Henri Lhote: old, but alive",
        "group": false
       }
      },
@@ -1553,10 +1553,10 @@
      "dur": 7.06,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "в пятьдесят девятом году",
+      "cue": "came back",
       "data": {
        "value": 1959,
-       "label": "голое, бесцветное",
+       "label": "colorless and naked",
        "group": false
       }
      },
@@ -1592,10 +1592,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "Просто в него врезался",
+      "cue": "Simply",
       "data": {
-       "text": "«Просто в него врезался грузовик, ехавший в Бильму»",
-       "sub": "Анри Лот"
+       "text": "“Simply, a lorry going to Bilma has struck it”",
+       "sub": "Henri Lhote"
       }
      },
      "pick": "pix:198837"
@@ -1733,10 +1733,10 @@
      "dur": 4.77,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "В тысяча девятьсот семьдесят третьем году",
+      "cue": "happened again",
       "data": {
        "value": 1973,
-       "label": "дерево сломано",
+       "label": "the tree is broken",
        "group": false
       }
      },
@@ -1773,10 +1773,10 @@
      "dur": 4.77,
      "overlay": {
       "template": "lower-third",
-      "cue": "водитель из Ливии",
+      "cue": "from Libya",
       "data": {
-       "text": "Водитель из Ливии",
-       "sub": "по слухам — пьян"
+       "text": "A driver from Libya",
+       "sub": "rumored to be drunk"
       }
      },
      "pick": "pix:284563"
@@ -1942,9 +1942,9 @@
      "dur": 4.81,
      "overlay": {
       "template": "lower-third",
-      "cue": "Восьмого ноября",
+      "cue": "eighth of November",
       "data": {
-       "text": "8 ноября 1973 · Национальный музей, Ниамей"
+       "text": "Nov 8, 1973 · National Museum, Niamey"
       }
      },
      "pick": "pix:296320"
@@ -2017,9 +2017,9 @@
      "dur": 7.19,
      "overlay": {
       "template": "lower-third",
-      "cue": "простую металлическую скульптуру",
+      "cue": "metal sculpture",
       "data": {
-       "text": "Металлическая скульптура"
+       "text": "Metal sculpture"
       }
      },
      "pick": "pix:70577"
@@ -2055,9 +2055,9 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "Ещё одну копию",
+      "cue": "Another replica",
       "data": {
-       "text": "Копия — в Агадесе"
+       "text": "A replica in Agadez"
       }
      },
      "pick": "pix:284560"
@@ -2099,10 +2099,10 @@
      "dur": 8.46,
      "overlay": {
       "template": "lower-third",
-      "cue": "один к четырём миллионам",
+      "cue": "one to four million",
       "data": {
-       "text": "Карта 1 : 4 000 000",
-       "sub": "1 см = 40 км"
+       "text": "Map 1 : 4,000,000",
+       "sub": "1 cm = 40 km"
       }
      },
      "pick": "pix:29722"
@@ -2138,9 +2138,9 @@
      "dur": 8.46,
      "overlay": {
       "template": "lower-third",
-      "cue": "Таких деревьев на этих картах было всего два",
+      "cue": "only two trees",
       "data": {
-       "text": "2 дерева на карте"
+       "text": "2 trees on the map"
       }
      },
      "pick": "pix:30088"
@@ -2248,9 +2248,9 @@
      "dur": 8.09,
      "overlay": {
       "template": "ocean-map",
-      "cue": "ель на острове Кэмпбелл",
+      "cue": "Campbell Island",
       "data": {
-       "title": "Остров Кэмпбелл",
+       "title": "Campbell Island",
        "center": [
         -48.5,
         168.5
@@ -2259,20 +2259,20 @@
        "marker": {
         "lat": -52.54,
         "lon": 169.15,
-        "label": "ель Ранфёрли"
+        "label": "Ranfurly spruce"
        },
        "points": [
         {
          "lat": -50.7,
          "lon": 166.1,
-         "label": "о-ва Окленд"
+         "label": "Auckland Islands"
         }
        ],
        "areas": [
         {
          "lat": -45.5,
          "lon": 169.5,
-         "label": "НОВАЯ ЗЕЛАНДИЯ"
+         "label": "NEW ZEALAND"
         }
        ]
       }
@@ -2312,11 +2312,11 @@
      "dur": 8.09,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "больше чем в двухстах двадцати",
+      "cue": "twenty kilometers",
       "data": {
        "value": "222+",
-       "label": "км до ближайшего дерева",
-       "unit": "км"
+       "label": "to the nearest tree",
+       "unit": "km"
       }
      },
      "pick": "pix:93507"
