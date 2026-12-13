@@ -1,5 +1,28 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 005-en (English remake of 005 «Hessdalen lights») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/uf4a-CX51dY** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/005-hessdalen-lights-en`.
+  Title: «Strange Lights Have Haunted a Norwegian Valley for 40 Years. Radar Saw What People Couldn't». Uploaded by `upload-built.yml`
+  (run 49110620060) from the reviewed build run **49106500469** (exactly the reviewed file). **Length 8:31** (1361 words,
+  en-US-AndrewNeural). Russian 005 (https://youtu.be/r5vq6vWtMyk) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 005 fact table. Samset's quote now in his own English words
+  (Science Norway 2014: «Cold plasma is a self-contradiction in my book, almost like hot ice», «The distance is too great», plasmas «thousands
+  of degrees»); added from the same article: western slope iron/zinc, eastern copper, charged gas bubbles from the river, Strand and Hauge
+  documenting since the early 1980s. Re-checked against Wikipedia 2026-12-13 (15–20 a week, seconds to over an hour, white/yellow/red,
+  AMS 1998, Østfold + CNR, pyramid lights, Teodorani 2004, 2007 H/O/Ti + scandium, 2010 radon dusty plasma, 5,000 K, green balls,
+  10–20 a year by 2010). «Football» shape dropped (US/UK ambiguity) → «a round ball of light». Subscribe #1 at 0:41, #2 at 8:24.
+- Pictures: the same reviewed picks; battery schema redrawn in English (`figures.py` EN table); captions/overlays/map labels translated
+  (ILLUSTRATION on the 4 code-drawn orbs, SCHEMA), `sb_retime.py`. No reconstructions (**$0**). Build 1 stopped at `stock2 fetch`:
+  results-01 **pix:21 is on the blocklist** (011 review: sea ice / icicles — not an AI clip; the Russian 005 has it at ≈2:40, harmless)
+  → pix:40154 (compass on a map, monochrome).
+- Review (frame sheets every 2 s): no Cyrillic in any frame, in shots.json, in the description or on the thumbnail («WHAT / IS IT?»).
+  Known small things are the same as in the Russian 005 (dark night shots 0:12–0:18 and 0:38–0:42 on purpose; tape-recorder PLAY/REC
+  buttons 4:02; CNC laser cutter for the laser 3:28–3:34; quarry with an excavator 6:20; an oar in rough water under the Samset quote
+  7:36; two compass clips close together 2:30 and 2:40). Old_reports «December 1981» lower-third is on screen only ≈2.2 s (end of scene).
+  ASR: Hessdalen → «hestalen», Røros → «roros», Bjørn Gitle Hauge → «bjorn giddlehoge», Monari → «manari», Hesja → «hesha» — please
+  listen; the rest are numbers.
+- Remakes status: 005–017 done (006-en: https://youtu.be/7lx77ogT7aA, parallel run); next by the order: 004, 003, 002, 001.
+
 ## Episode 007-en (English remake of 007 «Betelgeuse and its hidden companion») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/4AJ0PCqsBxM** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/007-betelgeuse-en`.
   Title: «Betelgeuse Went Dark in 2019. Then Astronomers Found Its Hidden Companion». Uploaded by `upload-built.yml`
