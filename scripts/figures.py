@@ -154,6 +154,11 @@ EN = {
     "Две стадии сна паука-скакуна": "A jumping spider's two sleep stages", "сон с движениями глаз": "sleep with eye movements",
     "и подёргиваниями": "and twitches", "спокойный сон": "quiet sleep", "время →": "time →",
     "схема: чередование условное; PNAS 2026, Боннский университет и коллеги": "schema: the alternation is approximate; PNAS 2026, University of Bonn and colleagues",
+    # 005 Hessdalen
+    "Долина как батарейка — гипотеза Ядера Монари (2014)": "The valley as a battery: Jader Monari's hypothesis (2014)",
+    "железо + цинк": "iron + zinc", "электрод 1": "electrode 1", "медь": "copper", "электрод 2": "electrode 2",
+    "река Хесья": "Hesja River", "электролит: серная кислота из старого рудника": "electrolyte: sulfuric acid from an old mine",
+    "ток": "current", "схема упрощена: масштаб и состав пород условные": "simplified schema: scale and rock composition not exact",
     # 007 Betelgeuse
     "Сиварха": "Siwarha", "спутник · ≈1,5 массы Солнца": "companion · ≈1.5 solar masses",
     "Бетельгейзе · красный сверхгигант": "Betelgeuse · red supergiant", "оборот ≈ 6 лет": "one orbit ≈ 6 years",
