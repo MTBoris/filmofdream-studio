@@ -150,7 +150,7 @@
   "of",
   "2020",
   "daniela",
-  "rosseller",
+  "rosler",
   "a",
   "german",
   "biologist",
@@ -430,12 +430,12 @@
   "every",
   "night",
   "from",
-  "7",
+  "seven",
   "in",
   "the",
   "evening",
   "until",
-  "7",
+  "seven",
   "in",
   "the",
   "morning",
@@ -536,7 +536,7 @@
   "silk",
   "at",
   "times",
-  "rosseller",
+  "rosseler",
   "said",
   "the",
   "spinnerets",
@@ -808,7 +808,6 @@
   "second",
   "if",
   "you",
-  "keep",
   "an",
   "animal",
   "from",
@@ -867,6 +866,7 @@
   "other",
   "spiders",
   "sometimes",
+  "sometimes",
   "it",
   "creeps",
   "up",
@@ -904,7 +904,7 @@
   "small",
   "dish",
   "12",
-  "cm",
+  "centimeters",
   "across",
   "to",
   "see",
@@ -1223,7 +1223,7 @@
   "the",
   "eyes",
   "maybe",
-  "rosseller",
+  "rossler",
   "wonders",
   "they",
   "dream",
@@ -1299,7 +1299,6 @@
   "completely",
   "different",
   "from",
-  "our",
   "own",
   "and",
   "rossler",
@@ -1373,7 +1372,6 @@
   "tell",
   "us",
   "in",
-  "the",
   "comments",
   "and",
   "subscribe",
@@ -1409,7 +1407,7 @@
    "t": 55.1,
    "op": "replace",
    "expected": "R ssler",
-   "heard": "rosseller",
+   "heard": "rosler",
    "line": "Daniela Rössler, a German biologist, studies jumping spiders. Her fieldwork could take her as far as the Brazilian Amazon. But that spring, all she could search was a scrubby patch of grass near her home, in the city of Trier.",
    "flags": [
     "name"
@@ -1428,7 +1426,7 @@
    "minor": false
   },
   {
-   "t": 144.0,
+   "t": 144.2,
    "op": "replace",
    "expected": "R ssler",
    "heard": "rosseller",
@@ -1446,7 +1444,7 @@
    "minor": false
   },
   {
-   "t": 149.2,
+   "t": 149.3,
    "op": "replace",
    "expected": "Evarcha arcuata",
    "heard": "a varcha arquata",
@@ -1454,24 +1452,6 @@
    "flags": [
     "name"
    ],
-   "minor": false
-  },
-  {
-   "t": 156.2,
-   "op": "delete",
-   "expected": "seven",
-   "heard": "",
-   "line": "Every night, from seven in the evening until seven in the morning, an infrared camera filmed them. And a computer program tracked every single turn of their eyes.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 157.4,
-   "op": "delete",
-   "expected": "seven",
-   "heard": "",
-   "line": "Every night, from seven in the evening until seven in the morning, an infrared camera filmed them. And a computer program tracked every single turn of their eyes.",
-   "flags": [],
    "minor": false
   },
   {
@@ -1514,7 +1494,7 @@
    "t": 196.6,
    "op": "replace",
    "expected": "R ssler",
-   "heard": "rosseller",
+   "heard": "rosseler",
    "line": "Single legs twitched, so did the abdomen, and even the spinnerets, the organs that release silk. At times, Rössler said, the spinnerets would just go nuts, like the feet of a sleeping puppy.",
    "flags": [
     "name"
@@ -1567,6 +1547,15 @@
    "minor": false
   },
   {
+   "t": 292.0,
+   "op": "delete",
+   "expected": "keep",
+   "heard": "",
+   "line": "First, a sleeping animal is harder to wake up. Second, if you keep an animal from sleeping, afterwards it sleeps longer than usual, to catch up. Scientists call this rebound sleep.",
+   "flags": [],
+   "minor": false
+  },
+  {
    "t": 301.2,
    "op": "replace",
    "expected": "four",
@@ -1598,10 +1587,19 @@
    "minor": false
   },
   {
-   "t": 329.7,
-   "op": "replace",
-   "expected": "twelve centimeters",
-   "heard": "cm",
+   "t": 317.7,
+   "op": "insert",
+   "expected": "",
+   "heard": "sometimes",
+   "line": "Portia is a real trickster. It hunts other spiders. Sometimes it creeps up to someone else's web and plucks the threads, pretending to be an insect caught in the net.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 328.9,
+   "op": "delete",
+   "expected": "twelve",
+   "heard": "",
    "line": "The spiders were filmed for several days and nights, each one in a small dish twelve centimeters across. To see how deeply they slept, the team woke them with sounds and timed how quickly they reacted.",
    "flags": [],
    "minor": false
@@ -1621,11 +1619,20 @@
    "t": 448.6,
    "op": "replace",
    "expected": "R ssler",
-   "heard": "rosseller",
+   "heard": "rossler",
    "line": "And you could compare jumping spiders with web-building spiders. Those barely use their eyes. They feel the world through the trembling of their threads. If they have this kind of sleep too, then it's not just about the eyes. Maybe, Rössler wonders, they dream in vibrations.",
    "flags": [
     "name"
    ],
+   "minor": false
+  },
+  {
+   "t": 477.0,
+   "op": "delete",
+   "expected": "our",
+   "heard": "",
+   "line": "Nathan Morehouse, who wasn't part of the study, put it this way: if spiders do dream, their dreams are probably, in most ways, completely different from our own.",
+   "flags": [],
    "minor": false
   },
   {
@@ -1637,6 +1644,15 @@
    "flags": [
     "name"
    ],
+   "minor": false
+  },
+  {
+   "t": 503.4,
+   "op": "delete",
+   "expected": "the",
+   "heard": "",
+   "line": "Have you ever watched your cat or dog twitch in its sleep? What do you think they dream about? Tell us in the comments.",
+   "flags": [],
    "minor": false
   }
  ]
