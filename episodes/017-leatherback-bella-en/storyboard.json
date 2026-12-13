@@ -5,7 +5,7 @@
  "scenes": [
   {
    "scene": "hook",
-   "duration": 23.55,
+   "duration": 25.13,
    "shots": [
     {
      "id": "hook-01",
@@ -26,15 +26,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 4.85,
-     "overlay": {
-      "template": "lower-third",
-      "cue": "January",
-      "data": {
-       "text": "January 2026 · Crucita beach",
-       "sub": "Pacific coast of Ecuador"
-      }
-     },
+     "dur": 7.85,
      "pick": "pix:154336"
     },
     {
@@ -56,14 +48,22 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 4.85,
-     "pick": "pix:244755"
+     "dur": 5.18,
+     "pick": "pix:244755",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Crucita beach",
+      "data": {
+       "text": "January 2026 · Crucita beach",
+       "sub": "Pacific coast of Ecuador"
+      }
+     }
     },
     {
      "id": "hook-03",
      "type": "video",
      "source": "veo:bella_night",
-     "dur": 4.85,
+     "dur": 2.5,
      "veo": {
       "prompt": "Night on a wide sandy Pacific beach, a huge leatherback sea turtle slowly crawls out of the surf, its back is smooth black leathery skin with white speckles and seven long ridges running from head to tail, no scutes, no hard shell plates, very long front flippers, behind the beach a row of orange street lamps glows and casts glare over the sand, the turtle turns toward the lights, gentle waves, no people, documentary style, slow camera drift",
       "seconds": 7
@@ -88,7 +88,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 4.85,
+     "dur": 7.1,
      "overlay": {
       "template": "lower-third",
       "cue": "glare",
@@ -110,7 +110,7 @@
   },
   {
    "scene": "hook_question",
-   "duration": 36.32,
+   "duration": 29.35,
    "shots": [
     {
      "id": "hook_question-01",
@@ -132,14 +132,14 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.63,
+     "dur": 4.55,
      "pick": "pix:365737"
     },
     {
      "id": "hook_question-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.63,
+     "dur": 4.55,
      "source": "commons:File:Leatherback Turtle Nesting.JPG",
      "overlay": {
       "template": "lower-third",
@@ -170,7 +170,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.27,
+     "dur": 5.07,
      "overlay": {
       "template": "ocean-map",
       "cue": "usual beaches",
@@ -256,7 +256,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.27,
+     "dur": 5.07,
      "pick": "pix:383541"
     },
     {
@@ -279,7 +279,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.27,
+     "dur": 5.07,
      "pick": "pix:205223"
     },
     {
@@ -309,7 +309,7 @@
   },
   {
    "scene": "giant",
-   "duration": 30.44,
+   "duration": 31.64,
    "shots": [
     {
      "id": "giant-01",
@@ -329,14 +329,14 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 3.35,
+     "dur": 2.5,
      "pick": "pix:22183"
     },
     {
      "id": "giant-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.42,
+     "dur": 6.62,
      "source": "commons:File:Leatherback turtlle nesting dermochelys coriacea.jpg",
      "caption": "Leatherback sea turtle (USFWS)",
      "overlay": {
@@ -352,7 +352,7 @@
      "id": "giant-03",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.42,
+     "dur": 5.63,
      "source": "commons:File:Close up of dermochelys coriacea leatherback turtle.jpg",
      "overlay": {
       "template": "ocean-fact",
@@ -383,14 +383,14 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.42,
+     "dur": 5.63,
      "pick": "pix:28837"
     },
     {
      "id": "giant-05",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 5.42,
+     "dur": 5.63,
      "source": "commons:File:Leatherback Turtle near Galibi.jpg",
      "overlay": {
       "template": "lower-third",
@@ -426,7 +426,7 @@
   },
   {
    "scene": "diver",
-   "duration": 32.89,
+   "duration": 33.22,
    "shots": [
     {
      "id": "diver-01",
@@ -448,7 +448,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.23,
+     "dur": 3.07,
      "pick": "pix:117385"
     },
     {
@@ -471,7 +471,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.23,
+     "dur": 7.49,
      "overlay": {
       "template": "ocean-fact",
       "cue": "kilometer",
@@ -504,7 +504,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.23,
+     "dur": 5.28,
      "overlay": {
       "template": "lower-third",
       "cue": "warmer",
@@ -535,7 +535,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.23,
+     "dur": 5.28,
      "pick": "pix:4006"
     },
     {
@@ -558,7 +558,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.23,
+     "dur": 4.48,
      "pick": "pix:13864"
     },
     {
@@ -596,7 +596,7 @@
   },
   {
    "scene": "jelly",
-   "duration": 26.6,
+   "duration": 29.84,
    "shots": [
     {
      "id": "jelly-01",
@@ -617,7 +617,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.65,
+     "dur": 7.46,
      "overlay": {
       "template": "lower-third",
       "cue": "Jellyfish",
@@ -631,7 +631,7 @@
      "id": "jelly-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.65,
+     "dur": 7.46,
      "source": "commons:File:Jellyfish (55064233378).jpg"
     },
     {
@@ -653,7 +653,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.65,
+     "dur": 8.09,
      "overlay": {
       "template": "ocean-fact",
       "cue": "three quarters",
@@ -684,7 +684,7 @@
   },
   {
    "scene": "travel",
-   "duration": 38.08,
+   "duration": 40.78,
    "shots": [
     {
      "id": "travel-01",
@@ -705,7 +705,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.03,
+     "dur": 6.46,
      "pick": "pix:33194"
     },
     {
@@ -727,7 +727,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.03,
+     "dur": 6.46,
      "overlay": {
       "template": "ocean-fact",
       "cue": "sixteen thousand",
@@ -759,7 +759,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.03,
+     "dur": 6.46,
      "overlay": {
       "template": "lower-third",
       "cue": "eleven thousand",
@@ -789,7 +789,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.03,
+     "dur": 5.35,
      "pick": "pix:21175"
     },
     {
@@ -811,7 +811,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.98,
+     "dur": 8.58,
      "overlay": {
       "template": "lower-third",
       "cue": "head south",
@@ -856,13 +856,13 @@
   },
   {
    "scene": "nesting",
-   "duration": 27.51,
+   "duration": 29.76,
    "shots": [
     {
      "id": "nesting-01",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 6.26,
+     "dur": 6.77,
      "source": "commons:File:Leatherback Sea Turtle (Dermochelys coriacea) (10628948135).jpg",
      "overlay": {
       "template": "ocean-timeline",
@@ -887,7 +887,7 @@
      "id": "nesting-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.26,
+     "dur": 5.71,
      "source": "commons:File:Leatherback Sea Turtle (Dermochelys coriacea) (10630312543).jpg"
     },
     {
@@ -910,7 +910,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 7.49,
+     "dur": 9.17,
      "overlay": {
       "template": "lower-third",
       "cue": "hundred",
@@ -940,20 +940,20 @@
   },
   {
    "scene": "lights",
-   "duration": 39.64,
+   "duration": 36.3,
    "shots": [
     {
      "id": "lights-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.37,
+     "dur": 5.83,
      "source": "commons:File:Sea turtle hatchling making its way to the ocean near South Beach Road (51353193479).jpg"
     },
     {
      "id": "lights-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.37,
+     "dur": 5.83,
      "source": "commons:File:Baby Green Sea Turtle.jpg"
     },
     {
@@ -977,7 +977,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.37,
+     "dur": 5.83,
      "overlay": {
       "template": "lower-third",
       "cue": "brightest",
@@ -1009,7 +1009,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.37,
+     "dur": 5.83,
      "pick": "pix:302099"
     },
     {
@@ -1033,7 +1033,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 7.08,
+     "dur": 6.48,
      "overlay": {
       "template": "lower-third",
       "cue": "street lamp",
@@ -1079,13 +1079,13 @@
   },
   {
    "scene": "decline",
-   "duration": 30.53,
+   "duration": 29.18,
    "shots": [
     {
      "id": "decline-01",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 5.61,
+     "dur": 5.36,
      "source": "commons:File:Playa Grande Sonnenuntergang.jpg",
      "overlay": {
       "template": "ocean-fact",
@@ -1116,21 +1116,21 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 3.96,
+     "dur": 3.78,
      "pick": "pix:369110"
     },
     {
      "id": "decline-03",
      "type": "video",
      "source": "veo:baulas_1980s",
-     "dur": 5.24,
+     "dur": 5.01,
      "veo": {
       "prompt": "Night on a tropical Pacific beach in the late 1980s under a full moon, dozens of large dark leatherback sea turtles crawling up the sand and digging nests at the edge of dry forest, no people, no buildings, documentary style, slow aerial drift",
       "seconds": 7
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "National Park",
+      "cue": "Costa Rica",
       "data": {
        "text": "Las Baulas, Costa Rica",
        "sub": "late 1980s: > 1000 nestings · now: ≤ 20"
@@ -1156,14 +1156,14 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.24,
+     "dur": 3.59,
      "pick": "pix:129496"
     },
     {
      "id": "decline-05",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 5.24,
+     "dur": 6.43,
      "source": "commons:File:Parque Nacional Marino Las Baulas CRC 07 2009 6270.jpg",
      "caption": "Las Baulas, Costa Rica",
      "overlay": {
@@ -1201,13 +1201,13 @@
   },
   {
    "scene": "ecuador",
-   "duration": 53.66,
+   "duration": 55.56,
    "shots": [
     {
      "id": "ecuador-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.86,
+     "dur": 7.97,
      "source": "commons:File:STS007-21-1096 - View of Ecuador.jpg",
      "caption": "Ecuador's coast from space (NASA, 1983)",
      "overlay": {
@@ -1240,7 +1240,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.86,
+     "dur": 8.93,
      "overlay": {
       "template": "lower-third",
       "cue": "Juan",
@@ -1255,7 +1255,7 @@
      "id": "ecuador-03",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 6.01,
+     "dur": 6.67,
      "source": "commons:File:Crucita, Manabí, Ecuador - panoramio.jpg",
      "caption": "Crucita, Manabí province",
      "overlay": {
@@ -1288,7 +1288,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.95,
+     "dur": 3.02,
      "pick": "pix:313296"
     },
     {
@@ -1312,14 +1312,14 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.95,
+     "dur": 6.16,
      "pick": "pix:31377"
     },
     {
      "id": "ecuador-06",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 7.34,
+     "dur": 7.6,
      "source": "commons:File:Canoa, Manabí, Ecuador South.JPG",
      "caption": "Manabí coast, Ecuador",
      "overlay": {
@@ -1352,7 +1352,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 7.34,
+     "dur": 8.17,
      "overlay": {
       "template": "lower-third",
       "cue": "about as many",
@@ -1391,7 +1391,7 @@
   },
   {
    "scene": "bella",
-   "duration": 33.54,
+   "duration": 30.49,
    "shots": [
     {
      "id": "bella-01",
@@ -1412,7 +1412,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 7.07,
+     "dur": 6.43,
      "overlay": {
       "template": "lower-third",
       "cue": "Bella",
@@ -1442,7 +1442,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.0,
+     "dur": 3.26,
      "pick": "pix:131645"
     },
     {
@@ -1464,7 +1464,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 7.16,
+     "dur": 7.79,
      "overlay": {
       "template": "lower-third",
       "cue": "four or five",
@@ -1494,7 +1494,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 7.16,
+     "dur": 6.51,
      "pick": "pix:364457"
     },
     {
@@ -1517,7 +1517,7 @@
   },
   {
    "scene": "why",
-   "duration": 39.27,
+   "duration": 31.97,
    "shots": [
     {
      "id": "why-01",
@@ -1538,7 +1538,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 4.21,
+     "dur": 3.43,
      "pick": "pix:163525"
     },
     {
@@ -1560,7 +1560,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.43,
+     "dur": 5.23,
      "overlay": {
       "template": "lower-third",
       "cue": "pattern",
@@ -1590,7 +1590,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.43,
+     "dur": 5.23,
      "pick": "pix:84870"
     },
     {
@@ -1612,7 +1612,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 7.4,
+     "dur": 6.02,
      "overlay": {
       "template": "lower-third",
       "cue": "adapting",
@@ -1642,7 +1642,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 7.4,
+     "dur": 6.02,
      "pick": "pix:247490"
     },
     {
@@ -1679,13 +1679,13 @@
   },
   {
    "scene": "panama",
-   "duration": 17.29,
+   "duration": 15.0,
    "shots": [
     {
      "id": "panama-01",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 3.07,
+     "dur": 2.66,
      "source": "commons:File:Darien Gap on Pacific Coast of Panama - panoramio (6).jpg",
      "caption": "Darién coast, Panama"
     },
@@ -1693,11 +1693,11 @@
      "id": "panama-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 7.11,
+     "dur": 6.17,
      "source": "commons:File:Darien Gap on Pacific Coast of Panama - panoramio (5).jpg",
      "overlay": {
       "template": "lower-third",
-      "cue": "August",
+      "cue": "three leatherbacks",
       "data": {
        "text": "Darién, Panama · August 2026",
        "sub": "3 females · 178 eggs · first in almost 10 years"
@@ -1715,7 +1715,7 @@
   },
   {
    "scene": "hope",
-   "duration": 30.62,
+   "duration": 32.54,
    "shots": [
     {
      "id": "hope-01",
@@ -1736,7 +1736,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.2,
+     "dur": 5.67,
      "overlay": {
       "template": "lower-third",
       "cue": "new hope",
@@ -1766,7 +1766,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.16,
+     "dur": 5.34,
      "pick": "pix:87715"
     },
     {
@@ -1788,7 +1788,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.16,
+     "dur": 5.48,
      "pick": "pix:140920"
     },
     {
@@ -1810,7 +1810,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.16,
+     "dur": 5.48,
      "pick": "pix:232415"
     },
     {
@@ -1832,7 +1832,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.16,
+     "dur": 5.48,
      "overlay": {
       "template": "lower-third",
       "cue": "switched off",
@@ -1869,7 +1869,7 @@
   },
   {
    "scene": "finale",
-   "duration": 51.75,
+   "duration": 48.21,
    "shots": [
     {
      "id": "finale-01",
@@ -1892,7 +1892,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.98,
+     "dur": 5.57,
      "pick": "pix:233867"
     },
     {
@@ -1916,7 +1916,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.98,
+     "dur": 5.57,
      "pick": "pix:264968"
     },
     {
@@ -1940,7 +1940,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.98,
+     "dur": 5.57,
      "pick": "pix:198432"
     },
     {
@@ -1964,7 +1964,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 5.98,
+     "dur": 4.57,
      "pick": "pix:260063"
     },
     {
@@ -1988,7 +1988,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.95,
+     "dur": 7.48,
      "overlay": {
       "template": "lower-third",
       "cue": "hatchlings",
@@ -2020,7 +2020,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.95,
+     "dur": 6.47,
      "pick": "pix:302082"
     },
     {
@@ -2044,7 +2044,7 @@
       "sunset sea",
       "underwater"
      ],
-     "dur": 6.95,
+     "dur": 6.47,
      "pick": "pix:8011"
     },
     {
