@@ -1,5 +1,23 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 010-en (English remake of 010 «Tree of Ténéré») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/NLdtaMZimI8** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/010-tenere-tree-en`.
+  Title: «The Only Tree for 250 Miles in the Sahara. It Survived 300 Years — Until a Truck Hit It». Uploaded by `upload-built.yml`
+  (run 49081143349) from the reviewed build run **49077936977** (exactly the reviewed file). **Length 8:17** (1398 words,
+  en-US-AndrewNeural). Russian 010 (https://youtu.be/gYmWDwlJKHM) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 010 fact table; quotes re-checked 2026-12-13 against
+  Cabinet Magazine (Lesourd: «living lighthouse», «One must see the Tree to believe its existence», the camel/Tuareg/tea questions;
+  Lhote 1959: «…a colorless thorn tree and naked», «Simply, a lorry going to Bilma has struck it») and Wikipedia. Dropped vs the Russian
+  text (not in our sources): the renaming of the Arbre Perdu and «unknown author» of the sculpture. First timeline was 8:00.4 → a few
+  sentences added (36 m ≈ 118 ft etc.). Subscribe call #1 at 0:40, #2 at 8:10.
+- Pictures: the same reviewed picks (no reconstructions in 010, **$0**); well_section figure redrawn in English (`figures.py` EN table);
+  captions/overlays/map labels translated (SIMILAR TREE, SCHEMA), cues on English words, `sb_retime.py`. One build, no fixes needed.
+- Review (frame sheets every 2 s): no Cyrillic in any frame, in shots.json, in the description or on the thumbnail («ONE TREE / IN 250 MILES»).
+  Known small things are the same as in the Russian 010 (trucks/cars 5:18–5:38 and 6:02, a coastal road 5:44, a partial solar eclipse 5:54,
+  lichen branches in a green meadow 6:12, an old Antarctica map under «2 trees on the map», sea/beach stock for Campbell Island).
+  ASR: Ténéré → «tenerah/tenera», Lesourd → «le sword», Lhote → «lotte», Ranfurly → «ramphly», «Times were changing» → «tons» (5:16) — please listen; the rest are numbers.
+- Remakes status: 012, 013, 014, 015, 016, 017, 010 done; 011 was being built by a parallel run; next by the order: 009, 008 … 001.
+
 ## Episode 017-en (English remake of 017 «Bella and the leatherbacks of Ecuador») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/UKdoOn3754w** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/017-leatherback-bella-en`.
   Title: «The Largest Turtle on Earth Showed Up Where No One Expected It. Scientists Want to Know Why». Uploaded by `upload-built.yml`
