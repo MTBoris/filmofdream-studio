@@ -12,6 +12,7 @@ or a list in the template's field order:
   ocean-fact: value, label, note | ocean-coords: coords, label, note | ocean-timeline: date, event (event >= 34 px)
   ocean-map: title, label, note | ocean-compare: label, dims, note | lower-third: text, sub | title-card: card, subtitle | image-pin: text, sub
 """
+import functools
 import json
 import math
 import os
@@ -69,7 +70,24 @@ def envelope(t, D):
     return clamp01(t / MOT["in"]) * clamp01((D - t) / MOT["out"])
 
 
-def fmt_num(v, decimals=0, group=True):
+def episode_lang():
+    """Language of the episode being rendered ($EP -> meta.json "language"); "ru" when unknown."""
+    return _lang_of(os.environ.get("EP") or "")
+
+
+@functools.lru_cache(maxsize=8)
+def _lang_of(ep):
+    if not ep:
+        return "ru"
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import lang
+    return lang.code_of(ep)
+
+
+def fmt_num(v, decimals=0, group=True, lang_code=None):
+    """Russian: 4 000 / 2,5. English: 4,000 / 2.5 (English remakes showed «4 000+» - 008-en review 1)."""
+    if (lang_code or episode_lang()) == "en":
+        return f"{v:,.{decimals}f}" if group else f"{v:.{decimals}f}"
     s = f"{v:,.{decimals}f}".replace(",", NBSP) if group else f"{v:.{decimals}f}"
     return s.replace(".", ",")
 
