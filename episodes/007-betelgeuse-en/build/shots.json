@@ -359,7 +359,7 @@
      "label": "brightest star in the night sky · closest red supergiant",
      "km_label": "km"
     },
-    "start": 59.579,
+    "start": 59.58,
     "end": 64.98
    },
    "pick": 50,
@@ -470,7 +470,7 @@
      "label": "times the Sun's radius",
      "km_label": "km"
     },
-    "start": 80.231,
+    "start": 80.233,
     "end": 83.95
    },
    "pick": 19409,
@@ -576,7 +576,7 @@
      "unit": "light-years",
      "km_label": "km"
     },
-    "start": 100.313,
+    "start": 100.314,
     "end": 106.2
    },
    "pick": 1099,
@@ -644,7 +644,7 @@
      "text": "This light left ~700 years ago",
      "km_label": "km"
     },
-    "start": 113.998,
+    "start": 113.999,
     "end": 120.48
    },
    "pick": 84530,
@@ -767,7 +767,7 @@
      "sub": "the star starts to dim",
      "km_label": "km"
     },
-    "start": 140.845,
+    "start": 140.846,
     "end": 147.92
    },
    "pick": 137617,
@@ -894,7 +894,7 @@
      "sub": "normal brightness is back",
      "km_label": "km"
     },
-    "start": 197.744,
+    "start": 197.747,
     "end": 201.05
    },
    "pick": 30850,
@@ -931,11 +931,12 @@
     "template": "ocean-fact",
     "cue": "thirty million times faster",
     "data": {
-     "value": "30 million",
+     "value": 30,
+     "unit": "million",
      "label": "times faster than the Sun, it loses material",
      "km_label": "km"
     },
-    "start": 201.65,
+    "start": 201.654,
     "end": 210.64
    },
    "pick": 58480,
@@ -1035,12 +1036,12 @@
     "comet",
     "night clouds stars"
    ],
-   "dur": 6.66,
+   "dur": 6.67,
    "pick": 5924,
    "scene": "rhythms",
    "n": 2,
    "start": 231.63,
-   "end": 238.29
+   "end": 238.3
   },
   {
    "id": "prediction-01",
@@ -1069,8 +1070,8 @@
    "pick": 40041,
    "scene": "prediction",
    "n": 0,
-   "start": 238.29,
-   "end": 246.93
+   "start": 238.3,
+   "end": 246.94
   },
   {
    "id": "prediction-02",
@@ -1104,14 +1105,14 @@
      "label": "years of observations",
      "km_label": "km"
     },
-    "start": 249.065,
-    "end": 255.57
+    "start": 249.069,
+    "end": 255.58
    },
    "pick": 26967,
    "scene": "prediction",
    "n": 1,
-   "start": 246.93,
-   "end": 255.57
+   "start": 246.94,
+   "end": 255.58
   },
   {
    "id": "prediction-03",
@@ -1136,11 +1137,11 @@
     "comet",
     "night clouds stars"
    ],
-   "dur": 8.63,
+   "dur": 8.62,
    "pick": 26969,
    "scene": "prediction",
    "n": 2,
-   "start": 255.57,
+   "start": 255.58,
    "end": 264.2
   },
   {
@@ -1207,7 +1208,7 @@
      "label": "times fainter than Betelgeuse (≈6 magnitudes)",
      "km_label": "km"
     },
-    "start": 273.382,
+    "start": 273.386,
     "end": 276.39
    },
    "pick": 375595,
@@ -1249,7 +1250,7 @@
      "sub": "ultraviolet and X-rays: nothing found",
      "km_label": "km"
     },
-    "start": 278.404,
+    "start": 278.408,
     "end": 282.43
    },
    "pick": 119213,
@@ -1323,7 +1324,7 @@
      "text": "Steve Howell · NASA Ames",
      "km_label": "km"
     },
-    "start": 288.823,
+    "start": 288.827,
     "end": 297.06
    },
    "pick": 144178,
@@ -1367,7 +1368,7 @@
      "sub": "speckle camera 'Alopeke",
      "km_label": "km"
     },
-    "start": 297.152,
+    "start": 297.156,
     "end": 305.61
    },
    "pick": 128109,
@@ -1435,12 +1436,12 @@
     "comet",
     "night clouds stars"
    ],
-   "dur": 8.51,
+   "dur": 8.52,
    "pick": 53357,
    "scene": "gemini",
    "n": 3,
    "start": 314.16,
-   "end": 322.67
+   "end": 322.68
   },
   {
    "id": "found-01",
@@ -1472,14 +1473,14 @@
      "sub": "the companion is found where it was predicted",
      "km_label": "km"
     },
-    "start": 325.841,
-    "end": 330.76
+    "start": 325.845,
+    "end": 330.77
    },
    "pick": 104597,
    "scene": "found",
    "n": 0,
-   "start": 322.67,
-   "end": 330.76
+   "start": 322.68,
+   "end": 330.77
   },
   {
    "id": "found-02",
@@ -1510,14 +1511,14 @@
      "text": "Siwarha = \"her bracelet\"",
      "km_label": "km"
     },
-    "start": 330.947,
-    "end": 338.85
+    "start": 330.951,
+    "end": 338.86
    },
    "pick": 99984,
    "scene": "found",
    "n": 1,
-   "start": 330.76,
-   "end": 338.85
+   "start": 330.77,
+   "end": 338.86
   },
   {
    "id": "found-03",
@@ -1544,8 +1545,8 @@
    "pick": 23832,
    "scene": "found",
    "n": 2,
-   "start": 338.85,
-   "end": 346.94
+   "start": 338.86,
+   "end": 346.95
   },
   {
    "id": "careful-01",
@@ -1580,14 +1581,14 @@
      "sub": "the signal is weak",
      "km_label": "km"
     },
-    "start": 346.986,
-    "end": 354.02
+    "start": 346.99,
+    "end": 354.03
    },
    "pick": 2330,
    "scene": "careful",
    "n": 0,
-   "start": 346.94,
-   "end": 354.02
+   "start": 346.95,
+   "end": 354.03
   },
   {
    "id": "careful-02",
@@ -1622,14 +1623,14 @@
      "sub": "the companion's wake in the star's atmosphere",
      "km_label": "km"
     },
-    "start": 356.614,
-    "end": 361.1
+    "start": 356.618,
+    "end": 361.11
    },
    "pick": 22709,
    "scene": "careful",
    "n": 1,
-   "start": 354.02,
-   "end": 361.1
+   "start": 354.03,
+   "end": 361.11
   },
   {
    "id": "careful-03",
@@ -1659,8 +1660,8 @@
    "pick": 98795,
    "scene": "careful",
    "n": 2,
-   "start": 361.1,
-   "end": 368.18
+   "start": 361.11,
+   "end": 368.19
   },
   {
    "id": "careful-04",
@@ -1690,8 +1691,8 @@
    "pick": 99737,
    "scene": "careful",
    "n": 3,
-   "start": 368.18,
-   "end": 375.27
+   "start": 368.19,
+   "end": 375.28
   },
   {
    "id": "others-01",
@@ -1718,8 +1719,8 @@
    "pick": 49827,
    "scene": "others",
    "n": 0,
-   "start": 375.27,
-   "end": 381.8
+   "start": 375.28,
+   "end": 381.81
   },
   {
    "id": "others-02",
@@ -1746,8 +1747,8 @@
    "pick": 134252,
    "scene": "others",
    "n": 1,
-   "start": 381.8,
-   "end": 388.33
+   "start": 381.81,
+   "end": 388.34
   },
   {
    "id": "others-03",
@@ -1779,14 +1780,14 @@
      "sub": "the red heart of Scorpius",
      "km_label": "km"
     },
-    "start": 390.884,
-    "end": 394.85
+    "start": 390.887,
+    "end": 394.86
    },
    "pick": 22555,
    "scene": "others",
    "n": 2,
-   "start": 388.33,
-   "end": 394.85
+   "start": 388.34,
+   "end": 394.86
   },
   {
    "id": "companion-01",
@@ -1819,14 +1820,14 @@
      "decimals": 1,
      "km_label": "km"
     },
-    "start": 398.218,
-    "end": 401.22
+    "start": 398.222,
+    "end": 401.23
    },
    "pick": 98800,
    "scene": "companion",
    "n": 0,
-   "start": 394.85,
-   "end": 401.22
+   "start": 394.86,
+   "end": 401.23
   },
   {
    "id": "companion-02",
@@ -1837,8 +1838,8 @@
    "label": "SCHEMA",
    "scene": "companion",
    "n": 1,
-   "start": 401.22,
-   "end": 406.72
+   "start": 401.23,
+   "end": 406.73
   },
   {
    "id": "companion-03",
@@ -1869,14 +1870,14 @@
      "text": "Both stars are ~10 million years old",
      "km_label": "km"
     },
-    "start": 409.607,
-    "end": 412.66
+    "start": 409.611,
+    "end": 412.67
    },
    "pick": 99115,
    "scene": "companion",
    "n": 2,
-   "start": 406.72,
-   "end": 412.66
+   "start": 406.73,
+   "end": 412.67
   },
   {
    "id": "companion-04",
@@ -1903,8 +1904,8 @@
    "pick": 368458,
    "scene": "companion",
    "n": 3,
-   "start": 412.66,
-   "end": 418.58
+   "start": 412.67,
+   "end": 418.59
   },
   {
    "id": "doom-01",
@@ -1932,8 +1933,8 @@
    "pick": 35419,
    "scene": "doom",
    "n": 0,
-   "start": 418.58,
-   "end": 425.47
+   "start": 418.59,
+   "end": 425.48
   },
   {
    "id": "doom-02",
@@ -1957,7 +1958,7 @@
     "comet",
     "night clouds stars"
    ],
-   "dur": 6.89,
+   "dur": 6.88,
    "overlay": {
     "template": "ocean-fact",
     "cue": "in about ten thousand years",
@@ -1966,13 +1967,13 @@
      "label": "years, then the giant swallows its companion",
      "km_label": "km"
     },
-    "start": 427.794,
+    "start": 427.798,
     "end": 432.36
    },
    "pick": 226572,
    "scene": "doom",
    "n": 1,
-   "start": 425.47,
+   "start": 425.48,
    "end": 432.36
   },
   {
@@ -2008,7 +2009,7 @@
      "text": "Within the next 100,000 years",
      "km_label": "km"
     },
-    "start": 436.3,
+    "start": 436.304,
     "end": 440.75
    },
    "pick": 148100,
@@ -2050,7 +2051,7 @@
      "text": "As bright as half the Moon · over 3 months",
      "km_label": "km"
     },
-    "start": 447.042,
+    "start": 447.046,
     "end": 449.88
    },
    "pick": 44703,
@@ -2116,7 +2117,7 @@
     "comet",
     "night clouds stars"
    ],
-   "dur": 9.66,
+   "dur": 9.67,
    "overlay": {
     "template": "lower-third",
     "cue": "even in daylight",
@@ -2125,13 +2126,13 @@
      "km_label": "km"
     },
     "start": 452.38,
-    "end": 462.04
+    "end": 462.05
    },
    "pick": 367134,
    "scene": "supernova",
    "n": 3,
    "start": 452.38,
-   "end": 462.04
+   "end": 462.05
   },
   {
    "id": "safe-01",
@@ -2163,14 +2164,14 @@
      "sub": "a warning about a day ahead",
      "km_label": "km"
     },
-    "start": 462.356,
-    "end": 467.59
+    "start": 462.36,
+    "end": 467.6
    },
    "pick": 35399,
    "scene": "safe",
    "n": 0,
-   "start": 462.04,
-   "end": 467.59
+   "start": 462.05,
+   "end": 467.6
   },
   {
    "id": "safe-02",
@@ -2197,8 +2198,8 @@
    "pick": 201015,
    "scene": "safe",
    "n": 1,
-   "start": 467.59,
-   "end": 473.13
+   "start": 467.6,
+   "end": 473.14
   },
   {
    "id": "finale-01",
@@ -2231,8 +2232,8 @@
    "pick": 242060,
    "scene": "finale",
    "n": 0,
-   "start": 473.13,
-   "end": 480.12
+   "start": 473.14,
+   "end": 480.13
   },
   {
    "id": "finale-02",
@@ -2265,8 +2266,8 @@
    "pick": 281618,
    "scene": "finale",
    "n": 1,
-   "start": 480.12,
-   "end": 487.11
+   "start": 480.13,
+   "end": 487.12
   },
   {
    "id": "finale-03",
@@ -2299,8 +2300,8 @@
    "pick": 45636,
    "scene": "finale",
    "n": 2,
-   "start": 487.11,
-   "end": 491.27
+   "start": 487.12,
+   "end": 491.28
   },
   {
    "id": "finale-04",
@@ -2338,14 +2339,14 @@
      "sub": "the next observing window",
      "km_label": "km"
     },
-    "start": 491.873,
-    "end": 501.42
+    "start": 491.877,
+    "end": 501.43
    },
    "pick": 62133,
    "scene": "finale",
    "n": 3,
-   "start": 491.27,
-   "end": 501.42
+   "start": 491.28,
+   "end": 501.43
   },
   {
    "id": "finale-05",
@@ -2378,8 +2379,8 @@
    "pick": 35401,
    "scene": "finale",
    "n": 4,
-   "start": 501.42,
-   "end": 508.74
+   "start": 501.43,
+   "end": 508.75
   },
   {
    "id": "finale-06",
@@ -2412,8 +2413,8 @@
    "pick": 23567,
    "scene": "finale",
    "n": 5,
-   "start": 508.74,
-   "end": 516.06
+   "start": 508.75,
+   "end": 516.07
   },
   {
    "id": "finale-07",
@@ -2438,7 +2439,7 @@
     "comet",
     "night clouds stars"
    ],
-   "dur": 7.31,
+   "dur": 7.3,
    "grade": {
     "saturation": 0.85,
     "cool": 0.04
@@ -2446,7 +2447,7 @@
    "pick": 227007,
    "scene": "finale",
    "n": 6,
-   "start": 516.06,
+   "start": 516.07,
    "end": 523.37
   }
  ],

@@ -890,7 +890,7 @@
   "given",
   "the",
   "name",
-  "sawara",
+  "suwara",
   "in",
   "arabic",
   "that",
@@ -979,7 +979,7 @@
   "of",
   "gas",
   "in",
-  "betelgeuse",
+  "beetlejuice",
   "s",
   "atmosphere",
   "stirred",
@@ -1011,7 +1011,7 @@
   "more",
   "than",
   "just",
-  "betelgeuse",
+  "beetlejuice",
   "many",
   "other",
   "red",
@@ -1056,7 +1056,7 @@
   "of",
   "star",
   "is",
-  "sewara",
+  "saguaro",
   "by",
   "estimates",
   "it",
@@ -1105,9 +1105,10 @@
   "ago",
   "but",
   "heavy",
-  "betelgeuse",
+  "beetle",
+  "juice",
   "has",
-  "raced",
+  "race",
   "through",
   "its",
   "life",
@@ -1117,6 +1118,7 @@
   "getting",
   "old",
   "while",
+  "its",
   "companion",
   "is",
   "still",
@@ -1184,6 +1186,7 @@
   "at",
   "the",
   "university",
+  "of",
   "california",
   "santa",
   "barbara",
@@ -1312,7 +1315,7 @@
   "companion",
   "star",
   "named",
-  "sewara",
+  "saguaro",
   "its",
   "position",
   "was",
@@ -1414,6 +1417,7 @@
   "when",
   "they",
   "look",
+  "at",
   "beetlejuice",
   "again",
   "in",
@@ -1432,7 +1436,7 @@
    "minor": false
   },
   {
-   "t": 44.1,
+   "t": 44.0,
    "op": "replace",
    "expected": "Betelgeuse",
    "heard": "beetlejuice",
@@ -1540,7 +1544,7 @@
    "minor": false
   },
   {
-   "t": 273.1,
+   "t": 273.2,
    "op": "delete",
    "expected": "two hundred fifty",
    "heard": "",
@@ -1594,7 +1598,7 @@
    "t": 331.6,
    "op": "replace",
    "expected": "Siwarha",
-   "heard": "sawara",
+   "heard": "suwara",
    "line": "It was given the name Siwarha. In Arabic, that means \"her bracelet.\" It's a lovely fit: if Betelgeuse is \"the hand,\" its companion is the bracelet on that hand.",
    "flags": [
     "name"
@@ -1613,6 +1617,17 @@
    "minor": false
   },
   {
+   "t": 365.8,
+   "op": "replace",
+   "expected": "Betelgeuse",
+   "heard": "beetlejuice",
+   "line": "Then, in January 2026, came new support. Using years of data from Hubble and from telescopes on the ground, a team led by Andrea Dupree saw a trail of gas in Betelgeuse's atmosphere, stirred up by the companion.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
    "t": 373.8,
    "op": "replace",
    "expected": "a wake",
@@ -1622,10 +1637,21 @@
    "minor": true
   },
   {
+   "t": 377.9,
+   "op": "replace",
+   "expected": "Betelgeuse",
+   "heard": "beetlejuice",
+   "line": "And this discovery may explain more than just Betelgeuse. Many other red supergiants have the same kind of long, multi-year rhythm in their brightness.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
    "t": 396.0,
    "op": "replace",
    "expected": "Siwarha",
-   "heard": "sewara",
+   "heard": "saguaro",
    "line": "So what kind of star is Siwarha? By estimates, it's about one and a half times as massive as the Sun. Hot, blue-white, and very young. Its core may not even have started to burn yet.",
    "flags": [
     "name"
@@ -1642,10 +1668,21 @@
    "minor": false
   },
   {
-   "t": 416.0,
-   "op": "delete",
-   "expected": "its",
-   "heard": "",
+   "t": 412.0,
+   "op": "replace",
+   "expected": "Betelgeuse",
+   "heard": "beetle juice",
+   "line": "Here's the amazing part. Both stars were born together, about ten million years ago. But heavy Betelgeuse has raced through its life and is already getting old, while its companion is still growing up.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
+   "t": 412.9,
+   "op": "replace",
+   "expected": "raced",
+   "heard": "race",
    "line": "Here's the amazing part. Both stars were born together, about ten million years ago. But heavy Betelgeuse has raced through its life and is already getting old, while its companion is still growing up.",
    "flags": [],
    "minor": false
@@ -1669,19 +1706,10 @@
    "minor": false
   },
   {
-   "t": 441.6,
-   "op": "delete",
-   "expected": "of",
-   "heard": "",
-   "line": "Scientists at the University of California, Santa Barbara, calculated that at its peak, it would shine about as bright as half the Moon. For more than three months.",
-   "flags": [],
-   "minor": false
-  },
-  {
    "t": 484.3,
    "op": "replace",
    "expected": "Siwarha",
-   "heard": "sewara",
+   "heard": "saguaro",
    "line": "And that six-year rhythm is most likely explained by a small companion star named Siwarha. Its position was calculated from more than a century of observations, and it seems we have finally seen it.",
    "flags": [
     "name"
@@ -1689,9 +1717,9 @@
    "minor": false
   },
   {
-   "t": 519.2,
+   "t": 519.4,
    "op": "replace",
-   "expected": "at Betelgeuse",
+   "expected": "Betelgeuse",
    "heard": "beetlejuice",
    "line": "And subscribe to Film of Dream, so you won't miss what astronomers see when they look at Betelgeuse again in 2027.",
    "flags": [
