@@ -1,5 +1,26 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 003-en (English remake of 003 «Doggerland») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/Wceq1fQgOsg** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/003-doggerland-en`.
+  Title: «Fishermen Pulled a Lump of Swamp From the North Sea. Inside Was a Lost Country». Uploaded by `upload-built.yml`
+  (run 49121903404) from the reviewed build run **49117554655** (exactly the reviewed file). **Length 8:30** (1396 words,
+  en-US-AndrewNeural). Russian 003 (https://youtu.be/z46hGO2UZ3w) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 003 fact table; re-checked 2026-12-13 against Archaeology
+  Magazine 2022 (25 miles off Norfolk, 120 ft, Gaffney «misinterpreting the data because we were archaeologists» as reported speech, river
+  «within weeks», 17,000+ sq mi, 6 ft per century) and EurekAlert/Warwick 2026 (252 samples / 41 cores, oak/elm/hazel 16,000+ years,
+  lime ≈2,000 years earlier — new line, Pterocarya «wingnut»). Imperial units where the source gives them (25 miles, 120 ft, ≈60 miles,
+  ≈50 ft, 17,000+ sq mi, ≈6 ft per century); metric kept for sea level (100+ m), Brown Bank (≈20 m), Storegga (km², km³), 0.5 m layer.
+  Shorter hook: **subscribe #1 now at 0:43** (the Russian 003 had it at ≈1:09), #2 at 8:23.
+- Pictures: the same reviewed picks and code maps (no photos, no reconstructions, **$0**); captions/overlays/map labels translated
+  (simplified reconstruction · GEBCO depths), `sb_retime.py` (hook_find-01 got a longer base so it stays ≥ 2.5 s). Build 1 stopped at
+  `stock2 fetch`: ice_age-02 **pix:21 is on the blocklist** (as in 005-en; **the Russian 003 still has it**, scene ice_age) → pix:316 (pack ice).
+- Review (frame sheets every 2 s): no Cyrillic in any frame, in shots.json, in the description or on the thumbnail («A COUNTRY / UNDER /
+  THE SEA», map). Every overlay ≥ 3 s on screen. Known small things are the same as in the Russian 003 (deer/stag clips for the antler,
+  a moored fishing boat and an Icelandic fjord under Brown Bank / mammoth teeth 3:08–3:20, wind turbines for the oil industry 4:26,
+  Faroe-like cliffs for the surviving archipelago, generic forests). ASR: Colinda → «kalinda», Storegga → «steregus», «Lime» → «lawn»
+  (7:22), «B.C.» → «bc» — please listen; the rest are numbers.
+- Remakes status: 003–017 done; next by the order: 002, 001.
+
 ## Episode 004-en (English remake of 004 «Greyfriars Bobby») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/CafPkt4ADNk** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/004-greyfriars-bobby-en`.
   Title: «A Dog Guarded His Master's Grave for 14 Years. Or Was It a Clever Business Trick?». Uploaded by `upload-built.yml`
