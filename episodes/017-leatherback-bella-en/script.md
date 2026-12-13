@@ -1,7 +1,7 @@
 # 017-en — English remake of 017 (Bella and the leatherbacks of Ecuador)
 
 - Boris's decision 2026-12-12: all Russian episodes 001–017 are remade in English. Same `@scene` names and order, same facts
-  (fact table below, checked 2026-12-12); natural English narration, not word-for-word. 1397 words, en-US-AndrewNeural.
+  (fact table below, checked 2026-12-12); natural English narration, not word-for-word. 1361 words, en-US-AndrewNeural.
 - Title: «The Largest Turtle on Earth Showed Up Where No One Expected It. Scientists Want to Know Why».
 - Hook made stronger («…the largest turtle on Earth is about to lose a fight. Not to a predator. To a row of lamps.»).
   Subscribe call #1 after the hook question (hook_question), #2 in the finale after the comment question. Channel: «Film of Dream».
