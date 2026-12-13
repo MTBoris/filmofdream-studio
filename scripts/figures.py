@@ -132,6 +132,14 @@ EN = {
     "эритроцит птицы": "a bird's red blood cell", "с ядром, в середине выпуклый": "has a nucleus, bulges in the middle",
     "найденные структуры": "the structures found", "вогнутые, без выпуклости, меньше": "concave, no bulge, size doesn't match",
     "схема: вид сверху и сбоку, размеры условные": "schema: top and side views, sizes not to scale",
+    # 008 Kublai fleet
+    "Находка 2026 года: 5 костей и 29 табличек": "The 2026 find: 5 dice and 29 tiles", "5 игральных костей": "5 dice",
+    "игра коппай —": "koppai:", "предок маджонга": "an ancestor of mahjong", "29 табличек": "29 tiles",
+    "схема: формы и знаки условные, это не фото находки": "schema: shapes and marks are approximate; not a photo of the find",
+    "Керамическая бомба флота Хубилая": "A ceramic bomb from Kublai Khan's fleet", "керамический корпус": "ceramic shell",
+    "порох": "gunpowder", "железные осколки": "iron fragments",
+    "их метали катапультами · древнейшие известные морские бомбы": "thrown by catapults · the oldest known naval bombs",
+    "схема, не фото находки": "schema, not a photo of the find",
 }
 
 
@@ -528,8 +536,8 @@ def dice_tiles(p):
         d.rounded_rectangle([x, y, x + 78, y + 118], 10, fill=(200, 186, 150, 255), outline=(130, 110, 80, 255), width=3)
         for j in range(1 + k % 4):
             d.ellipse([x + 33, y + 16 + j * 24, x + 45, y + 28 + j * 24], fill=(150, 40, 30, 255))
-    d.text((1380, 360), "игра коппай —", font=font("sans_bold", 40), fill=C["accent"])
-    d.text((1380, 410), "предок маджонга", font=font("sans", 34), fill=C["muted"])
+    d.text((1380, 360), tr("игра коппай —"), font=font("sans_bold", 40), fill=C["accent"])
+    d.text((1380, 410), tr("предок маджонга"), font=font("sans", 34), fill=C["muted"])
     ctext(d, (920, 1000), "29 табличек", font("sans_bold", 38), C["text"])
     _note(d, "схема: формы и знаки условные, это не фото находки")
     return img
@@ -556,7 +564,7 @@ def ceramic_bomb(p):
                                     (1150, 560, cx + 120, cy + 10, "порох", ""),
                                     (1150, 780, cx + 60, cy + 140, "железные осколки", "")):
         d.line([(ax, ay), (tx - 20, ty + 22)], fill=(*C["muted"], 200), width=3)
-        d.text((tx, ty), t1, font=f, fill=C["text"])
+        d.text((tx, ty), tr(t1), font=f, fill=C["text"])
     ctext(d, (W / 2, 950), "их метали катапультами · древнейшие известные морские бомбы", fs, C["muted"])
     _note(d, "схема, не фото находки")
     return img
