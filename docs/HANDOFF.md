@@ -1,5 +1,24 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 014-en (English remake of 014 «wallabies across the sea») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/Z2OMQkwbyCY** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/014-wallaby-voyage-en`.
+  Title: «42,000 Years Ago, People Took Live Wallabies Across the Sea. Scientists Still Argue Why». Uploaded by `upload-built.yml`
+  (run 49055702244) from the reviewed build run **49052512617** (exactly the reviewed file). **Length 8:44** (1399 words,
+  en-US-AndrewNeural). Russian 014 (https://youtu.be/h_n9YIgfvFI) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 014 fact table; quotes re-checked 2026-12-13 against the
+  English originals (Science News: Kealy; EurekAlert/ANU: Kaharudin, Shipton, Helgen, O'Connor; ABC via inkl: «Dawny», after Dawn Fraser,
+  released on North Stradbroke Island). Stronger hook: «Forty-two thousand years ago, somebody took a very strange passenger out to sea».
+  Subscribe call #1: sentence starts ≈0:47, word «subscribe» at 0:53 (a little after the 30–45 s target, like the Russian 014); #2 at 8:36.
+- Pictures: the same reviewed picks and Commons photos, both cached reconstructions reused (**$0 new Omni Flash spending**), labelled
+  RECONSTRUCTION; all captions/overlays translated, cues re-anchored on English words, `sb_retime.py`. One build, no fixes needed.
+- Review (frame sheets every 2 s): no Cyrillic in any frame or on the thumbnail («42,000 YEARS» + «by sea?»). Known small things are the
+  same as in the Russian 014 (South African rock shelter captioned as another site, Asian karst stock, a goat under «not a goat» on purpose).
+  Description: one Commons author is credited in Cyrillic as he signs himself («Михал Орела», Lambay photo, CC BY 2.0) — the attribution
+  is his, not translated. ASR: Fordata → «ferdata», Kaharudin → «carruden», Elivavan, Kealy → «Keeley», pademelon → «pedemaline»,
+  Sahul → «Seoul» (8:28), Timor → «to more» (5:13) — please listen; the rest are numbers.
+- Remakes status: 012, 013, 014 done; next by the order: 015, 016, 017, 011, 010 … 001.
+
+
 ## English remake of 012 «Birds that know which snake not to touch» — uploaded UNLISTED (scheduled run, 2026-12-12/13)
 - **Link: https://youtu.be/j5X4i_1edq8** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/012-blackbirds-rattlesnakes-en`.
   Title: «These Birds Have Never Seen a Rattlesnake. So Why Won't They Touch One?» Uploaded by `upload-built.yml` (run 49047066939)
