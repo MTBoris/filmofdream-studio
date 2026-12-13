@@ -338,7 +338,7 @@
   },
   {
    "scene": "find",
-   "duration": 42.92,
+   "duration": 42.93,
    "shots": [
     {
      "id": "find-01",
@@ -1360,26 +1360,11 @@
      ],
      "dur": 7.15,
      "overlay": {
-      "template": "ocean-timeline",
+      "template": "lower-third",
       "cue": "Between",
       "data": {
-       "events": [
-        {
-         "date": "1877–1890",
-         "event": "citrus groves ×7",
-         "cue": "Between"
-        },
-        {
-         "date": "1884",
-         "event": "the pest reaches Los Angeles",
-         "cue": "By eighteen"
-        },
-        {
-         "date": "1887 → 1888",
-         "event": "2,000 → 400 rail cars",
-         "cue": "railroad"
-        }
-       ]
+       "text": "1877–1890: citrus groves ×7",
+       "sub": "southern California"
       }
      },
      "pick": "pix:3927"
@@ -1862,7 +1847,7 @@
   },
   {
    "scene": "threat",
-   "duration": 26.04,
+   "duration": 26.03,
    "shots": [
     {
      "id": "threat-01",

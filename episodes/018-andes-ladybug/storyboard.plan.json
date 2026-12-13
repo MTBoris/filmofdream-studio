@@ -423,26 +423,11 @@
    ],
    "overlays": [
     {
-     "template": "ocean-timeline",
+     "template": "lower-third",
      "cue": "Between",
      "data": {
-      "events": [
-       {
-        "date": "1877–1890",
-        "event": "citrus groves ×7",
-        "cue": "Between"
-       },
-       {
-        "date": "1884",
-        "event": "the pest reaches Los Angeles",
-        "cue": "By eighteen"
-       },
-       {
-        "date": "1887 → 1888",
-        "event": "2,000 → 400 rail cars",
-        "cue": "railroad"
-       }
-      ]
+      "text": "1877–1890: citrus groves ×7",
+      "sub": "southern California"
      }
     },
     {
