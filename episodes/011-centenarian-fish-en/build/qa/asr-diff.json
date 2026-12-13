@@ -76,11 +76,6 @@
   "little",
   "more",
   "amazing",
-  "subscribe",
-  "to",
-  "film",
-  "of",
-  "dream",
   "we",
   "tell",
   "you",
@@ -147,9 +142,9 @@
   "adult",
   "weighs",
   "about",
-  "4",
+  "four",
   "to",
-  "7",
+  "seven",
   "pounds",
   "and",
   "the",
@@ -162,7 +157,7 @@
   "centimeters",
   "close",
   "to",
-  "3",
+  "three",
   "feet",
   "in",
   "spring",
@@ -263,7 +258,7 @@
   "fish",
   "scientist",
   "alec",
-  "lackman",
+  "lackmann",
   "from",
   "the",
   "university",
@@ -965,7 +960,8 @@
   "to",
   "live",
   "past",
-  "100",
+  "a",
+  "hundred",
   "before",
   "it",
   "came",
@@ -1394,36 +1390,20 @@
    "minor": false
   },
   {
-   "t": 55.1,
+   "t": 27.5,
    "op": "delete",
-   "expected": "four",
+   "expected": "subscribe to Film of Dream",
    "heard": "",
-   "line": "The body is long and narrow, almost like a torpedo. A typical adult weighs about four to seven pounds, and the biggest ones grow to around eighty centimeters, close to three feet.",
-   "flags": [],
+   "line": "If you love stories that make the world feel a little more amazing, subscribe to Film of Dream. We tell you about discoveries that almost nobody has heard of yet.",
+   "flags": [
+    "name"
+   ],
    "minor": false
   },
   {
-   "t": 55.9,
-   "op": "delete",
-   "expected": "seven",
-   "heard": "",
-   "line": "The body is long and narrow, almost like a torpedo. A typical adult weighs about four to seven pounds, and the biggest ones grow to around eighty centimeters, close to three feet.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 58.8,
+   "t": 58.9,
    "op": "delete",
    "expected": "eighty",
-   "heard": "",
-   "line": "The body is long and narrow, almost like a torpedo. A typical adult weighs about four to seven pounds, and the biggest ones grow to around eighty centimeters, close to three feet.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 60.9,
-   "op": "delete",
-   "expected": "three",
    "heard": "",
    "line": "The body is long and narrow, almost like a torpedo. A typical adult weighs about four to seven pounds, and the biggest ones grow to around eighty centimeters, close to three feet.",
    "flags": [],
@@ -1446,17 +1426,6 @@
    "line": "Until recently, biologists believed the blue sucker lived for about forty years. For a river fish, that already sounds like a long life.",
    "flags": [],
    "minor": false
-  },
-  {
-   "t": 99.7,
-   "op": "replace",
-   "expected": "Lackmann",
-   "heard": "lackman",
-   "line": "Fish scientist Alec Lackmann from the University of Minnesota Duluth, biologist Luke Holmquist from Montana Fish, Wildlife and Parks, and Allen Andrews from the University of Hawaii.",
-   "flags": [
-    "name"
-   ],
-   "minor": true
   },
   {
    "t": 107.5,
@@ -1645,15 +1614,6 @@
    "expected": "nineties",
    "heard": "",
    "line": "And then came the most surprising part. In 2023, Lackmann and his colleagues noticed that buffalo in their eighties and nineties don't actually look old.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 361.9,
-   "op": "delete",
-   "expected": "a hundred",
-   "heard": "",
-   "line": "The blue sucker is now the fourth species in this family found to live past a hundred. Before it came the bigmouth, the smallmouth and the black buffalo.",
    "flags": [],
    "minor": false
   },

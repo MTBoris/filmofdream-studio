@@ -1578,13 +1578,13 @@
    "id": "dams-01",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 2.5,
+   "dur": 2.4,
    "source": "commons:File:Fort Peck Dam, on Missouri River, in Montana (72425).jpg",
    "caption": "Fort Peck Dam on the Missouri · old postcard",
    "scene": "dams",
    "n": 0,
    "start": 398.77,
-   "end": 401.27,
+   "end": 401.17,
    "asset_id": "commons-fort-peck-dam-on-missouri-river-in-montana-72425"
   },
   {
@@ -1605,7 +1605,7 @@
     "flowing river",
     "river sunset"
    ],
-   "dur": 8.17,
+   "dur": 6.0,
    "overlay": {
     "template": "lower-third",
     "cue": "the big dams",
@@ -1615,13 +1615,13 @@
      "km_label": "km"
     },
     "start": 401.289,
-    "end": 409.44
+    "end": 407.17
    },
    "pick": 203928,
    "scene": "dams",
    "n": 1,
-   "start": 401.27,
-   "end": 409.44
+   "start": 401.17,
+   "end": 407.17
   },
   {
    "id": "dams-03",
@@ -1633,7 +1633,7 @@
     "mountain river rapids",
     "river current"
    ],
-   "dur": 24.29,
+   "dur": 7.0,
    "overlay": {
     "template": "lower-third",
     "cue": "fast water over rocks",
@@ -1643,12 +1643,39 @@
      "km_label": "km"
     },
     "start": 410.04,
-    "end": 433.73
+    "end": 414.17
    },
    "pick": 216052,
    "scene": "dams",
    "n": 2,
-   "start": 409.44,
+   "start": 407.17,
+   "end": 414.17
+  },
+  {
+   "id": "dams-04",
+   "type": "stock",
+   "query": "concrete dam",
+   "queries": [
+    "dam",
+    "river current"
+   ],
+   "dur": 9.0,
+   "pick": 172575,
+   "scene": "dams",
+   "n": 3,
+   "start": 414.17,
+   "end": 423.17
+  },
+  {
+   "id": "dams-05",
+   "type": "image",
+   "motion": "push-in",
+   "dur": 10.56,
+   "asset_id": "old_young_bars",
+   "label": "SCHEMA",
+   "scene": "dams",
+   "n": 4,
+   "start": 423.17,
    "end": 433.73
   },
   {
@@ -1705,7 +1732,8 @@
     "template": "ocean-fact",
     "cue": "considered imperiled",
     "data": {
-     "value": "22 of 23",
+     "value": "22",
+     "unit": "of 23",
      "label": "states: imperiled",
      "km_label": "km"
     },
