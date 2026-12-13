@@ -1,0 +1,2223 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "stock",
+   "query": "underwater sand",
+   "queries": [
+    "seabed",
+    "underwater",
+    "dark sea",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 7.62,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 3532,
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 7.62
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "seabed",
+   "queries": [
+    "underwater sand",
+    "underwater",
+    "dark sea",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 7.63,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "overlay": {
+    "template": "lower-third",
+    "cue": "five dice",
+    "data": {
+     "text": "5 dice · 29 koppai tiles",
+     "sub": "the game is an ancestor of mahjong",
+     "km_label": "km"
+    },
+    "start": 11.672,
+    "end": 15.25
+   },
+   "pick": 305726,
+   "scene": "hook",
+   "n": 1,
+   "start": 7.62,
+   "end": 15.25
+  },
+  {
+   "id": "hook_who-01",
+   "type": "stock",
+   "query": "wooden ship",
+   "queries": [
+    "sailing ship storm",
+    "old ship",
+    "sea waves",
+    "stormy sea",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.21,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "one of the largest fleets",
+    "data": {
+     "value": 1281,
+     "label": "Kublai Khan's fleet",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 17.463,
+    "end": 20.46
+   },
+   "pick": 2382,
+   "scene": "hook_who",
+   "n": 0,
+   "start": 15.25,
+   "end": 20.46
+  },
+  {
+   "id": "hook_who-02",
+   "type": "stock",
+   "query": "sailing ship storm",
+   "queries": [
+    "wooden ship",
+    "old ship",
+    "sea waves",
+    "stormy sea",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 3.52,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 4836,
+   "scene": "hook_who",
+   "n": 1,
+   "start": 20.46,
+   "end": 23.98
+  },
+  {
+   "id": "hook_who-03",
+   "type": "stock",
+   "query": "old ship",
+   "queries": [
+    "wooden ship",
+    "sailing ship storm",
+    "sea waves",
+    "stormy sea",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 4.36,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 29452,
+   "scene": "hook_who",
+   "n": 2,
+   "start": 23.98,
+   "end": 28.34
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "typhoon",
+   "queries": [
+    "storm waves",
+    "stormy sea",
+    "rough sea",
+    "storm clouds sea",
+    "sea waves",
+    "dark sea",
+    "sea"
+   ],
+   "dur": 5.62,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 16160,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 28.34,
+   "end": 33.96
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "storm waves",
+   "queries": [
+    "typhoon",
+    "stormy sea",
+    "rough sea",
+    "storm clouds sea",
+    "sea waves",
+    "dark sea",
+    "sea"
+   ],
+   "dur": 5.62,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 350195,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 33.96,
+   "end": 39.58
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "stormy sea",
+   "queries": [
+    "typhoon",
+    "storm waves",
+    "rough sea",
+    "storm clouds sea",
+    "sea waves",
+    "dark sea",
+    "sea"
+   ],
+   "dur": 5.62,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 254093,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 39.58,
+   "end": 45.2
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "rough sea",
+   "queries": [
+    "typhoon",
+    "storm waves",
+    "stormy sea",
+    "storm clouds sea",
+    "sea waves",
+    "dark sea",
+    "sea"
+   ],
+   "dur": 5.61,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 322556,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 45.2,
+   "end": 50.81
+  },
+  {
+   "id": "empire-01",
+   "type": "stock",
+   "query": "mongolia steppe",
+   "queries": [
+    "steppe",
+    "great wall",
+    "japan coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 10.68,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "The Mongol Empire",
+    "data": {
+     "title": "13th century · Korea and Japan",
+     "center": [
+      35.0,
+      128.5
+     ],
+     "span_km": 1500,
+     "marker": {
+      "lat": 33.6,
+      "lon": 130.4,
+      "label": "Hakata Bay"
+     },
+     "areas": [
+      {
+       "lat": 37.5,
+       "lon": 127.3,
+       "label": "KOREA"
+      },
+      {
+       "lat": 35.6,
+       "lon": 134.5,
+       "label": "JAPAN"
+      },
+      {
+       "lat": 34.5,
+       "lon": 119.5,
+       "label": "CHINA (YUAN)"
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 52.418,
+    "end": 61.49
+   },
+   "pick": 70860,
+   "scene": "empire",
+   "n": 0,
+   "start": 50.81,
+   "end": 61.49
+  },
+  {
+   "id": "empire-02",
+   "type": "stock",
+   "query": "steppe",
+   "queries": [
+    "mongolia steppe",
+    "great wall",
+    "japan coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 10.68,
+   "pick": 199127,
+   "scene": "empire",
+   "n": 1,
+   "start": 61.49,
+   "end": 72.17
+  },
+  {
+   "id": "empire-03",
+   "type": "stock",
+   "query": "great wall",
+   "queries": [
+    "mongolia steppe",
+    "steppe",
+    "japan coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 10.67,
+   "pick": 214940,
+   "scene": "empire",
+   "n": 2,
+   "start": 72.17,
+   "end": 82.84
+  },
+  {
+   "id": "first_try-01",
+   "type": "stock",
+   "query": "sailing ship",
+   "queries": [
+    "wooden ship",
+    "sea fog",
+    "japan coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 9.89,
+   "vessels": true,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The first fleet sets out",
+    "data": {
+     "text": "1274 · 800–900 ships",
+     "sub": "the first attempt",
+     "km_label": "km"
+    },
+    "start": 84.155,
+    "end": 92.73
+   },
+   "pick": 132932,
+   "scene": "first_try",
+   "n": 0,
+   "start": 82.84,
+   "end": 92.73
+  },
+  {
+   "id": "first_try-02",
+   "type": "stock",
+   "query": "wooden ship",
+   "queries": [
+    "sailing ship",
+    "sea fog",
+    "japan coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 9.89,
+   "vessels": true,
+   "pick": 214942,
+   "scene": "first_try",
+   "n": 1,
+   "start": 92.73,
+   "end": 102.62
+  },
+  {
+   "id": "first_try-03",
+   "type": "stock",
+   "query": "sea fog",
+   "queries": [
+    "sailing ship",
+    "wooden ship",
+    "japan coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 9.88,
+   "vessels": true,
+   "pick": 164976,
+   "scene": "first_try",
+   "n": 2,
+   "start": 102.62,
+   "end": 112.5
+  },
+  {
+   "id": "first_storm-01",
+   "type": "stock",
+   "query": "night storm sea",
+   "queries": [
+    "storm waves",
+    "dark clouds sea",
+    "stormy sea",
+    "sea waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.54,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Some accounts say",
+    "data": {
+     "text": "The storm of 1274: in doubt",
+     "sub": "historians disagree",
+     "km_label": "km"
+    },
+    "start": 112.537,
+    "end": 118.04
+   },
+   "pick": 59252,
+   "scene": "first_storm",
+   "n": 0,
+   "start": 112.5,
+   "end": 118.04
+  },
+  {
+   "id": "first_storm-02",
+   "type": "stock",
+   "query": "storm waves",
+   "queries": [
+    "night storm sea",
+    "dark clouds sea",
+    "stormy sea",
+    "sea waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.54,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 233772,
+   "scene": "first_storm",
+   "n": 1,
+   "start": 118.04,
+   "end": 123.58
+  },
+  {
+   "id": "first_storm-03",
+   "type": "stock",
+   "query": "dark clouds sea",
+   "queries": [
+    "night storm sea",
+    "storm waves",
+    "stormy sea",
+    "sea waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.52,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 367723,
+   "scene": "first_storm",
+   "n": 2,
+   "start": 123.58,
+   "end": 129.1
+  },
+  {
+   "id": "wall-01",
+   "type": "stock",
+   "query": "stone wall",
+   "queries": [
+    "castle wall japan",
+    "japanese castle",
+    "stone wall coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 7.2,
+   "pick": 254303,
+   "scene": "wall",
+   "n": 0,
+   "start": 129.1,
+   "end": 136.3
+  },
+  {
+   "id": "wall-02",
+   "type": "stock",
+   "query": "castle wall japan",
+   "queries": [
+    "stone wall",
+    "japanese castle",
+    "stone wall coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 7.2,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "nineteen kilometers long",
+    "data": {
+     "value": "≈19",
+     "label": "km of wall along Hakata Bay · up to 2.8 m high",
+     "unit": "km",
+     "km_label": "km"
+    },
+    "start": 137.595,
+    "end": 143.5
+   },
+   "pick": 226904,
+   "scene": "wall",
+   "n": 1,
+   "start": 136.3,
+   "end": 143.5
+  },
+  {
+   "id": "wall-03",
+   "type": "stock",
+   "query": "japanese castle",
+   "queries": [
+    "stone wall",
+    "castle wall japan",
+    "stone wall coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 7.18,
+   "pick": 215366,
+   "scene": "wall",
+   "n": 2,
+   "start": 143.5,
+   "end": 150.68
+  },
+  {
+   "id": "second_fleet-01",
+   "type": "stock",
+   "query": "sailing ships",
+   "queries": [
+    "tall ships",
+    "wooden ship sea",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.23,
+   "pick": 341601,
+   "scene": "second_fleet",
+   "n": 0,
+   "start": 150.68,
+   "end": 156.91
+  },
+  {
+   "id": "second_fleet-02",
+   "type": "stock",
+   "query": "tall ships",
+   "queries": [
+    "sailing ships",
+    "wooden ship sea",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.23,
+   "pick": 338901,
+   "scene": "second_fleet",
+   "n": 1,
+   "start": 156.91,
+   "end": 163.14
+  },
+  {
+   "id": "second_fleet-03",
+   "type": "stock",
+   "query": "wooden ship sea",
+   "queries": [
+    "sailing ships",
+    "tall ships",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.23,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "up to four thousand ships",
+    "data": {
+     "value": "4000+",
+     "label": "ships, by one count",
+     "prefix": "up to ",
+     "km_label": "km"
+    },
+    "start": 165.127,
+    "end": 169.37
+   },
+   "pick": 186950,
+   "scene": "second_fleet",
+   "n": 2,
+   "start": 163.14,
+   "end": 169.37
+  },
+  {
+   "id": "second_fleet-04",
+   "type": "stock",
+   "query": "sea horizon",
+   "queries": [
+    "sailing ships",
+    "tall ships",
+    "wooden ship sea",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.22,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "anywhere from one hundred",
+    "data": {
+     "text": "100,000–140,000 men",
+     "sub": "estimates in the sources",
+     "km_label": "km"
+    },
+    "start": 171.246,
+    "end": 175.59
+   },
+   "pick": 6815,
+   "scene": "second_fleet",
+   "n": 3,
+   "start": 169.37,
+   "end": 175.59
+  },
+  {
+   "id": "two_routes-01",
+   "type": "stock",
+   "query": "sea horizon",
+   "queries": [
+    "ocean",
+    "sea sunset",
+    "open sea",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.92,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "The fleet sailed by two routes",
+    "data": {
+     "title": "Two routes of the fleet · 1281",
+     "center": [
+      32.5,
+      125.5
+     ],
+     "span_km": 1500,
+     "marker": {
+      "lat": 33.78,
+      "lon": 129.71,
+      "label": "Iki Island"
+     },
+     "lines": [
+      {
+       "points": [
+        [
+         35.1,
+         129.0
+        ],
+        [
+         34.3,
+         129.4
+        ],
+        [
+         33.78,
+         129.71
+        ]
+       ],
+       "label": "Eastern fleet (from Korea)",
+       "label_at": [
+        35.6,
+        131.2
+       ]
+      },
+      {
+       "points": [
+        [
+         29.9,
+         121.9
+        ],
+        [
+         31.0,
+         125.0
+        ],
+        [
+         32.6,
+         128.0
+        ],
+        [
+         33.36,
+         129.85
+        ]
+       ],
+       "label": "Southern fleet",
+       "label_at": [
+        30.2,
+        125.6
+       ]
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 175.631,
+    "end": 182.51
+   },
+   "pick": 267133,
+   "scene": "two_routes",
+   "n": 0,
+   "start": 175.59,
+   "end": 182.51
+  },
+  {
+   "id": "two_routes-02",
+   "type": "stock",
+   "query": "ocean",
+   "queries": [
+    "sea horizon",
+    "sea sunset",
+    "open sea",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.92,
+   "pick": 233333,
+   "scene": "two_routes",
+   "n": 1,
+   "start": 182.51,
+   "end": 189.43
+  },
+  {
+   "id": "two_routes-03",
+   "type": "stock",
+   "query": "sea sunset",
+   "queries": [
+    "sea horizon",
+    "ocean",
+    "open sea",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.92,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "the southern fleet was late",
+    "data": {
+     "text": "The southern fleet was ~6 weeks late",
+     "km_label": "km"
+    },
+    "start": 193.122,
+    "end": 196.35
+   },
+   "pick": 32232,
+   "scene": "two_routes",
+   "n": 2,
+   "start": 189.43,
+   "end": 196.35
+  },
+  {
+   "id": "hakata-01",
+   "type": "stock",
+   "query": "stone wall",
+   "queries": [
+    "night sea",
+    "coast night",
+    "japan coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.25,
+   "pick": 191649,
+   "scene": "hakata",
+   "n": 0,
+   "start": 196.35,
+   "end": 202.6
+  },
+  {
+   "id": "hakata-02",
+   "type": "stock",
+   "query": "night sea",
+   "queries": [
+    "stone wall",
+    "coast night",
+    "japan coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.25,
+   "pick": 215363,
+   "scene": "hakata",
+   "n": 1,
+   "start": 202.6,
+   "end": 208.85
+  },
+  {
+   "id": "hakata-03",
+   "type": "stock",
+   "query": "coast night",
+   "queries": [
+    "stone wall",
+    "night sea",
+    "japan coast",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.23,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "the eastern fleet pulled back",
+    "data": {
+     "text": "The eastern fleet pulled back to Iki",
+     "km_label": "km"
+    },
+    "start": 212.461,
+    "end": 215.08
+   },
+   "pick": 214943,
+   "scene": "hakata",
+   "n": 2,
+   "start": 208.85,
+   "end": 215.08
+  },
+  {
+   "id": "typhoon-01",
+   "type": "stock",
+   "query": "typhoon",
+   "queries": [
+    "hurricane waves",
+    "storm sea",
+    "heavy rain sea",
+    "storm waves rocks",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.56,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "near Imari Bay",
+    "data": {
+     "center": [
+      33.9,
+      129.9
+     ],
+     "span_km": 420,
+     "borders": false,
+     "title": "Imari Bay · 1281",
+     "marker": {
+      "lat": 33.36,
+      "lon": 129.85,
+      "label": "Takashima Island"
+     },
+     "points": [
+      {
+       "lat": 33.6,
+       "lon": 130.4,
+       "label": "Hakata"
+      },
+      {
+       "lat": 33.78,
+       "lon": 129.71,
+       "label": "Iki"
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 217.326,
+    "end": 221.64
+   },
+   "pick": 229187,
+   "scene": "typhoon",
+   "n": 0,
+   "start": 215.08,
+   "end": 221.64
+  },
+  {
+   "id": "typhoon-02",
+   "type": "stock",
+   "query": "hurricane waves",
+   "queries": [
+    "typhoon",
+    "storm sea",
+    "heavy rain sea",
+    "storm waves rocks",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.56,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "overlay": {
+    "template": "lower-third",
+    "cue": "typhoon arrived",
+    "data": {
+     "text": "August 14, 1281",
+     "sub": "typhoon",
+     "km_label": "km"
+    },
+    "start": 224.958,
+    "end": 228.2
+   },
+   "pick": 286280,
+   "scene": "typhoon",
+   "n": 1,
+   "start": 221.64,
+   "end": 228.2
+  },
+  {
+   "id": "typhoon-03",
+   "type": "stock",
+   "query": "storm sea",
+   "queries": [
+    "typhoon",
+    "hurricane waves",
+    "heavy rain sea",
+    "storm waves rocks",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.58,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 306154,
+   "scene": "typhoon",
+   "n": 2,
+   "start": 228.2,
+   "end": 234.78
+  },
+  {
+   "id": "kamikaze-01",
+   "type": "stock",
+   "query": "japanese temple",
+   "queries": [
+    "shrine",
+    "torii",
+    "temple",
+    "japan temple wind",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.9,
+   "pick": 240841,
+   "scene": "kamikaze",
+   "n": 0,
+   "start": 234.78,
+   "end": 241.68
+  },
+  {
+   "id": "kamikaze-02",
+   "type": "stock",
+   "query": "shrine",
+   "queries": [
+    "japanese temple",
+    "torii",
+    "temple",
+    "japan temple wind",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.9,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "They called it kamikaze",
+    "data": {
+     "text": "Kamikaze = \"divine wind\"",
+     "km_label": "km"
+    },
+    "start": 241.916,
+    "end": 248.58
+   },
+   "pick": 33821,
+   "scene": "kamikaze",
+   "n": 1,
+   "start": 241.68,
+   "end": 248.58
+  },
+  {
+   "id": "kamikaze-03",
+   "type": "stock",
+   "query": "torii",
+   "queries": [
+    "japanese temple",
+    "shrine",
+    "temple",
+    "japan temple wind",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 2.5,
+   "pick": 147520,
+   "scene": "kamikaze",
+   "n": 2,
+   "start": 248.58,
+   "end": 251.08
+  },
+  {
+   "id": "kamikaze-04",
+   "type": "stock",
+   "query": "temple",
+   "queries": [
+    "japanese temple",
+    "shrine",
+    "torii",
+    "japan temple wind",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 11.3,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "For about thirty years",
+    "data": {
+     "value": "≈30",
+     "label": "years of the army on alert",
+     "unit": "years",
+     "km_label": "km"
+    },
+    "start": 251.08,
+    "end": 262.38
+   },
+   "pick": 143455,
+   "scene": "kamikaze",
+   "n": 3,
+   "start": 251.08,
+   "end": 262.38
+  },
+  {
+   "id": "kamikaze-05",
+   "type": "stock",
+   "query": "japan temple wind",
+   "queries": [
+    "japanese temple",
+    "shrine",
+    "torii",
+    "temple",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.9,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Kamakura shogunate fell",
+    "data": {
+     "value": 1333,
+     "label": "fall of the Kamakura shogunate",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 264.68,
+    "end": 269.28
+   },
+   "pick": 51914,
+   "scene": "kamikaze",
+   "n": 4,
+   "start": 262.38,
+   "end": 269.28
+  },
+  {
+   "id": "fishermen-01",
+   "type": "stock",
+   "query": "pottery",
+   "queries": [
+    "fishing net",
+    "anchor",
+    "ceramics",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 8.3,
+   "pick": 134382,
+   "scene": "fishermen",
+   "n": 0,
+   "start": 269.28,
+   "end": 277.58
+  },
+  {
+   "id": "fishermen-02",
+   "type": "stock",
+   "query": "fishing net",
+   "queries": [
+    "pottery",
+    "anchor",
+    "ceramics",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 3.85,
+   "pick": 347948,
+   "scene": "fishermen",
+   "n": 1,
+   "start": 277.58,
+   "end": 281.43
+  },
+  {
+   "id": "fishermen-03",
+   "type": "stock",
+   "query": "anchor",
+   "queries": [
+    "pottery",
+    "fishing net",
+    "ceramics",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 12.74,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "underwater archaeologists began working",
+    "data": {
+     "value": 1980,
+     "label": "underwater archaeology at Takashima",
+     "group": false,
+     "prefix": "since ",
+     "km_label": "km"
+    },
+    "start": 282.023,
+    "end": 294.17
+   },
+   "pick": 191087,
+   "scene": "fishermen",
+   "n": 2,
+   "start": 281.43,
+   "end": 294.17
+  },
+  {
+   "id": "survey-01",
+   "type": "stock",
+   "query": "sonar",
+   "queries": [
+    "scuba diver",
+    "underwater diver",
+    "seabed",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 8.17,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "began a full survey",
+    "data": {
+     "text": "2005 · sonar survey",
+     "sub": "more than 100 suspicious spots",
+     "km_label": "km"
+    },
+    "start": 298.368,
+    "end": 302.34
+   },
+   "pick": 130239,
+   "scene": "survey",
+   "n": 0,
+   "start": 294.17,
+   "end": 302.34
+  },
+  {
+   "id": "survey-02",
+   "type": "stock",
+   "query": "scuba diver",
+   "queries": [
+    "sonar",
+    "underwater diver",
+    "seabed",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 8.17,
+   "pick": 340813,
+   "scene": "survey",
+   "n": 1,
+   "start": 302.34,
+   "end": 310.51
+  },
+  {
+   "id": "survey-03",
+   "type": "stock",
+   "query": "underwater diver",
+   "queries": [
+    "sonar",
+    "scuba diver",
+    "seabed",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 8.16,
+   "pick": 226759,
+   "scene": "survey",
+   "n": 2,
+   "start": 310.51,
+   "end": 318.67
+  },
+  {
+   "id": "wrecks-01",
+   "type": "stock",
+   "query": "shipwreck underwater",
+   "queries": [
+    "underwater wood",
+    "underwater sand",
+    "diver underwater",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.81,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "they found the first ship",
+    "data": {
+     "text": "2011 · ship ≈27 m",
+     "km_label": "km"
+    },
+    "start": 320.151,
+    "end": 324.48
+   },
+   "pick": 191089,
+   "scene": "wrecks",
+   "n": 0,
+   "start": 318.67,
+   "end": 324.48
+  },
+  {
+   "id": "wrecks-02",
+   "type": "stock",
+   "query": "underwater wood",
+   "queries": [
+    "shipwreck underwater",
+    "underwater sand",
+    "diver underwater",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 9.04,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "a second one",
+    "data": {
+     "text": "2015 · ship ≈20 m",
+     "km_label": "km"
+    },
+    "start": 330.525,
+    "end": 333.52
+   },
+   "pick": 254450,
+   "scene": "wrecks",
+   "n": 1,
+   "start": 324.48,
+   "end": 333.52
+  },
+  {
+   "id": "wrecks-03",
+   "type": "stock",
+   "query": "underwater sand",
+   "queries": [
+    "shipwreck underwater",
+    "underwater wood",
+    "diver underwater",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 4.63,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "this patch of seabed",
+    "data": {
+     "text": "2012 · Japan's first underwater national historic site",
+     "sub": "384,000 m² of seabed",
+     "km_label": "km"
+    },
+    "start": 335.152,
+    "end": 338.15
+   },
+   "pick": 191652,
+   "scene": "wrecks",
+   "n": 2,
+   "start": 333.52,
+   "end": 338.15
+  },
+  {
+   "id": "wrecks-04",
+   "type": "stock",
+   "query": "diver underwater",
+   "queries": [
+    "shipwreck underwater",
+    "underwater wood",
+    "underwater sand",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 3.74,
+   "pick": 276781,
+   "scene": "wrecks",
+   "n": 3,
+   "start": 338.15,
+   "end": 341.89
+  },
+  {
+   "id": "wrecks-05",
+   "type": "stock",
+   "query": "shipwreck underwater",
+   "queries": [
+    "underwater wood",
+    "underwater sand",
+    "diver underwater",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.8,
+   "pick": 331030,
+   "scene": "wrecks",
+   "n": 4,
+   "start": 341.89,
+   "end": 347.69
+  },
+  {
+   "id": "bombs-01",
+   "type": "stock",
+   "query": "catapult",
+   "queries": [
+    "gunpowder",
+    "explosion sea",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.95,
+   "pick": 353078,
+   "scene": "bombs",
+   "n": 0,
+   "start": 347.69,
+   "end": 353.64
+  },
+  {
+   "id": "bombs-02",
+   "type": "image",
+   "asset_id": "ceramic_bomb",
+   "motion": "push-in",
+   "dur": 5.95,
+   "label": "SCHEMA",
+   "scene": "bombs",
+   "n": 1,
+   "start": 353.64,
+   "end": 359.59
+  },
+  {
+   "id": "anchors-01",
+   "type": "stock",
+   "query": "anchor",
+   "queries": [
+    "stone anchor",
+    "rock underwater",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 3.16,
+   "pick": 204699,
+   "scene": "anchors",
+   "n": 0,
+   "start": 359.59,
+   "end": 362.75
+  },
+  {
+   "id": "anchors-02",
+   "type": "stock",
+   "query": "stone anchor",
+   "queries": [
+    "anchor",
+    "rock underwater",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 8.45,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "stone anchor weights",
+    "data": {
+     "value": 36,
+     "label": "stone anchor weights · heaviest >170 kg",
+     "km_label": "km"
+    },
+    "start": 362.951,
+    "end": 371.2
+   },
+   "pick": 226545,
+   "scene": "anchors",
+   "n": 1,
+   "start": 362.75,
+   "end": 371.2
+  },
+  {
+   "id": "ships_question-01",
+   "type": "stock",
+   "query": "storm",
+   "queries": [
+    "stormy sea",
+    "shipwreck",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 4.29,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 234450,
+   "scene": "ships_question",
+   "n": 0,
+   "start": 371.2,
+   "end": 375.49
+  },
+  {
+   "id": "ships_question-02",
+   "type": "stock",
+   "query": "stormy sea",
+   "queries": [
+    "storm",
+    "shipwreck",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 4.29,
+   "grade": {
+    "saturation": 0.6,
+    "cool": 0.07
+   },
+   "pick": 40916,
+   "scene": "ships_question",
+   "n": 1,
+   "start": 375.49,
+   "end": 379.78
+  },
+  {
+   "id": "river_boats-01",
+   "type": "stock",
+   "query": "river boat",
+   "queries": [
+    "wooden boat river",
+    "yangtze",
+    "chinese boat",
+    "river",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.26,
+   "pick": 173739,
+   "scene": "river_boats",
+   "n": 0,
+   "start": 379.78,
+   "end": 386.04
+  },
+  {
+   "id": "river_boats-02",
+   "type": "stock",
+   "query": "wooden boat river",
+   "queries": [
+    "river boat",
+    "yangtze",
+    "chinese boat",
+    "river",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.26,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "small river boats",
+    "data": {
+     "text": "Yangtze river boats",
+     "sub": "after Randall Sasaki",
+     "km_label": "km"
+    },
+    "start": 386.26,
+    "end": 392.3
+   },
+   "pick": 229181,
+   "scene": "river_boats",
+   "n": 1,
+   "start": 386.04,
+   "end": 392.3
+  },
+  {
+   "id": "river_boats-03",
+   "type": "stock",
+   "query": "yangtze",
+   "queries": [
+    "river boat",
+    "wooden boat river",
+    "chinese boat",
+    "river",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.26,
+   "pick": 147803,
+   "scene": "river_boats",
+   "n": 2,
+   "start": 392.3,
+   "end": 398.56
+  },
+  {
+   "id": "river_boats-04",
+   "type": "stock",
+   "query": "chinese boat",
+   "queries": [
+    "river boat",
+    "wooden boat river",
+    "yangtze",
+    "river",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.28,
+   "pick": 201766,
+   "scene": "river_boats",
+   "n": 3,
+   "start": 398.56,
+   "end": 404.84
+  },
+  {
+   "id": "chains-01",
+   "type": "stock",
+   "query": "chain",
+   "queries": [
+    "anchor chain",
+    "rusty chain",
+    "storm waves",
+    "stormy sea",
+    "sea waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 2.5,
+   "pick": 349452,
+   "scene": "chains",
+   "n": 0,
+   "start": 404.84,
+   "end": 407.34
+  },
+  {
+   "id": "chains-02",
+   "type": "stock",
+   "query": "anchor chain",
+   "queries": [
+    "chain",
+    "rusty chain",
+    "storm waves",
+    "stormy sea",
+    "sea waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 3.79,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "chained to one another",
+    "data": {
+     "text": "Ships chained together: a theory",
+     "km_label": "km"
+    },
+    "start": 407.34,
+    "end": 411.13
+   },
+   "pick": 340411,
+   "scene": "chains",
+   "n": 1,
+   "start": 407.34,
+   "end": 411.13
+  },
+  {
+   "id": "chains-03",
+   "type": "stock",
+   "query": "rusty chain",
+   "queries": [
+    "chain",
+    "anchor chain",
+    "storm waves",
+    "stormy sea",
+    "sea waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 3.72,
+   "pick": 307612,
+   "scene": "chains",
+   "n": 2,
+   "start": 411.13,
+   "end": 414.85
+  },
+  {
+   "id": "navy-01",
+   "type": "stock",
+   "query": "horses steppe",
+   "queries": [
+    "mongolia",
+    "sea",
+    "old ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea"
+   ],
+   "dur": 7.78,
+   "pick": 355522,
+   "scene": "navy",
+   "n": 0,
+   "start": 414.85,
+   "end": 422.63
+  },
+  {
+   "id": "navy-02",
+   "type": "stock",
+   "query": "mongolia",
+   "queries": [
+    "horses steppe",
+    "sea",
+    "old ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea"
+   ],
+   "dur": 7.79,
+   "pick": 213764,
+   "scene": "navy",
+   "n": 1,
+   "start": 422.63,
+   "end": 430.42
+  },
+  {
+   "id": "third-01",
+   "type": "stock",
+   "query": "underwater",
+   "queries": [
+    "seabed",
+    "diver",
+    "underwater sand",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 7.34,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "traces of a third ship",
+    "data": {
+     "text": "2023 · third ship ≈30 m",
+     "sub": "with living quarters",
+     "km_label": "km"
+    },
+    "start": 434.097,
+    "end": 437.76
+   },
+   "pick": 199307,
+   "scene": "third",
+   "n": 0,
+   "start": 430.42,
+   "end": 437.76
+  },
+  {
+   "id": "third-02",
+   "type": "stock",
+   "query": "seabed",
+   "queries": [
+    "underwater",
+    "diver",
+    "underwater sand",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 7.34,
+   "pick": 260397,
+   "scene": "third",
+   "n": 1,
+   "start": 437.76,
+   "end": 445.1
+  },
+  {
+   "id": "cards-01",
+   "type": "stock",
+   "query": "dice",
+   "queries": [
+    "wooden ship interior",
+    "ship cabin",
+    "lantern ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.27,
+   "pick": 197564,
+   "scene": "cards",
+   "n": 0,
+   "start": 445.1,
+   "end": 450.37
+  },
+  {
+   "id": "cards-02",
+   "type": "image",
+   "asset_id": "dice_tiles",
+   "motion": "push-in",
+   "dur": 5.27,
+   "label": "SCHEMA",
+   "scene": "cards",
+   "n": 1,
+   "start": 450.37,
+   "end": 455.64
+  },
+  {
+   "id": "cards-03",
+   "type": "stock",
+   "query": "ship cabin",
+   "queries": [
+    "dice",
+    "wooden ship interior",
+    "lantern ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.27,
+   "pick": 7102,
+   "scene": "cards",
+   "n": 2,
+   "start": 455.64,
+   "end": 460.91
+  },
+  {
+   "id": "cards-04",
+   "type": "stock",
+   "query": "lantern ship",
+   "queries": [
+    "dice",
+    "wooden ship interior",
+    "ship cabin",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.53,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "offer a glimpse",
+    "data": {
+     "text": "\"The discoveries offer a glimpse into life during wartime\"",
+     "sub": "Professor Yoshifumi Ikeda",
+     "km_label": "km"
+    },
+    "start": 461.854,
+    "end": 467.44
+   },
+   "pick": 249183,
+   "scene": "cards",
+   "n": 3,
+   "start": 460.91,
+   "end": 467.44
+  },
+  {
+   "id": "cards-05",
+   "type": "stock",
+   "query": "dice",
+   "queries": [
+    "wooden ship interior",
+    "ship cabin",
+    "lantern ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 6.52,
+   "pick": 30850,
+   "scene": "cards",
+   "n": 4,
+   "start": 467.44,
+   "end": 473.96
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "calm sea",
+   "queries": [
+    "sea sunset",
+    "japan coast",
+    "underwater",
+    "sea horizon",
+    "waves sunset",
+    "museum ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.61,
+   "pick": 220593,
+   "scene": "finale",
+   "n": 0,
+   "start": 473.96,
+   "end": 479.57
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "sea sunset",
+   "queries": [
+    "calm sea",
+    "japan coast",
+    "underwater",
+    "sea horizon",
+    "waves sunset",
+    "museum ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.61,
+   "pick": 217848,
+   "scene": "finale",
+   "n": 1,
+   "start": 479.57,
+   "end": 485.18
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "japan coast",
+   "queries": [
+    "calm sea",
+    "sea sunset",
+    "underwater",
+    "sea horizon",
+    "waves sunset",
+    "museum ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.61,
+   "pick": 214197,
+   "scene": "finale",
+   "n": 2,
+   "start": 485.18,
+   "end": 490.79
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "underwater",
+   "queries": [
+    "calm sea",
+    "sea sunset",
+    "japan coast",
+    "sea horizon",
+    "waves sunset",
+    "museum ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.61,
+   "pick": 222154,
+   "scene": "finale",
+   "n": 3,
+   "start": 490.79,
+   "end": 496.4
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "sea horizon",
+   "queries": [
+    "calm sea",
+    "sea sunset",
+    "japan coast",
+    "underwater",
+    "waves sunset",
+    "museum ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.61,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Researchers even hope",
+    "data": {
+     "text": "The dream: raise a ship",
+     "km_label": "km"
+    },
+    "start": 498.381,
+    "end": 502.01
+   },
+   "pick": 275983,
+   "scene": "finale",
+   "n": 4,
+   "start": 496.4,
+   "end": 502.01
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "waves sunset",
+   "queries": [
+    "calm sea",
+    "sea sunset",
+    "japan coast",
+    "underwater",
+    "sea horizon",
+    "museum ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.61,
+   "pick": 289855,
+   "scene": "finale",
+   "n": 5,
+   "start": 502.01,
+   "end": 507.62
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "museum ship",
+   "queries": [
+    "calm sea",
+    "sea sunset",
+    "japan coast",
+    "underwater",
+    "sea horizon",
+    "waves sunset",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.61,
+   "pick": 319751,
+   "scene": "finale",
+   "n": 6,
+   "start": 507.62,
+   "end": 513.23
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "calm sea",
+   "queries": [
+    "sea sunset",
+    "japan coast",
+    "underwater",
+    "sea horizon",
+    "waves sunset",
+    "museum ship",
+    "stormy sea",
+    "sea waves",
+    "storm waves",
+    "dark sea",
+    "rough sea",
+    "sea"
+   ],
+   "dur": 5.6,
+   "pick": 325636,
+   "scene": "finale",
+   "n": 7,
+   "start": 513.23,
+   "end": 518.83
+  }
+ ],
+ "assets": {}
+}
