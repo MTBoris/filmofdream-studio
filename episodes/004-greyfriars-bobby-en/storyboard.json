@@ -5,7 +5,7 @@
  "scenes": [
   {
    "scene": "hook",
-   "duration": 17.51,
+   "duration": 18.64,
    "shots": [
     {
      "id": "hook-01",
@@ -24,7 +24,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.84,
+     "dur": 6.22,
      "grade": {
       "saturation": 0.6,
       "cool": 0.06
@@ -56,7 +56,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.84,
+     "dur": 6.22,
      "grade": {
       "saturation": 0.6,
       "cool": 0.06
@@ -91,7 +91,7 @@
   },
   {
    "scene": "hook_who",
-   "duration": 15.03,
+   "duration": 13.34,
    "shots": [
     {
      "id": "hook_who-01",
@@ -108,7 +108,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.01,
+     "dur": 4.45,
      "grade": {
       "saturation": 0.6,
       "cool": 0.06
@@ -130,7 +130,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.01,
+     "dur": 4.45,
      "grade": {
       "saturation": 0.6,
       "cool": 0.06
@@ -163,7 +163,7 @@
   },
   {
    "scene": "hook_question",
-   "duration": 30.35,
+   "duration": 24.5,
    "shots": [
     {
      "id": "hook_question-01",
@@ -182,7 +182,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.07,
+     "dur": 5.21,
      "grade": {
       "saturation": 0.6,
       "cool": 0.06
@@ -215,7 +215,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.07,
+     "dur": 4.59,
      "grade": {
       "saturation": 0.6,
       "cool": 0.06
@@ -239,7 +239,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.07,
+     "dur": 4.9,
      "grade": {
       "saturation": 0.6,
       "cool": 0.06
@@ -263,7 +263,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.07,
+     "dur": 4.9,
      "grade": {
       "saturation": 0.6,
       "cool": 0.06
@@ -298,7 +298,7 @@
   },
   {
    "scene": "edinburgh",
-   "duration": 25.03,
+   "duration": 28.55,
    "shots": [
     {
      "id": "edinburgh-01",
@@ -317,7 +317,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 4.72,
+     "dur": 5.38,
      "overlay": {
       "template": "ocean-map",
       "cue": "the middle of the nineteenth century",
@@ -354,7 +354,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 4.72,
+     "dur": 5.38,
      "pick": "pix:376756"
     },
     {
@@ -374,7 +374,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.8,
+     "dur": 8.9,
      "overlay": {
       "template": "ocean-fact",
       "cue": "a gardener named John Gray",
@@ -410,7 +410,7 @@
   },
   {
    "scene": "night_watch",
-   "duration": 14.43,
+   "duration": 14.76,
    "shots": [
     {
      "id": "night_watch-01",
@@ -429,7 +429,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.21,
+     "dur": 7.37,
      "overlay": {
       "template": "lower-third",
       "cue": "Night duty",
@@ -464,7 +464,7 @@
   },
   {
    "scene": "death",
-   "duration": 15.93,
+   "duration": 18.7,
    "shots": [
     {
      "id": "death-01",
@@ -482,10 +482,10 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.31,
+     "dur": 4.9,
      "overlay": {
       "template": "lower-third",
-      "cue": "he dies",
+      "cue": "But John is sick",
       "data": {
        "text": "15 February 1858",
        "sub": "John Gray dies of tuberculosis"
@@ -509,7 +509,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.31,
+     "dur": 7.57,
      "overlay": {
       "template": "ocean-map",
       "cue": "He is buried",
@@ -552,7 +552,7 @@
   },
   {
    "scene": "vigil",
-   "duration": 22.88,
+   "duration": 21.9,
    "shots": [
     {
      "id": "vigil-01",
@@ -572,7 +572,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.72,
+     "dur": 5.47,
      "grade": {
       "saturation": 0.6,
       "cool": 0.06
@@ -597,7 +597,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.72,
+     "dur": 5.48,
      "grade": {
       "saturation": 0.6,
       "cool": 0.06
@@ -622,7 +622,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.72,
+     "dur": 5.47,
      "grade": {
       "saturation": 0.6,
       "cool": 0.06
@@ -658,7 +658,7 @@
   },
   {
    "scene": "gun",
-   "duration": 20.68,
+   "duration": 21.26,
    "shots": [
     {
      "id": "gun-01",
@@ -678,7 +678,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.89,
+     "dur": 7.08,
      "vessels": true,
      "overlay": {
       "template": "ocean-fact",
@@ -710,7 +710,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.89,
+     "dur": 7.08,
      "vessels": true,
      "pick": "pix:378054"
     },
@@ -740,7 +740,7 @@
   },
   {
    "scene": "coffee",
-   "duration": 19.47,
+   "duration": 20.33,
    "shots": [
     {
      "id": "coffee-01",
@@ -759,7 +759,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.49,
+     "dur": 6.78,
      "pick": "pix:3595"
     },
     {
@@ -779,7 +779,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.49,
+     "dur": 6.91,
      "overlay": {
       "template": "lower-third",
       "cue": "that bowl has survived",
@@ -814,7 +814,7 @@
   },
   {
    "scene": "law",
-   "duration": 18.78,
+   "duration": 14.51,
    "shots": [
     {
      "id": "law-01",
@@ -832,7 +832,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.26,
+     "dur": 4.84,
      "overlay": {
       "template": "ocean-fact",
       "cue": "Edinburgh brings in a new rule",
@@ -860,7 +860,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.26,
+     "dur": 4.84,
      "pick": "pix:98830"
     },
     {
@@ -886,7 +886,7 @@
   },
   {
    "scene": "provost",
-   "duration": 23.05,
+   "duration": 26.52,
    "shots": [
     {
      "id": "provost-01",
@@ -904,7 +904,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 3.21,
+     "dur": 3.69,
      "pick": "pix:256857"
     },
     {
@@ -923,7 +923,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.61,
+     "dur": 7.61,
      "overlay": {
       "template": "lower-third",
       "cue": "Sir William Chambers",
@@ -939,7 +939,7 @@
      "type": "image",
      "asset_id": "collar_plate",
      "motion": "push-in",
-     "dur": 6.62,
+     "dur": 7.62,
      "label": "GRAPHIC"
     },
     {
@@ -965,7 +965,7 @@
   },
   {
    "scene": "end",
-   "duration": 13.48,
+   "duration": 15.78,
    "shots": [
     {
      "id": "end-01",
@@ -983,7 +983,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.74,
+     "dur": 7.89,
      "overlay": {
       "template": "lower-third",
       "cue": "Bobby died in January",
@@ -1017,7 +1017,7 @@
   },
   {
    "scene": "statue",
-   "duration": 22.12,
+   "duration": 24.47,
    "shots": [
     {
      "id": "statue-01",
@@ -1035,7 +1035,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.37,
+     "dur": 8.15,
      "overlay": {
       "template": "ocean-fact",
       "cue": "a small granite fountain",
@@ -1063,7 +1063,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.37,
+     "dur": 8.15,
      "pick": "pix:376755"
     },
     {
@@ -1096,7 +1096,7 @@
   },
   {
    "scene": "novel",
-   "duration": 24.95,
+   "duration": 24.4,
    "shots": [
     {
      "id": "novel-01",
@@ -1114,7 +1114,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 4.5,
+     "dur": 4.4,
      "pick": "pix:113407"
     },
     {
@@ -1133,7 +1133,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.82,
+     "dur": 6.67,
      "overlay": {
       "template": "ocean-fact",
       "cue": "the American writer Eleanor Atkinson",
@@ -1161,7 +1161,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.82,
+     "dur": 6.67,
      "pick": "pix:111280"
     },
     {
@@ -1187,7 +1187,7 @@
   },
   {
    "scene": "films",
-   "duration": 19.53,
+   "duration": 21.21,
    "shots": [
     {
      "id": "films-01",
@@ -1205,7 +1205,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 2.71,
+     "dur": 2.94,
      "pick": "pix:64118"
     },
     {
@@ -1224,7 +1224,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.85,
+     "dur": 6.35,
      "overlay": {
       "template": "ocean-fact",
       "cue": "a film based on the book",
@@ -1252,7 +1252,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.85,
+     "dur": 6.35,
      "overlay": {
       "template": "ocean-fact",
       "cue": "Disney made its own version",
@@ -1287,7 +1287,7 @@
   },
   {
    "scene": "nose",
-   "duration": 16.19,
+   "duration": 15.88,
    "shots": [
     {
      "id": "nose-01",
@@ -1305,7 +1305,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 4.95,
+     "dur": 4.86,
      "pick": "pix:256709"
     },
     {
@@ -1324,7 +1324,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 4.95,
+     "dur": 4.86,
      "pick": "pix:23184"
     },
     {
@@ -1359,7 +1359,7 @@
   },
   {
    "scene": "grave_1981",
-   "duration": 11.15,
+   "duration": 12.86,
    "shots": [
     {
      "id": "grave_1981-01",
@@ -1376,7 +1376,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 4.91,
+     "dur": 5.66,
      "pick": "pix:110156"
     },
     {
@@ -1409,7 +1409,7 @@
   },
   {
    "scene": "doubt",
-   "duration": 20.36,
+   "duration": 19.13,
    "shots": [
     {
      "id": "doubt-01",
@@ -1427,7 +1427,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.79,
+     "dur": 6.38,
      "pick": "pix:370241"
     },
     {
@@ -1446,7 +1446,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.79,
+     "dur": 6.38,
      "overlay": {
       "template": "ocean-fact",
       "cue": "more than sixty",
@@ -1480,7 +1480,7 @@
   },
   {
    "scene": "two_dogs",
-   "duration": 41.49,
+   "duration": 51.27,
    "shots": [
     {
      "id": "two_dogs-01",
@@ -1500,7 +1500,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.92,
+     "dur": 8.4,
      "pick": "pix:379881"
     },
     {
@@ -1521,7 +1521,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.91,
+     "dur": 8.4,
      "pick": "pix:31673"
     },
     {
@@ -1542,7 +1542,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.92,
+     "dur": 8.4,
      "pick": "pix:107189"
     },
     {
@@ -1563,14 +1563,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.92,
-     "overlay": {
-      "template": "lower-third",
-      "cue": "He suggests",
-      "data": {
-       "text": "Theory: a swap around 1867"
-      }
-     },
+     "dur": 9.9,
      "pick": "pix:74257"
     },
     {
@@ -1591,8 +1584,15 @@
       "terrier",
       "fog"
      ],
-     "dur": 6.91,
-     "pick": "pix:222837"
+     "dur": 7.7,
+     "pick": "pix:222837",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "He suggests",
+      "data": {
+       "text": "Theory: a swap around 1867"
+      }
+     }
     },
     {
      "id": "two_dogs-06",
@@ -1627,7 +1627,7 @@
   },
   {
    "scene": "breed",
-   "duration": 20.09,
+   "duration": 21.89,
    "shots": [
     {
      "id": "breed-01",
@@ -1646,7 +1646,7 @@
       "small dog",
       "fog"
      ],
-     "dur": 6.7,
+     "dur": 7.3,
      "overlay": {
       "template": "lower-third",
       "cue": "People even argue about the breed",
@@ -1673,7 +1673,7 @@
       "small dog",
       "fog"
      ],
-     "dur": 6.7,
+     "dur": 7.3,
      "overlay": {
       "template": "ocean-fact",
       "cue": "a book came out",
@@ -1709,7 +1709,7 @@
   },
   {
    "scene": "owner",
-   "duration": 16.37,
+   "duration": 13.5,
    "shots": [
     {
      "id": "owner-01",
@@ -1727,7 +1727,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.46,
+     "dur": 4.5,
      "overlay": {
       "template": "lower-third",
       "cue": "Even the master is in question",
@@ -1753,7 +1753,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 5.46,
+     "dur": 4.5,
      "pick": "pix:370552"
     },
     {
@@ -1779,7 +1779,7 @@
   },
   {
    "scene": "finale",
-   "duration": 66.46,
+   "duration": 61.7,
    "shots": [
     {
      "id": "finale-01",
@@ -1799,7 +1799,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.38,
+     "dur": 6.85,
      "overlay": {
       "template": "lower-third",
       "cue": "A dog called Bobby really did live",
@@ -1827,7 +1827,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.38,
+     "dur": 4.94,
      "pick": "pix:376746"
     },
     {
@@ -1848,7 +1848,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.38,
+     "dur": 8.76,
      "overlay": {
       "template": "lower-third",
       "cue": "But how many years he waited",
@@ -1876,7 +1876,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.38,
+     "dur": 6.85,
      "pick": "pix:107243"
     },
     {
@@ -1897,7 +1897,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.38,
+     "dur": 6.85,
      "pick": "pix:376743"
     },
     {
@@ -1918,7 +1918,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.38,
+     "dur": 6.85,
      "pick": "pix:62382"
     },
     {
@@ -1939,7 +1939,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.38,
+     "dur": 6.85,
      "pick": "pix:63075"
     },
     {
@@ -1960,7 +1960,7 @@
       "terrier",
       "fog"
      ],
-     "dur": 7.38,
+     "dur": 6.85,
      "pick": "pix:248851"
     },
     {
