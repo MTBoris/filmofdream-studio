@@ -277,3 +277,11 @@ def test_glow_orb_draws_a_light_and_satellites():
     a = im.getchannel("A")
     assert a.getpixel((800, 400)) > 200 and a.getpixel((100, 1000)) == 0
     assert max(a.getpixel((800 + dx, 400)) for dx in range(60, 160, 10)) > 40
+
+
+def test_parse_value_english_thousands(monkeypatch):
+    monkeypatch.setattr(ov, "episode_lang", lambda: "en")
+    assert ov.parse_value("~10,000") == ("~", 10000.0, "", 0)
+    assert ov.parse_value("16,000+") == ("", 16000.0, "+", 0)
+    assert ov.parse_value("≈1.5") == ("≈", 1.5, "", 1)
+    assert ov.fmt_num(10000, 0, lang_code="en") == "10,000"

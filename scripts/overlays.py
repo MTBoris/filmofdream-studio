@@ -114,6 +114,8 @@ def parse_value(v):
     if not m:
         return str(v), None, "", 0
     num = m.group(2).replace("\u00a0", "").replace(" ", "")
+    if episode_lang() == "en" and re.fullmatch(r"\d{1,3}(,\d{3})+(\.\d+)?", num):
+        num = num.replace(",", "")   # English thousands separator: "10,000" = 10000, not 10.000
     dec = len(re.split(r"[.,]", num)[1]) if re.search(r"[.,]", num) else 0
     return m.group(1), float(num.replace(",", ".")), m.group(3), dec
 
