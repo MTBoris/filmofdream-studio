@@ -5,7 +5,7 @@
  "scenes": [
   {
    "scene": "hook",
-   "duration": 11.37,
+   "duration": 11.44,
    "shots": [
     {
      "id": "hook-01",
@@ -28,7 +28,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 5.68,
+     "dur": 5.71,
      "grade": {
       "saturation": 0.85,
       "cool": 0.04
@@ -75,7 +75,7 @@
   },
   {
    "scene": "hook_panic",
-   "duration": 20.62,
+   "duration": 17.6,
    "shots": [
     {
      "id": "hook_panic-01",
@@ -99,7 +99,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 6.87,
+     "dur": 5.86,
      "grade": {
       "saturation": 0.85,
       "cool": 0.04
@@ -128,7 +128,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 6.87,
+     "dur": 5.86,
      "grade": {
       "saturation": 0.85,
       "cool": 0.04
@@ -147,7 +147,7 @@
   },
   {
    "scene": "hook_question",
-   "duration": 22.58,
+   "duration": 14.85,
    "shots": [
     {
      "id": "hook_question-01",
@@ -175,7 +175,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.53,
+     "dur": 4.95,
      "grade": {
       "saturation": 0.85,
       "cool": 0.04
@@ -208,7 +208,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.53,
+     "dur": 4.95,
      "grade": {
       "saturation": 0.85,
       "cool": 0.04
@@ -252,7 +252,7 @@
   },
   {
    "scene": "orion",
-   "duration": 24.13,
+   "duration": 21.09,
    "shots": [
     {
      "id": "orion-01",
@@ -278,7 +278,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.04,
+     "dur": 7.03,
      "pick": "pix:14955"
     },
     {
@@ -305,7 +305,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.04,
+     "dur": 7.03,
      "pick": "pix:144597"
     },
     {
@@ -347,7 +347,7 @@
   },
   {
    "scene": "name",
-   "duration": 9.47,
+   "duration": 11.43,
    "shots": [
     {
      "id": "name-01",
@@ -371,7 +371,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 3.71,
+     "dur": 2.5,
      "pick": "pix:410"
     },
     {
@@ -399,7 +399,7 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "comes from Arabic",
+      "cue": "usually translated as",
       "data": {
        "text": "\"The hand of al-Jawza'\"",
        "sub": "the usual translation of the star's Arabic name"
@@ -411,7 +411,7 @@
   },
   {
    "scene": "size",
-   "duration": 22.99,
+   "duration": 22.64,
    "shots": [
     {
      "id": "size-01",
@@ -437,7 +437,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.66,
+     "dur": 7.54,
      "overlay": {
       "template": "ocean-fact",
       "cue": "seven hundred times",
@@ -472,7 +472,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.66,
+     "dur": 7.54,
      "pick": "pix:1844"
     },
     {
@@ -506,7 +506,7 @@
   },
   {
    "scene": "distance",
-   "duration": 25.31,
+   "duration": 21.43,
    "shots": [
     {
      "id": "distance-01",
@@ -530,7 +530,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.44,
+     "dur": 7.15,
      "overlay": {
       "template": "ocean-fact",
       "cue": "Roughly six hundred fifty",
@@ -567,7 +567,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.44,
+     "dur": 7.15,
      "pick": "pix:362806"
     },
     {
@@ -606,7 +606,7 @@
   },
   {
    "scene": "giant_life",
-   "duration": 19.91,
+   "duration": 19.37,
    "shots": [
     {
      "id": "giant_life-01",
@@ -629,7 +629,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 6.64,
+     "dur": 6.46,
      "pick": "pix:99735"
     },
     {
@@ -653,7 +653,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 6.64,
+     "dur": 6.46,
      "pick": "pix:169951"
     },
     {
@@ -684,7 +684,7 @@
   },
   {
    "scene": "dimming",
-   "duration": 16.53,
+   "duration": 16.15,
    "shots": [
     {
      "id": "dimming-01",
@@ -707,7 +707,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.26,
+     "dur": 8.07,
      "overlay": {
       "template": "lower-third",
       "cue": "began to dim",
@@ -730,7 +730,7 @@
   },
   {
    "scene": "hubble",
-   "duration": 21.12,
+   "duration": 39.4,
    "shots": [
     {
      "id": "hubble-01",
@@ -756,7 +756,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.04,
+     "dur": 13.13,
      "pick": "pix:137438"
     },
     {
@@ -764,7 +764,7 @@
      "type": "image",
      "asset_id": "betelgeuse_dust",
      "motion": "push-in",
-     "dur": 7.04,
+     "dur": 13.13,
      "label": "SCHEMA"
     },
     {
@@ -798,7 +798,7 @@
   },
   {
    "scene": "recovery",
-   "duration": 15.58,
+   "duration": 22.87,
    "shots": [
     {
      "id": "recovery-01",
@@ -823,7 +823,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 5.19,
+     "dur": 5.65,
      "overlay": {
       "template": "lower-third",
       "cue": "was back to its normal",
@@ -857,7 +857,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 5.19,
+     "dur": 9.59,
      "overlay": {
       "template": "ocean-fact",
       "cue": "thirty million times faster",
@@ -898,7 +898,7 @@
   },
   {
    "scene": "rhythms",
-   "duration": 23.45,
+   "duration": 20.02,
    "shots": [
     {
      "id": "rhythms-01",
@@ -921,7 +921,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.82,
+     "dur": 6.68,
      "pick": "pix:62134"
     },
     {
@@ -929,7 +929,7 @@
      "type": "image",
      "asset_id": "two_rhythms",
      "motion": "pan-right",
-     "dur": 7.82,
+     "dur": 6.68,
      "label": "SCHEMA"
     },
     {
@@ -960,7 +960,7 @@
   },
   {
    "scene": "prediction",
-   "duration": 24.56,
+   "duration": 25.91,
    "shots": [
     {
      "id": "prediction-01",
@@ -985,7 +985,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.19,
+     "dur": 8.64,
      "pick": "pix:40041"
     },
     {
@@ -1011,7 +1011,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.19,
+     "dur": 8.64,
      "overlay": {
       "template": "ocean-fact",
       "cue": "more than a hundred years",
@@ -1052,7 +1052,7 @@
   },
   {
    "scene": "why_hard",
-   "duration": 32.41,
+   "duration": 24.31,
    "shots": [
     {
      "id": "why_hard-01",
@@ -1078,7 +1078,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.1,
+     "dur": 6.08,
      "pick": "pix:216997"
     },
     {
@@ -1105,7 +1105,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.1,
+     "dur": 6.11,
      "overlay": {
       "template": "ocean-fact",
       "cue": "two hundred fifty times fainter",
@@ -1140,7 +1140,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.1,
+     "dur": 6.04,
      "overlay": {
       "template": "lower-third",
       "cue": "People had tried",
@@ -1182,7 +1182,7 @@
   },
   {
    "scene": "gemini",
-   "duration": 22.7,
+   "duration": 34.16,
    "shots": [
     {
      "id": "gemini-01",
@@ -1210,7 +1210,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 5.68,
+     "dur": 8.55,
      "overlay": {
       "template": "lower-third",
       "cue": "Steve Howell",
@@ -1246,7 +1246,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 5.68,
+     "dur": 8.55,
      "overlay": {
       "template": "lower-third",
       "cue": "Gemini North telescope",
@@ -1283,7 +1283,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 5.68,
+     "dur": 8.55,
      "pick": "pix:104814"
     },
     {
@@ -1319,7 +1319,7 @@
   },
   {
    "scene": "found",
-   "duration": 21.54,
+   "duration": 24.27,
    "shots": [
     {
      "id": "found-01",
@@ -1342,7 +1342,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.18,
+     "dur": 8.09,
      "overlay": {
       "template": "lower-third",
       "cue": "The companion had been found",
@@ -1374,7 +1374,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.18,
+     "dur": 8.09,
      "overlay": {
       "template": "lower-third",
       "cue": "given the name",
@@ -1412,7 +1412,7 @@
   },
   {
    "scene": "careful",
-   "duration": 24.33,
+   "duration": 28.33,
    "shots": [
     {
      "id": "careful-01",
@@ -1437,7 +1437,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 6.08,
+     "dur": 7.08,
      "vessels": true,
      "overlay": {
       "template": "lower-third",
@@ -1472,7 +1472,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 6.08,
+     "dur": 7.08,
      "vessels": true,
      "overlay": {
       "template": "lower-third",
@@ -1507,7 +1507,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 6.08,
+     "dur": 7.08,
      "vessels": true,
      "pick": "pix:98795"
     },
@@ -1542,7 +1542,7 @@
   },
   {
    "scene": "others",
-   "duration": 21.62,
+   "duration": 19.58,
    "shots": [
     {
      "id": "others-01",
@@ -1565,7 +1565,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.21,
+     "dur": 6.53,
      "pick": "pix:49827"
     },
     {
@@ -1589,7 +1589,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.21,
+     "dur": 6.53,
      "pick": "pix:134913"
     },
     {
@@ -1628,7 +1628,7 @@
   },
   {
    "scene": "companion",
-   "duration": 29.14,
+   "duration": 23.73,
    "shots": [
     {
      "id": "companion-01",
@@ -1651,7 +1651,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.28,
+     "dur": 6.37,
      "overlay": {
       "template": "ocean-fact",
       "cue": "one and a half times",
@@ -1668,7 +1668,7 @@
      "type": "image",
      "asset_id": "betelgeuse_companion",
      "motion": "pull-out",
-     "dur": 7.29,
+     "dur": 5.5,
      "label": "SCHEMA"
     },
     {
@@ -1692,7 +1692,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.29,
+     "dur": 5.94,
      "overlay": {
       "template": "lower-third",
       "cue": "ten million years ago",
@@ -1730,7 +1730,7 @@
   },
   {
    "scene": "doom",
-   "duration": 14.72,
+   "duration": 13.78,
    "shots": [
     {
      "id": "doom-01",
@@ -1754,7 +1754,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.36,
+     "dur": 6.89,
      "pick": "pix:35419"
     },
     {
@@ -1794,7 +1794,7 @@
   },
   {
    "scene": "supernova",
-   "duration": 27.53,
+   "duration": 29.68,
    "shots": [
     {
      "id": "supernova-01",
@@ -1821,7 +1821,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.78,
+     "dur": 8.39,
      "overlay": {
       "template": "lower-third",
       "cue": "next hundred thousand years",
@@ -1856,7 +1856,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.78,
+     "dur": 9.13,
      "overlay": {
       "template": "lower-third",
       "cue": "as bright as half the Moon",
@@ -1891,7 +1891,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 3.01,
+     "dur": 2.5,
      "pick": "pix:151858"
     },
     {
@@ -1933,7 +1933,7 @@
   },
   {
    "scene": "safe",
-   "duration": 12.23,
+   "duration": 11.09,
    "shots": [
     {
      "id": "safe-01",
@@ -1956,7 +1956,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 6.12,
+     "dur": 5.55,
      "overlay": {
       "template": "lower-third",
       "cue": "nothing to fear",
@@ -1995,7 +1995,7 @@
   },
   {
    "scene": "finale",
-   "duration": 56.7,
+   "duration": 50.24,
    "shots": [
     {
      "id": "finale-01",
@@ -2020,7 +2020,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.89,
+     "dur": 6.99,
      "grade": {
       "saturation": 0.85,
       "cool": 0.04
@@ -2050,7 +2050,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.89,
+     "dur": 6.99,
      "grade": {
       "saturation": 0.85,
       "cool": 0.04
@@ -2080,7 +2080,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 7.89,
+     "dur": 4.16,
      "grade": {
       "saturation": 0.85,
       "cool": 0.04
@@ -2110,7 +2110,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.26,
+     "dur": 10.15,
      "grade": {
       "saturation": 0.85,
       "cool": 0.04
@@ -2148,7 +2148,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.26,
+     "dur": 7.32,
      "grade": {
       "saturation": 0.85,
       "cool": 0.04
@@ -2178,7 +2178,7 @@
       "comet",
       "night clouds stars"
      ],
-     "dur": 8.26,
+     "dur": 7.32,
      "grade": {
       "saturation": 0.85,
       "cool": 0.04
