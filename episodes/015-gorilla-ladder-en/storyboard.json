@@ -5,13 +5,13 @@
  "scenes": [
   {
    "scene": "hook",
-   "duration": 15.91,
+   "duration": 16.26,
    "shots": [
     {
      "id": "hook-01",
      "type": "image",
      "motion": "push-in",
-     "dur": 7.96,
+     "dur": 8.14,
      "asset_id": "living_ladder_plain",
      "label": "SCHEMA"
     },
@@ -45,13 +45,13 @@
   },
   {
    "scene": "hook_question",
-   "duration": 32.87,
+   "duration": 26.92,
    "shots": [
     {
      "id": "hook_question-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.57,
+     "dur": 5.38,
      "source": "commons:File:Gorilla gorilla gorilla (Gorille des plaines de l'Ouest) - 458.jpg",
      "caption": "Western lowland gorilla",
      "overlay": {
@@ -78,7 +78,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 6.57,
+     "dur": 5.38,
      "overlay": {
       "template": "lower-third",
       "cue": "three times",
@@ -92,7 +92,7 @@
      "id": "hook_question-03",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 6.57,
+     "dur": 5.38,
      "source": "commons:File:N'Tami, Western Gorilla.jpg"
     },
     {
@@ -110,7 +110,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 6.57,
+     "dur": 5.38,
      "pick": "pix:128698"
     },
     {
@@ -135,7 +135,7 @@
   },
   {
    "scene": "safari",
-   "duration": 25.23,
+   "duration": 22.31,
    "shots": [
     {
      "id": "safari-01",
@@ -153,7 +153,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 6.07,
+     "dur": 5.37,
      "overlay": {
       "template": "ocean-map",
       "cue": "This story takes place",
@@ -185,7 +185,7 @@
      "id": "safari-02",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 6.07,
+     "dur": 5.37,
      "source": "commons:File:Lake and animals at Zoological Center of Tel Aviv-Ramat Gan.JPG",
      "caption": "Ramat Gan Safari",
      "overlay": {
@@ -213,7 +213,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 6.07,
+     "dur": 5.37,
      "pick": "pix:4104"
     },
     {
@@ -235,7 +235,7 @@
   },
   {
    "scene": "gorillas",
-   "duration": 37.28,
+   "duration": 34.36,
    "shots": [
     {
      "id": "gorillas-01",
@@ -254,7 +254,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 7.46,
+     "dur": 6.88,
      "overlay": {
       "template": "ocean-map",
       "cue": "In the wild",
@@ -309,7 +309,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 7.46,
+     "dur": 6.88,
      "overlay": {
       "template": "lower-third",
       "cue": "An adult gorilla weighs",
@@ -324,7 +324,7 @@
      "id": "gorillas-03",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 7.46,
+     "dur": 6.88,
      "source": "commons:File:Group of Western lowland gorillas in forest nest - DPLA - b3d4bec8de844fadb217a4a0b990a305.jpg",
      "caption": "Western lowland gorillas in the forest"
     },
@@ -332,7 +332,7 @@
      "id": "gorillas-04",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 7.46,
+     "dur": 6.88,
      "source": "commons:File:Mountain Gorilla on a tree, Volcanoes Park, Rwanda.jpg",
      "caption": "Mountain gorilla in a tree, Rwanda"
     },
@@ -356,7 +356,7 @@
   },
   {
    "scene": "sisters",
-   "duration": 22.58,
+   "duration": 22.03,
    "shots": [
     {
      "id": "sisters-01",
@@ -374,7 +374,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 7.53,
+     "dur": 7.35,
      "overlay": {
       "template": "lower-third",
       "cue": "Amelia and Lisha",
@@ -401,7 +401,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 7.53,
+     "dur": 7.35,
      "overlay": {
       "template": "lower-third",
       "cue": "not exactly friends",
@@ -431,7 +431,7 @@
   },
   {
    "scene": "tree",
-   "duration": 20.78,
+   "duration": 18.04,
    "shots": [
     {
      "id": "tree-01",
@@ -450,7 +450,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 5.76,
+     "dur": 5.0,
      "overlay": {
       "template": "lower-third",
       "cue": "In September",
@@ -477,7 +477,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 5.76,
+     "dur": 5.0,
      "pick": "pix:343366"
     },
     {
@@ -511,13 +511,13 @@
   },
   {
    "scene": "ladder",
-   "duration": 16.72,
+   "duration": 18.43,
    "shots": [
     {
      "id": "ladder-01",
      "type": "image",
      "motion": "none",
-     "dur": 8.36,
+     "dur": 9.22,
      "asset_id": "living_ladder",
      "label": "SCHEMA"
     },
@@ -542,7 +542,7 @@
   },
   {
    "scene": "three_times",
-   "duration": 20.34,
+   "duration": 14.35,
    "shots": [
     {
      "id": "three_times-01",
@@ -558,7 +558,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 2.73,
+     "dur": 2.5,
      "pick": "pix:49785"
     },
     {
@@ -575,7 +575,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 8.84,
+     "dur": 6.56,
      "overlay": {
       "template": "ocean-timeline",
       "cue": "The cameras",
@@ -611,13 +611,13 @@
   },
   {
    "scene": "offer",
-   "duration": 21.09,
+   "duration": 17.76,
    "shots": [
     {
      "id": "offer-01",
      "type": "image",
      "motion": "none",
-     "dur": 7.03,
+     "dur": 5.92,
      "asset_id": "living_ladder_2025",
      "label": "SCHEMA",
      "overlay": {
@@ -644,7 +644,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 7.03,
+     "dur": 5.92,
      "pick": "pix:164571"
     },
     {
@@ -666,13 +666,13 @@
   },
   {
    "scene": "sharing",
-   "duration": 23.16,
+   "duration": 23.51,
    "shots": [
     {
      "id": "sharing-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 8.66,
+     "dur": 9.05,
      "source": "commons:File:Two Western Lowland gorilla eating - DPLA - 7c8cdb8471e37e9f1e1cad586946e617.jpg",
      "overlay": {
       "template": "lower-third",
@@ -686,7 +686,7 @@
      "id": "sharing-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 7.25,
+     "dur": 7.1,
      "source": "commons:File:Western lowland gorilla (Gorilla gorilla gorilla) closeup eating.jpg",
      "overlay": {
       "template": "lower-third",
@@ -719,7 +719,7 @@
   },
   {
    "scene": "tool_or_partner",
-   "duration": 29.54,
+   "duration": 30.03,
    "shots": [
     {
      "id": "tool_or_partner-01",
@@ -736,14 +736,14 @@
       "jungle",
       "savanna"
      ],
-     "dur": 6.43,
+     "dur": 6.54,
      "pick": "pix:131811"
     },
     {
      "id": "tool_or_partner-02",
      "type": "image",
      "motion": "none",
-     "dur": 6.43,
+     "dur": 5.58,
      "asset_id": "tool_vs_team",
      "label": "SCHEMA"
     },
@@ -762,7 +762,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 8.34,
+     "dur": 9.44,
      "overlay": {
       "template": "lower-third",
       "cue": "Michael Levitzky",
@@ -784,13 +784,13 @@
   },
   {
    "scene": "underrated",
-   "duration": 20.43,
+   "duration": 17.01,
    "shots": [
     {
      "id": "underrated-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.81,
+     "dur": 5.67,
      "source": "commons:File:Profile of wild western lowland silverback gorilla.jpg",
      "focus_y": 0.45,
      "caption": "Wild western lowland gorilla"
@@ -809,7 +809,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 6.81,
+     "dur": 5.67,
      "pick": "pix:90029"
     },
     {
@@ -841,13 +841,13 @@
   },
   {
    "scene": "leah",
-   "duration": 37.86,
+   "duration": 40.85,
    "shots": [
     {
      "id": "leah-01",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 6.35,
+     "dur": 6.85,
      "source": "commons:File:Forest elephants (6841454698).jpg",
      "overlay": {
       "template": "ocean-map",
@@ -879,7 +879,7 @@
      "id": "leah-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.35,
+     "dur": 6.23,
      "source": "commons:File:African elephant, Mbeli-Bai, Republic of Congo (18320426684).jpg",
      "caption": "Mbeli Bai, Republic of the Congo · USFWS"
     },
@@ -887,7 +887,7 @@
      "id": "leah-03",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 8.39,
+     "dur": 9.68,
      "source": "commons:File:Gorilla tool use.png",
      "caption": "Leah tests the water with a stick · Breuer et al. 2005",
      "overlay": {
@@ -915,7 +915,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 8.39,
+     "dur": 9.05,
      "overlay": {
       "template": "lower-third",
       "cue": "A month and a half",
@@ -949,13 +949,13 @@
   },
   {
    "scene": "kohler",
-   "duration": 32.65,
+   "duration": 33.68,
    "shots": [
     {
      "id": "kohler-01",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 5.54,
+     "dur": 5.71,
      "source": "commons:File:Common chimpanzee (Pan troglodytes schweinfurthii) grooming Kibale.jpg",
      "caption": "Chimpanzee"
     },
@@ -963,7 +963,7 @@
      "id": "kohler-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.78,
+     "dur": 6.99,
      "source": "nasa:iss013e23272",
      "caption": "Tenerife from space · NASA",
      "overlay": {
@@ -979,7 +979,7 @@
      "id": "kohler-03",
      "type": "video",
      "source": "veo:kohler_crates",
-     "dur": 6.78,
+     "dur": 6.99,
      "veo": {
       "prompt": "A sunny dusty research yard on a subtropical island around 1915, wooden crates stacked unevenly under a bunch of bananas hanging high on a rope between two posts, a young chimpanzee carefully climbing the stacked crates, seen from a distance, warm faded early-film colours, no people, slow camera drift",
       "seconds": 7
@@ -989,7 +989,7 @@
      "id": "kohler-04",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 6.78,
+     "dur": 6.99,
      "source": "commons:File:Coast at Chinamada - Tenerife 04.jpg",
      "caption": "Tenerife",
      "overlay": {
@@ -1022,7 +1022,7 @@
   },
   {
    "scene": "rope",
-   "duration": 50.75,
+   "duration": 48.38,
    "shots": [
     {
      "id": "rope-01",
@@ -1040,7 +1040,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 7.0,
+     "dur": 5.94,
      "pick": "pix:127591"
     },
     {
@@ -1059,7 +1059,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 8.75,
+     "dur": 9.07,
      "overlay": {
       "template": "lower-third",
       "cue": "In two thousand six",
@@ -1074,7 +1074,7 @@
      "id": "rope-03",
      "type": "image",
      "motion": "none",
-     "dur": 8.75,
+     "dur": 8.34,
      "asset_id": "rope_task",
      "label": "SCHEMA"
     },
@@ -1082,7 +1082,7 @@
      "id": "rope-04",
      "type": "image",
      "motion": "none",
-     "dur": 8.75,
+     "dur": 8.34,
      "asset_id": "rope_partner",
      "label": "SCHEMA"
     },
@@ -1090,7 +1090,7 @@
      "id": "rope-05",
      "type": "image",
      "motion": "none",
-     "dur": 8.75,
+     "dur": 8.34,
      "asset_id": "rope_choice",
      "label": "SCHEMA"
     },
@@ -1105,13 +1105,13 @@
   },
   {
    "scene": "elephants",
-   "duration": 34.13,
+   "duration": 30.03,
    "shots": [
     {
      "id": "elephants-01",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 8.53,
+     "dur": 7.51,
      "source": "commons:File:Asian elephant walking in Tad Lo river at golden hour, Bolaven Plateau, Laos.jpg",
      "caption": "Asian elephant"
     },
@@ -1119,7 +1119,7 @@
      "id": "elephants-02",
      "type": "image",
      "motion": "none",
-     "dur": 8.53,
+     "dur": 9.82,
      "asset_id": "rope_elephants",
      "label": "SCHEMA",
      "overlay": {
@@ -1147,7 +1147,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 8.53,
+     "dur": 5.43,
      "overlay": {
       "template": "lower-third",
       "cue": "a clever trick",
@@ -1182,13 +1182,13 @@
   },
   {
    "scene": "caveats",
-   "duration": 24.68,
+   "duration": 23.17,
    "shots": [
     {
      "id": "caveats-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 8.52,
+     "dur": 8.0,
      "source": "commons:File:Gorilla gorilla gorilla - Loro Parque 01.jpg",
      "overlay": {
       "template": "lower-third",
@@ -1202,7 +1202,7 @@
      "id": "caveats-02",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 8.08,
+     "dur": 7.59,
      "source": "commons:File:Mountain gorilla (Gorilla beringei beringei) female eating root.jpg",
      "overlay": {
       "template": "lower-third",
@@ -1234,13 +1234,13 @@
   },
   {
    "scene": "finale",
-   "duration": 64.81,
+   "duration": 64.01,
    "shots": [
     {
      "id": "finale-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 7.2,
+     "dur": 7.11,
      "source": "commons:File:Western lowland gorilla passes behind silverback.jpg",
      "focus_y": 0.5
     },
@@ -1248,7 +1248,7 @@
      "id": "finale-02",
      "type": "image",
      "motion": "none",
-     "dur": 7.2,
+     "dur": 7.11,
      "asset_id": "living_ladder_team",
      "label": "SCHEMA"
     },
@@ -1267,7 +1267,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 7.2,
+     "dur": 5.67,
      "pick": "pix:164517"
     },
     {
@@ -1285,7 +1285,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 7.2,
+     "dur": 8.55,
      "overlay": {
       "template": "lower-third",
       "cue": "Professor Israel",
@@ -1300,7 +1300,7 @@
      "id": "finale-05",
      "type": "video",
      "source": "veo:savanna_team",
-     "dur": 7.2,
+     "dur": 7.11,
      "veo": {
       "prompt": "An African savanna about two million years ago at golden evening light, a lone acacia tree, a small group of early humans seen far away from behind near the tree, one helping another climb up to reach the branches, no faces visible, documentary style, slow camera drift",
       "seconds": 7
@@ -1310,14 +1310,14 @@
      "id": "finale-06",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 7.2,
+     "dur": 7.11,
      "source": "commons:File:Western Lowland silverback gorilla walking away - DPLA - 93f49d9f18df5827a9d0ba0a26dfff66.jpg"
     },
     {
      "id": "finale-07",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 7.2,
+     "dur": 7.11,
      "source": "commons:File:Mountain gorilla, 2-year-old, Mubare Group, Buhoma, Bwindi Impenetrable Forest, Uganda.jpg"
     },
     {
@@ -1335,7 +1335,7 @@
       "jungle",
       "savanna"
      ],
-     "dur": 7.2,
+     "dur": 7.11,
      "overlay": {
       "template": "lower-third",
       "cue": "Tell us in the comments",
