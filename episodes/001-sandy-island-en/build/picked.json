@@ -1,0 +1,2826 @@
+{
+ "version": 2,
+ "_comment": "English remake of 001 (2026-12-13): the reviewed picks/images of the Russian build (build/picked.json), texts translated, retimed by sb_retime.py.",
+ "assets": {
+  "whaler_1876": {
+   "label": "RECONSTRUCTION"
+  },
+  "ship_log_1876": {
+   "label": "RECONSTRUCTION"
+  },
+  "sextant_chronometer": {
+   "label": "RECONSTRUCTION"
+  },
+  "chart_1908": {
+   "label": "RECONSTRUCTION"
+  },
+  "agloe_map_1930s": {
+   "label": "RECONSTRUCTION"
+  },
+  "bermeja_chart": {
+   "label": "RECONSTRUCTION"
+  }
+ },
+ "scenes": [
+  {
+   "scene": "hook_map",
+   "duration": 18.25,
+   "shots": [
+    {
+     "id": "hook-map-01",
+     "type": "stock",
+     "dur": 4.56,
+     "query": "ocean waves aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-map",
+      "data": {
+       "center": [
+        -20.8,
+        162.4
+       ],
+       "span_km": 1100,
+       "points": [
+        {
+         "lat": -19.87,
+         "lon": 158.32,
+         "label": "Chesterfield"
+        },
+        {
+         "lat": -20.1,
+         "lon": 164.0,
+         "label": "New Caledonia"
+        }
+       ],
+       "title": "Coral Sea",
+       "marker": {
+        "lat": -19.22,
+        "lon": 159.93,
+        "label": "Sandy Island"
+       }
+      }
+     },
+     "pick": "pix:248156"
+    },
+    {
+     "id": "hook-map-02",
+     "type": "stock",
+     "dur": 4.56,
+     "query": "deep ocean blue water",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "25",
+       "unit": "km",
+       "label": "length of the island on the map"
+      }
+     },
+     "pick": "pix:304019"
+    },
+    {
+     "id": "hook-map-03",
+     "type": "stock",
+     "dur": 4.56,
+     "query": "sea horizon wide",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "1400",
+       "unit": "m",
+       "label": "depth under the keel"
+      }
+     },
+     "pick": "pix:42543"
+    },
+    {
+     "id": "hook-map-04",
+     "type": "stock",
+     "dur": "rest",
+     "query": "ocean surface sunlight",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "title-card",
+      "data": {
+       "title": "NO ISLAND",
+       "subtitle": "Coral Sea"
+      }
+     },
+     "pick": "pix:383541"
+    }
+   ]
+  },
+  {
+   "scene": "coral_sea",
+   "duration": 35.26,
+   "shots": [
+    {
+     "id": "coral-sea-01",
+     "type": "stock",
+     "dur": 8.14,
+     "query": "rough ocean waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "lower-third",
+      "data": {
+       "text": "CORAL SEA",
+       "sub": "Between Australia and New Caledonia"
+      }
+     },
+     "pick": "pix:224807"
+    },
+    {
+     "id": "coral-sea-02",
+     "type": "stock",
+     "dur": 9.49,
+     "query": "ocean waves blue",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "November 2012",
+         "label": "Island on maps and in scientific databases"
+        }
+       ]
+      }
+     },
+     "pick": "pix:114962"
+    },
+    {
+     "id": "coral-sea-03",
+     "type": "stock",
+     "dur": 9.49,
+     "query": "blue sea drone",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:33194"
+    },
+    {
+     "id": "coral-sea-04",
+     "type": "stock",
+     "dur": "rest",
+     "query": "ocean waves close up",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "136",
+       "unit": "years",
+       "label": "an error that lived on maps"
+      }
+     },
+     "pick": "pix:112722"
+    }
+   ]
+  },
+  {
+   "scene": "locator",
+   "duration": 14.95,
+   "shots": [
+    {
+     "id": "locator-01",
+     "type": "stock",
+     "dur": 4.98,
+     "query": "stormy sea aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-map",
+      "data": {
+       "center": [
+        -20.8,
+        162.4
+       ],
+       "span_km": 1100,
+       "points": [
+        {
+         "lat": -19.87,
+         "lon": 158.32,
+         "label": "Chesterfield"
+        },
+        {
+         "lat": -20.1,
+         "lon": 164.0,
+         "label": "New Caledonia"
+        }
+       ],
+       "title": "Australia — New Caledonia",
+       "marker": {
+        "lat": -19.22,
+        "lon": 159.93,
+        "label": "Sandy Island"
+       }
+      }
+     },
+     "pick": "pix:21175"
+    },
+    {
+     "id": "locator-02",
+     "type": "stock",
+     "dur": 4.98,
+     "query": "open ocean horizon",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-coords",
+      "data": {
+       "lat": "19.2° S",
+       "lon": "159.9° E",
+       "label": "Sandy Island"
+      }
+     },
+     "pick": "pix:286278"
+    },
+    {
+     "id": "locator-03",
+     "type": "stock",
+     "dur": "rest",
+     "query": "sea waves sunset",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "400+",
+       "unit": "km",
+       "label": "northwest of New Caledonia"
+      }
+     },
+     "pick": "pix:18853"
+    }
+   ]
+  },
+  {
+   "scene": "black_polygon",
+   "duration": 26.19,
+   "shots": [
+    {
+     "id": "black-polygon-01",
+     "type": "stock",
+     "dur": 5.82,
+     "query": "deep blue water aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-map",
+      "data": {
+       "center": [
+        -20.8,
+        162.4
+       ],
+       "span_km": 1100,
+       "points": [
+        {
+         "lat": -19.87,
+         "lon": 158.32,
+         "label": "Chesterfield"
+        },
+        {
+         "lat": -20.1,
+         "lon": 164.0,
+         "label": "New Caledonia"
+        }
+       ],
+       "title": "Coral Sea",
+       "marker": {
+        "lat": -19.22,
+        "lon": 159.93,
+        "label": "Sandy Island"
+       }
+      }
+     },
+     "pick": "pix:16160"
+    },
+    {
+     "id": "black-polygon-02",
+     "type": "stock",
+     "dur": 4.85,
+     "query": "dark sea waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:374783"
+    },
+    {
+     "id": "black-polygon-03",
+     "type": "stock",
+     "dur": 5.82,
+     "query": "calm sea horizon",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:306155"
+    },
+    {
+     "id": "black-polygon-04",
+     "type": "stock",
+     "dur": 4.85,
+     "query": "dark ocean waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "2012",
+       "label": "a black shape on the digital map",
+       "group": false
+      }
+     },
+     "pick": "pix:21174"
+    },
+    {
+     "id": "black-polygon-05",
+     "type": "stock",
+     "dur": "rest",
+     "query": "ocean aerial view",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:13864"
+    }
+   ]
+  },
+  {
+   "scene": "whaler",
+   "duration": 26.17,
+   "shots": [
+    {
+     "id": "whaler-01",
+     "type": "image",
+     "dur": 5.41,
+     "asset_id": "whaler_1876"
+    },
+    {
+     "id": "whaler-02",
+     "type": "stock",
+     "dur": 5.41,
+     "query": "ocean sunset clouds",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "1876",
+         "label": "Whaling ship Velocity · Coral Sea"
+        }
+       ]
+      }
+     },
+     "pick": "pix:250805"
+    },
+    {
+     "id": "whaler-03",
+     "type": "image",
+     "dur": 5.41,
+     "asset_id": "ship_log_1876"
+    },
+    {
+     "id": "whaler-04",
+     "type": "stock",
+     "dur": 5.41,
+     "query": "sea storm waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "Sandy islets",
+       "label": "and breakers · the crew's report"
+      }
+     },
+     "pick": "pix:71122"
+    },
+    {
+     "id": "whaler-05",
+     "type": "stock",
+     "dur": "rest",
+     "query": "ocean waves drone",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:186362"
+    }
+   ]
+  },
+  {
+   "scene": "chart_1908",
+   "duration": 31.35,
+   "shots": [
+    {
+     "id": "chart-1908-01",
+     "type": "stock",
+     "dur": 5.7,
+     "query": "sea surface aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "After 1876",
+         "label": "Australian naval directory"
+        }
+       ]
+      }
+     },
+     "pick": "pix:220593"
+    },
+    {
+     "id": "chart-1908-02",
+     "type": "image",
+     "dur": 5.7,
+     "asset_id": "chart_1908"
+    },
+    {
+     "id": "chart-1908-03",
+     "type": "stock",
+     "dur": 5.7,
+     "query": "sea waves aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "1908",
+         "label": "British Admiralty chart"
+        }
+       ]
+      }
+     },
+     "pick": "pix:374784"
+    },
+    {
+     "id": "chart-1908-04",
+     "type": "stock",
+     "dur": 4.75,
+     "query": "ocean horizon clouds",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-map",
+      "data": {
+       "center": [
+        -20.8,
+        162.4
+       ],
+       "span_km": 1100,
+       "points": [
+        {
+         "lat": -19.87,
+         "lon": 158.32,
+         "label": "Chesterfield"
+        },
+        {
+         "lat": -20.1,
+         "lon": 164.0,
+         "label": "New Caledonia"
+        }
+       ],
+       "title": "Coral Sea",
+       "marker": {
+        "lat": -19.22,
+        "lon": 159.93,
+        "label": "Sandy Island"
+       }
+      }
+     },
+     "pick": "pix:25665"
+    },
+    {
+     "id": "chart-1908-05",
+     "type": "stock",
+     "dur": 4.75,
+     "query": "blue ocean ripples",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "Then",
+         "label": "The Times maps, National Geographic Society maps"
+        }
+       ]
+      }
+     },
+     "pick": "pix:375341"
+    },
+    {
+     "id": "chart-1908-06",
+     "type": "stock",
+     "dur": "rest",
+     "query": "ocean drone overhead",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "20th century",
+         "label": "The island is copied from map to map"
+        }
+       ]
+      }
+     },
+     "pick": "pix:215484"
+    }
+   ]
+  },
+  {
+   "scene": "existence_doubtful",
+   "duration": 10.37,
+   "shots": [
+    {
+     "id": "existence-doubtful-01",
+     "type": "stock",
+     "dur": 3.7,
+     "query": "sea foam waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "E.D.",
+       "label": "Existence Doubtful"
+      }
+     },
+     "pick": "pix:92578"
+    },
+    {
+     "id": "existence-doubtful-02",
+     "type": "stock",
+     "dur": 3.7,
+     "query": "ocean waves slow motion",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "EXISTENCE",
+       "label": "DOUBTFUL"
+      }
+     },
+     "pick": "pix:261473"
+    },
+    {
+     "id": "existence-doubtful-03",
+     "type": "stock",
+     "dur": "rest",
+     "query": "deep sea surface",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-map",
+      "data": {
+       "center": [
+        -20.8,
+        162.4
+       ],
+       "span_km": 1100,
+       "points": [
+        {
+         "lat": -19.87,
+         "lon": 158.32,
+         "label": "Chesterfield"
+        },
+        {
+         "lat": -20.1,
+         "lon": 164.0,
+         "label": "New Caledonia"
+        }
+       ],
+       "title": "Coral Sea",
+       "marker": {
+        "lat": -19.22,
+        "lon": 159.93,
+        "label": "Sandy Island"
+       }
+      }
+     },
+     "pick": "pix:7337"
+    }
+   ]
+  },
+  {
+   "scene": "timeline_removed",
+   "duration": 28.4,
+   "shots": [
+    {
+     "id": "timeline-removed-01",
+     "type": "stock",
+     "dur": 5.68,
+     "query": "ocean sunset aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "1974",
+         "label": "French Hydrographic Service removes Sandy Island"
+        }
+       ]
+      }
+     },
+     "pick": "pix:219191"
+    },
+    {
+     "id": "timeline-removed-02",
+     "type": "stock",
+     "dur": 5.68,
+     "query": "ocean wave spray",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "1985",
+         "label": "Australian Hydrographic Service removes Sandy Island"
+        }
+       ]
+      }
+     },
+     "pick": "pix:65504"
+    },
+    {
+     "id": "timeline-removed-03",
+     "type": "stock",
+     "dur": 5.68,
+     "query": "sea horizon dusk",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": [
+        1500,
+        2000
+       ],
+       "unit": "m",
+       "label": "depths in the area",
+       "suffix": "+"
+      }
+     },
+     "pick": "pix:91773"
+    },
+    {
+     "id": "timeline-removed-04",
+     "type": "stock",
+     "dur": 5.68,
+     "query": "ocean water surface",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:233867"
+    },
+    {
+     "id": "timeline-removed-05",
+     "type": "stock",
+     "dur": "rest",
+     "query": "sea aerial drone",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "After 1985",
+         "label": "The error lives on in other maps"
+        }
+       ]
+      }
+     },
+     "pick": "pix:211748"
+    }
+   ]
+  },
+  {
+   "scene": "digital",
+   "duration": 42.39,
+   "shots": [
+    {
+     "id": "digital-01",
+     "type": "stock",
+     "dur": 7.48,
+     "query": "ocean water closeup",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "Late 20th century",
+         "label": "Paper charts are turned into digital data"
+        }
+       ]
+      }
+     },
+     "pick": "pix:356593"
+    },
+    {
+     "id": "digital-02",
+     "type": "stock",
+     "dur": 7.48,
+     "query": "sea waves morning",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-map",
+      "data": {
+       "center": [
+        -20.8,
+        162.4
+       ],
+       "span_km": 1100,
+       "points": [
+        {
+         "lat": -19.87,
+         "lon": 158.32,
+         "label": "Chesterfield"
+        },
+        {
+         "lat": -20.1,
+         "lon": 164.0,
+         "label": "New Caledonia"
+        }
+       ],
+       "title": "Coral Sea",
+       "marker": {
+        "lat": -19.22,
+        "lon": 159.93,
+        "label": "Sandy Island"
+       },
+       "note": "World Vector Shoreline (US digital coastline database)"
+      }
+     },
+     "pick": "pix:240014"
+    },
+    {
+     "id": "digital-03",
+     "type": "stock",
+     "dur": 7.48,
+     "query": "storm waves aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:43452"
+    },
+    {
+     "id": "digital-04",
+     "type": "stock",
+     "dur": 7.48,
+     "query": "ocean swell",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:153976"
+    },
+    {
+     "id": "digital-05",
+     "type": "stock",
+     "dur": 6.23,
+     "query": "open sea sunrise",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "LAND",
+       "label": "in the digital database"
+      }
+     },
+     "pick": "pix:238507"
+    },
+    {
+     "id": "digital-06",
+     "type": "stock",
+     "dur": "rest",
+     "query": "deep ocean aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:42001"
+    }
+   ]
+  },
+  {
+   "scene": "voyage",
+   "duration": 28.89,
+   "shots": [
+    {
+     "id": "voyage-01",
+     "type": "stock",
+     "dur": 5.98,
+     "query": "sea waves horizon",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "October 2012",
+         "label": "Research vessel Southern Surveyor"
+        }
+       ]
+      }
+     },
+     "pick": "pix:87211"
+    },
+    {
+     "id": "voyage-02",
+     "type": "stock",
+     "dur": 5.98,
+     "query": "ocean blue sunlight",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "lower-third",
+      "data": {
+       "text": "Maria Seton",
+       "sub": "Geophysicist · University of Sydney"
+      }
+     },
+     "pick": "pix:353265"
+    },
+    {
+     "id": "voyage-03",
+     "type": "stock",
+     "dur": 5.98,
+     "query": "ocean waves aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:92563"
+    },
+    {
+     "id": "voyage-04",
+     "type": "stock",
+     "dur": 5.98,
+     "query": "deep ocean blue water",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:41646"
+    },
+    {
+     "id": "voyage-05",
+     "type": "stock",
+     "dur": "rest",
+     "query": "sea horizon wide",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "THE TEST",
+       "label": "a course straight through the island"
+      }
+     },
+     "pick": "pix:89614"
+    }
+   ]
+  },
+  {
+   "scene": "depth_profile",
+   "duration": 15.43,
+   "shots": [
+    {
+     "id": "depth-profile-01",
+     "type": "stock",
+     "dur": 5.79,
+     "query": "ocean surface sunlight",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": ">1400",
+       "unit": "m",
+       "label": "depth by echo sounder"
+      }
+     },
+     "pick": "pix:221871"
+    },
+    {
+     "id": "depth-profile-02",
+     "type": "stock",
+     "dur": 4.82,
+     "query": "rough ocean waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:267503"
+    },
+    {
+     "id": "depth-profile-03",
+     "type": "stock",
+     "dur": "rest",
+     "query": "deep ocean waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:264968"
+    }
+   ]
+  },
+  {
+   "scene": "news",
+   "duration": 14.57,
+   "shots": [
+    {
+     "id": "news-01",
+     "type": "stock",
+     "dur": 3.64,
+     "query": "blue sea drone",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "November 2012",
+         "label": "Scientists report a phantom island"
+        }
+       ]
+      }
+     },
+     "pick": "pix:258202"
+    },
+    {
+     "id": "news-02",
+     "type": "stock",
+     "dur": 3.64,
+     "query": "ocean waves close up",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "“ISLAND”",
+       "label": "is not actually there"
+      }
+     },
+     "pick": "pix:261051"
+    },
+    {
+     "id": "news-03",
+     "type": "stock",
+     "dur": 3.64,
+     "query": "stormy sea aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "Within a week",
+         "label": "The Velocity's 1876 report is found"
+        }
+       ]
+      }
+     },
+     "pick": "pix:3325"
+    },
+    {
+     "id": "news-04",
+     "type": "stock",
+     "dur": "rest",
+     "query": "open ocean horizon",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "Within a week",
+         "label": "The 1908 Admiralty chart is found"
+        }
+       ]
+      }
+     },
+     "pick": "pix:22713"
+    }
+   ]
+  },
+  {
+   "scene": "polygon_gone",
+   "duration": 16.09,
+   "shots": [
+    {
+     "id": "polygon-gone-01",
+     "type": "stock",
+     "dur": 5.03,
+     "query": "sea waves sunset",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:74637"
+    },
+    {
+     "id": "polygon-gone-02",
+     "type": "stock",
+     "dur": 5.03,
+     "query": "deep blue water aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "Within days",
+         "label": "Google removes the island from its maps"
+        }
+       ]
+      }
+     },
+     "pick": "pix:224809"
+    },
+    {
+     "id": "polygon-gone-03",
+     "type": "stock",
+     "dur": "rest",
+     "query": "calm ocean water",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "136",
+       "unit": "years",
+       "label": "of a map error"
+      }
+     },
+     "pick": "pix:238505"
+    }
+   ]
+  },
+  {
+   "scene": "agloe",
+   "duration": 31.37,
+   "shots": [
+    {
+     "id": "agloe-01",
+     "type": "image",
+     "dur": 5.54,
+     "asset_id": "agloe_map_1930s"
+    },
+    {
+     "id": "agloe-02",
+     "type": "stock",
+     "dur": 5.54,
+     "query": "calm sea horizon",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "1930s",
+         "label": "Agloe is added to a map of New York State"
+        }
+       ]
+      }
+     },
+     "pick": "pix:228088"
+    },
+    {
+     "id": "agloe-03",
+     "type": "stock",
+     "dur": 5.54,
+     "query": "dark ocean waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "AGLOE",
+       "label": "a made-up town — a trap for copiers"
+      }
+     },
+     "pick": "pix:284518"
+    },
+    {
+     "id": "agloe-04",
+     "type": "stock",
+     "dur": 5.54,
+     "query": "blue sea aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:212057"
+    },
+    {
+     "id": "agloe-05",
+     "type": "stock",
+     "dur": 4.61,
+     "query": "ocean sunset clouds",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:134824"
+    },
+    {
+     "id": "agloe-06",
+     "type": "stock",
+     "dur": "rest",
+     "query": "sea storm waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "THE MAP",
+       "label": "changed reality"
+      }
+     },
+     "pick": "pix:228697"
+    }
+   ]
+  },
+  {
+   "scene": "bermeja",
+   "duration": 21.12,
+   "shots": [
+    {
+     "id": "bermeja-01",
+     "type": "image",
+     "dur": 5.28,
+     "asset_id": "bermeja_chart",
+     "motion": "none",
+     "overlay": {
+      "template": "image-pin",
+      "data": {
+       "x": 920,
+       "y": 540,
+       "text": "Bermeja — on maps for centuries, not found in 2009"
+      }
+     }
+    },
+    {
+     "id": "bermeja-02",
+     "type": "stock",
+     "dur": 5.28,
+     "query": "ocean waves drone",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-map",
+      "data": {
+       "title": "Gulf of Mexico",
+       "center": [
+        24.0,
+        -90.0
+       ],
+       "span_km": 1500,
+       "marker": {
+        "lat": 22.55,
+        "lon": -91.37,
+        "label": "Bermeja"
+       }
+      }
+     },
+     "pick": "pix:277109"
+    },
+    {
+     "id": "bermeja-03",
+     "type": "stock",
+     "dur": 5.28,
+     "query": "sea surface aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "2009",
+         "label": "An expedition finds no island"
+        }
+       ]
+      }
+     },
+     "pick": "pix:364250"
+    },
+    {
+     "id": "bermeja-04",
+     "type": "stock",
+     "dur": "rest",
+     "query": "gulf sea waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "BORDERS AND OIL",
+       "label": "why the island mattered"
+      }
+     },
+     "pick": "pix:230029"
+    }
+   ]
+  },
+  {
+   "scene": "navigation",
+   "duration": 46.26,
+   "shots": [
+    {
+     "id": "navigation-01",
+     "type": "stock",
+     "dur": 6.35,
+     "query": "ocean horizon clouds",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "1876",
+       "label": "How did sailors find their position?",
+       "group": false
+      }
+     },
+     "pick": "pix:159363"
+    },
+    {
+     "id": "navigation-02",
+     "type": "image",
+     "dur": 6.35,
+     "asset_id": "sextant_chronometer"
+    },
+    {
+     "id": "navigation-03",
+     "type": "stock",
+     "dur": 6.35,
+     "query": "blue ocean ripples",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "1",
+       "unit": "minute",
+       "label": "error of the ship's clock"
+      }
+     },
+     "pick": "pix:375342"
+    },
+    {
+     "id": "navigation-04",
+     "type": "stock",
+     "dur": 6.35,
+     "query": "ocean drone overhead",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "≈26",
+       "unit": "km",
+       "label": "east–west shift from a 1-minute clock error"
+      }
+     },
+     "pick": "pix:221863"
+    },
+    {
+     "id": "navigation-05",
+     "type": "stock",
+     "dur": 6.35,
+     "query": "sea foam waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:207679"
+    },
+    {
+     "id": "navigation-06",
+     "type": "stock",
+     "dur": 5.44,
+     "query": "ocean waves slow motion",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-map",
+      "data": {
+       "title": "Bampton Reefs",
+       "center": [
+        -19.6,
+        159.5
+       ],
+       "span_km": 400,
+       "marker": {
+        "lat": -19.1,
+        "lon": 158.6,
+        "label": "Bampton Reefs"
+       },
+       "note": "a possible source of the sighting"
+      }
+     },
+     "pick": "pix:135763"
+    },
+    {
+     "id": "navigation-07",
+     "type": "stock",
+     "dur": 4.54,
+     "query": "deep sea surface",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:84949"
+    },
+    {
+     "id": "navigation-08",
+     "type": "stock",
+     "dur": "rest",
+     "query": "ocean sunset aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "After 1876",
+         "label": "A possible error is copied onto charts"
+        }
+       ]
+      }
+     },
+     "pick": "pix:226534"
+    }
+   ]
+  },
+  {
+   "scene": "pumice",
+   "duration": 20.63,
+   "shots": [
+    {
+     "id": "pumice-01",
+     "type": "stock",
+     "dur": 6.88,
+     "query": "ocean wave spray",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "PUMICE",
+       "label": "porous volcanic stone"
+      }
+     },
+     "pick": "pix:94166"
+    },
+    {
+     "id": "pumice-02",
+     "type": "stock",
+     "dur": 6.88,
+     "query": "sea horizon dusk",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "pick": "pix:204607"
+    },
+    {
+     "id": "pumice-03",
+     "type": "stock",
+     "dur": "rest",
+     "query": "ocean surface waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "FLOATING FIELD",
+       "label": "looks like a sandbank from afar"
+      }
+     },
+     "pick": "pix:20452"
+    }
+   ]
+  },
+  {
+   "scene": "pumice_scale",
+   "duration": 35.03,
+   "shots": [
+    {
+     "id": "pumice-scale-01",
+     "type": "stock",
+     "dur": 7.01,
+     "query": "ocean aerial",
+     "queries": [
+      "ocean",
+      "sea",
+      "open sea",
+      "ocean drone"
+     ],
+     "note": "PLACEHOLDER: NASA image 78863 (Gavre pumice raft) cannot be fetched - the old Earth Observatory page is gone. Restore type external-image + asset nasa_havre_2012 once a real URL/file exists.",
+     "pick": "pix:126908"
+    },
+    {
+     "id": "pumice-scale-02",
+     "type": "stock",
+     "dur": 7.01,
+     "query": "open sea aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-compare",
+      "data": {
+       "a": {
+        "label": "Havre pumice raft, 2012",
+        "w": 463,
+        "h": 55
+       },
+       "b": {
+        "label": "Sandy Island",
+        "w": 25,
+        "h": 5
+       },
+       "unit": "km"
+      }
+     },
+     "pick": "pix:217836"
+    },
+    {
+     "id": "pumice-scale-03",
+     "type": "stock",
+     "dur": 7.01,
+     "query": "ocean water closeup",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "2012",
+         "label": "Havre undersea volcano · pumice raft"
+        }
+       ]
+      }
+     },
+     "pick": "pix:309411"
+    },
+    {
+     "id": "pumice-scale-04",
+     "type": "stock",
+     "dur": 7.01,
+     "query": "sea waves morning",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "2001–2002",
+         "label": "Pumice from Tonga drifts close by"
+        }
+       ]
+      }
+     },
+     "pick": "pix:294101"
+    },
+    {
+     "id": "pumice-scale-05",
+     "type": "stock",
+     "dur": "rest",
+     "query": "storm waves aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "20",
+       "unit": "km",
+       "label": "from the reported Sandy Island"
+      }
+     },
+     "pick": "pix:284520"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 37.77,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "dur": 7.07,
+     "query": "ocean evening waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "THE MAP",
+       "label": "is a story about the world, not the world"
+      }
+     },
+     "pick": "pix:79086"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "dur": 7.07,
+     "query": "open sea sunrise",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-timeline",
+      "data": {
+       "events": [
+        {
+         "date": "1876–2012",
+         "label": "136 years of a copied error"
+        }
+       ]
+      }
+     },
+     "pick": "pix:277116"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "dur": 7.07,
+     "query": "deep ocean aerial",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-fact",
+      "data": {
+       "value": "HOW MANY MORE?",
+       "label": "places on maps don't exist?"
+      }
+     },
+     "pick": "pix:349452"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "dur": 6.06,
+     "query": "ocean sunset",
+     "queries": [
+      "sunset sea",
+      "sunset waves",
+      "ocean sunset horizon",
+      "ocean sunset horizon",
+      "sea sunset"
+     ],
+     "pick": "pix:167889"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "dur": 5.05,
+     "query": "sunset sea waves",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "ocean-map",
+      "data": {
+       "title": "Tanzania",
+       "center": [
+        -5.0,
+        35.0
+       ],
+       "span_km": 1000,
+       "marker": {
+        "lat": -2.4,
+        "lon": 36.0,
+        "label": "Lake Natron"
+       },
+       "note": "Caustic water and salt crust"
+      }
+     },
+     "pick": "pix:287634"
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "dur": "rest",
+     "query": "ocean sunset horizon",
+     "queries": [
+      "ocean waves",
+      "sea waves",
+      "blue ocean",
+      "ocean",
+      "sea",
+      "ocean aerial",
+      "sea horizon",
+      "ocean sunset",
+      "open sea",
+      "storm waves",
+      "calm sea",
+      "deep blue sea",
+      "ocean swell",
+      "sea surface",
+      "ocean drone"
+     ],
+     "overlay": {
+      "template": "title-card",
+      "data": {
+       "title": "FILM OF DREAM",
+       "subtitle": "Next story — Lake Natron"
+      }
+     },
+     "pick": "pix:212825"
+    }
+   ]
+  }
+ ]
+}
