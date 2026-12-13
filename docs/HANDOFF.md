@@ -33,7 +33,7 @@
   **012-en build e2ed39e was made before this fix** (its shots.json has «РЕКОНСТРУКЦИЯ») — rebuild it before (or instead of) uploading.
   `stock2 fetch` now lists all refused picks in one error (#163).
 - Review (frame sheets every 2 s, build 3): no Russian text in frame or on the thumbnail («IT GLOWS», «4,000 m»), no faces close (two
-  figures from behind in the night-search reconstruction 2:06), no logos; subscribe #1 ≈0:35, #2 in the finale.
+  figures from behind in the night-search reconstruction 2:06), no logos; subscribe #1 at 0:36, #2 at 8:15.
   Known small things: moon/night-sky stock in several places (as in 013); Monument-Valley-like buttes 7:26; dark clips 0:38–0:42, 3:36.
   ASR: «Salar de Ascotán» → «saladuriscotin» (1:18 etc.), «Ollagüe» → «olig» (3:32), «Brachistosternus» → «brachystostornus» — please listen.
 
