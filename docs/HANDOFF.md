@@ -1,5 +1,23 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 002-en (English remake of 002 «Lake Natron») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/h_I-n-MWSyA** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/002-lake-natron-en`.
+  Title: «This Lake “Turns Birds to Stone”. The Truth About Lake Natron Is Even Stranger». Uploaded by `upload-built.yml`
+  (run 49126001022) from the reviewed build run **49123125235** (exactly the reviewed file). **Length 8:15** (1398 words,
+  en-US-AndrewNeural). Russian 002 (https://youtu.be/jEnvVmabWZk) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 002 fact table, re-checked 2026-12-13 against Live Science,
+  NBC, Smithsonian and Colossal (see `script.md` header). Subscribe #1 added after the hook question (Russian 002 had only the final call):
+  word «subscribe» at 0:38; #2 at 8:12. Small changes from the Russian: heat overlay now NBC's «106 °F · 41 °C»; Egypt overlay «natron:
+  mostly sodium carbonate» (was «=»); threat scene names NBC's «proposed hydroelectric plant» instead of «dams»; Brandt's own words
+  «alive again in death» and the book title «Across the Ravaged Land».
+- Pictures: the same 82 reviewed Pixabay picks and 2 code maps (no photos, no reconstructions, **$0**); all overlays/map labels in English,
+  `sb_retime.py` + chemistry shots set by hand (pH timeline needed both cues inside one shot). One build, no fixes needed.
+- Review (frame sheets every 2 s): no Cyrillic in any frame, in shots.json, in the description or on the thumbnail («TURNED / TO STONE?»).
+  Known small things are the same as in the Russian 002 (flamingos from parks/zoos, salt lakes of other countries without captions,
+  fish scene without tilapia footage, a green gorge and a waterfall in the threat scene). ASR: Brandt → «brand/brant», Ol Doinyo Lengai →
+  «oel doinyolngi», Ewaso Ng'iro → «iweso ngairo», haloarchaea → «halorchaea» — please listen; the rest are numbers.
+- Remakes status: 002–017 done; left: 001.
+
 ## Episode 003-en (English remake of 003 «Doggerland») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/Wceq1fQgOsg** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/003-doggerland-en`.
   Title: «Fishermen Pulled a Lump of Swamp From the North Sea. Inside Was a Lost Country». Uploaded by `upload-built.yml`
