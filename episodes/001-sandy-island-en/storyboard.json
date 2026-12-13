@@ -24,12 +24,12 @@
  "scenes": [
   {
    "scene": "hook_map",
-   "duration": 16,
+   "duration": 18.25,
    "shots": [
     {
      "id": "hook-map-01",
      "type": "stock",
-     "dur": 4,
+     "dur": 4.56,
      "query": "ocean waves aerial",
      "queries": [
       "ocean waves",
@@ -81,7 +81,7 @@
     {
      "id": "hook-map-02",
      "type": "stock",
-     "dur": 4,
+     "dur": 4.56,
      "query": "deep ocean blue water",
      "queries": [
       "ocean waves",
@@ -113,7 +113,7 @@
     {
      "id": "hook-map-03",
      "type": "stock",
-     "dur": 4,
+     "dur": 4.56,
      "query": "sea horizon wide",
      "queries": [
       "ocean waves",
@@ -145,7 +145,7 @@
     {
      "id": "hook-map-04",
      "type": "stock",
-     "dur": 4,
+     "dur": "rest",
      "query": "ocean surface sunlight",
      "queries": [
       "ocean waves",
@@ -177,12 +177,12 @@
   },
   {
    "scene": "coral_sea",
-   "duration": 26,
+   "duration": 35.26,
    "shots": [
     {
      "id": "coral-sea-01",
      "type": "stock",
-     "dur": 6,
+     "dur": 8.14,
      "query": "rough ocean waves",
      "queries": [
       "ocean waves",
@@ -213,7 +213,7 @@
     {
      "id": "coral-sea-02",
      "type": "stock",
-     "dur": 7,
+     "dur": 9.49,
      "query": "ocean waves blue",
      "queries": [
       "ocean waves",
@@ -248,7 +248,7 @@
     {
      "id": "coral-sea-03",
      "type": "stock",
-     "dur": 7,
+     "dur": 9.49,
      "query": "blue sea drone",
      "queries": [
       "ocean waves",
@@ -272,7 +272,7 @@
     {
      "id": "coral-sea-04",
      "type": "stock",
-     "dur": 6,
+     "dur": "rest",
      "query": "ocean waves close up",
      "queries": [
       "ocean waves",
@@ -305,12 +305,12 @@
   },
   {
    "scene": "locator",
-   "duration": 15,
+   "duration": 14.95,
    "shots": [
     {
      "id": "locator-01",
      "type": "stock",
-     "dur": 5,
+     "dur": 4.98,
      "query": "stormy sea aerial",
      "queries": [
       "ocean waves",
@@ -362,7 +362,7 @@
     {
      "id": "locator-02",
      "type": "stock",
-     "dur": 5,
+     "dur": 4.98,
      "query": "open ocean horizon",
      "queries": [
       "ocean waves",
@@ -394,7 +394,7 @@
     {
      "id": "locator-03",
      "type": "stock",
-     "dur": 5,
+     "dur": "rest",
      "query": "sea waves sunset",
      "queries": [
       "ocean waves",
@@ -427,12 +427,12 @@
   },
   {
    "scene": "black_polygon",
-   "duration": 27,
+   "duration": 26.19,
    "shots": [
     {
      "id": "black-polygon-01",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.82,
      "query": "deep blue water aerial",
      "queries": [
       "ocean waves",
@@ -484,7 +484,7 @@
     {
      "id": "black-polygon-02",
      "type": "stock",
-     "dur": 5,
+     "dur": 4.85,
      "query": "dark sea waves",
      "queries": [
       "ocean waves",
@@ -508,7 +508,7 @@
     {
      "id": "black-polygon-03",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.82,
      "query": "calm sea horizon",
      "queries": [
       "ocean waves",
@@ -532,7 +532,7 @@
     {
      "id": "black-polygon-04",
      "type": "stock",
-     "dur": 5,
+     "dur": 4.85,
      "query": "dark ocean waves",
      "queries": [
       "ocean waves",
@@ -564,7 +564,7 @@
     {
      "id": "black-polygon-05",
      "type": "stock",
-     "dur": 5,
+     "dur": "rest",
      "query": "ocean aerial view",
      "queries": [
       "ocean waves",
@@ -589,18 +589,18 @@
   },
   {
    "scene": "whaler",
-   "duration": 29,
+   "duration": 26.17,
    "shots": [
     {
      "id": "whaler-01",
      "type": "image",
-     "dur": 6,
+     "dur": 5.41,
      "asset_id": "whaler_1876"
     },
     {
      "id": "whaler-02",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.41,
      "query": "ocean sunset clouds",
      "queries": [
       "ocean waves",
@@ -635,13 +635,13 @@
     {
      "id": "whaler-03",
      "type": "image",
-     "dur": 6,
+     "dur": 5.41,
      "asset_id": "ship_log_1876"
     },
     {
      "id": "whaler-04",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.41,
      "query": "sea storm waves",
      "queries": [
       "ocean waves",
@@ -672,7 +672,7 @@
     {
      "id": "whaler-05",
      "type": "stock",
-     "dur": 5,
+     "dur": "rest",
      "query": "ocean waves drone",
      "queries": [
       "ocean waves",
@@ -697,12 +697,12 @@
   },
   {
    "scene": "chart_1908",
-   "duration": 33,
+   "duration": 31.35,
    "shots": [
     {
      "id": "chart-1908-01",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.7,
      "query": "sea surface aerial",
      "queries": [
       "ocean waves",
@@ -737,13 +737,13 @@
     {
      "id": "chart-1908-02",
      "type": "image",
-     "dur": 6,
+     "dur": 5.7,
      "asset_id": "chart_1908"
     },
     {
      "id": "chart-1908-03",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.7,
      "query": "sea waves aerial",
      "queries": [
       "ocean waves",
@@ -778,7 +778,7 @@
     {
      "id": "chart-1908-04",
      "type": "stock",
-     "dur": 5,
+     "dur": 4.75,
      "query": "ocean horizon clouds",
      "queries": [
       "ocean waves",
@@ -830,7 +830,7 @@
     {
      "id": "chart-1908-05",
      "type": "stock",
-     "dur": 5,
+     "dur": 4.75,
      "query": "blue ocean ripples",
      "queries": [
       "ocean waves",
@@ -865,7 +865,7 @@
     {
      "id": "chart-1908-06",
      "type": "stock",
-     "dur": 5,
+     "dur": "rest",
      "query": "ocean drone overhead",
      "queries": [
       "ocean waves",
@@ -901,12 +901,12 @@
   },
   {
    "scene": "existence_doubtful",
-   "duration": 14,
+   "duration": 10.37,
    "shots": [
     {
      "id": "existence-doubtful-01",
      "type": "stock",
-     "dur": 5,
+     "dur": 3.7,
      "query": "sea foam waves",
      "queries": [
       "ocean waves",
@@ -937,7 +937,7 @@
     {
      "id": "existence-doubtful-02",
      "type": "stock",
-     "dur": 5,
+     "dur": 3.7,
      "query": "ocean waves slow motion",
      "queries": [
       "ocean waves",
@@ -968,7 +968,7 @@
     {
      "id": "existence-doubtful-03",
      "type": "stock",
-     "dur": 4,
+     "dur": "rest",
      "query": "deep sea surface",
      "queries": [
       "ocean waves",
@@ -1021,12 +1021,12 @@
   },
   {
    "scene": "timeline_removed",
-   "duration": 30,
+   "duration": 28.4,
    "shots": [
     {
      "id": "timeline-removed-01",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.68,
      "query": "ocean sunset aerial",
      "queries": [
       "ocean waves",
@@ -1061,7 +1061,7 @@
     {
      "id": "timeline-removed-02",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.68,
      "query": "ocean wave spray",
      "queries": [
       "ocean waves",
@@ -1096,7 +1096,7 @@
     {
      "id": "timeline-removed-03",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.68,
      "query": "sea horizon dusk",
      "queries": [
       "ocean waves",
@@ -1132,7 +1132,7 @@
     {
      "id": "timeline-removed-04",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.68,
      "query": "ocean water surface",
      "queries": [
       "ocean waves",
@@ -1156,7 +1156,7 @@
     {
      "id": "timeline-removed-05",
      "type": "stock",
-     "dur": 6,
+     "dur": "rest",
      "query": "sea aerial drone",
      "queries": [
       "ocean waves",
@@ -1192,12 +1192,12 @@
   },
   {
    "scene": "digital",
-   "duration": 34,
+   "duration": 42.39,
    "shots": [
     {
      "id": "digital-01",
      "type": "stock",
-     "dur": 6,
+     "dur": 7.48,
      "query": "ocean water closeup",
      "queries": [
       "ocean waves",
@@ -1232,7 +1232,7 @@
     {
      "id": "digital-02",
      "type": "stock",
-     "dur": 6,
+     "dur": 7.48,
      "query": "sea waves morning",
      "queries": [
       "ocean waves",
@@ -1285,7 +1285,7 @@
     {
      "id": "digital-03",
      "type": "stock",
-     "dur": 6,
+     "dur": 7.48,
      "query": "storm waves aerial",
      "queries": [
       "ocean waves",
@@ -1309,7 +1309,7 @@
     {
      "id": "digital-04",
      "type": "stock",
-     "dur": 6,
+     "dur": 7.48,
      "query": "ocean swell",
      "queries": [
       "ocean waves",
@@ -1333,7 +1333,7 @@
     {
      "id": "digital-05",
      "type": "stock",
-     "dur": 5,
+     "dur": 6.23,
      "query": "open sea sunrise",
      "queries": [
       "ocean waves",
@@ -1364,7 +1364,7 @@
     {
      "id": "digital-06",
      "type": "stock",
-     "dur": 5,
+     "dur": "rest",
      "query": "deep ocean aerial",
      "queries": [
       "ocean waves",
@@ -1389,12 +1389,12 @@
   },
   {
    "scene": "voyage",
-   "duration": 29,
+   "duration": 28.89,
    "shots": [
     {
      "id": "voyage-01",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.98,
      "query": "sea waves horizon",
      "queries": [
       "ocean waves",
@@ -1429,7 +1429,7 @@
     {
      "id": "voyage-02",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.98,
      "query": "ocean blue sunlight",
      "queries": [
       "ocean waves",
@@ -1460,7 +1460,7 @@
     {
      "id": "voyage-03",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.98,
      "query": "ocean waves aerial",
      "queries": [
       "ocean waves",
@@ -1484,7 +1484,7 @@
     {
      "id": "voyage-04",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.98,
      "query": "deep ocean blue water",
      "queries": [
       "ocean waves",
@@ -1508,7 +1508,7 @@
     {
      "id": "voyage-05",
      "type": "stock",
-     "dur": 5,
+     "dur": "rest",
      "query": "sea horizon wide",
      "queries": [
       "ocean waves",
@@ -1540,12 +1540,12 @@
   },
   {
    "scene": "depth_profile",
-   "duration": 16,
+   "duration": 15.43,
    "shots": [
     {
      "id": "depth-profile-01",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.79,
      "query": "ocean surface sunlight",
      "queries": [
       "ocean waves",
@@ -1577,7 +1577,7 @@
     {
      "id": "depth-profile-02",
      "type": "stock",
-     "dur": 5,
+     "dur": 4.82,
      "query": "rough ocean waves",
      "queries": [
       "ocean waves",
@@ -1601,7 +1601,7 @@
     {
      "id": "depth-profile-03",
      "type": "stock",
-     "dur": 5,
+     "dur": "rest",
      "query": "deep ocean waves",
      "queries": [
       "ocean waves",
@@ -1626,12 +1626,12 @@
   },
   {
    "scene": "news",
-   "duration": 16,
+   "duration": 14.57,
    "shots": [
     {
      "id": "news-01",
      "type": "stock",
-     "dur": 4,
+     "dur": 3.64,
      "query": "blue sea drone",
      "queries": [
       "ocean waves",
@@ -1666,7 +1666,7 @@
     {
      "id": "news-02",
      "type": "stock",
-     "dur": 4,
+     "dur": 3.64,
      "query": "ocean waves close up",
      "queries": [
       "ocean waves",
@@ -1697,7 +1697,7 @@
     {
      "id": "news-03",
      "type": "stock",
-     "dur": 4,
+     "dur": 3.64,
      "query": "stormy sea aerial",
      "queries": [
       "ocean waves",
@@ -1732,7 +1732,7 @@
     {
      "id": "news-04",
      "type": "stock",
-     "dur": 4,
+     "dur": "rest",
      "query": "open ocean horizon",
      "queries": [
       "ocean waves",
@@ -1768,12 +1768,12 @@
   },
   {
    "scene": "polygon_gone",
-   "duration": 16,
+   "duration": 16.09,
    "shots": [
     {
      "id": "polygon-gone-01",
      "type": "stock",
-     "dur": 5,
+     "dur": 5.03,
      "query": "sea waves sunset",
      "queries": [
       "ocean waves",
@@ -1797,7 +1797,7 @@
     {
      "id": "polygon-gone-02",
      "type": "stock",
-     "dur": 5,
+     "dur": 5.03,
      "query": "deep blue water aerial",
      "queries": [
       "ocean waves",
@@ -1832,7 +1832,7 @@
     {
      "id": "polygon-gone-03",
      "type": "stock",
-     "dur": 6,
+     "dur": "rest",
      "query": "calm ocean water",
      "queries": [
       "ocean waves",
@@ -1865,18 +1865,18 @@
   },
   {
    "scene": "agloe",
-   "duration": 34,
+   "duration": 31.37,
    "shots": [
     {
      "id": "agloe-01",
      "type": "image",
-     "dur": 6,
+     "dur": 5.54,
      "asset_id": "agloe_map_1930s"
     },
     {
      "id": "agloe-02",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.54,
      "query": "calm sea horizon",
      "queries": [
       "ocean waves",
@@ -1911,7 +1911,7 @@
     {
      "id": "agloe-03",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.54,
      "query": "dark ocean waves",
      "queries": [
       "ocean waves",
@@ -1942,7 +1942,7 @@
     {
      "id": "agloe-04",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.54,
      "query": "blue sea aerial",
      "queries": [
       "ocean waves",
@@ -1966,7 +1966,7 @@
     {
      "id": "agloe-05",
      "type": "stock",
-     "dur": 5,
+     "dur": 4.61,
      "query": "ocean sunset clouds",
      "queries": [
       "ocean waves",
@@ -1990,7 +1990,7 @@
     {
      "id": "agloe-06",
      "type": "stock",
-     "dur": 5,
+     "dur": "rest",
      "query": "sea storm waves",
      "queries": [
       "ocean waves",
@@ -2022,12 +2022,12 @@
   },
   {
    "scene": "bermeja",
-   "duration": 20,
+   "duration": 21.12,
    "shots": [
     {
      "id": "bermeja-01",
      "type": "image",
-     "dur": 5,
+     "dur": 5.28,
      "asset_id": "bermeja_chart",
      "motion": "none",
      "overlay": {
@@ -2042,7 +2042,7 @@
     {
      "id": "bermeja-02",
      "type": "stock",
-     "dur": 5,
+     "dur": 5.28,
      "query": "ocean waves drone",
      "queries": [
       "ocean waves",
@@ -2082,7 +2082,7 @@
     {
      "id": "bermeja-03",
      "type": "stock",
-     "dur": 5,
+     "dur": 5.28,
      "query": "sea surface aerial",
      "queries": [
       "ocean waves",
@@ -2117,7 +2117,7 @@
     {
      "id": "bermeja-04",
      "type": "stock",
-     "dur": 5,
+     "dur": "rest",
      "query": "gulf sea waves",
      "queries": [
       "ocean waves",
@@ -2149,12 +2149,12 @@
   },
   {
    "scene": "navigation",
-   "duration": 51,
+   "duration": 46.26,
    "shots": [
     {
      "id": "navigation-01",
      "type": "stock",
-     "dur": 7,
+     "dur": 6.35,
      "query": "ocean horizon clouds",
      "queries": [
       "ocean waves",
@@ -2186,13 +2186,13 @@
     {
      "id": "navigation-02",
      "type": "image",
-     "dur": 7,
+     "dur": 6.35,
      "asset_id": "sextant_chronometer"
     },
     {
      "id": "navigation-03",
      "type": "stock",
-     "dur": 7,
+     "dur": 6.35,
      "query": "blue ocean ripples",
      "queries": [
       "ocean waves",
@@ -2224,7 +2224,7 @@
     {
      "id": "navigation-04",
      "type": "stock",
-     "dur": 7,
+     "dur": 6.35,
      "query": "ocean drone overhead",
      "queries": [
       "ocean waves",
@@ -2256,7 +2256,7 @@
     {
      "id": "navigation-05",
      "type": "stock",
-     "dur": 7,
+     "dur": 6.35,
      "query": "sea foam waves",
      "queries": [
       "ocean waves",
@@ -2280,7 +2280,7 @@
     {
      "id": "navigation-06",
      "type": "stock",
-     "dur": 6,
+     "dur": 5.44,
      "query": "ocean waves slow motion",
      "queries": [
       "ocean waves",
@@ -2321,7 +2321,7 @@
     {
      "id": "navigation-07",
      "type": "stock",
-     "dur": 5,
+     "dur": 4.54,
      "query": "deep sea surface",
      "queries": [
       "ocean waves",
@@ -2345,7 +2345,7 @@
     {
      "id": "navigation-08",
      "type": "stock",
-     "dur": 5,
+     "dur": "rest",
      "query": "ocean sunset aerial",
      "queries": [
       "ocean waves",
@@ -2381,12 +2381,12 @@
   },
   {
    "scene": "pumice",
-   "duration": 18,
+   "duration": 20.63,
    "shots": [
     {
      "id": "pumice-01",
      "type": "stock",
-     "dur": 6,
+     "dur": 6.88,
      "query": "ocean wave spray",
      "queries": [
       "ocean waves",
@@ -2417,7 +2417,7 @@
     {
      "id": "pumice-02",
      "type": "stock",
-     "dur": 6,
+     "dur": 6.88,
      "query": "sea horizon dusk",
      "queries": [
       "ocean waves",
@@ -2441,7 +2441,7 @@
     {
      "id": "pumice-03",
      "type": "stock",
-     "dur": 6,
+     "dur": "rest",
      "query": "ocean surface waves",
      "queries": [
       "ocean waves",
@@ -2473,12 +2473,12 @@
   },
   {
    "scene": "pumice_scale",
-   "duration": 35,
+   "duration": 35.03,
    "shots": [
     {
      "id": "pumice-scale-01",
      "type": "stock",
-     "dur": 7,
+     "dur": 7.01,
      "query": "ocean aerial",
      "queries": [
       "ocean",
@@ -2492,7 +2492,7 @@
     {
      "id": "pumice-scale-02",
      "type": "stock",
-     "dur": 7,
+     "dur": 7.01,
      "query": "open sea aerial",
      "queries": [
       "ocean waves",
@@ -2532,7 +2532,7 @@
     {
      "id": "pumice-scale-03",
      "type": "stock",
-     "dur": 7,
+     "dur": 7.01,
      "query": "ocean water closeup",
      "queries": [
       "ocean waves",
@@ -2567,7 +2567,7 @@
     {
      "id": "pumice-scale-04",
      "type": "stock",
-     "dur": 7,
+     "dur": 7.01,
      "query": "sea waves morning",
      "queries": [
       "ocean waves",
@@ -2602,7 +2602,7 @@
     {
      "id": "pumice-scale-05",
      "type": "stock",
-     "dur": 7,
+     "dur": "rest",
      "query": "storm waves aerial",
      "queries": [
       "ocean waves",
@@ -2635,12 +2635,12 @@
   },
   {
    "scene": "finale",
-   "duration": 37.4,
+   "duration": 37.77,
    "shots": [
     {
      "id": "finale-01",
      "type": "stock",
-     "dur": 7,
+     "dur": 7.07,
      "query": "ocean evening waves",
      "queries": [
       "ocean waves",
@@ -2671,7 +2671,7 @@
     {
      "id": "finale-02",
      "type": "stock",
-     "dur": 7,
+     "dur": 7.07,
      "query": "open sea sunrise",
      "queries": [
       "ocean waves",
@@ -2706,7 +2706,7 @@
     {
      "id": "finale-03",
      "type": "stock",
-     "dur": 7,
+     "dur": 7.07,
      "query": "deep ocean aerial",
      "queries": [
       "ocean waves",
@@ -2737,7 +2737,7 @@
     {
      "id": "finale-04",
      "type": "stock",
-     "dur": 6,
+     "dur": 6.06,
      "query": "ocean sunset",
      "queries": [
       "sunset sea",
@@ -2751,7 +2751,7 @@
     {
      "id": "finale-05",
      "type": "stock",
-     "dur": 5,
+     "dur": 5.05,
      "query": "sunset sea waves",
      "queries": [
       "ocean waves",
@@ -2792,7 +2792,7 @@
     {
      "id": "finale-06",
      "type": "stock",
-     "dur": 5.4,
+     "dur": "rest",
      "query": "ocean sunset horizon",
      "queries": [
       "ocean waves",
