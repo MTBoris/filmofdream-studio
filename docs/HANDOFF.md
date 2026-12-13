@@ -22,6 +22,32 @@
   'Alopeke → «allopeak», al-Jawza → «jazza» — please listen; the rest are numbers.
 - Remakes status: 008–017 and 007 done; next by the order: 006, 005, 004, 003, 002, 001.
 
+## Episode 006-en (English remake of 006 «Do spiders dream») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/7lx77ogT7aA** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/006-spider-dreams-en`.
+  Title: «Scientists Filmed Sleeping Spiders at Night. They Seem to Have REM Sleep, Like Us». Uploaded by `upload-built.yml`
+  (run 49105933544) from the reviewed build run **49103420851** (exactly the reviewed file). **Length 8:32** (1383 words,
+  en-US-AndrewNeural). Russian 006 untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 006 fact table, plus details re-checked 2026-12-13 against
+  the PNAS 2022 paper (PMC: *Evarcha arcuata*, legs curled in every retinal-movement bout, +11 % by morning, rats 86 s), National Geographic
+  (Amazon fieldwork → a patch of grass in Trier, spinnerets «go nuts» like a sleeping puppy's feet, house-cat acuity, Morehouse «in most ways
+  completely different from our own», «dreaming in vibrations», «You cannot smush a spider that dreams»), University of Bonn/EurekAlert 2026
+  (*Portia fimbriata*, 12 cm dishes, sounds to wake them, sleep rebound, «first comprehensive confirmation of sleep behavior in a spider»)
+  and OIST 2023 (octopus active sleep ≈ once an hour, Reiter «we currently don't know…»). EurekAlert and OIST added to the sources.
+  Lockdown overlay now says «no fieldwork far from home» (Nat Geo), not «lab closed». Subscribe call #1: word «subscribe» at 0:44, #2 at 8:25.
+- Pictures: the same reviewed picks (no reconstructions and no Commons photos in 006, **$0**); the 4 code figures redrawn in English
+  (`figures.py` EN table; `spider_vs_rat` and `sleep_stages` labels now go through `tr()`); captions/overlays translated, cues on English words,
+  `sb_retime.py`. Changes vs the Russian build: two old picks are now on the blocklist (experiment-02 pix:86259 Nikon logo; octopus-01
+  pix:15333 coral reef) → pix:1198 (real octopus on a rocky seabed) and, after review 1, pix:27415 (small jumping spider macro; pix:27594 had
+  black bars, pix:5456 was a lab montage with chemical formulas). Thumbnail now from garden-02 (black spider silhouette on a thread, «DO SPIDERS
+  DREAM?»); the Russian thumbnail frame shows only leaves. **The Russian 006 still has the Nikon-logo microscope and the coral-reef clip**
+  (experiment and octopus scenes) — Boris may want to know.
+- Review (frame sheets every 2 s, 2 rendered builds; 2 more stopped at `stock2 fetch`: blocklist, then a Pixabay 503): no Cyrillic in any frame,
+  in shots.json, in the description or on the thumbnail; no faces (gloved hands in the lab clips). Known small things are the same as in the
+  Russian 006 (orb-weavers and other spiders, never captioned as Evarcha/Portia; magnifier over a circuit board under «electrodes» 4:26; lab stock
+  for the experiment). ASR: Rössler → «rosseller», Evarcha arcuata → «a varcha arquata», Portia → «porsche», Reiter → «ryder», «in toward» →
+  «and tore» (3:07) — please listen; the rest are numbers.
+- Remakes status: 006, 008–017 done; 007 and 005 were being built by parallel runs; next by the order: 004, 003, 002, 001.
+
 ## Episode 008-en (English remake of 008 «Kublai Khan's fleet») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/58otLdwoed0** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/008-kublai-fleet-en`.
   Title: «Kublai Khan's Lost Invasion Fleet Is Still on the Seabed. Inside One Ship: His Soldiers' Dice». Uploaded by `upload-built.yml`
