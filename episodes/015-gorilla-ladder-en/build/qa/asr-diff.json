@@ -317,7 +317,6 @@
   "they",
   "even",
   "sleep",
-  "in",
   "separate",
   "rooms",
   "in",
@@ -329,7 +328,7 @@
   "dominant",
   "one",
   "and",
-  "leisha",
+  "lesha",
   "is",
   "the",
   "subordinate",
@@ -395,11 +394,10 @@
   "under",
   "the",
   "tree",
-  "leisha",
+  "lesha",
   "joined",
   "her",
   "on",
-  "the",
   "rock",
   "and",
   "got",
@@ -486,10 +484,12 @@
   "filmed",
   "in",
   "june",
-  "2025",
+  "twenty",
+  "twenty",
+  "five",
   "in",
   "it",
-  "leesha",
+  "lisa",
   "walks",
   "up",
   "to",
@@ -540,7 +540,9 @@
   "story",
   "after",
   "the",
-  "2024",
+  "twenty",
+  "twenty",
+  "four",
   "episode",
   "the",
   "sisters",
@@ -1073,11 +1075,11 @@
   "thailand",
   "in",
   "2011",
-  "twelve",
+  "12",
   "elephants",
   "working",
   "in",
-  "six",
+  "6",
   "pairs",
   "a",
   "table",
@@ -1340,7 +1342,7 @@
   "if",
   "you",
   "were",
-  "leisha",
+  "lisha",
   "would",
   "you",
   "offer",
@@ -1403,7 +1405,7 @@
    "minor": false
   },
   {
-   "t": 52.0,
+   "t": 52.3,
    "op": "delete",
    "expected": "fifteen hundred",
    "heard": "",
@@ -1477,10 +1479,19 @@
    "minor": false
   },
   {
+   "t": 115.0,
+   "op": "delete",
+   "expected": "in",
+   "heard": "",
+   "line": "They're not exactly friends. They rarely spend time together, they hardly ever groom each other, and they even sleep in separate rooms. In this pair, Amelia is the dominant one, and Lisha is the subordinate.",
+   "flags": [],
+   "minor": false
+  },
+  {
    "t": 120.1,
    "op": "replace",
    "expected": "Lisha",
-   "heard": "leisha",
+   "heard": "lesha",
    "line": "They're not exactly friends. They rarely spend time together, they hardly ever groom each other, and they even sleep in separate rooms. In this pair, Amelia is the dominant one, and Lisha is the subordinate.",
    "flags": [
     "name"
@@ -1497,14 +1508,23 @@
    "minor": false
   },
   {
-   "t": 143.8,
+   "t": 143.7,
    "op": "replace",
    "expected": "Lisha",
-   "heard": "leisha",
+   "heard": "lesha",
    "line": "Amelia walked over and climbed onto a rock under the tree. Lisha joined her on the rock and got down on all fours. Amelia stepped up onto her sister's back, straightened up, and broke off a branch, about four and a half meters above the ground.",
    "flags": [
     "name"
    ],
+   "minor": false
+  },
+  {
+   "t": 144.4,
+   "op": "delete",
+   "expected": "the",
+   "heard": "",
+   "line": "Amelia walked over and climbed onto a rock under the tree. Lisha joined her on the rock and got down on all fours. Amelia stepped up onto her sister's back, straightened up, and broke off a branch, about four and a half meters above the ground.",
+   "flags": [],
    "minor": false
   },
   {
@@ -1537,19 +1557,10 @@
    "minor": false
   },
   {
-   "t": 174.9,
-   "op": "delete",
-   "expected": "twenty twenty-five twenty-five",
-   "heard": "",
-   "line": "The most interesting video was filmed in June twenty twenty-five. In it, Lisha walks up to Amelia on her own and turns her back to her. As if she's saying: go on, climb up.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 177.3,
+   "t": 177.2,
    "op": "replace",
    "expected": "Lisha",
-   "heard": "leesha",
+   "heard": "lisa",
    "line": "The most interesting video was filmed in June twenty twenty-five. In it, Lisha walks up to Amelia on her own and turns her back to her. As if she's saying: go on, climb up.",
    "flags": [
     "name"
@@ -1557,16 +1568,7 @@
    "minor": false
   },
   {
-   "t": 194.1,
-   "op": "delete",
-   "expected": "twenty twenty-four twenty-four",
-   "heard": "",
-   "line": "Sharing the prize, though, is a different story. After the twenty twenty-four episode, the sisters calmly ate the leaves together. But in twenty twenty-five, Amelia ate them all by herself.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 199.4,
+   "t": 199.2,
    "op": "delete",
    "expected": "twenty twenty-five twenty-five",
    "heard": "",
@@ -1737,7 +1739,18 @@
   {
    "t": 387.6,
    "op": "delete",
-   "expected": "twenty eleven",
+   "expected": "twenty eleven Twelve",
+   "heard": "",
+   "line": "A similar experiment was done with elephants, in Thailand, in twenty eleven. Twelve elephants, working in six pairs. A table with food would only move if both elephants pulled their own end of the rope.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
+   "t": 390.7,
+   "op": "delete",
+   "expected": "six",
    "heard": "",
    "line": "A similar experiment was done with elephants, in Thailand, in twenty eleven. Twelve elephants, working in six pairs. A table with food would only move if both elephants pulled their own end of the rope.",
    "flags": [],
@@ -1753,22 +1766,11 @@
    "minor": false
   },
   {
-   "t": 443.4,
+   "t": 443.5,
    "op": "replace",
    "expected": "Lisha",
    "heard": "lesha",
    "line": "The scientists in Tel Aviv think it was a team. Lisha didn't just stand under her sister's feet. At least once, she walked over and offered her back on her own. The sisters took on different roles, and together they reached something that neither of them could reach alone.",
-   "flags": [
-    "name"
-   ],
-   "minor": false
-  },
-  {
-   "t": 483.1,
-   "op": "replace",
-   "expected": "Lisha",
-   "heard": "leisha",
-   "line": "If you were Lisha, would you offer your back, knowing that your sister might not share the leaves with you? Tell us in the comments.",
    "flags": [
     "name"
    ],
