@@ -5,7 +5,7 @@
  "scenes": [
   {
    "scene": "hook",
-   "duration": 15.23,
+   "duration": 14.02,
    "shots": [
     {
      "id": "hook-01",
@@ -17,7 +17,7 @@
       "clear river underwater",
       "river current"
      ],
-     "dur": 4.91,
+     "dur": 5.0,
      "overlay": {
       "template": "lower-third",
       "cue": "in the state of Montana",
@@ -32,7 +32,7 @@
      "id": "hook-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 4.08,
+     "dur": 3.4,
      "source": "commons:File:Upper Missouri Breaks NM (8914214495).jpg",
      "overlay": {
       "template": "ocean-fact",
@@ -48,7 +48,7 @@
      "id": "hook-03",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 3.57,
+     "dur": 3.0,
      "source": "commons:File:RMS Titanic 3 (cropped to ship).jpg",
      "overlay": {
       "template": "lower-third",
@@ -70,7 +70,7 @@
   },
   {
    "scene": "hook_question",
-   "duration": 25.54,
+   "duration": 20.59,
    "shots": [
     {
      "id": "hook_question-01",
@@ -89,7 +89,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 6.39,
+     "dur": 5.15,
      "pick": "pix:158701"
     },
     {
@@ -102,7 +102,7 @@
       "fish river underwater",
       "river current"
      ],
-     "dur": 6.38,
+     "dur": 5.14,
      "pick": "pix:384980"
     },
     {
@@ -122,7 +122,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 6.39,
+     "dur": 5.15,
      "pick": "pix:379750"
     },
     {
@@ -149,13 +149,13 @@
   },
   {
    "scene": "meet",
-   "duration": 31.99,
+   "duration": 33.27,
    "shots": [
     {
      "id": "meet-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.64,
+     "dur": 5.19,
      "source": "commons:File:Blue Sucker Capture on the Missouri River (51301102646).jpg",
      "overlay": {
       "template": "lower-third",
@@ -170,7 +170,7 @@
      "id": "meet-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.64,
+     "dur": 6.54,
      "source": "commons:File:Cycleptus elongatus.jpg",
      "overlay": {
       "template": "lower-third",
@@ -190,14 +190,14 @@
       "fish river underwater",
       "river current"
      ],
-     "dur": 5.64,
+     "dur": 5.87,
      "pick": "pix:174531"
     },
     {
      "id": "meet-04",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.64,
+     "dur": 5.87,
      "source": "commons:File:Blue Sucker.jpg",
      "overlay": {
       "template": "lower-third",
@@ -211,7 +211,7 @@
      "id": "meet-05",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.84,
+     "dur": 7.0,
      "source": "commons:File:Cycleptus elongatus 57445416.jpg",
      "overlay": {
       "template": "lower-third",
@@ -238,13 +238,13 @@
   },
   {
    "scene": "river",
-   "duration": 16.81,
+   "duration": 15.21,
    "shots": [
     {
      "id": "river-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.6,
+     "dur": 5.07,
      "source": "commons:File:Scene by the Missouri River, Montana, 1991.jpg",
      "overlay": {
       "template": "lower-third",
@@ -265,7 +265,7 @@
       "river bluffs",
       "big river"
      ],
-     "dur": 5.6,
+     "dur": 5.07,
      "pick": "pix:171957"
     },
     {
@@ -280,7 +280,7 @@
   },
   {
    "scene": "old_view",
-   "duration": 13.49,
+   "duration": 15.27,
    "shots": [
     {
      "id": "old_view-01",
@@ -292,7 +292,7 @@
       "fish river underwater",
       "river current"
      ],
-     "dur": 6.75,
+     "dur": 7.64,
      "overlay": {
       "template": "ocean-fact",
       "cue": "lived for about forty years",
@@ -327,13 +327,13 @@
   },
   {
    "scene": "team",
-   "duration": 17.22,
+   "duration": 18.83,
    "shots": [
     {
      "id": "team-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.74,
+     "dur": 6.28,
      "source": "commons:File:Ulm, Montana (2) Missouri River.jpg",
      "overlay": {
       "template": "lower-third",
@@ -354,7 +354,7 @@
       "laboratory microscope",
       "microscope science"
      ],
-     "dur": 5.74,
+     "dur": 6.28,
      "pick": "pix:74254"
     },
     {
@@ -376,13 +376,13 @@
   },
   {
    "scene": "ears",
-   "duration": 15.46,
+   "duration": 21.68,
    "shots": [
     {
      "id": "ears-01",
      "type": "image",
      "motion": "push-in",
-     "dur": 5.15,
+     "dur": 5.11,
      "asset_id": "otolith_ear",
      "label": "SCHEMA"
     },
@@ -390,7 +390,7 @@
      "id": "ears-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.15,
+     "dur": 9.33,
      "source": "commons:File:Oldest freshwater drum sagittal otolith.jpg",
      "overlay": {
       "template": "lower-third",
@@ -419,13 +419,13 @@
   },
   {
    "scene": "rings",
-   "duration": 16.72,
+   "duration": 17.38,
    "shots": [
     {
      "id": "rings-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.57,
+     "dur": 5.79,
      "source": "commons:File:Fish otolith on sectioning saw - USGS.jpg",
      "caption": "Otolith on a sectioning saw · USGS"
     },
@@ -439,7 +439,7 @@
       "tree trunk cross section",
       "cut tree trunk"
      ],
-     "dur": 5.57,
+     "dur": 5.79,
      "pick": "pix:139511"
     },
     {
@@ -454,13 +454,13 @@
   },
   {
    "scene": "too_old",
-   "duration": 22.8,
+   "duration": 19.2,
    "shots": [
     {
      "id": "too_old-01",
      "type": "image",
      "motion": "push-in",
-     "dur": 5.88,
+     "dur": 4.95,
      "asset_id": "otolith_rings",
      "label": "SCHEMA",
      "overlay": {
@@ -476,7 +476,7 @@
      "id": "too_old-02",
      "type": "image",
      "motion": "pull-out",
-     "dur": 4.18,
+     "dur": 2.5,
      "asset_id": "otolith_rings",
      "label": "SCHEMA"
     },
@@ -499,7 +499,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 6.37,
+     "dur": 6.38,
      "overlay": {
       "template": "lower-third",
       "cue": "more than three times",
@@ -525,7 +525,7 @@
   },
   {
    "scene": "bomb",
-   "duration": 29.4,
+   "duration": 29.46,
    "shots": [
     {
      "id": "bomb-01",
@@ -545,7 +545,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 4.92,
+     "dur": 4.93,
      "pick": "pix:2142"
     },
     {
@@ -566,7 +566,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 6.12,
+     "dur": 6.56,
      "overlay": {
       "template": "lower-third",
       "cue": "nuclear weapons were tested",
@@ -581,7 +581,7 @@
      "id": "bomb-03",
      "type": "image",
      "motion": "push-in",
-     "dur": 6.12,
+     "dur": 5.7,
      "asset_id": "bomb_curve",
      "label": "SCHEMA"
     },
@@ -589,7 +589,7 @@
      "id": "bomb-04",
      "type": "image",
      "motion": "pull-out",
-     "dur": 6.12,
+     "dur": 6.13,
      "asset_id": "bomb_curve",
      "label": "SCHEMA"
     },
@@ -618,7 +618,7 @@
   },
   {
    "scene": "bomb_mark",
-   "duration": 16.59,
+   "duration": 22.61,
    "shots": [
     {
      "id": "bomb_mark-01",
@@ -637,7 +637,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 5.53,
+     "dur": 7.54,
      "pick": "pix:18420"
     },
     {
@@ -657,7 +657,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 5.53,
+     "dur": 6.83,
      "pick": "pix:189813"
     },
     {
@@ -692,20 +692,20 @@
   },
   {
    "scene": "bomb_check",
-   "duration": 15.62,
+   "duration": 15.34,
    "shots": [
     {
      "id": "bomb_check-01",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 5.21,
+     "dur": 5.12,
      "source": "commons:File:Oldest freshwater drum sagittal otolith.jpg"
     },
     {
      "id": "bomb_check-02",
      "type": "image",
      "motion": "pull-out",
-     "dur": 5.21,
+     "dur": 5.12,
      "asset_id": "otolith_rings",
      "label": "SCHEMA"
     },
@@ -721,7 +721,7 @@
   },
   {
    "scene": "result",
-   "duration": 15.36,
+   "duration": 23.38,
    "shots": [
     {
      "id": "result-01",
@@ -738,7 +738,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 5.12,
+     "dur": 5.77,
      "overlay": {
       "template": "lower-third",
       "cue": "The results were published",
@@ -764,7 +764,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 5.12,
+     "dur": 3.88,
      "overlay": {
       "template": "ocean-fact",
       "cue": "Blue suckers in Montana live",
@@ -794,7 +794,7 @@
   },
   {
    "scene": "montana_1891",
-   "duration": 19.92,
+   "duration": 17.33,
    "shots": [
     {
      "id": "montana_1891-01",
@@ -806,7 +806,7 @@
       "river valley aerial",
       "cottonwood river"
      ],
-     "dur": 7.43,
+     "dur": 6.46,
      "overlay": {
       "template": "ocean-timeline",
       "cue": "According to Holmquist",
@@ -831,7 +831,7 @@
      "id": "montana_1891-02",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 6.24,
+     "dur": 5.43,
      "source": "commons:File:Topographical map of Lewis and Clarke County, Montana, 1890 LOC 2011590007.jpg",
      "caption": "Map of Lewis and Clarke County, Montana, 1890 · Library of Congress"
     },
@@ -849,13 +849,13 @@
   },
   {
    "scene": "titanic",
-   "duration": 11.72,
+   "duration": 17.07,
    "shots": [
     {
      "id": "titanic-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.86,
+     "dur": 7.53,
      "source": "commons:File:RMS Titanic sea trials April 2, 1912.jpg",
      "overlay": {
       "template": "ocean-timeline",
@@ -869,7 +869,7 @@
         {
          "date": "1912",
          "label": "Titanic · the fish is ≈20",
-         "cue": "went down in"
+         "cue": "titanic went down"
         }
        ]
       }
@@ -909,7 +909,7 @@
   },
   {
    "scene": "buffalo_2019",
-   "duration": 25.1,
+   "duration": 25.08,
    "shots": [
     {
      "id": "buffalo_2019-01",
@@ -930,7 +930,7 @@
      "id": "buffalo_2019-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.28,
+     "dur": 6.27,
      "source": "commons:File:Bigmouth Buffalo (Ictiobus cyprinellus) juvenile (52573391196).jpg",
      "caption": "Bigmouth buffalo · USFWS"
     },
@@ -951,7 +951,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 6.28,
+     "dur": 6.27,
      "overlay": {
       "template": "ocean-fact",
       "cue": "But the oldest fish",
@@ -988,7 +988,7 @@
   },
   {
    "scene": "trash_fish",
-   "duration": 15.88,
+   "duration": 14.75,
    "shots": [
     {
      "id": "trash_fish-01",
@@ -1008,7 +1008,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 5.64,
+     "dur": 6.06,
      "overlay": {
       "template": "lower-third",
       "cue": "trash fish",
@@ -1036,7 +1036,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 5.12,
+     "dur": 3.93,
      "pick": "pix:179268"
     },
     {
@@ -1064,7 +1064,7 @@
   },
   {
    "scene": "better_with_age",
-   "duration": 19.97,
+   "duration": 17.34,
    "shots": [
     {
      "id": "better_with_age-01",
@@ -1076,7 +1076,7 @@
       "fish river underwater",
       "river current"
      ],
-     "dur": 4.99,
+     "dur": 4.33,
      "pick": "pix:118756"
     },
     {
@@ -1095,14 +1095,14 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 4.99,
+     "dur": 4.33,
      "pick": "pix:40742"
     },
     {
      "id": "better_with_age-03",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 4.99,
+     "dur": 4.33,
      "source": "commons:File:Bigmouth Buffalo with orange pigmentation.jpg",
      "overlay": {
       "template": "lower-third",
@@ -1136,7 +1136,7 @@
   },
   {
    "scene": "others",
-   "duration": 18.8,
+   "duration": 20.65,
    "shots": [
     {
      "id": "others-01",
@@ -1153,7 +1153,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 6.27,
+     "dur": 6.89,
      "overlay": {
       "template": "lower-third",
       "cue": "the fourth species",
@@ -1167,7 +1167,7 @@
      "id": "others-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.27,
+     "dur": 6.89,
      "source": "commons:File:Expl9984 (14318817140).jpg",
      "caption": "Greenland shark · NOAA"
     },
@@ -1192,7 +1192,7 @@
   },
   {
    "scene": "worry",
-   "duration": 19.84,
+   "duration": 20.31,
    "shots": [
     {
      "id": "worry-01",
@@ -1210,7 +1210,7 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 2.88,
+     "dur": 2.5,
      "pick": "pix:156466"
     },
     {
@@ -1229,7 +1229,7 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 4.24,
+     "dur": 4.79,
      "overlay": {
       "template": "lower-third",
       "cue": "In almost thirty years",
@@ -1244,7 +1244,7 @@
      "id": "worry-03",
      "type": "image",
      "motion": "push-in",
-     "dur": 4.24,
+     "dur": 4.34,
      "asset_id": "old_young_bars",
      "label": "SCHEMA"
     },
@@ -1264,7 +1264,7 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 4.24,
+     "dur": 4.34,
      "overlay": {
       "template": "lower-third",
       "cue": "the average size",
@@ -1297,13 +1297,13 @@
   },
   {
    "scene": "dams",
-   "duration": 17.45,
+   "duration": 34.96,
    "shots": [
     {
      "id": "dams-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 3.4,
+     "dur": 2.5,
      "source": "commons:File:Fort Peck Dam, on Missouri River, in Montana (72425).jpg",
      "caption": "Fort Peck Dam on the Missouri · old postcard"
     },
@@ -1325,7 +1325,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 7.03,
+     "dur": 8.17,
      "overlay": {
       "template": "lower-third",
       "cue": "the big dams",
@@ -1361,7 +1361,7 @@
   },
   {
    "scene": "status",
-   "duration": 14.38,
+   "duration": 25.04,
    "shots": [
     {
      "id": "status-01",
@@ -1378,7 +1378,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 4.79,
+     "dur": 8.34,
      "pick": "pix:216058"
     },
     {
@@ -1396,7 +1396,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 4.79,
+     "dur": 3.57,
      "pick": "pix:14205"
     },
     {
@@ -1418,7 +1418,7 @@
   },
   {
    "scene": "future",
-   "duration": 9.08,
+   "duration": 9.54,
    "shots": [
     {
      "id": "future-01",
@@ -1436,7 +1436,7 @@
       "flowing river",
       "river sunset"
      ],
-     "dur": 2.79,
+     "dur": 2.93,
      "pick": "pix:50746"
     },
     {
@@ -1469,7 +1469,7 @@
   },
   {
    "scene": "finale",
-   "duration": 43.33,
+   "duration": 40.83,
    "shots": [
     {
      "id": "finale-01",
@@ -1489,7 +1489,7 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 6.19,
+     "dur": 5.83,
      "pick": "pix:136390"
     },
     {
@@ -1510,7 +1510,7 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 6.19,
+     "dur": 5.83,
      "pick": "pix:377807"
     },
     {
@@ -1531,7 +1531,7 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 6.19,
+     "dur": 5.83,
      "pick": "pix:135524"
     },
     {
@@ -1552,14 +1552,14 @@
       "river aerial",
       "flowing river"
      ],
-     "dur": 6.19,
+     "dur": 5.83,
      "pick": "pix:1154"
     },
     {
      "id": "finale-05",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.19,
+     "dur": 5.83,
      "source": "commons:File:Upper Missouri Wild and Scenic River, Montana (36513998461).jpg",
      "caption": "Upper Missouri, Montana"
     },
@@ -1567,7 +1567,7 @@
      "id": "finale-06",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.19,
+     "dur": 5.83,
      "source": "commons:File:Cycleptus elongatus 243402329.jpg",
      "caption": "Young blue sucker"
     },
