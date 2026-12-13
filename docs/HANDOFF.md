@@ -1,5 +1,24 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 016-en (English remake of 016 «dragon mollusc and the dracosphera») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/ubJf4j5hWIY** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/016-dragon-mollusc-en`.
+  Title: «Scientists Found a "Dragon" in Deep-Sea Mud. Its Cells Hide Spheres Wrapped in 20+ Layers». Uploaded by `upload-built.yml`
+  (run 49065561252) from the reviewed build run **49062704336** (exactly the reviewed file). **Length 8:42** (1396 words,
+  en-US-AndrewNeural). Russian 016 (https://youtu.be/4x2wnu2B8G8) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 016 fact table; Corliss quote re-checked against WHOI
+  2026-12-13 («Isn't the deep ocean supposed to be like a desert?»). Stronger hook («…lives a dragon»). Subscribe call #1: sentence
+  starts 0:48, word «subscribe» at 0:53 (a little after the 30–45 s target, like the Russian 016); #2 at 8:33.
+- Pictures: same reviewed picks, Commons photos, both cached reconstructions (**$0 new Omni Flash spending**, labelled RECONSTRUCTION);
+  the 8 code figures redrawn in English (`figures.py` EN table, PR #173); captions/overlays translated, cues re-anchored, `sb_retime.py`
+  (PR #174). One build, no fixes needed.
+- Review (frame sheets every 2 s): no Cyrillic in any frame, in shots.json, in the description or on the thumbnail («20 LAYERS» + «why?»).
+  Known small things are the same as in the Russian 016 (sea-surface stock instead of deep sea, jellyfish under «Dracosphera», «URI»
+  on the ROV at 1:34, «ALVIN» on the sub). ASR: «subscribe to Film of Dream» not recognised at 0:52 (Azure word times show it was spoken —
+  please listen), Chaetoderma shenloong → «ketaderma shinlong», caudofoveates → «caudophobiates», Mereschkowski → «marishkoski»,
+  dracosphera → «dracospora»; the rest are numbers and mollusc/mollusk spelling.
+- Leftover branch `claude/ep016-en-pushtest` (push check; the proxy cannot delete branches) — harmless, Boris can delete it.
+- Remakes status: 012, 013, 014, 015, 016 done; next by the order: 017, 011, 010, 009 … 001.
+
 ## Episode 015-en (English remake of 015 «gorillas' living ladder») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/XRf2h47XHZI** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/015-gorilla-ladder-en`.
   Title: «Two Gorilla Sisters Built a "Living Ladder". Scientists Say It's Real Teamwork». Uploaded by `upload-built.yml`
