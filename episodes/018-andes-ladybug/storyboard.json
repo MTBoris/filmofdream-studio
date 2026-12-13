@@ -92,7 +92,7 @@
        "sub": "≈ 4,000 m · 13,000 ft"
       }
      },
-     "pick": "pix:128192"
+     "pick": "pix:119258"
     },
     {
      "id": "hook-03",
@@ -396,25 +396,10 @@
     },
     {
      "id": "find-03",
-     "type": "stock",
-     "query": "wetland grass",
-     "queries": [
-      "ladybug grass",
-      "ladybugs",
-      "andes lagoon",
-      "ladybug leaf",
-      "ladybug",
-      "ladybird",
-      "insect macro",
-      "leaf macro",
-      "grass",
-      "andes",
-      "mountains",
-      "salt flat",
-      "lagoon",
-      "flower"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 4.43,
+     "source": "commons:File:Pirca near Salar de Maricunga (4320876732).jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "Petra Wallem",
@@ -422,8 +407,7 @@
        "text": "Petra Wallem",
        "sub": "ecologist · Universidad del Desarrollo"
       }
-     },
-     "pick": "pix:38344"
+     }
     },
     {
      "id": "find-04",
@@ -454,7 +438,7 @@
       "flower"
      ],
      "dur": 4.43,
-     "pick": "pix:119258"
+     "pick": "pix:128192"
     },
     {
      "id": "find-06",
@@ -499,7 +483,7 @@
       "lagoon",
       "flower"
      ],
-     "dur": 5.45,
+     "dur": 5.07,
      "overlay": {
       "template": "lower-third",
       "cue": "pit traps",
@@ -530,7 +514,7 @@
       "lagoon",
       "flower"
      ],
-     "dur": 5.45,
+     "dur": 5.07,
      "pick": "pix:127314"
     },
     {
@@ -556,7 +540,7 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "what do they feed on",
+      "cue": "beetle experts",
       "data": {
        "text": "“So, up there, what do they feed on?”",
        "sub": "beetle experts · University of Atacama"
@@ -696,7 +680,7 @@
      "dur": 5.95,
      "overlay": {
       "template": "lower-third",
-      "cue": "This ladybug walks",
+      "cue": "the flying wings",
       "data": {
        "text": "Flying wings: short and useless",
        "sub": "it walks"
@@ -809,7 +793,7 @@
      "id": "names-03",
      "type": "external-image",
      "motion": "pull-out",
-     "dur": 6.29,
+     "dur": 6.5,
      "source": "commons:File:Coccinella septempunctata Luc Viatour.JPG",
      "overlay": {
       "template": "lower-third",
@@ -824,11 +808,11 @@
      "id": "names-04",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.29,
+     "dur": 6.5,
      "source": "commons:File:Siebenpunkt-Marienkäfer (Coccinella septempunctata) auf Blüte im FFH-Gebiet \"Viernheimer Waldheide und angrenzende Flächen\".jpg",
      "overlay": {
       "template": "lower-third",
-      "cue": "Mary's beetle",
+      "cue": "In German",
       "data": {
        "text": "Marienkäfer",
        "sub": "German: Mary's beetle"
@@ -853,7 +837,7 @@
       "lagoon",
       "flower"
      ],
-     "dur": 6.29,
+     "dur": 6.14,
      "overlay": {
       "template": "lower-third",
       "cue": "in argentina",
@@ -882,7 +866,7 @@
       "lagoon",
       "flower"
      ],
-     "dur": 6.29,
+     "dur": 6.14,
      "overlay": {
       "template": "lower-third",
       "cue": "God's little cow",
@@ -1177,24 +1161,10 @@
     },
     {
      "id": "dark-06",
-     "type": "stock",
-     "query": "black beetle",
-     "queries": [
-      "ladybug macro",
-      "andes",
-      "mountain sky",
-      "beetle",
-      "ladybug",
-      "ladybird",
-      "insect macro",
-      "leaf macro",
-      "grass",
-      "mountains",
-      "salt flat",
-      "lagoon",
-      "flower"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 3.72,
+     "source": "commons:File:Majestic Ojos del Salado volcano (4320230217).jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "Eriopis minima",
@@ -1202,8 +1172,7 @@
        "text": "Eriopis minima",
        "sub": "a relative: same size, wings reduced too"
       }
-     },
-     "pick": "pix:119639"
+     }
     },
     {
      "id": "dark-07",
@@ -1605,14 +1574,6 @@
       "flower"
      ],
      "dur": 5.48,
-     "overlay": {
-      "template": "lower-third",
-      "cue": "eating each other",
-      "data": {
-       "text": "Autumn 1889",
-       "sub": "pests kept alive to feed the beetles"
-      }
-     },
      "pick": "pix:146013"
     },
     {
@@ -1847,7 +1808,7 @@
   },
   {
    "scene": "threat",
-   "duration": 26.03,
+   "duration": 26.04,
    "shots": [
     {
      "id": "threat-01",
@@ -1940,19 +1901,15 @@
       "lagoon",
       "flower"
      ],
-     "dur": 6.85,
+     "dur": 6.99,
      "pick": "pix:158543"
     },
     {
      "id": "finale-02",
-     "type": "stock",
-     "query": "ladybug sky",
-     "queries": [
-      "ladybug top of grass",
-      "ladybug flower macro",
-      "ladybird macro"
-     ],
-     "dur": 6.85,
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 6.99,
+     "source": "commons:File:Volcano on the horizon of Laguna Verde (4320190591).jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "mountain specialist",
@@ -1960,18 +1917,17 @@
        "text": "A mountain specialist",
        "sub": "tiny · dark · wingless"
       }
-     },
-     "pick": "pix:23595"
+     }
     },
     {
      "id": "finale-03",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 6.85,
+     "dur": 6.99,
      "source": "commons:File:Laguna Santa Rosa.jpg",
      "overlay": {
       "template": "lower-third",
-      "cue": "open question",
+      "cue": "And what does it eat",
       "data": {
        "text": "Diet: still unknown"
       }
@@ -1986,7 +1942,7 @@
       "andes landscape",
       "patagonia mountains"
      ],
-     "dur": 6.85,
+     "dur": 6.74,
      "overlay": {
       "template": "lower-third",
       "cue": "Petra Wallem",
@@ -1999,11 +1955,25 @@
     },
     {
      "id": "finale-05",
-     "type": "external-image",
-     "motion": "pan-left",
-     "dur": 6.85,
-     "source": "commons:File:Eriopis connexa 165685667.jpg",
-     "caption": "Eriopis connexa · a relative"
+     "type": "stock",
+     "query": "ladybug macro",
+     "queries": [
+      "ladybug grass",
+      "ladybug sunset",
+      "andes sunset",
+      "ladybug",
+      "ladybird",
+      "insect macro",
+      "leaf macro",
+      "grass",
+      "andes",
+      "mountains",
+      "salt flat",
+      "lagoon",
+      "flower"
+     ],
+     "dur": 6.74,
+     "pick": "pix:46430"
     },
     {
      "id": "finale-06",
@@ -2014,7 +1984,7 @@
       "ladybug plant",
       "ladybird leaf"
      ],
-     "dur": 6.85,
+     "dur": 6.74,
      "pick": "pix:211379"
     },
     {
