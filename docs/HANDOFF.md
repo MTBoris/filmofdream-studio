@@ -1,4 +1,23 @@
-# HANDOFF — Film of Dream (state on 2026-12-12, evening)
+# HANDOFF — Film of Dream (state on 2026-12-13, night)
+
+## English remake of 012 «Birds that know which snake not to touch» — uploaded UNLISTED (scheduled run, 2026-12-12/13)
+- **Link: https://youtu.be/j5X4i_1edq8** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/012-blackbirds-rattlesnakes-en`.
+  Title: «These Birds Have Never Seen a Rattlesnake. So Why Won't They Touch One?» Uploaded by `upload-built.yml` (run 49047066939)
+  from the reviewed build run **49044474934** (exactly the reviewed file). **Length 8:19** (1373 words, en-US-AndrewNeural).
+  The Russian 012 (https://youtu.be/SiZpciruKsA) is untouched. Public status / schedule — only Boris.
+- Text: natural English narration (not word-for-word), same `@scene` names/order and facts; facts re-checked against Audubon and the
+  OSU/EurekAlert release. Subscribe call #1 at 0:34 («subscribe to Film of Dream»), #2 at 8:10.
+- Pictures: the same reviewed picks, Commons photos and **the two cached reconstructions (no new Omni spending, $0)**; captions,
+  overlays, labels (SCHEMA, RECONSTRUCTION) and the 9 code figures in English. Thumbnail «80 : 1» + «why?».
+- New tools: `scripts/sb_retime.py` (retimes a reviewed storyboard to a new narration, keeps every overlay cue inside its shot — use it
+  for the other remakes); `figures.py` EN table (an English episode stops if a figure would show Cyrillic); `tests/test_lang.py` treats
+  `NNN-name-en` folders as English. ASR report header now names the recogniser language.
+- Review (frame sheets every 2 s, 2 builds): build 1 → «≈150million» without a space (`parse_value` eats it; use `"unit"`) → fixed.
+  Build 2: no Cyrillic in any frame or on the thumbnail. Known small things are the same as in the Russian 012 (generic marsh stock,
+  robin/dipper at nests, repeated photos). ASR: «Ground squirrels» heard as «brown squirrels» at 2:02, «conk-la-ree» → «conch lorry»
+  (1:17) — please listen; the other differences are numbers written as digits.
+- Remakes status: 012 done; 013 was being built by a parallel run (`episodes/013-glowing-scorpion-en`); 014–017 still to do.
+
 
 ## Episode 017 «Белла и кожистые черепахи Эквадора» — uploaded UNLISTED (scheduled run, 2026-12-12)
 - **Link: https://youtu.be/oQgC3xDL2_c** (unlisted, category 24 — checked by yt-check; thumbnail set). Title: «Самая большая черепаха на
