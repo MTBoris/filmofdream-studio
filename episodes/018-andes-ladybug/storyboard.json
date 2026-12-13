@@ -1161,10 +1161,24 @@
     },
     {
      "id": "dark-06",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "black beetle",
+     "queries": [
+      "ladybug macro",
+      "andes",
+      "mountain sky",
+      "beetle",
+      "ladybug",
+      "ladybird",
+      "insect macro",
+      "leaf macro",
+      "grass",
+      "mountains",
+      "salt flat",
+      "lagoon",
+      "flower"
+     ],
      "dur": 3.72,
-     "source": "commons:File:Majestic Ojos del Salado volcano (4320230217).jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "Eriopis minima",
@@ -1172,7 +1186,8 @@
        "text": "Eriopis minima",
        "sub": "a relative: same size, wings reduced too"
       }
-     }
+     },
+     "pick": "pix:233745"
     },
     {
      "id": "dark-07",
