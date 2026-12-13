@@ -19,6 +19,24 @@
 - Remakes status: 012 done; 013 was being built by a parallel run (`episodes/013-glowing-scorpion-en`); 014–017 still to do.
 
 
+## Episode 013-en (English remake of 013 «glowing scorpion») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/LJFuLCZdgRU** (unlisted, category 24 — checked by yt-check; thumbnail set). Title: «Scientists Turned On UV Lights in the Atacama at Night. One
+  Glow Was a New Species». Uploaded by `upload-built.yml` (run 49054030079) from the reviewed build run **49051281318** (exactly the
+  reviewed file). **Length 8:22** (1400 words, en-US-AndrewNeural). Public status / schedule — only Boris. Russian 013 untouched.
+- Same scenes, same facts (fact table of 013), same Commons photos and reviewed picks; both cached reconstructions reused (**$0 new
+  Omni Flash spending**), labelled RECONSTRUCTION. Gaffin named without a first name (as in the open source).
+- Changes vs the Russian build: `stock2 fetch` refused 2 old picks by tags (tiny_home-03 pix:134913 «fantasy, animation» → pix:32311
+  Uyuni at dawn; eerie_facts-04 pix:128010 «3d, animation» moon → pix:30356 star trails); review 1: map title cut off at 3:28 → «Its
+  entire known home»; green beech forest at 6:24 → Nevada desert scrub pix:91469.
+- **Pipeline bug fixed (#164):** produce3 resolves `picked.json` outside the episode folder, so `sb2.py` fell back to Russian:
+  English builds stamped **РЕКОНСТРУКЦИЯ** on reconstructions and **км** on map scale bars. Now the language comes from `$EP`.
+  **012-en build e2ed39e was made before this fix** (its shots.json has «РЕКОНСТРУКЦИЯ») — rebuild it before (or instead of) uploading.
+  `stock2 fetch` now lists all refused picks in one error (#163).
+- Review (frame sheets every 2 s, build 3): no Russian text in frame or on the thumbnail («IT GLOWS», «4,000 m»), no faces close (two
+  figures from behind in the night-search reconstruction 2:06), no logos; subscribe #1 at 0:36, #2 at 8:15.
+  Known small things: moon/night-sky stock in several places (as in 013); Monument-Valley-like buttes 7:26; dark clips 0:38–0:42, 3:36.
+  ASR: «Salar de Ascotán» → «saladuriscotin» (1:18 etc.), «Ollagüe» → «olig» (3:32), «Brachistosternus» → «brachystostornus» — please listen.
+
 ## Episode 017 «Белла и кожистые черепахи Эквадора» — uploaded UNLISTED (scheduled run, 2026-12-12)
 - **Link: https://youtu.be/oQgC3xDL2_c** (unlisted, category 24 — checked by yt-check; thumbnail set). Title: «Самая большая черепаха на
   Земле приплыла туда, где её почти не ждали. Учёные пытаются понять почему». Uploaded by `upload-built.yml` (run 49033069023) from the
