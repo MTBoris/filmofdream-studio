@@ -1,5 +1,28 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 015-en (English remake of 015 «gorillas' living ladder») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/XRf2h47XHZI** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/015-gorilla-ladder-en`.
+  Title: «Two Gorilla Sisters Built a "Living Ladder". Scientists Say It's Real Teamwork». Uploaded by `upload-built.yml`
+  (run 49063722691) from the reviewed build run **49060818907** (exactly the reviewed file). **Length 8:21** (1396 words,
+  en-US-AndrewNeural). Russian 015 (https://youtu.be/vRDxk_r3oW8) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 015 fact table; the ladder scene re-checked against
+  the TAU/EurekAlert release 2026-12-13 (Amelia climbed onto the rock, Lisha joined her **on the rock** on all fours; Levitzky's
+  «using another individual as a tool and true cooperation»; Hershkovitz: cooperation «even without language or preplanning»).
+  Subscribe call #1 at 0:38, #2 at 8:12.
+- Pictures: same picks, Commons photos and code figures (English text via the `figures.py` EN table), both cached reconstructions
+  reused (**$0 new Omni Flash spending**), labelled RECONSTRUCTION. Changes vs the Russian build: `stock2 fetch` refused tree-02
+  **pix:343366 (tagged «ai generated»)** → pix:253423 (real tree canopy from below). **The Russian 015 has that AI-tagged clip at
+  2:20–2:25** (scene «В сентябре…», tree crown) — Boris may want to know before publishing the Russian one. three_times-01 got a
+  longer base length so the retimed shot stays ≥ 2.5 s. Build 1 stopped at fill_meta (description 5169 > 5000 chars with credits)
+  → shorter intro (4878 chars).
+- Review (frame sheets every 2 s): no Cyrillic in any frame or on the thumbnail («4.5 METERS» + «teamwork?»), no people (only
+  far silhouettes in the savanna reconstruction 7:46), no logos. Known small things are the same as in the Russian 015
+  (silverbacks/mountain gorillas while the story is about two females, the ladder schema 5 times, an African elephant bathing under
+  the Mbeli Bai caption at 4:30). ASR: «Lisha» heard as «Leisha/Leesha» (the TAU release spells it «Leisha» once too),
+  Bwambale → «womble» (6:16, 6:22), Mbeli Bai → «mbele bay», Efi → «Effie» — please listen; the rest are numbers.
+- Remakes status: 012, 013, 014, 015 done; 016 was being built by a parallel run; next by the order: 017, 011, 010 … 001.
+
+
 ## Episode 014-en (English remake of 014 «wallabies across the sea») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/Z2OMQkwbyCY** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/014-wallaby-voyage-en`.
   Title: «42,000 Years Ago, People Took Live Wallabies Across the Sea. Scientists Still Argue Why». Uploaded by `upload-built.yml`
