@@ -42,10 +42,10 @@
      "dur": 8.35,
      "overlay": {
       "template": "lower-third",
-      "cue": "Почти полтора",
+      "cue": "Almost a mile",
       "data": {
-       "text": "≈ 1,4 км под поверхностью",
-       "sub": "Южно-Китайское море"
+       "text": "≈ 1.4 km below the surface",
+       "sub": "South China Sea"
       }
      },
      "pick": "pix:304019"
@@ -56,13 +56,13 @@
      "motion": "none",
      "dur": 8.35,
      "asset_id": "mud_hook",
-     "label": "СХЕМА",
+     "label": "SCHEMA",
      "overlay": {
       "template": "lower-third",
-      "cue": "этом иле",
+      "cue": "forty centimeters down",
       "data": {
-       "text": "Длина — больше 15 см",
-       "sub": "живёт в иле на глубине ≈ 40 см"
+       "text": "Over 15 cm long",
+       "sub": "lives ≈ 40 cm deep in the mud"
       }
      }
     },
@@ -101,10 +101,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "клетках",
+      "cue": "Inside its cells",
       "data": {
-       "text": "Больше 20 слоёв",
-       "sub": "вокруг каждого шарика"
+       "text": "More than 20 layers",
+       "sub": "around every little ball"
       }
      },
      "pick": "pix:99555"
@@ -149,10 +149,10 @@
      "dur": 8.34,
      "overlay": {
       "template": "lower-third",
-      "cue": "Внутри каждого",
+      "cue": "inside every one",
       "data": {
-       "text": "Сотни и тысячи бактерий",
-       "sub": "в одном шарике"
+       "text": "Hundreds to thousands of bacteria",
+       "sub": "in a single ball"
       }
      },
      "pick": "pix:200424"
@@ -163,7 +163,7 @@
      "motion": "none",
      "dur": 8.34,
      "asset_id": "dracosphera_single",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "hook_question-03",
@@ -245,7 +245,7 @@
      "motion": "push-in",
      "dur": 8.34,
      "source": "commons:File:Expl1801 - Flickr - NOAA Photo Library.jpg",
-     "caption": "Мидии у холодного сипа (NOAA)"
+     "caption": "Mussels at a cold seep (NOAA)"
     },
     {
      "id": "seep-02",
@@ -282,9 +282,9 @@
      "dur": 8.34,
      "overlay": {
       "template": "ocean-map",
-      "cue": "Вода",
+      "cue": "water there is",
       "data": {
-       "title": "Сип «Хайма»",
+       "title": "The Haima seep",
        "center": [
         16.5,
         112.5
@@ -294,18 +294,18 @@
        "marker": {
         "lat": 16.732,
         "lon": 110.461,
-        "label": "Хайма · 1385 м"
+        "label": "Haima · 1385 m"
        },
        "areas": [
         {
          "lat": 19.2,
          "lon": 109.6,
-         "label": "ХАЙНАНЬ"
+         "label": "HAINAN"
         },
         {
          "lat": 14.5,
          "lon": 114.5,
-         "label": "ЮЖНО-КИТАЙСКОЕ МОРЕ"
+         "label": "SOUTH CHINA SEA"
         }
        ]
       }
@@ -320,10 +320,10 @@
      "source": "commons:File:The Southern Hydrate Ridge is rich in animals (OOI 285).jpg",
      "overlay": {
       "template": "lower-third",
-      "cue": "пятнадцатом",
+      "cue": "It was discovered",
       "data": {
-       "text": "Открыт в 2015 году",
-       "sub": "глубина ≈ 1380–1390 м"
+       "text": "Discovered in 2015",
+       "sub": "depth ≈ 1380–1390 m"
       }
      }
     }
@@ -405,9 +405,9 @@
      "dur": 7.06,
      "overlay": {
       "template": "ocean-map",
-      "cue": "Американская экспедиция",
+      "cue": "An American expedition",
       "data": {
-       "title": "Галапагосский рифт, 1977",
+       "title": "Galápagos Rift, 1977",
        "center": [
         0.5,
         -87.0
@@ -417,18 +417,18 @@
        "marker": {
         "lat": 0.8,
         "lon": -86.1,
-        "label": "рифт · ≈ 2500 м"
+        "label": "rift · ≈ 2500 m"
        },
        "areas": [
         {
          "lat": -1.4,
          "lon": -79.0,
-         "label": "ЭКВАДОР"
+         "label": "ECUADOR"
         },
         {
          "lat": -0.6,
          "lon": -90.6,
-         "label": "ГАЛАПАГОСЫ"
+         "label": "GALÁPAGOS"
         }
        ]
       }
@@ -441,7 +441,7 @@
      "motion": "pan-right",
      "dur": 7.06,
      "source": "commons:File:Brachyuran crabs on hydrothermal vents, Galapagos Rift (Expl6510 9784126816).jpg",
-     "caption": "Галапагосский рифт (NOAA)"
+     "caption": "Galápagos Rift (NOAA)"
     },
     {
      "id": "vents_1977-04",
@@ -451,10 +451,10 @@
      "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg",
      "overlay": {
       "template": "lower-third",
-      "cue": "только на тринадцати",
+      "cue": "Only thirteen showed",
       "data": {
-       "text": "13 снимков из 3000",
-       "sub": "на остальных — голая лава"
+       "text": "13 photos out of 3000",
+       "sub": "the rest: bare lava"
       }
      }
     },
@@ -464,7 +464,7 @@
      "motion": "push-in",
      "dur": 7.06,
      "source": "commons:File:330-PSA-139-64 (USN 1097019) (22754473376).jpg",
-     "caption": "Аппарат «Элвин» (архив ВМС США)"
+     "caption": "Submersible Alvin (US Navy archive)"
     },
     {
      "id": "vents_1977-06",
@@ -502,10 +502,10 @@
      "dur": 8.36,
      "overlay": {
       "template": "lower-third",
-      "cue": "Раковины длиной",
+      "cue": "Clams up to",
       "data": {
-       "text": "Раковины до 30 см",
-       "sub": "крабы, осьминог, рыбы"
+       "text": "Clams up to 30 cm",
+       "sub": "crabs, an octopus, fish"
       }
      },
      "pick": "pix:1198"
@@ -518,10 +518,10 @@
      "source": "commons:File:Inactive hydrothermal vents, Galapagos Rift (Expl6488 9667229132).jpg",
      "overlay": {
       "template": "lower-third",
-      "cue": "разве глубокий",
+      "cue": "the deep ocean supposed",
       "data": {
-       "text": "Джек Корлисс, 1977",
-       "sub": "«Разве глубокий океан не должен быть пустыней?»"
+       "text": "Jack Corliss, 1977",
+       "sub": "\"Isn't the deep ocean supposed to be like a desert?\""
       }
      }
     }
@@ -573,10 +573,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "энергию",
+      "cue": "draw their energy",
       "data": {
-       "text": "Хемосинтез",
-       "sub": "энергия из химических реакций — без солнца"
+       "text": "Chemosynthesis",
+       "sub": "energy from chemical reactions, no sunlight"
       }
      },
      "pick": "pix:35506"
@@ -628,10 +628,10 @@
      "dur": 4.93,
      "overlay": {
       "template": "lower-third",
-      "cue": "ни рта",
+      "cue": "no mouth",
       "data": {
-       "text": "Нет рта, нет кишечника",
-       "sub": "высотой ≈ в рост человека"
+       "text": "No mouth, no gut",
+       "sub": "as tall as a person"
       }
      },
      "pick": "pix:128014"
@@ -704,10 +704,10 @@
      "dur": 5.6,
      "overlay": {
       "template": "lower-third",
-      "cue": "аспирантка",
+      "cue": "graduate student",
       "data": {
-       "text": "Коллин Каванаф",
-       "sub": "аспирантка Гарвардского университета"
+       "text": "Colleen Cavanaugh",
+       "sub": "Harvard graduate student"
       }
      },
      "pick": "pix:136996"
@@ -718,7 +718,7 @@
      "motion": "none",
      "dur": 5.6,
      "asset_id": "riftia_scheme",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "riftia-06",
@@ -754,10 +754,10 @@
      "dur": 5.6,
      "overlay": {
       "template": "lower-third",
-      "cue": "восемьдесят первом",
+      "cue": "her paper about",
       "data": {
-       "text": "1981 · статья в Science",
-       "sub": "бактерии внутри червя"
+       "text": "1981 · paper in Science",
+       "sub": "bacteria inside the worm"
       }
      },
      "pick": "pix:191084"
@@ -836,10 +836,10 @@
      "dur": 8.15,
      "overlay": {
       "template": "lower-third",
-      "cue": "восемьдесят третьем",
+      "cue": "similar oases",
       "data": {
-       "text": "1983 · Мексиканский залив",
-       "sub": "холодные сипы · ≈ 3200 м"
+       "text": "1983 · Gulf of Mexico",
+       "sub": "cold seeps · ≈ 3200 m"
       }
      },
      "pick": "pix:147107"
@@ -912,10 +912,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "долгожителями",
+      "cue": "remarkably",
       "data": {
-       "text": "Больше 250 лет",
-       "sub": "возраст некоторых трубчатых червей (оценка)"
+       "text": "Over 250 years",
+       "sub": "age of some seep tubeworms (estimate)"
       }
      },
      "pick": "pix:244839"
@@ -963,10 +963,10 @@
      "dur": 7.49,
      "overlay": {
       "template": "lower-third",
-      "cue": "Двадцатого сентября",
+      "cue": "On the twentieth",
       "data": {
-       "text": "20 сентября 2022",
-       "sub": "сип «Хайма» · 1385 м"
+       "text": "September 20, 2022",
+       "sub": "Haima seep · 1385 m"
       }
      },
      "pick": "pix:237249"
@@ -979,10 +979,10 @@
      "source": "commons:File:Expl1208 - Flickr - NOAA Photo Library.jpg",
      "overlay": {
       "template": "lower-third",
-      "cue": "трубку длиной",
+      "cue": "tube into the mud",
       "data": {
-       "text": "Трубка 60 см",
-       "sub": "рядом с колонией двустворчатых моллюсков"
+       "text": "A 60 cm tube",
+       "sub": "next to a colony of clams"
       }
      }
     },
@@ -992,7 +992,7 @@
      "motion": "none",
      "dur": 7.49,
      "asset_id": "mud_core",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "found-04",
@@ -1031,10 +1031,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "Самое крупное",
+      "cue": "The biggest one",
       "data": {
-       "text": "154 × 20 мм",
-       "sub": "4 экземпляра · новый вид"
+       "text": "154 × 20 mm",
+       "sub": "4 specimens · a new species"
       }
      },
      "pick": "pix:80111"
@@ -1081,10 +1081,10 @@
      "dur": 7.73,
      "overlay": {
       "template": "lower-third",
-      "cue": "относится",
+      "cue": "belongs to a rare",
       "data": {
-       "text": "Каудофовеаты",
-       "sub": "моллюски без раковины, в известковых чешуйках"
+       "text": "Caudofoveates",
+       "sub": "shell-less molluscs covered in chalky scales"
       }
      },
      "pick": "pix:29490"
@@ -1125,9 +1125,9 @@
      "dur": 7.73,
      "overlay": {
       "template": "lower-third",
-      "cue": "знают",
+      "cue": "Scientists know",
       "data": {
-       "text": "≈ 140 видов"
+       "text": "≈ 140 species"
       }
      },
      "pick": "pix:29549"
@@ -1138,7 +1138,7 @@
      "motion": "none",
      "dur": 7.73,
      "asset_id": "size_compare",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "caudofoveata-04",
@@ -1176,10 +1176,10 @@
      "dur": 7.73,
      "overlay": {
       "template": "lower-third",
-      "cue": "Это первый",
+      "cue": "It is the first",
       "data": {
-       "text": "Первый — у хемосинтеза",
-       "sub": "родственник — в Мексиканском заливе, > 10 000 км"
+       "text": "First one at a chemosynthetic site",
+       "sub": "a relative in the Gulf of Mexico, > 10,000 km away"
       }
      },
      "pick": "pix:117385"
@@ -1260,10 +1260,10 @@
      "dur": 6.98,
      "overlay": {
       "template": "lower-third",
-      "cue": "Новый вид",
+      "cue": "The new species",
       "data": {
        "text": "Chaetoderma shenloong",
-       "sub": "Shén — божественный · Loong — дракон"
+       "sub": "Shén: divine · Loong: dragon"
       }
      },
      "pick": "pix:374784"
@@ -1309,10 +1309,10 @@
      "dur": 8.55,
      "overlay": {
       "template": "lower-third",
-      "cue": "повелевает",
+      "cue": "commands the clouds",
       "data": {
-       "text": "Дракон китайских легенд",
-       "sub": "повелевает облаками и дождём"
+       "text": "The dragon of Chinese legend",
+       "sub": "commands the clouds and the rain"
       }
      },
      "pick": "pix:218658"
@@ -1351,10 +1351,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "десятку",
+      "cue": "ten most remarkable",
       "data": {
-       "text": "WoRMS: 10 примечательных",
-       "sub": "новых морских видов 2024 года"
+       "text": "WoRMS: top 10",
+       "sub": "new marine species of 2024"
       }
      },
      "pick": "pix:230029"
@@ -1405,7 +1405,7 @@
      "motion": "none",
      "dur": 8.19,
      "asset_id": "body_plan",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "body-03",
@@ -1519,10 +1519,10 @@
      "dur": 7.93,
      "overlay": {
       "template": "lower-third",
-      "cue": "журнале",
+      "cue": "the journal",
       "data": {
        "text": "Nature Communications",
-       "sub": "30 октября 2026 · Гонконг, Китай, Япония"
+       "sub": "October 30, 2026 · Hong Kong, China, Japan"
       }
      },
      "pick": "pix:228697"
@@ -1533,7 +1533,7 @@
      "motion": "none",
      "dur": 7.93,
      "asset_id": "dracosphera_cell",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "dracosphera-04",
@@ -1607,10 +1607,10 @@
      "dur": 7.93,
      "overlay": {
       "template": "lower-third",
-      "cue": "ни ядра",
+      "cue": "no nucleus",
       "data": {
-       "text": "Нет ядра, нет лизосом",
-       "sub": "не клетка и не «желудок»"
+       "text": "No nucleus, no lysosomes",
+       "sub": "not a cell, not a \"stomach\""
       }
      },
      "pick": "pix:127035"
@@ -1651,10 +1651,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "Учёные назвали",
+      "cue": "scientists named",
       "data": {
        "text": "Dracosphera",
-       "sub": "draco — дракон · sphera — шар"
+       "sub": "draco: dragon · sphera: sphere"
       }
      },
      "pick": "pix:240239"
@@ -1710,10 +1710,10 @@
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "Моллюск",
+      "cue": "most likely reaches",
       "data": {
-       "text": "Жабры — на заднем конце",
-       "sub": "скорее всего, тянутся к кислороду"
+       "text": "Gills at the rear end",
+       "sub": "most likely reaching for oxygen"
       }
      }
     },
@@ -1751,10 +1751,10 @@
      "dur": 6.37,
      "overlay": {
       "template": "lower-third",
-      "cue": "Слои",
+      "cue": "layers of membrane may",
       "data": {
-       "text": "ГИПОТЕЗА",
-       "sub": "слои замедляют кислород"
+       "text": "HYPOTHESIS",
+       "sub": "the layers slow oxygen down"
       }
      },
      "pick": "pix:112667"
@@ -1765,7 +1765,7 @@
      "motion": "none",
      "dur": 6.37,
      "asset_id": "oxygen_layers",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "why_layers-05",
@@ -1851,10 +1851,10 @@
      "dur": 6.8,
      "overlay": {
       "template": "lower-third",
-      "cue": "Улитка с",
+      "cue": "snail lives at",
       "data": {
-       "text": "Улитка с чешуйчатой ногой",
-       "sub": "горячие источники Индийского океана"
+       "text": "Scaly-foot snail",
+       "sub": "hot vents of the Indian Ocean"
       }
      },
      "pick": "pix:32141"
@@ -1892,10 +1892,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "сердце",
+      "cue": "enormous heart",
       "data": {
-       "text": "Сердце ≈ 4 % тела",
-       "sub": "взрослой не ест"
+       "text": "Heart ≈ 4% of its body",
+       "sub": "adults never eat"
       }
      },
      "pick": "pix:218177"
@@ -1978,10 +1978,10 @@
      "dur": 6.4,
      "overlay": {
       "template": "lower-third",
-      "cue": "собственная",
+      "cue": "their own DNA",
       "data": {
-       "text": "Своя ДНК",
-       "sub": "делятся почти как бактерии"
+       "text": "Their own DNA",
+       "sub": "divide almost like bacteria"
       }
      },
      "pick": "pix:7710"
@@ -2022,16 +2022,16 @@
      "dur": 6.4,
      "overlay": {
       "template": "ocean-timeline",
-      "cue": "Ещё в",
+      "cue": "Back in",
       "data": {
        "events": [
         {
          "date": "1905",
-         "label": "Мережковский: части клеток — бывшие организмы"
+         "label": "Mereschkowski: parts of cells were once organisms"
         },
         {
          "date": "1967",
-         "label": "Маргулис развивает идею"
+         "label": "Margulis develops the idea"
         }
        ]
       }
@@ -2146,10 +2146,10 @@
      "dur": 6.4,
      "overlay": {
       "template": "lower-third",
-      "cue": "произошли",
+      "cue": "mitochondria came from",
       "data": {
-       "text": "Митохондрии — от бактерий",
-       "sub": "> 1,6 млрд лет назад"
+       "text": "Mitochondria came from bacteria",
+       "sub": "> 1.6 billion years ago"
       }
      },
      "pick": "pix:134511"
@@ -2203,10 +2203,10 @@
      "dur": 8.11,
      "overlay": {
       "template": "lower-third",
-      "cue": "не митохондрия",
+      "cue": "is not a mitochondrion",
       "data": {
-       "text": "Дракосфера ≠ митохондрия",
-       "sub": "колония бактерий внутри клетки"
+       "text": "Dracosphera ≠ mitochondrion",
+       "sub": "a colony of bacteria inside a cell"
       }
      },
      "pick": "pix:130231"
@@ -2217,7 +2217,7 @@
      "motion": "none",
      "dur": 8.11,
      "asset_id": "dracosphera_single",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "caveats-03",
@@ -2252,10 +2252,10 @@
      "dur": 8.11,
      "overlay": {
       "template": "lower-third",
-      "cue": "Вопросов",
+      "cue": "more questions than",
       "data": {
-       "text": "Пока не известно:",
-       "sub": "как образуются слои · как бактерии попадают внутрь"
+       "text": "Still unknown:",
+       "sub": "how the layers form · how bacteria get inside"
       }
      },
      "pick": "pix:16160"
@@ -2305,7 +2305,7 @@
      "motion": "none",
      "dur": 5.37,
      "asset_id": "dracosphera_cell",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "finale-02",
@@ -2342,9 +2342,9 @@
      "dur": 8.69,
      "overlay": {
       "template": "lower-third",
-      "cue": "всё сразу",
+      "cue": "all of them at once",
       "data": {
-       "text": "Ферма за двадцатью стенами"
+       "text": "A farm behind twenty walls"
       }
      },
      "pick": "pix:39220"
@@ -2419,10 +2419,10 @@
      "dur": 8.69,
      "overlay": {
       "template": "lower-third",
-      "cue": "одной трубке",
+      "cue": "a single tube",
       "data": {
-       "text": "Трубка ила · 1385 м",
-       "sub": "20 сентября 2022"
+       "text": "A tube of mud · 1385 m",
+       "sub": "September 20, 2022"
       }
      },
      "pick": "pix:95447"
