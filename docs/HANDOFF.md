@@ -1,5 +1,24 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 009-en (English remake of 009 «dinosaur blood») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/0oL2ep0e8o4** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/009-dinosaur-blood-en`.
+  Title: «Scientists Found Traces of Blood in a 115-Million-Year-Old Dinosaur Bone. Not Everyone Believes It». Uploaded by `upload-built.yml`
+  (run 49086807697) from the reviewed build run **49083164451** (exactly the reviewed file). **Length 8:27** (1361 words,
+  en-US-AndrewNeural). Russian 009 (https://youtu.be/_bJaA0NGVMw) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 009 fact table, plus details re-checked 2026-12-13 against
+  The Scientist, Science News and Sci.News (≈20 µm structures, iron/carbon/nitrogen, heme B by mass spectrometry, microbial-mat check against
+  contamination, hausmannite as antioxidant, Grice «no reference…», Schweitzer «I am not convinced», heme signal from the whole bone) — all
+  three added to the sources. Schweitzer's «smaller» → «size doesn't match» (sources: «differ in size and shape»). First narration put
+  subscribe #1 at 0:53 → hook trimmed; now the word «Subscribe» is at **0:41**, #2 at 8:21.
+- Pictures: same reviewed picks; the 3 code figures redrawn in English (`figures.py` EN table for 009; heme labels now go through `tr()`);
+  captions/overlays/map labels translated, cues re-anchored, `sb_retime.py`. Azure merges «November 2026» into one word → hook-02 cue is
+  «scientists announced». No reconstructions in this episode ($0). One build, no fixes needed.
+- Review (frame sheets every 2 s): no Cyrillic in any frame, in shots.json, in the description or on the thumbnail («DINOSAUR BLOOD?»).
+  Known small things are the same as in the Russian 009 (generic canyons/badlands for Brazil, Copacabana/Rio for the museum, library shelves
+  for the storage room, lab stock, birds and alligators as modern relatives; tiny far-away tourists on the thumbnail canyon). ASR: only names
+  (Ceará → «serra», Aratasaurus → «erratosaurus», Kliti → «cliddy», hausmannite → «hosmonite») and numbers — please listen.
+- Remakes status: 012, 013, 014, 015, 016, 017, 011, 010, 009 done; next by the order: 008, 007, 006, 005, 004, 003, 002, 001.
+
 ## Episode 010-en (English remake of 010 «Tree of Ténéré») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/NLdtaMZimI8** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/010-tenere-tree-en`.
   Title: «The Only Tree for 250 Miles in the Sahara. It Survived 300 Years — Until a Truck Hit It». Uploaded by `upload-built.yml`
