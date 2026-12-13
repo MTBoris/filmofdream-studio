@@ -21,7 +21,7 @@
   7:36; two compass clips close together 2:30 and 2:40). Old_reports «December 1981» lower-third is on screen only ≈2.2 s (end of scene).
   ASR: Hessdalen → «hestalen», Røros → «roros», Bjørn Gitle Hauge → «bjorn giddlehoge», Monari → «manari», Hesja → «hesha» — please
   listen; the rest are numbers.
-- Remakes status: 005, 007–017 done; 006 was being built by a parallel run; next by the order: 004, 003, 002, 001.
+- Remakes status: 005–017 done (006-en: https://youtu.be/7lx77ogT7aA, parallel run); next by the order: 004, 003, 002, 001.
 
 ## Episode 007-en (English remake of 007 «Betelgeuse and its hidden companion») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/4AJ0PCqsBxM** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/007-betelgeuse-en`.
