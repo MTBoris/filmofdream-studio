@@ -1,0 +1,2447 @@
+{
+ "version": 2,
+ "stock_profile": "deep-sea",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 26.53,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "underwater dark",
+     "queries": [
+      "deep sea",
+      "underwater particles",
+      "dark water",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 8.84,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Almost a mile",
+      "data": {
+       "text": "≈ 1.4 km below the surface",
+       "sub": "South China Sea"
+      }
+     },
+     "pick": "pix:304019"
+    },
+    {
+     "id": "hook-02",
+     "type": "image",
+     "motion": "none",
+     "dur": 8.84,
+     "asset_id": "mud_hook",
+     "label": "SCHEMA",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "forty centimeters down",
+      "data": {
+       "text": "Over 15 cm long",
+       "sub": "lives ≈ 40 cm deep in the mud"
+      }
+     }
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "underwater particles",
+     "queries": [
+      "underwater dark",
+      "deep sea",
+      "dark water",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Inside its cells",
+      "data": {
+       "text": "More than 20 layers",
+       "sub": "around every little ball"
+      }
+     },
+     "pick": "pix:99555"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 31.58,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "jellyfish",
+     "queries": [
+      "underwater bubbles",
+      "microorganism",
+      "underwater light",
+      "deep sea",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.9,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "inside every one",
+      "data": {
+       "text": "Hundreds to thousands of bacteria",
+       "sub": "in a single ball"
+      }
+     },
+     "pick": "pix:200424"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "image",
+     "motion": "none",
+     "dur": 7.9,
+     "asset_id": "dracosphera_single",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "microorganism",
+     "queries": [
+      "jellyfish",
+      "underwater bubbles",
+      "underwater light",
+      "deep sea",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.9,
+     "pick": "pix:71122"
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "underwater light",
+     "queries": [
+      "jellyfish",
+      "underwater bubbles",
+      "microorganism",
+      "deep sea",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "pick": "pix:63560"
+    }
+   ]
+  },
+  {
+   "scene": "seep",
+   "duration": 22.34,
+   "shots": [
+    {
+     "id": "seep-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.44,
+     "source": "commons:File:Expl1801 - Flickr - NOAA Photo Library.jpg",
+     "caption": "Mussels at a cold seep (NOAA)"
+    },
+    {
+     "id": "seep-02",
+     "type": "stock",
+     "query": "seabed",
+     "queries": [
+      "underwater bubbles",
+      "sea floor",
+      "bubbles",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 6.04,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "water there is",
+      "data": {
+       "title": "The Haima seep",
+       "center": [
+        16.5,
+        112.5
+       ],
+       "span_km": 1600,
+       "borders": false,
+       "marker": {
+        "lat": 16.732,
+        "lon": 110.461,
+        "label": "Haima · 1385 m"
+       },
+       "areas": [
+        {
+         "lat": 19.2,
+         "lon": 109.6,
+         "label": "HAINAN"
+        },
+        {
+         "lat": 14.5,
+         "lon": 114.5,
+         "label": "SOUTH CHINA SEA"
+        }
+       ]
+      }
+     },
+     "pick": "pix:13864"
+    },
+    {
+     "id": "seep-03",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:The Southern Hydrate Ridge is rich in animals (OOI 285).jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "It was discovered",
+      "data": {
+       "text": "Discovered in 2015",
+       "sub": "depth ≈ 1380–1390 m"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "vents_1977",
+   "duration": 50.2,
+   "shots": [
+    {
+     "id": "vents_1977-01",
+     "type": "stock",
+     "query": "ocean waves",
+     "queries": [
+      "open ocean",
+      "underwater dark",
+      "deep sea",
+      "seabed",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 4.98,
+     "pick": "pix:8809"
+    },
+    {
+     "id": "vents_1977-02",
+     "type": "stock",
+     "query": "open ocean",
+     "queries": [
+      "ocean waves",
+      "underwater dark",
+      "deep sea",
+      "seabed",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 8.01,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "An American expedition",
+      "data": {
+       "title": "Galápagos Rift, 1977",
+       "center": [
+        0.5,
+        -87.0
+       ],
+       "span_km": 2600,
+       "borders": true,
+       "marker": {
+        "lat": 0.8,
+        "lon": -86.1,
+        "label": "rift · ≈ 2500 m"
+       },
+       "areas": [
+        {
+         "lat": -1.4,
+         "lon": -79.0,
+         "label": "ECUADOR"
+        },
+        {
+         "lat": -0.6,
+         "lon": -90.6,
+         "label": "GALÁPAGOS"
+        }
+       ]
+      }
+     },
+     "pick": "pix:50643"
+    },
+    {
+     "id": "vents_1977-03",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.93,
+     "source": "commons:File:Brachyuran crabs on hydrothermal vents, Galapagos Rift (Expl6510 9784126816).jpg",
+     "caption": "Galápagos Rift (NOAA)"
+    },
+    {
+     "id": "vents_1977-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.26,
+     "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Only thirteen showed",
+      "data": {
+       "text": "13 photos out of 3000",
+       "sub": "the rest: bare lava"
+      }
+     }
+    },
+    {
+     "id": "vents_1977-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.6,
+     "source": "commons:File:330-PSA-139-64 (USN 1097019) (22754473376).jpg",
+     "caption": "Submersible Alvin (US Navy archive)"
+    },
+    {
+     "id": "vents_1977-06",
+     "type": "stock",
+     "query": "ocean waves",
+     "queries": [
+      "open ocean",
+      "underwater dark",
+      "deep sea",
+      "seabed",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 8.21,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Clams up to",
+      "data": {
+       "text": "Clams up to 30 cm",
+       "sub": "crabs, an octopus, fish"
+      }
+     },
+     "pick": "pix:1198"
+    },
+    {
+     "id": "vents_1977-07",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Inactive hydrothermal vents, Galapagos Rift (Expl6488 9667229132).jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the deep ocean supposed",
+      "data": {
+       "text": "Jack Corliss, 1977",
+       "sub": "\"Isn't the deep ocean supposed to be like a desert?\""
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "chemosynthesis",
+   "duration": 11.3,
+   "shots": [
+    {
+     "id": "chemosynthesis-01",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 3.93,
+     "source": "commons:File:Expl1751 - Flickr - NOAA Photo Library.jpg"
+    },
+    {
+     "id": "chemosynthesis-02",
+     "type": "stock",
+     "query": "bacteria",
+     "queries": [
+      "microorganism",
+      "underwater particles",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "draw their energy",
+      "data": {
+       "text": "Chemosynthesis",
+       "sub": "energy from chemical reactions, no sunlight"
+      }
+     },
+     "pick": "pix:35506"
+    }
+   ]
+  },
+  {
+   "scene": "riftia",
+   "duration": 33.61,
+   "shots": [
+    {
+     "id": "riftia-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.7,
+     "source": "commons:File:Expl0048 - Flickr - NOAA Photo Library.jpg"
+    },
+    {
+     "id": "riftia-02",
+     "type": "stock",
+     "query": "tentacles underwater",
+     "queries": [
+      "sea anemone",
+      "underwater dark",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 4.7,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "no mouth",
+      "data": {
+       "text": "No mouth, no gut",
+       "sub": "as tall as a person"
+      }
+     },
+     "pick": "pix:128014"
+    },
+    {
+     "id": "riftia-03",
+     "type": "stock",
+     "query": "underwater dark",
+     "queries": [
+      "sea anemone",
+      "tentacles underwater",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 2.5,
+     "pick": "pix:134169"
+    },
+    {
+     "id": "riftia-04",
+     "type": "stock",
+     "query": "sea anemone",
+     "queries": [
+      "tentacles underwater",
+      "underwater dark",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 5.78,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "graduate student",
+      "data": {
+       "text": "Colleen Cavanaugh",
+       "sub": "Harvard graduate student"
+      }
+     },
+     "pick": "pix:136996"
+    },
+    {
+     "id": "riftia-05",
+     "type": "image",
+     "motion": "none",
+     "dur": 5.33,
+     "asset_id": "riftia_scheme",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "riftia-06",
+     "type": "stock",
+     "query": "underwater dark",
+     "queries": [
+      "sea anemone",
+      "tentacles underwater",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 5.73,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "her paper about",
+      "data": {
+       "text": "1981 · paper in Science",
+       "sub": "bacteria inside the worm"
+      }
+     },
+     "pick": "pix:191084"
+    },
+    {
+     "id": "riftia-07",
+     "type": "stock",
+     "query": "sea anemone",
+     "queries": [
+      "tentacles underwater",
+      "underwater dark",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "pick": "pix:191078"
+    }
+   ]
+  },
+  {
+   "scene": "seeps_found",
+   "duration": 22.62,
+   "shots": [
+    {
+     "id": "seeps_found-01",
+     "type": "stock",
+     "query": "seabed",
+     "queries": [
+      "sea floor",
+      "deep sea",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.54,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "similar oases",
+      "data": {
+       "text": "1983 · Gulf of Mexico",
+       "sub": "cold seeps · ≈ 3200 m"
+      }
+     },
+     "pick": "pix:147107"
+    },
+    {
+     "id": "seeps_found-02",
+     "type": "stock",
+     "query": "sea floor",
+     "queries": [
+      "seabed",
+      "deep sea",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.54,
+     "pick": "pix:232309"
+    },
+    {
+     "id": "seeps_found-03",
+     "type": "stock",
+     "query": "deep sea",
+     "queries": [
+      "seabed",
+      "sea floor",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "remarkably",
+      "data": {
+       "text": "Over 250 years",
+       "sub": "age of some seep tubeworms (estimate)"
+      }
+     },
+     "pick": "pix:244839"
+    }
+   ]
+  },
+  {
+   "scene": "found",
+   "duration": 31.61,
+   "shots": [
+    {
+     "id": "found-01",
+     "type": "stock",
+     "query": "research vessel",
+     "queries": [
+      "ship ocean",
+      "ocean waves",
+      "seabed",
+      "sand underwater",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.9,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "On the twentieth",
+      "data": {
+       "text": "September 20, 2022",
+       "sub": "Haima seep · 1385 m"
+      }
+     },
+     "pick": "pix:237249"
+    },
+    {
+     "id": "found-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 8.79,
+     "source": "commons:File:Expl1208 - Flickr - NOAA Photo Library.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "tube into the mud",
+      "data": {
+       "text": "A 60 cm tube",
+       "sub": "next to a colony of clams"
+      }
+     }
+    },
+    {
+     "id": "found-03",
+     "type": "image",
+     "motion": "none",
+     "dur": 7.01,
+     "asset_id": "mud_core",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "found-04",
+     "type": "stock",
+     "query": "seabed",
+     "queries": [
+      "research vessel",
+      "ship ocean",
+      "ocean waves",
+      "sand underwater",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The biggest one",
+      "data": {
+       "text": "154 × 20 mm",
+       "sub": "4 specimens · a new species"
+      }
+     },
+     "pick": "pix:80111"
+    }
+   ]
+  },
+  {
+   "scene": "caudofoveata",
+   "duration": 36.17,
+   "shots": [
+    {
+     "id": "caudofoveata-01",
+     "type": "stock",
+     "query": "sea snail",
+     "queries": [
+      "shells underwater",
+      "seabed",
+      "sand underwater",
+      "sea cucumber",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.23,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "belongs to a rare",
+      "data": {
+       "text": "Caudofoveates",
+       "sub": "shell-less molluscs covered in chalky scales"
+      }
+     },
+     "pick": "pix:29490"
+    },
+    {
+     "id": "caudofoveata-02",
+     "type": "stock",
+     "query": "shells underwater",
+     "queries": [
+      "sea snail",
+      "seabed",
+      "sand underwater",
+      "sea cucumber",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.23,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Scientists know",
+      "data": {
+       "text": "≈ 140 species"
+      }
+     },
+     "pick": "pix:29549"
+    },
+    {
+     "id": "caudofoveata-03",
+     "type": "image",
+     "motion": "none",
+     "dur": 7.23,
+     "asset_id": "size_compare",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "caudofoveata-04",
+     "type": "stock",
+     "query": "sand underwater",
+     "queries": [
+      "sea snail",
+      "shells underwater",
+      "seabed",
+      "sea cucumber",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.23,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "It is the first",
+      "data": {
+       "text": "First one at a chemosynthetic site",
+       "sub": "a relative in the Gulf of Mexico, > 10,000 km away"
+      }
+     },
+     "pick": "pix:117385"
+    },
+    {
+     "id": "caudofoveata-05",
+     "type": "stock",
+     "query": "sea cucumber",
+     "queries": [
+      "sea snail",
+      "shells underwater",
+      "seabed",
+      "sand underwater",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "pick": "pix:152883"
+    }
+   ]
+  },
+  {
+   "scene": "name",
+   "duration": 28.31,
+   "shots": [
+    {
+     "id": "name-01",
+     "type": "stock",
+     "query": "underwater light",
+     "queries": [
+      "jellyfish",
+      "clouds rain",
+      "deep sea",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 6.36,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The new species",
+      "data": {
+       "text": "Chaetoderma shenloong",
+       "sub": "Shén: divine · Loong: dragon"
+      }
+     },
+     "pick": "pix:374784"
+    },
+    {
+     "id": "name-02",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.36,
+     "source": "commons:File:Herc underwater hires.jpg"
+    },
+    {
+     "id": "name-03",
+     "type": "stock",
+     "query": "clouds rain",
+     "queries": [
+      "underwater light",
+      "jellyfish",
+      "deep sea",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.8,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "commands the clouds",
+      "data": {
+       "text": "The dragon of Chinese legend",
+       "sub": "commands the clouds and the rain"
+      }
+     },
+     "pick": "pix:218658"
+    },
+    {
+     "id": "name-04",
+     "type": "stock",
+     "query": "deep sea",
+     "queries": [
+      "underwater light",
+      "jellyfish",
+      "clouds rain",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "ten most remarkable",
+      "data": {
+       "text": "WoRMS: top 10",
+       "sub": "new marine species of 2024"
+      }
+     },
+     "pick": "pix:230029"
+    }
+   ]
+  },
+  {
+   "scene": "body",
+   "duration": 22.64,
+   "shots": [
+    {
+     "id": "body-01",
+     "type": "stock",
+     "query": "microorganism",
+     "queries": [
+      "underwater particles",
+      "deep sea",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.54,
+     "pick": "pix:349452"
+    },
+    {
+     "id": "body-02",
+     "type": "image",
+     "motion": "none",
+     "dur": 7.54,
+     "asset_id": "body_plan",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "body-03",
+     "type": "stock",
+     "query": "deep sea",
+     "queries": [
+      "microorganism",
+      "underwater particles",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "pick": "pix:254450"
+    }
+   ]
+  },
+  {
+   "scene": "dracosphera",
+   "duration": 43.85,
+   "shots": [
+    {
+     "id": "dracosphera-01",
+     "type": "stock",
+     "query": "microscopy",
+     "queries": [
+      "microorganism",
+      "cells",
+      "algae microscope",
+      "plankton",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 4.93,
+     "pick": "pix:205704"
+    },
+    {
+     "id": "dracosphera-02",
+     "type": "stock",
+     "query": "microorganism",
+     "queries": [
+      "microscopy",
+      "cells",
+      "algae microscope",
+      "plankton",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.78,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the journal",
+      "data": {
+       "text": "Nature Communications",
+       "sub": "October 30, 2026 · Hong Kong, China, Japan"
+      }
+     },
+     "pick": "pix:228697"
+    },
+    {
+     "id": "dracosphera-03",
+     "type": "image",
+     "motion": "none",
+     "dur": 7.78,
+     "asset_id": "dracosphera_cell",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "dracosphera-04",
+     "type": "stock",
+     "query": "algae microscope",
+     "queries": [
+      "microscopy",
+      "microorganism",
+      "cells",
+      "plankton",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.78,
+     "pick": "pix:120729"
+    },
+    {
+     "id": "dracosphera-05",
+     "type": "stock",
+     "query": "plankton",
+     "queries": [
+      "microscopy",
+      "microorganism",
+      "cells",
+      "algae microscope",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.78,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "no nucleus",
+      "data": {
+       "text": "No nucleus, no lysosomes",
+       "sub": "not a cell, not a \"stomach\""
+      }
+     },
+     "pick": "pix:127035"
+    },
+    {
+     "id": "dracosphera-06",
+     "type": "stock",
+     "query": "microscopy",
+     "queries": [
+      "microorganism",
+      "cells",
+      "algae microscope",
+      "plankton",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "scientists named",
+      "data": {
+       "text": "Dracosphera",
+       "sub": "draco: dragon · sphera: sphere"
+      }
+     },
+     "pick": "pix:240239"
+    }
+   ]
+  },
+  {
+   "scene": "why_layers",
+   "duration": 30.65,
+   "shots": [
+    {
+     "id": "why_layers-01",
+     "type": "stock",
+     "query": "seabed",
+     "queries": [
+      "underwater dark",
+      "underwater bubbles",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 6.13,
+     "pick": "pix:227502"
+    },
+    {
+     "id": "why_layers-02",
+     "type": "video",
+     "source": "veo:mud_dragon",
+     "dur": 7.37,
+     "veo": {
+      "prompt": "Cross-section of dark deep-sea mud at a methane seep, a long slender pale worm-like mollusc covered in tiny glistening scales lies buried deep in black sediment, its rear end reaching up toward the seafloor surface where white clams sit, dim bluish light, scientific documentary style, slow camera push-in, no text",
+      "seconds": 7
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "most likely reaches",
+      "data": {
+       "text": "Gills at the rear end",
+       "sub": "most likely reaching for oxygen"
+      }
+     }
+    },
+    {
+     "id": "why_layers-03",
+     "type": "stock",
+     "query": "underwater bubbles",
+     "queries": [
+      "seabed",
+      "underwater dark",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 5.08,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "layers of membrane may",
+      "data": {
+       "text": "HYPOTHESIS",
+       "sub": "the layers slow oxygen down"
+      }
+     },
+     "pick": "pix:112667"
+    },
+    {
+     "id": "why_layers-04",
+     "type": "image",
+     "motion": "none",
+     "dur": 5.94,
+     "asset_id": "oxygen_layers",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "why_layers-05",
+     "type": "stock",
+     "query": "underwater dark",
+     "queries": [
+      "seabed",
+      "underwater bubbles",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "pick": "pix:1085"
+    }
+   ]
+  },
+  {
+   "scene": "snail",
+   "duration": 15.41,
+   "shots": [
+    {
+     "id": "snail-01",
+     "type": "stock",
+     "query": "sea snail",
+     "queries": [
+      "snail shell",
+      "snail underwater"
+     ],
+     "dur": 3.55,
+     "pick": "pix:128011"
+    },
+    {
+     "id": "snail-02",
+     "type": "stock",
+     "query": "deep sea",
+     "queries": [
+      "sea snail",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 5.92,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "snail lives at",
+      "data": {
+       "text": "Scaly-foot snail",
+       "sub": "hot vents of the Indian Ocean"
+      }
+     },
+     "pick": "pix:32141"
+    },
+    {
+     "id": "snail-03",
+     "type": "stock",
+     "query": "sea snail",
+     "queries": [
+      "deep sea",
+      "underwater",
+      "jellyfish",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "enormous heart",
+      "data": {
+       "text": "Heart ≈ 4% of its body",
+       "sub": "adults never eat"
+      }
+     },
+     "pick": "pix:218177"
+    }
+   ]
+  },
+  {
+   "scene": "mitochondria",
+   "duration": 38.9,
+   "shots": [
+    {
+     "id": "mitochondria-01",
+     "type": "stock",
+     "query": "microscopy",
+     "queries": [
+      "microorganism",
+      "cells",
+      "plankton",
+      "algae",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 5.56,
+     "pick": "pix:99550"
+    },
+    {
+     "id": "mitochondria-02",
+     "type": "stock",
+     "query": "microorganism",
+     "queries": [
+      "microscopy",
+      "cells",
+      "plankton",
+      "algae",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 5.56,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "their own DNA",
+      "data": {
+       "text": "Their own DNA",
+       "sub": "divide almost like bacteria"
+      }
+     },
+     "pick": "pix:7710"
+    },
+    {
+     "id": "mitochondria-03",
+     "type": "stock",
+     "query": "cells",
+     "queries": [
+      "microscopy",
+      "microorganism",
+      "plankton",
+      "algae",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 5.56,
+     "overlay": {
+      "template": "ocean-timeline",
+      "cue": "Back in",
+      "data": {
+       "events": [
+        {
+         "date": "1905",
+         "label": "Mereschkowski: parts of cells were once organisms"
+        },
+        {
+         "date": "1967",
+         "label": "Margulis develops the idea"
+        }
+       ]
+      }
+     },
+     "pick": "pix:221693"
+    },
+    {
+     "id": "mitochondria-04",
+     "type": "stock",
+     "query": "plankton",
+     "queries": [
+      "microscopy",
+      "microorganism",
+      "cells",
+      "algae",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 5.56,
+     "pick": "pix:233692"
+    },
+    {
+     "id": "mitochondria-05",
+     "type": "stock",
+     "query": "algae",
+     "queries": [
+      "microscopy",
+      "microorganism",
+      "cells",
+      "plankton",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 5.56,
+     "pick": "pix:234450"
+    },
+    {
+     "id": "mitochondria-06",
+     "type": "stock",
+     "query": "microscopy",
+     "queries": [
+      "microorganism",
+      "cells",
+      "plankton",
+      "algae",
+      "underwater",
+      "deep sea",
+      "jellyfish",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 5.73,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "mitochondria came from",
+      "data": {
+       "text": "Mitochondria came from bacteria",
+       "sub": "> 1.6 billion years ago"
+      }
+     },
+     "pick": "pix:134511"
+    },
+    {
+     "id": "mitochondria-07",
+     "type": "video",
+     "source": "veo:first_symbiosis",
+     "dur": "rest",
+     "veo": {
+      "prompt": "Microscopic view of a primordial ocean about two billion years ago, a large translucent single cell slowly enfolding a small rod-shaped bacterium that stays alive inside it, soft greenish light, scientific documentary style, slow camera drift, no text",
+      "seconds": 7
+     }
+    }
+   ]
+  },
+  {
+   "scene": "caveats",
+   "duration": 28.06,
+   "shots": [
+    {
+     "id": "caveats-01",
+     "type": "stock",
+     "query": "underwater light",
+     "queries": [
+      "deep sea",
+      "jellyfish",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.02,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "is not a mitochondrion",
+      "data": {
+       "text": "Dracosphera ≠ mitochondrion",
+       "sub": "a colony of bacteria inside a cell"
+      }
+     },
+     "pick": "pix:130231"
+    },
+    {
+     "id": "caveats-02",
+     "type": "image",
+     "motion": "none",
+     "dur": 7.02,
+     "asset_id": "dracosphera_single",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "caveats-03",
+     "type": "stock",
+     "query": "jellyfish",
+     "queries": [
+      "underwater light",
+      "deep sea",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 7.02,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "more questions than",
+      "data": {
+       "text": "Still unknown:",
+       "sub": "how the layers form · how bacteria get inside"
+      }
+     },
+     "pick": "pix:16160"
+    },
+    {
+     "id": "caveats-04",
+     "type": "stock",
+     "query": "underwater light",
+     "queries": [
+      "deep sea",
+      "jellyfish",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": "rest",
+     "pick": "pix:387821"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 48.71,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "image",
+     "motion": "none",
+     "dur": 5.36,
+     "asset_id": "dracosphera_cell",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "deep sea",
+     "queries": [
+      "underwater light rays",
+      "jellyfish",
+      "ocean waves",
+      "underwater dark",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 8.67,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "all of them at once",
+      "data": {
+       "text": "A farm behind twenty walls"
+      }
+     },
+     "pick": "pix:39220"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "jellyfish",
+     "queries": [
+      "underwater light rays",
+      "deep sea",
+      "ocean waves",
+      "underwater dark",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 8.67,
+     "pick": "pix:148100"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "ocean waves",
+     "queries": [
+      "underwater light rays",
+      "deep sea",
+      "jellyfish",
+      "underwater dark",
+      "underwater",
+      "plankton",
+      "sea anemone",
+      "octopus",
+      "crab underwater",
+      "starfish",
+      "brittle star",
+      "sea cucumber",
+      "ctenophore",
+      "squid",
+      "underwater bubbles",
+      "underwater sand",
+      "sunbeams underwater",
+      "night ocean",
+      "diatoms",
+      "amoeba",
+      "euglena",
+      "rotifer",
+      "volvox",
+      "algae cells",
+      "microscope slide",
+      "bioluminescence"
+     ],
+     "dur": 8.67,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "a single tube",
+      "data": {
+       "text": "A tube of mud · 1385 m",
+       "sub": "September 20, 2022"
+      }
+     },
+     "pick": "pix:95447"
+    },
+    {
+     "id": "finale-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 8.67,
+     "source": "commons:File:Expl2278 - Flickr - NOAA Photo Library.jpg"
+    },
+    {
+     "id": "finale-06",
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": "rest",
+     "source": "commons:File:Expl2280 - Flickr - NOAA Photo Library.jpg"
+    }
+   ]
+  }
+ ]
+}
