@@ -20,7 +20,7 @@
 
 
 ## Episode 013-en (English remake of 013 «glowing scorpion») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
-- **Link: https://youtu.be/LJFuLCZdgRU** (unlisted; thumbnail set). Title: «Scientists Turned On UV Lights in the Atacama at Night. One
+- **Link: https://youtu.be/LJFuLCZdgRU** (unlisted, category 24 — checked by yt-check; thumbnail set). Title: «Scientists Turned On UV Lights in the Atacama at Night. One
   Glow Was a New Species». Uploaded by `upload-built.yml` (run 49054030079) from the reviewed build run **49051281318** (exactly the
   reviewed file). **Length 8:22** (1400 words, en-US-AndrewNeural). Public status / schedule — only Boris. Russian 013 untouched.
 - Same scenes, same facts (fact table of 013), same Commons photos and reviewed picks; both cached reconstructions reused (**$0 new
