@@ -277,6 +277,29 @@ TOPIC_PROFILES = {
              "jellyfish, open ocean, beach lamps at night allowed; no people/faces, divers/snorkelers, hands holding turtles, "
              "dead turtles, nets/fishing/plastic, birds or crabs (predation), aquariums/zoos/pools, tortoises and pond "
              "turtles, resorts, CGI/toys; 16:9, no black bars"),
+    "ladybug-andes": dict(   # 018 Andean ladybug: ladybugs/aphids macro, Andes salt flats and lagoons, citrus groves, foothills
+        allow=set(), vessels=False,
+        forbid={"palm", "palms", "palm tree", "coconut", "tropical", "maldives", "caribbean", "hawaii", "thailand", "bali",
+                "toy", "toys", "cartoon", "3d", "animation", "render", "cgi", "costume", "sticker", "jewelry", "jewellery",
+                "brooch", "earring", "necklace", "pendant", "tattoo", "plush", "candy", "cake", "cookie", "decoration",
+                "craft", "handmade", "painted", "painting", "drawing", "logo", "emoji", "pattern", "background", "texture",
+                "dead", "death", "kill", "killed", "pesticide", "insecticide", "spray", "spraying", "sprayer", "chemical",
+                "hand", "hands", "finger", "fingers", "child", "children", "kid", "kids", "girl", "boy", "woman", "man",
+                "people", "person", "face", "portrait", "tourist", "tourists", "hotel", "resort", "city", "traffic", "car",
+                "cars", "road", "highway", "truck", "jeep", "4x4", "motorbike", "bicycle", "mining", "mine", "excavator",
+                "lithium", "factory", "halloween", "horror", "monster", "christmas", "fireworks", "concert", "juice", "juicer",
+                "cocktail", "drink", "drinks", "glass", "kitchen", "cooking", "market", "supermarket", "shop", "store",
+                "spider", "spiders", "wasp", "bee sting", "ant attack", "bear", "grizzly", "eruption", "lava", "explosion"},
+        any={"ladybug", "ladybird", "ladybugs", "ladybirds", "lady beetle", "beetle", "beetles", "insect", "insects", "aphid",
+             "aphids", "larva", "larvae", "macro", "leaf", "leaves", "grass", "stem", "flower", "flowers", "rose", "roses",
+             "dew", "orange", "oranges", "orange tree", "citrus", "orchard", "grove", "garden", "andes", "atacama", "chile",
+             "salar", "salt", "salt flat", "altiplano", "lagoon", "lake", "flamingo", "flamingos", "vicuna", "volcano",
+             "volcanoes", "mountain", "mountains", "desert", "wetland", "marsh", "hot spring", "sierra nevada", "foothills",
+             "valley", "sky", "clouds", "sunrise", "sunset"},
+        note="Ladybugs and the Andes: real ladybugs/lady beetles and larvae, aphids, leaves, grass, roses, citrus trees and "
+             "oranges, orchards, Andes salt flats and high lagoons, flamingos, vicunas, volcanoes, mountain foothills allowed; "
+             "no people/faces/hands, toys/cartoons/CGI/jewelry/stickers, pesticides/spraying, dead insects, mining, cars/roads, "
+             "tropics, bears; 16:9, no black bars"),
     "deep-sea": dict(   # 016 dragon mollusc: deep sea, dark water, seabed mud, bubbles, deep-sea animals, ROVs, microscopes (no people)
         allow=set(), vessels=True,
         forbid={"diver", "diving", "scuba", "snorkel", "snorkeling", "snorkelling", "swimmer", "swimming", "freediving",
