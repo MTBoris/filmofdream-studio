@@ -70,6 +70,16 @@ EN = {
     "тёплый машущий хвост": "warm, waving tail", "змеи становились осторожнее:": "the snakes became more cautious:",
     "• дольше в кольце": "• stayed coiled longer", "• оборонительная поза": "• defensive posture", "• треск гремучки": "• rattling",
     "схема; Rundus et al., PNAS, 2007": "schema; Rundus et al., PNAS, 2007",
+    # 015 gorillas and the living ladder
+    "«Живая лестница»": '"Living ladder"', "электрический": "electric", "барьер": "barrier", "Лиша": "Lisha", "опора": "base",
+    "Амелия": "Amelia", "тянется к ветке": "reaches for the branch", "≈ 4,5 м": "≈ 4.5 m",
+    "схема по описанию Тель-Авивского университета; фигуры и пропорции условные": "schema based on Tel Aviv University's description; figures and proportions not to scale",
+    "Опыт с верёвкой": "The rope test", "конец 1": "end 1", "конец 2": "end 2",
+    "тянуть оба конца одновременно": "pull both ends at the same time", "потянешь один — верёвка выскользнет": "pull one, and the rope slides out",
+    "схема; размеры условные": "schema; sizes not to scale", "Ступенька или напарник?": "A step or a partner?",
+    "ИНСТРУМЕНТ": "TOOL", "другого используют": "the other is used", "как вещь, как ступеньку": "as an object, as a step",
+    "СОТРУДНИЧЕСТВО": "COOPERATION", "оба работают на одну цель,": "both work toward one goal,", "у каждого своя роль": "each has a role",
+    "или": "or", "по словам Михаэля Левицкого, Тель-Авивский университет": "after Michael Levitzky, Tel Aviv University",
 }
 
 
