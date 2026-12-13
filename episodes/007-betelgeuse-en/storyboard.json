@@ -35,10 +35,10 @@
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "Осенью две тысячи девятнадцатого года",
+      "cue": "In the fall of",
       "data": {
-       "text": "Октябрь 2019 → февраль 2020",
-       "sub": "звезда теряет больше ⅔ блеска"
+       "text": "October 2019 → February 2020",
+       "sub": "the star loses more than ⅔ of its light"
       }
      },
      "pick": "pix:99736"
@@ -141,7 +141,7 @@
      "asset_id": "betelgeuse_companion",
      "motion": "push-in",
      "dur": "rest",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     }
    ]
   },
@@ -335,10 +335,10 @@
      "dur": "rest",
      "overlay": {
       "template": "ocean-fact",
-      "cue": "десятая по яркости звезда",
+      "cue": "tenth brightest star",
       "data": {
-       "value": "10-я",
-       "label": "по яркости звезда ночного неба · ближайший красный сверхгигант"
+       "value": "10th",
+       "label": "brightest star in the night sky · closest red supergiant"
       }
      },
      "pick": "pix:50"
@@ -399,10 +399,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "рука аль Джауза",
+      "cue": "comes from Arabic",
       "data": {
-       "text": "«Рука аль-Джауза»",
-       "sub": "так обычно переводят арабское имя звезды"
+       "text": "\"The hand of al-Jawza'\"",
+       "sub": "the usual translation of the star's Arabic name"
       }
      },
      "pick": "pix:181015"
@@ -440,10 +440,10 @@
      "dur": 7.66,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "примерно в семьсот раз",
+      "cue": "seven hundred times",
       "data": {
        "value": "≈700",
-       "label": "радиусов Солнца"
+       "label": "times the Sun's radius"
       }
      },
      "pick": "pix:19409"
@@ -533,14 +533,14 @@
      "dur": 8.44,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "примерно в шестистах-семистах",
+      "cue": "Roughly six hundred fifty",
       "data": {
        "value": [
-        600,
-        700
+        650,
+        725
        ],
-       "label": "оценки расходятся",
-       "unit": "св. лет"
+       "label": "estimates differ",
+       "unit": "light-years"
       }
      },
      "pick": "pix:1099"
@@ -595,9 +595,9 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "покинул её около семисот лет назад",
+      "cue": "left the star around",
       "data": {
-       "text": "Этот свет ушёл ~700 лет назад"
+       "text": "This light left ~700 years ago"
       }
      },
      "pick": "pix:84530"
@@ -710,10 +710,10 @@
      "dur": 8.26,
      "overlay": {
       "template": "lower-third",
-      "cue": "в октябре две тысячи девятнадцатого",
+      "cue": "began to dim",
       "data": {
-       "text": "Октябрь 2019",
-       "sub": "звезда начала тускнеть"
+       "text": "October 2019",
+       "sub": "the star starts to dim"
       }
      },
      "pick": "pix:137617"
@@ -724,7 +724,7 @@
      "asset_id": "brightness_dip",
      "motion": "pan-right",
      "dur": "rest",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     }
    ]
   },
@@ -765,7 +765,7 @@
      "asset_id": "betelgeuse_dust",
      "motion": "push-in",
      "dur": 7.04,
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "hubble-03",
@@ -826,10 +826,10 @@
      "dur": 5.19,
      "overlay": {
       "template": "lower-third",
-      "cue": "К апрелю двадцатого года",
+      "cue": "was back to its normal",
       "data": {
-       "text": "Апрель 2020",
-       "sub": "обычная яркость вернулась"
+       "text": "April 2020",
+       "sub": "normal brightness is back"
       }
      },
      "pick": "pix:30850"
@@ -860,10 +860,10 @@
      "dur": 5.19,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "в тридцать миллионов раз",
+      "cue": "thirty million times faster",
       "data": {
-       "value": "30 млн",
-       "label": "раз быстрее Солнца теряет вещество"
+       "value": "30 million",
+       "label": "times faster than the Sun, it loses material"
       }
      },
      "pick": "pix:58480"
@@ -930,7 +930,7 @@
      "asset_id": "two_rhythms",
      "motion": "pan-right",
      "dur": 7.82,
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "rhythms-03",
@@ -1014,10 +1014,10 @@
      "dur": 8.19,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "больше чем за сто лет",
+      "cue": "more than a hundred years",
       "data": {
        "value": "100+",
-       "label": "лет наблюдений"
+       "label": "years of observations"
       }
      },
      "pick": "pix:26967"
@@ -1108,10 +1108,10 @@
      "dur": 8.1,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "почти в двести пятьдесят раз",
+      "cue": "two hundred fifty times fainter",
       "data": {
        "value": "≈250",
-       "label": "раз тусклее Бетельгейзе (≈6 звёздных величин)"
+       "label": "times fainter than Betelgeuse (≈6 magnitudes)"
       }
      },
      "pick": "pix:375595"
@@ -1143,10 +1143,10 @@
      "dur": 8.1,
      "overlay": {
       "template": "lower-third",
-      "cue": "Его пытались найти",
+      "cue": "People had tried",
       "data": {
-       "text": "«Хаббл» · «Чандра»",
-       "sub": "ультрафиолет и рентген — безрезультатно"
+       "text": "Hubble · Chandra",
+       "sub": "ultraviolet and X-rays: nothing found"
       }
      },
      "pick": "pix:119213"
@@ -1213,9 +1213,9 @@
      "dur": 5.68,
      "overlay": {
       "template": "lower-third",
-      "cue": "Стив Хоуэлл",
+      "cue": "Steve Howell",
       "data": {
-       "text": "Стив Хоуэлл · NASA Ames"
+       "text": "Steve Howell · NASA Ames"
       }
      },
      "pick": "pix:144178"
@@ -1249,10 +1249,10 @@
      "dur": 5.68,
      "overlay": {
       "template": "lower-third",
-      "cue": "восьмиметровый телескоп",
+      "cue": "Gemini North telescope",
       "data": {
-       "text": "«Джемини Норт» · 8,1 м · Мауна-Кеа",
-       "sub": "спекл-камера ‘Alopeke"
+       "text": "Gemini North · 8.1 m · Maunakea",
+       "sub": "speckle camera 'Alopeke"
       }
      },
      "pick": "pix:128109"
@@ -1345,10 +1345,10 @@
      "dur": 7.18,
      "overlay": {
       "template": "lower-third",
-      "cue": "в июле две тысячи двадцать пятого",
+      "cue": "The companion had been found",
       "data": {
-       "text": "Июль 2025",
-       "sub": "спутник найден там, где его предсказывали"
+       "text": "July 2025",
+       "sub": "the companion is found where it was predicted"
       }
      },
      "pick": "pix:104597"
@@ -1377,9 +1377,9 @@
      "dur": 7.18,
      "overlay": {
       "template": "lower-third",
-      "cue": "Ему дали имя",
+      "cue": "given the name",
       "data": {
-       "text": "Сиварха = «её браслет»"
+       "text": "Siwarha = \"her bracelet\""
       }
      },
      "pick": "pix:99984"
@@ -1441,10 +1441,10 @@
      "vessels": true,
      "overlay": {
       "template": "lower-third",
-      "cue": "Сами авторы честно написали",
+      "cue": "The authors were honest",
       "data": {
-       "text": "Вероятное обнаружение",
-       "sub": "сигнал слабый"
+       "text": "Probable detection",
+       "sub": "the signal is weak"
       }
      },
      "pick": "pix:2330"
@@ -1476,10 +1476,10 @@
      "vessels": true,
      "overlay": {
       "template": "lower-third",
-      "cue": "в январе две тысячи двадцать шестого",
+      "cue": "came new support",
       "data": {
-       "text": "Январь 2026",
-       "sub": "след спутника в атмосфере звезды"
+       "text": "January 2026",
+       "sub": "the companion's wake in the star's atmosphere"
       }
      },
      "pick": "pix:22709"
@@ -1616,10 +1616,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "например Антарес",
+      "cue": "like Antares",
       "data": {
-       "text": "Антарес — кандидат",
-       "sub": "красное сердце Скорпиона"
+       "text": "Antares: a candidate",
+       "sub": "the red heart of Scorpius"
       }
      },
      "pick": "pix:22555"
@@ -1654,10 +1654,10 @@
      "dur": 7.28,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "в полтора раза тяжелее",
+      "cue": "one and a half times",
       "data": {
-       "value": "≈1,5",
-       "label": "массы Солнца · молодая, бело-голубая",
+       "value": "≈1.5",
+       "label": "solar masses · young, blue-white",
        "decimals": 1
       }
      },
@@ -1669,7 +1669,7 @@
      "asset_id": "betelgeuse_companion",
      "motion": "pull-out",
      "dur": 7.29,
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "companion-03",
@@ -1695,9 +1695,9 @@
      "dur": 7.29,
      "overlay": {
       "template": "lower-third",
-      "cue": "около десяти миллионов лет назад",
+      "cue": "ten million years ago",
       "data": {
-       "text": "Обеим звёздам ~10 млн лет"
+       "text": "Both stars are ~10 million years old"
       }
      },
      "pick": "pix:99115"
@@ -1782,10 +1782,10 @@
      "dur": "rest",
      "overlay": {
       "template": "ocean-fact",
-      "cue": "примерно через десять тысяч лет",
+      "cue": "in about ten thousand years",
       "data": {
-       "value": "~10 000",
-       "label": "лет — и гигант поглотит спутник"
+       "value": "~10,000",
+       "label": "years, then the giant swallows its companion"
       }
      },
      "pick": "pix:226572"
@@ -1824,9 +1824,9 @@
      "dur": 7.78,
      "overlay": {
       "template": "lower-third",
-      "cue": "в ближайшие сто тысяч лет",
+      "cue": "next hundred thousand years",
       "data": {
-       "text": "В ближайшие 100 000 лет"
+       "text": "Within the next 100,000 years"
       }
      },
      "pick": "pix:148100"
@@ -1859,9 +1859,9 @@
      "dur": 7.78,
      "overlay": {
       "template": "lower-third",
-      "cue": "светить примерно как половина Луны",
+      "cue": "as bright as half the Moon",
       "data": {
-       "text": "Как половина Луны · больше 3 месяцев"
+       "text": "As bright as half the Moon · over 3 months"
       }
      },
      "pick": "pix:44703"
@@ -1922,9 +1922,9 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "даже днём",
+      "cue": "even in daylight",
       "data": {
-       "text": "Днём — около года"
+       "text": "Visible in daylight for about a year"
       }
      },
      "pick": "pix:367134"
@@ -1959,10 +1959,10 @@
      "dur": 6.12,
      "overlay": {
       "template": "lower-third",
-      "cue": "И бояться нечего",
+      "cue": "nothing to fear",
       "data": {
-       "text": "Опасности нет",
-       "sub": "предупреждение — примерно за сутки"
+       "text": "No danger to Earth",
+       "sub": "a warning about a day ahead"
       }
      },
      "pick": "pix:35399"
@@ -2117,10 +2117,10 @@
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "в ноябре две тысячи двадцать седьмого",
+      "cue": "The next chance",
       "data": {
-       "text": "Ноябрь 2027",
-       "sub": "следующее окно для наблюдений"
+       "text": "November 2027",
+       "sub": "the next observing window"
       }
      },
      "pick": "pix:62133"

@@ -1,82 +1,87 @@
 # Narration for TTS. One line = one TTS call (1-3 sentences).
-# "+" before a vowel marks stress (converted to IPA for Azure). "@scene name" starts a visual scene. Blank line = paragraph pause. Line ending with " //" = dramatic pause after it.
+# "@scene name" starts a visual scene. Blank line = paragraph pause. Line ending with " //" = dramatic pause after it.
 @scene hook
-Осенью две тысячи девятнадцатого года одна из самых ярких звёзд неба начала гаснуть. //
-За несколько месяцев она потеряла больше двух третей своего блеска.
+In the fall of 2019, one of the brightest stars in the sky started to go dark. //
+Within a few months, it had lost more than two thirds of its light.
 @scene hook_panic
-По миру пошли заголовки: звезда вот-вот взорвётся. Сверхновая, которую увидит всё человечество. //
-Звезда не взорвалась. Но, разбираясь, что с ней случилось, астрономы нашли то, о чём давно подозревали. У неё есть тайный спутник. //
+Headlines spread around the world: the star is about to explode. A supernova that all of humanity would see. //
+It didn't explode. But while astronomers were working out what had happened, they found something they had suspected for a long time. The star has a hidden companion. //
 @scene hook_question
-Почему гасла Бетельг+ейзе? Кто прячется рядом с ней? И когда она всё-таки взорвётся? //
-Если вам интересно, как устроена Вселенная и что в ней происходит прямо сейчас, — подпишитесь на «Фильм оф Дрим». Мы рассказываем о настоящих открытиях простыми словами, без фантастики. //
+Why did Betelgeuse fade? Who is hiding right next to it? And when will it finally blow up? //
+If you like real discoveries about how the universe works, explained simply and without science fiction, subscribe to Film of Dream. //
 @scene orion
-Найти Бетельг+ейзе легко. Зимой посмотрите на созвездие Ори+она — три яркие звезды в ряд, «пояс». Над ним, слева, — красноватая звезда. Это плечо Ори+она. Это она.
-Бетельг+ейзе — десятая по яркости звезда ночного неба. И ближайший к нам красный сверхгигант.
+Betelgeuse is easy to find. On a winter evening, look for the constellation Orion: three bright stars in a row, the hunter's belt. Above them and to the left is a reddish star. That's Orion's shoulder. That's Betelgeuse.
+It's the tenth brightest star in the night sky. And it's the closest red supergiant to Earth.
 @scene name
-Имя у неё арабское. Его обычно переводят как «рука аль-Джауз+а» — так арабы называли фигуру, которую мы знаем как Ори+он.
+Its name comes from Arabic. It's usually translated as "the hand of al-Jawza'," a female figure from old Arabian legend. Today we know that same pattern of stars as Orion.
 @scene size
-Насколько она огромна? По оценкам, её радиус примерно в семьсот раз больше солнечного. А теперь представьте, что Бетельг+ейзе поставили на место нашего Солнца.
-Её поверхность оказалась бы дальше орбиты Юпитера. Меркурий, Венера, Земля, Марс — всё оказалось бы внутри звезды. //
+So how big is it? By some estimates, its radius is about seven hundred times the radius of the Sun. Now imagine Betelgeuse sitting where our Sun is.
+Its surface would reach out past the orbit of Jupiter. Mercury, Venus, Earth, Mars, all of them would be inside the star. //
+More than four hundred million Suns could fit inside it.
 @scene distance
-А находится она примерно в шестистах-семистах световых годах от нас. Точнее сказать трудно — оценки у разных исследователей расходятся.
-Но даже по одной из оценок получается удивительная вещь. Свет, который ушёл от звезды во время «Великого потускнения», покинул её около семисот лет назад. Когда в Европе строили готические соборы. //
+And it's far away. Roughly six hundred fifty to seven hundred twenty-five light-years from us, depending on whose measurement you trust. The estimates still don't agree.
+But even so, here is something strange. The light that showed us the Great Dimming left the star around the year thirteen hundred, when Gothic cathedrals were rising across Europe. //
 @scene giant_life
-Красный сверхгигант — это почти последняя глава в жизни огромной звезды.
-Бетельг+ейзе намного тяжелее Солнца. Такие звёзды живут быстро и коротко. Топливо в её ядре заканчивается, звезда раздувается — и однажды взорвётся. Это будет сверхновая.
+A red supergiant is close to the last chapter in the life of a huge star.
+Betelgeuse is much heavier than the Sun, and stars like that live fast and die young. The fuel in its core is running out, the star has swollen up, and one day it will explode. That explosion is called a supernova.
 @scene dimming
-Поэтому, когда в октябре две тысячи девятнадцатого года Бетельг+ейзе начала тускнеть, многие решили: началось.
-К середине февраля двадцатого года звезда потеряла больше двух третей своего блеска. Её называли «Великим потускнением». //
+So when Betelgeuse began to dim in October 2019, a lot of people thought: this is it. It's starting.
+By the middle of February 2020, the star had lost more than two thirds of its brightness. Astronomers called it the Great Dimming. //
 @scene hubble
-Разгадку помог найти телескоп «Хаббл».
-Оказалось, из глубины звезды поднялся огромный пузырь раскалённой плазмы. Он вырвался наружу, остыл — и превратился в облако пыли.
-Это облако закрыло примерно четверть видимой поверхности звезды. Как туча, которая на время закрывает солнце.
+The Hubble Space Telescope helped solve the mystery.
+Between September and November 2019, Hubble saw material rushing up from the star's surface into its outer atmosphere at about two hundred thousand miles per hour. A huge bubble of hot plasma had burst out from deep inside the star.
+The lead scientist, Andrea Dupree, said this material was two to four times more luminous than the star's normal brightness. Then it traveled millions of miles out, cooled down, and turned into a cloud of dust.
+That cloud blocked the light from about a quarter of the star's surface. Like a cloud passing in front of the Sun.
 @scene recovery
-К апрелю двадцатого года Бетельг+ейзе вернулась к обычной яркости.
-Звезда теряет вещество в тридцать миллионов раз быстрее, чем наше Солнце. А за те три месяца с южной половины она сбросила примерно вдвое больше обычного. //
+By April 2020, Betelgeuse was back to its normal brightness.
+This star loses material thirty million times faster than our Sun. And during that three-month outburst, it threw off about twice the usual amount from its southern half. //
+Dupree put it simply: no one knows what a star does right before it goes supernova, because it's never been observed.
 @scene rhythms
-Но у Бетельг+ейзе есть ещё одна загадка, гораздо старше.
-Её яркость меняется в двух ритмах. Один короткий — около четырёхсот двадцати дней: звезда «дышит», раздувается и сжимается.
-А второй — длинный. Примерно каждые шесть лет. И откуда он берётся, астрономы спорили десятилетиями.
+But Betelgeuse has another mystery, a much older one.
+Its brightness changes in two rhythms. The short one lasts about four hundred twenty days. The star breathes: it swells and shrinks.
+The second rhythm is long. Roughly every six years. And for decades, astronomers argued about where it comes from.
 @scene prediction
-Одна из версий звучала так: рядом с Бетельг+ейзе кружит невидимая звезда-спутник. Раз в шесть лет она делает полный оборот.
-Две группы учёных собрали наблюдения больше чем за сто лет — скорость звезды, её положение, яркость. И рассчитали, где должен находиться спутник и насколько он тусклый.
-Оставалось одно — увидеть его. //
+One idea went like this: there's an invisible companion star circling Betelgeuse, making one full orbit about every six years.
+Two research teams gathered more than a hundred years of observations: the star's speed, its position, its brightness. From all that, they calculated where the companion should be and how faint it should look.
+There was only one thing left to do. See it. //
 @scene why_hard
-Это невероятно трудно. Представьте, что вы пытаетесь разглядеть светлячка рядом с мощным прожектором. На расстоянии в сотни световых лет.
-Спутник почти в двести пятьдесят раз тусклее самой Бетельг+ейзе. И он находится от неё совсем близко.
-Его пытались найти разными способами. Искали ультрафиолетовым светом с «Хабблом», искали в рентгеновских лучах космическим телескопом «Чандра». Безрезультатно. //
+And that is incredibly hard. Imagine trying to spot a firefly next to a stadium floodlight. From hundreds of light-years away.
+The companion is about two hundred fifty times fainter than Betelgeuse. And it sits very close to it.
+People had tried different ways to catch it. They searched in ultraviolet light with Hubble. They searched in X-rays with the Chandra space telescope. Nothing. //
 @scene gemini
-За дело взялся Стив Х+оуэлл из исследовательского центра NASA имени Эймса. Он использовал восьмиметровый телескоп «Джемини Норт» на вершине гавайской горы Мауна-К+еа.
-Хитрость была в специальной камере. Она делает тысячи очень коротких снимков подряд. Так из изображения убирается дрожание земной атмосферы.
+Then Steve Howell, a senior research scientist at NASA's Ames Research Center in California, took on the challenge. He used the eight-meter Gemini North telescope on top of Maunakea in Hawaii.
+The trick was a special camera built by NASA, called 'Alopeke. It takes thousands of very short exposures, one after another. That way, the blurring caused by Earth's atmosphere can be removed.
+And the timing was tight. The best window to see the companion lasted just a few months. Miss it, and you'd have to wait another three years.
 @scene found
-И в июле две тысячи двадцать пятого года команда объявила: спутник найден. Ровно там, где его предсказывали расчёты. //
-Ему дали имя Сив+арха. По-арабски это значит «её браслет». Красиво: если Бетельг+ейзе — «рука», то спутник — браслет на этой руке.
+In July 2025, the team announced it. The companion had been found. Right where the calculations said it would be. //
+It was given the name Siwarha. In Arabic, that means "her bracelet." It's a lovely fit: if Betelgeuse is "the hand," its companion is the bracelet on that hand.
+"This can help unlock the great mysteries in our universe," Howell said.
 @scene careful
-Сами авторы честно написали: сигнал слабый, это вероятное, а не окончательное обнаружение.
-Но в январе две тысячи двадцать шестого года пришло новое подтверждение. По данным «Хаббла» и наземных телескопов, собранным почти за десять лет, учёные увидели в атмосфере Бетельг+ейзе след от спутника.
-Он похож на волну за лодкой, которая плывёт по воде. //
+The authors were honest about it, though. The signal was weak. They called it a probable detection, not a final one.
+Then, in January 2026, came new support. Using years of data from Hubble and from telescopes on the ground, a team led by Andrea Dupree saw a trail of gas in Betelgeuse's atmosphere, stirred up by the companion.
+"It's a bit like a boat moving through water," Dupree said. The companion leaves a wake. //
 @scene others
-И это открытие может объяснить не только Бетельг+ейзе. У многих других красных сверхгигантов тоже есть такой же долгий, многолетний ритм яркости.
-Возможно, и у них рядом кружат невидимые спутники. Учёные уж+е называют следующих кандидатов, например Ант+арес — красное сердце созвездия Скорпиона.
+And this discovery may explain more than just Betelgeuse. Many other red supergiants have the same kind of long, multi-year rhythm in their brightness.
+Maybe they have invisible companions too. Scientists are already naming the next candidates, like Antares, the red heart of the constellation Scorpius.
 @scene companion
-Что же это за звезда? По оценкам, она примерно в полтора раза тяжелее Солнца. Горячая, бело-голубая и очень молодая. Её ядро, возможно, ещё даже не начало «гореть».
-Удивительно: обе звезды родились вместе, около десяти миллионов лет назад. Но тяжёлая Бетельг+ейзе прожила свою жизнь гораздо быстрее — и уж+е стареет, а её спутник ещё только взрослеет.
+So what kind of star is Siwarha? By estimates, it's about one and a half times as massive as the Sun. Hot, blue-white, and very young. Its core may not even have started to burn yet.
+Here's the amazing part. Both stars were born together, about ten million years ago. But heavy Betelgeuse has raced through its life and is already getting old, while its companion is still growing up.
 @scene doom
-А теперь грустная часть. Спутник кружит очень близко к поверхности гиганта — примерно на расстоянии чуть больше двух его радиусов.
-По расчётам, примерно через десять тысяч лет Бетельг+ейзе его поглотит. //
+And now the sad part. The companion orbits very close to the giant's surface, at just over two of its radii.
+According to the calculations, in about ten thousand years, Betelgeuse will swallow it. //
 @scene supernova
-А сама Бетельг+ейзе может взорваться в любой момент в ближайшие сто тысяч лет. Для звезды это совсем скоро.
-По расчётам учёных из Калифорнийского университета, на пике вспышки она будет светить примерно как половина Луны. Больше трёх месяцев.
-Её можно будет увидеть даже днём — около года. //
-А потом она будет медленно угасать и ещё несколько лет будет видна ночью без всякого телескопа.
+As for Betelgeuse itself, it could explode at any moment within the next hundred thousand years. For a star, that's very soon.
+Scientists at the University of California, Santa Barbara, calculated that at its peak, it would shine about as bright as half the Moon. For more than three months.
+You'd be able to see it even in daylight, for about a year. //
+Then it would slowly fade, and for several more years it would still be visible at night, without any telescope.
 @scene safe
-И бояться нечего. Звезда слишком далеко, чтобы навредить Земле.
-Больше того, детекторы нейтрино и гравитационных волн могут предупредить о взрыве примерно за сутки.
+And there's nothing to fear. The star is too far away to harm Earth.
+What's more, neutrino and gravitational wave detectors could give us roughly a day's warning before the explosion.
 @scene finale
-Так почему гасла Бетельг+ейзе? Она выбросила облако пыли, которое на время закрыло её от нас. //
-А тот самый шестилетний ритм, скорее всего, объясняется маленькой звездой-спутником по имени Сив+арха. Его положение рассчитали по наблюдениям больше чем за сто лет — и, похоже, наконец увидели.
-Следующий шанс разглядеть её получше будет в ноябре две тысячи двадцать седьмого года, когда спутник отойдёт от гиганта на самое большое расстояние. //
-Так что, когда этой зимой будете смотреть на Ори+он, найдите красное плечо. Рядом с ним, невидимый глазу, кружит браслет. //
+So why did Betelgeuse fade? It threw out a cloud of dust that hid part of it from us for a while. //
+And that six-year rhythm is most likely explained by a small companion star named Siwarha. Its position was calculated from more than a century of observations, and it seems we have finally seen it.
+The next chance to get a better look comes in November 2027, when the companion swings out to its farthest point from the giant. //
+So this winter, when you look up at Orion, find that red shoulder. Right next to it, invisible to the eye, a bracelet is circling. //
 
-А вы хотели бы увидеть сверхновую своими глазами? Напишите в комментариях.
-Подпишитесь на «Фильм оф Дрим», чтобы не пропустить, когда астрономы снова посмотрят на Бетельг+ейзе в двадцать седьмом году.
+Would you like to see a supernova with your own eyes? Tell us in the comments.
+And subscribe to Film of Dream, so you won't miss what astronomers see when they look at Betelgeuse again in 2027.

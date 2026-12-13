@@ -140,6 +140,18 @@ EN = {
     "порох": "gunpowder", "железные осколки": "iron fragments",
     "их метали катапультами · древнейшие известные морские бомбы": "thrown by catapults · the oldest known naval bombs",
     "схема, не фото находки": "schema, not a photo of the find",
+    # 007 Betelgeuse
+    "Сиварха": "Siwarha", "спутник · ≈1,5 массы Солнца": "companion · ≈1.5 solar masses",
+    "Бетельгейзе · красный сверхгигант": "Betelgeuse · red supergiant", "оборот ≈ 6 лет": "one orbit ≈ 6 years",
+    "схема, масштаб условный": "schema, not to scale", "облако пыли": "dust cloud", "закрыло ≈ ¼ поверхности": "covered ≈ ¼ of the surface",
+    "Великое потускнение, 2019–2020": "The Great Dimming, 2019–2020",
+    "схема по данным телескопа «Хаббл» (NASA, 2020)": "schema based on Hubble Space Telescope data (NASA, 2020)",
+    "Блеск Бетельгейзе, 2019–2020": "Brightness of Betelgeuse, 2019–2020",
+    "сен": "Sep", "окт": "Oct", "ноя": "Nov", "дек": "Dec", "янв": "Jan", "фев": "Feb", "мар": "Mar", "апр": "Apr", "май": "May",
+    "обычный блеск": "normal brightness", "−⅔ блеска": "−⅔ of its light",
+    "схема по данным NASA (Hubble, 2020); форма кривой упрощена": "schema based on NASA data (Hubble, 2020); curve simplified",
+    "Два ритма яркости Бетельгейзе": "Betelgeuse's two brightness rhythms", "≈ 420 дней": "≈ 420 days", "≈ 6 лет": "≈ 6 years",
+    "лет": "years", "схема: амплитуды условные": "schema: amplitudes not to scale",
 }
 
 
@@ -429,7 +441,7 @@ def betelgeuse_companion(p):
     ctext(d, (cx, cy - 130), "Сиварха", f, C["text"])
     ctext(d, (cx, cy - 82), "спутник · ≈1,5 массы Солнца", fs, C["muted"])
     ctext(d, (860, 940), "Бетельгейзе · красный сверхгигант", f, C["text"])
-    d.text((ox - a - 10, oy + b + 30), "оборот ≈ 6 лет", font=fs, fill=C["muted"])
+    d.text((ox - a - 10, oy + b + 30), tr("оборот ≈ 6 лет"), font=fs, fill=C["muted"])
     _note(d, "схема, масштаб условный")
     return img
 
@@ -453,8 +465,8 @@ def betelgeuse_dust(p):
     d = ImageDraw.Draw(img, "RGBA")
     f = font("sans_bold", 40)
     d.line([(1220, 820), (1420, 900)], fill=(*C["text"], 200), width=3)
-    d.text((1430, 880), "облако пыли", font=f, fill=C["text"])
-    d.text((1430, 930), "закрыло ≈ ¼ поверхности", font=font("sans", 30), fill=C["muted"])
+    d.text((1430, 880), tr("облако пыли"), font=f, fill=C["text"])
+    d.text((1430, 930), tr("закрыло ≈ ¼ поверхности"), font=font("sans", 30), fill=C["muted"])
     _title(d, "Великое потускнение, 2019–2020", 100)
     _note(d, "схема по данным телескопа «Хаббл» (NASA, 2020)")
     return img
@@ -485,9 +497,9 @@ def brightness_dip(p):
         return 1.0
     pts = [(x0 + (x1 - x0) * t / 8, y1 - (y1 - y0) * 0.92 * level(t)) for t in np.linspace(0, 8, 200)]
     d.line(pts, fill=(*C["accent"], 255), width=7)
-    d.text((x0 - 20, y1 - (y1 - y0) * 0.92), "обычный блеск", font=fs, fill=C["muted"], anchor="rm")
+    d.text((x0 - 20, y1 - (y1 - y0) * 0.92), tr("обычный блеск"), font=fs, fill=C["muted"], anchor="rm")
     xm, ym = x0 + (x1 - x0) * 5.5 / 8, y1 - (y1 - y0) * 0.92 * 0.32
-    d.text((xm, ym + 40), "−⅔ блеска", font=font("sans_bold", 44), fill=C["text"], anchor="mt")
+    d.text((xm, ym + 40), tr("−⅔ блеска"), font=font("sans_bold", 44), fill=C["text"], anchor="mt")
     _note(d, "схема по данным NASA (Hubble, 2020); форма кривой упрощена")
     return img
 
@@ -504,13 +516,13 @@ def two_rhythms(p):
         yc = 420 + row * 300
         pts = [(x0 + (x1 - x0) * t / years, yc - 90 * math.sin(2 * math.pi * t / per)) for t in np.linspace(0, years, 900)]
         d.line(pts, fill=(*col, 255), width=6)
-        d.text((x0, yc - 150), label, font=f, fill=col)
+        d.text((x0, yc - 150), tr(label), font=f, fill=col)
     d.line([(x0, 900), (x1, 900)], fill=(*C["muted"], 180), width=2)
     for yv in range(0, years + 1, 3):
         x = x0 + (x1 - x0) * yv / years
         d.line([(x, 895), (x, 910)], fill=(*C["muted"], 180), width=2)
         ctext(d, (x, 940), str(yv), fs, C["muted"])
-    d.text((x1 + 20, 940), "лет", font=fs, fill=C["muted"], anchor="lm")
+    d.text((x1 + 20, 940), tr("лет"), font=fs, fill=C["muted"], anchor="lm")
     _note(d, "схема: амплитуды условные")
     return img
 
