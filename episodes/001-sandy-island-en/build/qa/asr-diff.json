@@ -452,7 +452,6 @@
   "charts",
   "in",
   "1974",
-  "however",
   "the",
   "australian",
   "hydrographic",
@@ -669,7 +668,6 @@
   "university",
   "of",
   "sydney",
-  "and",
   "the",
   "scientists",
   "noticed",
@@ -731,8 +729,7 @@
   "showed",
   "more",
   "than",
-  "1",
-  "400",
+  "1400",
   "meters",
   "of",
   "water",
@@ -1040,7 +1037,6 @@
   "could",
   "slide",
   "by",
-  "more",
   "than",
   "25",
   "kilometers",
@@ -1275,11 +1271,7 @@
   "gets",
   "copied",
   "for",
-  "a",
-  "hundred",
-  "and",
-  "thirty",
-  "six",
+  "136",
   "years",
   "until",
   "someone",
@@ -1348,9 +1340,7 @@
   "miss",
   "the",
   "next",
-  "mystery",
-  "thank",
-  "you"
+  "mystery"
  ],
  "diffs": [
   {
@@ -1437,10 +1427,10 @@
    "minor": true
   },
   {
-   "t": 167.5,
-   "op": "replace",
+   "t": 166.3,
+   "op": "delete",
    "expected": "nineteen seventy-four seventy-four",
-   "heard": "however",
+   "heard": "",
    "line": "The French Hydrographic Service took Sandy Island off its charts in nineteen seventy-four. The Australian Hydrographic Service did the same in nineteen eighty-five.",
    "flags": [],
    "minor": false
@@ -1500,6 +1490,15 @@
    "minor": false
   },
   {
+   "t": 246.9,
+   "op": "delete",
+   "expected": "And",
+   "heard": "",
+   "line": "And the scientists noticed something odd. On the ship's navigation chart, there was no island. In the scientific data, there was.",
+   "flags": [],
+   "minor": false
+  },
+  {
    "t": 268.8,
    "op": "delete",
    "expected": "fourteen hundred",
@@ -1536,7 +1535,7 @@
    "minor": false
   },
   {
-   "t": 302.5,
+   "t": 301.9,
    "op": "delete",
    "expected": "A hundred and thirty-six thirty-six",
    "heard": "",
@@ -1554,7 +1553,7 @@
    "minor": false
   },
   {
-   "t": 321.2,
+   "t": 321.1,
    "op": "replace",
    "expected": "Agloe",
    "heard": "aglo",
@@ -1587,7 +1586,7 @@
    "minor": false
   },
   {
-   "t": 349.8,
+   "t": 349.6,
    "op": "delete",
    "expected": "two thousand nine",
    "heard": "",
@@ -1605,7 +1604,16 @@
    "minor": false
   },
   {
-   "t": 385.2,
+   "t": 384.7,
+   "op": "delete",
+   "expected": "more",
+   "heard": "",
+   "line": "If that clock was off by just one minute, the position on the chart could slide by more than twenty-five kilometers.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 385.0,
    "op": "delete",
    "expected": "twenty-five twenty-five",
    "heard": "",
@@ -1623,7 +1631,7 @@
    "minor": false
   },
   {
-   "t": 425.1,
+   "t": 425.0,
    "op": "replace",
    "expected": "sandbank",
    "heard": "sandbag",
@@ -1650,7 +1658,7 @@
    "minor": true
   },
   {
-   "t": 433.4,
+   "t": 433.3,
    "op": "replace",
    "expected": "Havre",
    "heard": "haver",
@@ -1706,11 +1714,11 @@
    "minor": false
   },
   {
-   "t": 500.4,
-   "op": "insert",
-   "expected": "",
-   "heard": "thank you",
-   "line": "Subscribe to Film of Dream, so you do not miss the next mystery.",
+   "t": 473.3,
+   "op": "delete",
+   "expected": "a hundred and thirty-six thirty-six",
+   "heard": "",
+   "line": "And sometimes a mistake gets copied for a hundred and thirty-six years, until someone decides to simply sail there and look.",
    "flags": [],
    "minor": false
   }
