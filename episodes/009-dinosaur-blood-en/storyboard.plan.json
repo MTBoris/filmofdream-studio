@@ -1,0 +1,512 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 009 dinosaur blood. Overlays only with facts from the table in script.md. No PNAS/media images, no Jurassic Park, no photos of the researchers, no fire footage (museum fire = one sentence over neutral footage). Bone section, heme and the cell comparison are code schemas (СХЕМА). The dinosaur is never shown as a 'reconstruction'.",
+ "stock_profile": "fossil-lab",
+ "max_shot": 9,
+ "fallback": [
+  "rock layers",
+  "sandstone",
+  "geology",
+  "canyon",
+  "badlands",
+  "sediment",
+  "petrified wood",
+  "ammonite",
+  "trilobite",
+  "excavation",
+  "petri dish",
+  "pipette",
+  "test tube",
+  "microscope",
+  "crocodile",
+  "lizard",
+  "ostrich",
+  "chicken",
+  "eagle",
+  "dry plateau",
+  "caatinga",
+  "red liquid",
+  "rust",
+  "iron"
+ ],
+ "shots": {
+  "structures-01": {
+   "type": "image",
+   "asset_id": "bone_section",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "heme-03": {
+   "type": "image",
+   "asset_id": "heme_molecule",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "her_doubt-02": {
+   "type": "image",
+   "asset_id": "cells_compare",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  }
+ },
+ "picks": {
+  "hook-01": "pix:35737",
+  "hook-02": "pix:43953",
+  "hook-03": "pix:307130",
+  "hook_doubt-01": "pix:22318",
+  "hook_doubt-02": "pix:200424",
+  "hook_question-01": "pix:81520",
+  "hook_question-02": "pix:258982",
+  "hook_question-03": "pix:186516",
+  "hook_question-04": "pix:316435",
+  "find_2008-01": "pix:210647",
+  "find_2008-02": "pix:82863",
+  "find_2008-03": "pix:132116",
+  "find_2008-04": "pix:6538",
+  "museum-01": "pix:53493",
+  "museum-02": "pix:77236",
+  "museum-03": "pix:1310",
+  "name-01": "pix:76819",
+  "name-02": "pix:252821",
+  "name-03": "pix:203712",
+  "animal-01": "pix:127152",
+  "animal-02": "pix:135192",
+  "animal-03": "pix:13989",
+  "animal-04": "pix:3779",
+  "canals-01": "pix:216233",
+  "canals-02": "pix:216230",
+  "structures-02": "pix:53946",
+  "heme-01": "pix:40135",
+  "heme-02": "pix:216231",
+  "first-01": "pix:349087",
+  "first-02": "pix:91469",
+  "why_preserved-01": "pix:216720",
+  "why_preserved-02": "pix:75034",
+  "why_preserved-03": "pix:38685",
+  "why_preserved-04": "pix:232832",
+  "collagen-01": "pix:70899",
+  "schweitzer-01": "pix:164603",
+  "schweitzer-02": "pix:62005",
+  "t_rex-01": "pix:70898",
+  "t_rex-02": "pix:136837",
+  "t_rex-03": "pix:111483",
+  "t_rex_vessels-01": "pix:81240",
+  "t_rex_vessels-02": "pix:197486",
+  "t_rex_vessels-03": "pix:304019",
+  "t_rex_vessels-04": "pix:285912",
+  "t_rex_vessels-05": "pix:219862",
+  "t_rex_vessels-06": "pix:92843",
+  "t_rex_vessels-07": "pix:18659",
+  "her_doubt-01": "pix:2797",
+  "her_doubt-03": "pix:83831",
+  "answer_doubt-01": "pix:83832",
+  "answer_doubt-02": "pix:21375",
+  "dna-01": "pix:314238",
+  "dna-02": "pix:86176",
+  "dna-03": "pix:222717",
+  "dna-04": "pix:4289",
+  "open-01": "pix:66432",
+  "open-02": "pix:314142",
+  "open-03": "pix:85207",
+  "finale-01": "pix:381510",
+  "finale-02": "pix:276144",
+  "finale-03": "pix:186517",
+  "finale-04": "pix:74705",
+  "finale-05": "pix:178432",
+  "finale-06": "pix:1040",
+  "finale-07": "pix:69307"
+ },
+ "scenes": {
+  "hook": {
+   "queries": [
+    "sandstone",
+    "rock layers",
+    "canyon sunset",
+    "geology"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Сто пятнадцать миллионов лет назад",
+     "data": {
+      "value": 115,
+      "label": "млн лет назад · Бразилия"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "в ноябре две тысячи двадцать шестого",
+     "data": {
+      "text": "Ноябрь 2026 · PNAS"
+     }
+    }
+   ]
+  },
+  "hook_doubt": {
+   "queries": [
+    "microscope",
+    "petri dish",
+    "red liquid",
+    "pipette"
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "badlands",
+    "rock layers",
+    "canyon",
+    "petrified wood"
+   ]
+  },
+  "find_2008": {
+   "queries": [
+    "quarry",
+    "white rock",
+    "plateau",
+    "dry landscape",
+    "caatinga"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "В штате Сеара",
+     "data": {
+      "title": "Бразилия · штат Сеара",
+      "center": [
+       -7.5,
+       -40.0
+      ],
+      "span_km": 900,
+      "borders": true,
+      "marker": {
+       "lat": -7.19,
+       "lon": -39.74,
+       "label": "Сантана-ду-Кариири"
+      },
+      "areas": [
+       {
+        "lat": -9.5,
+        "lon": -42.5,
+        "label": "БРАЗИЛИЯ"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "формацией Ромуальду",
+     "data": {
+      "text": "2008 · карьер Педра-Бранка",
+      "sub": "формация Ромуальду"
+     }
+    }
+   ]
+  },
+  "museum": {
+   "queries": [
+    "archive",
+    "old building",
+    "museum hall",
+    "brazil"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Второго сентября",
+     "data": {
+      "text": "2 сентября 2018 · пожар в музее"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Но хранилище",
+     "data": {
+      "text": "Хранилище с костями уцелело"
+     }
+    }
+   ]
+  },
+  "name": {
+   "queries": [
+    "ammonite",
+    "stone texture",
+    "rock",
+    "trilobite"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "и дали ему имя",
+     "data": {
+      "text": "Aratasaurus museunacionali",
+      "sub": "«ара» — рождённый, «ата» — огонь (язык тупи)"
+     }
+    }
+   ]
+  },
+  "animal": {
+   "queries": [
+    "lizard",
+    "ostrich",
+    "crocodile",
+    "eagle",
+    "chicken"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Длина около трёх метров",
+     "data": {
+      "text": "≈3 м · ≈34 кг · ≈4 года"
+     }
+    }
+   ]
+  },
+  "canals": {
+   "queries": [
+    "microscope",
+    "pipette",
+    "laboratory",
+    "petri dish"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Внутри кости есть каналы",
+     "data": {
+      "text": "Каналы сосудов"
+     }
+    }
+   ]
+  },
+  "structures": {
+   "queries": [
+    "microscope",
+    "red liquid",
+    "laboratory"
+   ]
+  },
+  "heme": {
+   "queries": [
+    "red liquid",
+    "rust",
+    "iron",
+    "test tube"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "гем молекула с атомом железа",
+     "data": {
+      "text": "Гем — молекула гемоглобина с железом"
+     }
+    }
+   ]
+  },
+  "first": {
+   "queries": [
+    "laboratory",
+    "microscope",
+    "test tube",
+    "pipette"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "это первый случай",
+     "data": {
+      "text": "Первый гем внутри таких структур в кости динозавра",
+      "sub": "по словам авторов"
+     }
+    }
+   ]
+  },
+  "why_preserved": {
+   "queries": [
+    "swamp",
+    "marsh",
+    "still water",
+    "pond",
+    "minerals",
+    "algae"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "почти в четыреста раз",
+     "data": {
+      "value": "≈400",
+      "label": "раз дольше, чем существует наш вид"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Кислорода там было мало",
+     "data": {
+      "text": "Мало кислорода · микробные плёнки"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "минерал хаусманнит",
+     "data": {
+      "text": "Хаусманнит — оксид марганца"
+     }
+    }
+   ]
+  },
+  "collagen": {
+   "queries": [
+    "rock layers",
+    "sediment",
+    "geology"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "аминокислоты",
+     "data": {
+      "text": "Аминокислоты коллагена"
+     }
+    }
+   ]
+  },
+  "schweitzer": {
+   "queries": [
+    "laboratory",
+    "microscope",
+    "excavation",
+    "rock layers"
+   ]
+  },
+  "t_rex": {
+   "queries": [
+    "badlands",
+    "montana",
+    "helicopter",
+    "prairie",
+    "canyon"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "В Монтане раскопали тираннозавра",
+     "data": {
+      "text": "≈68 млн лет · Монтана"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "больше девятисот килограммов",
+     "data": {
+      "text": "Блок породы >900 кг"
+     }
+    }
+   ]
+  },
+  "t_rex_vessels": {
+   "queries": [
+    "laboratory",
+    "acid",
+    "test tube",
+    "bird eggs",
+    "pipette",
+    "microscope"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "гибкие ветвящиеся",
+     "data": {
+      "text": "Гибкие сосуды"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "тираннозавр был самкой",
+     "data": {
+      "text": "Самка"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "в конце девяностых",
+     "data": {
+      "text": "Конец 1990-х — похожие споры"
+     }
+    }
+   ]
+  },
+  "her_doubt": {
+   "queries": [
+    "bird",
+    "crocodile",
+    "chicken",
+    "microscope"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Значит говорит она",
+     "data": {
+      "text": "«Значит, сходство по форме не подтверждено»",
+      "sub": "Мэри Швайцер"
+     }
+    }
+   ]
+  },
+  "answer_doubt": {
+   "queries": [
+    "crocodile",
+    "bird",
+    "rock",
+    "lizard"
+   ]
+  },
+  "dna": {
+   "queries": [
+    "dna",
+    "test tube",
+    "laboratory",
+    "microscope"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "гем и ДНК",
+     "data": {
+      "text": "Гем ≠ ДНК",
+      "sub": "Тимоти Клиланд, Смитсоновский институт"
+     }
+    }
+   ]
+  },
+  "open": {
+   "queries": [
+    "laboratory",
+    "microscope",
+    "rock layers",
+    "canyon"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Если бы мы смогли перейти",
+     "data": {
+      "text": "«Если бы мы смогли перейти от „это невозможно“ к „а что, если возможно?“»",
+      "sub": "Мэри Швайцер"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "rock layers",
+    "canyon",
+    "badlands sunset",
+    "sandstone",
+    "geology",
+    "canyon sunset"
+   ]
+  }
+ }
+}
