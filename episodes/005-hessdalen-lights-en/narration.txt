@@ -1,91 +1,92 @@
 # Narration for TTS. One line = one TTS call (1-3 sentences).
-# "+" before a vowel marks stress (converted to IPA for Azure). "@scene name" starts a visual scene. Blank line = paragraph pause. Line ending with " //" = dramatic pause after it.
+# English remake of 005 (Boris, 2026-12-12). "@scene name" starts a visual scene. Blank line = paragraph pause. Line ending with " //" = dramatic pause after it.
 @scene hook
-Зима. Глухая долина в горах Норвегии. Над лесом медленно плывёт яркий белый шар — размером с автомобиль. //
-Он висит в воздухе. Потом срывается с места и исчезает быстрее любого самолёта. //
+Winter. A remote valley in the mountains of Norway. Above the forest, a bright white ball of light drifts slowly through the dark. It's about the size of a car. //
+It hangs in the air, perfectly still. Then it shoots away and vanishes faster than any airplane. //
 @scene hook_count
-В начале восьмидесятых жители этой долины видели такие огни до двадцати раз в неделю.
-Сюда приехали учёные с радаром. И радар увидел то, чего не видели их глаза. //
+In the early nineteen-eighties, the people of this valley saw lights like this up to twenty times a week.
+Then scientists came with radar. And the radar saw something their own eyes could not. //
 @scene hook_question
-Что светится над долиной Х+ессдален? Почему это видели сотни людей, а объяснить до сих пор не может никто? //
-Если вам интересны загадки, у которых пока нет готового ответа, — подпишитесь на «Фильм оф Дрим». Мы разбираем такие истории по фактам и честно говорим, где кончается известное. //
+So what is glowing over the Hessdalen valley? Why have hundreds of people seen it, while no one can explain it to this day? //
+If you love mysteries that don't have a ready-made answer yet, subscribe to Film of Dream. We take stories like this apart fact by fact, and we're honest about where the known ends. //
 @scene valley
-Х+ессдален — маленькая долина в центральной Норвегии, примерно в сорока километрах к северу от городка Р+ёрос.
-Здесь живёт около ста сорока человек. Почти вс+е дом+а стоят вдоль одной дороги, на высоте около семисот метров.
-Сама долина — около двенадцати километров в длину. Лес, склоны, река и долгая тёмная зима. //
+Hessdalen is a small valley in central Norway, about forty kilometers, or twenty-five miles, north of the little mountain town of Røros.
+About a hundred and forty people live here. Almost all the houses stand along a single road, roughly seven hundred meters above sea level.
+The valley itself is only about twelve kilometers long. Forest, steep slopes, a river, and a long, dark winter. //
 @scene old_reports
-Странные огни здесь замечали давно. Рассказы о них известны как минимум с тридцатых годов прошлого века.
-Но настоящая волна началась в декабре тысяча девятьсот восемьдесят первого года.
+Strange lights had been noticed here for a long time. Stories about them go back at least to the nineteen-thirties.
+But the real wave began in December of nineteen eighty-one.
 @scene wave
-Огни появлялись почти каждую ночь. Пятнадцать, двадцать раз в неделю.
-Иногда они висели на одном месте больше часа. Иногда вспыхивали на несколько секунд.
-Одни плавно покачивались над лесом. Другие проносились по долине с огромной скоростью. Чаще всего они были белыми или жёлтыми, иногда красными. //
+The lights appeared almost every night. Fifteen, twenty times a week.
+Sometimes they hung in one place for more than an hour. Sometimes they flashed for just a few seconds.
+Some swayed gently above the trees. Others raced down the valley at tremendous speed. They showed up above the horizon and below it, among the slopes. Most were white or yellow, and sometimes red. //
 @scene tourists
-Слух разошёлся быстро. В долину потянулись любопытные. Люди оставались здесь на ночь и ждали — увидят или нет.
-А среди тех, кто приехал, были и энтузиасты, которые искали инопланетян. //
+Word spread fast. Curious visitors started pouring into the valley. People stayed out all night in the freezing cold, waiting to see whether the lights would show up.
+And among the people who came, there were enthusiasts who were hoping to find aliens. //
 @scene project
-В тысяча девятьсот восемьдесят третьем году норвежские и шведские исследователи НЛО запускают «Проект Х+ессдален».
-Звучит несерьёзно. Но к делу они подошли так, как подошли бы физики. //
+In nineteen eighty-three, Norwegian and Swedish UFO researchers launched something called "Project Hessdalen."
+That sounds hard to take seriously. But they went about it the way physicists would. //
 @scene field_1984
-Двадцать первого января тысяча девятьсот восемьдесят четвёртого года в долину приезжают с+орок участников.
-С собой у них радар, сейсмограф, магнитометр, счётчик Гейгера, анализатор спектра и фотокамеры.
-Больше месяца, в разгар норвежской зимы, они дежурят по ночам на склонах. //
+On January twenty-first, nineteen eighty-four, a team of forty people arrived in the valley.
+They brought a radar, a seismograph, a magnetometer, a Geiger counter, a spectrum analyzer, and cameras.
+For more than a month, in the depths of the Norwegian winter, they kept watch on the slopes, night after night. //
 @scene results
-За это время они зафиксировали пятьдесят три явления.
-Сейсмограф не показал ничего необычного. Счётчик Гейгера — тоже, хотя стоял далеко от огней.
-А вот магнитометр примерно в сорока процентах случаев отмечал пульсации магнитного п+оля — как раз в моменты, когда появлялись огни. //
+During that time, they recorded fifty-three events.
+The seismograph showed nothing unusual. Neither did the Geiger counter, although it stood far away from the lights.
+But the magnetometer told a different story. In about forty percent of cases, it picked up pulsations in the magnetic field, right at the moments when the lights appeared. //
 @scene radar
-Самое странное показал радар.
-Один из огней, по его данным, двигался на север со скоростью около тридцати тысяч километров в час.
-И ещё: радар засекал объекты там, где люди не видели вообще ничего. //
+The radar produced the strangest result of all.
+According to its data, one of the lights was moving north at around thirty thousand kilometers an hour. That's more than eighteen thousand miles an hour.
+And there was more. The radar picked up objects in places where people saw nothing at all. //
 @scene laser
-А потом был эксперимент, который до сих пор обсуждают.
-Один огонь мигал в определённом ритме. Исследователи направили на него обычный лабораторный лазер.
-И огонь стал мигать в два раза чаще. //
-Так повторилось несколько раз. Огни словно отвечали на свет.
-Что это было — совпадение или реакция, — не знает никто до сих пор. //
+And then there was an experiment that people still argue about.
+One light was flashing in a steady rhythm. The researchers pointed an ordinary laboratory laser at it.
+And the light began to flash twice as fast. //
+It happened again, several times. It was as if the lights were answering the beam.
+Was it a coincidence, or some kind of reaction? To this day, nobody knows. //
 @scene decline
-А потом — странный поворот. Летом восемьдесят четвёртого огней стало намного меньше.
-Вместо двадцати в неделю — около двадцати в год. Волна схлынула так же внезапно, как началась.
+Then came a strange twist. In the summer of nineteen eighty-four, the lights became much rarer.
+Instead of twenty a week, there were about twenty a year. The wave faded just as suddenly as it had begun.
 @scene station
-Но учёные из долины не ушли. В тысяча девятьсот девяносто восьмом году здесь поставили автоматическую станцию наблюдения.
-Камеры и приборы дежурят круглые сутки, даже когда в долине никого нет.
-Работают с ней инженеры норвежского университетского колледжа Эстфолл и итальянские физики из Национального совета по исследованиям. //
+But the scientists didn't leave. In nineteen ninety-eight, an automatic measurement station was set up in the valley.
+Its cameras and instruments keep watch around the clock, even when nobody is out there.
+The leading research groups come from Østfold University College in Norway and from Italy's National Research Council. Engineers Erling Strand and Bjørn Gitle Hauge have been documenting the lights since the early eighties. //
 @scene triangle
-А ещё раньше, в девяносто седьмом и девяносто восьмом, в долине работала группа студентов, инженеров и журналистов.
-Они записали на видео огни, выстроенные пирамидой. Огни подпрыгивали вверх и вниз — будто кто-то подбрасывал их невидимой рукой. //
-В две тысячи четвёртом итальянский астрофизик М+ассимо Теодор+ани заметил ещё одну деталь: камни рядом с местом, где видели большой светящийся шар, оказались радиоактивнее обычного.
+Even earlier, in nineteen ninety-seven and ninety-eight, a group of students, engineers and journalists worked in the valley.
+They filmed lights arranged in the shape of a pyramid. The lights bounced up and down, as if an invisible hand were tossing them into the air. //
+In two thousand four, the Italian astrophysicist Massimo Teodorani noticed one more detail. Rocks near the spot where a large ball of light had been reported were more radioactive than normal.
 @scene properties
-За годы наблюдений у огней появился портрет.
-Чаще их видят зимой, когда ночи длинные. Но бывает и днём.
-Формы самые разные. Свидетели описывают и шар, похожий на футбольный мяч, и что-то вроде перевёрнутой новогодней ёлки.
-Иногда это центральный белый шар, от которого отделяются меньшие зелёные шарики.
-По спектру свечения исследователи оценивали температуру примерно в пять тысяч градусов — почти как у поверхности Солнца. //
+Over years of watching, a kind of portrait of the lights has emerged.
+They're seen most often in winter, when the nights are long. But they also appear in broad daylight.
+Their shapes vary wildly. Witnesses describe everything from a round ball of light to something like an upside-down Christmas tree.
+Sometimes there's a central white ball that throws off smaller green balls.
+From the spectrum of the glow, researchers estimated a temperature of about five thousand kelvin. That's not far from the surface of the Sun. //
 @scene mistakes
-Сразу честно: часть огней — не загадка.
-Когда случаи проверяли, некоторые оказались фарами машин на дальней дороге, самолётами, яркими звёздами и миражами.
-Но далеко не вс+е. Остаются огни, которые видели много людей одновременно — и записали приборы.
+Let's be honest right away: some of the lights are no mystery at all.
+When sightings were checked, some turned out to be car headlights on a distant road, airplanes, bright stars, or mirages.
+But far from all of them. What remains are lights that many people saw at the same time, and that instruments recorded.
 @scene dust
-В две тысячи седьмом году норвежские газеты даже объявили: загадка решена.
-Анализ спектра показал в свечении кислород, водород и титан. Появилась версия, что светится горящая пыль, поднятая с местных пород, — а в здешних горах есть залежи редкого металла скандия.
-Но почему пыль вдруг загорается в воздухе и может светиться больше часа, эта версия толком не объясняет. //
+In two thousand seven, Norwegian newspapers even announced that the mystery had been solved.
+An analysis of the spectrum found oxygen, hydrogen and titanium in the glow. One idea was that the light came from burning dust, lifted from the local rocks. And the mountains here hold deposits of a rare metal called scandium.
+But why would dust suddenly catch fire in mid-air, and keep glowing for more than an hour? That idea doesn't really explain it. //
 @scene plasma
-Другие гипотезы ещё смелее.
-В две тысячи десятом году предложили пылевую плазму. В Норвегии много радона — радиоактивного газа из горных пород. Он может заряжать частицы пыли, и они собираются в светящиеся облака.
-А ещё есть версия про кварц. Если сжимать кристаллы кварца, они дают электрический заряд. Это называется пьезоэлектричество. Возможно, напряжение в горных породах рождает свечение.
+Other ideas are even bolder.
+In twenty-ten, researchers proposed something called dusty plasma. Norway has a lot of radon, a radioactive gas that seeps out of the rocks. Radon can give dust particles an electric charge, and those particles may gather into glowing clouds.
+Then there's the quartz idea. Squeeze a quartz crystal, and it produces an electric charge. This is called piezoelectricity. Perhaps the strain inside the valley's rocks is what makes the air glow.
 @scene battery
-А в две тысячи четырнадцатом итальянский инженер +Ядер Мон+ари предложил, пожалуй, самую красивую идею. Вся долина — это гигантская батарейка. //
-Один склон богат железом и цинком. На другом — породы с медью. Это два электрода.
-А между ними течёт река Х+есья. Рядом заброшенный рудник, откуда в воду может попадать серная кислота. Это электролит. //
-Монари и его коллега положили камни по обе стороны реки. И, по их словам, тока хватило, чтобы зажечь лампочку.
+And in twenty-fourteen, the Italian engineer Jader Monari proposed what may be the most beautiful idea of all. The whole valley is a giant battery. //
+The western slope holds minerals with iron and zinc. The eastern slope has rocks that contain copper. Those are the two electrodes.
+And between them flows the river Hesja. Nearby is an abandoned mine that could be leaking sulfuric acid into the water. That's the electrolyte. //
+In this picture, gas bubbles rising from the river could pick up a charge and start to glow.
+Monari and a colleague placed stones on both sides of the river. And according to them, enough electricity flowed from one to the other to power a light bulb.
 @scene critic
-Но далеко не вс+е физики согласны. Норвежский физик Бьёрн С+амсет сомневается: слишком большие расстояния, а плазма обычно очень горячая.
-«Холодная плазма, — говорит он, — для меня почти как горячий лёд». //
+But not every physicist is convinced. The Norwegian physicist Bjørn Samset is skeptical. The distance is too great, he says. And plasmas normally have temperatures of thousands of degrees.
+"Cold plasma," he says, "is a self-contradiction in my book. Almost like hot ice." //
 @scene finale
-Так что же светится над Х+ессдаленом? //
-Честный ответ — неизвестно. Это не обман одного человека: огни видели сотни людей, их записывали радары, камеры и магнитометры.
-Но и не инопланетяне. Вс+е серьёзные версии ищут причину в самой долине: в её породах, воде, воздухе и радоне.
-Х+ессдален — одно из немногих мест на Земле, где редкое природное свечение можно годами изучать приборами. И, может быть, ответ найдут именно там. //
+So what is glowing over Hessdalen? //
+The honest answer is: we don't know yet. This isn't one person's hoax. Hundreds of people have seen the lights, and radar, cameras and magnetometers have recorded them.
+And none of the serious explanations involve aliens. Every one of them looks for the cause in the valley itself: in its rocks, its water, its air, and its radon.
+Hessdalen is one of the very few places on Earth where a rare natural glow can be studied with instruments, year after year. And maybe that's exactly where the answer will finally be found. //
 
-А вы когда-нибудь видели в небе свет, которому не смогли найти объяснения? Расскажите в комментариях.
-Подпишитесь на «Фильм оф Дрим», чтобы не пропустить новые загадки, которые наука пока не разгадала.
+Have you ever seen a light in the sky that you couldn't explain? Tell us about it in the comments.
+And subscribe to Film of Dream, so you don't miss new mysteries that science hasn't solved yet.

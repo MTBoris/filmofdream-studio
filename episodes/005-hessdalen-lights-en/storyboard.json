@@ -43,14 +43,14 @@
       "winter night"
      ],
      "dur": 6.5,
-     "label": "ИЛЛЮСТРАЦИЯ",
+     "label": "ILLUSTRATION",
      "grade": {
       "saturation": 0.7,
       "cool": 0.08
      },
      "overlay": {
       "template": "glow-orb",
-      "cue": "Над лесом медленно плывёт",
+      "cue": "Above the forest a bright",
       "data": {
        "x": 760,
        "y": 360,
@@ -73,14 +73,14 @@
       "night sky"
      ],
      "dur": "rest",
-     "label": "ИЛЛЮСТРАЦИЯ",
+     "label": "ILLUSTRATION",
      "grade": {
       "saturation": 0.7,
       "cool": 0.08
      },
      "overlay": {
       "template": "glow-orb",
-      "cue": "Потом срывается с места",
+      "cue": "Then it shoots away",
       "data": {
        "x": 900,
        "y": 330,
@@ -146,11 +146,11 @@
      },
      "overlay": {
       "template": "ocean-fact",
-      "cue": "до двадцати раз в неделю",
+      "cue": "up to twenty times a week",
       "data": {
        "value": 20,
-       "label": "раз в неделю — в начале 1980-х",
-       "prefix": "до "
+       "label": "times a week, in the early 1980s",
+       "prefix": "up to "
       }
      },
      "pick": "pix:103581"
@@ -284,9 +284,9 @@
      "dur": 5.35,
      "overlay": {
       "template": "ocean-map",
-      "cue": "Хессдален маленькая долина",
+      "cue": "Hessdalen is a small valley",
       "data": {
-       "title": "Норвегия · Трёнделаг",
+       "title": "Norway · Trøndelag",
        "center": [
         63.2,
         11.4
@@ -297,28 +297,28 @@
        "marker": {
         "lat": 62.8,
         "lon": 11.18,
-        "label": "долина Хессдален"
+        "label": "Hessdalen valley"
        },
        "points": [
         {
          "lat": 62.57,
          "lon": 11.38,
-         "label": "Рёрос"
+         "label": "Røros"
         }
        ],
        "areas": [
         {
          "lat": 64.2,
          "lon": 9.6,
-         "label": "НОРВЕГИЯ"
+         "label": "NORWAY"
         },
         {
          "lat": 63.0,
          "lon": 14.3,
-         "label": "ШВЕЦИЯ"
+         "label": "SWEDEN"
         }
        ],
-       "note": "≈40 км к северу от Рёроса"
+       "note": "≈40 km (25 mi) north of Røros"
       }
      },
      "pick": "pix:15643"
@@ -345,10 +345,10 @@
      "dur": 5.36,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "около ста сорока человек",
+      "cue": "About a hundred and forty people",
       "data": {
        "value": "≈140",
-       "label": "жителей"
+       "label": "residents"
       }
      },
      "pick": "pix:30957"
@@ -375,11 +375,11 @@
      "dur": 5.66,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "на высоте около семисот метров",
+      "cue": "roughly seven hundred meters",
       "data": {
        "value": "≈700",
-       "label": "над уровнем моря",
-       "unit": "м"
+       "label": "above sea level",
+       "unit": "m"
       }
      },
      "pick": "pix:246613"
@@ -406,11 +406,11 @@
      "dur": 4.12,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "около двенадцати километров",
+      "cue": "about twelve kilometers long",
       "data": {
        "value": 12,
-       "label": "длина долины",
-       "unit": "км"
+       "label": "length of the valley",
+       "unit": "km"
       }
      },
      "pick": "pix:72908"
@@ -468,10 +468,10 @@
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "с тридцатых годов",
+      "cue": "at least to the nineteen-thirties",
       "data": {
-       "text": "С 1930-х",
-       "sub": "рассказы о странных огнях"
+       "text": "Since the 1930s",
+       "sub": "stories of strange lights"
       }
      },
      "pick": "pix:236537"
@@ -501,10 +501,10 @@
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "в декабре тысяча девятьсот восемьдесят первого",
+      "cue": "December of nineteen eighty-one",
       "data": {
-       "text": "Декабрь 1981",
-       "sub": "начало волны"
+       "text": "December 1981",
+       "sub": "the wave begins"
       }
      },
      "pick": "pix:1096"
@@ -542,13 +542,13 @@
      },
      "overlay": {
       "template": "ocean-fact",
-      "cue": "Пятнадцать двадцать раз в неделю",
+      "cue": "Fifteen twenty times a week",
       "data": {
        "value": [
         15,
         20
        ],
-       "label": "раз в неделю"
+       "label": "times a week"
       }
      },
      "pick": "pix:36085"
@@ -607,10 +607,10 @@
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "Иногда вспыхивали",
+      "cue": "Sometimes they flashed",
       "data": {
-       "text": "От секунд до часа",
-       "sub": "столько держались огни"
+       "text": "From seconds to over an hour",
+       "sub": "how long the lights lasted"
       }
      },
      "pick": "pix:6718"
@@ -756,10 +756,10 @@
      "dur": 6.76,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "В тысяча девятьсот восемьдесят третьем году",
+      "cue": "In nineteen eighty-three",
       "data": {
        "value": 1983,
-       "label": "«Проект Хессдален»",
+       "label": "\"Project Hessdalen\"",
        "group": false
       }
      },
@@ -814,10 +814,10 @@
      "dur": 4.69,
      "overlay": {
       "template": "lower-third",
-      "cue": "Двадцать первого января",
+      "cue": "On January twenty-first",
       "data": {
-       "text": "21.01–26.02.1984",
-       "sub": "40 участников"
+       "text": "Jan 21 – Feb 26, 1984",
+       "sub": "40 participants"
       }
      },
      "pick": "pix:144178"
@@ -844,10 +844,10 @@
      "dur": 4.7,
      "overlay": {
       "template": "lower-third",
-      "cue": "С собой у них радар",
+      "cue": "They brought a radar",
       "data": {
-       "text": "Радар · сейсмограф · магнитометр",
-       "sub": "счётчик Гейгера · анализатор спектра · фотокамеры"
+       "text": "Radar · seismograph · magnetometer",
+       "sub": "Geiger counter · spectrum analyzer · cameras"
       }
      },
      "pick": "pix:172110"
@@ -924,10 +924,10 @@
      "dur": 5.17,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "пятьдесят три явления",
+      "cue": "fifty-three events",
       "data": {
        "value": 53,
-       "label": "явления за полевой сезон"
+       "label": "events in one field season"
       }
      },
      "pick": "pix:21"
@@ -976,10 +976,10 @@
      "dur": 5.17,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "примерно в сорока процентах",
+      "cue": "about forty percent of cases",
       "data": {
        "value": 40,
-       "label": "случаев: пульсации магнитного поля",
+       "label": "of cases: magnetic field pulsations",
        "unit": "%"
       }
      },
@@ -1057,11 +1057,11 @@
      "dur": 4.88,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "около тридцати тысяч километров в час",
+      "cue": "around thirty thousand kilometers an hour",
       "data": {
-       "value": "≈30 000",
-       "label": "по данным радара · 1984",
-       "unit": "км/ч"
+       "value": "≈30,000",
+       "label": "radar data · 1984 · ≈18,600 mph",
+       "unit": "km/h"
       }
      },
      "pick": "pix:112055"
@@ -1126,10 +1126,10 @@
       "snowy forest night"
      ],
      "dur": 6.82,
-     "label": "ИЛЛЮСТРАЦИЯ",
+     "label": "ILLUSTRATION",
      "overlay": {
       "template": "glow-orb",
-      "cue": "Один огонь мигал",
+      "cue": "One light was flashing",
       "data": {
        "x": 960,
        "y": 380,
@@ -1161,10 +1161,10 @@
      "dur": 6.82,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "в два раза чаще",
+      "cue": "flash twice as fast",
       "data": {
        "value": "×2",
-       "label": "мигание после лазера"
+       "label": "flash rate after the laser"
       }
      },
      "pick": "pix:88226"
@@ -1241,10 +1241,10 @@
      "dur": "rest",
      "overlay": {
       "template": "ocean-fact",
-      "cue": "около двадцати в год",
+      "cue": "about twenty a year",
       "data": {
        "value": "≈20",
-       "label": "в год — вместо 20 в неделю"
+       "label": "a year, instead of 20 a week"
       }
      },
      "pick": "pix:59291"
@@ -1278,10 +1278,10 @@
      "dur": 6.0,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "В тысяча девятьсот девяносто восьмом году",
+      "cue": "In nineteen ninety-eight",
       "data": {
        "value": 1998,
-       "label": "автоматическая станция наблюдения",
+       "label": "automatic measurement station",
        "group": false
       }
      },
@@ -1333,10 +1333,10 @@
      "dur": 5.25,
      "overlay": {
       "template": "lower-third",
-      "cue": "Работают с ней инженеры",
+      "cue": "The leading research groups",
       "data": {
-       "text": "Эстфолл + CNR (Италия)",
-       "sub": "университетский колледж и Национальный совет по исследованиям"
+       "text": "Østfold + CNR (Italy)",
+       "sub": "Østfold University College · Italian National Research Council"
       }
      },
      "pick": "pix:32840"
@@ -1391,10 +1391,10 @@
      "dur": 7.25,
      "overlay": {
       "template": "lower-third",
-      "cue": "в девяносто седьмом и девяносто восьмом",
+      "cue": "in nineteen ninety-seven and ninety-eight",
       "data": {
        "text": "1997–1998",
-       "sub": "огни выстроились пирамидой"
+       "sub": "lights lined up in a pyramid"
       }
      },
      "pick": "pix:232408"
@@ -1441,10 +1441,10 @@
      "dur": 7.25,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "В две тысячи четвёртом",
+      "cue": "In two thousand four",
       "data": {
        "value": 2004,
-       "label": "камни радиоактивнее обычного",
+       "label": "rocks more radioactive than normal",
        "group": false
       }
      },
@@ -1525,10 +1525,10 @@
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "Чаще их видят зимой",
+      "cue": "seen most often in winter",
       "data": {
-       "text": "Чаще зимой",
-       "sub": "но бывает и днём"
+       "text": "Mostly in winter",
+       "sub": "but also in daylight"
       }
      },
      "pick": "pix:145052"
@@ -1567,14 +1567,14 @@
       "night valley"
      ],
      "dur": 7.04,
-     "label": "ИЛЛЮСТРАЦИЯ",
+     "label": "ILLUSTRATION",
      "grade": {
       "saturation": 0.7,
       "cool": 0.08
      },
      "overlay": {
       "template": "glow-orb",
-      "cue": "Иногда это центральный белый шар",
+      "cue": "a central white ball",
       "data": {
        "x": 960,
        "y": 420,
@@ -1621,10 +1621,10 @@
      },
      "overlay": {
       "template": "ocean-fact",
-      "cue": "примерно в пять тысяч градусов",
+      "cue": "about five thousand kelvin",
       "data": {
        "value": "≈5000",
-       "label": "оценка по спектру свечения",
+       "label": "estimated from the spectrum of the glow",
        "unit": "K"
       }
      },
@@ -1682,10 +1682,10 @@
      "dur": 7.15,
      "overlay": {
       "template": "lower-third",
-      "cue": "некоторые оказались фарами",
+      "cue": "some turned out to be car headlights",
       "data": {
-       "text": "Фары · самолёты · звёзды · миражи",
-       "sub": "часть огней объяснили"
+       "text": "Headlights · airplanes · stars · mirages",
+       "sub": "some of the lights were explained"
       }
      },
      "pick": "pix:8562"
@@ -1765,10 +1765,10 @@
      "dur": 7.0,
      "overlay": {
       "template": "lower-third",
-      "cue": "Анализ спектра показал",
+      "cue": "An analysis of the spectrum",
       "data": {
-       "text": "2007 · кислород, водород, титан",
-       "sub": "версия: горящая пыль; в горах есть скандий"
+       "text": "2007 · oxygen, hydrogen, titanium",
+       "sub": "theory: burning dust; the mountains hold scandium"
       }
      },
      "pick": "pix:258855"
@@ -1849,10 +1849,10 @@
      "dur": 5.53,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "В две тысячи десятом году",
+      "cue": "In twenty-ten",
       "data": {
        "value": 2010,
-       "label": "версия: радон и пылевая плазма",
+       "label": "theory: radon and dusty plasma",
        "group": false
       }
      },
@@ -1978,10 +1978,10 @@
      "dur": 4.48,
      "overlay": {
       "template": "lower-third",
-      "cue": "Это называется пьезоэлектричество",
+      "cue": "This is called piezoelectricity",
       "data": {
-       "text": "Пьезоэлектричество",
-       "sub": "сжатый кварц даёт заряд"
+       "text": "Piezoelectricity",
+       "sub": "squeezed quartz produces a charge"
       }
      },
      "pick": "pix:255501"
@@ -2040,10 +2040,10 @@
      "dur": 6.64,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "А в две тысячи четырнадцатом",
+      "cue": "And in twenty-fourteen",
       "data": {
        "value": 2014,
-       "label": "гипотеза Ядера Монари: долина-батарейка",
+       "label": "Jader Monari's hypothesis: a valley-sized battery",
        "group": false
       }
      },
@@ -2079,7 +2079,7 @@
      "asset_id": "valley_battery",
      "motion": "push-in",
      "dur": 6.64,
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "battery-04",
@@ -2225,10 +2225,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "Холодная плазма",
+      "cue": "Cold plasma",
       "data": {
-       "text": "«Холодная плазма — для меня почти как горячий лёд»",
-       "sub": "Бьёрн Самсет, физик"
+       "text": "\"Cold plasma is a self-contradiction in my book, almost like hot ice\"",
+       "sub": "Bjørn Samset, physicist"
       }
      },
      "pick": "pix:250738"
@@ -2266,10 +2266,10 @@
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "Честный ответ",
+      "cue": "The honest answer",
       "data": {
-       "text": "Ответа пока нет",
-       "sub": "но все серьёзные версии ищут причину в самой долине"
+       "text": "No answer yet",
+       "sub": "but every serious theory looks for the cause in the valley itself"
       }
      },
      "pick": "pix:213425"
