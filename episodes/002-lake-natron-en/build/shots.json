@@ -1,0 +1,2276 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "stock",
+   "query": "cormorant tree",
+   "queries": [
+    "crow silhouette",
+    "crows trees",
+    "bird silhouette",
+    "dead tree birds"
+   ],
+   "dur": 6.21,
+   "grade": {
+    "saturation": 0.35,
+    "cool": 0.06
+   },
+   "pick": 35667,
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 6.21
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "bird silhouette",
+   "queries": [
+    "bird branch",
+    "bird tree",
+    "dry tree",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.21,
+   "grade": {
+    "saturation": 0.35,
+    "cool": 0.06
+   },
+   "pick": 290740,
+   "scene": "hook",
+   "n": 1,
+   "start": 6.21,
+   "end": 12.42
+  },
+  {
+   "id": "hook-03",
+   "type": "stock",
+   "query": "crow silhouette",
+   "queries": [
+    "crows trees",
+    "cormorant tree",
+    "bird silhouette",
+    "bare tree"
+   ],
+   "dur": 6.22,
+   "grade": {
+    "saturation": 0.35,
+    "cool": 0.06
+   },
+   "pick": 21944,
+   "scene": "hook",
+   "n": 2,
+   "start": 12.42,
+   "end": 18.64
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "flamingos",
+   "queries": [
+    "pink lake",
+    "flamingo flock",
+    "lake aerial",
+    "salt lake",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 8.74,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "In twenty thirteen",
+    "data": {
+     "value": 2013,
+     "group": false,
+     "label": "photos went around the world",
+     "km_label": "km"
+    },
+    "start": 18.668,
+    "end": 27.38
+   },
+   "pick": 120394,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 18.64,
+   "end": 27.38
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "pink lake",
+   "queries": [
+    "flamingos",
+    "flamingo flock",
+    "lake aerial",
+    "salt lake",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 8.74,
+   "pick": 239675,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 27.38,
+   "end": 36.12
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "flamingo flock",
+   "queries": [
+    "flamingos",
+    "pink lake",
+    "lake aerial",
+    "salt lake",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 8.73,
+   "pick": 153367,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 36.12,
+   "end": 44.85
+  },
+  {
+   "id": "locator-01",
+   "type": "stock",
+   "query": "savanna",
+   "queries": [
+    "africa landscape",
+    "acacia",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.09,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "This is Lake Natron",
+    "data": {
+     "title": "Lake Natron · Tanzania",
+     "center": [
+      -2.4,
+      35.9
+     ],
+     "span_km": 620,
+     "borders": true,
+     "lakes": true,
+     "marker": {
+      "lat": -2.33,
+      "lon": 36.03,
+      "label": "Lake Natron"
+     },
+     "areas": [
+      {
+       "lat": -4.7,
+       "lon": 34.7,
+       "label": "TANZANIA"
+      },
+      {
+       "lat": -0.5,
+       "lon": 37.5,
+       "label": "KENYA"
+      }
+     ],
+     "lines": [
+      {
+       "points": [
+        [
+         0.4,
+         36.05
+        ],
+        [
+         -0.8,
+         36.4
+        ],
+        [
+         -1.9,
+         36.27
+        ],
+        [
+         -2.45,
+         35.98
+        ],
+        [
+         -3.6,
+         35.8
+        ],
+        [
+         -4.9,
+         35.7
+        ]
+       ],
+       "label": "Great Rift Valley",
+       "label_at": [
+        -4.1,
+        36.9
+       ]
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 44.879,
+    "end": 50.94
+   },
+   "pick": 260654,
+   "scene": "locator",
+   "n": 0,
+   "start": 44.85,
+   "end": 50.94
+  },
+  {
+   "id": "locator-02",
+   "type": "stock",
+   "query": "africa grassland",
+   "queries": [
+    "serengeti",
+    "savanna sunset",
+    "acacia tree",
+    "kenya savanna",
+    "tanzania"
+   ],
+   "dur": 6.1,
+   "pick": 6447,
+   "scene": "locator",
+   "n": 1,
+   "start": 50.94,
+   "end": 57.04
+  },
+  {
+   "id": "shallow-01",
+   "type": "stock",
+   "query": "salt lake aerial",
+   "queries": [
+    "lake aerial",
+    "shallow lake",
+    "salt lake",
+    "lake drone",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.85,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "about half a meter",
+    "data": {
+     "value": "≈0.5",
+     "unit": "m",
+     "label": "depth · about 1.5 ft",
+     "km_label": "km"
+    },
+    "start": 60.006,
+    "end": 63.89
+   },
+   "pick": 352978,
+   "scene": "shallow",
+   "n": 0,
+   "start": 57.04,
+   "end": 63.89
+  },
+  {
+   "id": "shallow-02",
+   "type": "stock",
+   "query": "lake aerial",
+   "queries": [
+    "salt lake aerial",
+    "shallow lake",
+    "salt lake",
+    "lake drone",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.47,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "About fifteen kilometers",
+    "data": {
+     "value": "≈15",
+     "unit": "km",
+     "label": "across · about 9 miles",
+     "km_label": "km"
+    },
+    "start": 65.122,
+    "end": 70.36
+   },
+   "pick": 206379,
+   "scene": "shallow",
+   "n": 1,
+   "start": 63.89,
+   "end": 70.36
+  },
+  {
+   "id": "shallow-03",
+   "type": "stock",
+   "query": "shallow lake",
+   "queries": [
+    "salt lake aerial",
+    "lake aerial",
+    "salt lake",
+    "lake drone",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.47,
+   "pick": 381413,
+   "scene": "shallow",
+   "n": 2,
+   "start": 70.36,
+   "end": 76.83
+  },
+  {
+   "id": "shallow-04",
+   "type": "stock",
+   "query": "salt lake",
+   "queries": [
+    "salt lake aerial",
+    "lake aerial",
+    "shallow lake",
+    "lake drone",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.47,
+   "pick": 384608,
+   "scene": "shallow",
+   "n": 3,
+   "start": 76.83,
+   "end": 83.3
+  },
+  {
+   "id": "shallow-05",
+   "type": "stock",
+   "query": "lake drone",
+   "queries": [
+    "salt lake aerial",
+    "lake aerial",
+    "shallow lake",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.44,
+   "pick": 383425,
+   "scene": "shallow",
+   "n": 4,
+   "start": 83.3,
+   "end": 89.74
+  },
+  {
+   "id": "chemistry-01",
+   "type": "stock",
+   "query": "salt crust",
+   "queries": [
+    "salt crystals",
+    "salt flat",
+    "salt lake",
+    "salt texture",
+    "white salt",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 5.6,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "sodium carbonate",
+    "data": {
+     "text": "Sodium carbonate",
+     "sub": "soda · its natural form is natron",
+     "km_label": "km"
+    },
+    "start": 91.184,
+    "end": 95.34
+   },
+   "pick": 128114,
+   "scene": "chemistry",
+   "n": 0,
+   "start": 89.74,
+   "end": 95.34
+  },
+  {
+   "id": "chemistry-02",
+   "type": "stock",
+   "query": "salt crystals",
+   "queries": [
+    "salt crust",
+    "salt flat",
+    "salt lake",
+    "salt texture",
+    "white salt",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 7.5,
+   "pick": 128192,
+   "scene": "chemistry",
+   "n": 1,
+   "start": 95.34,
+   "end": 102.84
+  },
+  {
+   "id": "chemistry-03",
+   "type": "stock",
+   "query": "salt flat",
+   "queries": [
+    "salt crust",
+    "salt crystals",
+    "salt lake",
+    "salt texture",
+    "white salt",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 7.5,
+   "overlay": {
+    "template": "ocean-timeline",
+    "cue": "Pure water",
+    "data": {
+     "events": [
+      {
+       "date": "pH 7",
+       "label": "pure water",
+       "cue": "Pure water",
+       "t": 103.636
+      },
+      {
+       "date": "pH 10.5",
+       "label": "Lake Natron",
+       "cue": "ten and a half",
+       "t": 107.031
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 103.636,
+    "end": 110.34
+   },
+   "pick": 348106,
+   "scene": "chemistry",
+   "n": 2,
+   "start": 102.84,
+   "end": 110.34
+  },
+  {
+   "id": "chemistry-04",
+   "type": "stock",
+   "query": "salt lake",
+   "queries": [
+    "salt crust",
+    "salt crystals",
+    "salt flat",
+    "salt texture",
+    "white salt",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 4.5,
+   "pick": 276144,
+   "scene": "chemistry",
+   "n": 3,
+   "start": 110.34,
+   "end": 114.84
+  },
+  {
+   "id": "chemistry-05",
+   "type": "stock",
+   "query": "salt texture",
+   "queries": [
+    "salt crust",
+    "salt crystals",
+    "salt flat",
+    "salt lake",
+    "white salt",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 4.5,
+   "pick": 79896,
+   "scene": "chemistry",
+   "n": 4,
+   "start": 114.84,
+   "end": 119.34
+  },
+  {
+   "id": "chemistry-06",
+   "type": "stock",
+   "query": "white salt",
+   "queries": [
+    "salt crust",
+    "salt crystals",
+    "salt flat",
+    "salt lake",
+    "salt texture",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 3.85,
+   "pick": 311478,
+   "scene": "chemistry",
+   "n": 5,
+   "start": 119.34,
+   "end": 123.19
+  },
+  {
+   "id": "heat-01",
+   "type": "stock",
+   "query": "heat haze",
+   "queries": [
+    "desert heat",
+    "hot sun",
+    "mirage",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 3.88,
+   "pick": 113622,
+   "scene": "heat",
+   "n": 0,
+   "start": 123.19,
+   "end": 127.07
+  },
+  {
+   "id": "heat-02",
+   "type": "stock",
+   "query": "dry grass",
+   "queries": [
+    "drought",
+    "savanna dry",
+    "dust",
+    "mirage"
+   ],
+   "dur": 5.87,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "a hundred and six degrees",
+    "data": {
+     "value": "106",
+     "unit": "°F",
+     "label": "shallow water · 41 °C",
+     "km_label": "km"
+    },
+    "start": 127.666,
+    "end": 132.94
+   },
+   "pick": 171879,
+   "scene": "heat",
+   "n": 1,
+   "start": 127.07,
+   "end": 132.94
+  },
+  {
+   "id": "heat-03",
+   "type": "stock",
+   "query": "hot sun",
+   "queries": [
+    "heat haze",
+    "desert heat",
+    "mirage",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 4.88,
+   "pick": 206376,
+   "scene": "heat",
+   "n": 2,
+   "start": 132.94,
+   "end": 137.82
+  },
+  {
+   "id": "red_water-01",
+   "type": "stock",
+   "query": "pink lake",
+   "queries": [
+    "red lake",
+    "salt lake aerial",
+    "pink water",
+    "red water",
+    "algae",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.06,
+   "pick": 371741,
+   "scene": "red_water",
+   "n": 0,
+   "start": 137.82,
+   "end": 143.88
+  },
+  {
+   "id": "red_water-02",
+   "type": "stock",
+   "query": "red lake",
+   "queries": [
+    "pink lake",
+    "salt lake aerial",
+    "pink water",
+    "red water",
+    "algae",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.06,
+   "pick": 381987,
+   "scene": "red_water",
+   "n": 1,
+   "start": 143.88,
+   "end": 149.94
+  },
+  {
+   "id": "red_water-03",
+   "type": "stock",
+   "query": "salt lake aerial",
+   "queries": [
+    "pink lake",
+    "red lake",
+    "pink water",
+    "red water",
+    "algae",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.06,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "haloarchaea and cyanobacteria",
+    "data": {
+     "text": "haloarchaea · cyanobacteria",
+     "sub": "microbes that love salt",
+     "km_label": "km"
+    },
+    "start": 152.706,
+    "end": 156.0
+   },
+   "pick": 371740,
+   "scene": "red_water",
+   "n": 2,
+   "start": 149.94,
+   "end": 156.0
+  },
+  {
+   "id": "red_water-04",
+   "type": "stock",
+   "query": "pink water",
+   "queries": [
+    "pink lake",
+    "red lake",
+    "salt lake aerial",
+    "red water",
+    "algae",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.06,
+   "pick": 314356,
+   "scene": "red_water",
+   "n": 3,
+   "start": 156.0,
+   "end": 162.06
+  },
+  {
+   "id": "red_water-05",
+   "type": "stock",
+   "query": "red water",
+   "queries": [
+    "pink lake",
+    "red lake",
+    "salt lake aerial",
+    "pink water",
+    "algae",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.06,
+   "pick": 369676,
+   "scene": "red_water",
+   "n": 4,
+   "start": 162.06,
+   "end": 168.12
+  },
+  {
+   "id": "red_water-06",
+   "type": "stock",
+   "query": "algae",
+   "queries": [
+    "pink lake",
+    "red lake",
+    "salt lake aerial",
+    "pink water",
+    "red water",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.06,
+   "pick": 314357,
+   "scene": "red_water",
+   "n": 5,
+   "start": 168.12,
+   "end": 174.18
+  },
+  {
+   "id": "red_water-07",
+   "type": "stock",
+   "query": "lake aerial",
+   "queries": [
+    "pink lake",
+    "red lake",
+    "salt lake aerial",
+    "pink water",
+    "red water",
+    "algae",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.08,
+   "pick": 15779,
+   "scene": "red_water",
+   "n": 6,
+   "start": 174.18,
+   "end": 180.26
+  },
+  {
+   "id": "photographer-01",
+   "type": "stock",
+   "query": "savanna",
+   "queries": [
+    "acacia tree",
+    "africa sunset",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 3.97,
+   "pick": 5634,
+   "scene": "photographer",
+   "n": 0,
+   "start": 180.26,
+   "end": 184.23
+  },
+  {
+   "id": "photographer-02",
+   "type": "stock",
+   "query": "acacia tree",
+   "queries": [
+    "savanna",
+    "africa sunset",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 8.23,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Nick Brandt",
+    "data": {
+     "text": "Nick Brandt",
+     "sub": "photographer · book from 2013",
+     "km_label": "km"
+    },
+    "start": 184.64,
+    "end": 192.46
+   },
+   "pick": 70877,
+   "scene": "photographer",
+   "n": 1,
+   "start": 184.23,
+   "end": 192.46
+  },
+  {
+   "id": "shoreline-01",
+   "type": "stock",
+   "query": "bird branch",
+   "queries": [
+    "birds tree",
+    "bird silhouette",
+    "dead tree",
+    "birds branch",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 4.96,
+   "pick": 44653,
+   "scene": "shoreline",
+   "n": 0,
+   "start": 192.46,
+   "end": 197.42
+  },
+  {
+   "id": "shoreline-02",
+   "type": "stock",
+   "query": "birds tree",
+   "queries": [
+    "bird branch",
+    "bird silhouette",
+    "dead tree",
+    "birds branch",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 4.96,
+   "pick": 258819,
+   "scene": "shoreline",
+   "n": 1,
+   "start": 197.42,
+   "end": 202.38
+  },
+  {
+   "id": "shoreline-03",
+   "type": "stock",
+   "query": "bird silhouette",
+   "queries": [
+    "bird branch",
+    "birds tree",
+    "dead tree",
+    "birds branch",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 4.96,
+   "pick": 128853,
+   "scene": "shoreline",
+   "n": 2,
+   "start": 202.38,
+   "end": 207.34
+  },
+  {
+   "id": "shoreline-04",
+   "type": "stock",
+   "query": "dead tree",
+   "queries": [
+    "bird branch",
+    "birds tree",
+    "bird silhouette",
+    "birds branch",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 7.13,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "alive again in death",
+    "data": {
+     "text": "“Alive again in death”",
+     "sub": "Nick Brandt about his photos",
+     "km_label": "km"
+    },
+    "start": 208.923,
+    "end": 214.47
+   },
+   "pick": 198837,
+   "scene": "shoreline",
+   "n": 3,
+   "start": 207.34,
+   "end": 214.47
+  },
+  {
+   "id": "shoreline-05",
+   "type": "stock",
+   "query": "birds branch",
+   "queries": [
+    "bird branch",
+    "birds tree",
+    "bird silhouette",
+    "dead tree",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 7.12,
+   "pick": 158386,
+   "scene": "shoreline",
+   "n": 4,
+   "start": 214.47,
+   "end": 221.59
+  },
+  {
+   "id": "not_stone-01",
+   "type": "stock",
+   "query": "salt crust",
+   "queries": [
+    "white salt",
+    "salt crystals",
+    "dry lake",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.47,
+   "pick": 79894,
+   "scene": "not_stone",
+   "n": 0,
+   "start": 221.59,
+   "end": 228.06
+  },
+  {
+   "id": "not_stone-02",
+   "type": "stock",
+   "query": "salt crust",
+   "queries": [
+    "white salt",
+    "salt flat",
+    "dry lake",
+    "salt texture"
+   ],
+   "dur": 6.47,
+   "pick": 140469,
+   "scene": "not_stone",
+   "n": 1,
+   "start": 228.06,
+   "end": 234.53
+  },
+  {
+   "id": "not_stone-03",
+   "type": "stock",
+   "query": "salt crystals",
+   "queries": [
+    "salt crust",
+    "white salt",
+    "dry lake",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.46,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "And so the body dries out",
+    "data": {
+     "text": "Not stone",
+     "sub": "a dried body in a crust of salts",
+     "km_label": "km"
+    },
+    "start": 236.549,
+    "end": 240.99
+   },
+   "pick": 82325,
+   "scene": "not_stone",
+   "n": 2,
+   "start": 234.53,
+   "end": 240.99
+  },
+  {
+   "id": "egypt-01",
+   "type": "stock",
+   "query": "sand dunes",
+   "queries": [
+    "desert",
+    "sahara",
+    "egypt desert",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 4.09,
+   "pick": 26085,
+   "scene": "egypt",
+   "n": 0,
+   "start": 240.99,
+   "end": 245.08
+  },
+  {
+   "id": "egypt-02",
+   "type": "stock",
+   "query": "sand dunes",
+   "queries": [
+    "desert",
+    "sahara",
+    "desert sand",
+    "dunes"
+   ],
+   "dur": 4.09,
+   "pick": 128663,
+   "scene": "egypt",
+   "n": 1,
+   "start": 245.08,
+   "end": 249.17
+  },
+  {
+   "id": "egypt-03",
+   "type": "stock",
+   "query": "sahara",
+   "queries": [
+    "sand dunes",
+    "desert",
+    "egypt desert",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 4.09,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The same mineral",
+    "data": {
+     "text": "natron: mostly sodium carbonate",
+     "sub": "used to dry bodies in ancient Egypt",
+     "km_label": "km"
+    },
+    "start": 249.35,
+    "end": 253.26
+   },
+   "pick": 16139,
+   "scene": "egypt",
+   "n": 2,
+   "start": 249.17,
+   "end": 253.26
+  },
+  {
+   "id": "egypt-04",
+   "type": "stock",
+   "query": "egypt desert",
+   "queries": [
+    "sand dunes",
+    "desert",
+    "sahara",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 4.09,
+   "pick": 92837,
+   "scene": "egypt",
+   "n": 3,
+   "start": 253.26,
+   "end": 257.35
+  },
+  {
+   "id": "how_they_die-01",
+   "type": "stock",
+   "query": "salt lake reflection",
+   "queries": [
+    "salt flat reflection",
+    "salt lake",
+    "sky reflection",
+    "water mirror"
+   ],
+   "dur": 5.39,
+   "pick": 275593,
+   "scene": "how_they_die",
+   "n": 0,
+   "start": 257.35,
+   "end": 262.74
+  },
+  {
+   "id": "how_they_die-02",
+   "type": "stock",
+   "query": "salt flat reflection",
+   "queries": [
+    "salt lake",
+    "sky reflection",
+    "lake sky",
+    "pink lake"
+   ],
+   "dur": 5.39,
+   "pick": 314358,
+   "scene": "how_they_die",
+   "n": 1,
+   "start": 262.74,
+   "end": 268.13
+  },
+  {
+   "id": "how_they_die-03",
+   "type": "stock",
+   "query": "calm lake",
+   "queries": [
+    "lake reflection",
+    "sky reflection",
+    "water mirror",
+    "lake sky",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 5.39,
+   "pick": 119242,
+   "scene": "how_they_die",
+   "n": 2,
+   "start": 268.13,
+   "end": 273.52
+  },
+  {
+   "id": "how_they_die-04",
+   "type": "stock",
+   "query": "water mirror",
+   "queries": [
+    "lake reflection",
+    "sky reflection",
+    "calm lake",
+    "lake sky",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 5.37,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "But it's only a theory",
+    "data": {
+     "text": "A theory, not proven",
+     "sub": "Nick Brandt's guess",
+     "km_label": "km"
+    },
+    "start": 274.897,
+    "end": 278.89
+   },
+   "pick": 15319,
+   "scene": "how_they_die",
+   "n": 3,
+   "start": 273.52,
+   "end": 278.89
+  },
+  {
+   "id": "volcano-01",
+   "type": "stock",
+   "query": "geothermal steam",
+   "queries": [
+    "steam",
+    "fumarole",
+    "volcanic steam",
+    "sulfur"
+   ],
+   "dur": 7.88,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "a volcano",
+    "data": {
+     "title": "Ol Doinyo Lengai",
+     "center": [
+      -2.55,
+      35.97
+     ],
+     "span_km": 120,
+     "lakes": true,
+     "borders": true,
+     "marker": {
+      "lat": -2.76,
+      "lon": 35.91,
+      "label": "volcano"
+     },
+     "points": [
+      {
+       "lat": -2.33,
+       "lon": 36.03,
+       "label": "Lake Natron"
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 280.436,
+    "end": 286.77
+   },
+   "pick": 4432,
+   "scene": "volcano",
+   "n": 0,
+   "start": 278.89,
+   "end": 286.77
+  },
+  {
+   "id": "volcano-02",
+   "type": "stock",
+   "query": "volcanic steam",
+   "queries": [
+    "steam",
+    "geothermal",
+    "fumarole",
+    "solfatara"
+   ],
+   "dur": 7.88,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "the only active volcano",
+    "data": {
+     "text": "The only active carbonatite volcano",
+     "sub": "on Earth",
+     "km_label": "km"
+    },
+    "start": 286.851,
+    "end": 294.65
+   },
+   "pick": 2153,
+   "scene": "volcano",
+   "n": 1,
+   "start": 286.77,
+   "end": 294.65
+  },
+  {
+   "id": "volcano-03",
+   "type": "stock",
+   "query": "black lava",
+   "queries": [
+    "lava field",
+    "basalt",
+    "volcanic stone",
+    "pumice",
+    "black stone",
+    "rock texture"
+   ],
+   "dur": 7.89,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "about five hundred to six hundred degrees",
+    "data": {
+     "value": [
+      500,
+      600
+     ],
+     "unit": "°C",
+     "label": "lava temperature",
+     "km_label": "km"
+    },
+    "start": 296.32,
+    "end": 302.54
+   },
+   "pick": 4751,
+   "scene": "volcano",
+   "n": 2,
+   "start": 294.65,
+   "end": 302.54
+  },
+  {
+   "id": "volcano-04",
+   "type": "stock",
+   "query": "volcanic ash",
+   "queries": [
+    "black sand",
+    "lava rock",
+    "volcanic rock",
+    "black stone"
+   ],
+   "dur": 7.88,
+   "pick": 2154,
+   "scene": "volcano",
+   "n": 3,
+   "start": 302.54,
+   "end": 310.42
+  },
+  {
+   "id": "flamingo_arrive-01",
+   "type": "stock",
+   "query": "flamingo flock",
+   "queries": [
+    "flamingos flying",
+    "flamingos",
+    "flamingo",
+    "lake aerial",
+    "salt lake",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.56,
+   "pick": 214630,
+   "scene": "flamingo_arrive",
+   "n": 0,
+   "start": 310.42,
+   "end": 316.98
+  },
+  {
+   "id": "flamingo_arrive-02",
+   "type": "stock",
+   "query": "flamingos flying",
+   "queries": [
+    "flamingo flock",
+    "flamingos",
+    "flamingo",
+    "lake aerial",
+    "salt lake",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.56,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "About three quarters",
+    "data": {
+     "value": "≈75",
+     "unit": "%",
+     "label": "of the world's lesser flamingos",
+     "km_label": "km"
+    },
+    "start": 318.588,
+    "end": 323.54
+   },
+   "pick": 367097,
+   "scene": "flamingo_arrive",
+   "n": 1,
+   "start": 316.98,
+   "end": 323.54
+  },
+  {
+   "id": "flamingo_arrive-03",
+   "type": "stock",
+   "query": "flamingos",
+   "queries": [
+    "flamingo flock",
+    "flamingos flying",
+    "flamingo",
+    "lake aerial",
+    "salt lake",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 4.27,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "more than two million birds",
+    "data": {
+     "value": "2+",
+     "unit": "million",
+     "label": "birds",
+     "km_label": "km"
+    },
+    "start": 324.772,
+    "end": 327.81
+   },
+   "pick": 304021,
+   "scene": "flamingo_arrive",
+   "n": 2,
+   "start": 323.54,
+   "end": 327.81
+  },
+  {
+   "id": "flamingo_why-01",
+   "type": "stock",
+   "query": "flamingos lake",
+   "queries": [
+    "flamingo walking",
+    "flamingo",
+    "flamingos water",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 3.42,
+   "pick": 75747,
+   "scene": "flamingo_why",
+   "n": 0,
+   "start": 327.81,
+   "end": 331.23
+  },
+  {
+   "id": "flamingo_why-02",
+   "type": "stock",
+   "query": "flamingo walking",
+   "queries": [
+    "flamingos lake",
+    "flamingo",
+    "flamingos water",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 7.32,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The flamingos build their nests",
+    "data": {
+     "text": "Nests on salt islands",
+     "sub": "predators can't cross the caustic water",
+     "km_label": "km"
+    },
+    "start": 331.83,
+    "end": 338.55
+   },
+   "pick": 117993,
+   "scene": "flamingo_why",
+   "n": 1,
+   "start": 331.23,
+   "end": 338.55
+  },
+  {
+   "id": "flamingo_why-03",
+   "type": "stock",
+   "query": "flamingo",
+   "queries": [
+    "flamingos lake",
+    "flamingo walking",
+    "flamingos water",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.37,
+   "pick": 114157,
+   "scene": "flamingo_why",
+   "n": 2,
+   "start": 338.55,
+   "end": 344.92
+  },
+  {
+   "id": "flamingo_why-04",
+   "type": "stock",
+   "query": "flamingos water",
+   "queries": [
+    "flamingos lake",
+    "flamingo walking",
+    "flamingo",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.37,
+   "pick": 49718,
+   "scene": "flamingo_why",
+   "n": 3,
+   "start": 344.92,
+   "end": 351.29
+  },
+  {
+   "id": "flamingo_food-01",
+   "type": "stock",
+   "query": "flamingo feeding",
+   "queries": [
+    "pink flamingo",
+    "flamingo",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 3.34,
+   "pick": 236396,
+   "scene": "flamingo_food",
+   "n": 0,
+   "start": 351.29,
+   "end": 354.63
+  },
+  {
+   "id": "flamingo_food-02",
+   "type": "stock",
+   "query": "pink flamingo",
+   "queries": [
+    "flamingo feeding",
+    "flamingo",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 2.63,
+   "pick": 359872,
+   "scene": "flamingo_food",
+   "n": 1,
+   "start": 354.63,
+   "end": 357.26
+  },
+  {
+   "id": "flamingo_food-03",
+   "type": "stock",
+   "query": "flamingo",
+   "queries": [
+    "flamingo feeding",
+    "pink flamingo",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 7.09,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The pigments from their food",
+    "data": {
+     "text": "Pink comes from food",
+     "sub": "pigments of the lake's microbes",
+     "km_label": "km"
+    },
+    "start": 357.861,
+    "end": 364.35
+   },
+   "pick": 109019,
+   "scene": "flamingo_food",
+   "n": 2,
+   "start": 357.26,
+   "end": 364.35
+  },
+  {
+   "id": "fish-01",
+   "type": "stock",
+   "query": "lagoon",
+   "queries": [
+    "fish pond",
+    "lake shore",
+    "shallow water",
+    "tilapia",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.24,
+   "pick": 220601,
+   "scene": "fish",
+   "n": 0,
+   "start": 364.35,
+   "end": 370.59
+  },
+  {
+   "id": "fish-02",
+   "type": "stock",
+   "query": "fish pond",
+   "queries": [
+    "lagoon",
+    "lake shore",
+    "shallow water",
+    "tilapia",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 7.35,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "three species of tilapia",
+    "data": {
+     "value": 3,
+     "label": "species of tilapia",
+     "note": "in lagoons at the lake's edges",
+     "km_label": "km"
+    },
+    "start": 374.944,
+    "end": 377.94
+   },
+   "pick": 3734,
+   "scene": "fish",
+   "n": 1,
+   "start": 370.59,
+   "end": 377.94
+  },
+  {
+   "id": "fish-03",
+   "type": "stock",
+   "query": "lake shore",
+   "queries": [
+    "lagoon",
+    "fish pond",
+    "shallow water",
+    "tilapia",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 5.13,
+   "pick": 244839,
+   "scene": "fish",
+   "n": 2,
+   "start": 377.94,
+   "end": 383.07
+  },
+  {
+   "id": "fish-04",
+   "type": "stock",
+   "query": "shallow water",
+   "queries": [
+    "lagoon",
+    "fish pond",
+    "lake shore",
+    "tilapia",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.24,
+   "pick": 371747,
+   "scene": "fish",
+   "n": 3,
+   "start": 383.07,
+   "end": 389.31
+  },
+  {
+   "id": "fragile-01",
+   "type": "stock",
+   "query": "dry lake",
+   "queries": [
+    "cracked earth",
+    "drought",
+    "lake water",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 5.79,
+   "pick": 89769,
+   "scene": "fragile",
+   "n": 0,
+   "start": 389.31,
+   "end": 395.1
+  },
+  {
+   "id": "fragile-02",
+   "type": "stock",
+   "query": "cracked earth",
+   "queries": [
+    "dry lake",
+    "drought",
+    "lake water",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 5.78,
+   "pick": 89835,
+   "scene": "fragile",
+   "n": 1,
+   "start": 395.1,
+   "end": 400.88
+  },
+  {
+   "id": "fragile-03",
+   "type": "stock",
+   "query": "drought",
+   "queries": [
+    "dry lake",
+    "cracked earth",
+    "lake water",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 5.78,
+   "pick": 128925,
+   "scene": "fragile",
+   "n": 2,
+   "start": 400.88,
+   "end": 406.66
+  },
+  {
+   "id": "fragile-04",
+   "type": "stock",
+   "query": "lake water",
+   "queries": [
+    "dry lake",
+    "cracked earth",
+    "drought",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 5.79,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "about once every",
+    "data": {
+     "value": [
+      3,
+      4
+     ],
+     "prefix": "once every ",
+     "unit": "years",
+     "label": "big nesting season",
+     "km_label": "km"
+    },
+    "start": 407.726,
+    "end": 412.45
+   },
+   "pick": 128924,
+   "scene": "fragile",
+   "n": 3,
+   "start": 406.66,
+   "end": 412.45
+  },
+  {
+   "id": "threat-01",
+   "type": "stock",
+   "query": "river africa",
+   "queries": [
+    "river aerial",
+    "savanna river",
+    "river",
+    "kenya landscape",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 5.72,
+   "pick": 234016,
+   "scene": "threat",
+   "n": 0,
+   "start": 412.45,
+   "end": 418.17
+  },
+  {
+   "id": "threat-02",
+   "type": "stock",
+   "query": "river aerial",
+   "queries": [
+    "river africa",
+    "savanna river",
+    "river",
+    "kenya landscape",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 7.17,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "which flows in from Kenya",
+    "data": {
+     "text": "Ewaso Ng'iro River",
+     "sub": "the lake's main water · flows from Kenya",
+     "km_label": "km"
+    },
+    "start": 419.095,
+    "end": 425.34
+   },
+   "pick": 216060,
+   "scene": "threat",
+   "n": 1,
+   "start": 418.17,
+   "end": 425.34
+  },
+  {
+   "id": "threat-03",
+   "type": "stock",
+   "query": "savanna river",
+   "queries": [
+    "africa river",
+    "dry riverbed",
+    "acacia",
+    "savanna"
+   ],
+   "dur": 7.17,
+   "pick": 252824,
+   "scene": "threat",
+   "n": 2,
+   "start": 425.34,
+   "end": 432.51
+  },
+  {
+   "id": "threat-04",
+   "type": "stock",
+   "query": "kenya",
+   "queries": [
+    "tanzania",
+    "africa river",
+    "savanna drought",
+    "acacia tree",
+    "maasai mara"
+   ],
+   "dur": 7.17,
+   "pick": 137616,
+   "scene": "threat",
+   "n": 3,
+   "start": 432.51,
+   "end": 439.68
+  },
+  {
+   "id": "threat-05",
+   "type": "stock",
+   "query": "kenya landscape",
+   "queries": [
+    "river africa",
+    "river aerial",
+    "savanna river",
+    "river",
+    "lake aerial",
+    "salt lake",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 7.16,
+   "pick": 290531,
+   "scene": "threat",
+   "n": 4,
+   "start": 439.68,
+   "end": 446.84
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "africa sunset",
+   "queries": [
+    "acacia sunset",
+    "savanna sunset",
+    "sunset africa",
+    "flamingos sunset"
+   ],
+   "dur": 4.74,
+   "pick": 361058,
+   "scene": "finale",
+   "n": 0,
+   "start": 446.84,
+   "end": 451.58
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "flamingos sunset",
+   "queries": [
+    "lake sunset",
+    "flamingos flying",
+    "birds sunset",
+    "salt lake",
+    "flamingo flock",
+    "sunset africa",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 7.52,
+   "overlay": {
+    "template": "title-card",
+    "cue": "There is no stone here",
+    "data": {
+     "title": "No stone",
+     "subtitle": "just soda · and flamingos",
+     "km_label": "km"
+    },
+    "start": 452.183,
+    "end": 459.1
+   },
+   "pick": 63736,
+   "scene": "finale",
+   "n": 1,
+   "start": 451.58,
+   "end": 459.1
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "flamingos flying",
+   "queries": [
+    "lake sunset",
+    "flamingos sunset",
+    "birds sunset",
+    "salt lake",
+    "flamingo flock",
+    "sunset africa",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.13,
+   "pick": 13456,
+   "scene": "finale",
+   "n": 2,
+   "start": 459.1,
+   "end": 465.23
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "birds sunset",
+   "queries": [
+    "lake sunset",
+    "flamingos sunset",
+    "flamingos flying",
+    "salt lake",
+    "flamingo flock",
+    "sunset africa",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.13,
+   "pick": 140111,
+   "scene": "finale",
+   "n": 3,
+   "start": 465.23,
+   "end": 471.36
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "salt lake",
+   "queries": [
+    "lake sunset",
+    "flamingos sunset",
+    "flamingos flying",
+    "birds sunset",
+    "flamingo flock",
+    "sunset africa",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.13,
+   "pick": 217540,
+   "scene": "finale",
+   "n": 4,
+   "start": 471.36,
+   "end": 477.49
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "flamingo flock",
+   "queries": [
+    "lake sunset",
+    "flamingos sunset",
+    "flamingos flying",
+    "birds sunset",
+    "salt lake",
+    "sunset africa",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.13,
+   "pick": 83096,
+   "scene": "finale",
+   "n": 5,
+   "start": 477.49,
+   "end": 483.62
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "sunset africa",
+   "queries": [
+    "lake sunset",
+    "flamingos sunset",
+    "flamingos flying",
+    "birds sunset",
+    "salt lake",
+    "flamingo flock",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.13,
+   "pick": 292151,
+   "scene": "finale",
+   "n": 6,
+   "start": 483.62,
+   "end": 489.75
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "lake sunset",
+   "queries": [
+    "flamingos sunset",
+    "flamingos flying",
+    "birds sunset",
+    "salt lake",
+    "flamingo flock",
+    "sunset africa",
+    "lake aerial",
+    "flamingos",
+    "savanna",
+    "africa landscape",
+    "lake",
+    "birds",
+    "nature"
+   ],
+   "dur": 6.13,
+   "pick": 83098,
+   "scene": "finale",
+   "n": 7,
+   "start": 489.75,
+   "end": 495.88
+  }
+ ],
+ "assets": {}
+}
