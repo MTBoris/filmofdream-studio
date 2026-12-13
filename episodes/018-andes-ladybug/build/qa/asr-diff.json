@@ -391,7 +391,7 @@
   "gonzalez",
   "petra",
   "wallem",
-  "javiera",
+  "giviera",
   "de",
   "la",
   "fuente",
@@ -572,7 +572,7 @@
   "call",
   "it",
   "a",
-  "chinita",
+  "chanita",
   "and",
   "in",
   "russian",
@@ -668,7 +668,7 @@
   "the",
   "world",
   "most",
-  "were",
+  "wear",
   "bright",
   "colors",
   "but",
@@ -878,7 +878,7 @@
   "american",
   "entomologist",
   "albert",
-  "cobley",
+  "kobely",
   "sailed",
   "to",
   "australia",
@@ -902,7 +902,7 @@
   "eating",
   "the",
   "scale",
-  "cobley",
+  "kobely",
   "shipped",
   "the",
   "ladybugs",
@@ -912,7 +912,7 @@
   "we",
   "call",
   "them",
-  "vedalia",
+  "vidalia",
   "beetles",
   "and",
   "here",
@@ -922,7 +922,7 @@
   "detail",
   "an",
   "adult",
-  "vedalia",
+  "vidalia",
   "beetle",
   "is",
   "only",
@@ -990,7 +990,6 @@
   "about",
   "1",
   "500",
-  "dollars",
   "it",
   "worked",
   "so",
@@ -1042,7 +1041,7 @@
   "the",
   "growers",
   "gave",
-  "cobly",
+  "cobbly",
   "a",
   "gold",
   "watch",
@@ -1152,7 +1151,8 @@
   "of",
   "lady",
   "beetles",
-  "arandian",
+  "our",
+  "andean",
   "ladybug",
   "cannot",
   "fly",
@@ -1194,7 +1194,7 @@
   "is",
   "water",
   "extraction",
-  "from",
+  "for",
   "mining",
   "they",
   "say",
@@ -1426,7 +1426,7 @@
    "minor": false
   },
   {
-   "t": 73.0,
+   "t": 72.9,
    "op": "delete",
    "expected": "nineteen ninety-six ninety-six",
    "heard": "",
@@ -1475,7 +1475,7 @@
    "minor": false
   },
   {
-   "t": 154.4,
+   "t": 154.5,
    "op": "replace",
    "expected": "Eriopis",
    "heard": "areopes",
@@ -1497,7 +1497,18 @@
    "minor": false
   },
   {
-   "t": 163.4,
+   "t": 161.1,
+   "op": "replace",
+   "expected": "Javiera",
+   "heard": "giviera",
+   "line": "The authors are Guillermo González, Petra Wallem, Javiera de la Fuente and Francisco Tello.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
+   "t": 163.3,
    "op": "replace",
    "expected": "Tello",
    "heard": "teo",
@@ -1548,19 +1559,19 @@
    "minor": false
   },
   {
-   "t": 260.5,
-   "op": "delete",
-   "expected": "six thousand",
-   "heard": "",
-   "line": "There are almost six thousand species of ladybugs in the world. Most wear bright colors. But some are almost entirely black.",
+   "t": 229.3,
+   "op": "replace",
+   "expected": "chinita",
+   "heard": "chanita",
+   "line": "In German, it's Marienkäfer, Mary's beetle. In Argentina, it's the little cow of Saint Anthony. In Chile, people call it a chinita.",
    "flags": [],
    "minor": false
   },
   {
-   "t": 264.4,
-   "op": "replace",
-   "expected": "wear",
-   "heard": "were",
+   "t": 260.5,
+   "op": "delete",
+   "expected": "six thousand",
+   "heard": "",
    "line": "There are almost six thousand species of ladybugs in the world. Most wear bright colors. But some are almost entirely black.",
    "flags": [],
    "minor": false
@@ -1595,7 +1606,7 @@
    "minor": false
   },
   {
-   "t": 323.5,
+   "t": 323.0,
    "op": "delete",
    "expected": "eighteen seventy-seven seventy-seven",
    "heard": "",
@@ -1622,7 +1633,7 @@
    "minor": false
   },
   {
-   "t": 338.1,
+   "t": 338.6,
    "op": "delete",
    "expected": "eighteen eighty-seven eighty-seven",
    "heard": "",
@@ -1652,7 +1663,7 @@
    "t": 348.8,
    "op": "replace",
    "expected": "Koebele",
-   "heard": "cobley",
+   "heard": "kobely",
    "line": "So an American entomologist, Albert Koebele, sailed to Australia to look for something that eats it. And there, in October eighteen eighty-eight, he watched a small ladybug eating the scale.",
    "flags": [
     "name"
@@ -1669,10 +1680,28 @@
    "minor": false
   },
   {
-   "t": 358.7,
+   "t": 358.6,
    "op": "replace",
    "expected": "Koebele",
-   "heard": "cobley",
+   "heard": "kobely",
+   "line": "Koebele shipped the ladybugs to California. Today we call them vedalia beetles. And here's a fun detail. An adult vedalia beetle is only two and a half to four millimeters long. About the size of our Andean ladybug. In the spring of eighteen eighty-nine, they were released under a tent on an orange farm in Los Angeles.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 362.4,
+   "op": "replace",
+   "expected": "vedalia",
+   "heard": "vidalia",
+   "line": "Koebele shipped the ladybugs to California. Today we call them vedalia beetles. And here's a fun detail. An adult vedalia beetle is only two and a half to four millimeters long. About the size of our Andean ladybug. In the spring of eighteen eighty-nine, they were released under a tent on an orange farm in Los Angeles.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 365.9,
+   "op": "replace",
+   "expected": "vedalia",
+   "heard": "vidalia",
    "line": "Koebele shipped the ladybugs to California. Today we call them vedalia beetles. And here's a fun detail. An adult vedalia beetle is only two and a half to four millimeters long. About the size of our Andean ladybug. In the spring of eighteen eighty-nine, they were released under a tent on an orange farm in Los Angeles.",
    "flags": [],
    "minor": false
@@ -1696,7 +1725,7 @@
    "minor": false
   },
   {
-   "t": 386.2,
+   "t": 386.1,
    "op": "delete",
    "expected": "two hundred",
    "heard": "",
@@ -1707,7 +1736,7 @@
   {
    "t": 389.1,
    "op": "delete",
-   "expected": "fifteen hundred",
+   "expected": "fifteen hundred dollars",
    "heard": "",
    "line": "Within weeks, the trees on that farm were clean. By June, more than ten thousand beetles had been handed out to over two hundred growers. The whole project cost about fifteen hundred dollars.",
    "flags": [],
@@ -1717,7 +1746,7 @@
    "t": 408.6,
    "op": "replace",
    "expected": "Koebele",
-   "heard": "cobly",
+   "heard": "cobbly",
    "line": "Decades later, the writer Rachel Carson called it the world's most successful experiment in biological control. And the growers gave Koebele a gold watch.",
    "flags": [
     "name"
@@ -1730,26 +1759,6 @@
    "expected": "fifteen hundred",
    "heard": "",
    "line": "To protect a single rose bush, a gardener may need about fifteen hundred beetles, released again every week or two.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 450.8,
-   "op": "replace",
-   "expected": "Our Andean",
-   "heard": "arandian",
-   "line": "Our Andean ladybug cannot fly away anywhere. It is known from just a few patches, about five square kilometers in total, around lagoons that are roughly a hundred kilometers apart.",
-   "flags": [
-    "name"
-   ],
-   "minor": false
-  },
-  {
-   "t": 466.7,
-   "op": "replace",
-   "expected": "for",
-   "heard": "from",
-   "line": "The authors write that the main threat to these wetlands is water extraction for mining. They say the beetle could qualify as endangered, but for now they suggest a careful label: data deficient. We simply don't know enough yet.",
    "flags": [],
    "minor": false
   },

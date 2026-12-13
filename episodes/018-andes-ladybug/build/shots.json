@@ -95,7 +95,7 @@
     "start": 9.83,
     "end": 12.84
    },
-   "pick": 128192,
+   "pick": 119258,
    "scene": "hook",
    "n": 1,
    "start": 6.42,
@@ -488,25 +488,10 @@
   },
   {
    "id": "find-03",
-   "type": "stock",
-   "query": "wetland grass",
-   "queries": [
-    "ladybug grass",
-    "ladybugs",
-    "andes lagoon",
-    "ladybug leaf",
-    "ladybug",
-    "ladybird",
-    "insect macro",
-    "leaf macro",
-    "grass",
-    "andes",
-    "mountains",
-    "salt flat",
-    "lagoon",
-    "flower"
-   ],
+   "type": "external-image",
+   "motion": "pan-right",
    "dur": 4.43,
+   "source": "commons:File:Pirca near Salar de Maricunga (4320876732).jpg",
    "overlay": {
     "template": "lower-third",
     "cue": "Petra Wallem",
@@ -518,11 +503,11 @@
     "start": 113.055,
     "end": 116.23
    },
-   "pick": 38344,
    "scene": "find",
    "n": 2,
    "start": 111.8,
-   "end": 116.23
+   "end": 116.23,
+   "asset_id": "commons-pirca-near-salar-de-maricunga-4320876732"
   },
   {
    "id": "find-04",
@@ -558,7 +543,7 @@
     "flower"
    ],
    "dur": 4.43,
-   "pick": 119258,
+   "pick": 128192,
    "scene": "find",
    "n": 4,
    "start": 120.66,
@@ -611,7 +596,7 @@
     "lagoon",
     "flower"
    ],
-   "dur": 5.45,
+   "dur": 5.07,
    "overlay": {
     "template": "lower-third",
     "cue": "pit traps",
@@ -621,13 +606,13 @@
      "km_label": "km"
     },
     "start": 130.116,
-    "end": 134.97
+    "end": 134.59
    },
    "pick": 110106,
    "scene": "find",
    "n": 6,
    "start": 129.52,
-   "end": 134.97
+   "end": 134.59
   },
   {
    "id": "find-08",
@@ -649,12 +634,12 @@
     "lagoon",
     "flower"
    ],
-   "dur": 5.45,
+   "dur": 5.07,
    "pick": 127314,
    "scene": "find",
    "n": 7,
-   "start": 134.97,
-   "end": 140.42
+   "start": 134.59,
+   "end": 139.66
   },
   {
    "id": "find-09",
@@ -676,22 +661,22 @@
     "lagoon",
     "flower"
    ],
-   "dur": 5.45,
+   "dur": 6.21,
    "overlay": {
     "template": "lower-third",
-    "cue": "what do they feed on",
+    "cue": "beetle experts",
     "data": {
      "text": "“So, up there, what do they feed on?”",
      "sub": "beetle experts · University of Atacama",
      "km_label": "km"
     },
-    "start": 144.003,
+    "start": 140.266,
     "end": 145.87
    },
    "pick": 80021,
    "scene": "find",
    "n": 8,
-   "start": 140.42,
+   "start": 139.66,
    "end": 145.87
   },
   {
@@ -855,13 +840,13 @@
    "dur": 5.95,
    "overlay": {
     "template": "lower-third",
-    "cue": "This ladybug walks",
+    "cue": "the flying wings",
     "data": {
      "text": "Flying wings: short and useless",
      "sub": "it walks",
      "km_label": "km"
     },
-    "start": 180.725,
+    "start": 177.856,
     "end": 181.57
    },
    "pick": 39439,
@@ -934,7 +919,7 @@
      "sub": "in South America",
      "km_label": "km"
     },
-    "start": 193.838,
+    "start": 193.839,
     "end": 199.4
    },
    "scene": "new",
@@ -997,7 +982,7 @@
    "id": "names-03",
    "type": "external-image",
    "motion": "pull-out",
-   "dur": 6.29,
+   "dur": 6.5,
    "source": "commons:File:Coccinella septempunctata Luc Viatour.JPG",
    "overlay": {
     "template": "lower-third",
@@ -1007,36 +992,36 @@
      "sub": "English, since the Middle Ages",
      "km_label": "km"
     },
-    "start": 211.523,
-    "end": 217.21
+    "start": 211.524,
+    "end": 217.42
    },
    "scene": "names",
    "n": 2,
    "start": 210.92,
-   "end": 217.21,
+   "end": 217.42,
    "asset_id": "commons-coccinella-septempunctata-luc-viatour"
   },
   {
    "id": "names-04",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 6.29,
+   "dur": 6.5,
    "source": "commons:File:Siebenpunkt-Marienkäfer (Coccinella septempunctata) auf Blüte im FFH-Gebiet \"Viernheimer Waldheide und angrenzende Flächen\".jpg",
    "overlay": {
     "template": "lower-third",
-    "cue": "Mary's beetle",
+    "cue": "In German",
     "data": {
      "text": "Marienkäfer",
      "sub": "German: Mary's beetle",
      "km_label": "km"
     },
-    "start": 222.919,
-    "end": 223.5
+    "start": 220.919,
+    "end": 223.92
    },
    "scene": "names",
    "n": 3,
-   "start": 217.21,
-   "end": 223.5,
+   "start": 217.42,
+   "end": 223.92,
    "asset_id": "commons-siebenpunkt-marienk-fer-coccinella-septempunctata-auf-bl-te-"
   },
   {
@@ -1057,7 +1042,7 @@
     "lagoon",
     "flower"
    ],
-   "dur": 6.29,
+   "dur": 6.14,
    "overlay": {
     "template": "lower-third",
     "cue": "in argentina",
@@ -1067,13 +1052,13 @@
      "km_label": "km"
     },
     "start": 224.143,
-    "end": 229.79
+    "end": 230.06
    },
    "pick": 39687,
    "scene": "names",
    "n": 4,
-   "start": 223.5,
-   "end": 229.79
+   "start": 223.92,
+   "end": 230.06
   },
   {
    "id": "names-06",
@@ -1093,7 +1078,7 @@
     "lagoon",
     "flower"
    ],
-   "dur": 6.29,
+   "dur": 6.14,
    "overlay": {
     "template": "lower-third",
     "cue": "God's little cow",
@@ -1102,14 +1087,14 @@
      "sub": "Russian",
      "km_label": "km"
     },
-    "start": 231.182,
-    "end": 236.08
+    "start": 231.183,
+    "end": 236.2
    },
    "pick": 320564,
    "scene": "names",
    "n": 5,
-   "start": 229.79,
-   "end": 236.08
+   "start": 230.06,
+   "end": 236.2
   },
   {
    "id": "names-07",
@@ -1129,7 +1114,7 @@
     "lagoon",
     "flower"
    ],
-   "dur": 6.27,
+   "dur": 6.15,
    "overlay": {
     "template": "lower-third",
     "cue": "orange liquid",
@@ -1144,7 +1129,7 @@
    "pick": 22956,
    "scene": "names",
    "n": 6,
-   "start": 236.08,
+   "start": 236.2,
    "end": 242.35
   },
   {
@@ -1475,7 +1460,7 @@
     "start": 290.402,
     "end": 293.92
    },
-   "pick": 119639,
+   "pick": 233745,
    "scene": "dark",
    "n": 5,
    "start": 290.2,
@@ -1972,17 +1957,6 @@
     "flower"
    ],
    "dur": 5.48,
-   "overlay": {
-    "template": "lower-third",
-    "cue": "eating each other",
-    "data": {
-     "text": "Autumn 1889",
-     "sub": "pests kept alive to feed the beetles",
-     "km_label": "km"
-    },
-    "start": 399.089,
-    "end": 400.01
-   },
    "pick": 146013,
    "scene": "vedalia",
    "n": 7,
@@ -2385,23 +2359,19 @@
     "lagoon",
     "flower"
    ],
-   "dur": 6.85,
+   "dur": 6.99,
    "pick": 158543,
    "scene": "finale",
    "n": 0,
    "start": 476.59,
-   "end": 483.44
+   "end": 483.58
   },
   {
    "id": "finale-02",
-   "type": "stock",
-   "query": "ladybug sky",
-   "queries": [
-    "ladybug top of grass",
-    "ladybug flower macro",
-    "ladybird macro"
-   ],
-   "dur": 6.85,
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 6.99,
+   "source": "commons:File:Volcano on the horizon of Laguna Verde (4320190591).jpg",
    "overlay": {
     "template": "lower-third",
     "cue": "mountain specialist",
@@ -2411,34 +2381,34 @@
      "km_label": "km"
     },
     "start": 483.888,
-    "end": 490.29
+    "end": 490.57
    },
-   "pick": 23595,
    "scene": "finale",
    "n": 1,
-   "start": 483.44,
-   "end": 490.29
+   "start": 483.58,
+   "end": 490.57,
+   "asset_id": "commons-volcano-on-the-horizon-of-laguna-verde-4320190591"
   },
   {
    "id": "finale-03",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 6.85,
+   "dur": 6.99,
    "source": "commons:File:Laguna Santa Rosa.jpg",
    "overlay": {
     "template": "lower-third",
-    "cue": "open question",
+    "cue": "And what does it eat",
     "data": {
      "text": "Diet: still unknown",
      "km_label": "km"
     },
-    "start": 496.334,
-    "end": 497.14
+    "start": 494.571,
+    "end": 497.56
    },
    "scene": "finale",
    "n": 2,
-   "start": 490.29,
-   "end": 497.14,
+   "start": 490.57,
+   "end": 497.56,
    "asset_id": "commons-laguna-santa-rosa"
   },
   {
@@ -2450,7 +2420,7 @@
     "andes landscape",
     "patagonia mountains"
    ],
-   "dur": 6.85,
+   "dur": 6.74,
    "overlay": {
     "template": "lower-third",
     "cue": "Petra Wallem",
@@ -2459,27 +2429,40 @@
      "sub": "Petra Wallem",
      "km_label": "km"
     },
-    "start": 500.122,
-    "end": 503.99
+    "start": 500.123,
+    "end": 504.3
    },
    "pick": 116579,
    "scene": "finale",
    "n": 3,
-   "start": 497.14,
-   "end": 503.99
+   "start": 497.56,
+   "end": 504.3
   },
   {
    "id": "finale-05",
-   "type": "external-image",
-   "motion": "pan-left",
-   "dur": 6.85,
-   "source": "commons:File:Eriopis connexa 165685667.jpg",
-   "caption": "Eriopis connexa · a relative",
+   "type": "stock",
+   "query": "ladybug macro",
+   "queries": [
+    "ladybug grass",
+    "ladybug sunset",
+    "andes sunset",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.74,
+   "pick": 46430,
    "scene": "finale",
    "n": 4,
-   "start": 503.99,
-   "end": 510.84,
-   "asset_id": "commons-eriopis-connexa-165685667"
+   "start": 504.3,
+   "end": 511.04
   },
   {
    "id": "finale-06",
@@ -2490,12 +2473,12 @@
     "ladybug plant",
     "ladybird leaf"
    ],
-   "dur": 6.85,
+   "dur": 6.74,
    "pick": 211379,
    "scene": "finale",
    "n": 5,
-   "start": 510.84,
-   "end": 517.69
+   "start": 511.04,
+   "end": 517.78
   },
   {
    "id": "finale-07",
@@ -2506,11 +2489,11 @@
     "ladybird crawling",
     "ladybug on hand plant"
    ],
-   "dur": 6.84,
+   "dur": 6.75,
    "pick": 67439,
    "scene": "finale",
    "n": 6,
-   "start": 517.69,
+   "start": 517.78,
    "end": 524.53
   }
  ],
