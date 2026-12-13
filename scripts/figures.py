@@ -171,6 +171,9 @@ EN = {
     "схема по данным NASA (Hubble, 2020); форма кривой упрощена": "schema based on NASA data (Hubble, 2020); curve simplified",
     "Два ритма яркости Бетельгейзе": "Betelgeuse's two brightness rhythms", "≈ 420 дней": "≈ 420 days", "≈ 6 лет": "≈ 6 years",
     "лет": "years", "схема: амплитуды условные": "schema: amplitudes not to scale",
+    # 004 Greyfriars Bobby (the plate itself is English; the line under it explains it)
+    "«Грейфрайерс Бобби от лорда-провоста. 1867. Лицензия»": "the inscription on Bobby's brass collar plate",
+    "надпись на латунной пластинке ошейника · ошейник хранится в Музее Эдинбурга": "the collar is kept at the Museum of Edinburgh",
 }
 
 
