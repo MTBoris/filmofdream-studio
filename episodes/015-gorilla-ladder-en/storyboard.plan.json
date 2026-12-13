@@ -1,0 +1,778 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 015. Shot ids from build/timeline.json (8:51), max_shot 9 s (Pixabay has only ~17 real gorilla clips). Every Commons picture here passed `realimg.py check` (faces/size) on 2026-12-11; 40+ gorilla/chimp photos were refused by the face detector. The zoo's own security footage is NOT used: the living ladder is a code schema. 2 Omni Flash reconstructions. No people/faces, fights, cages, circus or elephant riding.",
+ "stock_profile": "great-apes",
+ "max_shot": 9.0,
+ "fallback": [
+  "gorilla",
+  "gorillas",
+  "rainforest",
+  "chimpanzee",
+  "forest",
+  "tree leaves",
+  "jungle",
+  "savanna"
+ ],
+ "shots": {
+  "hook-01": {
+   "type": "image",
+   "asset_id": "living_ladder_plain",
+   "motion": "push-in",
+   "label": "СХЕМА"
+  },
+  "hook_question-01": {
+   "type": "external-image",
+   "source": "commons:File:Gorilla gorilla gorilla (Gorille des plaines de l'Ouest) - 458.jpg",
+   "motion": "push-in",
+   "caption": "Западная равнинная горилла"
+  },
+  "hook_question-03": {
+   "type": "external-image",
+   "source": "commons:File:N'Tami, Western Gorilla.jpg",
+   "motion": "pan-left"
+  },
+  "safari-02": {
+   "type": "external-image",
+   "source": "commons:File:Lake and animals at Zoological Center of Tel Aviv-Ramat Gan.JPG",
+   "motion": "pan-right",
+   "caption": "Сафари-парк Рамат-Ган"
+  },
+  "safari-04": {
+   "type": "external-image",
+   "source": "commons:File:Artis Zoo - Baby Gorilla and Mother (7517072800).jpg",
+   "motion": "push-in",
+   "caption": "Мать и детёныш (зоопарк Артис, Амстердам)"
+  },
+  "gorillas-03": {
+   "type": "external-image",
+   "source": "commons:File:Group of Western lowland gorillas in forest nest - DPLA - b3d4bec8de844fadb217a4a0b990a305.jpg",
+   "motion": "push-in",
+   "caption": "Группа западных равнинных горилл в лесу"
+  },
+  "gorillas-04": {
+   "type": "external-image",
+   "source": "commons:File:Mountain Gorilla on a tree, Volcanoes Park, Rwanda.jpg",
+   "motion": "pan-right",
+   "caption": "Горная горилла на дереве, Руанда"
+  },
+  "gorillas-05": {
+   "type": "external-image",
+   "source": "commons:File:Tropical rainforest along the Likouala-aux-Herbes River.jpg",
+   "motion": "pan-left",
+   "caption": "Лес на севере Республики Конго"
+  },
+  "sisters-03": {
+   "type": "external-image",
+   "source": "commons:File:Kamba, gorilla resting female in zoo Prague.jpg",
+   "motion": "pan-left",
+   "caption": "Отдыхающая самка (зоопарк Праги)"
+  },
+  "ladder-01": {
+   "type": "image",
+   "asset_id": "living_ladder",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "three_times-03": {
+   "type": "image",
+   "asset_id": "living_ladder_roles",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "offer-01": {
+   "type": "image",
+   "asset_id": "living_ladder_2025",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "offer-03": {
+   "type": "external-image",
+   "source": "commons:File:Male Gorilla gorilla gorilla Apenheul 2023.jpg",
+   "motion": "pan-right"
+  },
+  "sharing-01": {
+   "type": "external-image",
+   "source": "commons:File:Two Western Lowland gorilla eating - DPLA - 7c8cdb8471e37e9f1e1cad586946e617.jpg",
+   "motion": "push-in"
+  },
+  "sharing-02": {
+   "type": "external-image",
+   "source": "commons:File:Western lowland gorilla (Gorilla gorilla gorilla) closeup eating.jpg",
+   "motion": "push-in"
+  },
+  "tool_or_partner-02": {
+   "type": "image",
+   "asset_id": "tool_vs_team",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "tool_or_partner-04": {
+   "type": "external-image",
+   "source": "commons:File:Silverback Western lowland gorilla in forest - DPLA - be25be22ec7b3f6f17fc2c3c4571dfc1.jpg",
+   "motion": "push-in"
+  },
+  "underrated-01": {
+   "type": "external-image",
+   "source": "commons:File:Profile of wild western lowland silverback gorilla.jpg",
+   "motion": "push-in",
+   "caption": "Дикая западная равнинная горилла",
+   "focus_y": 0.45
+  },
+  "leah-01": {
+   "type": "external-image",
+   "source": "commons:File:Forest elephants (6841454698).jpg",
+   "motion": "pan-right"
+  },
+  "leah-02": {
+   "type": "external-image",
+   "source": "commons:File:African elephant, Mbeli-Bai, Republic of Congo (18320426684).jpg",
+   "motion": "push-in",
+   "caption": "Мбели-Бай, Республика Конго · USFWS"
+  },
+  "leah-03": {
+   "type": "external-image",
+   "source": "commons:File:Gorilla tool use.png",
+   "motion": "push-in",
+   "caption": "Лия проверяет воду палкой · Breuer et al. 2005"
+  },
+  "kohler-01": {
+   "type": "external-image",
+   "source": "commons:File:Common chimpanzee (Pan troglodytes schweinfurthii) grooming Kibale.jpg",
+   "motion": "pan-left",
+   "caption": "Шимпанзе"
+  },
+  "kohler-02": {
+   "type": "external-image",
+   "source": "nasa:iss013e23272",
+   "caption": "Тенерифе из космоса · NASA",
+   "motion": "push-in"
+  },
+  "kohler-03": {
+   "type": "video",
+   "source": "veo:kohler_crates",
+   "veo": {
+    "prompt": "A sunny dusty research yard on a subtropical island around 1915, wooden crates stacked unevenly under a bunch of bananas hanging high on a rope between two posts, a young chimpanzee carefully climbing the stacked crates, seen from a distance, warm faded early-film colours, no people, slow camera drift",
+    "seconds": 7
+   }
+  },
+  "kohler-04": {
+   "type": "external-image",
+   "source": "commons:File:Coast at Chinamada - Tenerife 04.jpg",
+   "motion": "pan-right",
+   "caption": "Тенерифе"
+  },
+  "rope-03": {
+   "type": "image",
+   "asset_id": "rope_task",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "rope-04": {
+   "type": "image",
+   "asset_id": "rope_partner",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "rope-05": {
+   "type": "image",
+   "asset_id": "rope_choice",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "rope-06": {
+   "type": "external-image",
+   "source": "commons:File:Two chimpanzees grooming - DPLA - 0dce4dbb7f80c56377a343c50df46ff6.jpg",
+   "motion": "push-in"
+  },
+  "elephants-01": {
+   "type": "external-image",
+   "source": "commons:File:Asian elephant walking in Tad Lo river at golden hour, Bolaven Plateau, Laos.jpg",
+   "motion": "pan-left",
+   "caption": "Азиатский слон"
+  },
+  "elephants-02": {
+   "type": "image",
+   "asset_id": "rope_elephants",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "caveats-01": {
+   "type": "external-image",
+   "source": "commons:File:Gorilla gorilla gorilla - Loro Parque 01.jpg",
+   "motion": "push-in"
+  },
+  "caveats-02": {
+   "type": "external-image",
+   "source": "commons:File:Mountain gorilla (Gorilla beringei beringei) female eating root.jpg",
+   "motion": "pan-left"
+  },
+  "finale-01": {
+   "type": "external-image",
+   "source": "commons:File:Western lowland gorilla passes behind silverback.jpg",
+   "motion": "push-in",
+   "focus_y": 0.5
+  },
+  "finale-02": {
+   "type": "image",
+   "asset_id": "living_ladder_team",
+   "motion": "none",
+   "label": "СХЕМА"
+  },
+  "finale-05": {
+   "type": "video",
+   "source": "veo:savanna_team",
+   "veo": {
+    "prompt": "An African savanna about two million years ago at golden evening light, a lone acacia tree, a small group of early humans seen far away from behind near the tree, one helping another climb up to reach the branches, no faces visible, documentary style, slow camera drift",
+    "seconds": 7
+   }
+  },
+  "finale-06": {
+   "type": "external-image",
+   "source": "commons:File:Western Lowland silverback gorilla walking away - DPLA - 93f49d9f18df5827a9d0ba0a26dfff66.jpg",
+   "motion": "push-in"
+  },
+  "finale-07": {
+   "type": "external-image",
+   "source": "commons:File:Mountain gorilla, 2-year-old, Mubare Group, Buhoma, Bwindi Impenetrable Forest, Uganda.jpg",
+   "motion": "push-in"
+  }
+ },
+ "scenes": {
+  "hook": {
+   "queries": [
+    "gorilla",
+    "gorilla tree",
+    "gorilla leaves"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "на высоте",
+     "data": {
+      "text": "≈ 4,5 метра",
+      "sub": "ветка над землёй"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "gorilla",
+    "gorillas",
+    "gorilla sitting",
+    "gorilla eating"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Это две сестры",
+     "data": {
+      "text": "Сводные сёстры",
+      "sub": "никто их этому не учил"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "трижды",
+     "data": {
+      "text": "Записи: 2021 · 2024 · 2025"
+     }
+    }
+   ]
+  },
+  "safari": {
+   "queries": [
+    "safari park",
+    "lake animals",
+    "gorilla",
+    "savanna trees"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Эта история",
+     "data": {
+      "title": "Сафари-парк Рамат-Ган",
+      "center": [
+       31.9,
+       35.0
+      ],
+      "span_km": 420,
+      "borders": true,
+      "marker": {
+       "lat": 32.046,
+       "lon": 34.822,
+       "label": "Рамат-Ган"
+      },
+      "areas": [
+       {
+        "lat": 30.8,
+        "lon": 34.9,
+        "label": "ИЗРАИЛЬ"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "семьдесят четвёртом",
+     "data": {
+      "text": "Открыт в 1974",
+      "sub": "≈100 га · ≈1550 животных · ≈200 видов"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Нынешняя группа",
+     "data": {
+      "text": "Группа горилл — с 1997 года"
+     }
+    }
+   ]
+  },
+  "gorillas": {
+   "queries": [
+    "gorilla",
+    "silverback",
+    "rainforest",
+    "gorilla family",
+    "gorilla eating leaves",
+    "gorilla climbing"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "В природе они",
+     "data": {
+      "title": "Западная равнинная горилла",
+      "center": [
+       0.5,
+       15.0
+      ],
+      "span_km": 2600,
+      "borders": true,
+      "areas": [
+       {
+        "lat": 5.5,
+        "lon": 12.5,
+        "label": "КАМЕРУН"
+       },
+       {
+        "lat": -0.8,
+        "lon": 11.6,
+        "label": "ГАБОН"
+       },
+       {
+        "lat": -0.5,
+        "lon": 15.5,
+        "label": "РЕСП. КОНГО"
+       },
+       {
+        "lat": 6.5,
+        "lon": 20.5,
+        "label": "ЦАР"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Взрослая горилла весит",
+     "data": {
+      "text": "70–180 кг",
+      "sub": "группы до 30 · во главе — серебристоспинный самец"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Международный союз",
+     "data": {
+      "text": "На грани исчезновения",
+      "sub": "МСОП: critically endangered"
+     }
+    }
+   ]
+  },
+  "sisters": {
+   "queries": [
+    "gorilla",
+    "gorilla female",
+    "gorillas sitting",
+    "gorilla resting"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Амелия и Лиша",
+     "data": {
+      "text": "Амелия и Лиша",
+      "sub": "сводные сёстры · одна группа с рождения"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "подругами",
+     "data": {
+      "text": "Редко вместе",
+      "sub": "почти не вычёсывают друг друга · спят в разных комнатах"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "главная",
+     "data": {
+      "text": "Амелия — главная · Лиша — подчинённая"
+     }
+    }
+   ]
+  },
+  "tree": {
+   "queries": [
+    "tree branch leaves",
+    "tree bark",
+    "gorilla eating leaves",
+    "tree trunk"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "В сентябре",
+     "data": {
+      "text": "Сентябрь 2024"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "электрический барьер",
+     "data": {
+      "text": "Электрический барьер вокруг ствола"
+     }
+    }
+   ]
+  },
+  "ladder": {
+   "queries": [
+    "gorilla",
+    "gorilla standing",
+    "tree leaves"
+   ],
+   "overlays": []
+  },
+  "three_times": {
+   "queries": [
+    "gorilla",
+    "gorillas",
+    "gorilla climbing",
+    "forest"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-timeline",
+     "cue": "Камеры",
+     "data": {
+      "events": [
+       {
+        "date": "2021",
+        "label": "первая запись"
+       },
+       {
+        "date": "2024",
+        "label": "«живая лестница», сентябрь"
+       },
+       {
+        "date": "2025",
+        "label": "ещё раз, июнь",
+        "cue": "двадцать пятом"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "offer": {
+   "queries": [
+    "gorilla",
+    "gorilla back",
+    "gorilla walking"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "июньская",
+     "data": {
+      "text": "Июнь 2025",
+      "sub": "Лиша сама поворачивается спиной"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Никто её",
+     "data": {
+      "text": "Без принуждения",
+      "sub": "по крайней мере, на видео"
+     }
+    }
+   ]
+  },
+  "sharing": {
+   "queries": [
+    "gorilla eating",
+    "gorilla leaves",
+    "gorillas"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "спокойно",
+     "data": {
+      "text": "2024: ели вместе"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "съела листья",
+     "data": {
+      "text": "2025: Амелия ела одна",
+      "sub": "сотрудничать ≠ делиться"
+     }
+    }
+   ]
+  },
+  "tool_or_partner": {
+   "queries": [
+    "gorilla",
+    "gorilla thinking",
+    "gorilla portrait"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Михаэль",
+     "data": {
+      "text": "Михаэль Левицкий",
+      "sub": "Тель-Авивский университет · Primates, 2026"
+     }
+    }
+   ]
+  },
+  "underrated": {
+   "queries": [
+    "gorilla",
+    "silverback",
+    "rainforest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Первые такие",
+     "data": {
+      "text": "2005 · первые случаи орудий у диких горилл",
+      "sub": "Breuer et al., PLoS Biology"
+     }
+    }
+   ]
+  },
+  "leah": {
+   "queries": [
+    "swamp forest",
+    "forest pond",
+    "rainforest water"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Это было на",
+     "data": {
+      "title": "Мбели-Бай",
+      "center": [
+       1.0,
+       15.5
+      ],
+      "span_km": 1500,
+      "borders": true,
+      "marker": {
+       "lat": 2.26,
+       "lon": 16.41,
+       "label": "Мбели-Бай"
+      },
+      "areas": [
+       {
+        "lat": -0.8,
+        "lon": 15.0,
+        "label": "РЕСП. КОНГО"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Тогда Лия",
+     "data": {
+      "text": "9 октября 2004 · Лия",
+      "sub": "палка ≈1 м — как посох"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Через полтора",
+     "data": {
+      "text": "21 ноября 2004 · Эфи",
+      "sub": "сухой ствол ≈1,3 м — опора, потом «мостик»"
+     }
+    }
+   ]
+  },
+  "kohler": {
+   "queries": [
+    "chimpanzee",
+    "wooden crates",
+    "bananas"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "С тысяча девятьсот",
+     "data": {
+      "text": "Вольфганг Кёлер · Тенерифе",
+      "sub": "станция с шимпанзе, 1914–1920"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Султан",
+     "data": {
+      "text": "Султан: две палки в одну"
+     }
+    }
+   ]
+  },
+  "rope": {
+   "queries": [
+    "chimpanzee",
+    "chimpanzees",
+    "lake victoria",
+    "chimpanzee eating"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "В две тысячи шестом",
+     "data": {
+      "text": "2006 · Институт Макса Планка",
+      "sub": "шимпанзе, Уганда"
+     }
+    }
+   ]
+  },
+  "elephants": {
+   "queries": [
+    "asian elephant",
+    "elephants",
+    "elephant eating",
+    "thailand forest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "ждать напарника",
+     "data": {
+      "text": "Ждали до 45 секунд"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "придумала хитрость",
+     "data": {
+      "text": "Наступала на верёвку",
+      "sub": "и тянуть приходилось напарнику"
+     }
+    }
+   ]
+  },
+  "caveats": {
+   "queries": [
+    "gorilla",
+    "gorilla resting",
+    "forest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "всего двух",
+     "data": {
+      "text": "2 гориллы · 3 случая"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "нет звука",
+     "data": {
+      "text": "Записи без звука",
+      "sub": "сигналы и план неизвестны"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "gorillas",
+    "gorilla family",
+    "gorilla",
+    "rainforest",
+    "savanna sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Профессор",
+     "data": {
+      "text": "Исраэль Гершковиц",
+      "sub": "сотрудничество возможно без языка и плана"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Напишите в комментариях",
+     "data": {
+      "text": "А вы бы подставили спину?"
+     }
+    }
+   ]
+  }
+ },
+ "picks": {
+  "hook-02": "pix:199413",
+  "hook_question-02": "pix:82885",
+  "hook_question-04": "pix:128698",
+  "hook_question-05": "pix:148042",
+  "safari-01": "pix:31773",
+  "safari-03": "pix:4104",
+  "gorillas-01": "pix:86173",
+  "gorillas-02": "pix:85379",
+  "sisters-01": "pix:164569",
+  "sisters-02": "pix:164519",
+  "tree-01": "pix:9491",
+  "tree-02": "pix:343366",
+  "tree-03": "pix:44791",
+  "ladder-02": "pix:216419",
+  "three_times-01": "pix:49785",
+  "three_times-02": "pix:94008",
+  "offer-02": "pix:164571",
+  "sharing-03": "pix:112427",
+  "tool_or_partner-01": "pix:131811",
+  "tool_or_partner-03": "pix:136435",
+  "underrated-02": "pix:90029",
+  "underrated-03": "pix:29584",
+  "leah-04": "pix:86180",
+  "leah-05": "pix:216137",
+  "kohler-05": "pix:134320",
+  "rope-01": "pix:127591",
+  "rope-02": "pix:234735",
+  "elephants-03": "pix:76607",
+  "elephants-04": "pix:112696",
+  "caveats-03": "pix:216130",
+  "finale-03": "pix:164517",
+  "finale-04": "pix:147663",
+  "finale-08": "pix:87157",
+  "finale-09": "pix:79747"
+ }
+}
