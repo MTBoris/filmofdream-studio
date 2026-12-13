@@ -104,6 +104,21 @@ EN = {
     "нет рта, нет кишечника": "no mouth, no gut", "внутри — орган, полный бактерий": "inside: an organ full of bacteria",
     "бактерии кормят червя, червь даёт им дом": "the bacteria feed the worm, the worm gives them a home",
     "схема по WHOI (Oceanus) и статье Каванаф и др. (Science, 1981); пропорции условные": "schema after WHOI (Oceanus) and Cavanaugh et al. (Science, 1981); proportions not to scale",
+    # 011 centenarian fish (blue sucker)
+    "Где рыба хранит свой возраст": "Where a fish keeps its age", "внутреннее ухо": "inner ear",
+    "отолит — «ушной камень»": 'otolith: the "ear stone"', "≈ несколько мм": "≈ a few mm", "схема, пропорции условные": "schema; proportions not to scale",
+    "Метка 1960-х — на своём слое": "The 1960s mark sits in its layer", "Срез отолита: один слой — один год": "Otolith section: one layer = one year",
+    "1960-е": "1960s", "слой, который по счёту приходится на начало 1960-х": "the layer that, by the count, belongs to the early 1960s",
+    "ядро": "core", "внешний слой —": "outer layer:", "последний год": "the last year", "светлые и тёмные слои: лето и зима": "light and dark layers: summer and winter",
+    "схема; на настоящем срезе слои тоньше волоса": "schema; on a real section the layers are thinner than a hair",
+    "Углерод-14 в воздухе": "Carbon-14 in the air", "норма": "normal", "1963 · договор": "1963 · treaty",
+    "о запрете испытаний в атмосфере": "banning tests in the atmosphere", "почти вдвое": "almost double",
+    "схема по измерениям «бомбового импульса» в северном полушарии; форма кривой упрощена": 'schema after "bomb pulse" measurements in the Northern Hemisphere; curve simplified',
+    "Кого находят в реке": "What biologists find in the river", "старые рыбы": "old fish", "молодые рыбы": "young fish", "почти нет": "almost none",
+    "схема без чисел: ≈30 лет наблюдений в Монтане": "schema without numbers: ≈30 years of monitoring in Montana",
+    "МОНТАНА": "MONTANA", "р. Миссури": "Missouri R.", "Верхнее течение Миссури": "The upper Missouri River",
+    "карта: Natural Earth; точное место отлова в источниках не указано": "map: Natural Earth; the exact catch site is not given in the sources",
+    "США · штат Монтана": "USA · State of Montana", "Циклептус живёт в 23 штатах": "The blue sucker lives in 23 states", "США": "USA",
 }
 
 
@@ -781,15 +796,15 @@ def bomb_curve(p):
         d.line([(X(yr), y1), (X(yr), y1 + 12)], fill=(*C["muted"], 255), width=3)
         ctext(d, (X(yr), y1 + 44), str(yr), font("sans", 30), C["muted"])
     dashed(d, [(x0, Y(0)), (x1, Y(0))], (*C["muted"], 170), 2)
-    d.text((x0 - 20, Y(0)), "норма", font=font("sans", 30), fill=C["muted"], anchor="rm")
+    d.text((x0 - 20, Y(0)), tr("норма"), font=font("sans", 30), fill=C["muted"], anchor="rm")
     dashed(d, [(x0, Y(1)), (x1, Y(1))], (*C["muted"], 120), 2)
     d.text((x0 - 20, Y(1)), "×2", font=font("sans_bold", 34), fill=C["muted"], anchor="rm")
     xs = np.linspace(1950, 2020, 400)
     d.line([(X(t), Y(level(t))) for t in xs], fill=(*C["accent"], 255), width=8, joint="curve")
     dashed(d, [(X(1963), 170), (X(1963), y1)], (*C["text"], 230), 3)
-    d.text((X(1963) + 18, 180), "1963 · договор", font=font("sans_bold", 40), fill=C["text"], anchor="lm")
-    d.text((X(1963) + 18, 225), "о запрете испытаний в атмосфере", font=font("sans", 32), fill=C["muted"], anchor="lm")
-    d.text((X(1972), Y(0.78)), "почти вдвое", font=font("sans_bold", 44), fill=C["accent"], anchor="lm")
+    d.text((X(1963) + 18, 180), tr("1963 · договор"), font=font("sans_bold", 40), fill=C["text"], anchor="lm")
+    d.text((X(1963) + 18, 225), tr("о запрете испытаний в атмосфере"), font=font("sans", 32), fill=C["muted"], anchor="lm")
+    d.text((X(1972), Y(0.78)), tr("почти вдвое"), font=font("sans_bold", 44), fill=C["accent"], anchor="lm")
     _note(d, "схема по измерениям «бомбового импульса» в северном полушарии; форма кривой упрощена")
     return img
 
@@ -868,12 +883,12 @@ def usa_map(p):
         rx, ry = P(-107.6, 48.35)
         ctext(d, (rx, ry), "р. Миссури", font("sans_bold", 44), C["deep"])
         _title(d, "Верхнее течение Миссури", 100)
-        d.text((W - 90, 40), "карта: Natural Earth; точное место отлова в источниках не указано", font=font("sans", 24), fill=C["muted"], anchor="rt")
+        d.text((W - 90, 40), tr("карта: Natural Earth; точное место отлова в источниках не указано"), font=font("sans", 24), fill=C["muted"], anchor="rt")
     else:
         rx, ry = P(-97.0, 42.0)
         ctext(d, (rx + 150, ry + 40), "р. Миссури", font("sans_bold", 38), C["deep"])
         _title(d, p.get("title", "США"), 100)
-        d.text((W - 90, 40), "карта: Natural Earth", font=font("sans", 24), fill=C["muted"], anchor="rt")
+        d.text((W - 90, 40), tr("карта: Natural Earth"), font=font("sans", 24), fill=C["muted"], anchor="rt")
     return img
 
 
