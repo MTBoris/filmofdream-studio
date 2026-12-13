@@ -1,0 +1,1598 @@
+{
+ "version": 2,
+ "stock_profile": "river-fish",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 14.02,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "river underwater",
+     "queries": [
+      "river stones underwater",
+      "fish underwater river",
+      "clear river underwater",
+      "river current"
+     ],
+     "dur": 5.0,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "in the state of Montana",
+      "data": {
+       "text": "Missouri River, Montana",
+       "sub": "USA"
+      }
+     },
+     "pick": "pix:199308"
+    },
+    {
+     "id": "hook-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 3.4,
+     "source": "commons:File:Upper Missouri Breaks NM (8914214495).jpg",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "hatched around the year",
+      "data": {
+       "value": "≈1891",
+       "group": false,
+       "label": "hatched"
+      }
+     }
+    },
+    {
+     "id": "hook-03",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 3.0,
+     "source": "commons:File:RMS Titanic 3 (cropped to ship).jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "It is older than the Titanic",
+      "data": {
+       "text": "≈20 years older than the Titanic"
+      }
+     }
+    },
+    {
+     "id": "hook-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Blue sucker.jpg",
+     "caption": "Blue sucker · photo USFWS"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 20.59,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "river current",
+     "queries": [
+      "river stones underwater",
+      "prairie river",
+      "river sunrise",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.15,
+     "pick": "pix:158701"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "river fish",
+     "queries": [
+      "trout underwater",
+      "fish swimming river",
+      "fish river underwater",
+      "river current"
+     ],
+     "dur": 5.14,
+     "pick": "pix:384980"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "prairie river",
+     "queries": [
+      "river current",
+      "river stones underwater",
+      "river sunrise",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.15,
+     "pick": "pix:379750"
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "river sunrise",
+     "queries": [
+      "river current",
+      "river stones underwater",
+      "prairie river",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:209626"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "duration": 33.27,
+   "shots": [
+    {
+     "id": "meet-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.19,
+     "source": "commons:File:Blue Sucker Capture on the Missouri River (51301102646).jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "This fish is called the blue sucker",
+      "data": {
+       "text": "Cycleptus elongatus",
+       "sub": "blue sucker"
+      }
+     }
+    },
+    {
+     "id": "meet-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.54,
+     "source": "commons:File:Cycleptus elongatus.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Its mouth sits underneath",
+      "data": {
+       "text": "Mouth underneath"
+      }
+     }
+    },
+    {
+     "id": "meet-03",
+     "type": "stock",
+     "query": "river fish",
+     "queries": [
+      "trout underwater",
+      "fish swimming river",
+      "fish river underwater",
+      "river current"
+     ],
+     "dur": 5.87,
+     "pick": "pix:174531"
+    },
+    {
+     "id": "meet-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.87,
+     "source": "commons:File:Blue Sucker.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "A typical adult weighs",
+      "data": {
+       "text": "4–7 lb · up to 84 cm"
+      }
+     }
+    },
+    {
+     "id": "meet-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.0,
+     "source": "commons:File:Cycleptus elongatus 57445416.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In spring, before spawning",
+      "data": {
+       "text": "Blue-black in spring"
+      }
+     }
+    },
+    {
+     "id": "meet-06",
+     "type": "stock",
+     "query": "river fish",
+     "queries": [
+      "trout underwater",
+      "fish swimming river",
+      "fish river underwater",
+      "river current"
+     ],
+     "dur": "rest",
+     "pick": "pix:304140"
+    }
+   ]
+  },
+  {
+   "scene": "river",
+   "duration": 15.21,
+   "shots": [
+    {
+     "id": "river-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.07,
+     "source": "commons:File:Scene by the Missouri River, Montana, 1991.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "lives in big rivers",
+      "data": {
+       "text": "Big rivers · strong current",
+       "sub": "clean, oxygen-rich water"
+      }
+     }
+    },
+    {
+     "id": "river-02",
+     "type": "stock",
+     "query": "prairie river",
+     "queries": [
+      "river prairie",
+      "river valley",
+      "river bluffs",
+      "big river"
+     ],
+     "dur": 5.07,
+     "pick": "pix:171957"
+    },
+    {
+     "id": "river-03",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Upper Missouri River Breaks Oct 2024.jpg",
+     "caption": "Upper Missouri, Montana"
+    }
+   ]
+  },
+  {
+   "scene": "old_view",
+   "duration": 15.27,
+   "shots": [
+    {
+     "id": "old_view-01",
+     "type": "stock",
+     "query": "river fish",
+     "queries": [
+      "trout underwater",
+      "fish swimming river",
+      "fish river underwater",
+      "river current"
+     ],
+     "dur": 7.64,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "lived for about forty years",
+      "data": {
+       "value": "≈40",
+       "unit": "years",
+       "label": "long believed"
+      }
+     },
+     "pick": "pix:182526"
+    },
+    {
+     "id": "old_view-02",
+     "type": "stock",
+     "query": "river current",
+     "queries": [
+      "fish underwater river",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:5006"
+    }
+   ]
+  },
+  {
+   "scene": "team",
+   "duration": 18.83,
+   "shots": [
+    {
+     "id": "team-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.28,
+     "source": "commons:File:Ulm, Montana (2) Missouri River.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Fish scientist Alec Lackmann",
+      "data": {
+       "text": "Alec Lackmann (UMD) · Luke Holmquist (Montana FWP)",
+       "sub": "Allen Andrews (University of Hawaii)"
+      }
+     }
+    },
+    {
+     "id": "team-02",
+     "type": "stock",
+     "query": "microscope",
+     "queries": [
+      "microscope slide",
+      "microscope lens",
+      "laboratory microscope",
+      "microscope science"
+     ],
+     "dur": 6.28,
+     "pick": "pix:74254"
+    },
+    {
+     "id": "team-03",
+     "type": "image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "montana_missouri",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "they collected and studied",
+      "data": {
+       "text": "≈50 fish · 2023–2026",
+       "sub": "upper Missouri River"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "ears",
+   "duration": 21.68,
+   "shots": [
+    {
+     "id": "ears-01",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 5.11,
+     "asset_id": "otolith_ear",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "ears-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 9.33,
+     "source": "commons:File:Oldest freshwater drum sagittal otolith.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "there are tiny stones",
+      "data": {
+       "text": "Otolith = \"ear stone\"",
+       "sub": "in ≈97% of fish species"
+      }
+     }
+    },
+    {
+     "id": "ears-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Black rockfish otolith cross section - USGS.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And every year",
+      "data": {
+       "text": "One layer per year"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "rings",
+   "duration": 17.38,
+   "shots": [
+    {
+     "id": "rings-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.79,
+     "source": "commons:File:Fish otolith on sectioning saw - USGS.jpg",
+     "caption": "Otolith on a sectioning saw · USGS"
+    },
+    {
+     "id": "rings-02",
+     "type": "stock",
+     "query": "tree rings",
+     "queries": [
+      "tree stump",
+      "wood rings",
+      "tree trunk cross section",
+      "cut tree trunk"
+     ],
+     "dur": 5.79,
+     "pick": "pix:139511"
+    },
+    {
+     "id": "rings-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Fish otolith on sectioning saw close-up - USGS.jpg",
+     "caption": "Otolith close-up · USGS"
+    }
+   ]
+  },
+  {
+   "scene": "too_old",
+   "duration": 19.2,
+   "shots": [
+    {
+     "id": "too_old-01",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 4.95,
+     "asset_id": "otolith_rings",
+     "label": "SCHEMA",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Fifty layers",
+      "data": {
+       "value": "≈130",
+       "label": "layers"
+      }
+     }
+    },
+    {
+     "id": "too_old-02",
+     "type": "image",
+     "motion": "pull-out",
+     "dur": 2.5,
+     "asset_id": "otolith_rings",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "too_old-03",
+     "type": "stock",
+     "query": "microscope slide",
+     "queries": [
+      "microscope",
+      "laboratory glassware",
+      "microscope",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.38,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "more than three times",
+      "data": {
+       "text": "3 times older than believed"
+      }
+     },
+     "pick": "pix:200424"
+    },
+    {
+     "id": "too_old-04",
+     "type": "stock",
+     "query": "microscope lens",
+     "queries": [
+      "microscope slide",
+      "laboratory microscope",
+      "microscope science"
+     ],
+     "dur": "rest",
+     "pick": "pix:171626"
+    }
+   ]
+  },
+  {
+   "scene": "bomb",
+   "duration": 29.46,
+   "shots": [
+    {
+     "id": "bomb-01",
+     "type": "stock",
+     "query": "clouds sky",
+     "queries": [
+      "clouds timelapse",
+      "blue sky clouds",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 4.93,
+     "pick": "pix:2142"
+    },
+    {
+     "id": "bomb-02",
+     "type": "stock",
+     "query": "clouds timelapse",
+     "queries": [
+      "clouds sky",
+      "blue sky clouds",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.56,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "nuclear weapons were tested",
+      "data": {
+       "text": "1950s – early 1960s",
+       "sub": "nuclear weapons tests in the atmosphere"
+      }
+     },
+     "pick": "pix:190332"
+    },
+    {
+     "id": "bomb-03",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 5.7,
+     "asset_id": "bomb_curve",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "bomb-04",
+     "type": "image",
+     "motion": "pull-out",
+     "dur": 6.13,
+     "asset_id": "bomb_curve",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "bomb-05",
+     "type": "stock",
+     "query": "clouds timelapse",
+     "queries": [
+      "clouds sky",
+      "blue sky clouds",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:1844"
+    }
+   ]
+  },
+  {
+   "scene": "bomb_mark",
+   "duration": 22.61,
+   "shots": [
+    {
+     "id": "bomb_mark-01",
+     "type": "stock",
+     "query": "forest trees",
+     "queries": [
+      "fish underwater",
+      "tree leaves",
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 7.54,
+     "pick": "pix:18420"
+    },
+    {
+     "id": "bomb_mark-02",
+     "type": "stock",
+     "query": "fish underwater",
+     "queries": [
+      "forest trees",
+      "tree leaves",
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.83,
+     "pick": "pix:189813"
+    },
+    {
+     "id": "bomb_mark-03",
+     "type": "stock",
+     "query": "tree leaves",
+     "queries": [
+      "forest trees",
+      "fish underwater",
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Scientists call it the",
+      "data": {
+       "text": "\"Bomb pulse\"",
+       "sub": "an early-1960s mark in living tissue"
+      }
+     },
+     "pick": "pix:253423"
+    }
+   ]
+  },
+  {
+   "scene": "bomb_check",
+   "duration": 15.34,
+   "shots": [
+    {
+     "id": "bomb_check-01",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 5.12,
+     "source": "commons:File:Oldest freshwater drum sagittal otolith.jpg"
+    },
+    {
+     "id": "bomb_check-02",
+     "type": "image",
+     "motion": "pull-out",
+     "dur": 5.12,
+     "asset_id": "otolith_rings",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "bomb_check-03",
+     "type": "image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "otolith_bomb",
+     "label": "SCHEMA"
+    }
+   ]
+  },
+  {
+   "scene": "result",
+   "duration": 23.38,
+   "shots": [
+    {
+     "id": "result-01",
+     "type": "stock",
+     "query": "river current",
+     "queries": [
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 5.77,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The results were published",
+      "data": {
+       "text": "Communications Biology",
+       "sub": "November 2026"
+      }
+     },
+     "pick": "pix:32558"
+    },
+    {
+     "id": "result-02",
+     "type": "stock",
+     "query": "river current",
+     "queries": [
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 3.88,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Blue suckers in Montana live",
+      "data": {
+       "value": "up to 130",
+       "unit": "years"
+      }
+     },
+     "pick": "pix:10106"
+    },
+    {
+     "id": "result-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Blue Sucker Capture on the Missouri River (51301098946).jpg",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "more than sixty percent",
+      "data": {
+       "value": "> 60 %",
+       "label": "older than 90"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "montana_1891",
+   "duration": 17.33,
+   "shots": [
+    {
+     "id": "montana_1891-01",
+     "type": "stock",
+     "query": "prairie river",
+     "queries": [
+      "river prairie",
+      "grassland river",
+      "river valley aerial",
+      "cottonwood river"
+     ],
+     "dur": 6.46,
+     "overlay": {
+      "template": "ocean-timeline",
+      "cue": "According to Holmquist",
+      "data": {
+       "events": [
+        {
+         "date": "1889",
+         "label": "Montana becomes a state",
+         "cue": "the oldest of them"
+        },
+        {
+         "date": "≈1891",
+         "label": "the fish hatches",
+         "cue": "hatched about two years"
+        }
+       ]
+      }
+     },
+     "pick": "pix:43199"
+    },
+    {
+     "id": "montana_1891-02",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 5.43,
+     "source": "commons:File:Topographical map of Lewis and Clarke County, Montana, 1890 LOC 2011590007.jpg",
+     "caption": "Map of Lewis and Clarke County, Montana, 1890 · Library of Congress"
+    },
+    {
+     "id": "montana_1891-03",
+     "type": "video",
+     "source": "veo:montana_1891",
+     "dur": "rest",
+     "veo": {
+      "prompt": "Slow aerial flight over a wide prairie river in Montana in the 1890s at golden morning light, cottonwood trees on the banks, grassy bluffs, no roads, no modern buildings, people only far away",
+      "seconds": 7
+     }
+    }
+   ]
+  },
+  {
+   "scene": "titanic",
+   "duration": 17.07,
+   "shots": [
+    {
+     "id": "titanic-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.53,
+     "source": "commons:File:RMS Titanic sea trials April 2, 1912.jpg",
+     "overlay": {
+      "template": "ocean-timeline",
+      "cue": "When the Titanic went down",
+      "data": {
+       "events": [
+        {
+         "date": "≈1891",
+         "label": "the fish hatches"
+        },
+        {
+         "date": "1912",
+         "label": "Titanic · the fish is ≈20",
+         "cue": "titanic went down"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "titanic-02",
+     "type": "stock",
+     "query": "river sunset",
+     "queries": [
+      "river evening",
+      "river",
+      "river current"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-timeline",
+      "cue": "walked on the Moon",
+      "data": {
+       "events": [
+        {
+         "date": "1969",
+         "label": "people on the Moon",
+         "cue": "walked on the Moon"
+        },
+        {
+         "date": "2026",
+         "label": "still swimming",
+         "cue": "built the internet"
+        }
+       ]
+      }
+     },
+     "pick": "pix:364783"
+    }
+   ]
+  },
+  {
+   "scene": "buffalo_2019",
+   "duration": 25.08,
+   "shots": [
+    {
+     "id": "buffalo_2019-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.27,
+     "source": "commons:File:Bigmouth Buffalo.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "This is not the first",
+      "data": {
+       "text": "2019 · bigmouth buffalo",
+       "sub": "Ictiobus cyprinellus"
+      }
+     }
+    },
+    {
+     "id": "buffalo_2019-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.27,
+     "source": "commons:File:Bigmouth Buffalo (Ictiobus cyprinellus) juvenile (52573391196).jpg",
+     "caption": "Bigmouth buffalo · USFWS"
+    },
+    {
+     "id": "buffalo_2019-03",
+     "type": "stock",
+     "query": "lake minnesota",
+     "queries": [
+      "lake",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.27,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "But the oldest fish",
+      "data": {
+       "value": "112",
+       "unit": "years",
+       "label": "long believed: 26",
+       "note": "female · Pelican Rapids, Minnesota"
+      }
+     },
+     "pick": "pix:186405"
+    },
+    {
+     "id": "buffalo_2019-04",
+     "type": "stock",
+     "query": "lake",
+     "queries": [
+      "lake minnesota",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:244839"
+    }
+   ]
+  },
+  {
+   "scene": "trash_fish",
+   "duration": 14.75,
+   "shots": [
+    {
+     "id": "trash_fish-01",
+     "type": "stock",
+     "query": "river night",
+     "queries": [
+      "night river",
+      "lake night",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.06,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "trash fish",
+      "data": {
+       "text": "\"Trash fish\""
+      }
+     },
+     "pick": "pix:89680"
+    },
+    {
+     "id": "trash_fish-02",
+     "type": "stock",
+     "query": "night river",
+     "queries": [
+      "river night",
+      "lake night",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 3.93,
+     "pick": "pix:179268"
+    },
+    {
+     "id": "trash_fish-03",
+     "type": "stock",
+     "query": "lake night",
+     "queries": [
+      "river night",
+      "night river",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:37697"
+    }
+   ]
+  },
+  {
+   "scene": "better_with_age",
+   "duration": 17.34,
+   "shots": [
+    {
+     "id": "better_with_age-01",
+     "type": "stock",
+     "query": "river fish",
+     "queries": [
+      "trout underwater",
+      "fish swimming river",
+      "fish river underwater",
+      "river current"
+     ],
+     "dur": 4.33,
+     "pick": "pix:118756"
+    },
+    {
+     "id": "better_with_age-02",
+     "type": "stock",
+     "query": "lake underwater",
+     "queries": [
+      "fish underwater",
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 4.33,
+     "pick": "pix:40742"
+    },
+    {
+     "id": "better_with_age-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.33,
+     "source": "commons:File:Bigmouth Buffalo with orange pigmentation.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Their immune systems",
+      "data": {
+       "text": "Immune system and stress response",
+       "sub": "better in 80–90-year-olds than in young fish (2023)"
+      }
+     }
+    },
+    {
+     "id": "better_with_age-04",
+     "type": "stock",
+     "query": "lake underwater",
+     "queries": [
+      "fish underwater",
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "pick": "pix:85684"
+    }
+   ]
+  },
+  {
+   "scene": "others",
+   "duration": 20.65,
+   "shots": [
+    {
+     "id": "others-01",
+     "type": "stock",
+     "query": "fish underwater",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 6.89,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the fourth species",
+      "data": {
+       "text": "4th sucker species to live past 100"
+      }
+     },
+     "pick": "pix:2263"
+    },
+    {
+     "id": "others-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.89,
+     "source": "commons:File:Expl9984 (14318817140).jpg",
+     "caption": "Greenland shark · NOAA"
+    },
+    {
+     "id": "others-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Greenland shark profile.jpg",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "around four hundred years",
+      "data": {
+       "value": "≈400",
+       "unit": "years",
+       "label": "Greenland shark",
+       "note": "estimate, ± 120 years"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "worry",
+   "duration": 20.31,
+   "shots": [
+    {
+     "id": "worry-01",
+     "type": "stock",
+     "query": "river dusk",
+     "queries": [
+      "river sunset",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 2.5,
+     "pick": "pix:156466"
+    },
+    {
+     "id": "worry-02",
+     "type": "stock",
+     "query": "river sunset",
+     "queries": [
+      "river dusk",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 4.79,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In almost thirty years",
+      "data": {
+       "text": "≈30 years of monitoring",
+       "sub": "almost no young fish"
+      }
+     },
+     "pick": "pix:47213"
+    },
+    {
+     "id": "worry-03",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 4.34,
+     "asset_id": "old_young_bars",
+     "label": "SCHEMA"
+    },
+    {
+     "id": "worry-04",
+     "type": "stock",
+     "query": "river dusk",
+     "queries": [
+      "river sunset",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 4.34,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the average size",
+      "data": {
+       "text": "Average size went up"
+      }
+     },
+     "pick": "pix:85516"
+    },
+    {
+     "id": "worry-05",
+     "type": "stock",
+     "query": "river sunset",
+     "queries": [
+      "river dusk",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": "rest",
+     "pick": "pix:67213"
+    }
+   ]
+  },
+  {
+   "scene": "dams",
+   "duration": 34.96,
+   "shots": [
+    {
+     "id": "dams-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 2.5,
+     "source": "commons:File:Fort Peck Dam, on Missouri River, in Montana (72425).jpg",
+     "caption": "Fort Peck Dam on the Missouri · old postcard"
+    },
+    {
+     "id": "dams-02",
+     "type": "stock",
+     "query": "concrete dam",
+     "queries": [
+      "dam",
+      "river rapids",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 8.17,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the big dams",
+      "data": {
+       "text": "Large dams of the mid-1900s",
+       "sub": "scientists' suspicion"
+      }
+     },
+     "pick": "pix:203928"
+    },
+    {
+     "id": "dams-03",
+     "type": "stock",
+     "query": "river rapids",
+     "queries": [
+      "fish swimming upstream",
+      "river stones underwater",
+      "mountain river rapids",
+      "river current"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "fast water over rocks",
+      "data": {
+       "text": "Spring spawning run upstream",
+       "sub": "fast water over rocks"
+      }
+     },
+     "pick": "pix:216052"
+    }
+   ]
+  },
+  {
+   "scene": "status",
+   "duration": 25.04,
+   "shots": [
+    {
+     "id": "status-01",
+     "type": "stock",
+     "query": "river aerial",
+     "queries": [
+      "prairie river",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 8.34,
+     "pick": "pix:216058"
+    },
+    {
+     "id": "status-02",
+     "type": "stock",
+     "query": "prairie river",
+     "queries": [
+      "river aerial",
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 3.57,
+     "pick": "pix:14205"
+    },
+    {
+     "id": "status-03",
+     "type": "image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "usa_states",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "considered imperiled",
+      "data": {
+       "value": "22 of 23",
+       "label": "states: imperiled"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "future",
+   "duration": 9.54,
+   "shots": [
+    {
+     "id": "future-01",
+     "type": "stock",
+     "query": "river sunrise",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": 2.93,
+     "pick": "pix:50746"
+    },
+    {
+     "id": "future-02",
+     "type": "stock",
+     "query": "river sunrise",
+     "queries": [
+      "river current",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "prairie river",
+      "big river",
+      "river aerial",
+      "flowing river",
+      "river sunset"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "on protection",
+      "data": {
+       "text": "Protection · reconnected rivers · monitoring"
+      }
+     },
+     "pick": "pix:26760"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 40.83,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "river sunrise",
+     "queries": [
+      "river current",
+      "river stones underwater",
+      "clouds sky",
+      "prairie river",
+      "river sunset",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 5.83,
+     "pick": "pix:136390"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "river current",
+     "queries": [
+      "river sunrise",
+      "river stones underwater",
+      "clouds sky",
+      "prairie river",
+      "river sunset",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 5.83,
+     "pick": "pix:377807"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "river stones underwater",
+     "queries": [
+      "river sunrise",
+      "river current",
+      "clouds sky",
+      "prairie river",
+      "river sunset",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 5.83,
+     "pick": "pix:135524"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "clouds sky",
+     "queries": [
+      "river sunrise",
+      "river current",
+      "river stones underwater",
+      "prairie river",
+      "river sunset",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": 5.83,
+     "pick": "pix:1154"
+    },
+    {
+     "id": "finale-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.83,
+     "source": "commons:File:Upper Missouri Wild and Scenic River, Montana (36513998461).jpg",
+     "caption": "Upper Missouri, Montana"
+    },
+    {
+     "id": "finale-06",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.83,
+     "source": "commons:File:Cycleptus elongatus 243402329.jpg",
+     "caption": "Young blue sucker"
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "river sunrise",
+     "queries": [
+      "river current",
+      "river stones underwater",
+      "clouds sky",
+      "prairie river",
+      "river sunset",
+      "river water",
+      "river underwater",
+      "fish underwater",
+      "river stones",
+      "big river",
+      "river aerial",
+      "flowing river"
+     ],
+     "dur": "rest",
+     "pick": "pix:179092"
+    }
+   ]
+  }
+ ]
+}
