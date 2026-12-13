@@ -5,7 +5,7 @@
  "scenes": [
   {
    "scene": "hook",
-   "duration": 25.06,
+   "duration": 26.53,
    "shots": [
     {
      "id": "hook-01",
@@ -39,7 +39,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.35,
+     "dur": 8.84,
      "overlay": {
       "template": "lower-third",
       "cue": "Almost a mile",
@@ -54,7 +54,7 @@
      "id": "hook-02",
      "type": "image",
      "motion": "none",
-     "dur": 8.35,
+     "dur": 8.84,
      "asset_id": "mud_hook",
      "label": "SCHEMA",
      "overlay": {
@@ -113,7 +113,7 @@
   },
   {
    "scene": "hook_question",
-   "duration": 33.35,
+   "duration": 31.58,
    "shots": [
     {
      "id": "hook_question-01",
@@ -146,7 +146,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.34,
+     "dur": 7.9,
      "overlay": {
       "template": "lower-third",
       "cue": "inside every one",
@@ -161,7 +161,7 @@
      "id": "hook_question-02",
      "type": "image",
      "motion": "none",
-     "dur": 8.34,
+     "dur": 7.9,
      "asset_id": "dracosphera_single",
      "label": "SCHEMA"
     },
@@ -196,7 +196,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.34,
+     "dur": 7.9,
      "pick": "pix:71122"
     },
     {
@@ -237,13 +237,13 @@
   },
   {
    "scene": "seep",
-   "duration": 25.03,
+   "duration": 22.34,
    "shots": [
     {
      "id": "seep-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 8.34,
+     "dur": 7.44,
      "source": "commons:File:Expl1801 - Flickr - NOAA Photo Library.jpg",
      "caption": "Mussels at a cold seep (NOAA)"
     },
@@ -279,7 +279,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.34,
+     "dur": 6.04,
      "overlay": {
       "template": "ocean-map",
       "cue": "water there is",
@@ -331,7 +331,7 @@
   },
   {
    "scene": "vents_1977",
-   "duration": 51.13,
+   "duration": 50.2,
    "shots": [
     {
      "id": "vents_1977-01",
@@ -366,7 +366,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.17,
+     "dur": 4.98,
      "pick": "pix:8809"
     },
     {
@@ -402,7 +402,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 7.06,
+     "dur": 8.01,
      "overlay": {
       "template": "ocean-map",
       "cue": "An American expedition",
@@ -439,7 +439,7 @@
      "id": "vents_1977-03",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 7.06,
+     "dur": 6.93,
      "source": "commons:File:Brachyuran crabs on hydrothermal vents, Galapagos Rift (Expl6510 9784126816).jpg",
      "caption": "Galápagos Rift (NOAA)"
     },
@@ -447,7 +447,7 @@
      "id": "vents_1977-04",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 7.06,
+     "dur": 7.26,
      "source": "commons:File:Expl1742 - Flickr - NOAA Photo Library.jpg",
      "overlay": {
       "template": "lower-third",
@@ -462,7 +462,7 @@
      "id": "vents_1977-05",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 7.06,
+     "dur": 6.6,
      "source": "commons:File:330-PSA-139-64 (USN 1097019) (22754473376).jpg",
      "caption": "Submersible Alvin (US Navy archive)"
     },
@@ -499,7 +499,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.36,
+     "dur": 8.21,
      "overlay": {
       "template": "lower-third",
       "cue": "Clams up to",
@@ -529,13 +529,13 @@
   },
   {
    "scene": "chemosynthesis",
-   "duration": 12.91,
+   "duration": 11.3,
    "shots": [
     {
      "id": "chemosynthesis-01",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 6.45,
+     "dur": 3.93,
      "source": "commons:File:Expl1751 - Flickr - NOAA Photo Library.jpg"
     },
     {
@@ -585,13 +585,13 @@
   },
   {
    "scene": "riftia",
-   "duration": 35.29,
+   "duration": 33.61,
    "shots": [
     {
      "id": "riftia-01",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 4.93,
+     "dur": 4.7,
      "source": "commons:File:Expl0048 - Flickr - NOAA Photo Library.jpg"
     },
     {
@@ -625,7 +625,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 4.93,
+     "dur": 4.7,
      "overlay": {
       "template": "lower-third",
       "cue": "no mouth",
@@ -667,7 +667,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 3.09,
+     "dur": 2.5,
      "pick": "pix:134169"
     },
     {
@@ -701,7 +701,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 5.6,
+     "dur": 5.78,
      "overlay": {
       "template": "lower-third",
       "cue": "graduate student",
@@ -716,7 +716,7 @@
      "id": "riftia-05",
      "type": "image",
      "motion": "none",
-     "dur": 5.6,
+     "dur": 5.33,
      "asset_id": "riftia_scheme",
      "label": "SCHEMA"
     },
@@ -751,7 +751,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 5.6,
+     "dur": 5.73,
      "overlay": {
       "template": "lower-third",
       "cue": "her paper about",
@@ -800,7 +800,7 @@
   },
   {
    "scene": "seeps_found",
-   "duration": 24.45,
+   "duration": 22.62,
    "shots": [
     {
      "id": "seeps_found-01",
@@ -833,7 +833,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.15,
+     "dur": 7.54,
      "overlay": {
       "template": "lower-third",
       "cue": "similar oases",
@@ -875,7 +875,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.15,
+     "dur": 7.54,
      "pick": "pix:232309"
     },
     {
@@ -924,7 +924,7 @@
   },
   {
    "scene": "found",
-   "duration": 29.97,
+   "duration": 31.61,
    "shots": [
     {
      "id": "found-01",
@@ -960,7 +960,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 7.49,
+     "dur": 7.9,
      "overlay": {
       "template": "lower-third",
       "cue": "On the twentieth",
@@ -975,7 +975,7 @@
      "id": "found-02",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 7.49,
+     "dur": 8.79,
      "source": "commons:File:Expl1208 - Flickr - NOAA Photo Library.jpg",
      "overlay": {
       "template": "lower-third",
@@ -990,7 +990,7 @@
      "id": "found-03",
      "type": "image",
      "motion": "none",
-     "dur": 7.49,
+     "dur": 7.01,
      "asset_id": "mud_core",
      "label": "SCHEMA"
     },
@@ -1043,7 +1043,7 @@
   },
   {
    "scene": "caudofoveata",
-   "duration": 38.66,
+   "duration": 36.17,
    "shots": [
     {
      "id": "caudofoveata-01",
@@ -1078,7 +1078,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 7.73,
+     "dur": 7.23,
      "overlay": {
       "template": "lower-third",
       "cue": "belongs to a rare",
@@ -1122,7 +1122,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 7.73,
+     "dur": 7.23,
      "overlay": {
       "template": "lower-third",
       "cue": "Scientists know",
@@ -1136,7 +1136,7 @@
      "id": "caudofoveata-03",
      "type": "image",
      "motion": "none",
-     "dur": 7.73,
+     "dur": 7.23,
      "asset_id": "size_compare",
      "label": "SCHEMA"
     },
@@ -1173,7 +1173,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 7.73,
+     "dur": 7.23,
      "overlay": {
       "template": "lower-third",
       "cue": "It is the first",
@@ -1224,7 +1224,7 @@
   },
   {
    "scene": "name",
-   "duration": 31.05,
+   "duration": 28.31,
    "shots": [
     {
      "id": "name-01",
@@ -1257,7 +1257,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.98,
+     "dur": 6.36,
      "overlay": {
       "template": "lower-third",
       "cue": "The new species",
@@ -1272,7 +1272,7 @@
      "id": "name-02",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 6.98,
+     "dur": 6.36,
      "source": "commons:File:Herc underwater hires.jpg"
     },
     {
@@ -1306,7 +1306,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.55,
+     "dur": 7.8,
      "overlay": {
       "template": "lower-third",
       "cue": "commands the clouds",
@@ -1363,7 +1363,7 @@
   },
   {
    "scene": "body",
-   "duration": 24.58,
+   "duration": 22.64,
    "shots": [
     {
      "id": "body-01",
@@ -1396,14 +1396,14 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.19,
+     "dur": 7.54,
      "pick": "pix:349452"
     },
     {
      "id": "body-02",
      "type": "image",
      "motion": "none",
-     "dur": 8.19,
+     "dur": 7.54,
      "asset_id": "body_plan",
      "label": "SCHEMA"
     },
@@ -1445,7 +1445,7 @@
   },
   {
    "scene": "dracosphera",
-   "duration": 44.69,
+   "duration": 43.85,
    "shots": [
     {
      "id": "dracosphera-01",
@@ -1480,7 +1480,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 5.02,
+     "dur": 4.93,
      "pick": "pix:205704"
     },
     {
@@ -1516,7 +1516,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 7.93,
+     "dur": 7.78,
      "overlay": {
       "template": "lower-third",
       "cue": "the journal",
@@ -1531,7 +1531,7 @@
      "id": "dracosphera-03",
      "type": "image",
      "motion": "none",
-     "dur": 7.93,
+     "dur": 7.78,
      "asset_id": "dracosphera_cell",
      "label": "SCHEMA"
     },
@@ -1568,7 +1568,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 7.93,
+     "dur": 7.78,
      "pick": "pix:120729"
     },
     {
@@ -1604,7 +1604,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 7.93,
+     "dur": 7.78,
      "overlay": {
       "template": "lower-third",
       "cue": "no nucleus",
@@ -1663,7 +1663,7 @@
   },
   {
    "scene": "why_layers",
-   "duration": 31.88,
+   "duration": 30.65,
    "shots": [
     {
      "id": "why_layers-01",
@@ -1696,14 +1696,14 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.38,
+     "dur": 6.13,
      "pick": "pix:227502"
     },
     {
      "id": "why_layers-02",
      "type": "video",
      "source": "veo:mud_dragon",
-     "dur": 6.38,
+     "dur": 7.37,
      "veo": {
       "prompt": "Cross-section of dark deep-sea mud at a methane seep, a long slender pale worm-like mollusc covered in tiny glistening scales lies buried deep in black sediment, its rear end reaching up toward the seafloor surface where white clams sit, dim bluish light, scientific documentary style, slow camera push-in, no text",
       "seconds": 7
@@ -1748,7 +1748,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.37,
+     "dur": 5.08,
      "overlay": {
       "template": "lower-third",
       "cue": "layers of membrane may",
@@ -1763,7 +1763,7 @@
      "id": "why_layers-04",
      "type": "image",
      "motion": "none",
-     "dur": 6.37,
+     "dur": 5.94,
      "asset_id": "oxygen_layers",
      "label": "SCHEMA"
     },
@@ -1805,7 +1805,7 @@
   },
   {
    "scene": "snail",
-   "duration": 17.69,
+   "duration": 15.41,
    "shots": [
     {
      "id": "snail-01",
@@ -1815,7 +1815,7 @@
       "snail shell",
       "snail underwater"
      ],
-     "dur": 4.08,
+     "dur": 3.55,
      "pick": "pix:128011"
     },
     {
@@ -1848,7 +1848,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.8,
+     "dur": 5.92,
      "overlay": {
       "template": "lower-third",
       "cue": "snail lives at",
@@ -1904,7 +1904,7 @@
   },
   {
    "scene": "mitochondria",
-   "duration": 44.78,
+   "duration": 38.9,
    "shots": [
     {
      "id": "mitochondria-01",
@@ -1939,7 +1939,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.4,
+     "dur": 5.56,
      "pick": "pix:99550"
     },
     {
@@ -1975,7 +1975,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.4,
+     "dur": 5.56,
      "overlay": {
       "template": "lower-third",
       "cue": "their own DNA",
@@ -2019,7 +2019,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.4,
+     "dur": 5.56,
      "overlay": {
       "template": "ocean-timeline",
       "cue": "Back in",
@@ -2071,7 +2071,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.4,
+     "dur": 5.56,
      "pick": "pix:233692"
     },
     {
@@ -2107,7 +2107,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.4,
+     "dur": 5.56,
      "pick": "pix:234450"
     },
     {
@@ -2143,7 +2143,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 6.4,
+     "dur": 5.73,
      "overlay": {
       "template": "lower-third",
       "cue": "mitochondria came from",
@@ -2168,7 +2168,7 @@
   },
   {
    "scene": "caveats",
-   "duration": 32.43,
+   "duration": 28.06,
    "shots": [
     {
      "id": "caveats-01",
@@ -2200,7 +2200,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.11,
+     "dur": 7.02,
      "overlay": {
       "template": "lower-third",
       "cue": "is not a mitochondrion",
@@ -2215,7 +2215,7 @@
      "id": "caveats-02",
      "type": "image",
      "motion": "none",
-     "dur": 8.11,
+     "dur": 7.02,
      "asset_id": "dracosphera_single",
      "label": "SCHEMA"
     },
@@ -2249,7 +2249,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.11,
+     "dur": 7.02,
      "overlay": {
       "template": "lower-third",
       "cue": "more questions than",
@@ -2297,13 +2297,13 @@
   },
   {
    "scene": "finale",
-   "duration": 48.8,
+   "duration": 48.71,
    "shots": [
     {
      "id": "finale-01",
      "type": "image",
      "motion": "none",
-     "dur": 5.37,
+     "dur": 5.36,
      "asset_id": "dracosphera_cell",
      "label": "SCHEMA"
     },
@@ -2339,7 +2339,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.69,
+     "dur": 8.67,
      "overlay": {
       "template": "lower-third",
       "cue": "all of them at once",
@@ -2381,7 +2381,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.69,
+     "dur": 8.67,
      "pick": "pix:148100"
     },
     {
@@ -2416,7 +2416,7 @@
       "microscope slide",
       "bioluminescence"
      ],
-     "dur": 8.69,
+     "dur": 8.67,
      "overlay": {
       "template": "lower-third",
       "cue": "a single tube",
@@ -2431,7 +2431,7 @@
      "id": "finale-05",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 8.69,
+     "dur": 8.67,
      "source": "commons:File:Expl2278 - Flickr - NOAA Photo Library.jpg"
     },
     {
