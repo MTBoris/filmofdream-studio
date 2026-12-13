@@ -24,9 +24,9 @@
 
 **Details (Claude Code):**
 - Folder `episodes/018-andes-ladybug` (`"language": "en"`, en-US-AndrewNeural, 1356 words). Subscribe #1: word «subscribe» at 0:43,
-  #2 at 8:38. Uploaded by `upload-built.yml` (run 49171593442) from the reviewed build run **49168166549** (exactly the reviewed file).
-- Pictures: 32 Commons photos + 3 NASA ISS photos (all through `realimg.py check`; 7 refused by the face detector on beetles/larvae/
-  a volcano — replaced, faces_ok not used), 56 Pixabay clips (new stock profile `ladybug-andes`), 2 Omni clips, English overlays,
+  #2 at 8:37. Uploaded by `upload-built.yml` (run 49171593442) from the reviewed build run **49168166549** (exactly the reviewed file).
+- Pictures: 31 Commons photos + 3 NASA ISS photos (all through `realimg.py check`; 6 refused by the face detector on beetles/larvae/
+  a volcano — replaced, faces_ok not used), 57 Pixabay clips (new stock profile `ladybug-andes`), 2 Omni clips, English overlays,
   Atacama map. Thumbnail on the real Laguna Verde photo («LADYBUGS / UP HERE?», badge «13,000 ft»), no ladybug on it on purpose.
 - Builds: 1 stopped at `sb2 check` (timeline overlay cue outside its shot → one lower-third); 2 rendered but stopped at `fill_meta`
   (description 5293 > 5000 chars → shortened); review of build 2's frame sheets: red ladybugs under «mountain specialist» and
