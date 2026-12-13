@@ -1,0 +1,2518 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "stock",
+   "query": "andes lagoon",
+   "queries": [
+    "salt flat",
+    "ladybug walking",
+    "ladybug grass",
+    "ladybug macro",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.42,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Andes",
+    "data": {
+     "title": "Atacama Region, Chile",
+     "center": [
+      -27.3,
+      -69.3
+     ],
+     "span_km": 900,
+     "borders": true,
+     "marker": {
+      "lat": -26.95,
+      "lon": -69.1,
+      "label": "Salar de Maricunga"
+     },
+     "areas": [
+      {
+       "lat": -24.5,
+       "lon": -71.8,
+       "label": "PACIFIC OCEAN"
+      },
+      {
+       "lat": -27.2,
+       "lon": -66.8,
+       "label": "ARGENTINA"
+      },
+      {
+       "lat": -27.4,
+       "lon": -70.33,
+       "label": "Copiapó"
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 2.238,
+    "end": 6.42
+   },
+   "pick": 128114,
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 6.42
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "salt flat",
+   "queries": [
+    "andes lagoon",
+    "ladybug walking",
+    "ladybug grass",
+    "ladybug macro",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.42,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Lots of them",
+    "data": {
+     "text": "Ladybugs walking everywhere",
+     "sub": "≈ 4,000 m · 13,000 ft",
+     "km_label": "km"
+    },
+    "start": 9.83,
+    "end": 12.84
+   },
+   "pick": 128192,
+   "scene": "hook",
+   "n": 1,
+   "start": 6.42,
+   "end": 12.84
+  },
+  {
+   "id": "hook-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.27,
+   "source": "commons:File:Laguna Verde - Atacama.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "They were not red",
+    "data": {
+     "text": "Not red · can't fly · ≈ 3 mm",
+     "km_label": "km"
+    },
+    "start": 15.096,
+    "end": 18.11
+   },
+   "scene": "hook",
+   "n": 2,
+   "start": 12.84,
+   "end": 18.11,
+   "asset_id": "commons-laguna-verde-atacama"
+  },
+  {
+   "id": "hook-04",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.13,
+   "source": "commons:File:Eriopis connexa 103253861.jpg",
+   "caption": "Eriopis connexa · a relative of the new species",
+   "scene": "hook",
+   "n": 3,
+   "start": 18.11,
+   "end": 23.24,
+   "asset_id": "commons-eriopis-connexa-103253861"
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "andes mountains",
+   "queries": [
+    "ladybug macro",
+    "atacama desert",
+    "volcano andes",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.92,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "nobody had ever described",
+    "data": {
+     "text": "A species nobody had described",
+     "sub": "on the roof of South America",
+     "km_label": "km"
+    },
+    "start": 24.61,
+    "end": 30.16
+   },
+   "pick": 350500,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 23.24,
+   "end": 30.16
+  },
+  {
+   "id": "hook_question-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.92,
+   "source": "nasa:iss074e0791011",
+   "scene": "hook_question",
+   "n": 1,
+   "start": 30.16,
+   "end": 37.08,
+   "asset_id": "nasa-iss074e0791011"
+  },
+  {
+   "id": "hook_question-03",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.92,
+   "source": "commons:File:Laguna Santa Rosa reflection (4320121007).jpg",
+   "scene": "hook_question",
+   "n": 2,
+   "start": 37.08,
+   "end": 44.0,
+   "asset_id": "commons-laguna-santa-rosa-reflection-4320121007"
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "volcano andes",
+   "queries": [
+    "andes mountains",
+    "ladybug macro",
+    "atacama desert",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.93,
+   "pick": 9392,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 44.0,
+   "end": 50.93
+  },
+  {
+   "id": "place-01",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 3.69,
+   "source": "commons:File:Salar de Maricunga.jpg",
+   "scene": "place",
+   "n": 0,
+   "start": 50.93,
+   "end": 54.62,
+   "asset_id": "commons-salar-de-maricunga"
+  },
+  {
+   "id": "place-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.04,
+   "source": "commons:File:Salar Maricunga Atacama.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Salar de Maricunga",
+    "data": {
+     "text": "Salar de Maricunga",
+     "sub": "salt flat · ≈ 3,700 m · 12,100 ft",
+     "km_label": "km"
+    },
+    "start": 55.221,
+    "end": 60.66
+   },
+   "scene": "place",
+   "n": 1,
+   "start": 54.62,
+   "end": 60.66,
+   "asset_id": "commons-salar-maricunga-atacama"
+  },
+  {
+   "id": "place-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.04,
+   "source": "commons:File:Flamingos crossing into Salar de Maricunga (4320865858).jpg",
+   "caption": "Flamingos · Salar de Maricunga",
+   "scene": "place",
+   "n": 2,
+   "start": 60.66,
+   "end": 66.7,
+   "asset_id": "commons-flamingos-crossing-into-salar-de-maricunga-4320865858"
+  },
+  {
+   "id": "place-04",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.04,
+   "source": "commons:File:Laguna Santa Rosa (4320089793).jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Laguna Santa Rosa",
+    "data": {
+     "text": "Laguna Santa Rosa",
+     "sub": "Andean flamingos all year · Ramsar wetland since 1996",
+     "km_label": "km"
+    },
+    "start": 67.362,
+    "end": 72.74
+   },
+   "scene": "place",
+   "n": 3,
+   "start": 66.7,
+   "end": 72.74,
+   "asset_id": "commons-laguna-santa-rosa-4320089793"
+  },
+  {
+   "id": "place-05",
+   "type": "stock",
+   "query": "andes lagoon",
+   "queries": [
+    "salar",
+    "salt flat",
+    "flamingo andes",
+    "volcano",
+    "vicuna",
+    "atacama",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.04,
+   "pick": 348106,
+   "scene": "place",
+   "n": 4,
+   "start": 72.74,
+   "end": 78.78
+  },
+  {
+   "id": "place-06",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 6.04,
+   "source": "commons:File:Ojos del Salado looming big on the horizon.jpg",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Ojos del Salado",
+    "data": {
+     "value": "6893",
+     "label": "Ojos del Salado",
+     "note": "the world's highest volcano",
+     "unit": "m",
+     "km_label": "km"
+    },
+    "start": 79.755,
+    "end": 84.82
+   },
+   "scene": "place",
+   "n": 5,
+   "start": 78.78,
+   "end": 84.82,
+   "asset_id": "commons-ojos-del-salado-looming-big-on-the-horizon"
+  },
+  {
+   "id": "place-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.04,
+   "source": "commons:File:Laguna Verde atacama.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Laguna Verde",
+    "data": {
+     "text": "Laguna Verde · ≈ 4,300 m",
+     "sub": "hot springs on the shore",
+     "km_label": "km"
+    },
+    "start": 87.236,
+    "end": 90.86
+   },
+   "scene": "place",
+   "n": 6,
+   "start": 84.82,
+   "end": 90.86,
+   "asset_id": "commons-laguna-verde-atacama"
+  },
+  {
+   "id": "place-08",
+   "type": "stock",
+   "query": "salar",
+   "queries": [
+    "salt flat",
+    "flamingo andes",
+    "volcano",
+    "andes lagoon",
+    "vicuna",
+    "atacama",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.04,
+   "pick": 140469,
+   "scene": "place",
+   "n": 7,
+   "start": 90.86,
+   "end": 96.9
+  },
+  {
+   "id": "place-09",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.04,
+   "source": "commons:File:Laguna Santa Rosa, Parque nacional Nevado Tres Cruces, III Región de Atacama, Chile.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Little oases",
+    "data": {
+     "text": "Wet grass and rushes",
+     "sub": "little oases by the lagoons",
+     "km_label": "km"
+    },
+    "start": 100.736,
+    "end": 102.94
+   },
+   "scene": "place",
+   "n": 8,
+   "start": 96.9,
+   "end": 102.94,
+   "asset_id": "commons-laguna-santa-rosa-parque-nacional-nevado-tres-cruces-iii-reg"
+  },
+  {
+   "id": "find-01",
+   "type": "stock",
+   "query": "ladybug grass",
+   "queries": [
+    "ladybugs",
+    "wetland grass",
+    "andes lagoon",
+    "ladybug leaf",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 4.43,
+   "pick": 39371,
+   "scene": "find",
+   "n": 0,
+   "start": 102.94,
+   "end": 107.37
+  },
+  {
+   "id": "find-02",
+   "type": "stock",
+   "query": "ladybugs",
+   "queries": [
+    "ladybug grass",
+    "wetland grass",
+    "andes lagoon",
+    "ladybug leaf",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 4.43,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "OASIS",
+    "data": {
+     "text": "Project OASIS",
+     "sub": "studies high salt flats and lagoons",
+     "km_label": "km"
+    },
+    "start": 108.74,
+    "end": 111.8
+   },
+   "pick": 120355,
+   "scene": "find",
+   "n": 1,
+   "start": 107.37,
+   "end": 111.8
+  },
+  {
+   "id": "find-03",
+   "type": "stock",
+   "query": "wetland grass",
+   "queries": [
+    "ladybug grass",
+    "ladybugs",
+    "andes lagoon",
+    "ladybug leaf",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 4.43,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Petra Wallem",
+    "data": {
+     "text": "Petra Wallem",
+     "sub": "ecologist · Universidad del Desarrollo",
+     "km_label": "km"
+    },
+    "start": 113.055,
+    "end": 116.23
+   },
+   "pick": 38344,
+   "scene": "find",
+   "n": 2,
+   "start": 111.8,
+   "end": 116.23
+  },
+  {
+   "id": "find-04",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 4.43,
+   "source": "commons:File:Summit view of Salar de Maricunga and Laguna Santa Rosa (4320883334).jpg",
+   "caption": "Salar de Maricunga and Laguna Santa Rosa",
+   "scene": "find",
+   "n": 3,
+   "start": 116.23,
+   "end": 120.66,
+   "asset_id": "commons-summit-view-of-salar-de-maricunga-and-laguna-santa-rosa-4320"
+  },
+  {
+   "id": "find-05",
+   "type": "stock",
+   "query": "ladybug leaf",
+   "queries": [
+    "ladybug grass",
+    "ladybugs",
+    "wetland grass",
+    "andes lagoon",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 4.43,
+   "pick": 119258,
+   "scene": "find",
+   "n": 4,
+   "start": 120.66,
+   "end": 125.09
+  },
+  {
+   "id": "find-06",
+   "type": "stock",
+   "query": "ladybug grass",
+   "queries": [
+    "ladybugs",
+    "wetland grass",
+    "andes lagoon",
+    "ladybug leaf",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 4.43,
+   "pick": 132327,
+   "scene": "find",
+   "n": 5,
+   "start": 125.09,
+   "end": 129.52
+  },
+  {
+   "id": "find-07",
+   "type": "stock",
+   "query": "ladybugs",
+   "queries": [
+    "ladybug grass",
+    "wetland grass",
+    "andes lagoon",
+    "ladybug leaf",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.45,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "pit traps",
+    "data": {
+     "text": "Pitfall traps",
+     "sub": "December 2025 – March 2026",
+     "km_label": "km"
+    },
+    "start": 130.116,
+    "end": 134.97
+   },
+   "pick": 110106,
+   "scene": "find",
+   "n": 6,
+   "start": 129.52,
+   "end": 134.97
+  },
+  {
+   "id": "find-08",
+   "type": "stock",
+   "query": "wetland grass",
+   "queries": [
+    "ladybug grass",
+    "ladybugs",
+    "andes lagoon",
+    "ladybug leaf",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.45,
+   "pick": 127314,
+   "scene": "find",
+   "n": 7,
+   "start": 134.97,
+   "end": 140.42
+  },
+  {
+   "id": "find-09",
+   "type": "stock",
+   "query": "andes lagoon",
+   "queries": [
+    "ladybug grass",
+    "ladybugs",
+    "wetland grass",
+    "ladybug leaf",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.45,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "what do they feed on",
+    "data": {
+     "text": "“So, up there, what do they feed on?”",
+     "sub": "beetle experts · University of Atacama",
+     "km_label": "km"
+    },
+    "start": 144.003,
+    "end": 145.87
+   },
+   "pick": 80021,
+   "scene": "find",
+   "n": 8,
+   "start": 140.42,
+   "end": 145.87
+  },
+  {
+   "id": "new-01",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 5.95,
+   "source": "commons:File:Eriopis connexa 164468668.jpg",
+   "caption": "Eriopis connexa · a relative (no free photo of the new species)",
+   "scene": "new",
+   "n": 0,
+   "start": 145.87,
+   "end": 151.82,
+   "asset_id": "commons-eriopis-connexa-164468668"
+  },
+  {
+   "id": "new-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.95,
+   "source": "commons:File:Laguna Verde scenery (4320935258).jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Eriopis maricunga",
+    "data": {
+     "text": "Eriopis maricunga",
+     "sub": "new species · Alpine Entomology, November 2026",
+     "km_label": "km"
+    },
+    "start": 154.302,
+    "end": 157.77
+   },
+   "scene": "new",
+   "n": 1,
+   "start": 151.82,
+   "end": 157.77,
+   "asset_id": "commons-laguna-verde-scenery-4320935258"
+  },
+  {
+   "id": "new-03",
+   "type": "stock",
+   "query": "ladybug leaf",
+   "queries": [
+    "ladybug macro",
+    "black ladybug",
+    "beetle macro",
+    "ladybug grass",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.95,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Guillermo",
+    "data": {
+     "text": "González · Wallem · de la Fuente · Tello",
+     "sub": "authors of the description",
+     "km_label": "km"
+    },
+    "start": 158.245,
+    "end": 163.72
+   },
+   "pick": 67440,
+   "scene": "new",
+   "n": 2,
+   "start": 157.77,
+   "end": 163.72
+  },
+  {
+   "id": "new-04",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.95,
+   "source": "commons:File:Laguna Santa Rosa reflection (4320855386).jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "black, with yellow spots",
+    "data": {
+     "text": "Black, with yellow spots",
+     "sub": "7 on each wing cover",
+     "km_label": "km"
+    },
+    "start": 164.787,
+    "end": 169.67
+   },
+   "scene": "new",
+   "n": 3,
+   "start": 163.72,
+   "end": 169.67,
+   "asset_id": "commons-laguna-santa-rosa-reflection-4320855386"
+  },
+  {
+   "id": "new-05",
+   "type": "stock",
+   "query": "ladybug grass",
+   "queries": [
+    "ladybug macro",
+    "black ladybug",
+    "ladybug leaf",
+    "beetle macro",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.95,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "two point nine",
+    "data": {
+     "value": "2.9",
+     "label": "the smallest beetles",
+     "note": "the smallest ever recorded in its genus",
+     "unit": "mm",
+     "decimals": 1,
+     "km_label": "km"
+    },
+    "start": 171.208,
+    "end": 175.62
+   },
+   "pick": 40066,
+   "scene": "new",
+   "n": 4,
+   "start": 169.67,
+   "end": 175.62
+  },
+  {
+   "id": "new-06",
+   "type": "stock",
+   "query": "ladybug macro",
+   "queries": [
+    "black ladybug",
+    "ladybug leaf",
+    "beetle macro",
+    "ladybug grass",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.95,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "This ladybug walks",
+    "data": {
+     "text": "Flying wings: short and useless",
+     "sub": "it walks",
+     "km_label": "km"
+    },
+    "start": 180.725,
+    "end": 181.57
+   },
+   "pick": 39439,
+   "scene": "new",
+   "n": 5,
+   "start": 175.62,
+   "end": 181.57
+  },
+  {
+   "id": "new-07",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.95,
+   "source": "commons:File:Laguna Santa Rosa (4320101511).jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "larvae",
+    "data": {
+     "text": "Larvae found",
+     "sub": "it breeds here",
+     "km_label": "km"
+    },
+    "start": 184.334,
+    "end": 187.52
+   },
+   "scene": "new",
+   "n": 6,
+   "start": 181.57,
+   "end": 187.52,
+   "asset_id": "commons-laguna-santa-rosa-4320101511"
+  },
+  {
+   "id": "new-08",
+   "type": "stock",
+   "query": "ladybug leaf",
+   "queries": [
+    "ladybug macro",
+    "black ladybug",
+    "beetle macro",
+    "ladybug grass",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.95,
+   "pick": 41772,
+   "scene": "new",
+   "n": 7,
+   "start": 187.52,
+   "end": 193.47
+  },
+  {
+   "id": "new-09",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 5.93,
+   "source": "nasa:iss069e030011",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "southernmost",
+    "data": {
+     "text": "Southernmost ladybug above 4,000 m",
+     "sub": "in South America",
+     "km_label": "km"
+    },
+    "start": 193.838,
+    "end": 199.4
+   },
+   "scene": "new",
+   "n": 8,
+   "start": 193.47,
+   "end": 199.4,
+   "asset_id": "nasa-iss069e030011"
+  },
+  {
+   "id": "names-01",
+   "type": "stock",
+   "query": "ladybug",
+   "queries": [
+    "ladybird",
+    "seven spot ladybird",
+    "ladybug flower",
+    "ladybug leaf",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.76,
+   "pick": 202098,
+   "scene": "names",
+   "n": 0,
+   "start": 199.4,
+   "end": 205.16
+  },
+  {
+   "id": "names-02",
+   "type": "stock",
+   "query": "ladybird",
+   "queries": [
+    "ladybug",
+    "seven spot ladybird",
+    "ladybug flower",
+    "ladybug leaf",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.76,
+   "pick": 39442,
+   "scene": "names",
+   "n": 1,
+   "start": 205.16,
+   "end": 210.92
+  },
+  {
+   "id": "names-03",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 6.29,
+   "source": "commons:File:Coccinella septempunctata Luc Viatour.JPG",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Our Lady's bird",
+    "data": {
+     "text": "“Our Lady's bird”",
+     "sub": "English, since the Middle Ages",
+     "km_label": "km"
+    },
+    "start": 211.523,
+    "end": 217.21
+   },
+   "scene": "names",
+   "n": 2,
+   "start": 210.92,
+   "end": 217.21,
+   "asset_id": "commons-coccinella-septempunctata-luc-viatour"
+  },
+  {
+   "id": "names-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.29,
+   "source": "commons:File:Siebenpunkt-Marienkäfer (Coccinella septempunctata) auf Blüte im FFH-Gebiet \"Viernheimer Waldheide und angrenzende Flächen\".jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Mary's beetle",
+    "data": {
+     "text": "Marienkäfer",
+     "sub": "German: Mary's beetle",
+     "km_label": "km"
+    },
+    "start": 222.919,
+    "end": 223.5
+   },
+   "scene": "names",
+   "n": 3,
+   "start": 217.21,
+   "end": 223.5,
+   "asset_id": "commons-siebenpunkt-marienk-fer-coccinella-septempunctata-auf-bl-te-"
+  },
+  {
+   "id": "names-05",
+   "type": "stock",
+   "query": "ladybug leaf",
+   "queries": [
+    "ladybug",
+    "ladybird",
+    "seven spot ladybird",
+    "ladybug flower",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.29,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "in argentina",
+    "data": {
+     "text": "Vaquita de San Antonio · Chinita",
+     "sub": "Argentina · Chile",
+     "km_label": "km"
+    },
+    "start": 224.143,
+    "end": 229.79
+   },
+   "pick": 39687,
+   "scene": "names",
+   "n": 4,
+   "start": 223.5,
+   "end": 229.79
+  },
+  {
+   "id": "names-06",
+   "type": "stock",
+   "query": "ladybug",
+   "queries": [
+    "ladybird",
+    "seven spot ladybird",
+    "ladybug flower",
+    "ladybug leaf",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.29,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "God's little cow",
+    "data": {
+     "text": "“God's little cow”",
+     "sub": "Russian",
+     "km_label": "km"
+    },
+    "start": 231.182,
+    "end": 236.08
+   },
+   "pick": 320564,
+   "scene": "names",
+   "n": 5,
+   "start": 229.79,
+   "end": 236.08
+  },
+  {
+   "id": "names-07",
+   "type": "stock",
+   "query": "ladybird",
+   "queries": [
+    "ladybug",
+    "seven spot ladybird",
+    "ladybug flower",
+    "ladybug leaf",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.27,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "orange liquid",
+    "data": {
+     "text": "A drop of orange “milk”",
+     "sub": "from the legs",
+     "km_label": "km"
+    },
+    "start": 237.169,
+    "end": 242.35
+   },
+   "pick": 22956,
+   "scene": "names",
+   "n": 6,
+   "start": 236.08,
+   "end": 242.35
+  },
+  {
+   "id": "colors-01",
+   "type": "stock",
+   "query": "ladybug",
+   "queries": [
+    "ladybug red",
+    "ladybug yellow",
+    "ladybird",
+    "ladybug flower",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.0,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "reflex blood",
+    "data": {
+     "text": "Reflex blood",
+     "sub": "rich in toxic alkaloids",
+     "km_label": "km"
+    },
+    "start": 245.346,
+    "end": 248.35
+   },
+   "pick": 327193,
+   "scene": "colors",
+   "n": 0,
+   "start": 242.35,
+   "end": 248.35
+  },
+  {
+   "id": "colors-02",
+   "type": "stock",
+   "query": "ladybug red",
+   "queries": [
+    "ladybug",
+    "ladybug yellow",
+    "ladybird",
+    "ladybug flower",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.51,
+   "pick": 211056,
+   "scene": "colors",
+   "n": 1,
+   "start": 248.35,
+   "end": 253.86
+  },
+  {
+   "id": "colors-03",
+   "type": "stock",
+   "query": "ladybug yellow",
+   "queries": [
+    "ladybug",
+    "ladybug red",
+    "ladybird",
+    "ladybug flower",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.51,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The colors are a warning",
+    "data": {
+     "text": "Bright colors = a warning",
+     "sub": "“Don't eat me”",
+     "km_label": "km"
+    },
+    "start": 256.365,
+    "end": 259.37
+   },
+   "pick": 25701,
+   "scene": "colors",
+   "n": 2,
+   "start": 253.86,
+   "end": 259.37
+  },
+  {
+   "id": "colors-04",
+   "type": "stock",
+   "query": "ladybird",
+   "queries": [
+    "ladybug",
+    "ladybug red",
+    "ladybug yellow",
+    "ladybug flower",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 4.71,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "almost six thousand",
+    "data": {
+     "value": "6000",
+     "label": "ladybug species",
+     "note": "almost — worldwide",
+     "km_label": "km"
+    },
+    "start": 260.336,
+    "end": 264.08
+   },
+   "pick": 34391,
+   "scene": "colors",
+   "n": 3,
+   "start": 259.37,
+   "end": 264.08
+  },
+  {
+   "id": "colors-05",
+   "type": "stock",
+   "query": "ladybug flower",
+   "queries": [
+    "ladybug",
+    "ladybug red",
+    "ladybug yellow",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 4.7,
+   "pick": 69521,
+   "scene": "colors",
+   "n": 4,
+   "start": 264.08,
+   "end": 268.78
+  },
+  {
+   "id": "dark-01",
+   "type": "stock",
+   "query": "black beetle",
+   "queries": [
+    "ladybug macro",
+    "andes",
+    "mountain sky",
+    "beetle",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 3.89,
+   "pick": 239424,
+   "scene": "dark",
+   "n": 0,
+   "start": 268.78,
+   "end": 272.67
+  },
+  {
+   "id": "dark-02",
+   "type": "stock",
+   "query": "ladybug macro",
+   "queries": [
+    "black beetle",
+    "andes",
+    "mountain sky",
+    "beetle",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 3.89,
+   "pick": 153976,
+   "scene": "dark",
+   "n": 1,
+   "start": 272.67,
+   "end": 276.56
+  },
+  {
+   "id": "dark-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 4.96,
+   "source": "nasa:iss074e0760459",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "these three traits",
+    "data": {
+     "text": "Tiny · short wings · dark",
+     "sub": "typical of high-Andean insects (authors)",
+     "km_label": "km"
+    },
+    "start": 277.163,
+    "end": 281.52
+   },
+   "scene": "dark",
+   "n": 2,
+   "start": 276.56,
+   "end": 281.52,
+   "asset_id": "nasa-iss074e0760459"
+  },
+  {
+   "id": "dark-04",
+   "type": "stock",
+   "query": "mountain sky",
+   "queries": [
+    "black beetle",
+    "ladybug macro",
+    "andes",
+    "beetle",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 4.96,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "ultraviolet",
+    "data": {
+     "text": "Dark body",
+     "sub": "may be linked to strong UV light (authors)",
+     "km_label": "km"
+    },
+    "start": 283.479,
+    "end": 286.48
+   },
+   "pick": 162374,
+   "scene": "dark",
+   "n": 3,
+   "start": 281.52,
+   "end": 286.48
+  },
+  {
+   "id": "dark-05",
+   "type": "stock",
+   "query": "beetle",
+   "queries": [
+    "black beetle",
+    "ladybug macro",
+    "andes",
+    "mountain sky",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 3.72,
+   "pick": 22741,
+   "scene": "dark",
+   "n": 4,
+   "start": 286.48,
+   "end": 290.2
+  },
+  {
+   "id": "dark-06",
+   "type": "stock",
+   "query": "black beetle",
+   "queries": [
+    "ladybug macro",
+    "andes",
+    "mountain sky",
+    "beetle",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 3.72,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Eriopis minima",
+    "data": {
+     "text": "Eriopis minima",
+     "sub": "a relative: same size, wings reduced too",
+     "km_label": "km"
+    },
+    "start": 290.402,
+    "end": 293.92
+   },
+   "pick": 119639,
+   "scene": "dark",
+   "n": 5,
+   "start": 290.2,
+   "end": 293.92
+  },
+  {
+   "id": "dark-07",
+   "type": "stock",
+   "query": "ladybug macro",
+   "queries": [
+    "black beetle",
+    "andes",
+    "mountain sky",
+    "beetle",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 3.71,
+   "pick": 39440,
+   "scene": "dark",
+   "n": 6,
+   "start": 293.92,
+   "end": 297.63
+  },
+  {
+   "id": "hunter-01",
+   "type": "stock",
+   "query": "aphids",
+   "queries": [
+    "ladybug aphids",
+    "ladybug larva",
+    "aphid",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 3.74,
+   "pick": 119637,
+   "scene": "hunter",
+   "n": 0,
+   "start": 297.63,
+   "end": 301.37
+  },
+  {
+   "id": "hunter-02",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.43,
+   "source": "commons:File:Ladybird and aphids.JPG",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "aphids and scale insects",
+    "data": {
+     "text": "Aphids and scale insects",
+     "sub": "small, soft, plant-sucking bugs",
+     "km_label": "km"
+    },
+    "start": 301.973,
+    "end": 306.8
+   },
+   "scene": "hunter",
+   "n": 1,
+   "start": 301.37,
+   "end": 306.8,
+   "asset_id": "commons-ladybird-and-aphids"
+  },
+  {
+   "id": "hunter-03",
+   "type": "stock",
+   "query": "ladybug larva",
+   "queries": [
+    "aphids",
+    "ladybug aphids",
+    "aphid",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.43,
+   "pick": 9368,
+   "scene": "hunter",
+   "n": 2,
+   "start": 306.8,
+   "end": 312.23
+  },
+  {
+   "id": "hunter-04",
+   "type": "stock",
+   "query": "aphid",
+   "queries": [
+    "aphids",
+    "ladybug aphids",
+    "ladybug larva",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.42,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "a hundred aphids",
+    "data": {
+     "value": "100",
+     "label": "aphids a day",
+     "note": "one convergent lady beetle · California",
+     "km_label": "km"
+    },
+    "start": 312.379,
+    "end": 317.65
+   },
+   "pick": 3736,
+   "scene": "hunter",
+   "n": 3,
+   "start": 312.23,
+   "end": 317.65
+  },
+  {
+   "id": "california-01",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.18,
+   "source": "commons:File:View of orange groves near a homestead in Pasadena from Sierra Madre Villa, ca.1890-1910 (CHS-97).jpg",
+   "focus_y": 0.35,
+   "caption": "Orange groves, Pasadena · ca. 1890–1910",
+   "scene": "california",
+   "n": 0,
+   "start": 317.65,
+   "end": 322.83,
+   "asset_id": "commons-view-of-orange-groves-near-a-homestead-in-pasadena-from-sier"
+  },
+  {
+   "id": "california-02",
+   "type": "stock",
+   "query": "oranges",
+   "queries": [
+    "orange tree",
+    "citrus orchard",
+    "orange grove",
+    "citrus",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 7.15,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Between",
+    "data": {
+     "text": "1877–1890: citrus groves ×7",
+     "sub": "southern California",
+     "km_label": "km"
+    },
+    "start": 323.43,
+    "end": 329.98
+   },
+   "pick": 3927,
+   "scene": "california",
+   "n": 1,
+   "start": 322.83,
+   "end": 329.98
+  },
+  {
+   "id": "california-03",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 7.15,
+   "source": "commons:File:Icerya purchasi - amantedarmanin - 4497170.jpeg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "cottony cushion scale",
+    "data": {
+     "text": "Cottony cushion scale",
+     "sub": "Icerya purchasi",
+     "km_label": "km"
+    },
+    "start": 332.444,
+    "end": 337.13
+   },
+   "scene": "california",
+   "n": 2,
+   "start": 329.98,
+   "end": 337.13,
+   "asset_id": "commons-icerya-purchasi-amantedarmanin-4497170"
+  },
+  {
+   "id": "california-04",
+   "type": "video",
+   "source": "veo:citrus_1880s",
+   "dur": 7.15,
+   "veo": {
+    "prompt": "Southern California in the late 1880s, wide sunny valley filled with long rows of young orange trees heavy with orange fruit, dirt roads between the rows, distant dry mountains, a few wooden farm buildings, no people, no text, no logos, documentary style, slow aerial drift forward",
+    "seconds": 7
+   },
+   "scene": "california",
+   "n": 3,
+   "start": 337.13,
+   "end": 344.28,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "california-05",
+   "type": "stock",
+   "query": "citrus",
+   "queries": [
+    "orange tree",
+    "oranges",
+    "citrus orchard",
+    "orange grove",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 7.15,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Albert Koebele",
+    "data": {
+     "text": "Albert Koebele",
+     "sub": "entomologist · to Australia, 1888",
+     "km_label": "km"
+    },
+    "start": 348.364,
+    "end": 351.43
+   },
+   "pick": 88469,
+   "scene": "california",
+   "n": 4,
+   "start": 344.28,
+   "end": 351.43
+  },
+  {
+   "id": "california-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.15,
+   "source": "commons:File:Novius cardinalis 384959276.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "October eighteen",
+    "data": {
+     "text": "October 1888",
+     "sub": "a ladybug eating the scale",
+     "km_label": "km"
+    },
+    "start": 353.943,
+    "end": 358.58
+   },
+   "scene": "california",
+   "n": 5,
+   "start": 351.43,
+   "end": 358.58,
+   "asset_id": "commons-novius-cardinalis-384959276"
+  },
+  {
+   "id": "vedalia-01",
+   "type": "stock",
+   "query": "lady beetle",
+   "queries": [
+    "ladybird beetle",
+    "coccinella",
+    "ladybug wings"
+   ],
+   "dur": 3.07,
+   "pick": 374182,
+   "scene": "vedalia",
+   "n": 0,
+   "start": 358.58,
+   "end": 361.65
+  },
+  {
+   "id": "vedalia-02",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.48,
+   "source": "commons:File:Rodolia cardinalis (Mulsant, 1850).png",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "vedalia beetles",
+    "data": {
+     "text": "Vedalia beetle",
+     "sub": "Rodolia cardinalis · 2.5–4 mm",
+     "km_label": "km"
+    },
+    "start": 362.254,
+    "end": 367.13
+   },
+   "scene": "vedalia",
+   "n": 1,
+   "start": 361.65,
+   "end": 367.13,
+   "asset_id": "commons-rodolia-cardinalis-mulsant-1850"
+  },
+  {
+   "id": "vedalia-03",
+   "type": "stock",
+   "query": "oranges tree",
+   "queries": [
+    "ladybug",
+    "orange tree",
+    "citrus",
+    "ladybug leaf",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.48,
+   "pick": 146198,
+   "scene": "vedalia",
+   "n": 2,
+   "start": 367.13,
+   "end": 372.61
+  },
+  {
+   "id": "vedalia-04",
+   "type": "video",
+   "source": "veo:tent_1889",
+   "dur": 5.48,
+   "veo": {
+    "prompt": "Spring 1889, an orange orchard in Los Angeles, a single orange tree completely covered by a large white canvas tent tied to stakes, neighbouring trees with white cottony insects on the branches, warm morning light, no people, no text, no logos, documentary style, slow camera push-in",
+    "seconds": 6
+   },
+   "overlay": {
+    "template": "lower-third",
+    "cue": "spring of eighteen",
+    "data": {
+     "text": "Spring 1889",
+     "sub": "released under a tent · Los Angeles",
+     "km_label": "km"
+    },
+    "start": 373.385,
+    "end": 378.09
+   },
+   "scene": "vedalia",
+   "n": 3,
+   "start": 372.61,
+   "end": 378.09,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "vedalia-05",
+   "type": "stock",
+   "query": "ladybug leaf",
+   "queries": [
+    "ladybug",
+    "orange tree",
+    "oranges tree",
+    "citrus",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.48,
+   "pick": 82054,
+   "scene": "vedalia",
+   "n": 4,
+   "start": 378.09,
+   "end": 383.57
+  },
+  {
+   "id": "vedalia-06",
+   "type": "stock",
+   "query": "ladybug flying",
+   "queries": [
+    "ladybug wings open",
+    "ladybug takeoff",
+    "ladybird flying"
+   ],
+   "dur": 5.48,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "ten thousand",
+    "data": {
+     "value": "10555",
+     "label": "beetles handed out",
+     "note": "to 208 growers · by June 1889",
+     "km_label": "km"
+    },
+    "start": 383.668,
+    "end": 389.05
+   },
+   "pick": 34392,
+   "scene": "vedalia",
+   "n": 5,
+   "start": 383.57,
+   "end": 389.05
+  },
+  {
+   "id": "vedalia-07",
+   "type": "stock",
+   "query": "orange tree",
+   "queries": [
+    "ladybug",
+    "oranges tree",
+    "citrus",
+    "ladybug leaf",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.48,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "fifteen hundred dollars",
+    "data": {
+     "text": "Total cost ≈ $1,500",
+     "km_label": "km"
+    },
+    "start": 389.366,
+    "end": 394.53
+   },
+   "pick": 74105,
+   "scene": "vedalia",
+   "n": 6,
+   "start": 389.05,
+   "end": 394.53
+  },
+  {
+   "id": "vedalia-08",
+   "type": "stock",
+   "query": "oranges tree",
+   "queries": [
+    "ladybug",
+    "orange tree",
+    "citrus",
+    "ladybug leaf",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.48,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "eating each other",
+    "data": {
+     "text": "Autumn 1889",
+     "sub": "pests kept alive to feed the beetles",
+     "km_label": "km"
+    },
+    "start": 399.089,
+    "end": 400.01
+   },
+   "pick": 146013,
+   "scene": "vedalia",
+   "n": 7,
+   "start": 394.53,
+   "end": 400.01
+  },
+  {
+   "id": "vedalia-09",
+   "type": "stock",
+   "query": "orange orchard",
+   "queries": [
+    "orange tree fruit",
+    "citrus grove",
+    "orange plantation",
+    "tangerine tree"
+   ],
+   "dur": 5.48,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Rachel Carson",
+    "data": {
+     "text": "“The world's most successful experiment in biological control”",
+     "sub": "Rachel Carson, 1962",
+     "km_label": "km"
+    },
+    "start": 401.736,
+    "end": 405.49
+   },
+   "pick": 16173,
+   "scene": "vedalia",
+   "n": 8,
+   "start": 400.01,
+   "end": 405.49
+  },
+  {
+   "id": "vedalia-10",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.46,
+   "source": "commons:File:Icerya purchasi 1.JPG",
+   "caption": "cottony cushion scale",
+   "scene": "vedalia",
+   "n": 9,
+   "start": 405.49,
+   "end": 410.95,
+   "asset_id": "commons-icerya-purchasi-1"
+  },
+  {
+   "id": "mountains-01",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 5.03,
+   "source": "commons:File:Foothills of the Sierra Nevada Mountains, California (10753728716).jpg",
+   "scene": "mountains",
+   "n": 0,
+   "start": 410.95,
+   "end": 415.98,
+   "asset_id": "commons-foothills-of-the-sierra-nevada-mountains-california-10753728"
+  },
+  {
+   "id": "mountains-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.03,
+   "source": "commons:File:The Road Less Traveled, Sierra Nevada Foothills 2015 (27656423916).jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Sierra Nevada",
+    "data": {
+     "text": "Winter in the Sierra Nevada foothills",
+     "sub": "convergent lady beetles",
+     "km_label": "km"
+    },
+    "start": 417.834,
+    "end": 421.01
+   },
+   "scene": "mountains",
+   "n": 1,
+   "start": 415.98,
+   "end": 421.01,
+   "asset_id": "commons-the-road-less-traveled-sierra-nevada-foothills-2015-27656423"
+  },
+  {
+   "id": "mountains-03",
+   "type": "stock",
+   "query": "ladybugs",
+   "queries": [
+    "sierra nevada",
+    "mountain foothills",
+    "roses garden",
+    "rose aphids",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.03,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "vacuum",
+    "data": {
+     "text": "Collected with portable vacuums",
+     "sub": "and sold to gardeners",
+     "km_label": "km"
+    },
+    "start": 421.703,
+    "end": 426.04
+   },
+   "pick": 203712,
+   "scene": "mountains",
+   "n": 2,
+   "start": 421.01,
+   "end": 426.04
+  },
+  {
+   "id": "mountains-04",
+   "type": "stock",
+   "query": "roses garden",
+   "queries": [
+    "sierra nevada",
+    "mountain foothills",
+    "ladybugs",
+    "rose aphids",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 5.03,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "fly away",
+    "data": {
+     "text": "Most fly away in 1–2 days",
+     "sub": "even with plenty of aphids",
+     "km_label": "km"
+    },
+    "start": 428.089,
+    "end": 431.07
+   },
+   "pick": 130963,
+   "scene": "mountains",
+   "n": 3,
+   "start": 426.04,
+   "end": 431.07
+  },
+  {
+   "id": "mountains-05",
+   "type": "stock",
+   "query": "rose aphids",
+   "queries": [
+    "sierra nevada",
+    "mountain foothills",
+    "ladybugs",
+    "roses garden",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 4.51,
+   "pick": 59683,
+   "scene": "mountains",
+   "n": 4,
+   "start": 431.07,
+   "end": 435.58
+  },
+  {
+   "id": "mountains-06",
+   "type": "stock",
+   "query": "sierra nevada",
+   "queries": [
+    "mountain foothills",
+    "ladybugs",
+    "roses garden",
+    "rose aphids",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 4.51,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "fifteen hundred beetles",
+    "data": {
+     "value": "1500",
+     "label": "beetles per rose bush",
+     "note": "released every 1–2 weeks",
+     "km_label": "km"
+    },
+    "start": 437.115,
+    "end": 440.09
+   },
+   "pick": 132106,
+   "scene": "mountains",
+   "n": 5,
+   "start": 435.58,
+   "end": 440.09
+  },
+  {
+   "id": "mountains-07",
+   "type": "stock",
+   "query": "mountain foothills",
+   "queries": [
+    "sierra nevada",
+    "ladybugs",
+    "roses garden",
+    "rose aphids",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 4.17,
+   "pick": 135489,
+   "scene": "mountains",
+   "n": 6,
+   "start": 440.09,
+   "end": 444.26
+  },
+  {
+   "id": "mountains-08",
+   "type": "stock",
+   "query": "ladybugs",
+   "queries": [
+    "sierra nevada",
+    "mountain foothills",
+    "roses garden",
+    "rose aphids",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.29,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "grizzly",
+    "data": {
+     "text": "Wyoming",
+     "sub": "grizzly droppings full of lady beetle shells",
+     "km_label": "km"
+    },
+    "start": 444.886,
+    "end": 450.55
+   },
+   "pick": 134057,
+   "scene": "mountains",
+   "n": 7,
+   "start": 444.26,
+   "end": 450.55
+  },
+  {
+   "id": "threat-01",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.45,
+   "source": "commons:File:Laguna Verde scenery (4320925682).jpg",
+   "scene": "threat",
+   "n": 0,
+   "start": 450.55,
+   "end": 456.0,
+   "asset_id": "commons-laguna-verde-scenery-4320925682"
+  },
+  {
+   "id": "threat-02",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.86,
+   "source": "commons:File:Laguna Santa Rosa (4320826816).jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "five square kilometers",
+    "data": {
+     "text": "≈ 5 km² known",
+     "sub": "sites ≈ 100 km apart",
+     "km_label": "km"
+    },
+    "start": 456.601,
+    "end": 462.86
+   },
+   "scene": "threat",
+   "n": 1,
+   "start": 456.0,
+   "end": 462.86,
+   "asset_id": "commons-laguna-santa-rosa-4320826816"
+  },
+  {
+   "id": "threat-03",
+   "type": "stock",
+   "query": "wetland",
+   "queries": [
+    "salt flat",
+    "andes lagoon",
+    "andes",
+    "salar",
+    "ladybug",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "mountains",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.86,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "water extraction",
+    "data": {
+     "text": "Main threat: water extraction for mining",
+     "sub": "the authors",
+     "km_label": "km"
+    },
+    "start": 465.587,
+    "end": 469.72
+   },
+   "pick": 204990,
+   "scene": "threat",
+   "n": 2,
+   "start": 462.86,
+   "end": 469.72
+  },
+  {
+   "id": "threat-04",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 6.87,
+   "source": "commons:File:Laguna Santa Rosa reflection (4320121791).jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "data deficient",
+    "data": {
+     "text": "Proposed status: Data Deficient",
+     "sub": "could qualify as Endangered",
+     "km_label": "km"
+    },
+    "start": 473.455,
+    "end": 476.59
+   },
+   "scene": "threat",
+   "n": 3,
+   "start": 469.72,
+   "end": 476.59,
+   "asset_id": "commons-laguna-santa-rosa-reflection-4320121791"
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "ladybug grass",
+   "queries": [
+    "ladybug sunset",
+    "andes sunset",
+    "ladybug",
+    "ladybug macro",
+    "ladybird",
+    "insect macro",
+    "leaf macro",
+    "grass",
+    "andes",
+    "mountains",
+    "salt flat",
+    "lagoon",
+    "flower"
+   ],
+   "dur": 6.85,
+   "pick": 158543,
+   "scene": "finale",
+   "n": 0,
+   "start": 476.59,
+   "end": 483.44
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "ladybug sky",
+   "queries": [
+    "ladybug top of grass",
+    "ladybug flower macro",
+    "ladybird macro"
+   ],
+   "dur": 6.85,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "mountain specialist",
+    "data": {
+     "text": "A mountain specialist",
+     "sub": "tiny · dark · wingless",
+     "km_label": "km"
+    },
+    "start": 483.888,
+    "end": 490.29
+   },
+   "pick": 23595,
+   "scene": "finale",
+   "n": 1,
+   "start": 483.44,
+   "end": 490.29
+  },
+  {
+   "id": "finale-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.85,
+   "source": "commons:File:Laguna Santa Rosa.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "open question",
+    "data": {
+     "text": "Diet: still unknown",
+     "km_label": "km"
+    },
+    "start": 496.334,
+    "end": 497.14
+   },
+   "scene": "finale",
+   "n": 2,
+   "start": 490.29,
+   "end": 497.14,
+   "asset_id": "commons-laguna-santa-rosa"
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "andes mountains sunset",
+   "queries": [
+    "altiplano",
+    "andes landscape",
+    "patagonia mountains"
+   ],
+   "dur": 6.85,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Petra Wallem",
+    "data": {
+     "text": "“We are still far from knowing all the species that live on Earth”",
+     "sub": "Petra Wallem",
+     "km_label": "km"
+    },
+    "start": 500.122,
+    "end": 503.99
+   },
+   "pick": 116579,
+   "scene": "finale",
+   "n": 3,
+   "start": 497.14,
+   "end": 503.99
+  },
+  {
+   "id": "finale-05",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.85,
+   "source": "commons:File:Eriopis connexa 165685667.jpg",
+   "caption": "Eriopis connexa · a relative",
+   "scene": "finale",
+   "n": 4,
+   "start": 503.99,
+   "end": 510.84,
+   "asset_id": "commons-eriopis-connexa-165685667"
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "ladybug dew",
+   "queries": [
+    "ladybug morning",
+    "ladybug plant",
+    "ladybird leaf"
+   ],
+   "dur": 6.85,
+   "pick": 211379,
+   "scene": "finale",
+   "n": 5,
+   "start": 510.84,
+   "end": 517.69
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "ladybug walking leaf",
+   "queries": [
+    "ladybug crawling",
+    "ladybird crawling",
+    "ladybug on hand plant"
+   ],
+   "dur": 6.84,
+   "pick": 67439,
+   "scene": "finale",
+   "n": 6,
+   "start": 517.69,
+   "end": 524.53
+  }
+ ],
+ "assets": {}
+}
