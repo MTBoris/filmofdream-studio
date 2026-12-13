@@ -131,13 +131,13 @@ def mmss(t):
     return f"{int(t // 60)}:{int(t % 60):02d}"
 
 
-def report(diffs, nref, audio, model):
+def report(diffs, nref, audio, model, language="ru"):
     minor = [d for d in diffs if d.get("minor")]
     diffs = [d for d in diffs if not d.get("minor")]
     pri = [d for d in diffs if d["flags"]]
     rest = [d for d in diffs if not d["flags"]]
     L = ["# ASR check: what the recogniser heard vs narration.txt", "",
-         f"Audio `{audio}`, faster-whisper `{model}`, ru. {nref} words compared (numbers and punctuation ignored); "
+         f"Audio `{audio}`, faster-whisper `{model}`, {language}. {nref} words compared (numbers and punctuation ignored); "
          f"**{len(diffs)} differences** to listen to, {len(pri)} of them in names / stress-marked words / homographs.", "",
          "Recognition shows wrong words and mangled names, **not stress**: рóга / рогá look the same in text. "
          "A difference is a place to LISTEN to, not always an error (Whisper also mishears).", ""]
@@ -174,7 +174,7 @@ def main(argv):
     hyp = transcribe(audio, model, lang.settings(ep)["whisper"])
     diffs, nref = align(narration_words(ep), hyp)
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
-    open(out, "w", encoding="utf-8").write(report(diffs, nref, audio, model))
+    open(out, "w", encoding="utf-8").write(report(diffs, nref, audio, model, lang.settings(ep)["whisper"]))
     if js:
         json.dump({"heard": [w for w, _ in hyp], "diffs": diffs}, open(js, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     real = [d for d in diffs if not d["minor"]]
