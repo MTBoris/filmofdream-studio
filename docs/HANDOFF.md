@@ -1,5 +1,24 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 017-en (English remake of 017 «Bella and the leatherbacks of Ecuador») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/UKdoOn3754w** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/017-leatherback-bella-en`.
+  Title: «The Largest Turtle on Earth Showed Up Where No One Expected It. Scientists Want to Know Why». Uploaded by `upload-built.yml`
+  (run 49071503133) from the reviewed build run **49068191071** (exactly the reviewed file). **Length 8:18** (1361 words,
+  en-US-AndrewNeural). Russian 017 (https://youtu.be/oQgC3xDL2_c) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 017 fact table (no new facts; imperial units added where
+  NOAA/NPS give them; Alava's «new hope» as reported speech, no direct quotes). Stronger hook («…the largest turtle on Earth is about to
+  lose a fight. Not to a predator. To a row of lamps.»). First narration put subscribe #1 at 1:04 → hook trimmed (PR #178); now the
+  sentence starts ≈0:45, word «subscribe» at 0:49; #2 at 8:11.
+- Pictures: same reviewed picks and Commons photos, both cached reconstructions (**$0 new Omni Flash spending**, labelled RECONSTRUCTION);
+  captions/overlays/map labels translated, cues re-anchored, `sb_retime.py` (PR #179). Azure merges «January 2026» and «Las Baulas National
+  Park» into one word each, so those cues are «Crucita beach» (overlay moved from hook-01 to hook-02) and «Costa Rica»; «three leatherbacks»
+  for the Panama overlay. One build, no fixes needed.
+- Review (frame sheets every 2 s): no Cyrillic in any frame, in shots.json, in the description or on the thumbnail («134 OF 146» + «why here?»);
+  no people, no logos. Known small things are the same as in the Russian 017 (stock turtles are green/hawksbill, not leatherbacks: 0:08–0:12,
+  0:50, 5:48 hatchling pile; a pier at night under «A lamp brighter than the sea» 4:04; other coasts in the Ecuador/why scenes; count-up overlays
+  2/4 → 3/4, 112 → 134). ASR: Crucita → «crisita/cressida», Baulas → «balas», Chelonian → «colonial» — please listen; the rest are numbers.
+- Remakes status: 012, 013, 014, 015, 016, 017 done; next by the order: 011, 010, 009, 008 … 001.
+
 ## Episode 016-en (English remake of 016 «dragon mollusc and the dracosphera») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/ubJf4j5hWIY** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/016-dragon-mollusc-en`.
   Title: «Scientists Found a "Dragon" in Deep-Sea Mud. Its Cells Hide Spheres Wrapped in 20+ Layers». Uploaded by `upload-built.yml`
