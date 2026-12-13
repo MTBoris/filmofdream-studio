@@ -642,10 +642,23 @@ def cmd_fetch(sb_path, stockdir):
     if errs:
         sys.exit("STORYBOARD ERROR:\n" + "\n".join(dict.fromkeys(errs)))
     os.makedirs(stockdir, exist_ok=True)
+    bad_picks, got = [], {}   # report every refused pick at once (one rebuild instead of one per clip; 013-en had two in a row)
+    for s in stock_shots(sb):
+        pid = sb2.pick_id(s["pick"])
+        hits = got[pid] = [slim(h) for h in api({"id": pid})]
+        if not hits:
+            bad_picks.append(f"{s['id']}: Pixabay has no clip {pid}")
+        elif pid in blocklist():
+            bad_picks.append(f"{s['id']}: pix:{pid} is on the blocklist ({blocklist()[pid]})")
+        elif [b for b in BAD if b in hits[0].get("tags", "").lower()]:
+            bad = [b for b in BAD if b in hits[0].get("tags", "").lower()]
+            bad_picks.append(f"{s['id']}: pix:{pid} is tagged {', '.join(bad)} (AI/CGI stock is not allowed)")
+    if bad_picks:
+        sys.exit("PICK ANOTHER CLIP:\n" + "\n".join(bad_picks))
     sources = {}
     for s in stock_shots(sb):
         pid = sb2.pick_id(s["pick"])
-        hits = [slim(h) for h in api({"id": pid})]
+        hits = got[pid]
         if not hits:
             sys.exit(f"{s['id']}: Pixabay has no clip {pid}")
         h = hits[0]
