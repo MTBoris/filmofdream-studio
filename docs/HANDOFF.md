@@ -1,5 +1,51 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## English remakes 001–017 — ALL DONE (scheduled task «English remakes» switched off, 2026-12-13)
+All 17 Russian episodes have an English version uploaded UNLISTED (category 24). Public status / schedule — only Boris.
+The scheduled task «Film of Dream: English remakes of Russian episodes 001–017» was disabled after 001-en (its job is finished).
+
+| Ep | English title | Length | Link |
+|---|---|---|---|
+| 001 | This Island Was on Every Map for 136 Years. Then Scientists Sailed There | 8:20 | https://youtu.be/hANkQeaYbn8 |
+| 002 | This Lake “Turns Birds to Stone”. The Truth About Lake Natron Is Even Stranger | 8:15 | https://youtu.be/h_I-n-MWSyA |
+| 003 | Fishermen Pulled a Lump of Swamp From the North Sea. Inside Was a Lost Country | 8:30 | https://youtu.be/Wceq1fQgOsg |
+| 004 | A Dog Guarded His Master's Grave for 14 Years. Or Was It a Clever Business Trick? | 8:25 | https://youtu.be/CafPkt4ADNk |
+| 005 | Strange Lights Have Haunted a Norwegian Valley for 40 Years. Radar Saw What People Couldn't | 8:31 | https://youtu.be/uf4a-CX51dY |
+| 006 | Scientists Filmed Sleeping Spiders at Night. They Seem to Have REM Sleep, Like Us | 8:32 | https://youtu.be/7lx77ogT7aA |
+| 007 | Betelgeuse Went Dark in 2019. Then Astronomers Found Its Hidden Companion | 8:43 | https://youtu.be/4AJ0PCqsBxM |
+| 008 | Kublai Khan's Lost Invasion Fleet Is Still on the Seabed. Inside One Ship: His Soldiers' Dice | 8:38 | https://youtu.be/58otLdwoed0 |
+| 009 | Scientists Found Traces of Blood in a 115-Million-Year-Old Dinosaur Bone. Not Everyone Believes It | 8:27 | https://youtu.be/0oL2ep0e8o4 |
+| 010 | The Only Tree for 250 Miles in the Sahara. It Survived 300 Years — Until a Truck Hit It | 8:17 | https://youtu.be/NLdtaMZimI8 |
+| 011 | This Fish Hatched in 1891. It's Still Swimming in a Montana River | 8:29 | https://youtu.be/faRyRRYFZew |
+| 012 | These Birds Have Never Seen a Rattlesnake. So Why Won't They Touch One? | 8:19 | https://youtu.be/j5X4i_1edq8 |
+| 013 | Scientists Turned On UV Lights in the Atacama at Night. One Glow Was a New Species | 8:22 | https://youtu.be/LJFuLCZdgRU |
+| 014 | 42,000 Years Ago, People Took Live Wallabies Across the Sea. Scientists Still Argue Why | 8:44 | https://youtu.be/Z2OMQkwbyCY |
+| 015 | Two Gorilla Sisters Built a "Living Ladder". Scientists Say It's Real Teamwork | 8:21 | https://youtu.be/XRf2h47XHZI |
+| 016 | Scientists Found a "Dragon" in Deep-Sea Mud. Its Cells Hide Spheres Wrapped in 20+ Layers | 8:42 | https://youtu.be/ubJf4j5hWIY |
+| 017 | The Largest Turtle on Earth Showed Up Where No One Expected It. Scientists Want to Know Why | 8:18 | https://youtu.be/UKdoOn3754w |
+
+## Episode 001-en (English remake of 001 «Sandy Island») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/hANkQeaYbn8** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/001-sandy-island-en`.
+  Title: «This Island Was on Every Map for 136 Years. Then Scientists Sailed There». Uploaded by `upload-built.yml` (run 49142795175)
+  from the reviewed build run **49136960379** (exactly the reviewed file). **Length 8:20** (1390 words, en-US-AndrewNeural).
+  Russian 001 (https://youtu.be/pNddJ0PfYSw) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts; re-checked 2026-12-13 against Seton et al. (Eos 2013), Boating NZ
+  and Live Science (added to the sources; see `script.md` header). Subscribe #1 added after the hook question (Russian 001 had only the
+  final call): word «subscribe» at 0:46 (sentence starts ≈0:42); #2 at 8:14.
+- Pictures: the pilot storyboard still builds with produce3 (the Russian build's `build/picked.json` = storyboard + picks), so no new
+  storyboard was needed; overlays/map labels translated, `sb_retime.py`. The 6 ChatGPT reconstruction images (whaler, logbook, 1908 chart,
+  sextant/chronometer, Agloe map, Bermeja chart) copied as JPEG into `assets/`, labelled RECONSTRUCTION; description has the AI line;
+  upload sends `containsSyntheticMedia: true`. **$0** new spending. New thumbnail by code (wave + «IT ISN'T THERE», badge «136 years on maps»).
+- Build 1 stopped at `stock2 fetch`: voyage-05 **pix:89614 is tagged «cgi»** → pix:129169. Review 1 (frame sheets) replaced 5 clips from the
+  2026-11 pilot autopick: finale-04 pix:167889 (couple with smoke flares, faces) → pix:8011; pumice-scale-01 pix:126908 (coastal village) →
+  pix:10715; news-01 pix:258202 (palm beach, contradicts «no palm trees») → pix:152835; digital-02 pix:240014 (swans) → pix:29829;
+  timeline-removed-02 pix:65504 (cliff with waterfall) → pix:234450. **The Russian 001 still has all six of these clips** (≈4:20, 7:00,
+  7:55, 4:30, 3:15, 2:50 there) — Boris may want to know.
+- Review (frame sheets every 2 s, build 2): no Cyrillic in any frame, in shots.json, in the description or on the thumbnail. Known small
+  things: «DOUBTFUL / EXISTENCE» and «AND BREAKERS · … / Sandy islets» read label-first (template puts the label above the value); rocks with
+  shells under the Bampton Reefs map (6:34); a dark coast with islets at 5:32; the Lake Natron teaser map is mostly a pale land card.
+  ASR: Agloe → «aglo», Bermeja → «bermagia», Havre → «haver» — please listen; the rest are numbers.
+
 ## Episode 002-en (English remake of 002 «Lake Natron») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/h_I-n-MWSyA** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/002-lake-natron-en`.
   Title: «This Lake “Turns Birds to Stone”. The Truth About Lake Natron Is Even Stranger». Uploaded by `upload-built.yml`
