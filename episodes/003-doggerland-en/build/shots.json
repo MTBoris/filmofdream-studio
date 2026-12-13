@@ -1,0 +1,2544 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "stock",
+   "query": "night sea",
+   "queries": [
+    "dark sea",
+    "stormy sea",
+    "sea waves",
+    "north sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 4.89,
+   "grade": {
+    "saturation": 0.45,
+    "cool": 0.08
+   },
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "In nineteen thirty-one",
+    "data": {
+     "value": 1931,
+     "label": "North Sea",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 0.633,
+    "end": 4.89
+   },
+   "pick": 16160,
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 4.89
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "dark sea",
+   "queries": [
+    "night sea",
+    "stormy sea",
+    "sea waves",
+    "north sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 4.89,
+   "grade": {
+    "saturation": 0.45,
+    "cool": 0.08
+   },
+   "pick": 304019,
+   "scene": "hook",
+   "n": 1,
+   "start": 4.89,
+   "end": 9.78
+  },
+  {
+   "id": "hook_find-01",
+   "type": "stock",
+   "query": "trawler",
+   "queries": [
+    "night sea",
+    "moor",
+    "dark water",
+    "deer antlers",
+    "stag",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 2.5,
+   "vessels": true,
+   "pick": 62377,
+   "scene": "hook_find",
+   "n": 0,
+   "start": 9.78,
+   "end": 12.28
+  },
+  {
+   "id": "hook_find-02",
+   "type": "stock",
+   "query": "night sea",
+   "queries": [
+    "trawler",
+    "moor",
+    "dark water",
+    "deer antlers",
+    "stag",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 4.32,
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "About twenty-five miles",
+    "data": {
+     "title": "Trawler Colinda · 1931",
+     "center": [
+      53.0,
+      1.9
+     ],
+     "span_km": 420,
+     "marker": {
+      "lat": 53.167,
+      "lon": 2.0,
+      "label": "find site"
+     },
+     "areas": [
+      {
+       "lat": 52.62,
+       "lon": 0.75,
+       "label": "NORFOLK",
+       "size": 26
+      }
+     ],
+     "note": "≈25 miles offshore · Leman and Ower Banks",
+     "land_grid": "north_sea",
+     "km_label": "km"
+    },
+    "start": 12.28,
+    "end": 16.6
+   },
+   "pick": 212057,
+   "scene": "hook_find",
+   "n": 1,
+   "start": 12.28,
+   "end": 16.6
+  },
+  {
+   "id": "hook_find-03",
+   "type": "stock",
+   "query": "moor",
+   "queries": [
+    "trawler",
+    "night sea",
+    "dark water",
+    "deer antlers",
+    "stag",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 4.21,
+   "vessels": true,
+   "pick": 16006,
+   "scene": "hook_find",
+   "n": 2,
+   "start": 16.6,
+   "end": 20.81
+  },
+  {
+   "id": "hook_find-04",
+   "type": "stock",
+   "query": "dark water",
+   "queries": [
+    "trawler",
+    "night sea",
+    "moor",
+    "deer antlers",
+    "stag",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 4.6,
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "a hundred and twenty feet",
+    "data": {
+     "value": "≈120",
+     "label": "depth",
+     "unit": "ft",
+     "km_label": "km"
+    },
+    "start": 22.404,
+    "end": 25.41
+   },
+   "pick": 244839,
+   "scene": "hook_find",
+   "n": 3,
+   "start": 20.81,
+   "end": 25.41
+  },
+  {
+   "id": "hook_find-05",
+   "type": "stock",
+   "query": "deer antlers",
+   "queries": [
+    "trawler",
+    "night sea",
+    "moor",
+    "dark water",
+    "stag",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 3.81,
+   "vessels": true,
+   "pick": 141551,
+   "scene": "hook_find",
+   "n": 4,
+   "start": 25.41,
+   "end": 29.22
+  },
+  {
+   "id": "hook_find-06",
+   "type": "stock",
+   "query": "stag",
+   "queries": [
+    "trawler",
+    "night sea",
+    "moor",
+    "dark water",
+    "deer antlers",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 3.18,
+   "vessels": true,
+   "pick": 13023,
+   "scene": "hook_find",
+   "n": 5,
+   "start": 29.22,
+   "end": 32.4
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "sea horizon",
+   "queries": [
+    "grey sea",
+    "cloudy sea",
+    "sea waves",
+    "north sea",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.24,
+   "pick": 21175,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 32.4,
+   "end": 37.64
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "grey sea",
+   "queries": [
+    "sea horizon",
+    "cloudy sea",
+    "sea waves",
+    "north sea",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.24,
+   "pick": 349220,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 37.64,
+   "end": 42.88
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "cloudy sea",
+   "queries": [
+    "sea horizon",
+    "grey sea",
+    "sea waves",
+    "north sea",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.24,
+   "pick": 87211,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 42.88,
+   "end": 48.12
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "sea waves",
+   "queries": [
+    "sea horizon",
+    "grey sea",
+    "cloudy sea",
+    "north sea",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.24,
+   "pick": 22183,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 48.12,
+   "end": 53.36
+  },
+  {
+   "id": "hook_question-05",
+   "type": "stock",
+   "query": "north sea",
+   "queries": [
+    "sea horizon",
+    "grey sea",
+    "cloudy sea",
+    "sea waves",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.28,
+   "pick": 378035,
+   "scene": "hook_question",
+   "n": 4,
+   "start": 53.36,
+   "end": 58.64
+  },
+  {
+   "id": "dating-01",
+   "type": "stock",
+   "query": "bog",
+   "queries": [
+    "reeds",
+    "marsh",
+    "swamp",
+    "moss bog",
+    "peat",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 2.5,
+   "pick": 143858,
+   "scene": "dating",
+   "n": 0,
+   "start": 58.64,
+   "end": 61.14
+  },
+  {
+   "id": "dating-02",
+   "type": "stock",
+   "query": "reeds",
+   "queries": [
+    "bog",
+    "marsh",
+    "swamp",
+    "moss bog",
+    "peat",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.23,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "as Mesolithic",
+    "data": {
+     "text": "Mesolithic",
+     "sub": "10,000–4,000 B.C.",
+     "km_label": "km"
+    },
+    "start": 61.285,
+    "end": 67.37
+   },
+   "pick": 7149,
+   "scene": "dating",
+   "n": 1,
+   "start": 61.14,
+   "end": 67.37
+  },
+  {
+   "id": "dating-03",
+   "type": "stock",
+   "query": "marsh",
+   "queries": [
+    "bog",
+    "reeds",
+    "swamp",
+    "moss bog",
+    "peat",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.09,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "studied the pollen",
+    "data": {
+     "text": "Pollen from the peat",
+     "sub": "freshwater, not marine",
+     "km_label": "km"
+    },
+    "start": 69.461,
+    "end": 72.46
+   },
+   "pick": 111631,
+   "scene": "dating",
+   "n": 2,
+   "start": 67.37,
+   "end": 72.46
+  },
+  {
+   "id": "dating-04",
+   "type": "stock",
+   "query": "swamp",
+   "queries": [
+    "bog",
+    "reeds",
+    "marsh",
+    "moss bog",
+    "peat",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 4.88,
+   "pick": 216720,
+   "scene": "dating",
+   "n": 3,
+   "start": 72.46,
+   "end": 77.34
+  },
+  {
+   "id": "dating-05",
+   "type": "stock",
+   "query": "moss bog",
+   "queries": [
+    "bog",
+    "reeds",
+    "marsh",
+    "swamp",
+    "peat",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 4.99,
+   "pick": 81358,
+   "scene": "dating",
+   "n": 4,
+   "start": 77.34,
+   "end": 82.33
+  },
+  {
+   "id": "ice_age-01",
+   "type": "stock",
+   "query": "glacier",
+   "queries": [
+    "ice",
+    "tundra",
+    "iceberg",
+    "snow landscape",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.72,
+   "pick": 385077,
+   "scene": "ice_age",
+   "n": 0,
+   "start": 82.33,
+   "end": 89.05
+  },
+  {
+   "id": "ice_age-02",
+   "type": "stock",
+   "query": "ice",
+   "queries": [
+    "glacier",
+    "tundra",
+    "iceberg",
+    "snow landscape",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.72,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "more than a hundred meters",
+    "data": {
+     "value": "100+",
+     "label": "sea level lower than today",
+     "unit": "m",
+     "km_label": "km"
+    },
+    "start": 90.472,
+    "end": 95.77
+   },
+   "pick": 21,
+   "scene": "ice_age",
+   "n": 1,
+   "start": 89.05,
+   "end": 95.77
+  },
+  {
+   "id": "ice_age-03",
+   "type": "stock",
+   "query": "tundra",
+   "queries": [
+    "glacier",
+    "ice",
+    "iceberg",
+    "snow landscape",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.71,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Dry land connected",
+    "data": {
+     "title": "≈20,000 years ago",
+     "center": [
+      54.0,
+      3.0
+     ],
+     "span_km": 900,
+     "paleo": {
+      "grid": "north_sea",
+      "sea_level": -120
+     },
+     "note": "simplified reconstruction · GEBCO depths",
+     "areas": [
+      {
+       "lat": 53.9,
+       "lon": 3.2,
+       "label": "LAND",
+       "size": 30
+      }
+     ],
+     "land_grid": "north_sea",
+     "km_label": "km"
+    },
+    "start": 99.13,
+    "end": 102.48
+   },
+   "pick": 5737,
+   "scene": "ice_age",
+   "n": 2,
+   "start": 95.77,
+   "end": 102.48
+  },
+  {
+   "id": "locator-01",
+   "type": "stock",
+   "query": "sea aerial",
+   "queries": [
+    "north sea",
+    "grey sea",
+    "sea waves",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.75,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "That land stretched",
+    "data": {
+     "title": "Doggerland",
+     "center": [
+      54.0,
+      3.6
+     ],
+     "span_km": 900,
+     "paleo": {
+      "grid": "north_sea",
+      "sea_level": -45
+     },
+     "note": "simplified reconstruction · ≈10,000 years ago",
+     "areas": [
+      {
+       "lat": 52.6,
+       "lon": -1.2,
+       "label": "ENGLAND",
+       "size": 26
+      },
+      {
+       "lat": 52.25,
+       "lon": 5.6,
+       "label": "NETHERLANDS",
+       "size": 24
+      },
+      {
+       "lat": 52.9,
+       "lon": 8.9,
+       "label": "GERMANY",
+       "size": 24
+      },
+      {
+       "lat": 56.2,
+       "lon": 9.2,
+       "label": "JUTLAND",
+       "size": 22
+      },
+      {
+       "lat": 53.65,
+       "lon": 3.3,
+       "label": "DOGGERLAND",
+       "size": 34
+      }
+     ],
+     "land_grid": "north_sea",
+     "km_label": "km"
+    },
+    "start": 102.515,
+    "end": 108.23
+   },
+   "pick": 24216,
+   "scene": "locator",
+   "n": 0,
+   "start": 102.48,
+   "end": 108.23
+  },
+  {
+   "id": "locator-02",
+   "type": "stock",
+   "query": "north sea",
+   "queries": [
+    "sea aerial",
+    "grey sea",
+    "sea waves",
+    "stormy sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.76,
+   "pick": 144266,
+   "scene": "locator",
+   "n": 1,
+   "start": 108.23,
+   "end": 113.99
+  },
+  {
+   "id": "name-01",
+   "type": "stock",
+   "query": "sea aerial",
+   "queries": [
+    "sandbank",
+    "waves aerial",
+    "shoal",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.72,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "British archaeologist",
+    "data": {
+     "text": "Bryony Coles · 1998",
+     "sub": "archaeologist who named Doggerland",
+     "km_label": "km"
+    },
+    "start": 116.239,
+    "end": 120.71
+   },
+   "pick": 111263,
+   "scene": "name",
+   "n": 0,
+   "start": 113.99,
+   "end": 120.71
+  },
+  {
+   "id": "name-02",
+   "type": "stock",
+   "query": "sandbank",
+   "queries": [
+    "sea aerial",
+    "waves aerial",
+    "shoal",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.72,
+   "pick": 133834,
+   "scene": "name",
+   "n": 1,
+   "start": 120.71,
+   "end": 127.43
+  },
+  {
+   "id": "name-03",
+   "type": "stock",
+   "query": "waves aerial",
+   "queries": [
+    "sea aerial",
+    "sandbank",
+    "shoal",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.73,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "lies about sixty miles",
+    "data": {
+     "title": "Dogger Bank",
+     "center": [
+      54.4,
+      1.8
+     ],
+     "span_km": 560,
+     "marker": {
+      "lat": 54.717,
+      "lon": 2.767,
+      "label": "Dogger Bank"
+     },
+     "areas": [
+      {
+       "lat": 53.9,
+       "lon": -1.0,
+       "label": "ENGLAND",
+       "size": 26
+      }
+     ],
+     "note": "≈60 miles off England · from ≈50 ft deep",
+     "land_grid": "north_sea",
+     "km_label": "km"
+    },
+    "start": 130.189,
+    "end": 134.16
+   },
+   "pick": 160767,
+   "scene": "name",
+   "n": 2,
+   "start": 127.43,
+   "end": 134.16
+  },
+  {
+   "id": "name-04",
+   "type": "stock",
+   "query": "shoal",
+   "queries": [
+    "sea aerial",
+    "sandbank",
+    "waves aerial",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.73,
+   "pick": 348116,
+   "scene": "name",
+   "n": 3,
+   "start": 134.16,
+   "end": 140.89
+  },
+  {
+   "id": "landscape-01",
+   "type": "stock",
+   "query": "hills fog",
+   "queries": [
+    "marsh",
+    "forest valley",
+    "river valley",
+    "wetland",
+    "estuary",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.58,
+   "pick": 48976,
+   "scene": "landscape",
+   "n": 0,
+   "start": 140.89,
+   "end": 146.47
+  },
+  {
+   "id": "landscape-02",
+   "type": "stock",
+   "query": "marsh",
+   "queries": [
+    "hills fog",
+    "forest valley",
+    "river valley",
+    "wetland",
+    "estuary",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.58,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "about twelve thousand years ago",
+    "data": {
+     "value": "≈12 000",
+     "label": "years ago",
+     "km_label": "km"
+    },
+    "start": 148.128,
+    "end": 152.05
+   },
+   "pick": 82630,
+   "scene": "landscape",
+   "n": 1,
+   "start": 146.47,
+   "end": 152.05
+  },
+  {
+   "id": "landscape-03",
+   "type": "stock",
+   "query": "forest valley",
+   "queries": [
+    "hills fog",
+    "marsh",
+    "river valley",
+    "wetland",
+    "estuary",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.57,
+   "pick": 232562,
+   "scene": "landscape",
+   "n": 2,
+   "start": 152.05,
+   "end": 157.62
+  },
+  {
+   "id": "people-01",
+   "type": "stock",
+   "query": "red deer",
+   "queries": [
+    "deer forest",
+    "hazelnut",
+    "salmon",
+    "seal",
+    "wild boar",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.95,
+   "pick": 53488,
+   "scene": "people",
+   "n": 0,
+   "start": 157.62,
+   "end": 163.57
+  },
+  {
+   "id": "people-02",
+   "type": "stock",
+   "query": "deer forest",
+   "queries": [
+    "red deer",
+    "hazelnut",
+    "salmon",
+    "seal",
+    "wild boar",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.95,
+   "pick": 109448,
+   "scene": "people",
+   "n": 1,
+   "start": 163.57,
+   "end": 169.52
+  },
+  {
+   "id": "people-03",
+   "type": "stock",
+   "query": "hazelnut",
+   "queries": [
+    "red deer",
+    "deer forest",
+    "salmon",
+    "seal",
+    "wild boar",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.93,
+   "pick": 218730,
+   "scene": "people",
+   "n": 2,
+   "start": 169.52,
+   "end": 175.45
+  },
+  {
+   "id": "fishermen-01",
+   "type": "stock",
+   "query": "trawler",
+   "queries": [
+    "fishing boat",
+    "fishing net",
+    "dark sea",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.58,
+   "vessels": true,
+   "pick": 182082,
+   "scene": "fishermen",
+   "n": 0,
+   "start": 175.45,
+   "end": 181.03
+  },
+  {
+   "id": "fishermen-02",
+   "type": "stock",
+   "query": "fishing boat",
+   "queries": [
+    "trawler",
+    "fishing net",
+    "dark sea",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.58,
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "since eighteen seventy-four",
+    "data": {
+     "value": 1874,
+     "label": "bones from the seabed since",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 182.425,
+    "end": 186.61
+   },
+   "pick": 23009,
+   "scene": "fishermen",
+   "n": 1,
+   "start": 181.03,
+   "end": 186.61
+  },
+  {
+   "id": "fishermen-03",
+   "type": "stock",
+   "query": "fishing net",
+   "queries": [
+    "trawler",
+    "fishing boat",
+    "dark sea",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 4.63,
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "The Brown Bank",
+    "data": {
+     "title": "Brown Bank",
+     "center": [
+      52.9,
+      3.0
+     ],
+     "span_km": 420,
+     "marker": {
+      "lat": 52.667,
+      "lon": 3.25,
+      "label": "Brown Bank"
+     },
+     "areas": [
+      {
+       "lat": 52.25,
+       "lon": 5.4,
+       "label": "NETHERLANDS",
+       "size": 24
+      },
+      {
+       "lat": 52.55,
+       "lon": 0.4,
+       "label": "ENGLAND",
+       "size": 24
+      }
+     ],
+     "note": "depth ≈20 m",
+     "land_grid": "north_sea",
+     "km_label": "km"
+    },
+    "start": 186.78,
+    "end": 191.24
+   },
+   "pick": 6412,
+   "scene": "fishermen",
+   "n": 2,
+   "start": 186.61,
+   "end": 191.24
+  },
+  {
+   "id": "fishermen-04",
+   "type": "stock",
+   "query": "dark sea",
+   "queries": [
+    "trawler",
+    "fishing boat",
+    "fishing net",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 3.83,
+   "vessels": true,
+   "pick": 374784,
+   "scene": "fishermen",
+   "n": 3,
+   "start": 191.24,
+   "end": 195.07
+  },
+  {
+   "id": "fishermen-05",
+   "type": "stock",
+   "query": "trawler",
+   "queries": [
+    "fishing boat",
+    "fishing net",
+    "dark sea",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.26,
+   "vessels": true,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "the nets bring up",
+    "data": {
+     "text": "Mammoth teeth and tusks",
+     "sub": "from the seabed at the Brown Bank",
+     "km_label": "km"
+    },
+    "start": 195.424,
+    "end": 201.33
+   },
+   "pick": 47616,
+   "scene": "fishermen",
+   "n": 4,
+   "start": 195.07,
+   "end": 201.33
+  },
+  {
+   "id": "fishermen-06",
+   "type": "stock",
+   "query": "fishing boat",
+   "queries": [
+    "trawler",
+    "fishing net",
+    "dark sea",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.27,
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "about thirteen thousand",
+    "data": {
+     "value": "≈13 000",
+     "label": "years old · bone with a zigzag",
+     "km_label": "km"
+    },
+    "start": 204.726,
+    "end": 207.6
+   },
+   "pick": 284518,
+   "scene": "fishermen",
+   "n": 5,
+   "start": 201.33,
+   "end": 207.6
+  },
+  {
+   "id": "beaches-01",
+   "type": "stock",
+   "query": "beach dunes",
+   "queries": [
+    "sand beach",
+    "dredging",
+    "beach waves",
+    "dunes",
+    "sand dunes",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.96,
+   "pick": 13622,
+   "scene": "beaches",
+   "n": 0,
+   "start": 207.6,
+   "end": 214.56
+  },
+  {
+   "id": "beaches-02",
+   "type": "stock",
+   "query": "sand beach",
+   "queries": [
+    "beach dunes",
+    "dredging",
+    "beach waves",
+    "dunes",
+    "sand dunes",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.96,
+   "pick": 176303,
+   "scene": "beaches",
+   "n": 1,
+   "start": 214.56,
+   "end": 221.52
+  },
+  {
+   "id": "beaches-03",
+   "type": "stock",
+   "query": "dredging",
+   "queries": [
+    "beach dunes",
+    "sand beach",
+    "beach waves",
+    "dunes",
+    "sand dunes",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.96,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Almost two thousand",
+    "data": {
+     "value": "≈2 000",
+     "label": "barbed points",
+     "km_label": "km"
+    },
+    "start": 225.455,
+    "end": 228.48
+   },
+   "pick": 12972,
+   "scene": "beaches",
+   "n": 2,
+   "start": 221.52,
+   "end": 228.48
+  },
+  {
+   "id": "beaches-04",
+   "type": "stock",
+   "query": "beach waves",
+   "queries": [
+    "beach dunes",
+    "sand beach",
+    "dredging",
+    "dunes",
+    "sand dunes",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.94,
+   "pick": 138588,
+   "scene": "beaches",
+   "n": 3,
+   "start": 228.48,
+   "end": 235.42
+  },
+  {
+   "id": "neanderthal-01",
+   "type": "stock",
+   "query": "seabed",
+   "queries": [
+    "sand ripples",
+    "dark water",
+    "sea sand",
+    "underwater sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.72,
+   "pick": 365737,
+   "scene": "neanderthal",
+   "n": 0,
+   "start": 235.42,
+   "end": 241.14
+  },
+  {
+   "id": "neanderthal-02",
+   "type": "stock",
+   "query": "sand ripples",
+   "queries": [
+    "seabed",
+    "dark water",
+    "sea sand",
+    "underwater sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.72,
+   "pick": 186084,
+   "scene": "neanderthal",
+   "n": 1,
+   "start": 241.14,
+   "end": 246.86
+  },
+  {
+   "id": "neanderthal-03",
+   "type": "stock",
+   "query": "dark water",
+   "queries": [
+    "seabed",
+    "sand ripples",
+    "sea sand",
+    "underwater sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.72,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "More than forty thousand",
+    "data": {
+     "value": "40 000+",
+     "label": "years old · Neanderthal",
+     "km_label": "km"
+    },
+    "start": 248.891,
+    "end": 252.58
+   },
+   "pick": 230029,
+   "scene": "neanderthal",
+   "n": 2,
+   "start": 246.86,
+   "end": 252.58
+  },
+  {
+   "id": "neanderthal-04",
+   "type": "stock",
+   "query": "sea sand",
+   "queries": [
+    "seabed",
+    "sand ripples",
+    "dark water",
+    "underwater sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 4.79,
+   "pick": 198488,
+   "scene": "neanderthal",
+   "n": 3,
+   "start": 252.58,
+   "end": 257.37
+  },
+  {
+   "id": "mapping-01",
+   "type": "stock",
+   "query": "oil rig",
+   "queries": [
+    "oil platform",
+    "drilling rig",
+    "offshore rig",
+    "oil and gas"
+   ],
+   "dur": 7.22,
+   "vessels": true,
+   "pick": 201422,
+   "scene": "mapping",
+   "n": 0,
+   "start": 257.37,
+   "end": 264.59
+  },
+  {
+   "id": "mapping-02",
+   "type": "stock",
+   "query": "offshore wind",
+   "queries": [
+    "wind turbines sea",
+    "wind farm sea",
+    "research ship",
+    "ship sea"
+   ],
+   "dur": 4.88,
+   "vessels": true,
+   "pick": 331679,
+   "scene": "mapping",
+   "n": 1,
+   "start": 264.59,
+   "end": 269.47
+  },
+  {
+   "id": "mapping-03",
+   "type": "stock",
+   "query": "sea aerial",
+   "queries": [
+    "oil platform",
+    "offshore platform",
+    "offshore",
+    "waves aerial",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 10.87,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "called a seismic survey",
+    "data": {
+     "text": "Seismic survey",
+     "sub": "scanning the seabed with sound",
+     "km_label": "km"
+    },
+    "start": 270.078,
+    "end": 280.34
+   },
+   "pick": 5331,
+   "scene": "mapping",
+   "n": 2,
+   "start": 269.47,
+   "end": 280.34
+  },
+  {
+   "id": "mapping-04",
+   "type": "stock",
+   "query": "offshore",
+   "queries": [
+    "oil platform",
+    "offshore platform",
+    "sea aerial",
+    "waves aerial",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 8.52,
+   "pick": 349452,
+   "scene": "mapping",
+   "n": 3,
+   "start": 280.34,
+   "end": 288.86
+  },
+  {
+   "id": "mapping-05",
+   "type": "stock",
+   "query": "waves aerial",
+   "queries": [
+    "oil platform",
+    "offshore platform",
+    "sea aerial",
+    "offshore",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 8.52,
+   "pick": 373937,
+   "scene": "mapping",
+   "n": 4,
+   "start": 288.86,
+   "end": 297.38
+  },
+  {
+   "id": "mapping-06",
+   "type": "stock",
+   "query": "north sea",
+   "queries": [
+    "oil platform",
+    "offshore platform",
+    "sea aerial",
+    "offshore",
+    "waves aerial",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 8.54,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "more than seventeen thousand",
+    "data": {
+     "value": "17,000+",
+     "label": "of Doggerland mapped",
+     "unit": "sq mi",
+     "km_label": "km"
+    },
+    "start": 298.778,
+    "end": 305.92
+   },
+   "pick": 144265,
+   "scene": "mapping",
+   "n": 5,
+   "start": 297.38,
+   "end": 305.92
+  },
+  {
+   "id": "flooding-01",
+   "type": "stock",
+   "query": "river aerial",
+   "queries": [
+    "reeds",
+    "marsh",
+    "estuary",
+    "sea waves",
+    "tidal flat",
+    "north sea",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.64,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "About ten thousand years ago",
+    "data": {
+     "title": "from ≈10,000 to ≈9,000 years ago",
+     "center": [
+      54.0,
+      3.6
+     ],
+     "span_km": 900,
+     "paleo": {
+      "grid": "north_sea",
+      "sea_level": -45,
+      "sea_level_to": -27
+     },
+     "note": "simplified reconstruction · GEBCO depths",
+     "land_grid": "north_sea",
+     "km_label": "km"
+    },
+    "start": 307.955,
+    "end": 313.56
+   },
+   "pick": 216060,
+   "scene": "flooding",
+   "n": 0,
+   "start": 305.92,
+   "end": 313.56
+  },
+  {
+   "id": "flooding-02",
+   "type": "stock",
+   "query": "reeds",
+   "queries": [
+    "river aerial",
+    "marsh",
+    "estuary",
+    "sea waves",
+    "tidal flat",
+    "north sea",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.64,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "about six feet every century",
+    "data": {
+     "value": "≈6",
+     "label": "per century",
+     "unit": "ft",
+     "km_label": "km"
+    },
+    "start": 316.232,
+    "end": 321.2
+   },
+   "pick": 88683,
+   "scene": "flooding",
+   "n": 1,
+   "start": 313.56,
+   "end": 321.2
+  },
+  {
+   "id": "flooding-03",
+   "type": "stock",
+   "query": "marsh",
+   "queries": [
+    "river aerial",
+    "reeds",
+    "estuary",
+    "sea waves",
+    "tidal flat",
+    "north sea",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.64,
+   "pick": 64817,
+   "scene": "flooding",
+   "n": 2,
+   "start": 321.2,
+   "end": 328.84
+  },
+  {
+   "id": "flooding-04",
+   "type": "stock",
+   "query": "estuary",
+   "queries": [
+    "river aerial",
+    "reeds",
+    "marsh",
+    "sea waves",
+    "tidal flat",
+    "north sea",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.66,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "By about nine thousand",
+    "data": {
+     "text": "≈9,000 years ago",
+     "sub": "only a scatter of islands left",
+     "km_label": "km"
+    },
+    "start": 330.185,
+    "end": 336.5
+   },
+   "pick": 151181,
+   "scene": "flooding",
+   "n": 3,
+   "start": 328.84,
+   "end": 336.5
+  },
+  {
+   "id": "tsunami-01",
+   "type": "stock",
+   "query": "stormy sea",
+   "queries": [
+    "storm waves",
+    "big waves",
+    "rough sea",
+    "storm sea",
+    "north sea",
+    "sea waves",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 3.82,
+   "pick": 197439,
+   "scene": "tsunami",
+   "n": 0,
+   "start": 336.5,
+   "end": 340.32
+  },
+  {
+   "id": "tsunami-02",
+   "type": "stock",
+   "query": "storm waves",
+   "queries": [
+    "stormy sea",
+    "big waves",
+    "rough sea",
+    "storm sea",
+    "north sea",
+    "sea waves",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.67,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "off the coast of Norway",
+    "data": {
+     "title": "Storegga · ≈8,150 years ago",
+     "center": [
+      60.2,
+      4.0
+     ],
+     "span_km": 960,
+     "wave": {
+      "lat": 63.3,
+      "lon": 4.6
+     },
+     "areas": [
+      {
+       "lat": 63.3,
+       "lon": 4.6,
+       "label": "STOREGGA",
+       "size": 28,
+       "color": "text"
+      },
+      {
+       "lat": 61.0,
+       "lon": 9.0,
+       "label": "NORWAY",
+       "size": 26
+      }
+     ],
+     "note": "slide location is approximate",
+     "land_grid": "north_sea",
+     "km_label": "km"
+    },
+    "start": 340.801,
+    "end": 346.99
+   },
+   "pick": 71122,
+   "scene": "tsunami",
+   "n": 1,
+   "start": 340.32,
+   "end": 346.99
+  },
+  {
+   "id": "tsunami-03",
+   "type": "stock",
+   "query": "big waves",
+   "queries": [
+    "stormy sea",
+    "storm waves",
+    "rough sea",
+    "storm sea",
+    "north sea",
+    "sea waves",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.67,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Around eighty thousand",
+    "data": {
+     "value": "80 000",
+     "label": "≈ the area of Scotland",
+     "unit": "km²",
+     "km_label": "km"
+    },
+    "start": 349.185,
+    "end": 353.66
+   },
+   "pick": 35536,
+   "scene": "tsunami",
+   "n": 2,
+   "start": 346.99,
+   "end": 353.66
+  },
+  {
+   "id": "tsunami-04",
+   "type": "stock",
+   "query": "rough sea",
+   "queries": [
+    "stormy sea",
+    "storm waves",
+    "big waves",
+    "storm sea",
+    "north sea",
+    "sea waves",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.67,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "about three thousand two hundred",
+    "data": {
+     "value": "3 200",
+     "label": "volume of the slide",
+     "unit": "km³",
+     "km_label": "km"
+    },
+    "start": 355.948,
+    "end": 360.33
+   },
+   "pick": 4754,
+   "scene": "tsunami",
+   "n": 3,
+   "start": 353.66,
+   "end": 360.33
+  },
+  {
+   "id": "tsunami-05",
+   "type": "stock",
+   "query": "storm sea",
+   "queries": [
+    "stormy sea",
+    "storm waves",
+    "big waves",
+    "rough sea",
+    "north sea",
+    "sea waves",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.68,
+   "pick": 154325,
+   "scene": "tsunami",
+   "n": 4,
+   "start": 360.33,
+   "end": 367.01
+  },
+  {
+   "id": "tsunami_trace-01",
+   "type": "stock",
+   "query": "sand shells",
+   "queries": [
+    "shells beach",
+    "seabed",
+    "pebbles",
+    "sea sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.05,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Its trace has been found",
+    "data": {
+     "title": "Tsunami trace",
+     "center": [
+      53.6,
+      1.6
+     ],
+     "span_km": 420,
+     "marker": {
+      "lat": 53.417,
+      "lon": 1.133,
+      "label": "cores"
+     },
+     "areas": [
+      {
+       "lat": 53.0,
+       "lon": -0.6,
+       "label": "ENGLAND",
+       "size": 24
+      }
+     ],
+     "note": "south of Outer Dowsing Deep",
+     "land_grid": "north_sea",
+     "km_label": "km"
+    },
+    "start": 367.039,
+    "end": 373.06
+   },
+   "pick": 201392,
+   "scene": "tsunami_trace",
+   "n": 0,
+   "start": 367.01,
+   "end": 373.06
+  },
+  {
+   "id": "tsunami_trace-02",
+   "type": "stock",
+   "query": "shells beach",
+   "queries": [
+    "sand shells",
+    "seabed",
+    "pebbles",
+    "sea sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.85,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "almost half a meter",
+    "data": {
+     "value": "≈0,5",
+     "label": "layer of sand, stones and shells",
+     "unit": "m",
+     "km_label": "km"
+    },
+    "start": 376.895,
+    "end": 379.91
+   },
+   "pick": 68055,
+   "scene": "tsunami_trace",
+   "n": 1,
+   "start": 373.06,
+   "end": 379.91
+  },
+  {
+   "id": "tsunami_trace-03",
+   "type": "stock",
+   "query": "seabed",
+   "queries": [
+    "sand shells",
+    "shells beach",
+    "pebbles",
+    "sea sand",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.24,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "three big waves",
+    "data": {
+     "value": 3,
+     "label": "big waves",
+     "km_label": "km"
+    },
+    "start": 380.859,
+    "end": 385.15
+   },
+   "pick": 65701,
+   "scene": "tsunami_trace",
+   "n": 2,
+   "start": 379.91,
+   "end": 385.15
+  },
+  {
+   "id": "survived-01",
+   "type": "stock",
+   "query": "island fog",
+   "queries": [
+    "fog sea",
+    "misty island",
+    "island mist",
+    "sea fog",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.41,
+   "pick": 85159,
+   "scene": "survived",
+   "n": 0,
+   "start": 385.15,
+   "end": 390.56
+  },
+  {
+   "id": "survived-02",
+   "type": "stock",
+   "query": "fog sea",
+   "queries": [
+    "island fog",
+    "misty island",
+    "island mist",
+    "sea fog",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.42,
+   "pick": 260397,
+   "scene": "survived",
+   "n": 1,
+   "start": 390.56,
+   "end": 395.98
+  },
+  {
+   "id": "survived-03",
+   "type": "stock",
+   "query": "misty island",
+   "queries": [
+    "island fog",
+    "fog sea",
+    "island mist",
+    "sea fog",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.41,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "an archipelago roughly",
+    "data": {
+     "text": "An archipelago ≈ the size of Wales",
+     "sub": "survived the tsunami",
+     "km_label": "km"
+    },
+    "start": 397.355,
+    "end": 401.39
+   },
+   "pick": 85158,
+   "scene": "survived",
+   "n": 2,
+   "start": 395.98,
+   "end": 401.39
+  },
+  {
+   "id": "survived-04",
+   "type": "stock",
+   "query": "island mist",
+   "queries": [
+    "island fog",
+    "fog sea",
+    "misty island",
+    "sea fog",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.41,
+   "pick": 43497,
+   "scene": "survived",
+   "n": 3,
+   "start": 401.39,
+   "end": 406.8
+  },
+  {
+   "id": "survived-05",
+   "type": "stock",
+   "query": "sea fog",
+   "queries": [
+    "island fog",
+    "fog sea",
+    "misty island",
+    "island mist",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.42,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "until about seven thousand",
+    "data": {
+     "value": "≈7 000",
+     "label": "years ago · last patches of land",
+     "km_label": "km"
+    },
+    "start": 407.355,
+    "end": 412.22
+   },
+   "pick": 249999,
+   "scene": "survived",
+   "n": 4,
+   "start": 406.8,
+   "end": 412.22
+  },
+  {
+   "id": "survived-06",
+   "type": "stock",
+   "query": "island fog",
+   "queries": [
+    "fog sea",
+    "misty island",
+    "island mist",
+    "sea fog",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.41,
+   "pick": 249183,
+   "scene": "survived",
+   "n": 5,
+   "start": 412.22,
+   "end": 417.63
+  },
+  {
+   "id": "forests-01",
+   "type": "stock",
+   "query": "oak forest",
+   "queries": [
+    "forest fog",
+    "hazel",
+    "misty forest",
+    "forest river",
+    "elm tree",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.6,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "March twenty twenty-six",
+    "data": {
+     "text": "PNAS · 2026",
+     "sub": "ancient DNA from seabed sediments",
+     "km_label": "km"
+    },
+    "start": 417.887,
+    "end": 425.23
+   },
+   "pick": 127522,
+   "scene": "forests",
+   "n": 0,
+   "start": 417.63,
+   "end": 425.23
+  },
+  {
+   "id": "forests-02",
+   "type": "stock",
+   "query": "forest fog",
+   "queries": [
+    "oak forest",
+    "hazel",
+    "misty forest",
+    "forest river",
+    "elm tree",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.6,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Two hundred and fifty-two",
+    "data": {
+     "value": "252",
+     "label": "samples from 41 cores",
+     "km_label": "km"
+    },
+    "start": 426.366,
+    "end": 432.83
+   },
+   "pick": 382582,
+   "scene": "forests",
+   "n": 1,
+   "start": 425.23,
+   "end": 432.83
+  },
+  {
+   "id": "forests-03",
+   "type": "stock",
+   "query": "hazel",
+   "queries": [
+    "oak forest",
+    "forest fog",
+    "misty forest",
+    "forest river",
+    "elm tree",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.6,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "more than sixteen thousand",
+    "data": {
+     "value": "16 000+",
+     "label": "years ago · oak, elm, hazel",
+     "km_label": "km"
+    },
+    "start": 435.869,
+    "end": 440.43
+   },
+   "pick": 32164,
+   "scene": "forests",
+   "n": 2,
+   "start": 432.83,
+   "end": 440.43
+  },
+  {
+   "id": "forests-04",
+   "type": "stock",
+   "query": "misty forest",
+   "queries": [
+    "oak forest",
+    "forest fog",
+    "hazel",
+    "forest river",
+    "elm tree",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 8.51,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "traces of wingnut",
+    "data": {
+     "text": "Wingnut (Pterocarya)",
+     "sub": "thought gone from NW Europe ≈400,000 years ago",
+     "km_label": "km"
+    },
+    "start": 445.93,
+    "end": 448.94
+   },
+   "pick": 220347,
+   "scene": "forests",
+   "n": 3,
+   "start": 440.43,
+   "end": 448.94
+  },
+  {
+   "id": "forests-05",
+   "type": "stock",
+   "query": "forest river",
+   "queries": [
+    "oak forest",
+    "forest fog",
+    "hazel",
+    "misty forest",
+    "elm tree",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.68,
+   "pick": 220776,
+   "scene": "forests",
+   "n": 4,
+   "start": 448.94,
+   "end": 455.62
+  },
+  {
+   "id": "forests-06",
+   "type": "stock",
+   "query": "elm tree",
+   "queries": [
+    "oak forest",
+    "forest fog",
+    "hazel",
+    "misty forest",
+    "forest river",
+    "north sea",
+    "sea waves",
+    "stormy sea",
+    "grey sea",
+    "sea",
+    "waves"
+   ],
+   "dur": 7.58,
+   "pick": 18221,
+   "scene": "forests",
+   "n": 5,
+   "start": 455.62,
+   "end": 463.2
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "sea sunset",
+   "queries": [
+    "north sea",
+    "grey sea",
+    "waves sunset",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.56,
+   "pick": 140111,
+   "scene": "finale",
+   "n": 0,
+   "start": 463.2,
+   "end": 468.76
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "north sea",
+   "queries": [
+    "sea sunset",
+    "grey sea",
+    "waves sunset",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.56,
+   "pick": 143503,
+   "scene": "finale",
+   "n": 1,
+   "start": 468.76,
+   "end": 474.32
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "grey sea",
+   "queries": [
+    "sea sunset",
+    "north sea",
+    "waves sunset",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.56,
+   "pick": 133955,
+   "scene": "finale",
+   "n": 2,
+   "start": 474.32,
+   "end": 479.88
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "waves sunset",
+   "queries": [
+    "sea sunset",
+    "north sea",
+    "grey sea",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 5.56,
+   "pick": 228447,
+   "scene": "finale",
+   "n": 3,
+   "start": 479.88,
+   "end": 485.44
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "sea horizon",
+   "queries": [
+    "sea sunset",
+    "north sea",
+    "grey sea",
+    "waves sunset",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.3,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "one of the last places",
+    "data": {
+     "title": "Dogger Bank today",
+     "center": [
+      54.6,
+      2.6
+     ],
+     "span_km": 700,
+     "marker": {
+      "lat": 54.717,
+      "lon": 2.767,
+      "label": "Dogger Bank"
+     },
+     "areas": [
+      {
+       "lat": 53.9,
+       "lon": -1.0,
+       "label": "ENGLAND",
+       "size": 26
+      },
+      {
+       "lat": 52.3,
+       "lon": 5.5,
+       "label": "NETHERLANDS",
+       "size": 22
+      }
+     ],
+     "land_grid": "north_sea",
+     "km_label": "km"
+    },
+    "start": 486.673,
+    "end": 491.74
+   },
+   "pick": 286278,
+   "scene": "finale",
+   "n": 4,
+   "start": 485.44,
+   "end": 491.74
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "stormy sea",
+   "queries": [
+    "sea sunset",
+    "north sea",
+    "grey sea",
+    "waves sunset",
+    "sea horizon",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.3,
+   "overlay": {
+    "template": "title-card",
+    "cue": "a whole country lying",
+    "data": {
+     "title": "There was land here",
+     "subtitle": "Doggerland · under the North Sea",
+     "km_label": "km"
+    },
+    "start": 494.396,
+    "end": 498.04
+   },
+   "pick": 233772,
+   "scene": "finale",
+   "n": 5,
+   "start": 491.74,
+   "end": 498.04
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "sea sunset",
+   "queries": [
+    "north sea",
+    "grey sea",
+    "waves sunset",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.3,
+   "pick": 153976,
+   "scene": "finale",
+   "n": 6,
+   "start": 498.04,
+   "end": 504.34
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "north sea",
+   "queries": [
+    "sea sunset",
+    "grey sea",
+    "waves sunset",
+    "sea horizon",
+    "stormy sea",
+    "sea waves",
+    "sea",
+    "waves"
+   ],
+   "dur": 6.29,
+   "pick": 1717,
+   "scene": "finale",
+   "n": 7,
+   "start": 504.34,
+   "end": 510.63
+  }
+ ],
+ "assets": {}
+}
