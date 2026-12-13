@@ -1,5 +1,7 @@
 # 011 — Рыба, которой 130 лет
 
+> **English remake (011-en, 2026-12-13):** narration rewritten in English from the same fact table (+ EurekAlert/ScienceDaily/A-Z Animals re-checked 2026-12-13: 97 % of fish species, "additional line of evidence", "major knowledge gap", dams on the Missouri/Mississippi/James, IUCN least concern, Holmquist "just keep swimming along"). The cached Omni Flash clip `montana_1891` (paid 2026-12-06, $0 now) is used in scene montana_1891, labelled RECONSTRUCTION.
+
 **Настроение:** удивительное → трогательное в финале
 **Длина:** ~8,2 минуты (960 слов; пилот 969 слов = 8:16)
 **Текст для озвучки:** `narration.txt` (источник истины для текста; этот файл — план и проверка фактов).
