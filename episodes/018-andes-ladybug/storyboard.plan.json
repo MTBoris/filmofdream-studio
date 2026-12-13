@@ -185,7 +185,7 @@
     },
     {
      "template": "lower-third",
-     "cue": "what do they feed on",
+     "cue": "beetle experts",
      "data": {
       "text": "“So, up there, what do they feed on?”",
       "sub": "beetle experts · University of Atacama"
@@ -239,7 +239,7 @@
     },
     {
      "template": "lower-third",
-     "cue": "This ladybug walks",
+     "cue": "the flying wings",
      "data": {
       "text": "Flying wings: short and useless",
       "sub": "it walks"
@@ -282,7 +282,7 @@
     },
     {
      "template": "lower-third",
-     "cue": "Mary's beetle",
+     "cue": "In German",
      "data": {
       "text": "Marienkäfer",
       "sub": "German: Mary's beetle"
@@ -499,14 +499,6 @@
     },
     {
      "template": "lower-third",
-     "cue": "eating each other",
-     "data": {
-      "text": "Autumn 1889",
-      "sub": "pests kept alive to feed the beetles"
-     }
-    },
-    {
-     "template": "lower-third",
      "cue": "Rachel Carson",
      "data": {
       "text": "“The world's most successful experiment in biological control”",
@@ -621,7 +613,7 @@
     },
     {
      "template": "lower-third",
-     "cue": "open question",
+     "cue": "And what does it eat",
      "data": {
       "text": "Diet: still unknown"
      }
@@ -790,12 +782,6 @@
    "source": "commons:File:Laguna Santa Rosa.jpg",
    "motion": "push-in"
   },
-  "finale-05": {
-   "type": "external-image",
-   "source": "commons:File:Eriopis connexa 165685667.jpg",
-   "motion": "pan-left",
-   "caption": "Eriopis connexa · a relative"
-  },
   "california-04": {
    "type": "video",
    "source": "veo:citrus_1880s",
@@ -853,12 +839,9 @@
    ]
   },
   "finale-02": {
-   "query": "ladybug sky",
-   "queries": [
-    "ladybug top of grass",
-    "ladybug flower macro",
-    "ladybird macro"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Volcano on the horizon of Laguna Verde (4320190591).jpg",
+   "motion": "pull-out"
   },
   "finale-04": {
    "query": "andes mountains sunset",
@@ -883,19 +866,23 @@
     "ladybird crawling",
     "ladybug on hand plant"
    ]
+  },
+  "find-03": {
+   "type": "external-image",
+   "source": "commons:File:Pirca near Salar de Maricunga (4320876732).jpg",
+   "motion": "pan-right"
   }
  },
  "picks": {
   "hook-01": "pix:128114",
-  "hook-02": "pix:128192",
+  "hook-02": "pix:119258",
   "hook_question-01": "pix:350500",
   "hook_question-04": "pix:9392",
   "place-05": "pix:348106",
   "place-08": "pix:140469",
   "find-01": "pix:39371",
   "find-02": "pix:120355",
-  "find-03": "pix:38344",
-  "find-05": "pix:119258",
+  "find-05": "pix:128192",
   "find-06": "pix:132327",
   "find-07": "pix:110106",
   "find-08": "pix:127314",
@@ -918,7 +905,6 @@
   "dark-02": "pix:153976",
   "dark-04": "pix:162374",
   "dark-05": "pix:22741",
-  "dark-06": "pix:119639",
   "dark-07": "pix:39440",
   "hunter-01": "pix:119637",
   "hunter-03": "pix:9368",
@@ -940,9 +926,10 @@
   "vedalia-06": "pix:34392",
   "vedalia-08": "pix:146013",
   "vedalia-09": "pix:16173",
-  "finale-02": "pix:23595",
   "finale-04": "pix:116579",
   "finale-06": "pix:211379",
-  "finale-07": "pix:67439"
+  "finale-07": "pix:67439",
+  "finale-05": "pix:46430",
+  "dark-06": "pix:233745"
  }
 }
