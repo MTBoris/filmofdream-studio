@@ -1,0 +1,764 @@
+{
+ "_comment": "Scene plan for scripts/sb_plan.py (Claude Code), episode 014 wallaby voyage. Real Commons photos where the narrator names an animal/place; Pixabay (profile wallaby-islands); 2 Omni Flash reconstructions (raft 42 000 years ago, wallaby on a forested island). Overlays only with facts from the table in script.md. No people/faces, no hunting/meat/dead animals.",
+ "stock_profile": "wallaby-islands",
+ "max_shot": 7.0,
+ "fallback": [
+  "wallaby",
+  "kangaroo",
+  "tropical island",
+  "sea horizon",
+  "ocean waves",
+  "island coast",
+  "tropical forest",
+  "sunset sea"
+ ],
+ "shots": {
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Yamdena (MODIS 2019-08-15).jpg",
+   "caption": "Tanimbar Islands from space · NASA",
+   "motion": "push-in"
+  },
+  "hook_question-01": {
+   "type": "external-image",
+   "source": "commons:File:Kakadu (AU), Kakadu National Park, Yellow Water -- 2019 -- 4030.jpg",
+   "caption": "Agile wallaby · Kakadu, Australia",
+   "motion": "push-in"
+  },
+  "dig-02": {
+   "type": "external-image",
+   "source": "commons:File:Archaeological Excavation, Diep Kloof Rock Shelter, Elands Bay, Western Cape.jpg",
+   "caption": "Dig under a rock overhang (another site, South Africa)",
+   "motion": "pan-right"
+  },
+  "goat-03": {
+   "type": "external-image",
+   "source": "commons:File:Agile Wallaby at Fogg Dam.jpg",
+   "caption": "Agile wallaby"
+  },
+  "species-01": {
+   "type": "external-image",
+   "source": "commons:File:Macropus agilis.jpg",
+   "caption": "Agile wallaby"
+  },
+  "species-04": {
+   "type": "external-image",
+   "source": "commons:File:Red-legged pademelon (Thylogale stigmatica stigmatica) Atherton.jpg",
+   "caption": "Red-legged pademelon"
+  },
+  "species-05": {
+   "type": "external-image",
+   "source": "commons:File:Thylogale stigmatica SF25326-2.jpg",
+   "caption": "Red-legged pademelon"
+  },
+  "sahul-01": {
+   "type": "external-image",
+   "source": "commons:File:ISS052-E-53588 lrg (Northern Territory).jpg",
+   "caption": "Northern Australia · ISS photo, NASA",
+   "motion": "pan-left"
+  },
+  "sahul-05": {
+   "type": "external-image",
+   "source": "commons:File:Timor Sea (MODIS 2019-09-02).jpg",
+   "caption": "Timor and northern Australia · NASA",
+   "motion": "push-in"
+  },
+  "wallace-01": {
+   "type": "external-image",
+   "source": "commons:File:Alfred-Russel-Wallace-c1895.jpg",
+   "caption": "Alfred Russel Wallace",
+   "faces_ok": "public-domain portrait of the historical naturalist A. R. Wallace (c. 1895)",
+   "focus_y": 0.08
+  },
+  "wallace-02": {
+   "type": "external-image",
+   "source": "commons:File:Wallace-line1.jpg",
+   "caption": "Wallace's map",
+   "motion": "push-in"
+  },
+  "wallace-04": {
+   "type": "external-image",
+   "source": "commons:File:Clouds, cloudscape over Lombok Strait, West Nusa Tenggara, Indonesia.jpg",
+   "caption": "Lombok Strait",
+   "motion": "pan-right"
+  },
+  "wallace-05": {
+   "type": "external-image",
+   "source": "commons:File:Gili Trawangan Island, View of Bali and Agung Volcano, Sunset over Lombok Strait, Indonesia.jpg",
+   "caption": "Bali seen across the Lombok Strait"
+  },
+  "record-03": {
+   "type": "external-image",
+   "source": "commons:File:AMH-7223-KB Five views of the coast of New Ireland.jpg",
+   "caption": "Coast of New Ireland · old engraving",
+   "motion": "pan-left"
+  },
+  "boat-01": {
+   "type": "video",
+   "source": "veo:raft_voyage",
+   "veo": {
+    "prompt": "A simple bamboo raft with a small woven shelter drifting on a calm open tropical sea at dawn, two small wallabies sitting in a woven basket on the raft, a few people far away seen from behind paddling, distant island on the horizon, documentary style, slow camera drift",
+    "seconds": 7
+   }
+  },
+  "why_pets-01": {
+   "type": "external-image",
+   "source": "commons:File:Macropus rufogriseus with joey looking out from pouch.jpg",
+   "caption": "Wallaby with a joey in the pouch"
+  },
+  "why_pets-04": {
+   "type": "external-image",
+   "source": "commons:File:Phalanger orientalis 338747325.jpg",
+   "caption": "Cuscus",
+   "motion": "pan-left"
+  },
+  "long_life-01": {
+   "type": "video",
+   "source": "veo:island_wallaby",
+   "veo": {
+    "prompt": "A forested limestone island in eastern Indonesia about 40,000 years ago, a small wallaby grazing at the edge of a tropical forest near a rocky overhang, no people, morning light, slow camera drift, documentary style",
+    "seconds": 7
+   }
+  },
+  "modern-01": {
+   "type": "external-image",
+   "source": "commons:File:Skalniak brązowoogonowy – Brush-tailed rock-wallaby – Petrogale penicillata.jpg",
+   "caption": "Brush-tailed rock-wallaby"
+  },
+  "modern-04": {
+   "type": "external-image",
+   "source": "commons:File:Lambay Island, Co. Dublin.jpg",
+   "caption": "Lambay Island, Ireland",
+   "motion": "push-in"
+  },
+  "modern-05": {
+   "type": "external-image",
+   "source": "commons:File:Lambay Island northern cape.jpg",
+   "caption": "Lambay Island from the air",
+   "motion": "push-in"
+  },
+  "species-02": {
+   "type": "external-image",
+   "source": "commons:File:Agile wallaby Macropus agilis canefields Ingham Queensland 1985 IMG 0086.jpg",
+   "caption": "Agile wallaby · Queensland",
+   "motion": "push-in"
+  },
+  "record-02": {
+   "type": "external-image",
+   "source": "commons:File:Phalanger orientalis 338747325.jpg",
+   "caption": "Cuscus"
+  }
+ },
+ "picks": {
+  "hook-02": "pix:15533",
+  "hook-03": "pix:85106",
+  "hook-04": "pix:2119",
+  "hook_question-02": "pix:388064",
+  "hook_question-03": "pix:183960",
+  "hook_question-04": "pix:217115",
+  "hook_question-05": "pix:275633",
+  "hook_question-06": "pix:261764",
+  "islands-01": "pix:38461",
+  "islands-03": "pix:86369",
+  "dig-01": "pix:15526",
+  "dig-03": "pix:20302",
+  "dig-04": "pix:40062",
+  "dig-05": "pix:239088",
+  "dig-06": "pix:265188",
+  "dig-07": "pix:12634",
+  "goat-01": "pix:113681",
+  "goat-02": "pix:128697",
+  "goat-04": "pix:240662",
+  "species-03": "pix:85659",
+  "species-06": "pix:215490",
+  "sahul-02": "pix:22619",
+  "sahul-03": "pix:135658",
+  "sahul-04": "pix:74888",
+  "sahul-06": "pix:19368",
+  "swim-01": "pix:186094",
+  "swim-02": "pix:175024",
+  "swim-03": "pix:70796",
+  "swim-04": "pix:283533",
+  "swim-05": "pix:204565",
+  "swim-06": "pix:338904",
+  "swim-07": "pix:191125",
+  "dating-01": "pix:221870",
+  "dating-02": "pix:122640",
+  "dating-03": "pix:31839",
+  "dating-04": "pix:68055",
+  "record-04": "pix:103364",
+  "record-05": "pix:42396",
+  "boat-02": "pix:71122",
+  "boat-03": "pix:33194",
+  "boat-04": "pix:147246",
+  "boat-05": "pix:184864",
+  "why_food-01": "pix:41010",
+  "why_food-02": "pix:71320",
+  "why_food-03": "pix:240501",
+  "why_food-04": "pix:214582",
+  "why_pets-02": "pix:286566",
+  "why_pets-03": "pix:283976",
+  "doubt-01": "pix:184069",
+  "doubt-02": "pix:153976",
+  "doubt-03": "pix:138278",
+  "long_life-02": "pix:222154",
+  "modern-02": "pix:34874",
+  "modern-06": "pix:4006",
+  "modern-07": "pix:188600",
+  "finale-01": "pix:180671",
+  "finale-02": "pix:186070",
+  "finale-03": "pix:21175",
+  "finale-04": "pix:348116",
+  "finale-05": "pix:86456",
+  "finale-06": "pix:174691",
+  "finale-07": "pix:204276",
+  "finale-08": "pix:383541",
+  "finale-09": "pix:261489",
+  "wallace-03": "pix:202318",
+  "why_pets-05": "pix:289175",
+  "modern-03": "pix:356398",
+  "record-01": "pix:75635",
+  "islands-02": "pix:10785"
+ },
+ "scenes": {
+  "hook": {
+   "queries": [
+    "tropical island aerial",
+    "limestone cliff sea",
+    "rock cave"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "looking at a goat",
+     "data": {
+      "text": "First guess: a goat?"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "wallaby",
+    "sea horizon",
+    "tropical sea",
+    "ocean waves",
+    "island sunset",
+    "wallaby grass"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "people brought them",
+     "data": {
+      "text": "Brought by people? By sea",
+      "sub": "≈42,000 years ago"
+     }
+    }
+   ]
+  },
+  "islands": {
+   "queries": [
+    "tropical island aerial",
+    "indonesia island",
+    "island coast forest"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "The island is called",
+     "data": {
+      "title": "Tanimbar Islands",
+      "center": [
+       -8.5,
+       133.0
+      ],
+      "span_km": 1500,
+      "marker": {
+       "lat": -7.975,
+       "lon": 131.3075,
+       "label": "Tanimbar Islands"
+      },
+      "areas": [
+       {
+        "lat": -15.5,
+        "lon": 133.5,
+        "label": "AUSTRALIA"
+       },
+       {
+        "lat": -4.6,
+        "lon": 138.5,
+        "label": "NEW GUINEA"
+       },
+       {
+        "lat": -5.6,
+        "lon": 128.3,
+        "label": "Banda Sea",
+        "size": 26
+       },
+       {
+        "lat": -9.6,
+        "lon": 135.4,
+        "label": "Arafura Sea",
+        "size": 26
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "north of the Australian city",
+     "data": {
+      "text": "Fordata · ≈550 km north of Darwin"
+     }
+    }
+   ]
+  },
+  "dig": {
+   "queries": [
+    "limestone rock",
+    "cave rock",
+    "stone tools",
+    "rock overhang",
+    "tropical forest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "a team led by archaeologist",
+     "data": {
+      "text": "2022 · Hendri Kaharudin",
+      "sub": "Australian National University"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "small test pit",
+     "data": {
+      "text": "Test pit · 1 × 1 m",
+      "sub": "Elivavan rock shelter · first dig on Fordata"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "nearly two thousand",
+     "data": {
+      "value": 923,
+      "label": "wallaby bones · out of 1,973 vertebrate bones",
+      "group": true
+     }
+    }
+   ]
+  },
+  "goat": {
+   "queries": [
+    "goat",
+    "wallaby",
+    "kangaroo"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "definitely not a goat",
+     "data": {
+      "text": "\"Well, that's definitely not a goat\"",
+      "sub": "Shimona Kealy, ANU and Australian Museum"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "We did not expect",
+     "data": {
+      "text": "\"We did not expect to find wallabies\"",
+      "sub": "Hendri Kaharudin"
+     }
+    }
+   ]
+  },
+  "species": {
+   "queries": [
+    "wallaby",
+    "wallaby grass",
+    "kangaroo",
+    "pademelon",
+    "rainforest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "agile wallaby",
+     "data": {
+      "text": "Agile wallaby · Notamacropus agilis",
+      "sub": "males up to 27 kg · northern Australia, southern New Guinea"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The second is the pademelon",
+     "data": {
+      "text": "Pademelon · Thylogale",
+      "sub": "red-legged pademelon: 2.5–7 kg · rainforest"
+     }
+    }
+   ]
+  },
+  "sahul": {
+   "queries": [
+    "ice age sea",
+    "coast cliffs",
+    "ocean waves",
+    "sea horizon",
+    "australia coast"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "sea levels were lower",
+     "data": {
+      "value": "−120",
+      "label": "Ice Age sea level (as low as)",
+      "group": false,
+      "unit": "m"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Scientists call it Sahul",
+     "data": {
+      "text": "Sahul",
+      "sub": "Australia + New Guinea + Aru Islands"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "People reached Sahul",
+     "data": {
+      "text": "≥ 65,000 years ago",
+      "sub": "people reach Sahul from Asia"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "more than a hundred kilometers of",
+     "data": {
+      "text": "over 100 km of deep, open water",
+      "sub": "between Sahul and Tanimbar"
+     }
+    }
+   ]
+  },
+  "wallace": {
+   "queries": [
+    "indonesia sea",
+    "island volcano sea",
+    "strait sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "the naturalist Alfred",
+     "data": {
+      "text": "Alfred Russel Wallace · 1859"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "a strait only about",
+     "data": {
+      "text": "Lombok Strait · ≈35 km",
+      "sub": "the line between Bali and Lombok"
+     }
+    }
+   ]
+  },
+  "swim": {
+   "queries": [
+    "kangaroo",
+    "wallaby",
+    "sea waves",
+    "ocean",
+    "beach",
+    "coast"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "poor swimmers",
+     "data": {
+      "text": "Wallabies are poor swimmers",
+      "sub": "known swims: ≈10 km"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "spotted more than six",
+     "data": {
+      "text": "6.2 km off the Queensland coast",
+      "sub": "rescued by water police · nicknamed \"Dawny\""
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "a hundred kilometers is",
+     "data": {
+      "value": "100+",
+      "label": "to Tanimbar",
+      "group": true,
+      "unit": "km"
+     }
+    }
+   ]
+  },
+  "dating": {
+   "queries": [
+    "stone tools",
+    "sea shells",
+    "limestone"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Radiocarbon dating",
+     "data": {
+      "text": "≈42,000 years ago",
+      "sub": "radiocarbon · earliest traces of people on Fordata"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "kept coming back",
+     "data": {
+      "text": "People here until ≈34,000 years ago",
+      "sub": "stone tools · seashells"
+     }
+    }
+   ]
+  },
+  "record": {
+   "queries": [
+    "cuscus",
+    "forest night",
+    "island coast",
+    "wild boar"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The previous record",
+     "data": {
+      "text": "Previous record: ≈20,000 years later"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "wild boar were taken",
+     "data": {
+      "text": "Wild boar: Taiwan → Japan",
+      "sub": "cuscuses: New Guinea → New Ireland"
+     }
+    }
+   ]
+  },
+  "boat": {
+   "queries": [
+    "bamboo raft",
+    "ocean",
+    "sea horizon",
+    "waves",
+    "island horizon"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The boats themselves",
+     "data": {
+      "text": "No boats survived",
+      "sub": "maybe a raft"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "at least six different",
+     "data": {
+      "value": 6,
+      "label": "animals at least · at least one pair of each species needed",
+      "group": true
+     }
+    }
+   ]
+  },
+  "why_food": {
+   "queries": [
+    "lizard",
+    "tropical forest",
+    "wallaby grass",
+    "island"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "almost no large animals",
+     "data": {
+      "text": "Fordata: almost no large animals",
+      "sub": "mostly lizards and rats"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "a herd of wallabies",
+     "data": {
+      "text": "Idea 1: a \"living larder\""
+     }
+    }
+   ]
+  },
+  "why_pets": {
+   "queries": [
+    "wallaby joey",
+    "wallaby",
+    "kangaroo joey",
+    "cuscus"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "might have been pets",
+     "data": {
+      "text": "Idea 2: pets?",
+      "sub": "Adam Brumm, Griffith University"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Something similar is known",
+     "data": {
+      "text": "Cuscuses live semi-tame",
+      "sub": "Shimona Kealy"
+     }
+    }
+   ]
+  },
+  "doubt": {
+   "queries": [
+    "ocean waves",
+    "sea",
+    "coast"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Australian ecologist Corey",
+     "data": {
+      "text": "Corey Bradshaw, Flinders University",
+      "sub": "the swim may have been shorter"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The debate goes on",
+     "data": {
+      "text": "The debate goes on",
+      "sub": "only one pit dug so far"
+     }
+    }
+   ]
+  },
+  "long_life": {
+   "queries": [
+    "tropical forest",
+    "island"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "And they vanished",
+     "data": {
+      "text": "17th–19th centuries",
+      "sub": "wallabies vanish from the islands"
+     }
+    }
+   ]
+  },
+  "modern": {
+   "queries": [
+    "rock wallaby",
+    "hawaii forest",
+    "ireland island",
+    "wallaby",
+    "kangaroo",
+    "sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "a pair of rock wallabies",
+     "data": {
+      "text": "Oahu, Hawaii · 1916",
+      "sub": "a pair of rock wallabies escaped from a private zoo"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Their descendants",
+     "data": {
+      "text": "Their descendants still live on Oahu",
+      "sub": "fewer than 100 in 1981–82 · protected by state law"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "the island of Lambay",
+     "data": {
+      "text": "Lambay Island, Ireland · 1980s",
+      "sub": "wallabies from Dublin Zoo"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "feral wallabies",
+     "data": {
+      "text": "New Zealand · England · Scotland · France · Isle of Man"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "wallaby",
+    "sea sunset",
+    "ocean",
+    "wallaby sunset",
+    "island sunset",
+    "kangaroo",
+    "beach sunset",
+    "sea horizon",
+    "waves sunset"
+   ],
+   "overlays": [
+    {
+     "template": "title-card",
+     "cue": "Most likely, people brought",
+     "data": {
+      "title": "Most likely: people. On purpose",
+      "subtitle": "across 100+ km of sea · ≈42,000 years ago"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Ceri Shipton",
+     "data": {
+      "text": "\"You don't carry live animals across 100 km of open sea by accident\"",
+      "sub": "Ceri Shipton, ANU"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "the other way",
+     "data": {
+      "text": "A route west, out of Sahul"
+     }
+    }
+   ]
+  }
+ }
+}
