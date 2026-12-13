@@ -122,6 +122,16 @@ EN = {
     "вода · 33–36 м": "water · 33–36 m", "колодец 1939 года": "the 1939 well", "10-этажный дом ≈ 30 м": "10-story building ≈ 30 m",
     "Корни дерева Тенере дотянулись до воды": "The roots of the Tree of Ténéré reached the water",
     "схема, пропорции условные; дом — для сравнения глубины": "schema, not to scale; the building is there to compare the depth",
+    # 009 dinosaur blood
+    "Срез кости: каналы сосудов": "Bone cross-section: vascular canals", "каналы, где проходили сосуды": "canals that held blood vessels",
+    "овальные структуры внутри канала": "oval structures inside a canal",
+    "схема, не микроснимок из статьи; размеры условные": "schema, not a micrograph from the paper; sizes not to scale",
+    "Гем — часть гемоглобина": "Heme: part of hemoglobin", "атом железа в центре": "an iron atom at the center",
+    "держит кислород": "holds on to oxygen", "гем делает кровь красной": "heme makes blood red",
+    "упрощённая схема молекулы": "simplified schema of the molecule", "Довод Мэри Швайцер": "Mary Schweitzer's objection",
+    "эритроцит птицы": "a bird's red blood cell", "с ядром, в середине выпуклый": "has a nucleus, bulges in the middle",
+    "найденные структуры": "the structures found", "вогнутые, без выпуклости, меньше": "concave, no bulge, size doesn't match",
+    "схема: вид сверху и сбоку, размеры условные": "schema: top and side views, sizes not to scale",
 }
 
 
@@ -607,9 +617,9 @@ def heme_molecule(p):
     d.ellipse([cx - 60, cy - 60, cx + 60, cy + 60], fill=(176, 60, 40, 255), outline=(240, 160, 120, 255), width=5)
     ctext(d, (cx, cy), "Fe", font("serif", 56), C["text"])
     f, fs = font("sans_bold", 40), font("sans", 32)
-    d.text((1180, 420), "атом железа в центре", font=f, fill=C["accent"])
-    d.text((1180, 480), "держит кислород", font=fs, fill=C["muted"])
-    d.text((1180, 640), "гем делает кровь красной", font=f, fill=C["text"])
+    d.text((1180, 420), tr("атом железа в центре"), font=f, fill=C["accent"])
+    d.text((1180, 480), tr("держит кислород"), font=fs, fill=C["muted"])
+    d.text((1180, 640), tr("гем делает кровь красной"), font=f, fill=C["text"])
     _note(d, "упрощённая схема молекулы")
     return img
 

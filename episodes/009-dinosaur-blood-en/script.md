@@ -1,5 +1,7 @@
 # 009 — Кровь динозавра, 115 миллионов лет
 
+> **English remake (009-en, 2026-12-13):** narration rewritten in English from the same fact table; added sourced details (re-checked 2026-12-13): structures ≈23×20 µm (Sci.News; Science News ≈20 µm), iron/carbon/nitrogen, HPLC-MS heme B and 3,8-diethyl heme B, microbial-mat comparison against contamination, hausmannite as antioxidant-like, Grice «no reference for what a 115-million-year-old dinosaur red blood cell should look like», future tests on other fossils (The Scientist); Schweitzer: heme signal from the whole bone, «I am not convinced» (Science News). Her «smaller» changed to «size doesn't match» (sources say «differ in size and shape»). The Russian «другие учёные» for the late-1990s reports changed to neutral «researchers». The «impossible → what if» line is reported speech (no verbatim English source at hand). No reconstructions in this episode.
+
 **Настроение:** удивительное (после «загадочного» 008)
 **Длина:** ~8,2 минуты (≈950 слов; у пилота 969 слов = 8:16)
 **Текст для озвучки:** `narration.txt` (источник истины для текста; этот файл — план и проверка фактов).

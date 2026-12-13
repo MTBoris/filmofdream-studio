@@ -40,10 +40,10 @@
      "dur": 4.67,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "Сто пятнадцать миллионов лет назад",
+      "cue": "One hundred fifteen million years ago",
       "data": {
        "value": 115,
-       "label": "млн лет назад · Бразилия"
+       "label": "million years ago · Brazil"
       }
      },
      "pick": "pix:35737"
@@ -81,9 +81,9 @@
      "dur": 4.67,
      "overlay": {
       "template": "lower-third",
-      "cue": "в ноябре две тысячи двадцать шестого",
+      "cue": "In November 2026",
       "data": {
-       "text": "Ноябрь 2026 · PNAS"
+       "text": "November 2026 · PNAS"
       }
      },
      "pick": "pix:43953"
@@ -403,9 +403,9 @@
      "dur": 5.97,
      "overlay": {
       "template": "ocean-map",
-      "cue": "В штате Сеара",
+      "cue": "In the state of Ceará",
       "data": {
-       "title": "Бразилия · штат Сеара",
+       "title": "Brazil · State of Ceará",
        "center": [
         -7.5,
         -40.0
@@ -415,13 +415,13 @@
        "marker": {
         "lat": -7.19,
         "lon": -39.74,
-        "label": "Сантана-ду-Кариири"
+        "label": "Santana do Cariri"
        },
        "areas": [
         {
          "lat": -9.5,
          "lon": -42.5,
-         "label": "БРАЗИЛИЯ"
+         "label": "BRAZIL"
         }
        ]
       }
@@ -464,10 +464,10 @@
      "dur": 5.97,
      "overlay": {
       "template": "lower-third",
-      "cue": "формацией Ромуальду",
+      "cue": "Romualdo Formation",
       "data": {
-       "text": "2008 · карьер Педра-Бранка",
-       "sub": "формация Ромуальду"
+       "text": "2008 · Pedra Branca mine",
+       "sub": "Romualdo Formation"
       }
      },
      "pick": "pix:132116"
@@ -586,9 +586,9 @@
      "dur": 7.12,
      "overlay": {
       "template": "lower-third",
-      "cue": "Второго сентября",
+      "cue": "On September second",
       "data": {
-       "text": "2 сентября 2018 · пожар в музее"
+       "text": "September 2, 2018 · fire at the museum"
       }
      },
      "pick": "pix:77236"
@@ -629,9 +629,9 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "Но хранилище",
+      "cue": "But the storage room",
       "data": {
-       "text": "Хранилище с костями уцелело"
+       "text": "The storage room with the bones survived"
       }
      },
      "pick": "pix:1310"
@@ -676,10 +676,10 @@
      "dur": 6.49,
      "overlay": {
       "template": "lower-third",
-      "cue": "и дали ему имя",
+      "cue": "given its name",
       "data": {
        "text": "Aratasaurus museunacionali",
-       "sub": "«ара» — рождённый, «ата» — огонь (язык тупи)"
+       "sub": "\"ara\" = born, \"ata\" = fire (Tupi language)"
       }
      },
      "pick": "pix:76819"
@@ -822,9 +822,9 @@
      "dur": 8.04,
      "overlay": {
       "template": "lower-third",
-      "cue": "Длина около трёх метров",
+      "cue": "About three meters long",
       "data": {
-       "text": "≈3 м · ≈34 кг · ≈4 года"
+       "text": "≈3 m (10 ft) · ≈34 kg (75 lb) · ≈4 years old"
       }
      },
      "pick": "pix:135192"
@@ -932,9 +932,9 @@
      "dur": 7.46,
      "overlay": {
       "template": "lower-third",
-      "cue": "Внутри кости есть каналы",
+      "cue": "Inside a bone there are tiny canals",
       "data": {
-       "text": "Каналы сосудов"
+       "text": "Vascular canals"
       }
      },
      "pick": "pix:216233"
@@ -984,7 +984,7 @@
      "asset_id": "bone_section",
      "motion": "push-in",
      "dur": 6.97,
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "structures-02",
@@ -1089,9 +1089,9 @@
      "dur": 8.7,
      "overlay": {
       "template": "lower-third",
-      "cue": "гем молекула с атомом железа",
+      "cue": "a molecule with an iron atom",
       "data": {
-       "text": "Гем — молекула гемоглобина с железом"
+       "text": "Heme: the iron-carrying molecule of hemoglobin"
       }
      },
      "pick": "pix:216231"
@@ -1102,7 +1102,7 @@
      "asset_id": "heme_molecule",
      "motion": "push-in",
      "dur": "rest",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     }
    ]
   },
@@ -1143,10 +1143,10 @@
      "dur": 6.94,
      "overlay": {
       "template": "lower-third",
-      "cue": "это первый случай",
+      "cue": "this is the first time",
       "data": {
-       "text": "Первый гем внутри таких структур в кости динозавра",
-       "sub": "по словам авторов"
+       "text": "First heme found inside such structures in a dinosaur bone",
+       "sub": "according to the authors"
       }
      },
      "pick": "pix:349087"
@@ -1228,10 +1228,10 @@
      "dur": 7.96,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "почти в четыреста раз",
+      "cue": "almost four hundred times",
       "data": {
        "value": "≈400",
-       "label": "раз дольше, чем существует наш вид"
+       "label": "times longer than our species has existed"
       }
      },
      "pick": "pix:216720"
@@ -1312,9 +1312,9 @@
      "dur": 9.28,
      "overlay": {
       "template": "lower-third",
-      "cue": "Кислорода там было мало",
+      "cue": "There was little oxygen",
       "data": {
-       "text": "Мало кислорода · микробные плёнки"
+       "text": "Little oxygen · microbial mats"
       }
      },
      "pick": "pix:38685"
@@ -1357,9 +1357,9 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "минерал хаусманнит",
+      "cue": "called hausmannite",
       "data": {
-       "text": "Хаусманнит — оксид марганца"
+       "text": "Hausmannite: a manganese oxide"
       }
      },
      "pick": "pix:232832"
@@ -1402,9 +1402,9 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "аминокислоты",
+      "cue": "amino acids",
       "data": {
-       "text": "Аминокислоты коллагена"
+       "text": "Amino acids linked to collagen"
       }
      },
      "pick": "pix:70899"
@@ -1557,9 +1557,9 @@
      "dur": 8.27,
      "overlay": {
       "template": "lower-third",
-      "cue": "В Монтане раскопали тираннозавра",
+      "cue": "In Montana",
       "data": {
-       "text": "≈68 млн лет · Монтана"
+       "text": "≈68 million years · Montana"
       }
      },
      "pick": "pix:136837"
@@ -1599,9 +1599,9 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "больше девятисот килограммов",
+      "cue": "more than nine hundred kilograms",
       "data": {
-       "text": "Блок породы >900 кг"
+       "text": "A block of rock > 900 kg"
       }
      },
      "pick": "pix:111483"
@@ -1682,9 +1682,9 @@
      "dur": 6.02,
      "overlay": {
       "template": "lower-third",
-      "cue": "гибкие ветвящиеся",
+      "cue": "flexible, branching",
       "data": {
-       "text": "Гибкие сосуды"
+       "text": "Flexible blood vessels"
       }
      },
      "pick": "pix:197486"
@@ -1794,9 +1794,9 @@
      "dur": 6.02,
      "overlay": {
       "template": "lower-third",
-      "cue": "тираннозавр был самкой",
+      "cue": "was a female",
       "data": {
-       "text": "Самка"
+       "text": "Female"
       }
      },
      "pick": "pix:219862"
@@ -1836,9 +1836,9 @@
      "dur": 6.02,
      "overlay": {
       "template": "lower-third",
-      "cue": "в конце девяностых",
+      "cue": "in the late 1990s",
       "data": {
-       "text": "Конец 1990-х — похожие споры"
+       "text": "Late 1990s: similar disputes"
       }
      },
      "pick": "pix:92843"
@@ -1923,7 +1923,7 @@
      "asset_id": "cells_compare",
      "motion": "push-in",
      "dur": 8.79,
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "her_doubt-03",
@@ -1958,10 +1958,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "Значит говорит она",
+      "cue": "She is not convinced",
       "data": {
-       "text": "«Значит, сходство по форме не подтверждено»",
-       "sub": "Мэри Швайцер"
+       "text": "\"I am not convinced\"",
+       "sub": "Mary Schweitzer, to Science News"
       }
      },
      "pick": "pix:83831"
@@ -2114,10 +2114,10 @@
      "dur": 7.72,
      "overlay": {
       "template": "lower-third",
-      "cue": "гем и ДНК",
+      "cue": "heme and DNA",
       "data": {
-       "text": "Гем ≠ ДНК",
-       "sub": "Тимоти Клиланд, Смитсоновский институт"
+       "text": "Heme ≠ DNA",
+       "sub": "Timothy Cleland, Smithsonian"
       }
      },
      "pick": "pix:86176"
@@ -2295,10 +2295,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "Если бы мы смогли перейти",
+      "cue": "What she hopes for",
       "data": {
-       "text": "«Если бы мы смогли перейти от „это невозможно“ к „а что, если возможно?“»",
-       "sub": "Мэри Швайцер"
+       "text": "From \"impossible\" to \"what if it is possible?\"",
+       "sub": "Mary Schweitzer (paraphrased)"
       }
      },
      "pick": "pix:85207"

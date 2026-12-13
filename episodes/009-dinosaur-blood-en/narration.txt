@@ -1,78 +1,80 @@
 # Narration for TTS. One line = one TTS call (1-3 sentences).
-# "+" before a vowel marks stress (converted to IPA for Azure). "@scene name" starts a visual scene. Blank line = paragraph pause. Line ending with " //" = dramatic pause after it.
+# "@scene name" starts a visual scene. Blank line = paragraph pause. Line ending with " //" = dramatic pause after it.
 @scene hook
-Сто пятнадцать миллионов лет назад в Бразилии умер небольшой хищный динозавр. //
-А в ноябре две тысячи двадцать шестого года учёные объявили: в его кости они нашли следы крови. //
+One hundred fifteen million years ago, a small meat-eating dinosaur died in what is now Brazil. //
+In November 2026, scientists announced that its bone still holds traces of its blood. //
 @scene hook_doubt
-Не отпечаток. Не рисунок на камне. А крошечные структуры, похожие на красные кровяные клетки, и молекулы, из которых когда-то состояла его кровь.
-Но далеко не вс+е учёные с этим согласны. //
+Not a print in the rock. Not a stain that looks like blood. Tiny structures shaped like red blood cells, and molecules that once carried oxygen through its body.
+But not everyone believes it. And one of the doubters is a scientist who once made a famous find just like this herself. //
 @scene hook_question
-Может ли кровь пережить сто пятнадцать миллионов лет? Что именно нашли в этой кости? И почему одна из самых известных исследовательниц в этой области не верит в находку? //
-Если вам интересны открытия, которые меняют представления о прошлом Земли, — подпишитесь на «Фильм оф Дрим». Мы разбираем их без преувеличений: что доказано, а что пока под вопросом. //
+Can anything from blood really survive a hundred and fifteen million years? What exactly is inside this bone? And why does one of the best-known experts on dinosaur soft tissue say she is not convinced? //
+If you like discoveries that change what we know about Earth's deep past, told straight, with what's proven and what's still a question, subscribe to Film of Dream. //
 @scene find_2008
-История начинается в две тысячи восьмом году на северо-востоке Бразилии. В штате Се+ара есть гипсовый карьер Пэдра-Бр+анка.
-Здесь выходят на поверхность древние слои, которые геологи называют формацией Ромуальду. Когда-то здесь были мелкие, стоячие водоёмы.
-В одном из слоёв нашли кости ноги небольшого динозавра.
+Our story starts in 2008, in northeastern Brazil. In the state of Ceará there is a gypsum mine called Pedra Branca.
+Here, ancient layers of rock come to the surface. Geologists call them the Romualdo Formation. Long ago, this was a place of shallow, still water.
+And in one of those layers, workers found the leg bones of a small dinosaur.
 @scene museum
-Окаменелость отвезли в Национальный музей Бразилии в Рио-де-Жан+ейро. Это самое старое научное учреждение страны.
-Второго сентября две тысячи восемнадцатого года в музее случился огромный пожар. Сгорела большая часть его коллекций.
-Но хранилище, где лежали эти кости, уцелело. //
+The fossil was taken to the National Museum of Brazil in Rio de Janeiro, the oldest scientific institution in the country.
+On September second, 2018, a huge fire broke out in the museum, and most of its collections were lost.
+But the storage room that held these bones survived. //
 @scene name
-В две тысячи двадцатом году динозавра описали и дали ему имя — арат+азавр. На языке индейцев тупи «ара» — рождённый, «ат+а» — огонь.
-А вторая часть имени — в честь Национального музея. Получилось «ящер, рождённый из огня музея». //
+In 2020, the dinosaur was described and given its name: Aratasaurus. In the Tupi language, "ara" means born, and "ata" means fire.
+The second half of the name honors the National Museum. Put it together, and you get the lizard born from the museum's fire. //
 @scene animal
-Каким он был? Это хищник из группы тероп+од — той же большой группы, к которой относятся тираннозавр и предки птиц. Но совсем небольшой.
-Длина — около трёх метров, вес — примерно тридцать пять килограммов. По срезу кости учёные определили: ему было около четырёх лет. Молодой зверь, который ещё не вырос до конца.
-От него сохранилась только часть правой задней ноги. Но этого оказалось достаточно.
+So what was it like? Aratasaurus was a theropod, the same big group that includes Tyrannosaurus rex and the ancestors of birds. But this one was small.
+About three meters long, roughly ten feet, and around thirty-four kilograms, about seventy-five pounds. A thin slice of its bone showed that it was only about four years old. A young animal that had not finished growing.
+All that survives of it is part of its right hind leg. But that turned out to be enough.
 @scene canals
-Внутри кости есть каналы. При жизни по ним проходили кровеносные сосуды.
-Команда учёных под руководством Кл+ити Гр+айс из Университета Кёртина в Австралии решила заглянуть в эти каналы. Очень внимательно.
+Inside a bone there are tiny canals. In life, blood vessels ran through them.
+A team led by geochemist Kliti Grice of Curtin University in Australia decided to look inside those canals. Very, very closely.
 @scene structures
-И вот что они увидели. Внутри каналов — множество крошечных овальных структур. По форме, размеру и расположению они похожи на красные кровяные клетки — эритроциты. //
+And this is what they saw. Inside the canals, lots of tiny oval structures, each about a fiftieth of a millimeter across. In shape, size and arrangement, they look like red blood cells. //
 @scene heme
-Но форма — это ещё не доказательство. Поэтому учёные стали искать химию.
-В крови есть гемоглобин — белок, который переносит кислород. А в его центре — гем, молекула с атомом железа. Именно гем делает кровь красной.
-И в этих структурах они обнаружили следы гема. Прямо на месте, внутри самой кости. //
+But a shape is not proof. So the scientists went looking for chemistry.
+Blood contains hemoglobin, the protein that carries oxygen. At its heart sits heme, a molecule with an iron atom in the middle. Heme is what makes blood red.
+The team sliced the bone into thin sections and scanned them. Inside the oval structures, they found iron, carbon and nitrogen together, and signals of heme itself, right there in the bone.
+They also pulled molecules out of the bone and ran them through a mass spectrometer. Out came heme B, the same kind of heme that is in your blood today, and a chemically altered version of it. //
 @scene first
-По словам авторов, это первый случай, когда гем нашли непосредственно внутри таких структур в кости динозавра.
-И это самое древнее химическое свидетельство чего-то, связанного с кровью, в окаменелостях динозавров. //
+According to the authors, this is the first time heme has been found inside structures like these in a dinosaur bone.
+They also checked the mud around the fossil. It was full of pigments from ancient microbes, but the heme signal was much stronger in the bone. So it was probably not just contamination. //
 @scene why_preserved
-Как такое могло сохраниться? Сто пятнадцать миллионов лет — это почти в четыреста раз дольше, чем существует наш вид, человек разумный.
-Учёные предполагают: динозавра очень быстро засыпало осадками на дне стоячего водоёма. Кислорода там было мало, а на дне росли плёнки микробов.
-Разложение замедлилось. А потом клетки начали заполняться минералами. Внутри структур нашли оксид марганца — минерал хаусманнит. Он мог помочь им сохранить форму.
+How could anything like this survive? A hundred and fifteen million years is almost four hundred times longer than our own species has existed.
+The scientists think the dinosaur was buried very quickly in sediment at the bottom of still water. There was little oxygen down there, and mats of microbes covered the bottom.
+Decay slowed down. Then the structures began to fill with minerals. Inside them, the team found a manganese oxide called hausmannite.
+Minerals like this can mop up the reactive oxygen that damages molecules, a bit like the antioxidants in our own cells. The authors think that may have helped these structures keep their shape and their chemistry.
 @scene collagen
-Нашли в кости и другое: аминокислоты, которые связаны с коллагеном — белком, из которого состоят кости и связки.
+The bone held something else too: amino acids linked to collagen, the protein that bones and ligaments are made of.
 @scene schweitzer
-Звучит убедительно. Но тут на сцену выходит Мэри Шв+айцер.
-Американская исследовательница, которая больше тридцати лет ищет в костях динозавров остатки мягких тканей. Её трудно заподозрить в недоверии к таким находкам.
+It sounds convincing. But this is where Mary Schweitzer comes in.
+She is an American scientist who has spent more than thirty years searching dinosaur bones for traces of soft tissue. She is hardly someone who dismisses finds like this.
 @scene t_rex
-Двадцать лет назад сама Шв+айцер прославилась похожим открытием. В Монтане раскопали тираннозавра возрастом около шестидесяти восьми миллионов лет.
-Чтобы вывезти его кости вертолётом, огромный блок породы весом больше девятисот килограммов пришлось расколоть. И кусочек ноги попал в лабораторию Шв+айцер.
+Twenty years ago, Schweitzer became famous for a discovery much like this one. In Montana, a team dug up a Tyrannosaurus rex about sixty-eight million years old.
+To fly its bones out by helicopter, they had to break apart a huge block of rock weighing more than nine hundred kilograms. And a piece of the leg ended up in Schweitzer's lab.
 @scene t_rex_vessels
-Там кусочек бедренной кости растворили в кислоте. И когда минералы ушли, осталось то, чего быть не могло: гибкие, ветвящиеся кровеносные сосуды. И круглые структуры, похожие на клетки. //
-В той же кости нашли особую ткань, которую самки птиц накапливают перед тем, как отложить яйца. Так выяснилось, что этот тираннозавр был самкой.
-Тогда многие ей не поверили. Споры идут до сих пор.
-А ещё раньше, в конце девяностых, другие учёные тоже сообщали о похожих на клетки крови структурах в костях динозавров. И эти работы тоже вызвали споры.
+There, a piece of the thigh bone was dissolved in acid. And when the minerals were gone, something was left that shouldn't have been there at all: flexible, branching blood vessels. And round structures that looked like cells. //
+In the same bone she found a special tissue that female birds build up before they lay eggs. That is how we know this T. rex was a female.
+Back then, many scientists didn't believe her. The argument still isn't over.
+And even earlier, in the late 1990s, researchers had already reported blood-cell-like structures in dinosaur bones. That work was disputed too.
 @scene her_doubt
-И вот теперь Шв+айцер сама сомневается в новой находке.
-Её главный довод: у птиц и рептилий в эритроцитах есть ядро, и клетка в середине выпуклая. А эти структуры, наоборот, вогнутые, без выпуклости — и меньше, чем обычно бывают такие клетки.
-И ещё: хаусманнита в живых клетках крови не бывает.
-«Значит, — говорит она, — сходство по форме не подтверждено». //
+And now Schweitzer herself doubts the new find.
+Her main point: in birds and reptiles, red blood cells have a nucleus, so the cell bulges in the middle. These structures do the opposite. They are dished inward, with no bulge, and their size doesn't match either.
+She also says the heme signal comes from the whole bone, not only from the oval structures. And hausmannite is never found in living blood cells.
+So, she says, the resemblance is not established. She is not convinced that heme has been identified for certain. //
 @scene answer_doubt
-Авторы отвечают так. Хаусманнит, по их мнению, появился уж+е при окаменении, а не был частью клетки.
-А форма клеток после смерти могла измениться. К тому же сравнивать динозавра с современными птицами и крокодилами можно лишь условно.
+The authors have an answer. In their view, the hausmannite formed later, while the bone was turning to stone. It was never part of the cell.
+And the cells could have changed shape after death. Kliti Grice points out that nobody has a reference for what a red blood cell of a hundred-and-fifteen-million-year-old dinosaur should look like. Comparing it with modern birds and crocodiles only goes so far.
 @scene dna
-Важная оговорка. Если нашли следы крови — значит, можно найти и ДНК? Нет.
-Палеонтолог Тимоти Кл+иланд из Смитсоновского института объясняет: гем и ДНК — совсем разные молекулы, и сохраняются они по-разному. Так что «Парк юрского периода» по-прежнему остаётся фантастикой. //
-Зато, по словам Клиланда, работа открывает новое направление: изучать, как именно в костях может сохраняться гем.
+One important caveat. If there are traces of blood, does that mean there could be DNA? No.
+Paleontologist Timothy Cleland of the Smithsonian explains that heme and DNA are completely different molecules, and they survive in different ways. So Jurassic Park is still science fiction. //
+But, Cleland says, the work opens a new direction: studying exactly how heme can survive inside bone.
 @scene open
-Но кое в чём Шв+айцер и авторы согласны. Она хвалит работу за то, что учёные применили сразу много методов. И допускает, что какие-то исходные молекулы в древних костях действительно могут сохраняться.
-«Если бы мы смогли перейти от „это невозможно“ к „а что, если возможно?“», — говорит она.
+And on some things, Schweitzer and the authors agree. She praises the team for using so many different methods at once. And she accepts that some original molecules may really survive in ancient bone.
+What she hopes for is a shift in how science asks the question: from "that's impossible" to "what if it is possible?"
 @scene finale
-Так нашли ли учёные кровь динозавра? //
-Честный ответ: нашли структуры, похожие на эритроциты, и химические следы гема — молекулы из гемоглобина. Это сильный аргумент.
-Но доказать, что это именно клетки крови, а не похожие на них образования, пока не удалось. Спор продолжается. //
-Самое интересное впереди. Кл+ити Гр+айс говорит: теперь у учёных есть методы, которые можно применить к другим окаменелостям. И, может быть, окажется, что такие следы прятались в музейных костях всегда — просто их никто не искал. //
+So, did scientists find dinosaur blood? //
+The honest answer: they found structures that look like red blood cells, and chemical traces of heme, the molecule from hemoglobin. That is a strong argument.
+But proving that these really are blood cells, and not something that only looks like them, hasn't been done yet. The debate goes on. //
+And the most exciting part may still be ahead. Kliti Grice says the team now has methods that can be used on other fossils. Next, they want to test whether the same molecular signatures turn up in other exceptionally preserved bones. Maybe traces like these have been sitting in museum drawers all along, and nobody thought to look. //
 
-А как вы думаете: смогут ли учёные когда-нибудь узнать о динозаврах всё — вплоть до цвета их крови? Напишите в комментариях.
-Подпишитесь на «Фильм оф Дрим», чтобы не пропустить, чем закончится этот спор.
+What do you think: will scientists one day learn everything about dinosaurs, right down to the color of their blood? Tell us in the comments.
+And subscribe to Film of Dream, so you'll find out how this debate ends.
