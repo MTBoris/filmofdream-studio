@@ -1,5 +1,28 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 004-en (English remake of 004 «Greyfriars Bobby») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/CafPkt4ADNk** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/004-greyfriars-bobby-en`.
+  Title: «A Dog Guarded His Master's Grave for 14 Years. Or Was It a Clever Business Trick?». Uploaded by `upload-built.yml`
+  (run 49114463233) from the reviewed build run **49110715652** (exactly the reviewed file). **Length 8:25** (1397 words,
+  en-US-AndrewNeural). Russian 004 untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 004 fact table, re-checked 2026-12-13 against Wikipedia
+  (Jess and son John, workhouse, Bobby aged ≈16, necropsy by Prof Thomas Walley: cancer of the jaw, buried inside the kirkyard gate,
+  Chambers an SSPCA director, «Auld Jock», 1981 headstone by the Dog Aid Society of Scotland, Mike Macbeth 2022 / ≈60 Dandie Dinmont
+  breeders), Historic UK (sacking under two tablestones, coffee house John had frequented, granite fountain, statue «made from life»)
+  and NBC News 2011 (Bondeson, Cardiff University: «quite an ugly dog», «a happy little dog», first Bobby died 1867). Overlay «tumour
+  of the jaw» → «cancer of the jaw» (Wikipedia wording). Subscribe #1: sentence starts ≈0:45, word «subscribe» at 0:50 (a little after
+  the 30–45 s target); #2 at 8:17.
+- Pictures: the same reviewed picks (no reconstructions, no Commons photos in 004, **$0**); collar figure: plate already English, the line
+  under it now «the inscription on Bobby's brass collar plate / the collar is kept at the Museum of Edinburgh» (`figures.py` EN table);
+  captions/overlays/map labels translated, cues on English words, `sb_retime.py`; two_dogs shots rebalanced by hand (the English scene is
+  51 s vs 41 s; the «Theory: a swap around 1867» overlay moved to the younger-dog shot). One build, no fixes needed.
+- Review (frame sheets every 2 s): no Cyrillic in any frame, in shots.json, in the description or on the thumbnail («14 YEARS / AT A GRAVE?»);
+  no faces close (hands with a quill 6:14, tiny far-away people 5:20). Known small things are the same as in the Russian 004 (English
+  country churches/graveyards, coffee cups, a Yorkshire terrier and other breeds for Bobby, a city street under «smallest listed monument»
+  4:20, Highland cattle under «farmer or policeman» 7:10). ASR: Bondeson → «bonson», Dandie Dinmont → «dandy dimmit», Walley → «wally»,
+  Auld → «old» — please listen; the rest are numbers.
+- Remakes status: 004–017 done; next by the order: 003, 002, 001.
+
 ## Episode 005-en (English remake of 005 «Hessdalen lights») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/uf4a-CX51dY** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/005-hessdalen-lights-en`.
   Title: «Strange Lights Have Haunted a Norwegian Valley for 40 Years. Radar Saw What People Couldn't». Uploaded by `upload-built.yml`
