@@ -826,7 +826,130 @@
     "prompt": "Spring 1889, an orange orchard in Los Angeles, a single orange tree completely covered by a large white canvas tent tied to stakes, neighbouring trees with white cottony insects on the branches, warm morning light, no people, no text, no logos, documentary style, slow camera push-in",
     "seconds": 6
    }
+  },
+  "hook_question-02": {
+   "type": "external-image",
+   "source": "nasa:iss074e0791011",
+   "motion": "push-in"
+  },
+  "new-09": {
+   "type": "external-image",
+   "source": "nasa:iss069e030011",
+   "motion": "pull-out"
+  },
+  "dark-03": {
+   "type": "external-image",
+   "source": "nasa:iss074e0760459",
+   "motion": "pan-left"
+  },
+  "vedalia-01": {
+   "query": "lady beetle",
+   "queries": [
+    "ladybird beetle",
+    "coccinella",
+    "ladybug wings"
+   ]
+  },
+  "vedalia-06": {
+   "query": "ladybug flying",
+   "queries": [
+    "ladybug wings open",
+    "ladybug takeoff",
+    "ladybird flying"
+   ]
+  },
+  "vedalia-09": {
+   "query": "orange orchard",
+   "queries": [
+    "orange tree fruit",
+    "citrus grove",
+    "orange plantation",
+    "tangerine tree"
+   ]
+  },
+  "finale-02": {
+   "query": "ladybug sky",
+   "queries": [
+    "ladybug top of grass",
+    "ladybug flower macro",
+    "ladybird macro"
+   ]
+  },
+  "finale-04": {
+   "query": "andes mountains sunset",
+   "queries": [
+    "altiplano",
+    "andes landscape",
+    "patagonia mountains"
+   ]
+  },
+  "finale-06": {
+   "query": "ladybug dew",
+   "queries": [
+    "ladybug morning",
+    "ladybug plant",
+    "ladybird leaf"
+   ]
+  },
+  "finale-07": {
+   "query": "ladybug walking leaf",
+   "queries": [
+    "ladybug crawling",
+    "ladybird crawling",
+    "ladybug on hand plant"
+   ]
   }
  },
- "picks": {}
+ "picks": {
+  "hook-01": "pix:128114",
+  "hook-02": "pix:128192",
+  "hook_question-01": "pix:350500",
+  "hook_question-04": "pix:9392",
+  "place-05": "pix:348106",
+  "place-08": "pix:140469",
+  "find-01": "pix:39371",
+  "find-02": "pix:120355",
+  "find-03": "pix:38344",
+  "find-05": "pix:119258",
+  "find-06": "pix:132327",
+  "find-07": "pix:110106",
+  "find-08": "pix:127314",
+  "find-09": "pix:80021",
+  "new-03": "pix:67440",
+  "new-05": "pix:40066",
+  "new-06": "pix:39439",
+  "new-08": "pix:41772",
+  "names-01": "pix:202098",
+  "names-02": "pix:39442",
+  "names-05": "pix:39687",
+  "names-06": "pix:320564",
+  "names-07": "pix:22956",
+  "colors-01": "pix:327193",
+  "colors-02": "pix:211056",
+  "colors-03": "pix:25701",
+  "colors-04": "pix:34391",
+  "colors-05": "pix:69521",
+  "dark-01": "pix:239424",
+  "dark-02": "pix:153976",
+  "dark-04": "pix:162374",
+  "dark-05": "pix:22741",
+  "dark-06": "pix:119639",
+  "dark-07": "pix:39440",
+  "hunter-01": "pix:119637",
+  "hunter-03": "pix:9368",
+  "hunter-04": "pix:3736",
+  "california-02": "pix:3927",
+  "california-05": "pix:88469",
+  "vedalia-03": "pix:146198",
+  "vedalia-05": "pix:82054",
+  "vedalia-07": "pix:74105",
+  "mountains-03": "pix:203712",
+  "mountains-04": "pix:130963",
+  "mountains-05": "pix:59683",
+  "mountains-06": "pix:132106",
+  "mountains-07": "pix:135489",
+  "mountains-08": "pix:134057",
+  "threat-03": "pix:204990",
+  "finale-01": "pix:158543"
+ }
 }
