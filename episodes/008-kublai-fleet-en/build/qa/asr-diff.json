@@ -225,9 +225,10 @@
   "from",
   "korea",
   "some",
-  "800",
+  "eight",
   "or",
-  "900",
+  "nine",
+  "hundred",
   "ships",
   "carrying",
   "mongols",
@@ -370,7 +371,7 @@
   "in",
   "places",
   "almost",
-  "three",
+  "3",
   "meters",
   "high",
   "its",
@@ -849,7 +850,6 @@
   "lying",
   "some",
   "20",
-  "to",
   "25",
   "meters",
   "down",
@@ -1264,7 +1264,8 @@
   "its",
   "ships",
   "were",
-  "riverboats",
+  "river",
+  "boats",
   "the",
   "armies",
   "missed",
@@ -1388,24 +1389,6 @@
    "minor": false
   },
   {
-   "t": 86.0,
-   "op": "delete",
-   "expected": "eight",
-   "heard": "",
-   "line": "1274. The first fleet sets out from Korea: some eight or nine hundred ships, carrying Mongols, Chinese and Korean troops.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 87.1,
-   "op": "delete",
-   "expected": "nine hundred",
-   "heard": "",
-   "line": "1274. The first fleet sets out from Korea: some eight or nine hundred ships, carrying Mongols, Chinese and Korean troops.",
-   "flags": [],
-   "minor": false
-  },
-  {
    "t": 137.3,
    "op": "delete",
    "expected": "nineteen",
@@ -1415,9 +1398,18 @@
    "minor": false
   },
   {
-   "t": 139.6,
+   "t": 139.4,
    "op": "delete",
    "expected": "twelve",
+   "heard": "",
+   "line": "So in 1275, along the shore of Hakata Bay, they begin a stone wall, about nineteen kilometers long, or twelve miles, and in places almost three meters high.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 141.5,
+   "op": "delete",
+   "expected": "three",
    "heard": "",
    "line": "So in 1275, along the shore of Hakata Bay, they begin a stone wall, about nineteen kilometers long, or twelve miles, and in places almost three meters high.",
    "flags": [],
@@ -1451,7 +1443,7 @@
    "minor": false
   },
   {
-   "t": 173.1,
+   "t": 173.2,
    "op": "delete",
    "expected": "one hundred forty thousand",
    "heard": "",
@@ -1460,7 +1452,7 @@
    "minor": false
   },
   {
-   "t": 186.8,
+   "t": 186.7,
    "op": "delete",
    "expected": "three thousand five hundred",
    "heard": "",
@@ -1525,16 +1517,7 @@
   {
    "t": 324.4,
    "op": "delete",
-   "expected": "twenty",
-   "heard": "",
-   "line": "In 2011, they found the first ship. About twenty-seven meters long, lying some twenty to twenty-five meters down, under a meter of seabed.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 325.1,
-   "op": "delete",
-   "expected": "twenty-five twenty-five",
+   "expected": "twenty to twenty-five twenty-five",
    "heard": "",
    "line": "In 2011, they found the first ship. About twenty-seven meters long, lying some twenty to twenty-five meters down, under a meter of seabed.",
    "flags": [],
@@ -1640,15 +1623,6 @@
    "line": "The game is called koppai. It came from China, and it is thought to be an ancestor of mahjong.",
    "flags": [],
    "minor": false
-  },
-  {
-   "t": 483.1,
-   "op": "replace",
-   "expected": "river boats",
-   "heard": "riverboats",
-   "line": "The typhoon really did come. But the fleet was too big and put together in a hurry. Many of its ships were river boats. The armies missed their meeting, waited too long off the coast, and Japanese resistance kept them from landing.",
-   "flags": [],
-   "minor": true
   },
   {
    "t": 505.2,

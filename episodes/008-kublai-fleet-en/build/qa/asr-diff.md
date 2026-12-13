@@ -1,6 +1,6 @@
 # ASR check: what the recogniser heard vs narration.txt
 
-Audio `out/narration.wav`, faster-whisper `medium`, en. 1375 words compared (numbers and punctuation ignored); **30 differences** to listen to, 2 of them in names / stress-marked words / homographs.
+Audio `out/narration.wav`, faster-whisper `medium`, en. 1375 words compared (numbers and punctuation ignored); **28 differences** to listen to, 2 of them in names / stress-marked words / homographs.
 
 Recognition shows wrong words and mangled names, **not stress**: рóга / рогá look the same in text. A difference is a place to LISTEN to, not always an error (Whisper also mishears).
 
@@ -16,10 +16,9 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | time | expected | heard | flags | sentence |
 |---|---|---|---|---|
 | 0:50 | thirteenth | — |  | The thirteenth century. The Mongol Empire is the largest state on Earth, stretching fro… |
-| 1:26 | eight | — |  | 1274. The first fleet sets out from Korea: some eight or nine hundred ships, carrying M… |
-| 1:27 | nine hundred | — |  | 1274. The first fleet sets out from Korea: some eight or nine hundred ships, carrying M… |
 | 2:17 | nineteen | — |  | So in 1275, along the shore of Hakata Bay, they begin a stone wall, about nineteen kilo… |
 | 2:19 | twelve | — |  | So in 1275, along the shore of Hakata Bay, they begin a stone wall, about nineteen kilo… |
+| 2:21 | three | — |  | So in 1275, along the shore of Hakata Bay, they begin a stone wall, about nineteen kilo… |
 | 2:42 | six hundred | — |  | And the Mongols did come back. By 1281, Kublai has conquered southern China and taken o… |
 | 2:45 | four thousand | — |  | By one count, up to four thousand ships. Nobody knows exactly how many men were aboard:… |
 | 2:51 | one hundred thousand | — |  | By one count, up to four thousand ships. Nobody knows exactly how many men were aboard:… |
@@ -31,8 +30,7 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 4:34 | of | — |  | Centuries passed. And the fishermen of Takashima kept pulling strange things out of the… |
 | 5:17 | wood | what |  | And then came the slow work by hand. Divers checked every one of them. Professor Ikeda … |
 | 5:21 | twenty-seven twenty-seven | — |  | In 2011, they found the first ship. About twenty-seven meters long, lying some twenty t… |
-| 5:24 | twenty | — |  | In 2011, they found the first ship. About twenty-seven meters long, lying some twenty t… |
-| 5:25 | twenty-five twenty-five | — |  | In 2011, they found the first ship. About twenty-seven meters long, lying some twenty t… |
+| 5:24 | twenty to twenty-five twenty-five | — |  | In 2011, they found the first ship. About twenty-seven meters long, lying some twenty t… |
 | 5:31 | twenty | — |  | In 2015, a second one, about twenty meters long. |
 | 6:01 | thirty-six thirty-six | — |  | And then there are the anchors. Divers have raised thirty-six stone anchor weights. The… |
 | 6:06 | one hundred seventy | — |  | And then there are the anchors. Divers have raised thirty-six stone anchor weights. The… |
@@ -44,4 +42,4 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 7:34 | koppai | kapai |  | The game is called koppai. It came from China, and it is thought to be an ancestor of m… |
 | 8:25 | seven hundred | — |  | And its ships still lie on the seabed. Researchers even hope to raise one of them somed… |
 
-Not listed: 3 places where only the recogniser's spelling differs but the sound is the same (гарпун/горпун, доггер-банка/доггер банка) - see the json.
+Not listed: 2 places where only the recogniser's spelling differs but the sound is the same (гарпун/горпун, доггер-банка/доггер банка) - see the json.
