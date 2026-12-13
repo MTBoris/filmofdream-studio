@@ -39,8 +39,8 @@ The scheduled task «Film of Dream: English remakes of Russian episodes 001–01
 - Build 1 stopped at `stock2 fetch`: voyage-05 **pix:89614 is tagged «cgi»** → pix:129169. Review 1 (frame sheets) replaced 5 clips from the
   2026-11 pilot autopick: finale-04 pix:167889 (couple with smoke flares, faces) → pix:8011; pumice-scale-01 pix:126908 (coastal village) →
   pix:10715; news-01 pix:258202 (palm beach, contradicts «no palm trees») → pix:152835; digital-02 pix:240014 (swans) → pix:29829;
-  timeline-removed-02 pix:65504 (cliff with waterfall) → pix:234450. **The Russian 001 still has all six of these clips** (≈4:20, 7:00,
-  7:55, 4:30, 3:15, 2:50 there) — Boris may want to know.
+  timeline-removed-02 pix:65504 (cliff with waterfall) → pix:234450. **The Russian 001 still has all six of these clips** (there: 2:47 cliff,
+  3:17 swans, 4:09 CGI clip, 4:29 palm beach, 7:05 village, 8:00 couple with flares; times from its `build/shots.json`) — Boris may want to know.
 - Review (frame sheets every 2 s, build 2): no Cyrillic in any frame, in shots.json, in the description or on the thumbnail. Known small
   things: «DOUBTFUL / EXISTENCE» and «AND BREAKERS · … / Sandy islets» read label-first (template puts the label above the value); rocks with
   shells under the Bampton Reefs map (6:34); a dark coast with islets at 5:32; the Lake Natron teaser map is mostly a pale land card.
