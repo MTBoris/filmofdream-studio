@@ -1,0 +1,19 @@
+name: YouTube - topic search
+on:
+  workflow_dispatch:
+    inputs:
+      queries: {description: "Search queries separated by ';'", required: true}
+      max_results: {description: "Results per query (max 50)", default: "15"}
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/yt_search.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          QUERIES: ${{ inputs.queries }}
+          MAX_RESULTS: ${{ inputs.max_results }}
