@@ -329,7 +329,10 @@ def main(argv):
     global VEO_LABEL
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import lang
-    st = lang.settings(os.path.dirname(os.path.abspath(argv[1])))
+    # produce3 resolves a copy (picked.json) outside the episode folder: then the language comes from $EP (the episode).
+    sb_dir = os.path.dirname(os.path.abspath(argv[1]))
+    ep_dir = sb_dir if os.path.exists(os.path.join(sb_dir, "meta.json")) else (os.environ.get("EP") or sb_dir)
+    st = lang.settings(ep_dir)
     VEO_LABEL = st["recon_label"]
     try:
         if argv[0] == "check":
