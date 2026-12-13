@@ -1,0 +1,2005 @@
+{
+ "version": 2,
+ "stock_profile": "wallaby-islands",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 24.27,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.07,
+     "source": "commons:File:Yamdena (MODIS 2019-08-15).jpg",
+     "caption": "Tanimbar Islands from space · NASA"
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "limestone cliff sea",
+     "queries": [
+      "tropical island aerial",
+      "rock cave",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.07,
+     "pick": "pix:15533"
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "rock cave",
+     "queries": [
+      "tropical island aerial",
+      "limestone cliff sea",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 8.73,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "looking at a goat",
+      "data": {
+       "text": "First guess: a goat?"
+      }
+     },
+     "pick": "pix:85106"
+    },
+    {
+     "id": "hook-04",
+     "type": "stock",
+     "query": "tropical island aerial",
+     "queries": [
+      "limestone cliff sea",
+      "rock cave",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:2119"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 33.52,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.59,
+     "source": "commons:File:Kakadu (AU), Kakadu National Park, Yellow Water -- 2019 -- 4030.jpg",
+     "caption": "Agile wallaby · Kakadu, Australia"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "sea horizon",
+     "queries": [
+      "wallaby",
+      "tropical sea",
+      "ocean waves",
+      "island sunset",
+      "wallaby grass",
+      "kangaroo",
+      "tropical island",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.59,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "people brought them",
+      "data": {
+       "text": "Brought by people? By sea",
+       "sub": "≈42,000 years ago"
+      }
+     },
+     "pick": "pix:388064"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "tropical sea",
+     "queries": [
+      "wallaby",
+      "sea horizon",
+      "ocean waves",
+      "island sunset",
+      "wallaby grass",
+      "kangaroo",
+      "tropical island",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.59,
+     "pick": "pix:183960"
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "ocean waves",
+     "queries": [
+      "wallaby",
+      "sea horizon",
+      "tropical sea",
+      "island sunset",
+      "wallaby grass",
+      "kangaroo",
+      "tropical island",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.59,
+     "pick": "pix:217115"
+    },
+    {
+     "id": "hook_question-05",
+     "type": "stock",
+     "query": "island sunset",
+     "queries": [
+      "wallaby",
+      "sea horizon",
+      "tropical sea",
+      "ocean waves",
+      "wallaby grass",
+      "kangaroo",
+      "tropical island",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.59,
+     "pick": "pix:275633"
+    },
+    {
+     "id": "hook_question-06",
+     "type": "stock",
+     "query": "wallaby grass",
+     "queries": [
+      "wallaby",
+      "sea horizon",
+      "tropical sea",
+      "ocean waves",
+      "island sunset",
+      "kangaroo",
+      "tropical island",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:261764"
+    }
+   ]
+  },
+  {
+   "scene": "islands",
+   "duration": 17.2,
+   "shots": [
+    {
+     "id": "islands-01",
+     "type": "stock",
+     "query": "tropical island aerial",
+     "queries": [
+      "indonesia island",
+      "island coast forest",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.73,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "The island is called",
+      "data": {
+       "title": "Tanimbar Islands",
+       "center": [
+        -8.5,
+        133.0
+       ],
+       "span_km": 1500,
+       "marker": {
+        "lat": -7.975,
+        "lon": 131.3075,
+        "label": "Tanimbar Islands"
+       },
+       "areas": [
+        {
+         "lat": -15.5,
+         "lon": 133.5,
+         "label": "AUSTRALIA"
+        },
+        {
+         "lat": -4.6,
+         "lon": 138.5,
+         "label": "NEW GUINEA"
+        },
+        {
+         "lat": -5.6,
+         "lon": 128.3,
+         "label": "Banda Sea",
+         "size": 26
+        },
+        {
+         "lat": -9.6,
+         "lon": 135.4,
+         "label": "Arafura Sea",
+         "size": 26
+        }
+       ]
+      }
+     },
+     "pick": "pix:38461"
+    },
+    {
+     "id": "islands-02",
+     "type": "stock",
+     "query": "indonesia island",
+     "queries": [
+      "tropical island aerial",
+      "island coast forest",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.73,
+     "pick": "pix:10785"
+    },
+    {
+     "id": "islands-03",
+     "type": "stock",
+     "query": "island coast forest",
+     "queries": [
+      "tropical island aerial",
+      "indonesia island",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "north of the Australian city",
+      "data": {
+       "text": "Fordata · ≈550 km north of Darwin"
+      }
+     },
+     "pick": "pix:86369"
+    }
+   ]
+  },
+  {
+   "scene": "dig",
+   "duration": 30.6,
+   "shots": [
+    {
+     "id": "dig-01",
+     "type": "stock",
+     "query": "limestone rock",
+     "queries": [
+      "cave rock",
+      "stone tools",
+      "rock overhang",
+      "tropical forest",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "sunset sea"
+     ],
+     "dur": 4.74,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "a team led by archaeologist",
+      "data": {
+       "text": "2022 · Hendri Kaharudin",
+       "sub": "Australian National University"
+      }
+     },
+     "pick": "pix:15526"
+    },
+    {
+     "id": "dig-02",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 4.74,
+     "source": "commons:File:Archaeological Excavation, Diep Kloof Rock Shelter, Elands Bay, Western Cape.jpg",
+     "caption": "Dig under a rock overhang (another site, South Africa)"
+    },
+    {
+     "id": "dig-03",
+     "type": "stock",
+     "query": "stone tools",
+     "queries": [
+      "limestone rock",
+      "cave rock",
+      "rock overhang",
+      "tropical forest",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "sunset sea"
+     ],
+     "dur": 4.92,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "small test pit",
+      "data": {
+       "text": "Test pit · 1 × 1 m",
+       "sub": "Elivavan rock shelter · first dig on Fordata"
+      }
+     },
+     "pick": "pix:20302"
+    },
+    {
+     "id": "dig-04",
+     "type": "stock",
+     "query": "rock overhang",
+     "queries": [
+      "limestone rock",
+      "cave rock",
+      "stone tools",
+      "tropical forest",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "sunset sea"
+     ],
+     "dur": 3.96,
+     "pick": "pix:40062"
+    },
+    {
+     "id": "dig-05",
+     "type": "stock",
+     "query": "tropical forest",
+     "queries": [
+      "limestone rock",
+      "cave rock",
+      "stone tools",
+      "rock overhang",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "sunset sea"
+     ],
+     "dur": 4.15,
+     "pick": "pix:239088"
+    },
+    {
+     "id": "dig-06",
+     "type": "stock",
+     "query": "limestone rock",
+     "queries": [
+      "cave rock",
+      "stone tools",
+      "rock overhang",
+      "tropical forest",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "sunset sea"
+     ],
+     "dur": 4.56,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "nearly two thousand",
+      "data": {
+       "value": 923,
+       "label": "wallaby bones · out of 1,973 vertebrate bones",
+       "group": true
+      }
+     },
+     "pick": "pix:265188"
+    },
+    {
+     "id": "dig-07",
+     "type": "stock",
+     "query": "cave rock",
+     "queries": [
+      "limestone rock",
+      "stone tools",
+      "rock overhang",
+      "tropical forest",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:12634"
+    }
+   ]
+  },
+  {
+   "scene": "goat",
+   "duration": 20.4,
+   "shots": [
+    {
+     "id": "goat-01",
+     "type": "stock",
+     "query": "goat",
+     "queries": [
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.99,
+     "pick": "pix:113681"
+    },
+    {
+     "id": "goat-02",
+     "type": "stock",
+     "query": "wallaby",
+     "queries": [
+      "goat",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.65,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "definitely not a goat",
+      "data": {
+       "text": "\"Well, that's definitely not a goat\"",
+       "sub": "Shimona Kealy, ANU and Australian Museum"
+      }
+     },
+     "pick": "pix:128697"
+    },
+    {
+     "id": "goat-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.02,
+     "source": "commons:File:Agile Wallaby at Fogg Dam.jpg",
+     "caption": "Agile wallaby",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "We did not expect",
+      "data": {
+       "text": "\"We did not expect to find wallabies\"",
+       "sub": "Hendri Kaharudin"
+      }
+     }
+    },
+    {
+     "id": "goat-04",
+     "type": "stock",
+     "query": "goat",
+     "queries": [
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:240662"
+    }
+   ]
+  },
+  {
+   "scene": "species",
+   "duration": 33.51,
+   "shots": [
+    {
+     "id": "species-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 3.04,
+     "source": "commons:File:Macropus agilis.jpg",
+     "caption": "Agile wallaby"
+    },
+    {
+     "id": "species-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.43,
+     "source": "commons:File:Agile wallaby Macropus agilis canefields Ingham Queensland 1985 IMG 0086.jpg",
+     "caption": "Agile wallaby · Queensland",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "agile wallaby",
+      "data": {
+       "text": "Agile wallaby · Notamacropus agilis",
+       "sub": "males up to 27 kg · northern Australia, southern New Guinea"
+      }
+     }
+    },
+    {
+     "id": "species-03",
+     "type": "stock",
+     "query": "kangaroo",
+     "queries": [
+      "wallaby",
+      "wallaby grass",
+      "pademelon",
+      "rainforest",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.43,
+     "pick": "pix:85659"
+    },
+    {
+     "id": "species-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.53,
+     "source": "commons:File:Red-legged pademelon (Thylogale stigmatica stigmatica) Atherton.jpg",
+     "caption": "Red-legged pademelon",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The second is the pademelon",
+      "data": {
+       "text": "Pademelon · Thylogale",
+       "sub": "red-legged pademelon: 2.5–7 kg · rainforest"
+      }
+     }
+    },
+    {
+     "id": "species-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.53,
+     "source": "commons:File:Thylogale stigmatica SF25326-2.jpg",
+     "caption": "Red-legged pademelon"
+    },
+    {
+     "id": "species-06",
+     "type": "stock",
+     "query": "wallaby",
+     "queries": [
+      "wallaby grass",
+      "kangaroo",
+      "pademelon",
+      "rainforest",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:215490"
+    }
+   ]
+  },
+  {
+   "scene": "sahul",
+   "duration": 34.08,
+   "shots": [
+    {
+     "id": "sahul-01",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 4.46,
+     "source": "commons:File:ISS052-E-53588 lrg (Northern Territory).jpg",
+     "caption": "Northern Australia · ISS photo, NASA"
+    },
+    {
+     "id": "sahul-02",
+     "type": "stock",
+     "query": "coast cliffs",
+     "queries": [
+      "ice age sea",
+      "ocean waves",
+      "sea horizon",
+      "australia coast",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 7.95,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "sea levels were lower",
+      "data": {
+       "value": "−120",
+       "label": "Ice Age sea level (as low as)",
+       "group": false,
+       "unit": "m"
+      }
+     },
+     "pick": "pix:22619"
+    },
+    {
+     "id": "sahul-03",
+     "type": "stock",
+     "query": "ocean waves",
+     "queries": [
+      "ice age sea",
+      "coast cliffs",
+      "sea horizon",
+      "australia coast",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 4.09,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Scientists call it Sahul",
+      "data": {
+       "text": "Sahul",
+       "sub": "Australia + New Guinea + Aru Islands"
+      }
+     },
+     "pick": "pix:135658"
+    },
+    {
+     "id": "sahul-04",
+     "type": "stock",
+     "query": "sea horizon",
+     "queries": [
+      "ice age sea",
+      "coast cliffs",
+      "ocean waves",
+      "australia coast",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 7.28,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "People reached Sahul",
+      "data": {
+       "text": "≥ 65,000 years ago",
+       "sub": "people reach Sahul from Asia"
+      }
+     },
+     "pick": "pix:74888"
+    },
+    {
+     "id": "sahul-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.16,
+     "source": "commons:File:Timor Sea (MODIS 2019-09-02).jpg",
+     "caption": "Timor and northern Australia · NASA"
+    },
+    {
+     "id": "sahul-06",
+     "type": "stock",
+     "query": "ice age sea",
+     "queries": [
+      "coast cliffs",
+      "ocean waves",
+      "sea horizon",
+      "australia coast",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "more than a hundred kilometers of",
+      "data": {
+       "text": "over 100 km of deep, open water",
+       "sub": "between Sahul and Tanimbar"
+      }
+     },
+     "pick": "pix:19368"
+    }
+   ]
+  },
+  {
+   "scene": "wallace",
+   "duration": 35.2,
+   "shots": [
+    {
+     "id": "wallace-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.7,
+     "source": "commons:File:Alfred-Russel-Wallace-c1895.jpg",
+     "faces_ok": "public-domain portrait of the historical naturalist A. R. Wallace (c. 1895)",
+     "focus_y": 0.08,
+     "caption": "Alfred Russel Wallace",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the naturalist Alfred",
+      "data": {
+       "text": "Alfred Russel Wallace · 1859"
+      }
+     }
+    },
+    {
+     "id": "wallace-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.7,
+     "source": "commons:File:Wallace-line1.jpg",
+     "caption": "Wallace's map"
+    },
+    {
+     "id": "wallace-03",
+     "type": "stock",
+     "query": "strait sea",
+     "queries": [
+      "indonesia sea",
+      "island volcano sea",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.21,
+     "pick": "pix:202318"
+    },
+    {
+     "id": "wallace-04",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 9.03,
+     "source": "commons:File:Clouds, cloudscape over Lombok Strait, West Nusa Tenggara, Indonesia.jpg",
+     "caption": "Lombok Strait",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "a strait only about",
+      "data": {
+       "text": "Lombok Strait · ≈35 km",
+       "sub": "the line between Bali and Lombok"
+      }
+     }
+    },
+    {
+     "id": "wallace-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Gili Trawangan Island, View of Bali and Agung Volcano, Sunset over Lombok Strait, Indonesia.jpg",
+     "caption": "Bali seen across the Lombok Strait"
+    }
+   ]
+  },
+  {
+   "scene": "swim",
+   "duration": 40.77,
+   "shots": [
+    {
+     "id": "swim-01",
+     "type": "stock",
+     "query": "kangaroo",
+     "queries": [
+      "wallaby",
+      "sea waves",
+      "ocean",
+      "beach",
+      "coast",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.52,
+     "pick": "pix:186094"
+    },
+    {
+     "id": "swim-02",
+     "type": "stock",
+     "query": "wallaby",
+     "queries": [
+      "kangaroo",
+      "sea waves",
+      "ocean",
+      "beach",
+      "coast",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.52,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "poor swimmers",
+      "data": {
+       "text": "Wallabies are poor swimmers",
+       "sub": "known swims: ≈10 km"
+      }
+     },
+     "pick": "pix:175024"
+    },
+    {
+     "id": "swim-03",
+     "type": "stock",
+     "query": "sea waves",
+     "queries": [
+      "kangaroo",
+      "wallaby",
+      "ocean",
+      "beach",
+      "coast",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 4.71,
+     "pick": "pix:70796"
+    },
+    {
+     "id": "swim-04",
+     "type": "stock",
+     "query": "ocean",
+     "queries": [
+      "kangaroo",
+      "wallaby",
+      "sea waves",
+      "beach",
+      "coast",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.33,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "spotted more than six",
+      "data": {
+       "text": "6.2 km off the Queensland coast",
+       "sub": "rescued by water police · nicknamed \"Dawny\""
+      }
+     },
+     "pick": "pix:283533"
+    },
+    {
+     "id": "swim-05",
+     "type": "stock",
+     "query": "beach",
+     "queries": [
+      "kangaroo",
+      "wallaby",
+      "sea waves",
+      "ocean",
+      "coast",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.33,
+     "pick": "pix:204565"
+    },
+    {
+     "id": "swim-06",
+     "type": "stock",
+     "query": "coast",
+     "queries": [
+      "kangaroo",
+      "wallaby",
+      "sea waves",
+      "ocean",
+      "beach",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.71,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "a hundred kilometers is",
+      "data": {
+       "value": "100+",
+       "label": "to Tanimbar",
+       "group": true,
+       "unit": "km"
+      }
+     },
+     "pick": "pix:338904"
+    },
+    {
+     "id": "swim-07",
+     "type": "stock",
+     "query": "kangaroo",
+     "queries": [
+      "wallaby",
+      "sea waves",
+      "ocean",
+      "beach",
+      "coast",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:191125"
+    }
+   ]
+  },
+  {
+   "scene": "dating",
+   "duration": 20.91,
+   "shots": [
+    {
+     "id": "dating-01",
+     "type": "stock",
+     "query": "stone tools",
+     "queries": [
+      "sea shells",
+      "limestone",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.51,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Radiocarbon dating",
+      "data": {
+       "text": "≈42,000 years ago",
+       "sub": "radiocarbon · earliest traces of people on Fordata"
+      }
+     },
+     "pick": "pix:221870"
+    },
+    {
+     "id": "dating-02",
+     "type": "stock",
+     "query": "sea shells",
+     "queries": [
+      "stone tools",
+      "limestone",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.51,
+     "pick": "pix:122640"
+    },
+    {
+     "id": "dating-03",
+     "type": "stock",
+     "query": "limestone",
+     "queries": [
+      "stone tools",
+      "sea shells",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.51,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "kept coming back",
+      "data": {
+       "text": "People here until ≈34,000 years ago",
+       "sub": "stone tools · seashells"
+      }
+     },
+     "pick": "pix:31839"
+    },
+    {
+     "id": "dating-04",
+     "type": "stock",
+     "query": "stone tools",
+     "queries": [
+      "sea shells",
+      "limestone",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:68055"
+    }
+   ]
+  },
+  {
+   "scene": "record",
+   "duration": 26.89,
+   "shots": [
+    {
+     "id": "record-01",
+     "type": "stock",
+     "query": "cuscus",
+     "queries": [
+      "forest night",
+      "island coast",
+      "wild boar",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 4.02,
+     "pick": "pix:75635"
+    },
+    {
+     "id": "record-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.74,
+     "source": "commons:File:Phalanger orientalis 338747325.jpg",
+     "caption": "Cuscus",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The previous record",
+      "data": {
+       "text": "Previous record: ≈20,000 years later"
+      }
+     }
+    },
+    {
+     "id": "record-03",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 4.11,
+     "source": "commons:File:AMH-7223-KB Five views of the coast of New Ireland.jpg",
+     "caption": "Coast of New Ireland · old engraving"
+    },
+    {
+     "id": "record-04",
+     "type": "stock",
+     "query": "wild boar",
+     "queries": [
+      "cuscus",
+      "forest night",
+      "island coast",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.65,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "wild boar were taken",
+      "data": {
+       "text": "Wild boar: Taiwan → Japan",
+       "sub": "cuscuses: New Guinea → New Ireland"
+      }
+     },
+     "pick": "pix:103364"
+    },
+    {
+     "id": "record-05",
+     "type": "stock",
+     "query": "cuscus",
+     "queries": [
+      "forest night",
+      "island coast",
+      "wild boar",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:42396"
+    }
+   ]
+  },
+  {
+   "scene": "boat",
+   "duration": 28.08,
+   "shots": [
+    {
+     "id": "boat-01",
+     "type": "video",
+     "source": "veo:raft_voyage",
+     "dur": 5.61,
+     "veo": {
+      "prompt": "A simple bamboo raft with a small woven shelter drifting on a calm open tropical sea at dawn, two small wallabies sitting in a woven basket on the raft, a few people far away seen from behind paddling, distant island on the horizon, documentary style, slow camera drift",
+      "seconds": 7
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The boats themselves",
+      "data": {
+       "text": "No boats survived",
+       "sub": "maybe a raft"
+      }
+     }
+    },
+    {
+     "id": "boat-02",
+     "type": "stock",
+     "query": "ocean",
+     "queries": [
+      "bamboo raft",
+      "sea horizon",
+      "waves",
+      "island horizon",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.61,
+     "pick": "pix:71122"
+    },
+    {
+     "id": "boat-03",
+     "type": "stock",
+     "query": "sea horizon",
+     "queries": [
+      "bamboo raft",
+      "ocean",
+      "waves",
+      "island horizon",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 4.18,
+     "pick": "pix:33194"
+    },
+    {
+     "id": "boat-04",
+     "type": "stock",
+     "query": "waves",
+     "queries": [
+      "bamboo raft",
+      "ocean",
+      "sea horizon",
+      "island horizon",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 7.05,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "at least six different",
+      "data": {
+       "value": 6,
+       "label": "animals at least · at least one pair of each species needed",
+       "group": true
+      }
+     },
+     "pick": "pix:147246"
+    },
+    {
+     "id": "boat-05",
+     "type": "stock",
+     "query": "island horizon",
+     "queries": [
+      "bamboo raft",
+      "ocean",
+      "sea horizon",
+      "waves",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:184864"
+    }
+   ]
+  },
+  {
+   "scene": "why_food",
+   "duration": 19.7,
+   "shots": [
+    {
+     "id": "why_food-01",
+     "type": "stock",
+     "query": "lizard",
+     "queries": [
+      "tropical forest",
+      "wallaby grass",
+      "island",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "sunset sea"
+     ],
+     "dur": 4.93,
+     "pick": "pix:41010"
+    },
+    {
+     "id": "why_food-02",
+     "type": "stock",
+     "query": "tropical forest",
+     "queries": [
+      "lizard",
+      "wallaby grass",
+      "island",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "sunset sea"
+     ],
+     "dur": 4.93,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "almost no large animals",
+      "data": {
+       "text": "Fordata: almost no large animals",
+       "sub": "mostly lizards and rats"
+      }
+     },
+     "pick": "pix:71320"
+    },
+    {
+     "id": "why_food-03",
+     "type": "stock",
+     "query": "wallaby grass",
+     "queries": [
+      "lizard",
+      "tropical forest",
+      "island",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "sunset sea"
+     ],
+     "dur": 5.3,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "a herd of wallabies",
+      "data": {
+       "text": "Idea 1: a \"living larder\""
+      }
+     },
+     "pick": "pix:240501"
+    },
+    {
+     "id": "why_food-04",
+     "type": "stock",
+     "query": "island",
+     "queries": [
+      "lizard",
+      "tropical forest",
+      "wallaby grass",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:214582"
+    }
+   ]
+  },
+  {
+   "scene": "why_pets",
+   "duration": 26.96,
+   "shots": [
+    {
+     "id": "why_pets-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.98,
+     "source": "commons:File:Macropus rufogriseus with joey looking out from pouch.jpg",
+     "caption": "Wallaby with a joey in the pouch"
+    },
+    {
+     "id": "why_pets-02",
+     "type": "stock",
+     "query": "wallaby",
+     "queries": [
+      "wallaby joey",
+      "kangaroo joey",
+      "cuscus",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 4.32,
+     "pick": "pix:286566"
+    },
+    {
+     "id": "why_pets-03",
+     "type": "stock",
+     "query": "kangaroo joey",
+     "queries": [
+      "wallaby joey",
+      "wallaby",
+      "cuscus",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.32,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "might have been pets",
+      "data": {
+       "text": "Idea 2: pets?",
+       "sub": "Adam Brumm, Griffith University"
+      }
+     },
+     "pick": "pix:283976"
+    },
+    {
+     "id": "why_pets-04",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 5.66,
+     "source": "commons:File:Phalanger orientalis 338747325.jpg",
+     "caption": "Cuscus",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Something similar is known",
+      "data": {
+       "text": "Cuscuses live semi-tame",
+       "sub": "Shimona Kealy"
+      }
+     }
+    },
+    {
+     "id": "why_pets-05",
+     "type": "stock",
+     "query": "wallaby joey",
+     "queries": [
+      "wallaby",
+      "kangaroo joey",
+      "cuscus",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:289175"
+    }
+   ]
+  },
+  {
+   "scene": "doubt",
+   "duration": 21.56,
+   "shots": [
+    {
+     "id": "doubt-01",
+     "type": "stock",
+     "query": "ocean waves",
+     "queries": [
+      "sea",
+      "coast",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 7.19,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Australian ecologist Corey",
+      "data": {
+       "text": "Corey Bradshaw, Flinders University",
+       "sub": "the swim may have been shorter"
+      }
+     },
+     "pick": "pix:184069"
+    },
+    {
+     "id": "doubt-02",
+     "type": "stock",
+     "query": "sea",
+     "queries": [
+      "ocean waves",
+      "coast",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 7.19,
+     "pick": "pix:153976"
+    },
+    {
+     "id": "doubt-03",
+     "type": "stock",
+     "query": "coast",
+     "queries": [
+      "ocean waves",
+      "sea",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The debate goes on",
+      "data": {
+       "text": "The debate goes on",
+       "sub": "only one pit dug so far"
+      }
+     },
+     "pick": "pix:138278"
+    }
+   ]
+  },
+  {
+   "scene": "long_life",
+   "duration": 12.6,
+   "shots": [
+    {
+     "id": "long_life-01",
+     "type": "video",
+     "source": "veo:island_wallaby",
+     "dur": 6.29,
+     "veo": {
+      "prompt": "A forested limestone island in eastern Indonesia about 40,000 years ago, a small wallaby grazing at the edge of a tropical forest near a rocky overhang, no people, morning light, slow camera drift, documentary style",
+      "seconds": 7
+     }
+    },
+    {
+     "id": "long_life-02",
+     "type": "stock",
+     "query": "island",
+     "queries": [
+      "tropical forest",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And they vanished",
+      "data": {
+       "text": "17th–19th centuries",
+       "sub": "wallabies vanish from the islands"
+      }
+     },
+     "pick": "pix:222154"
+    }
+   ]
+  },
+  {
+   "scene": "modern",
+   "duration": 39.13,
+   "shots": [
+    {
+     "id": "modern-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 8.36,
+     "source": "commons:File:Skalniak brązowoogonowy – Brush-tailed rock-wallaby – Petrogale penicillata.jpg",
+     "caption": "Brush-tailed rock-wallaby",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "a pair of rock wallabies",
+      "data": {
+       "text": "Oahu, Hawaii · 1916",
+       "sub": "a pair of rock wallabies escaped from a private zoo"
+      }
+     }
+    },
+    {
+     "id": "modern-02",
+     "type": "stock",
+     "query": "hawaii forest",
+     "queries": [
+      "rock wallaby",
+      "ireland island",
+      "wallaby",
+      "kangaroo",
+      "sea",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 3.82,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Their descendants",
+      "data": {
+       "text": "Their descendants still live on Oahu",
+       "sub": "fewer than 100 in 1981–82 · protected by state law"
+      }
+     },
+     "pick": "pix:34874"
+    },
+    {
+     "id": "modern-03",
+     "type": "stock",
+     "query": "ireland island",
+     "queries": [
+      "rock wallaby",
+      "hawaii forest",
+      "wallaby",
+      "kangaroo",
+      "sea",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.4,
+     "pick": "pix:356398"
+    },
+    {
+     "id": "modern-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.4,
+     "source": "commons:File:Lambay Island, Co. Dublin.jpg",
+     "caption": "Lambay Island, Ireland",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the island of Lambay",
+      "data": {
+       "text": "Lambay Island, Ireland · 1980s",
+       "sub": "wallabies from Dublin Zoo"
+      }
+     }
+    },
+    {
+     "id": "modern-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.4,
+     "source": "commons:File:Lambay Island northern cape.jpg",
+     "caption": "Lambay Island from the air"
+    },
+    {
+     "id": "modern-06",
+     "type": "stock",
+     "query": "sea",
+     "queries": [
+      "rock wallaby",
+      "hawaii forest",
+      "ireland island",
+      "wallaby",
+      "kangaroo",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 5.4,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "feral wallabies",
+      "data": {
+       "text": "New Zealand · England · Scotland · France · Isle of Man"
+      }
+     },
+     "pick": "pix:4006"
+    },
+    {
+     "id": "modern-07",
+     "type": "stock",
+     "query": "rock wallaby",
+     "queries": [
+      "hawaii forest",
+      "ireland island",
+      "wallaby",
+      "kangaroo",
+      "sea",
+      "tropical island",
+      "sea horizon",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:188600"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 59.18,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "wallaby",
+     "queries": [
+      "sea sunset",
+      "ocean",
+      "wallaby sunset",
+      "island sunset",
+      "kangaroo",
+      "beach sunset",
+      "sea horizon",
+      "waves sunset",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 4.48,
+     "pick": "pix:180671"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "sea sunset",
+     "queries": [
+      "wallaby",
+      "ocean",
+      "wallaby sunset",
+      "island sunset",
+      "kangaroo",
+      "beach sunset",
+      "sea horizon",
+      "waves sunset",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.84,
+     "overlay": {
+      "template": "title-card",
+      "cue": "Most likely, people brought",
+      "data": {
+       "title": "Most likely: people. On purpose",
+       "subtitle": "across 100+ km of sea · ≈42,000 years ago"
+      }
+     },
+     "pick": "pix:186070"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "ocean",
+     "queries": [
+      "wallaby",
+      "sea sunset",
+      "wallaby sunset",
+      "island sunset",
+      "kangaroo",
+      "beach sunset",
+      "sea horizon",
+      "waves sunset",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.84,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Ceri Shipton",
+      "data": {
+       "text": "\"You don't carry live animals across 100 km of open sea by accident\"",
+       "sub": "Ceri Shipton, ANU"
+      }
+     },
+     "pick": "pix:21175"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "wallaby sunset",
+     "queries": [
+      "wallaby",
+      "sea sunset",
+      "ocean",
+      "island sunset",
+      "kangaroo",
+      "beach sunset",
+      "sea horizon",
+      "waves sunset",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.84,
+     "pick": "pix:348116"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "island sunset",
+     "queries": [
+      "wallaby",
+      "sea sunset",
+      "ocean",
+      "wallaby sunset",
+      "kangaroo",
+      "beach sunset",
+      "sea horizon",
+      "waves sunset",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.84,
+     "pick": "pix:86456"
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "kangaroo",
+     "queries": [
+      "wallaby",
+      "sea sunset",
+      "ocean",
+      "wallaby sunset",
+      "island sunset",
+      "beach sunset",
+      "sea horizon",
+      "waves sunset",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.84,
+     "pick": "pix:174691"
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "beach sunset",
+     "queries": [
+      "wallaby",
+      "sea sunset",
+      "ocean",
+      "wallaby sunset",
+      "island sunset",
+      "kangaroo",
+      "sea horizon",
+      "waves sunset",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.84,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the other way",
+      "data": {
+       "text": "A route west, out of Sahul"
+      }
+     },
+     "pick": "pix:204276"
+    },
+    {
+     "id": "finale-08",
+     "type": "stock",
+     "query": "sea horizon",
+     "queries": [
+      "wallaby",
+      "sea sunset",
+      "ocean",
+      "wallaby sunset",
+      "island sunset",
+      "kangaroo",
+      "beach sunset",
+      "waves sunset",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": 6.84,
+     "pick": "pix:383541"
+    },
+    {
+     "id": "finale-09",
+     "type": "stock",
+     "query": "waves sunset",
+     "queries": [
+      "wallaby",
+      "sea sunset",
+      "ocean",
+      "wallaby sunset",
+      "island sunset",
+      "kangaroo",
+      "beach sunset",
+      "sea horizon",
+      "tropical island",
+      "ocean waves",
+      "island coast",
+      "tropical forest",
+      "sunset sea"
+     ],
+     "dur": "rest",
+     "pick": "pix:261489"
+    }
+   ]
+  }
+ ]
+}
