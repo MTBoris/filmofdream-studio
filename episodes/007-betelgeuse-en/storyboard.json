@@ -862,7 +862,8 @@
       "template": "ocean-fact",
       "cue": "thirty million times faster",
       "data": {
-       "value": "30 million",
+       "value": 30,
+       "unit": "million",
        "label": "times faster than the Sun, it loses material"
       }
      },
