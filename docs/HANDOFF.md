@@ -1,5 +1,27 @@
 # HANDOFF — Film of Dream (state on 2026-12-13, night)
 
+## Episode 007-en (English remake of 007 «Betelgeuse and its hidden companion») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
+- **Link: https://youtu.be/4AJ0PCqsBxM** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/007-betelgeuse-en`.
+  Title: «Betelgeuse Went Dark in 2019. Then Astronomers Found Its Hidden Companion». Uploaded by `upload-built.yml`
+  (run 49101657367) from the reviewed build run **49098569895** (exactly the reviewed file). **Length 8:43** (1392 words,
+  en-US-AndrewNeural). Russian 007 (https://youtu.be/pBes88nZDAA) untouched. Public status / schedule — only Boris.
+- Text: natural English narration, same `@scene` names/order and facts of the 007 fact table; re-checked 2026-12-13 against NASA 2025
+  (Howell, Ames, Gemini North + 'Alopeke, «just a few months» window or 3 more years, Howell: «This can help unlock the great mysteries
+  in our universe»), NASA Hubble 2020 (≈200,000 mph outflow Sep–Nov 2019, Dupree: «two to four times more luminous», «No one knows what a
+  star does right before it goes supernova…», light left ≈ year 1300) and NASA Science 2026 (Dupree: «a bit like a boat moving through
+  water», > 400 million Suns fit inside; added to the sources). Distance now «≈650–725 light-years» (the two source values). Subscribe #1 at 0:41, #2 at 8:35.
+- Pictures: same reviewed picks; the 4 star schemas redrawn in English (`figures.py` EN table for 007; their `d.text` labels now go
+  through `tr()`); captions/overlays translated, cues on English words, `sb_retime.py`. No reconstructions (**$0**).
+  Changes vs the Russian build: `stock2 fetch` refused 2 old picks by tags (others-02 pix:134913 «fantasy, animation» → pix:134252
+  star-trail timelapse; safe-02 pix:128010 «3d, animation» → pix:201015 Milky Way over a lake) — **the Russian 007 has those two
+  AI/CGI-tagged clips** (≈6:00 and ≈8:00 there). Review 1: «30million» (glued) → value + unit; «~10.000» fixed by #194 → build 2.
+- Review (frame sheets every 2 s, build 2): no Cyrillic in any frame, in shots.json, in the description or on the thumbnail
+  («IT HAS / A HIDDEN / COMPANION»). Known small things: the new star-trail clip is very dark at 6:22–6:28; dark night clips 0:52–0:58,
+  7:54–8:00; Sainte-Chapelle under «Gothic cathedrals» (1:54, on purpose); radio telescopes under «100+ years of observations»;
+  Moon stock for the supernova. ASR: Betelgeuse → «beetlejuice» (that is how it is pronounced), Siwarha → «sewara/sawara»,
+  'Alopeke → «allopeak», al-Jawza → «jazza» — please listen; the rest are numbers.
+- Remakes status: 008–017 and 007 done; next by the order: 006, 005, 004, 003, 002, 001.
+
 ## Episode 008-en (English remake of 008 «Kublai Khan's fleet») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/58otLdwoed0** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/008-kublai-fleet-en`.
   Title: «Kublai Khan's Lost Invasion Fleet Is Still on the Seabed. Inside One Ship: His Soldiers' Dice». Uploaded by `upload-built.yml`
