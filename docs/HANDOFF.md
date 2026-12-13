@@ -17,8 +17,8 @@
   → shorter intro (4878 chars).
 - Review (frame sheets every 2 s): no Cyrillic in any frame or on the thumbnail («4.5 METERS» + «teamwork?»), no people (only
   far silhouettes in the savanna reconstruction 7:46), no logos. Known small things are the same as in the Russian 015
-  (silverbacks/mountain gorillas while the story is about two females, the ladder schema 5 times, an African elephant bathing under
-  the Mbeli Bai caption at 4:30). ASR: «Lisha» heard as «Leisha/Leesha» (the TAU release spells it «Leisha» once too),
+  (silverbacks/mountain gorillas while the story is about two females, the ladder schema 5 times; the Mbeli Bai photo at 4:30
+  shows an elephant in the water, not a gorilla). ASR: «Lisha» heard as «Leisha/Leesha» (the TAU release spells it «Leisha» once too),
   Bwambale → «womble» (6:16, 6:22), Mbeli Bai → «mbele bay», Efi → «Effie» — please listen; the rest are numbers.
 - Remakes status: 012, 013, 014, 015 done; 016 was being built by a parallel run; next by the order: 017, 011, 010 … 001.
 
