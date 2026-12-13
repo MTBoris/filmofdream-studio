@@ -1,0 +1,1675 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "image",
+   "motion": "push-in",
+   "dur": 8.14,
+   "asset_id": "living_ladder_plain",
+   "label": "SCHEMA",
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 8.14
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "gorilla tree",
+   "queries": [
+    "gorilla",
+    "gorilla leaves",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 8.12,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "four and a half meters",
+    "data": {
+     "text": "≈ 4.5 meters",
+     "sub": "branch above the ground",
+     "km_label": "km"
+    },
+    "start": 12.913,
+    "end": 16.26
+   },
+   "pick": 199413,
+   "scene": "hook",
+   "n": 1,
+   "start": 8.14,
+   "end": 16.26
+  },
+  {
+   "id": "hook_question-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.38,
+   "source": "commons:File:Gorilla gorilla gorilla (Gorille des plaines de l'Ouest) - 458.jpg",
+   "caption": "Western lowland gorilla",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "These two are sisters",
+    "data": {
+     "text": "Half-sisters",
+     "sub": "nobody taught them",
+     "km_label": "km"
+    },
+    "start": 16.301,
+    "end": 21.64
+   },
+   "scene": "hook_question",
+   "n": 0,
+   "start": 16.26,
+   "end": 21.64,
+   "asset_id": "commons-gorilla-gorilla-gorilla-gorille-des-plaines-de-l-ouest-458"
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "gorillas",
+   "queries": [
+    "gorilla",
+    "gorilla sitting",
+    "gorilla eating",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.38,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "three times",
+    "data": {
+     "text": "Recorded: 2021 · 2024 · 2025",
+     "km_label": "km"
+    },
+    "start": 22.314,
+    "end": 27.02
+   },
+   "pick": 82885,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 21.64,
+   "end": 27.02
+  },
+  {
+   "id": "hook_question-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.38,
+   "source": "commons:File:N'Tami, Western Gorilla.jpg",
+   "scene": "hook_question",
+   "n": 2,
+   "start": 27.02,
+   "end": 32.4,
+   "asset_id": "commons-n-tami-western-gorilla"
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "gorilla eating",
+   "queries": [
+    "gorilla",
+    "gorillas",
+    "gorilla sitting",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.38,
+   "pick": 128698,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 32.4,
+   "end": 37.78
+  },
+  {
+   "id": "hook_question-05",
+   "type": "stock",
+   "query": "gorilla",
+   "queries": [
+    "gorillas",
+    "gorilla sitting",
+    "gorilla eating",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.4,
+   "pick": 148042,
+   "scene": "hook_question",
+   "n": 4,
+   "start": 37.78,
+   "end": 43.18
+  },
+  {
+   "id": "safari-01",
+   "type": "stock",
+   "query": "safari park",
+   "queries": [
+    "lake animals",
+    "gorilla",
+    "savanna trees",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.37,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "This story takes place",
+    "data": {
+     "title": "Ramat Gan Safari",
+     "center": [
+      31.9,
+      35.0
+     ],
+     "span_km": 420,
+     "borders": true,
+     "marker": {
+      "lat": 32.046,
+      "lon": 34.822,
+      "label": "Ramat Gan"
+     },
+     "areas": [
+      {
+       "lat": 30.8,
+       "lon": 34.9,
+       "label": "ISRAEL"
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 43.208,
+    "end": 48.55
+   },
+   "pick": 31773,
+   "scene": "safari",
+   "n": 0,
+   "start": 43.18,
+   "end": 48.55
+  },
+  {
+   "id": "safari-02",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.37,
+   "source": "commons:File:Lake and animals at Zoological Center of Tel Aviv-Ramat Gan.JPG",
+   "caption": "Ramat Gan Safari",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "seventy-four",
+    "data": {
+     "text": "Opened in 1974",
+     "sub": "≈100 ha · ≈1,550 animals · ≈200 species",
+     "km_label": "km"
+    },
+    "start": 50.366,
+    "end": 53.92
+   },
+   "scene": "safari",
+   "n": 1,
+   "start": 48.55,
+   "end": 53.92,
+   "asset_id": "commons-lake-and-animals-at-zoological-center-of-tel-aviv-ramat-gan"
+  },
+  {
+   "id": "safari-03",
+   "type": "stock",
+   "query": "gorilla",
+   "queries": [
+    "safari park",
+    "lake animals",
+    "savanna trees",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.37,
+   "pick": 4104,
+   "scene": "safari",
+   "n": 2,
+   "start": 53.92,
+   "end": 59.29
+  },
+  {
+   "id": "safari-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.2,
+   "source": "commons:File:Artis Zoo - Baby Gorilla and Mother (7517072800).jpg",
+   "caption": "Mother and baby (Artis Zoo, Amsterdam)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The current group",
+    "data": {
+     "text": "Gorilla group since 1997",
+     "km_label": "km"
+    },
+    "start": 59.7,
+    "end": 65.49
+   },
+   "scene": "safari",
+   "n": 3,
+   "start": 59.29,
+   "end": 65.49,
+   "asset_id": "commons-artis-zoo-baby-gorilla-and-mother-7517072800"
+  },
+  {
+   "id": "gorillas-01",
+   "type": "stock",
+   "query": "gorilla",
+   "queries": [
+    "silverback",
+    "rainforest",
+    "gorilla family",
+    "gorilla eating leaves",
+    "gorilla climbing",
+    "gorillas",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 6.88,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "In the wild",
+    "data": {
+     "title": "Western lowland gorilla",
+     "center": [
+      0.5,
+      15.0
+     ],
+     "span_km": 2600,
+     "borders": true,
+     "areas": [
+      {
+       "lat": 5.5,
+       "lon": 12.5,
+       "label": "CAMEROON"
+      },
+      {
+       "lat": -0.8,
+       "lon": 11.6,
+       "label": "GABON"
+      },
+      {
+       "lat": -0.5,
+       "lon": 15.5,
+       "label": "REP. OF THE CONGO"
+      },
+      {
+       "lat": 6.5,
+       "lon": 20.5,
+       "label": "CAR"
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 67.639,
+    "end": 72.37
+   },
+   "pick": 86173,
+   "scene": "gorillas",
+   "n": 0,
+   "start": 65.49,
+   "end": 72.37
+  },
+  {
+   "id": "gorillas-02",
+   "type": "stock",
+   "query": "silverback",
+   "queries": [
+    "gorilla",
+    "rainforest",
+    "gorilla family",
+    "gorilla eating leaves",
+    "gorilla climbing",
+    "gorillas",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 6.88,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "An adult gorilla weighs",
+    "data": {
+     "text": "70–180 kg",
+     "sub": "groups of up to 30 · led by a silverback male",
+     "km_label": "km"
+    },
+    "start": 74.633,
+    "end": 79.25
+   },
+   "pick": 85379,
+   "scene": "gorillas",
+   "n": 1,
+   "start": 72.37,
+   "end": 79.25
+  },
+  {
+   "id": "gorillas-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.88,
+   "source": "commons:File:Group of Western lowland gorillas in forest nest - DPLA - b3d4bec8de844fadb217a4a0b990a305.jpg",
+   "caption": "Western lowland gorillas in the forest",
+   "scene": "gorillas",
+   "n": 2,
+   "start": 79.25,
+   "end": 86.13,
+   "asset_id": "commons-group-of-western-lowland-gorillas-in-forest-nest-dpla-b3d4be"
+  },
+  {
+   "id": "gorillas-04",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.88,
+   "source": "commons:File:Mountain Gorilla on a tree, Volcanoes Park, Rwanda.jpg",
+   "caption": "Mountain gorilla in a tree, Rwanda",
+   "scene": "gorillas",
+   "n": 3,
+   "start": 86.13,
+   "end": 93.01,
+   "asset_id": "commons-mountain-gorilla-on-a-tree-volcanoes-park-rwanda"
+  },
+  {
+   "id": "gorillas-05",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.84,
+   "source": "commons:File:Tropical rainforest along the Likouala-aux-Herbes River.jpg",
+   "caption": "Forest in the north of the Republic of the Congo",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The International Union",
+    "data": {
+     "text": "Critically endangered",
+     "sub": "IUCN Red List",
+     "km_label": "km"
+    },
+    "start": 94.695,
+    "end": 99.85
+   },
+   "scene": "gorillas",
+   "n": 4,
+   "start": 93.01,
+   "end": 99.85,
+   "asset_id": "commons-tropical-rainforest-along-the-likouala-aux-herbes-river"
+  },
+  {
+   "id": "sisters-01",
+   "type": "stock",
+   "query": "gorilla",
+   "queries": [
+    "gorilla female",
+    "gorillas sitting",
+    "gorilla resting",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 7.35,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Amelia and Lisha",
+    "data": {
+     "text": "Amelia and Lisha",
+     "sub": "half-sisters · same group since birth",
+     "km_label": "km"
+    },
+    "start": 102.987,
+    "end": 107.2
+   },
+   "pick": 164569,
+   "scene": "sisters",
+   "n": 0,
+   "start": 99.85,
+   "end": 107.2
+  },
+  {
+   "id": "sisters-02",
+   "type": "stock",
+   "query": "gorilla female",
+   "queries": [
+    "gorilla",
+    "gorillas sitting",
+    "gorilla resting",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 7.35,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "not exactly friends",
+    "data": {
+     "text": "Rarely together",
+     "sub": "hardly any grooming · sleep in separate rooms",
+     "km_label": "km"
+    },
+    "start": 108.918,
+    "end": 114.55
+   },
+   "pick": 164519,
+   "scene": "sisters",
+   "n": 1,
+   "start": 107.2,
+   "end": 114.55
+  },
+  {
+   "id": "sisters-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 7.33,
+   "source": "commons:File:Kamba, gorilla resting female in zoo Prague.jpg",
+   "caption": "Resting female (Prague Zoo)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "dominant",
+    "data": {
+     "text": "Amelia — dominant · Lisha — subordinate",
+     "km_label": "km"
+    },
+    "start": 118.733,
+    "end": 121.88
+   },
+   "scene": "sisters",
+   "n": 2,
+   "start": 114.55,
+   "end": 121.88,
+   "asset_id": "commons-kamba-gorilla-resting-female-in-zoo-prague"
+  },
+  {
+   "id": "tree-01",
+   "type": "stock",
+   "query": "tree branch leaves",
+   "queries": [
+    "tree bark",
+    "gorilla eating leaves",
+    "tree trunk",
+    "gorilla",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.0,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "In September",
+    "data": {
+     "text": "September 2024",
+     "km_label": "km"
+    },
+    "start": 121.913,
+    "end": 126.88
+   },
+   "pick": 9491,
+   "scene": "tree",
+   "n": 0,
+   "start": 121.88,
+   "end": 126.88
+  },
+  {
+   "id": "tree-02",
+   "type": "stock",
+   "query": "tree bark",
+   "queries": [
+    "tree branch leaves",
+    "gorilla eating leaves",
+    "tree trunk",
+    "gorilla",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.0,
+   "pick": 343366,
+   "scene": "tree",
+   "n": 1,
+   "start": 126.88,
+   "end": 131.88
+  },
+  {
+   "id": "tree-03",
+   "type": "stock",
+   "query": "gorilla eating leaves",
+   "queries": [
+    "tree branch leaves",
+    "tree bark",
+    "tree trunk",
+    "gorilla",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 8.04,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "electric barrier",
+    "data": {
+     "text": "Electric barrier around the trunk",
+     "km_label": "km"
+    },
+    "start": 133.261,
+    "end": 139.92
+   },
+   "pick": 44791,
+   "scene": "tree",
+   "n": 2,
+   "start": 131.88,
+   "end": 139.92
+  },
+  {
+   "id": "ladder-01",
+   "type": "image",
+   "motion": "none",
+   "dur": 9.22,
+   "asset_id": "living_ladder",
+   "label": "SCHEMA",
+   "scene": "ladder",
+   "n": 0,
+   "start": 139.92,
+   "end": 149.14
+  },
+  {
+   "id": "ladder-02",
+   "type": "stock",
+   "query": "gorilla standing",
+   "queries": [
+    "gorilla",
+    "tree leaves",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 9.21,
+   "pick": 216419,
+   "scene": "ladder",
+   "n": 1,
+   "start": 149.14,
+   "end": 158.35
+  },
+  {
+   "id": "three_times-01",
+   "type": "stock",
+   "query": "gorilla",
+   "queries": [
+    "gorillas",
+    "gorilla climbing",
+    "forest",
+    "rainforest",
+    "chimpanzee",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 2.5,
+   "pick": 49785,
+   "scene": "three_times",
+   "n": 0,
+   "start": 158.35,
+   "end": 160.85
+  },
+  {
+   "id": "three_times-02",
+   "type": "stock",
+   "query": "gorillas",
+   "queries": [
+    "gorilla",
+    "gorilla climbing",
+    "forest",
+    "rainforest",
+    "chimpanzee",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 6.56,
+   "overlay": {
+    "template": "ocean-timeline",
+    "cue": "The cameras",
+    "data": {
+     "events": [
+      {
+       "date": "2021",
+       "label": "first recording"
+      },
+      {
+       "date": "2024",
+       "label": "\"living ladder\", September"
+      },
+      {
+       "date": "2025",
+       "label": "once more, June",
+       "cue": "twenty twenty-five",
+       "t": 165.652
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 160.85,
+    "end": 167.41
+   },
+   "pick": 94008,
+   "scene": "three_times",
+   "n": 1,
+   "start": 160.85,
+   "end": 167.41
+  },
+  {
+   "id": "three_times-03",
+   "type": "image",
+   "motion": "none",
+   "dur": 5.29,
+   "asset_id": "living_ladder_roles",
+   "label": "SCHEMA",
+   "scene": "three_times",
+   "n": 2,
+   "start": 167.41,
+   "end": 172.7
+  },
+  {
+   "id": "offer-01",
+   "type": "image",
+   "motion": "none",
+   "dur": 5.92,
+   "asset_id": "living_ladder_2025",
+   "label": "SCHEMA",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "in June",
+    "data": {
+     "text": "June 2025",
+     "sub": "Lisha turns her back on her own",
+     "km_label": "km"
+    },
+    "start": 174.545,
+    "end": 178.62
+   },
+   "scene": "offer",
+   "n": 0,
+   "start": 172.7,
+   "end": 178.62
+  },
+  {
+   "id": "offer-02",
+   "type": "stock",
+   "query": "gorilla back",
+   "queries": [
+    "gorilla",
+    "gorilla walking",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.92,
+   "pick": 164571,
+   "scene": "offer",
+   "n": 1,
+   "start": 178.62,
+   "end": 184.54
+  },
+  {
+   "id": "offer-03",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.92,
+   "source": "commons:File:Male Gorilla gorilla gorilla Apenheul 2023.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Nobody pushed her",
+    "data": {
+     "text": "Not forced",
+     "sub": "at least, not on the video",
+     "km_label": "km"
+    },
+    "start": 184.584,
+    "end": 190.46
+   },
+   "scene": "offer",
+   "n": 2,
+   "start": 184.54,
+   "end": 190.46,
+   "asset_id": "commons-male-gorilla-gorilla-gorilla-apenheul-2023"
+  },
+  {
+   "id": "sharing-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 9.05,
+   "source": "commons:File:Two Western Lowland gorilla eating - DPLA - 7c8cdb8471e37e9f1e1cad586946e617.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "calmly ate",
+    "data": {
+     "text": "2024: ate together",
+     "km_label": "km"
+    },
+    "start": 196.513,
+    "end": 199.51
+   },
+   "scene": "sharing",
+   "n": 0,
+   "start": 190.46,
+   "end": 199.51,
+   "asset_id": "commons-two-western-lowland-gorilla-eating-dpla-7c8cdb8471e37e9f1e1c"
+  },
+  {
+   "id": "sharing-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.1,
+   "source": "commons:File:Western lowland gorilla (Gorilla gorilla gorilla) closeup eating.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "all by herself",
+    "data": {
+     "text": "2025: Amelia ate alone",
+     "sub": "cooperating ≠ sharing",
+     "km_label": "km"
+    },
+    "start": 201.829,
+    "end": 206.61
+   },
+   "scene": "sharing",
+   "n": 1,
+   "start": 199.51,
+   "end": 206.61,
+   "asset_id": "commons-western-lowland-gorilla-gorilla-gorilla-gorilla-closeup-eati"
+  },
+  {
+   "id": "sharing-03",
+   "type": "stock",
+   "query": "gorillas",
+   "queries": [
+    "gorilla eating",
+    "gorilla leaves",
+    "gorilla",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 7.35,
+   "pick": 112427,
+   "scene": "sharing",
+   "n": 2,
+   "start": 206.61,
+   "end": 213.96
+  },
+  {
+   "id": "tool_or_partner-01",
+   "type": "stock",
+   "query": "gorilla",
+   "queries": [
+    "gorilla thinking",
+    "gorilla portrait",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 6.54,
+   "pick": 131811,
+   "scene": "tool_or_partner",
+   "n": 0,
+   "start": 213.96,
+   "end": 220.5
+  },
+  {
+   "id": "tool_or_partner-02",
+   "type": "image",
+   "motion": "none",
+   "dur": 5.58,
+   "asset_id": "tool_vs_team",
+   "label": "SCHEMA",
+   "scene": "tool_or_partner",
+   "n": 1,
+   "start": 220.5,
+   "end": 226.08
+  },
+  {
+   "id": "tool_or_partner-03",
+   "type": "stock",
+   "query": "gorilla portrait",
+   "queries": [
+    "gorilla",
+    "gorilla thinking",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 9.44,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Michael Levitzky",
+    "data": {
+     "text": "Michael Levitzky",
+     "sub": "Tel Aviv University · Primates, 2026",
+     "km_label": "km"
+    },
+    "start": 226.685,
+    "end": 235.52
+   },
+   "pick": 136435,
+   "scene": "tool_or_partner",
+   "n": 2,
+   "start": 226.08,
+   "end": 235.52
+  },
+  {
+   "id": "tool_or_partner-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 8.48,
+   "source": "commons:File:Silverback Western lowland gorilla in forest - DPLA - be25be22ec7b3f6f17fc2c3c4571dfc1.jpg",
+   "scene": "tool_or_partner",
+   "n": 3,
+   "start": 235.52,
+   "end": 244.0,
+   "asset_id": "commons-silverback-western-lowland-gorilla-in-forest-dpla-be25be22ec"
+  },
+  {
+   "id": "underrated-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.67,
+   "source": "commons:File:Profile of wild western lowland silverback gorilla.jpg",
+   "focus_y": 0.45,
+   "caption": "Wild western lowland gorilla",
+   "scene": "underrated",
+   "n": 0,
+   "start": 244.0,
+   "end": 249.67,
+   "asset_id": "commons-profile-of-wild-western-lowland-silverback-gorilla"
+  },
+  {
+   "id": "underrated-02",
+   "type": "stock",
+   "query": "silverback",
+   "queries": [
+    "gorilla",
+    "rainforest",
+    "gorillas",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.67,
+   "pick": 90029,
+   "scene": "underrated",
+   "n": 1,
+   "start": 249.67,
+   "end": 255.34
+  },
+  {
+   "id": "underrated-03",
+   "type": "stock",
+   "query": "rainforest",
+   "queries": [
+    "gorilla",
+    "silverback",
+    "gorillas",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.67,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "the first cases",
+    "data": {
+     "text": "2005 · first tool use seen in wild gorillas",
+     "sub": "Breuer et al., PLoS Biology",
+     "km_label": "km"
+    },
+    "start": 257.784,
+    "end": 261.01
+   },
+   "pick": 29584,
+   "scene": "underrated",
+   "n": 2,
+   "start": 255.34,
+   "end": 261.01
+  },
+  {
+   "id": "leah-01",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.85,
+   "source": "commons:File:Forest elephants (6841454698).jpg",
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "It happened at",
+    "data": {
+     "title": "Mbeli Bai",
+     "center": [
+      1.0,
+      15.5
+     ],
+     "span_km": 1500,
+     "borders": true,
+     "marker": {
+      "lat": 2.26,
+      "lon": 16.41,
+      "label": "Mbeli Bai"
+     },
+     "areas": [
+      {
+       "lat": -0.8,
+       "lon": 15.0,
+       "label": "REP. OF THE CONGO"
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 261.046,
+    "end": 267.86
+   },
+   "scene": "leah",
+   "n": 0,
+   "start": 261.01,
+   "end": 267.86,
+   "asset_id": "commons-forest-elephants-6841454698"
+  },
+  {
+   "id": "leah-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.23,
+   "source": "commons:File:African elephant, Mbeli-Bai, Republic of Congo (18320426684).jpg",
+   "caption": "Mbeli Bai, Republic of the Congo · USFWS",
+   "scene": "leah",
+   "n": 1,
+   "start": 267.86,
+   "end": 274.09,
+   "asset_id": "commons-african-elephant-mbeli-bai-republic-of-congo-18320426684"
+  },
+  {
+   "id": "leah-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 9.68,
+   "source": "commons:File:Gorilla tool use.png",
+   "caption": "Leah tests the water with a stick · Breuer et al. 2005",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Then Leah",
+    "data": {
+     "text": "9 October 2004 · Leah",
+     "sub": "a ≈1 m stick as a walking staff",
+     "km_label": "km"
+    },
+    "start": 274.685,
+    "end": 283.77
+   },
+   "scene": "leah",
+   "n": 2,
+   "start": 274.09,
+   "end": 283.77,
+   "asset_id": "commons-gorilla-tool-use"
+  },
+  {
+   "id": "leah-04",
+   "type": "stock",
+   "query": "swamp forest",
+   "queries": [
+    "forest pond",
+    "rainforest water",
+    "gorilla",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 9.05,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "A month and a half",
+    "data": {
+     "text": "21 November 2004 · Efi",
+     "sub": "dry trunk ≈1.3 m — a support, then a \"bridge\"",
+     "km_label": "km"
+    },
+    "start": 285.543,
+    "end": 292.82
+   },
+   "pick": 86180,
+   "scene": "leah",
+   "n": 3,
+   "start": 283.77,
+   "end": 292.82
+  },
+  {
+   "id": "leah-05",
+   "type": "stock",
+   "query": "forest pond",
+   "queries": [
+    "swamp forest",
+    "rainforest water",
+    "gorilla",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 9.04,
+   "pick": 216137,
+   "scene": "leah",
+   "n": 4,
+   "start": 292.82,
+   "end": 301.86
+  },
+  {
+   "id": "kohler-01",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.71,
+   "source": "commons:File:Common chimpanzee (Pan troglodytes schweinfurthii) grooming Kibale.jpg",
+   "caption": "Chimpanzee",
+   "scene": "kohler",
+   "n": 0,
+   "start": 301.86,
+   "end": 307.57,
+   "asset_id": "commons-common-chimpanzee-pan-troglodytes-schweinfurthii-grooming-ki"
+  },
+  {
+   "id": "kohler-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.99,
+   "source": "nasa:iss013e23272",
+   "caption": "Tenerife from space · NASA",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "From nineteen fourteen",
+    "data": {
+     "text": "Wolfgang Köhler · Tenerife",
+     "sub": "chimpanzee station, 1914–1920",
+     "km_label": "km"
+    },
+    "start": 308.202,
+    "end": 314.56
+   },
+   "scene": "kohler",
+   "n": 1,
+   "start": 307.57,
+   "end": 314.56,
+   "asset_id": "nasa-iss013e23272"
+  },
+  {
+   "id": "kohler-03",
+   "type": "video",
+   "source": "veo:kohler_crates",
+   "dur": 6.99,
+   "veo": {
+    "prompt": "A sunny dusty research yard on a subtropical island around 1915, wooden crates stacked unevenly under a bunch of bananas hanging high on a rope between two posts, a young chimpanzee carefully climbing the stacked crates, seen from a distance, warm faded early-film colours, no people, slow camera drift",
+    "seconds": 7
+   },
+   "scene": "kohler",
+   "n": 2,
+   "start": 314.56,
+   "end": 321.55,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "kohler-04",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.99,
+   "source": "commons:File:Coast at Chinamada - Tenerife 04.jpg",
+   "caption": "Tenerife",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Sultan",
+    "data": {
+     "text": "Sultan: two sticks into one",
+     "km_label": "km"
+    },
+    "start": 324.8,
+    "end": 328.54
+   },
+   "scene": "kohler",
+   "n": 3,
+   "start": 321.55,
+   "end": 328.54,
+   "asset_id": "commons-coast-at-chinamada-tenerife-04"
+  },
+  {
+   "id": "kohler-05",
+   "type": "stock",
+   "query": "wooden crates",
+   "queries": [
+    "chimpanzee",
+    "bananas",
+    "gorilla",
+    "gorillas",
+    "rainforest",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 7.0,
+   "pick": 134320,
+   "scene": "kohler",
+   "n": 4,
+   "start": 328.54,
+   "end": 335.54
+  },
+  {
+   "id": "rope-01",
+   "type": "stock",
+   "query": "chimpanzee",
+   "queries": [
+    "chimpanzees",
+    "lake victoria",
+    "chimpanzee eating",
+    "gorilla",
+    "gorillas",
+    "rainforest",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.94,
+   "pick": 127591,
+   "scene": "rope",
+   "n": 0,
+   "start": 335.54,
+   "end": 341.48
+  },
+  {
+   "id": "rope-02",
+   "type": "stock",
+   "query": "chimpanzees",
+   "queries": [
+    "chimpanzee",
+    "lake victoria",
+    "chimpanzee eating",
+    "gorilla",
+    "gorillas",
+    "rainforest",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 9.07,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "In two thousand six",
+    "data": {
+     "text": "2006 · Max Planck Institute",
+     "sub": "chimpanzees, Uganda",
+     "km_label": "km"
+    },
+    "start": 342.082,
+    "end": 350.55
+   },
+   "pick": 234735,
+   "scene": "rope",
+   "n": 1,
+   "start": 341.48,
+   "end": 350.55
+  },
+  {
+   "id": "rope-03",
+   "type": "image",
+   "motion": "none",
+   "dur": 8.34,
+   "asset_id": "rope_task",
+   "label": "SCHEMA",
+   "scene": "rope",
+   "n": 2,
+   "start": 350.55,
+   "end": 358.89
+  },
+  {
+   "id": "rope-04",
+   "type": "image",
+   "motion": "none",
+   "dur": 8.34,
+   "asset_id": "rope_partner",
+   "label": "SCHEMA",
+   "scene": "rope",
+   "n": 3,
+   "start": 358.89,
+   "end": 367.23
+  },
+  {
+   "id": "rope-05",
+   "type": "image",
+   "motion": "none",
+   "dur": 8.34,
+   "asset_id": "rope_choice",
+   "label": "SCHEMA",
+   "scene": "rope",
+   "n": 4,
+   "start": 367.23,
+   "end": 375.57
+  },
+  {
+   "id": "rope-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 8.35,
+   "source": "commons:File:Two chimpanzees grooming - DPLA - 0dce4dbb7f80c56377a343c50df46ff6.jpg",
+   "scene": "rope",
+   "n": 5,
+   "start": 375.57,
+   "end": 383.92,
+   "asset_id": "commons-two-chimpanzees-grooming-dpla-0dce4dbb7f80c56377a343c50df46f"
+  },
+  {
+   "id": "elephants-01",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 7.51,
+   "source": "commons:File:Asian elephant walking in Tad Lo river at golden hour, Bolaven Plateau, Laos.jpg",
+   "caption": "Asian elephant",
+   "scene": "elephants",
+   "n": 0,
+   "start": 383.92,
+   "end": 391.43,
+   "asset_id": "commons-asian-elephant-walking-in-tad-lo-river-at-golden-hour-bolave"
+  },
+  {
+   "id": "elephants-02",
+   "type": "image",
+   "motion": "none",
+   "dur": 9.82,
+   "asset_id": "rope_elephants",
+   "label": "SCHEMA",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "wait for a partner",
+    "data": {
+     "text": "Waited up to 45 seconds",
+     "km_label": "km"
+    },
+    "start": 398.24,
+    "end": 401.25
+   },
+   "scene": "elephants",
+   "n": 1,
+   "start": 391.43,
+   "end": 401.25
+  },
+  {
+   "id": "elephants-03",
+   "type": "stock",
+   "query": "elephant eating",
+   "queries": [
+    "asian elephant",
+    "elephants",
+    "thailand forest",
+    "gorilla",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.43,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "a clever trick",
+    "data": {
+     "text": "Stood on the rope",
+     "sub": "so her partner had to do the pulling",
+     "km_label": "km"
+    },
+    "start": 403.675,
+    "end": 406.68
+   },
+   "pick": 76607,
+   "scene": "elephants",
+   "n": 2,
+   "start": 401.25,
+   "end": 406.68
+  },
+  {
+   "id": "elephants-04",
+   "type": "stock",
+   "query": "thailand forest",
+   "queries": [
+    "asian elephant",
+    "elephants",
+    "elephant eating",
+    "gorilla",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 7.26,
+   "pick": 112696,
+   "scene": "elephants",
+   "n": 3,
+   "start": 406.68,
+   "end": 413.94
+  },
+  {
+   "id": "caveats-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 8.0,
+   "source": "commons:File:Gorilla gorilla gorilla - Loro Parque 01.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "only two gorillas",
+    "data": {
+     "text": "2 gorillas · 3 events",
+     "km_label": "km"
+    },
+    "start": 418.244,
+    "end": 421.94
+   },
+   "scene": "caveats",
+   "n": 0,
+   "start": 413.94,
+   "end": 421.94,
+   "asset_id": "commons-gorilla-gorilla-gorilla-loro-parque-01"
+  },
+  {
+   "id": "caveats-02",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 7.59,
+   "source": "commons:File:Mountain gorilla (Gorilla beringei beringei) female eating root.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "no sound",
+    "data": {
+     "text": "No sound on the videos",
+     "sub": "signals and planning unknown",
+     "km_label": "km"
+    },
+    "start": 422.388,
+    "end": 429.53
+   },
+   "scene": "caveats",
+   "n": 1,
+   "start": 421.94,
+   "end": 429.53,
+   "asset_id": "commons-mountain-gorilla-gorilla-beringei-beringei-female-eating-roo"
+  },
+  {
+   "id": "caveats-03",
+   "type": "stock",
+   "query": "forest",
+   "queries": [
+    "gorilla",
+    "gorilla resting",
+    "gorillas",
+    "rainforest",
+    "chimpanzee",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 7.59,
+   "pick": 216130,
+   "scene": "caveats",
+   "n": 2,
+   "start": 429.53,
+   "end": 437.12
+  },
+  {
+   "id": "finale-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.11,
+   "source": "commons:File:Western lowland gorilla passes behind silverback.jpg",
+   "focus_y": 0.5,
+   "scene": "finale",
+   "n": 0,
+   "start": 437.12,
+   "end": 444.23,
+   "asset_id": "commons-western-lowland-gorilla-passes-behind-silverback"
+  },
+  {
+   "id": "finale-02",
+   "type": "image",
+   "motion": "none",
+   "dur": 7.11,
+   "asset_id": "living_ladder_team",
+   "label": "SCHEMA",
+   "scene": "finale",
+   "n": 1,
+   "start": 444.23,
+   "end": 451.34
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "gorilla",
+   "queries": [
+    "gorillas",
+    "gorilla family",
+    "rainforest",
+    "savanna sunset",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 5.67,
+   "pick": 164517,
+   "scene": "finale",
+   "n": 2,
+   "start": 451.34,
+   "end": 457.01
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "rainforest",
+   "queries": [
+    "gorillas",
+    "gorilla family",
+    "gorilla",
+    "savanna sunset",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 8.55,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Professor Israel",
+    "data": {
+     "text": "Israel Hershkovitz",
+     "sub": "cooperation without language or a plan",
+     "km_label": "km"
+    },
+    "start": 457.612,
+    "end": 465.56
+   },
+   "pick": 147663,
+   "scene": "finale",
+   "n": 3,
+   "start": 457.01,
+   "end": 465.56
+  },
+  {
+   "id": "finale-05",
+   "type": "video",
+   "source": "veo:savanna_team",
+   "dur": 7.11,
+   "veo": {
+    "prompt": "An African savanna about two million years ago at golden evening light, a lone acacia tree, a small group of early humans seen far away from behind near the tree, one helping another climb up to reach the branches, no faces visible, documentary style, slow camera drift",
+    "seconds": 7
+   },
+   "scene": "finale",
+   "n": 4,
+   "start": 465.56,
+   "end": 472.67,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "finale-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.11,
+   "source": "commons:File:Western Lowland silverback gorilla walking away - DPLA - 93f49d9f18df5827a9d0ba0a26dfff66.jpg",
+   "scene": "finale",
+   "n": 5,
+   "start": 472.67,
+   "end": 479.78,
+   "asset_id": "commons-western-lowland-silverback-gorilla-walking-away-dpla-93f49d9"
+  },
+  {
+   "id": "finale-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.11,
+   "source": "commons:File:Mountain gorilla, 2-year-old, Mubare Group, Buhoma, Bwindi Impenetrable Forest, Uganda.jpg",
+   "scene": "finale",
+   "n": 6,
+   "start": 479.78,
+   "end": 486.89,
+   "asset_id": "commons-mountain-gorilla-2-year-old-mubare-group-buhoma-bwindi-impen"
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "gorilla",
+   "queries": [
+    "gorillas",
+    "gorilla family",
+    "rainforest",
+    "savanna sunset",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 7.11,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Tell us in the comments",
+    "data": {
+     "text": "Would you offer your back?",
+     "km_label": "km"
+    },
+    "start": 488.612,
+    "end": 494.0
+   },
+   "pick": 87157,
+   "scene": "finale",
+   "n": 7,
+   "start": 486.89,
+   "end": 494.0
+  },
+  {
+   "id": "finale-09",
+   "type": "stock",
+   "query": "rainforest",
+   "queries": [
+    "gorillas",
+    "gorilla family",
+    "gorilla",
+    "savanna sunset",
+    "chimpanzee",
+    "forest",
+    "tree leaves",
+    "jungle",
+    "savanna"
+   ],
+   "dur": 7.13,
+   "pick": 79747,
+   "scene": "finale",
+   "n": 8,
+   "start": 494.0,
+   "end": 501.13
+  }
+ ],
+ "assets": {}
+}
