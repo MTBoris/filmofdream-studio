@@ -1,4 +1,43 @@
-# HANDOFF — Film of Dream (state on 2026-12-13, night)
+# HANDOFF — Film of Dream (state on 2026-12-13, late night)
+
+## Episode 018 «The flightless ladybug of the Andes» — first NEW English episode — uploaded UNLISTED (scheduled run, 2026-12-13)
+**Кратко для Бориса (по-русски):**
+- **018 — «A Ladybug That Can't Fly Was Found 13,000 Feet Up in the Andes. It's a New Species»** — https://youtu.be/f5AIDA1GLm4
+  (unlisted, категория 24, обложка стоит — проверено yt-check). Длина **8:44**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2026-12-21, 14:00 UTC** — следующий свободный день (yt-check 2026-12-13: запланированы 012-en 12-15 02:00,
+  013-en 12-15, 014-en 12-16, 015-en 12-17, 016-en 12-18, 017-en 12-19, 009-en 12-20; 001-en пока unlisted без даты).
+- Тема: новый вид божьей коровки *Eriopis maricunga* — чёрная с жёлтыми пятнами, ≈3 мм, летать не может, живёт у солёных лагун
+  на ≈4000 м (Атакама, Чили). Источник — **испанский** (Universidad del Desarrollo 4.12.2026, чилийская и аргентинская пресса) и статья
+  *Alpine Entomology* 3.11.2026 (CC BY 4.0, прочитана целиком). Вокруг: почему «божья коровка» на разных языках, оранжевое «молочко»,
+  жук ведалия, спасший апельсины Калифорнии в 1889-м. Настроение: удивительное/смешное (после загадочного 016 и трогательного 017).
+- **YouTube проверен** новым инструментом (YouTube Data API с длительностью роликов): на английском — ни одного видео о находке;
+  на испанском — только короткие (1:48, 1:35, Shorts). Отброшенные темы (у всех уже есть длинные английские видео: росомаха 35 тыс. лет
+  из Якутии, рыба в желудке рыбы, хорватский фундамент, рвота плезиозавров, «бессмертная» медуза и др.) — в `script.md`.
+- **Реконструкции Omni Flash: 2 клипа = $0.91** (апельсиновая долина 1880-х; тент над деревом, 1889). **Декабрь: $8.26 из $30.**
+  На экране «RECONSTRUCTION», в описании строка про ИИ, `containsSyntheticMedia: true`.
+- Мелочи, на которые стоит глянуть: сток — обычные (красные) божьи коровки, они показаны только в сценах про божьих коровок вообще;
+  саму *Eriopis maricunga* показать нечем (свободного фото нет) — вместо неё родственник *Eriopis connexa* с подписью «a relative»
+  (0:20, 2:28) и пейзажи лагун; подпись «Diet: still unknown» видна ≈1,5 с (8:16); счётчики «6,000» и «2.9 mm» показывают
+  промежуточные числа при анимации; европейские/американские горы в сценах про Сьерра-Неваду и Вайоминг без подписей.
+  Произношение (ASR, послушать): Koebele → «cobley» (5:48, 6:48 — правильно скорее «КЭЙ-бе-ли»), Maricunga → «maracanga» (0:56),
+  Eriopis → «areopes» (2:34), Marienkäfer (3:42), «Our Andean» → «arandian» (7:30).
+
+**Details (Claude Code):**
+- Folder `episodes/018-andes-ladybug` (`"language": "en"`, en-US-AndrewNeural, 1356 words). Subscribe #1: word «subscribe» at 0:43,
+  #2 at 8:37. Uploaded by `upload-built.yml` (run 49171593442) from the reviewed build run **49168166549** (exactly the reviewed file).
+- Pictures: 31 Commons photos + 3 NASA ISS photos (all through `realimg.py check`; 6 refused by the face detector on beetles/larvae/
+  a volcano — replaced, faces_ok not used), 57 Pixabay clips (new stock profile `ladybug-andes`), 2 Omni clips, English overlays,
+  Atacama map. Thumbnail on the real Laguna Verde photo («LADYBUGS / UP HERE?», badge «13,000 ft»), no ladybug on it on purpose.
+- Builds: 1 stopped at `sb2 check` (timeline overlay cue outside its shot → one lower-third); 2 rendered but stopped at `fill_meta`
+  (description 5293 > 5000 chars → shortened); review of build 2's frame sheets: red ladybugs under «mountain specialist» and
+  «Eriopis minima», a European forest under «Petra Wallem», a salt crater under «Ladybugs walking everywhere», over-cropped portrait
+  photo, 4 overlays < 1 s → fixed (PR #223). Build 3 reviewed (all 9 frame sheets, every 2 s): no Cyrillic in frames/shots.json/
+  description/thumbnail, no people or faces, no logos, no pesticides, no dead insects, no mining.
+- Pipeline: **new workflow «YouTube - topic search»** (`yt-search.yml`, `scripts/yt_search.py`, PR #217): search.list + durations,
+  free API quota — use it for every «Почему эта тема» check (the sandbox cannot open youtube.com). Stock profile `ladybug-andes`.
+- Lesson: in 2026 almost every story that reaches English news gets an English 8–10 min video within days (AI channels), so the
+  usable topics are the ones still only in local-language news.
+
 
 ## English remakes 001–017 — ALL DONE (scheduled task «English remakes» switched off, 2026-12-13)
 All 17 Russian episodes have an English version uploaded UNLISTED (category 24). Public status / schedule — only Boris.

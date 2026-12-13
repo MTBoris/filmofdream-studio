@@ -104,3 +104,15 @@
 - Русское «божья коровка» и «молочко» — TechInsider (одна из версий → «One explanation»).
 - Медведь: MDC — «grizzly bear scat in Wyoming contained only the undigestible shells of thousands of lady beetles».
 - Произношение (Andrew, en-US): Maricunga, Eriopis, Wallem, de la Fuente, Tello, Koebele, Marienkäfer, chinita, Ojos del Salado — проверить по `asr-diff.md`.
+
+## Картинки в сборке (Claude Code, 2026-12-13)
+- Загружено unlisted: https://youtu.be/f5AIDA1GLm4 (сборка 49168166549, 8:44). Подробности и мелкие недочёты — `docs/HANDOFF.md`.
+- Реальные фото Commons (все прошли `realimg.py check`): Лагуна-Верде (Lucash CC BY-SA 3.0 ×2; sergejf CC BY-SA 2.0 ×3), Салар-де-Марикунга
+  (Isadora CC BY-SA 4.0; Lucash), фламинго на Марикунге, Лагуна-Санта-Роса (sergejf ×6 + вид с вершины на Марикунгу и Санта-Росу; Carlos Teixidor CC BY-SA 4.0; bitacoreta CC BY 2.0 — викуньи),
+  Охос-дель-Саладо (sergejf), Pirca near Salar de Maricunga (sergejf); *Eriopis connexa* — родственник, с подписью (Douglas, Facundo Chieffo, CC BY 4.0);
+  семиточечная коровка (Luc Viatour; Stephan Sprinz), коровка и тля (Alehandra13), *Icerya purchasi* (amantedarmanin; Lucarelli), ведалия
+  (URSchmidt; Gilles San Martin), апельсиновые рощи Пасадины ок. 1890–1910 (Pierce, PD), предгорья Сьерра-Невады (Ken Lund; Don Graham).
+  NASA ISS (PD): Лагуна-Верде из космоса ×2, Анды.
+- Отказ детектора лиц (ложные срабатывания): *Eriopis connexa* 165274686 и 181672226, личинки ведалии, *Novius cardinalis* 384959226,
+  личинка с тлёй, Ojos del Salado (4320230217) — заменены.
+- В тексте оставлены голосом, без надписи: «1884 — вредитель в Лос-Анджелесе», «2 000 → 400 вагонов», «осень 1889».
