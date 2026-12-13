@@ -1,5 +1,7 @@
 # 008 — Флот Хубилая и «божественный ветер»
 
+> **English remake (008-en, 2026-12-13):** narration rewritten in English from the same fact table; added sourced details (re-checked 2026-12-13): 1268 letter calling the ruler «king» and demanding tribute, envoys ignored, regent Hojo Tokimune, Tsushima and Iki attacked first, gongs/drums and catapult gunpowder bombs, invaders back on the ships the next day, wall begun 1275, Kublai took the Song navy, Japanese small boats at night, unpaid samurai/no spoils (World History Encyclopedia); southern fleet «said to have had 3,500 ships», 1994 port works: four wooden anchors in a row pointing south, Ikeda's iron bar telling shell/pottery/wood by sound, typhoon winds dragging anchors (Nippon.com); first wreck 20–25 m deep, ≈1 m under the seabed (Medievalists.net 2011); third ship «about 100 feet», quote «offer a glimpse into life during wartime» (Archaeology Magazine 2026). Southern-fleet delay kept as «about six weeks» (Nippon.com: left «about a month and a half» after the Eastern army). No executions or deaths described. No reconstructions in this episode.
+
 **Настроение:** загадочное (после «удивительного» 007)
 **Длина:** ~8,5 минуты (≈960 слов; у пилота 969 слов = 8:16)
 **Текст для озвучки:** `narration.txt` (источник истины для текста; этот файл — план и проверка фактов).

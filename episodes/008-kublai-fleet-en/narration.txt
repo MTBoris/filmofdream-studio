@@ -1,87 +1,89 @@
 # Narration for TTS. One line = one TTS call (1-3 sentences).
-# "+" before a vowel marks stress (converted to IPA for Azure). "@scene name" starts a visual scene. Blank line = paragraph pause. Line ending with " //" = dramatic pause after it.
+# "@scene name" starts a visual scene. Blank line = paragraph pause. Line ending with " //" = dramatic pause after it.
 @scene hook
-На дне японского залива, под слоем ила, лежит корабль, которому почти семьсот пятьдесят лет. //
-А в нём — пять игральных костей и двадцать девять маленьких игральных табличек. //
+At the bottom of a bay in Japan, under a blanket of mud, lies a warship that sank almost 750 years ago. //
+And inside it, archaeologists have just found five dice and 29 little game tiles. //
 @scene hook_who
-Их держали в руках моряки и солдаты одного из самых больших флотов в истории. Флота великого хана Хубил+ая, внука Чингисх+ана.
-Этот флот шёл завоевать Японию. И до неё так и не добрался. //
+They were held by the sailors and soldiers of one of the largest fleets in history. The fleet of the great Kublai Khan, grandson of Genghis Khan.
+That fleet sailed to conquer Japan. It never got there. //
 @scene hook_question
-В Японии говорят: его остановили боги. Они послали «божественный ветер» — камик+адзе. //
-Но что на самом деле нашли на дне? И правда ли всё решил один ураган?
-Если вам нравятся истории, где легенду проверяют находками со дна м+оря, — подпишитесь на «Фильм оф Дрим». Мы разбираем загадки истории по фактам. //
+In Japan, they say the gods stopped it. They sent a divine wind: the kamikaze. //
+But what is really down there on the seabed? And was it truly one storm that decided everything?
+If you like stories where a legend is tested against what lies on the sea floor, subscribe to Film of Dream. We take history's mysteries apart, fact by fact. //
 @scene empire
-Тринадцатый век. Монгольская империя — самое большое государство на Земле. От Кореи до Европы.
-Хубил+ай правит Китаем и основал династию Юань. Он отправляет в Японию послов с требованием подчиниться.
-Японские правители — самураи сёгуната Камак+ура — отказываются. //
+The thirteenth century. The Mongol Empire is the largest state on Earth, stretching from Korea all the way into Europe.
+Kublai Khan rules China, where he has founded the Yuan dynasty.
+In 1268, he sends Japan a letter. It calls the Japanese ruler a king, and it demands tribute. More envoys follow. Japan's rulers ignore them.
+Real power in Japan belongs to the samurai of the Kamakura shogunate, led by the regent Hojo Tokimune. And the answer is no. //
 @scene first_try
-Тысяча двести семьдесят четвёртый год. Из Кореи выходит первый флот — восемьсот-девятьсот кораблей.
-Он высаживается в бухте Хак+ата, на острове Кюсю. Начинается бой. А потом нападавшие возвращаются на корабли.
+1274. The first fleet sets out from Korea: some eight or nine hundred ships, carrying Mongols, Chinese and Korean troops.
+It strikes the islands of Tsushima and Iki first, then lands in Hakata Bay, on the island of Kyushu. A battle begins on the shore.
+Mongol tactics are new to the samurai. Commands are given with gongs and drums, and catapults hurl gunpowder bombs. But by the next day, the invaders are back on their ships.
 @scene first_storm
-По одним рассказам, той ночью налетела буря и потопила часть флота. Но историки спорят: возможно, флот просто ушёл, а бурю добавили позже, когда легенда уж+е сложилась.
-Ясно одно: в тот раз Японию не завоевали.
+Some accounts say that a storm struck that night and sank part of the fleet. But historians disagree. Perhaps the fleet simply sailed home, and the storm was added later, once the legend had taken shape.
+One thing is clear: that time, Japan was not conquered.
 @scene wall
-Японцы понимали: монголы вернутся.
-Вдоль бухты Хак+ата они строят каменную стену — около девятнадцати километров в длину и местами почти три метра высотой.
-С ровной внешней стороной, которую трудно штурмовать, и пологой внутренней — чтобы защитники могли подниматься прямо на неё.
+The Japanese knew the Mongols would be back.
+So in 1275, along the shore of Hakata Bay, they begin a stone wall, about nineteen kilometers long, or twelve miles, and in places almost three meters high.
+Its outer face is sheer and hard to climb. Its inner side slopes gently, so defenders can walk right up onto it.
 @scene second_fleet
-И монголы вернулись. В тысяча двести восемьдесят первом году Хубил+ай собирает флот, равного которому по размеру морские вторжения потом не знали больше шестисот лет.
-По одним подсчётам — до четырёх тысяч кораблей. По другим — ещё больше. Сколько точно было людей, неизвестно: в источниках называют от ста до ста сорока тысяч. //
+And the Mongols did come back. By 1281, Kublai has conquered southern China and taken over its navy. Now he gathers a fleet so big that no sea invasion would match it for more than six hundred years.
+By one count, up to four thousand ships. Nobody knows exactly how many men were aboard: the sources give anywhere from one hundred thousand to one hundred forty thousand. //
 @scene two_routes
-Флот шёл двумя путями. Восточная армия — из Кореи. Южная, самая большая, — из бывших земель китайской империи Сун.
-Они должны были встретиться у +острова Ики. Но южный флот опоздал примерно на шесть недель.
+The fleet sailed by two routes. The Eastern Army set out from Korea. The Southern Army, the biggest of all, sailed from the lands of the former Chinese Song empire, said to number some three thousand five hundred ships on its own.
+The two were supposed to meet near the island of Iki. But the southern fleet was late, by about six weeks.
 @scene hakata
-Восточная армия тем временем снова подошла к бухте Хак+ата. И упёрлась в ту самую стену.
-Японские воины держали оборону и нападали по ночам. Высадиться у монголов не получилось — и восточный флот отошёл обратно к острову Ики.
+Meanwhile, the Eastern Army came back to Hakata Bay, and ran straight into that wall.
+Japanese warriors held the line. At night, they rowed out in small boats and attacked the anchored ships. Sickness spread on board. The invaders could not land, and the eastern fleet pulled back to Iki.
 @scene typhoon
-И вот обе армии наконец собрались у залива Им+ари. Огромный флот стоял у +острова Такас+има.
-В середине августа тысяча двести восемьдесят первого года пришёл тайфун. //
-Корабли бились друг о друга и о скалы. Большая часть флота так и не вернулась домой.
+At last, both armies came together near Imari Bay. The giant fleet lay at anchor off the island of Takashima.
+And in mid-August of 1281, a typhoon arrived. //
+The wind tore ships from their anchors. They smashed into each other and into the rocks. Most of the fleet never made it home.
 @scene kamikaze
-В Японии это сочли чудом. Монахи и жрецы молились о защите — и ветер пришёл. Его назвали камик+адзе, «божественный ветер».
-Две попытки — и обе остановлены. С тех пор Хубил+ай больше не пытался завоевать Японию.
-Но победа дорого обошлась самой Японии. Ещё около тридцати лет страна держала войска наготове на случай третьего нападения.
-Расходы на оборону вызвали недовольство самураев — и это стало одной из причин, по которым сёгунат Камак+ура пал в тысяча триста тридцать третьем году. //
+In Japan, it was seen as a miracle. Monks and priests had prayed for protection, and the wind had come. They called it kamikaze, the divine wind.
+Kublai Khan never tried to conquer Japan again.
+But the victory cost Japan dearly. For about thirty years, the country kept its army ready in case of a third attack.
+And this war brought no new land and no spoils to share. Many samurai felt they were never properly rewarded. That anger became one of the reasons the Kamakura shogunate fell, in 1333. //
 @scene fishermen
-Прошли века. А рыбаки +острова Такас+има всё вытаскивали из м+оря странные вещи: керамику, лакированную посуду, оружие, доспехи, тяжёлые каменные якоря.
-С тысяча девятьсот восьмидесятого года здесь начали работать подводные археологи.
+Centuries passed. And the fishermen of Takashima kept pulling strange things out of the sea: pottery, lacquered bowls, weapons, armor, heavy stone anchors.
+Starting in 1980, underwater archaeologists began working here. In 1994, while the port was being rebuilt, they found four wooden anchors lying in a row, all pointing the same way, to the south.
 @scene survey
-С две тысячи пятого года команда профессора Ёсиф+уми Ик+эды обследует дно гидролокатором. Нашли больше сотни подозрительных мест.
-А дальше — ручная работа. Ныряльщики проверяют каждое. Иногда ударяют по дну железным прутом и слушают звук: под илом может оказаться дерево.
+In 2005, a team led by Professor Yoshifumi Ikeda began a full survey of the seabed with sonar. They found more than a hundred suspicious spots.
+And then came the slow work by hand. Divers checked every one of them. Professor Ikeda would strike the bottom with an iron bar and listen. From the sound alone, he could tell whether there was shell, pottery or wood under the mud.
 @scene wrecks
-В две тысячи одиннадцатом году нашли первый корабль. Около двадцати семи метров в длину.
-В две тысячи пятнадцатом — второй, около двадцати метров.
-А в две тысячи двенадцатом году это дно впервые в истории Японии объявили национальным историческим памятником. Под охраной оказались триста восемьдесят четыре тысячи квадратных метров морского дна. //
+In 2011, they found the first ship. About twenty-seven meters long, lying some twenty to twenty-five meters down, under a meter of seabed.
+In 2015, a second one, about twenty meters long.
+And in 2012, this patch of seabed became the first underwater site in Japan's history to be named a national historic site. Three hundred eighty-four thousand square meters of sea floor are now protected. //
 @scene bombs
-Среди находок есть удивительная вещь. Керамические шары, начинённые порохом и металлическими осколками.
-Их метали катапультами. Это самые древние известные морские бомбы. //
+Among the finds is something remarkable. Ceramic balls, filled with gunpowder and pieces of iron.
+They were thrown by catapults. These are the oldest known naval bombs. //
 @scene anchors
-А ещё — якоря. Со дна подняли тридцать шесть каменных якорных грузов. Самый тяжёлый весит больше ста семидесяти килограммов.
+And then there are the anchors. Divers have raised thirty-six stone anchor weights. The heaviest one weighs more than one hundred seventy kilograms, or about three hundred seventy-five pounds.
 @scene ships_question
-И вот главный вопрос. Почему же такой огромный флот погиб?
-Ураган — да. Но археологи нашли и другие причины.
+And so, the big question. Why did such an enormous fleet go down?
+The typhoon, yes. But archaeologists found other reasons too.
 @scene river_boats
-Исследователь Р+эндалл Сас+аки изучил деревянные части, поднятые со дна. Многие из них, похоже, принадлежали небольшим речным судам из долины реки Янцз+ы.
-А обломки больших морских кораблей среди поднятого со дна — лишь небольшая часть. Сам Сас+аки осторожен: точно сказать, откуда был каждый корабль, нельзя.
-Корабль, построенный для спокойной реки, плохо переносит океанский тайфун. //
+Researcher Randall Sasaki studied the timbers raised from the seabed. Many of them seem to have belonged to small river boats from the valley of the Yangtze River.
+Pieces of big ocean-going ships make up only a small part of what was found. Sasaki himself is careful: you cannot say for sure where each ship came from.
+But a boat built for a calm river does not do well in an ocean typhoon. //
 @scene chains
-Есть и другая версия. Корабли могли быть связаны друг с другом цепями — как одна огромная плавучая крепость.
-Если это так, то в бурю они тянули друг друга на дно.
+There is another theory. The ships may have been chained to one another, like one huge floating fortress.
+If so, then in the storm they would have dragged each other down.
 @scene navy
-Историки добавляют: монголы были великими воинами на суше, но почти не знали м+оря. Корабли и моряков им давали Корея и бывшая китайская империя Сун. И не всем им хотелось воевать за чужого хана.
+Historians add one more thing. The Mongols were great warriors on land, but they knew very little about the sea. The ships and sailors came from Korea and from the former Song empire. And not all of those men wanted to fight for a foreign khan.
 @scene third
-В две тысячи двадцать третьем году у Такас+имы нашли следы третьего корабля.
-По оценкам, он был около тридцати метров в длину, с жилыми помещениями. Возможно, это был главный корабль всей флотилии.
+In 2023, near Takashima, divers found traces of a third ship.
+It is estimated to be around thirty meters long, about a hundred feet, with living quarters on board. It may have been the mother ship of the whole fleet.
 @scene cards
-И в ноябре две тысячи двадцать шестого года японские газеты сообщили: в этом корабле нашли те самые пять игральных костей и двадцать девять табличек.
-Это игра коппай. Она пришла из Китая и считается предком маджонга. //
-Профессор Ик+эда говорит, что находки «позволяют заглянуть в жизнь людей во время войны».
-Представьте: недели ожидания в море, тесный трюм, качка. И люди, которые достают кости и таблички, чтобы скоротать время. //
+And in November 2026, Japanese newspapers reported that this ship held those very five dice and twenty-nine tiles.
+The game is called koppai. It came from China, and it is thought to be an ancestor of mahjong. //
+Professor Ikeda says the finds "offer a glimpse into life during wartime."
+Imagine weeks of waiting at sea, a cramped hold, the endless rocking. And people pulling out dice and tiles just to pass the time. //
 @scene finale
-Так спасли ли Японию боги? //
-Тайфун действительно пришёл. Но флот был слишком велик и собран в спешке. В нём было много речных лодок. Армии опоздали на встречу, долго стояли у б+ерега, а сопротивление японцев не давало им высадиться.
-Ветер стал последним ударом по флоту, который был уж+е в беде. //
-А на дне до сих пор лежат его корабли. Учёные даже мечтают однажды поднять один из них — и тогда флот Хубил+ая всё-таки «высадится» в Японии. Через семьсот с лишним лет. //
+So, did the gods save Japan? //
+The typhoon really did come. But the fleet was too big and put together in a hurry. Many of its ships were river boats. The armies missed their meeting, waited too long off the coast, and Japanese resistance kept them from landing.
+The wind was the final blow to a fleet that was already in trouble. //
+And its ships still lie on the seabed. Researchers even hope to raise one of them someday. And then Kublai Khan's fleet will finally land in Japan, more than seven hundred years late. //
 
-А вы бы хотели увидеть такой корабль в музее? Напишите в комментариях.
-Подпишитесь на «Фильм оф Дрим», чтобы не пропустить новые истории, которые раскрывает морское дно.
+Would you like to see one of these ships in a museum? Tell us in the comments.
+And subscribe to Film of Dream, so you don't miss the next story the sea floor gives up.

@@ -49,10 +49,10 @@
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "пять игральных костей",
+      "cue": "five dice",
       "data": {
-       "text": "5 костей · 29 табличек коппай",
-       "sub": "игра — предок маджонга"
+       "text": "5 dice · 29 koppai tiles",
+       "sub": "the game is an ancestor of mahjong"
       }
      },
      "pick": "pix:305726"
@@ -84,10 +84,10 @@
      },
      "overlay": {
       "template": "ocean-fact",
-      "cue": "одного из самых больших флотов",
+      "cue": "one of the largest fleets",
       "data": {
        "value": 1281,
-       "label": "флот хана Хубилая",
+       "label": "Kublai Khan's fleet",
        "group": false
       }
      },
@@ -245,9 +245,9 @@
      "dur": 7.26,
      "overlay": {
       "template": "ocean-map",
-      "cue": "Монгольская империя",
+      "cue": "The Mongol Empire",
       "data": {
-       "title": "XIII век · Корея и Япония",
+       "title": "13th century · Korea and Japan",
        "center": [
         35.0,
         128.5
@@ -256,23 +256,23 @@
        "marker": {
         "lat": 33.6,
         "lon": 130.4,
-        "label": "бухта Хаката"
+        "label": "Hakata Bay"
        },
        "areas": [
         {
          "lat": 37.5,
          "lon": 127.3,
-         "label": "КОРЕЯ"
+         "label": "KOREA"
         },
         {
          "lat": 35.6,
          "lon": 134.5,
-         "label": "ЯПОНИЯ"
+         "label": "JAPAN"
         },
         {
          "lat": 34.5,
          "lon": 119.5,
-         "label": "КИТАЙ (ЮАНЬ)"
+         "label": "CHINA (YUAN)"
         }
        ]
       }
@@ -340,10 +340,10 @@
      "vessels": true,
      "overlay": {
       "template": "lower-third",
-      "cue": "Тысяча двести семьдесят четвёртый год",
+      "cue": "The first fleet sets out",
       "data": {
-       "text": "1274 · 800–900 кораблей",
-       "sub": "первый поход"
+       "text": "1274 · 800–900 ships",
+       "sub": "the first attempt"
       }
      },
      "pick": "pix:132932"
@@ -412,10 +412,10 @@
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "По одним рассказам",
+      "cue": "Some accounts say",
       "data": {
-       "text": "Буря 1274 года — под вопросом",
-       "sub": "историки спорят"
+       "text": "The storm of 1274: in doubt",
+       "sub": "historians disagree"
       }
      },
      "pick": "pix:59252"
@@ -502,11 +502,11 @@
      "dur": 6.21,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "около девятнадцати километров",
+      "cue": "nineteen kilometers long",
       "data": {
        "value": "≈19",
-       "label": "км стены вдоль бухты Хаката · до 2,8 м",
-       "unit": "км"
+       "label": "km of wall along Hakata Bay · up to 2.8 m high",
+       "unit": "km"
       }
      },
      "pick": "pix:226904"
@@ -589,11 +589,11 @@
      "dur": 6.07,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "до четырёх тысяч кораблей",
+      "cue": "up to four thousand ships",
       "data": {
        "value": "4000+",
-       "label": "кораблей — по одним подсчётам",
-       "prefix": "до "
+       "label": "ships, by one count",
+       "prefix": "up to "
       }
      },
      "pick": "pix:186950"
@@ -616,10 +616,10 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "от ста до ста сорока тысяч",
+      "cue": "anywhere from one hundred",
       "data": {
-       "text": "100–140 тыс. человек",
-       "sub": "оценки источников"
+       "text": "100,000–140,000 men",
+       "sub": "estimates in the sources"
       }
      },
      "pick": "pix:6815"
@@ -648,9 +648,9 @@
      "dur": 6.04,
      "overlay": {
       "template": "ocean-map",
-      "cue": "Флот шёл двумя путями",
+      "cue": "The fleet sailed by two routes",
       "data": {
-       "title": "Два пути флота · 1281",
+       "title": "Two routes of the fleet · 1281",
        "center": [
         32.5,
         125.5
@@ -659,7 +659,7 @@
        "marker": {
         "lat": 33.78,
         "lon": 129.71,
-        "label": "остров Ики"
+        "label": "Iki Island"
        },
        "lines": [
         {
@@ -677,7 +677,7 @@
            129.71
           ]
          ],
-         "label": "восточный флот (из Кореи)",
+         "label": "Eastern fleet (from Korea)",
          "label_at": [
           35.6,
           131.2
@@ -702,7 +702,7 @@
            129.85
           ]
          ],
-         "label": "южный флот",
+         "label": "Southern fleet",
          "label_at": [
           30.2,
           125.6
@@ -749,9 +749,9 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "южный флот опоздал",
+      "cue": "the southern fleet was late",
       "data": {
-       "text": "Южный флот опоздал на ~6 недель"
+       "text": "The southern fleet was ~6 weeks late"
       }
      },
      "pick": "pix:32232"
@@ -816,9 +816,9 @@
      "dur": "rest",
      "overlay": {
       "template": "lower-third",
-      "cue": "восточный флот отошёл обратно",
+      "cue": "the eastern fleet pulled back",
       "data": {
-       "text": "Восточный флот отошёл к Ики"
+       "text": "The eastern fleet pulled back to Iki"
       }
      },
      "pick": "pix:214943"
@@ -852,7 +852,7 @@
      },
      "overlay": {
       "template": "ocean-map",
-      "cue": "залива Имари",
+      "cue": "near Imari Bay",
       "data": {
        "center": [
         33.9,
@@ -860,22 +860,22 @@
        ],
        "span_km": 420,
        "borders": false,
-       "title": "Залив Имари · 1281",
+       "title": "Imari Bay · 1281",
        "marker": {
         "lat": 33.36,
         "lon": 129.85,
-        "label": "остров Такасима"
+        "label": "Takashima Island"
        },
        "points": [
         {
          "lat": 33.6,
          "lon": 130.4,
-         "label": "Хаката"
+         "label": "Hakata"
         },
         {
          "lat": 33.78,
          "lon": 129.71,
-         "label": "Ики"
+         "label": "Iki"
         }
        ]
       }
@@ -905,10 +905,10 @@
      },
      "overlay": {
       "template": "lower-third",
-      "cue": "В середине августа",
+      "cue": "typhoon arrived",
       "data": {
-       "text": "14 августа 1281",
-       "sub": "тайфун"
+       "text": "August 14, 1281",
+       "sub": "typhoon"
       }
      },
      "pick": "pix:286280"
@@ -980,9 +980,9 @@
      "dur": 7.39,
      "overlay": {
       "template": "lower-third",
-      "cue": "Его назвали камикадзе",
+      "cue": "They called it kamikaze",
       "data": {
-       "text": "Камикадзе = «божественный ветер»"
+       "text": "Kamikaze = \"divine wind\""
       }
      },
      "pick": "pix:33821"
@@ -1025,11 +1025,11 @@
      "dur": 7.39,
      "overlay": {
       "template": "ocean-fact",
-      "cue": "около тридцати лет",
+      "cue": "For about thirty years",
       "data": {
        "value": "≈30",
-       "label": "лет войска наготове",
-       "unit": "лет"
+       "label": "years of the army on alert",
+       "unit": "years"
       }
      },
      "pick": "pix:143455"
@@ -1053,10 +1053,10 @@
      "dur": "rest",
      "overlay": {
       "template": "ocean-fact",
-      "cue": "в тысяча триста тридцать третьем году",
+      "cue": "Kamakura shogunate fell",
       "data": {
        "value": 1333,
-       "label": "падение сёгуната Камакура",
+       "label": "fall of the Kamakura shogunate",
        "group": false
       }
      },
@@ -1122,12 +1122,12 @@
      "dur": "rest",
      "overlay": {
       "template": "ocean-fact",
-      "cue": "С тысяча девятьсот восьмидесятого года",
+      "cue": "underwater archaeologists began working",
       "data": {
        "value": 1980,
-       "label": "подводная археология у Такасимы",
+       "label": "underwater archaeology at Takashima",
        "group": false,
-       "prefix": "с "
+       "prefix": "since "
       }
      },
      "pick": "pix:191087"
@@ -1156,10 +1156,10 @@
      "dur": 6.97,
      "overlay": {
       "template": "lower-third",
-      "cue": "С две тысячи пятого года",
+      "cue": "began a full survey",
       "data": {
-       "text": "2005 · гидролокатор",
-       "sub": "больше 100 подозрительных мест"
+       "text": "2005 · sonar survey",
+       "sub": "more than 100 suspicious spots"
       }
      },
      "pick": "pix:130239"
@@ -1224,9 +1224,9 @@
      "dur": 4.88,
      "overlay": {
       "template": "lower-third",
-      "cue": "В две тысячи одиннадцатом году",
+      "cue": "they found the first ship",
       "data": {
-       "text": "2011 · корабль ≈27 м"
+       "text": "2011 · ship ≈27 m"
       }
      },
      "pick": "pix:191089"
@@ -1249,9 +1249,9 @@
      "dur": 4.88,
      "overlay": {
       "template": "lower-third",
-      "cue": "В две тысячи пятнадцатом",
+      "cue": "a second one",
       "data": {
-       "text": "2015 · корабль ≈20 м"
+       "text": "2015 · ship ≈20 m"
       }
      },
      "pick": "pix:254450"
@@ -1274,10 +1274,10 @@
      "dur": 4.87,
      "overlay": {
       "template": "lower-third",
-      "cue": "А в две тысячи двенадцатом году",
+      "cue": "this patch of seabed",
       "data": {
-       "text": "2012 · первый подводный национальный памятник",
-       "sub": "384 000 м² морского дна"
+       "text": "2012 · Japan's first underwater national historic site",
+       "sub": "384,000 m² of seabed"
       }
      },
      "pick": "pix:191652"
@@ -1347,7 +1347,7 @@
      "asset_id": "ceramic_bomb",
      "motion": "push-in",
      "dur": "rest",
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     }
    ]
   },
@@ -1389,10 +1389,10 @@
      "dur": "rest",
      "overlay": {
       "template": "ocean-fact",
-      "cue": "тридцать шесть каменных",
+      "cue": "stone anchor weights",
       "data": {
        "value": 36,
-       "label": "якорных камней · самый тяжёлый >170 кг"
+       "label": "stone anchor weights · heaviest >170 kg"
       }
      },
      "pick": "pix:226545"
@@ -1487,10 +1487,10 @@
      "dur": 7.12,
      "overlay": {
       "template": "lower-third",
-      "cue": "речным судам из долины реки Янцзы",
+      "cue": "small river boats",
       "data": {
-       "text": "Речные суда Янцзы",
-       "sub": "по данным Рэндалла Сасаки"
+       "text": "Yangtze river boats",
+       "sub": "after Randall Sasaki"
       }
      },
      "pick": "pix:229181"
@@ -1573,9 +1573,9 @@
      "dur": 4.46,
      "overlay": {
       "template": "lower-third",
-      "cue": "связаны друг с другом цепями",
+      "cue": "chained to one another",
       "data": {
-       "text": "Корабли, связанные цепями — версия"
+       "text": "Ships chained together: a theory"
       }
      },
      "pick": "pix:340411"
@@ -1661,10 +1661,10 @@
      "dur": 7.17,
      "overlay": {
       "template": "lower-third",
-      "cue": "В две тысячи двадцать третьем году",
+      "cue": "traces of a third ship",
       "data": {
-       "text": "2023 · третий корабль ≈30 м",
-       "sub": "с жилыми помещениями"
+       "text": "2023 · third ship ≈30 m",
+       "sub": "with living quarters"
       }
      },
      "pick": "pix:199307"
@@ -1717,7 +1717,7 @@
      "asset_id": "dice_tiles",
      "motion": "push-in",
      "dur": 5.75,
-     "label": "СХЕМА"
+     "label": "SCHEMA"
     },
     {
      "id": "cards-03",
@@ -1755,10 +1755,10 @@
      "dur": 7.12,
      "overlay": {
       "template": "lower-third",
-      "cue": "позволяют заглянуть",
+      "cue": "offer a glimpse",
       "data": {
-       "text": "«Находки позволяют заглянуть в жизнь людей во время войны»",
-       "sub": "профессор Ёсифуми Икэда"
+       "text": "\"The discoveries offer a glimpse into life during wartime\"",
+       "sub": "Professor Yoshifumi Ikeda"
       }
      },
      "pick": "pix:249183"
@@ -1892,9 +1892,9 @@
      "dur": 6.51,
      "overlay": {
       "template": "lower-third",
-      "cue": "Учёные даже мечтают",
+      "cue": "Researchers even hope",
       "data": {
-       "text": "Мечта — поднять корабль"
+       "text": "The dream: raise a ship"
       }
      },
      "pick": "pix:275983"
