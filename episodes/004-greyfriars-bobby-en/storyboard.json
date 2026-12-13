@@ -1,0 +1,1990 @@
+{
+ "version": 2,
+ "stock_profile": "edinburgh",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 18.64,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "edinburgh castle",
+     "queries": [
+      "castle rock",
+      "old cannon",
+      "cemetery gate",
+      "iron gate",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.22,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "a cannon fires",
+      "data": {
+       "text": "1 p.m.",
+       "sub": "the Edinburgh Castle gun"
+      }
+     },
+     "pick": "pix:256598"
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "castle rock",
+     "queries": [
+      "edinburgh castle",
+      "old cannon",
+      "cemetery gate",
+      "iron gate",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.22,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:259196"
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "old cannon",
+     "queries": [
+      "edinburgh castle",
+      "castle rock",
+      "cemetery gate",
+      "iron gate",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:110155"
+    }
+   ]
+  },
+  {
+   "scene": "hook_who",
+   "duration": 13.34,
+   "shots": [
+    {
+     "id": "hook_who-01",
+     "type": "stock",
+     "query": "dog bowl",
+     "queries": [
+      "small dog",
+      "old gravestone",
+      "cafe window",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.45,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:4882"
+    },
+    {
+     "id": "hook_who-02",
+     "type": "stock",
+     "query": "small dog",
+     "queries": [
+      "dog bowl",
+      "old gravestone",
+      "cafe window",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.45,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:91641"
+    },
+    {
+     "id": "hook_who-03",
+     "type": "stock",
+     "query": "old gravestone",
+     "queries": [
+      "dog bowl",
+      "small dog",
+      "cafe window",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:63205"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 24.5,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "scruffy dog",
+     "queries": [
+      "cemetery fog",
+      "graveyard mist",
+      "dog waiting",
+      "edinburgh old town",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.21,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "fourteen years",
+      "data": {
+       "value": 14,
+       "label": "at his master's grave?",
+       "unit": "years?"
+      }
+     },
+     "pick": "pix:100437"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "cemetery fog",
+     "queries": [
+      "scruffy dog",
+      "graveyard mist",
+      "dog waiting",
+      "edinburgh old town",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.59,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:63210"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "graveyard mist",
+     "queries": [
+      "scruffy dog",
+      "cemetery fog",
+      "dog waiting",
+      "edinburgh old town",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.9,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:212723"
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "dog waiting",
+     "queries": [
+      "scruffy dog",
+      "cemetery fog",
+      "graveyard mist",
+      "edinburgh old town",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.9,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:98824"
+    },
+    {
+     "id": "hook_question-05",
+     "type": "stock",
+     "query": "edinburgh old town",
+     "queries": [
+      "scruffy dog",
+      "cemetery fog",
+      "graveyard mist",
+      "dog waiting",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:45085"
+    }
+   ]
+  },
+  {
+   "scene": "edinburgh",
+   "duration": 28.55,
+   "shots": [
+    {
+     "id": "edinburgh-01",
+     "type": "stock",
+     "query": "edinburgh old town",
+     "queries": [
+      "edinburgh castle",
+      "royal mile",
+      "edinburgh rooftops",
+      "chimneys",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.38,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "the middle of the nineteenth century",
+      "data": {
+       "title": "Scotland",
+       "center": [
+        56.6,
+        -4.2
+       ],
+       "span_km": 520,
+       "marker": {
+        "lat": 55.9469,
+        "lon": -3.1913,
+        "label": "Edinburgh"
+       }
+      }
+     },
+     "pick": "pix:378586"
+    },
+    {
+     "id": "edinburgh-02",
+     "type": "stock",
+     "query": "edinburgh castle",
+     "queries": [
+      "edinburgh old town",
+      "royal mile",
+      "edinburgh rooftops",
+      "chimneys",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.38,
+     "pick": "pix:376756"
+    },
+    {
+     "id": "edinburgh-03",
+     "type": "stock",
+     "query": "royal mile",
+     "queries": [
+      "edinburgh old town",
+      "edinburgh castle",
+      "edinburgh rooftops",
+      "chimneys",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 8.9,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "a gardener named John Gray",
+      "data": {
+       "value": 1850,
+       "label": "John Gray moves to Edinburgh",
+       "group": false
+      }
+     },
+     "pick": "pix:376719"
+    },
+    {
+     "id": "edinburgh-04",
+     "type": "stock",
+     "query": "edinburgh rooftops",
+     "queries": [
+      "edinburgh old town",
+      "edinburgh castle",
+      "royal mile",
+      "chimneys",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:46402"
+    }
+   ]
+  },
+  {
+   "scene": "night_watch",
+   "duration": 14.76,
+   "shots": [
+    {
+     "id": "night_watch-01",
+     "type": "stock",
+     "query": "street lamp night",
+     "queries": [
+      "cobblestone",
+      "old street night",
+      "lantern night",
+      "small dog walking",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 7.37,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Night duty",
+      "data": {
+       "text": "Night watchman",
+       "sub": "Edinburgh city police"
+      }
+     },
+     "pick": "pix:99535"
+    },
+    {
+     "id": "night_watch-02",
+     "type": "stock",
+     "query": "cobblestone",
+     "queries": [
+      "street lamp night",
+      "old street night",
+      "lantern night",
+      "small dog walking",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:63216"
+    }
+   ]
+  },
+  {
+   "scene": "death",
+   "duration": 18.7,
+   "shots": [
+    {
+     "id": "death-01",
+     "type": "stock",
+     "query": "old cemetery",
+     "queries": [
+      "gravestones",
+      "celtic cross",
+      "graveyard",
+      "church cemetery",
+      "edinburgh",
+      "scotland",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.9,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "But John is sick",
+      "data": {
+       "text": "15 February 1858",
+       "sub": "John Gray dies of tuberculosis"
+      }
+     },
+     "pick": "pix:3648"
+    },
+    {
+     "id": "death-02",
+     "type": "stock",
+     "query": "gravestones",
+     "queries": [
+      "old cemetery",
+      "celtic cross",
+      "graveyard",
+      "church cemetery",
+      "edinburgh",
+      "scotland",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 7.57,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "He is buried",
+      "data": {
+       "title": "Edinburgh",
+       "center": [
+        56.0,
+        -3.25
+       ],
+       "span_km": 140,
+       "marker": {
+        "lat": 55.9469,
+        "lon": -3.1913,
+        "label": "Greyfriars Kirkyard"
+       }
+      }
+     },
+     "pick": "pix:101933"
+    },
+    {
+     "id": "death-03",
+     "type": "stock",
+     "query": "celtic cross",
+     "queries": [
+      "old cemetery",
+      "gravestones",
+      "graveyard",
+      "church cemetery",
+      "edinburgh",
+      "scotland",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:89814"
+    }
+   ]
+  },
+  {
+   "scene": "vigil",
+   "duration": 21.9,
+   "shots": [
+    {
+     "id": "vigil-01",
+     "type": "stock",
+     "query": "dog lying grass",
+     "queries": [
+      "dog waiting",
+      "gravestone moss",
+      "graveyard rain",
+      "dog sleeping",
+      "lonely dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.47,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:85773"
+    },
+    {
+     "id": "vigil-02",
+     "type": "stock",
+     "query": "dog waiting",
+     "queries": [
+      "dog lying grass",
+      "gravestone moss",
+      "graveyard rain",
+      "dog sleeping",
+      "lonely dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.48,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:110151"
+    },
+    {
+     "id": "vigil-03",
+     "type": "stock",
+     "query": "gravestone moss",
+     "queries": [
+      "dog lying grass",
+      "dog waiting",
+      "graveyard rain",
+      "dog sleeping",
+      "lonely dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.47,
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:233504"
+    },
+    {
+     "id": "vigil-04",
+     "type": "stock",
+     "query": "graveyard rain",
+     "queries": [
+      "dog lying grass",
+      "dog waiting",
+      "gravestone moss",
+      "dog sleeping",
+      "lonely dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "grade": {
+      "saturation": 0.6,
+      "cool": 0.06
+     },
+     "pick": "pix:110157"
+    }
+   ]
+  },
+  {
+   "scene": "gun",
+   "duration": 21.26,
+   "shots": [
+    {
+     "id": "gun-01",
+     "type": "stock",
+     "query": "old cannon",
+     "queries": [
+      "castle cannon",
+      "tall ship",
+      "sailing ship harbor",
+      "pocket watch",
+      "clock tower",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 7.08,
+     "vessels": true,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Edinburgh gets a new sound",
+      "data": {
+       "value": 1861,
+       "label": "Edinburgh Castle gun · 1 p.m.",
+       "group": false,
+       "prefix": "since "
+      }
+     },
+     "pick": "pix:256604"
+    },
+    {
+     "id": "gun-02",
+     "type": "stock",
+     "query": "castle cannon",
+     "queries": [
+      "old cannon",
+      "tall ship",
+      "sailing ship harbor",
+      "pocket watch",
+      "clock tower",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 7.08,
+     "vessels": true,
+     "pick": "pix:378054"
+    },
+    {
+     "id": "gun-03",
+     "type": "stock",
+     "query": "tall ship",
+     "queries": [
+      "old cannon",
+      "castle cannon",
+      "sailing ship harbor",
+      "pocket watch",
+      "clock tower",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "vessels": true,
+     "pick": "pix:136740"
+    }
+   ]
+  },
+  {
+   "scene": "coffee",
+   "duration": 20.33,
+   "shots": [
+    {
+     "id": "coffee-01",
+     "type": "stock",
+     "query": "dog bowl",
+     "queries": [
+      "dog eating",
+      "cafe window",
+      "old cafe",
+      "cup of tea",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.78,
+     "pick": "pix:3595"
+    },
+    {
+     "id": "coffee-02",
+     "type": "stock",
+     "query": "dog eating",
+     "queries": [
+      "dog bowl",
+      "cafe window",
+      "old cafe",
+      "cup of tea",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.91,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "that bowl has survived",
+      "data": {
+       "text": "Bobby's bowl",
+       "sub": "kept at the Museum of Edinburgh"
+      }
+     },
+     "pick": "pix:65620"
+    },
+    {
+     "id": "coffee-03",
+     "type": "stock",
+     "query": "cafe window",
+     "queries": [
+      "dog bowl",
+      "dog eating",
+      "old cafe",
+      "cup of tea",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:110158"
+    }
+   ]
+  },
+  {
+   "scene": "law",
+   "duration": 14.51,
+   "shots": [
+    {
+     "id": "law-01",
+     "type": "stock",
+     "query": "stray dog",
+     "queries": [
+      "dog alone street",
+      "lonely dog",
+      "old street",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.84,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Edinburgh brings in a new rule",
+      "data": {
+       "value": 1867,
+       "label": "unlicensed dogs rounded up",
+       "group": false
+      }
+     },
+     "pick": "pix:159904"
+    },
+    {
+     "id": "law-02",
+     "type": "stock",
+     "query": "dog alone street",
+     "queries": [
+      "stray dog",
+      "lonely dog",
+      "old street",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.84,
+     "pick": "pix:98830"
+    },
+    {
+     "id": "law-03",
+     "type": "stock",
+     "query": "lonely dog",
+     "queries": [
+      "stray dog",
+      "dog alone street",
+      "old street",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:62074"
+    }
+   ]
+  },
+  {
+   "scene": "provost",
+   "duration": 26.52,
+   "shots": [
+    {
+     "id": "provost-01",
+     "type": "stock",
+     "query": "royal mile",
+     "queries": [
+      "st giles",
+      "edinburgh street",
+      "dog collar",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 3.69,
+     "pick": "pix:256857"
+    },
+    {
+     "id": "provost-02",
+     "type": "stock",
+     "query": "st giles",
+     "queries": [
+      "royal mile",
+      "edinburgh street",
+      "dog collar",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 7.61,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Sir William Chambers",
+      "data": {
+       "text": "Sir William Chambers",
+       "sub": "Lord Provost, head of the city"
+      }
+     },
+     "pick": "pix:376718"
+    },
+    {
+     "id": "provost-03",
+     "type": "image",
+     "asset_id": "collar_plate",
+     "motion": "push-in",
+     "dur": 7.62,
+     "label": "GRAPHIC"
+    },
+    {
+     "id": "provost-04",
+     "type": "stock",
+     "query": "dog collar",
+     "queries": [
+      "royal mile",
+      "st giles",
+      "edinburgh street",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:151868"
+    }
+   ]
+  },
+  {
+   "scene": "end",
+   "duration": 15.78,
+   "shots": [
+    {
+     "id": "end-01",
+     "type": "stock",
+     "query": "old gravestone",
+     "queries": [
+      "cemetery winter",
+      "autumn cemetery",
+      "grave candle",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 7.89,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Bobby died in January",
+      "data": {
+       "text": "14 January 1872",
+       "sub": "cause: cancer of the jaw"
+      }
+     },
+     "pick": "pix:18826"
+    },
+    {
+     "id": "end-02",
+     "type": "stock",
+     "query": "cemetery winter",
+     "queries": [
+      "old gravestone",
+      "autumn cemetery",
+      "grave candle",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:175606"
+    }
+   ]
+  },
+  {
+   "scene": "statue",
+   "duration": 24.47,
+   "shots": [
+    {
+     "id": "statue-01",
+     "type": "stock",
+     "query": "bronze sculpture",
+     "queries": [
+      "dog sculpture",
+      "edinburgh old town",
+      "old fountain",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 8.15,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "a small granite fountain",
+      "data": {
+       "value": 1873,
+       "label": "sculptor William Brodie · paid for by Baroness Burdett-Coutts",
+       "group": false
+      }
+     },
+     "pick": "pix:37418"
+    },
+    {
+     "id": "statue-02",
+     "type": "stock",
+     "query": "dog sculpture",
+     "queries": [
+      "bronze sculpture",
+      "edinburgh old town",
+      "old fountain",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 8.15,
+     "pick": "pix:376755"
+    },
+    {
+     "id": "statue-03",
+     "type": "stock",
+     "query": "edinburgh old town",
+     "queries": [
+      "bronze sculpture",
+      "dog sculpture",
+      "old fountain",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the smallest listed monument",
+      "data": {
+       "text": "Edinburgh's smallest listed monument"
+      }
+     },
+     "pick": "pix:212724"
+    }
+   ]
+  },
+  {
+   "scene": "novel",
+   "duration": 24.4,
+   "shots": [
+    {
+     "id": "novel-01",
+     "type": "stock",
+     "query": "old book",
+     "queries": [
+      "book pages",
+      "antique books",
+      "quill pen",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.4,
+     "pick": "pix:113407"
+    },
+    {
+     "id": "novel-02",
+     "type": "stock",
+     "query": "book pages",
+     "queries": [
+      "old book",
+      "antique books",
+      "quill pen",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.67,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "the American writer Eleanor Atkinson",
+      "data": {
+       "value": 1912,
+       "label": "Eleanor Atkinson's novel",
+       "group": false
+      }
+     },
+     "pick": "pix:1336"
+    },
+    {
+     "id": "novel-03",
+     "type": "stock",
+     "query": "antique books",
+     "queries": [
+      "old book",
+      "book pages",
+      "quill pen",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.67,
+     "pick": "pix:111280"
+    },
+    {
+     "id": "novel-04",
+     "type": "stock",
+     "query": "quill pen",
+     "queries": [
+      "old book",
+      "book pages",
+      "antique books",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:10649"
+    }
+   ]
+  },
+  {
+   "scene": "films",
+   "duration": 21.21,
+   "shots": [
+    {
+     "id": "films-01",
+     "type": "stock",
+     "query": "film projector",
+     "queries": [
+      "film reel",
+      "old cinema",
+      "collie",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 2.94,
+     "pick": "pix:64118"
+    },
+    {
+     "id": "films-02",
+     "type": "stock",
+     "query": "film reel",
+     "queries": [
+      "film projector",
+      "old cinema",
+      "collie",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.35,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "a film based on the book",
+      "data": {
+       "value": 1949,
+       "label": "film: the terrier played by a collie",
+       "group": false
+      }
+     },
+     "pick": "pix:171030"
+    },
+    {
+     "id": "films-03",
+     "type": "stock",
+     "query": "old cinema",
+     "queries": [
+      "film projector",
+      "film reel",
+      "collie",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.35,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Disney made its own version",
+      "data": {
+       "value": 1961,
+       "label": "Disney film",
+       "group": false
+      }
+     },
+     "pick": "pix:151900"
+    },
+    {
+     "id": "films-04",
+     "type": "stock",
+     "query": "collie",
+     "queries": [
+      "film projector",
+      "film reel",
+      "old cinema",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:9597"
+    }
+   ]
+  },
+  {
+   "scene": "nose",
+   "duration": 15.88,
+   "shots": [
+    {
+     "id": "nose-01",
+     "type": "stock",
+     "query": "bronze",
+     "queries": [
+      "patina",
+      "bronze sculpture",
+      "polished brass",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.86,
+     "pick": "pix:256709"
+    },
+    {
+     "id": "nose-02",
+     "type": "stock",
+     "query": "patina",
+     "queries": [
+      "bronze",
+      "bronze sculpture",
+      "polished brass",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.86,
+     "pick": "pix:23184"
+    },
+    {
+     "id": "nose-03",
+     "type": "stock",
+     "query": "bronze sculpture",
+     "queries": [
+      "bronze",
+      "patina",
+      "polished brass",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "the nose had to be restored",
+      "data": {
+       "value": 2013,
+       "label": "nose restored",
+       "group": false
+      }
+     },
+     "pick": "pix:378589"
+    }
+   ]
+  },
+  {
+   "scene": "grave_1981",
+   "duration": 12.86,
+   "shots": [
+    {
+     "id": "grave_1981-01",
+     "type": "stock",
+     "query": "gravestone",
+     "queries": [
+      "granite",
+      "grave flowers",
+      "memorial stone",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 5.66,
+     "pick": "pix:110156"
+    },
+    {
+     "id": "grave_1981-02",
+     "type": "stock",
+     "query": "granite",
+     "queries": [
+      "gravestone",
+      "grave flowers",
+      "memorial stone",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And it reads",
+      "data": {
+       "text": "“Let his loyalty and devotion be a lesson to us all”",
+       "sub": "Bobby's headstone · 1981"
+      }
+     },
+     "pick": "pix:103840"
+    }
+   ]
+  },
+  {
+   "scene": "doubt",
+   "duration": 19.13,
+   "shots": [
+    {
+     "id": "doubt-01",
+     "type": "stock",
+     "query": "stray dog",
+     "queries": [
+      "dog cemetery",
+      "graveyard",
+      "dog sniffing",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.38,
+     "pick": "pix:370241"
+    },
+    {
+     "id": "doubt-02",
+     "type": "stock",
+     "query": "dog cemetery",
+     "queries": [
+      "stray dog",
+      "graveyard",
+      "dog sniffing",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.38,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "more than sixty",
+      "data": {
+       "value": "60+",
+       "label": "“graveyard dogs” in 19th-century Europe"
+      }
+     },
+     "pick": "pix:98815"
+    },
+    {
+     "id": "doubt-03",
+     "type": "stock",
+     "query": "graveyard",
+     "queries": [
+      "stray dog",
+      "dog cemetery",
+      "dog sniffing",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:184722"
+    }
+   ]
+  },
+  {
+   "scene": "two_dogs",
+   "duration": 51.27,
+   "shots": [
+    {
+     "id": "two_dogs-01",
+     "type": "stock",
+     "query": "cemetery gate",
+     "queries": [
+      "terrier puppy",
+      "young dog",
+      "old dog",
+      "dog running grass",
+      "two dogs",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 8.4,
+     "pick": "pix:379881"
+    },
+    {
+     "id": "two_dogs-02",
+     "type": "stock",
+     "query": "terrier puppy",
+     "queries": [
+      "cemetery gate",
+      "young dog",
+      "old dog",
+      "dog running grass",
+      "two dogs",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 8.4,
+     "pick": "pix:31673"
+    },
+    {
+     "id": "two_dogs-03",
+     "type": "stock",
+     "query": "young dog",
+     "queries": [
+      "cemetery gate",
+      "terrier puppy",
+      "old dog",
+      "dog running grass",
+      "two dogs",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 8.4,
+     "pick": "pix:107189"
+    },
+    {
+     "id": "two_dogs-04",
+     "type": "stock",
+     "query": "old dog",
+     "queries": [
+      "cemetery gate",
+      "terrier puppy",
+      "young dog",
+      "dog running grass",
+      "two dogs",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 9.9,
+     "pick": "pix:74257"
+    },
+    {
+     "id": "two_dogs-05",
+     "type": "stock",
+     "query": "dog running grass",
+     "queries": [
+      "cemetery gate",
+      "terrier puppy",
+      "young dog",
+      "old dog",
+      "two dogs",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 7.7,
+     "pick": "pix:222837",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "He suggests",
+      "data": {
+       "text": "Theory: a swap around 1867"
+      }
+     }
+    },
+    {
+     "id": "two_dogs-06",
+     "type": "stock",
+     "query": "two dogs",
+     "queries": [
+      "cemetery gate",
+      "terrier puppy",
+      "young dog",
+      "old dog",
+      "dog running grass",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "But this is one historian's theory",
+      "data": {
+       "text": "Not proven",
+       "sub": "no direct proof of a swap"
+      }
+     },
+     "pick": "pix:251873"
+    }
+   ]
+  },
+  {
+   "scene": "breed",
+   "duration": 21.89,
+   "shots": [
+    {
+     "id": "breed-01",
+     "type": "stock",
+     "query": "skye terrier",
+     "queries": [
+      "dandie dinmont",
+      "yorkshire terrier",
+      "cairn terrier",
+      "west highland terrier",
+      "terrier",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "fog"
+     ],
+     "dur": 7.3,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "People even argue about the breed",
+      "data": {
+       "text": "Skye terrier or Dandie Dinmont?"
+      }
+     },
+     "pick": "pix:63218"
+    },
+    {
+     "id": "breed-02",
+     "type": "stock",
+     "query": "dandie dinmont",
+     "queries": [
+      "skye terrier",
+      "yorkshire terrier",
+      "cairn terrier",
+      "west highland terrier",
+      "terrier",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "fog"
+     ],
+     "dur": 7.3,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "a book came out",
+      "data": {
+       "value": 2022,
+       "label": "book: more likely a Dandie Dinmont",
+       "group": false
+      }
+     },
+     "pick": "pix:85772"
+    },
+    {
+     "id": "breed-03",
+     "type": "stock",
+     "query": "yorkshire terrier",
+     "queries": [
+      "skye terrier",
+      "dandie dinmont",
+      "cairn terrier",
+      "west highland terrier",
+      "terrier",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:63214"
+    }
+   ]
+  },
+  {
+   "scene": "owner",
+   "duration": 13.5,
+   "shots": [
+    {
+     "id": "owner-01",
+     "type": "stock",
+     "query": "scottish highlands",
+     "queries": [
+      "sheep scotland",
+      "old street night",
+      "scottish landscape",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.5,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Even the master is in question",
+      "data": {
+       "text": "Farmer or policeman?"
+      }
+     },
+     "pick": "pix:131295"
+    },
+    {
+     "id": "owner-02",
+     "type": "stock",
+     "query": "sheep scotland",
+     "queries": [
+      "scottish highlands",
+      "old street night",
+      "scottish landscape",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.5,
+     "pick": "pix:370552"
+    },
+    {
+     "id": "owner-03",
+     "type": "stock",
+     "query": "old street night",
+     "queries": [
+      "scottish highlands",
+      "sheep scotland",
+      "scottish landscape",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "small dog",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:3158"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 61.7,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "edinburgh sunset",
+     "queries": [
+      "edinburgh night",
+      "dog sunset",
+      "dog sleeping",
+      "cemetery autumn",
+      "castle night",
+      "small dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.85,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "A dog called Bobby really did live",
+      "data": {
+       "text": "Proven: the dog, the license, the statue"
+      }
+     },
+     "pick": "pix:98821"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "edinburgh night",
+     "queries": [
+      "edinburgh sunset",
+      "dog sunset",
+      "dog sleeping",
+      "cemetery autumn",
+      "castle night",
+      "small dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 4.94,
+     "pick": "pix:376746"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "dog sunset",
+     "queries": [
+      "edinburgh sunset",
+      "edinburgh night",
+      "dog sleeping",
+      "cemetery autumn",
+      "castle night",
+      "small dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 8.76,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "But how many years he waited",
+      "data": {
+       "text": "Disputed: 14 years, one dog, the reason"
+      }
+     },
+     "pick": "pix:111101"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "dog sleeping",
+     "queries": [
+      "edinburgh sunset",
+      "edinburgh night",
+      "dog sunset",
+      "cemetery autumn",
+      "castle night",
+      "small dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.85,
+     "pick": "pix:107243"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "cemetery autumn",
+     "queries": [
+      "edinburgh sunset",
+      "edinburgh night",
+      "dog sunset",
+      "dog sleeping",
+      "castle night",
+      "small dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.85,
+     "pick": "pix:376743"
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "castle night",
+     "queries": [
+      "edinburgh sunset",
+      "edinburgh night",
+      "dog sunset",
+      "dog sleeping",
+      "cemetery autumn",
+      "small dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.85,
+     "pick": "pix:62382"
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "small dog",
+     "queries": [
+      "edinburgh sunset",
+      "edinburgh night",
+      "dog sunset",
+      "dog sleeping",
+      "cemetery autumn",
+      "castle night",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.85,
+     "pick": "pix:63075"
+    },
+    {
+     "id": "finale-08",
+     "type": "stock",
+     "query": "edinburgh sunset",
+     "queries": [
+      "edinburgh night",
+      "dog sunset",
+      "dog sleeping",
+      "cemetery autumn",
+      "castle night",
+      "small dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": 6.85,
+     "pick": "pix:248851"
+    },
+    {
+     "id": "finale-09",
+     "type": "stock",
+     "query": "edinburgh night",
+     "queries": [
+      "edinburgh sunset",
+      "dog sunset",
+      "dog sleeping",
+      "cemetery autumn",
+      "castle night",
+      "small dog",
+      "edinburgh",
+      "scotland",
+      "old cemetery",
+      "gravestone",
+      "terrier",
+      "fog"
+     ],
+     "dur": "rest",
+     "pick": "pix:114901"
+    }
+   ]
+  }
+ ]
+}
