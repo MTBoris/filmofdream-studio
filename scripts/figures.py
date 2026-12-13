@@ -119,6 +119,9 @@ EN = {
     "МОНТАНА": "MONTANA", "р. Миссури": "Missouri R.", "Верхнее течение Миссури": "The upper Missouri River",
     "карта: Natural Earth; точное место отлова в источниках не указано": "map: Natural Earth; the exact catch site is not given in the sources",
     "США · штат Монтана": "USA · State of Montana", "Циклептус живёт в 23 штатах": "The blue sucker lives in 23 states", "США": "USA",
+    "вода · 33–36 м": "water · 33–36 m", "колодец 1939 года": "the 1939 well", "10-этажный дом ≈ 30 м": "10-story building ≈ 30 m",
+    "Корни дерева Тенере дотянулись до воды": "The roots of the Tree of Ténéré reached the water",
+    "схема, пропорции условные; дом — для сравнения глубины": "schema, not to scale; the building is there to compare the depth",
 }
 
 
