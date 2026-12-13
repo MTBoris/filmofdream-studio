@@ -21,6 +21,7 @@
   tiny people 2:50, a reservoir with a dam 6:34, a tourist river boat in a gorge 6:26 for the Yangtze, meadow/grass under «navy» 6:56).
   ASR: Tokimune → «tokumyan» (1:19), koppai → «kapai» (7:34), «rowed» → «rode» (3:25) — please listen; the rest are numbers.
 - Remakes status: 008–017 done; 007 was being built by a parallel run; next by the order: 006, 005, 004, 003, 002, 001.
+- **Note for 007-en:** English number format went in at #190 (09:36 UTC) and the thousands-comma parse fix at #194 (10:15 UTC). A 007-en build started between them (run 49095311325, 09:55 UTC) may show «~10.000» instead of «~10,000» at shot doom-02 — check that frame and rebuild if so. 017-en (uploaded earlier) shows «1 200 m» (Russian-style space) at diver-02 — readable, left as is.
 
 ## Episode 009-en (English remake of 009 «dinosaur blood») — uploaded UNLISTED (scheduled run «English remakes», 2026-12-13)
 - **Link: https://youtu.be/0oL2ep0e8o4** (unlisted, category 24 — checked by yt-check; thumbnail set). Folder `episodes/009-dinosaur-blood-en`.
