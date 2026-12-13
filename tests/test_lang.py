@@ -41,3 +41,20 @@ def test_english_remakes_are_english():
     for d in sorted(os.listdir(root)):
         if d.endswith("-en"):
             assert lang.code_of(os.path.join(root, d)) == "en", d
+
+
+def test_sb2_language_from_ep_for_a_copy_outside_the_episode(tmp_path, monkeypatch):
+    """produce3 resolves picked.json (a copy in the work dir): the reconstruction label must follow $EP's language."""
+    import sb2
+    ep = tmp_path / "ep"; ep.mkdir()
+    (ep / "meta.json").write_text(json.dumps({"language": "en"}))
+    sb = {"version": 2, "scenes": [{"scene": "a", "shots": [
+        {"id": "a-01", "type": "video", "source": "veo:x", "dur": "rest", "veo": {"prompt": "p", "seconds": 6}}]}]}
+    tl = {"duration": 6.0, "scenes": [{"scene": "a", "start": 0.0}], "words": []}
+    (tmp_path / "picked.json").write_text(json.dumps(sb)); (tmp_path / "tl.json").write_text(json.dumps(tl))
+    monkeypatch.setenv("EP", str(ep))
+    out = tmp_path / "shots.json"
+    sb2.main(["resolve", str(tmp_path / "picked.json"), str(tmp_path / "tl.json"), str(out)])
+    shots = json.load(open(out))
+    shots = shots["shots"] if isinstance(shots, dict) else shots
+    assert shots[0]["label"] == "RECONSTRUCTION"
