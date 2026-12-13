@@ -1,0 +1,2077 @@
+{
+ "version": 2,
+ "stock_profile": "sea-turtles",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 25.13,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "beach night",
+     "queries": [
+      "ocean waves night",
+      "sea turtle",
+      "moon sea",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 7.85,
+     "pick": "pix:154336"
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "ocean waves night",
+     "queries": [
+      "beach night",
+      "sea turtle",
+      "moon sea",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.18,
+     "pick": "pix:244755",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Crucita beach",
+      "data": {
+       "text": "January 2026 · Crucita beach",
+       "sub": "Pacific coast of Ecuador"
+      }
+     }
+    },
+    {
+     "id": "hook-03",
+     "type": "video",
+     "source": "veo:bella_night",
+     "dur": 2.5,
+     "veo": {
+      "prompt": "Night on a wide sandy Pacific beach, a huge leatherback sea turtle slowly crawls out of the surf, its back is smooth black leathery skin with white speckles and seven long ridges running from head to tail, no scutes, no hard shell plates, very long front flippers, behind the beach a row of orange street lamps glows and casts glare over the sand, the turtle turns toward the lights, gentle waves, no people, documentary style, slow camera drift",
+      "seconds": 7
+     }
+    },
+    {
+     "id": "hook-04",
+     "type": "stock",
+     "query": "moon sea",
+     "queries": [
+      "beach night",
+      "ocean waves night",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 7.1,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "glare",
+      "data": {
+       "text": "Lamps led her astray",
+       "sub": "her first attempt failed"
+      }
+     },
+     "pick": "pix:148100"
+    },
+    {
+     "id": "hook-05",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Leatherback Turtle Nesting at San Miguel Beach.JPG"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 29.35,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "beach sand waves",
+     "queries": [
+      "sea turtle swimming",
+      "turtle ocean",
+      "ocean sunset",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 4.55,
+     "pick": "pix:365737"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.55,
+     "source": "commons:File:Leatherback Turtle Nesting.JPG",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "eggs",
+      "data": {
+       "text": "47 eggs",
+       "sub": "two nights later, on a quieter stretch"
+      }
+     }
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "turtle ocean",
+     "queries": [
+      "beach sand waves",
+      "sea turtle swimming",
+      "ocean sunset",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.07,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "usual beaches",
+      "data": {
+       "title": "Usual nesting beaches and Ecuador",
+       "center": [
+        6.0,
+        -88.0
+       ],
+       "span_km": 2600,
+       "borders": true,
+       "marker": {
+        "lat": -0.85,
+        "lon": -80.53,
+        "label": "Crucita, Ecuador"
+       },
+       "areas": [
+        {
+         "lat": 17.5,
+         "lon": -101.5,
+         "label": "MEXICO"
+        },
+        {
+         "lat": 10.2,
+         "lon": -84.0,
+         "label": "COSTA RICA"
+        },
+        {
+         "lat": -1.5,
+         "lon": -78.3,
+         "label": "ECUADOR"
+        },
+        {
+         "lat": 4.0,
+         "lon": -92.0,
+         "label": "PACIFIC OCEAN"
+        }
+       ],
+       "lines": [
+        {
+         "points": [
+          [
+           10.3,
+           -85.9
+          ],
+          [
+           0.5,
+           -81.5
+          ],
+          [
+           -0.85,
+           -80.53
+          ]
+         ],
+         "label": "> 1600 km",
+         "label_at": [
+          5.0,
+          -86.5
+         ]
+        }
+       ]
+      }
+     },
+     "pick": "pix:348116"
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "ocean sunset",
+     "queries": [
+      "beach sand waves",
+      "sea turtle swimming",
+      "turtle ocean",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.07,
+     "pick": "pix:383541"
+    },
+    {
+     "id": "hook_question-05",
+     "type": "stock",
+     "query": "beach sand waves",
+     "queries": [
+      "sea turtle swimming",
+      "turtle ocean",
+      "ocean sunset",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.07,
+     "pick": "pix:205223"
+    },
+    {
+     "id": "hook_question-06",
+     "type": "stock",
+     "query": "sea turtle swimming",
+     "queries": [
+      "beach sand waves",
+      "turtle ocean",
+      "ocean sunset",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": "rest",
+     "pick": "pix:20906"
+    }
+   ]
+  },
+  {
+   "scene": "giant",
+   "duration": 31.64,
+   "shots": [
+    {
+     "id": "giant-01",
+     "type": "stock",
+     "query": "sea turtle",
+     "queries": [
+      "turtle beach",
+      "turtle swimming",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 2.5,
+     "pick": "pix:22183"
+    },
+    {
+     "id": "giant-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.62,
+     "source": "commons:File:Leatherback turtlle nesting dermochelys coriacea.jpg",
+     "caption": "Leatherback sea turtle (USFWS)",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "largest",
+      "data": {
+       "text": "Leatherback sea turtle",
+       "sub": "Dermochelys coriacea · the largest living turtle"
+      }
+     }
+    },
+    {
+     "id": "giant-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.63,
+     "source": "commons:File:Close up of dermochelys coriacea leatherback turtle.jpg",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "weigh",
+      "data": {
+       "value": "907",
+       "unit": "kg",
+       "label": "up to",
+       "note": "length — almost 2 m"
+      }
+     }
+    },
+    {
+     "id": "giant-04",
+     "type": "stock",
+     "query": "sea turtle",
+     "queries": [
+      "turtle beach",
+      "turtle swimming",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.63,
+     "pick": "pix:28837"
+    },
+    {
+     "id": "giant-05",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.63,
+     "source": "commons:File:Leatherback Turtle near Galibi.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "seven",
+      "data": {
+       "text": "No hard shell",
+       "sub": "rubbery skin · 7 long ridges"
+      }
+     }
+    },
+    {
+     "id": "giant-06",
+     "type": "stock",
+     "query": "turtle swimming",
+     "queries": [
+      "sea turtle",
+      "turtle beach",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": "rest",
+     "pick": "pix:338904"
+    }
+   ]
+  },
+  {
+   "scene": "diver",
+   "duration": 33.22,
+   "shots": [
+    {
+     "id": "diver-01",
+     "type": "stock",
+     "query": "sea turtle underwater",
+     "queries": [
+      "deep blue ocean",
+      "underwater light rays",
+      "turtle swimming",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 3.07,
+     "pick": "pix:117385"
+    },
+    {
+     "id": "diver-02",
+     "type": "stock",
+     "query": "deep blue ocean",
+     "queries": [
+      "sea turtle underwater",
+      "underwater light rays",
+      "turtle swimming",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 7.49,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "kilometer",
+      "data": {
+       "value": "≈ 1200",
+       "unit": "m",
+       "label": "dive depth",
+       "note": "no breath for up to 85 minutes"
+      }
+     },
+     "pick": "pix:244541"
+    },
+    {
+     "id": "diver-03",
+     "type": "stock",
+     "query": "underwater light rays",
+     "queries": [
+      "sea turtle underwater",
+      "deep blue ocean",
+      "turtle swimming",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.28,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "warmer",
+      "data": {
+       "text": "Warmer than the water around",
+       "sub": "by estimates — up to ≈ 18 °C"
+      }
+     },
+     "pick": "pix:304019"
+    },
+    {
+     "id": "diver-04",
+     "type": "stock",
+     "query": "turtle swimming",
+     "queries": [
+      "sea turtle underwater",
+      "deep blue ocean",
+      "underwater light rays",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.28,
+     "pick": "pix:4006"
+    },
+    {
+     "id": "diver-05",
+     "type": "stock",
+     "query": "sea turtle underwater",
+     "queries": [
+      "deep blue ocean",
+      "underwater light rays",
+      "turtle swimming",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 4.48,
+     "pick": "pix:13864"
+    },
+    {
+     "id": "diver-06",
+     "type": "stock",
+     "query": "deep blue ocean",
+     "queries": [
+      "sea turtle underwater",
+      "underwater light rays",
+      "turtle swimming",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "widest range",
+      "data": {
+       "text": "Widest range of any reptile",
+       "sub": "from the tropics to Canada"
+      }
+     },
+     "pick": "pix:65560"
+    }
+   ]
+  },
+  {
+   "scene": "jelly",
+   "duration": 29.84,
+   "shots": [
+    {
+     "id": "jelly-01",
+     "type": "stock",
+     "query": "jellyfish",
+     "queries": [
+      "jellyfish underwater",
+      "salp",
+      "jellyfish ocean",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 7.46,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Jellyfish",
+      "data": {
+       "text": "Food: jellyfish and salps"
+      }
+     },
+     "pick": "pix:127490"
+    },
+    {
+     "id": "jelly-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.46,
+     "source": "commons:File:Jellyfish (55064233378).jpg"
+    },
+    {
+     "id": "jelly-03",
+     "type": "stock",
+     "query": "salp",
+     "queries": [
+      "jellyfish",
+      "jellyfish underwater",
+      "jellyfish ocean",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 8.09,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "three quarters",
+      "data": {
+       "value": "≈ 3/4",
+       "label": "of its body weight a day",
+       "note": "one estimate · a jellyfish is ≈ 95% water"
+      }
+     },
+     "pick": "pix:130231"
+    },
+    {
+     "id": "jelly-04",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Jellyfish - Flickr - NOAA Ocean Exploration ^ Research.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "spines",
+      "data": {
+       "text": "Spines in the throat",
+       "sub": "so the prey can't slip out"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "travel",
+   "duration": 40.78,
+   "shots": [
+    {
+     "id": "travel-01",
+     "type": "stock",
+     "query": "open ocean",
+     "queries": [
+      "ocean waves",
+      "sea turtle swimming",
+      "ocean horizon",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 6.46,
+     "pick": "pix:33194"
+    },
+    {
+     "id": "travel-02",
+     "type": "stock",
+     "query": "ocean waves",
+     "queries": [
+      "open ocean",
+      "sea turtle swimming",
+      "ocean horizon",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 6.46,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "sixteen thousand",
+      "data": {
+       "value": "16,000+",
+       "unit": "km",
+       "label": "a year",
+       "note": "for some turtles"
+      }
+     },
+     "pick": "pix:129169"
+    },
+    {
+     "id": "travel-03",
+     "type": "stock",
+     "query": "sea turtle swimming",
+     "queries": [
+      "open ocean",
+      "ocean waves",
+      "ocean horizon",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 6.46,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "eleven thousand",
+      "data": {
+       "text": "≈ 11,000 km across the Pacific",
+       "sub": "western turtles · up to a year"
+      }
+     },
+     "pick": "pix:92563"
+    },
+    {
+     "id": "travel-04",
+     "type": "stock",
+     "query": "ocean horizon",
+     "queries": [
+      "open ocean",
+      "ocean waves",
+      "sea turtle swimming",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.35,
+     "pick": "pix:21175"
+    },
+    {
+     "id": "travel-05",
+     "type": "stock",
+     "query": "open ocean",
+     "queries": [
+      "ocean waves",
+      "sea turtle swimming",
+      "ocean horizon",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 8.58,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "head south",
+      "data": {
+       "text": "After nesting — south",
+       "sub": "to cold, deep upwelling water"
+      }
+     },
+     "pick": "pix:31884"
+    },
+    {
+     "id": "travel-06",
+     "type": "stock",
+     "query": "ocean waves",
+     "queries": [
+      "open ocean",
+      "sea turtle swimming",
+      "ocean horizon",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "British Columbia",
+      "data": {
+       "text": "150+ sightings off British Columbia",
+       "sub": "Canada · since 1931"
+      }
+     },
+     "pick": "pix:234531"
+    }
+   ]
+  },
+  {
+   "scene": "nesting",
+   "duration": 29.76,
+   "shots": [
+    {
+     "id": "nesting-01",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.77,
+     "source": "commons:File:Leatherback Sea Turtle (Dermochelys coriacea) (10628948135).jpg",
+     "overlay": {
+      "template": "ocean-timeline",
+      "cue": "Every",
+      "data": {
+       "events": [
+        {
+         "date": "2–4 years",
+         "event": "between seasons",
+         "cue": "Every"
+        },
+        {
+         "date": "8–12 days",
+         "event": "between clutches",
+         "cue": "Each season"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "nesting-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.71,
+     "source": "commons:File:Leatherback Sea Turtle (Dermochelys coriacea) (10630312543).jpg"
+    },
+    {
+     "id": "nesting-03",
+     "type": "stock",
+     "query": "sand beach",
+     "queries": [
+      "turtle eggs",
+      "turtle nest beach",
+      "beach night",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 9.17,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "hundred",
+      "data": {
+       "text": "≈ 100 eggs per clutch",
+       "sub": "≈ 2 months in the sand"
+      }
+     },
+     "pick": "pix:186115"
+    },
+    {
+     "id": "nesting-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Dermochelys coriacea Leatherback Turtle returning to the sea after laying - panoramio.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "temperature",
+      "data": {
+       "text": "Sand temperature",
+       "sub": "shifts the ratio of males to females"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "lights",
+   "duration": 36.3,
+   "shots": [
+    {
+     "id": "lights-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.83,
+     "source": "commons:File:Sea turtle hatchling making its way to the ocean near South Beach Road (51353193479).jpg"
+    },
+    {
+     "id": "lights-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.83,
+     "source": "commons:File:Baby Green Sea Turtle.jpg"
+    },
+    {
+     "id": "lights-03",
+     "type": "stock",
+     "query": "baby sea turtle beach",
+     "queries": [
+      "baby turtles",
+      "turtle hatchling",
+      "street lamp night sea",
+      "beach night lights",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.83,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "brightest",
+      "data": {
+       "text": "They crawl toward the brightest side",
+       "sub": "on a wild beach — the sky over the sea"
+      }
+     },
+     "pick": "pix:8592"
+    },
+    {
+     "id": "lights-04",
+     "type": "stock",
+     "query": "street lamp night sea",
+     "queries": [
+      "baby turtles",
+      "turtle hatchling",
+      "baby sea turtle beach",
+      "beach night lights",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.83,
+     "pick": "pix:302099"
+    },
+    {
+     "id": "lights-05",
+     "type": "stock",
+     "query": "beach night lights",
+     "queries": [
+      "baby turtles",
+      "turtle hatchling",
+      "baby sea turtle beach",
+      "street lamp night sea",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 6.48,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "street lamp",
+      "data": {
+       "text": "A lamp brighter than the sea",
+       "sub": "the babies crawl toward it"
+      }
+     },
+     "pick": "pix:51923"
+    },
+    {
+     "id": "lights-06",
+     "type": "stock",
+     "query": "baby turtles",
+     "queries": [
+      "turtle hatchling",
+      "baby sea turtle beach",
+      "street lamp night sea",
+      "beach night lights",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "scares",
+      "data": {
+       "text": "Light scares the females away too"
+      }
+     },
+     "pick": "pix:87252"
+    }
+   ]
+  },
+  {
+   "scene": "decline",
+   "duration": 29.18,
+   "shots": [
+    {
+     "id": "decline-01",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.36,
+     "source": "commons:File:Playa Grande Sonnenuntergang.jpg",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "hard times",
+      "data": {
+       "value": "−90%",
+       "label": "since the 1980s",
+       "note": "eastern Pacific"
+      }
+     }
+    },
+    {
+     "id": "decline-02",
+     "type": "stock",
+     "query": "ocean waves sunset",
+     "queries": [
+      "beach sunset",
+      "sea turtle",
+      "empty beach",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 3.78,
+     "pick": "pix:369110"
+    },
+    {
+     "id": "decline-03",
+     "type": "video",
+     "source": "veo:baulas_1980s",
+     "dur": 5.01,
+     "veo": {
+      "prompt": "Night on a tropical Pacific beach in the late 1980s under a full moon, dozens of large dark leatherback sea turtles crawling up the sand and digging nests at the edge of dry forest, no people, no buildings, documentary style, slow aerial drift",
+      "seconds": 7
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Costa Rica",
+      "data": {
+       "text": "Las Baulas, Costa Rica",
+       "sub": "late 1980s: > 1000 nestings · now: ≤ 20"
+      }
+     }
+    },
+    {
+     "id": "decline-04",
+     "type": "stock",
+     "query": "empty beach",
+     "queries": [
+      "beach sunset",
+      "ocean waves sunset",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 3.59,
+     "pick": "pix:129496"
+    },
+    {
+     "id": "decline-05",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.43,
+     "source": "commons:File:Parque Nacional Marino Las Baulas CRC 07 2009 6270.jpg",
+     "caption": "Las Baulas, Costa Rica",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "reasons",
+      "data": {
+       "text": "Fishing gear, plastic, boats, egg collecting",
+       "sub": "and lost nesting beaches"
+      }
+     }
+    },
+    {
+     "id": "decline-06",
+     "type": "stock",
+     "query": "ocean waves sunset",
+     "queries": [
+      "beach sunset",
+      "sea turtle",
+      "empty beach",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": "rest",
+     "pick": "pix:49053"
+    }
+   ]
+  },
+  {
+   "scene": "ecuador",
+   "duration": 55.56,
+   "shots": [
+    {
+     "id": "ecuador-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.97,
+     "source": "commons:File:STS007-21-1096 - View of Ecuador.jpg",
+     "caption": "Ecuador's coast from space (NASA, 1983)",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "study",
+      "data": {
+       "text": "Chelonian Conservation and Biology",
+       "sub": "October 19, 2026"
+      }
+     }
+    },
+    {
+     "id": "ecuador-02",
+     "type": "stock",
+     "query": "pacific coast",
+     "queries": [
+      "ecuador beach",
+      "beach waves",
+      "sea turtle swimming",
+      "ocean coast",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 8.93,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Juan",
+      "data": {
+       "text": "Juan José Alava",
+       "sub": "Simon Fraser University (Canada) · 21 authors"
+      }
+     },
+     "pick": "pix:28841"
+    },
+    {
+     "id": "ecuador-03",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.67,
+     "source": "commons:File:Crucita, Manabí, Ecuador - panoramio.jpg",
+     "caption": "Crucita, Manabí province",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "years of records",
+      "data": {
+       "text": "45+ years of records",
+       "sub": "sightings, nests, hatching"
+      }
+     }
+    },
+    {
+     "id": "ecuador-04",
+     "type": "stock",
+     "query": "sea turtle swimming",
+     "queries": [
+      "ecuador beach",
+      "pacific coast",
+      "beach waves",
+      "ocean coast",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 3.02,
+     "pick": "pix:313296"
+    },
+    {
+     "id": "ecuador-05",
+     "type": "stock",
+     "query": "ocean coast",
+     "queries": [
+      "ecuador beach",
+      "pacific coast",
+      "beach waves",
+      "sea turtle swimming",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 6.16,
+     "pick": "pix:31377"
+    },
+    {
+     "id": "ecuador-06",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 7.6,
+     "source": "commons:File:Canoa, Manabí, Ecuador South.JPG",
+     "caption": "Manabí coast, Ecuador",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "record number",
+      "data": {
+       "text": "Record nests: 2025–26 season",
+       "sub": "several beaches in Ecuador"
+      }
+     }
+    },
+    {
+     "id": "ecuador-07",
+     "type": "stock",
+     "query": "pacific coast",
+     "queries": [
+      "ecuador beach",
+      "beach waves",
+      "sea turtle swimming",
+      "ocean coast",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 8.17,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "about as many",
+      "data": {
+       "text": "As good as the northern nests",
+       "sub": "some even better than usual"
+      }
+     },
+     "pick": "pix:283535"
+    },
+    {
+     "id": "ecuador-08",
+     "type": "stock",
+     "query": "beach waves",
+     "queries": [
+      "ecuador beach",
+      "pacific coast",
+      "sea turtle swimming",
+      "ocean coast",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": "rest",
+     "pick": "pix:369090"
+    }
+   ]
+  },
+  {
+   "scene": "bella",
+   "duration": 30.49,
+   "shots": [
+    {
+     "id": "bella-01",
+     "type": "stock",
+     "query": "baby turtles",
+     "queries": [
+      "turtle hatchling",
+      "sea turtle",
+      "beach sand",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 6.43,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Bella",
+      "data": {
+       "text": "Bella",
+       "sub": "tagged by scientists"
+      }
+     },
+     "pick": "pix:111263"
+    },
+    {
+     "id": "bella-02",
+     "type": "stock",
+     "query": "turtle hatchling",
+     "queries": [
+      "baby turtles",
+      "sea turtle",
+      "beach sand",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 3.26,
+     "pick": "pix:131645"
+    },
+    {
+     "id": "bella-03",
+     "type": "stock",
+     "query": "sea turtle",
+     "queries": [
+      "baby turtles",
+      "turtle hatchling",
+      "beach sand",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 7.79,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "four or five",
+      "data": {
+       "text": "4–5 nests in 2026",
+       "sub": "one left in place, the rest moved to the San Jacinto hatchery"
+      }
+     },
+     "pick": "pix:147387"
+    },
+    {
+     "id": "bella-04",
+     "type": "stock",
+     "query": "beach sand",
+     "queries": [
+      "baby turtles",
+      "turtle hatchling",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 6.51,
+     "pick": "pix:364457"
+    },
+    {
+     "id": "bella-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Leatherback Turtle eggs hatching at Eagle Beach, Aruba (cropped).jpg",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "hatchlings",
+      "data": {
+       "value": "134 / 146",
+       "label": "hatchlings from eggs",
+       "note": "91.8% — almost 92%"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "why",
+   "duration": 31.97,
+   "shots": [
+    {
+     "id": "why-01",
+     "type": "stock",
+     "query": "ocean waves",
+     "queries": [
+      "pacific ocean",
+      "sea turtle swimming",
+      "ocean horizon",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 3.43,
+     "pick": "pix:163525"
+    },
+    {
+     "id": "why-02",
+     "type": "stock",
+     "query": "pacific ocean",
+     "queries": [
+      "ocean waves",
+      "sea turtle swimming",
+      "ocean horizon",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.23,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "pattern",
+      "data": {
+       "text": "La Niña: cooler water",
+       "sub": "more nests in those years"
+      }
+     },
+     "pick": "pix:8809"
+    },
+    {
+     "id": "why-03",
+     "type": "stock",
+     "query": "sea turtle swimming",
+     "queries": [
+      "ocean waves",
+      "pacific ocean",
+      "ocean horizon",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.23,
+     "pick": "pix:84870"
+    },
+    {
+     "id": "why-04",
+     "type": "stock",
+     "query": "ocean horizon",
+     "queries": [
+      "ocean waves",
+      "pacific ocean",
+      "sea turtle swimming",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 6.02,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "adapting",
+      "data": {
+       "text": "HYPOTHESIS",
+       "sub": "turtles looking for cooler shores"
+      }
+     },
+     "pick": "pix:286278"
+    },
+    {
+     "id": "why-05",
+     "type": "stock",
+     "query": "ocean waves",
+     "queries": [
+      "pacific ocean",
+      "sea turtle swimming",
+      "ocean horizon",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 6.02,
+     "pick": "pix:247490"
+    },
+    {
+     "id": "why-06",
+     "type": "stock",
+     "query": "pacific ocean",
+     "queries": [
+      "ocean waves",
+      "sea turtle swimming",
+      "ocean horizon",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "four years",
+      "data": {
+       "text": "≈ once every 4 years?",
+       "sub": "still too little data"
+      }
+     },
+     "pick": "pix:114962"
+    }
+   ]
+  },
+  {
+   "scene": "panama",
+   "duration": 15.0,
+   "shots": [
+    {
+     "id": "panama-01",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 2.66,
+     "source": "commons:File:Darien Gap on Pacific Coast of Panama - panoramio (6).jpg",
+     "caption": "Darién coast, Panama"
+    },
+    {
+     "id": "panama-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.17,
+     "source": "commons:File:Darien Gap on Pacific Coast of Panama - panoramio (5).jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "three leatherbacks",
+      "data": {
+       "text": "Darién, Panama · August 2026",
+       "sub": "3 females · 178 eggs · first in almost 10 years"
+      }
+     }
+    },
+    {
+     "id": "panama-03",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Darien Gap on Pacific Coast of Panama - panoramio (1).jpg"
+    }
+   ]
+  },
+  {
+   "scene": "hope",
+   "duration": 32.54,
+   "shots": [
+    {
+     "id": "hope-01",
+     "type": "stock",
+     "query": "beach sunrise",
+     "queries": [
+      "baby turtles sea",
+      "turtle hatchling",
+      "ocean waves",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.67,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "new hope",
+      "data": {
+       "text": "A new hope",
+       "sub": "Juan José Alava"
+      }
+     },
+     "pick": "pix:146626"
+    },
+    {
+     "id": "hope-02",
+     "type": "stock",
+     "query": "baby turtles sea",
+     "queries": [
+      "beach sunrise",
+      "turtle hatchling",
+      "ocean waves",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.34,
+     "pick": "pix:87715"
+    },
+    {
+     "id": "hope-03",
+     "type": "stock",
+     "query": "turtle hatchling",
+     "queries": [
+      "beach sunrise",
+      "baby turtles sea",
+      "ocean waves",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.48,
+     "pick": "pix:140920"
+    },
+    {
+     "id": "hope-04",
+     "type": "stock",
+     "query": "ocean waves",
+     "queries": [
+      "beach sunrise",
+      "baby turtles sea",
+      "turtle hatchling",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.48,
+     "pick": "pix:232415"
+    },
+    {
+     "id": "hope-05",
+     "type": "stock",
+     "query": "beach sunrise",
+     "queries": [
+      "baby turtles sea",
+      "turtle hatchling",
+      "ocean waves",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.48,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "switched off",
+      "data": {
+       "text": "Beach lights — off or shielded",
+       "sub": "during the nesting season"
+      }
+     },
+     "pick": "pix:201078"
+    },
+    {
+     "id": "hope-06",
+     "type": "stock",
+     "query": "baby turtles sea",
+     "queries": [
+      "beach sunrise",
+      "turtle hatchling",
+      "ocean waves",
+      "sea turtle",
+      "turtle underwater",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": "rest",
+     "pick": "pix:251973"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 48.21,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "sea turtle swimming",
+     "queries": [
+      "baby turtles sea",
+      "ocean sunset",
+      "beach night",
+      "turtle ocean",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.57,
+     "pick": "pix:233867"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "baby turtles sea",
+     "queries": [
+      "sea turtle swimming",
+      "ocean sunset",
+      "beach night",
+      "turtle ocean",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.57,
+     "pick": "pix:264968"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "ocean sunset",
+     "queries": [
+      "sea turtle swimming",
+      "baby turtles sea",
+      "beach night",
+      "turtle ocean",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 5.57,
+     "pick": "pix:198432"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "beach night",
+     "queries": [
+      "sea turtle swimming",
+      "baby turtles sea",
+      "ocean sunset",
+      "turtle ocean",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 4.57,
+     "pick": "pix:260063"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "turtle ocean",
+     "queries": [
+      "sea turtle swimming",
+      "baby turtles sea",
+      "ocean sunset",
+      "beach night",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 7.48,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "hatchlings",
+      "data": {
+       "text": "Bella's 134 hatchlings",
+       "sub": "their journey has only just begun"
+      }
+     },
+     "pick": "pix:369108"
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "sea turtle swimming",
+     "queries": [
+      "baby turtles sea",
+      "ocean sunset",
+      "beach night",
+      "turtle ocean",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 6.47,
+     "pick": "pix:302082"
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "baby turtles sea",
+     "queries": [
+      "sea turtle swimming",
+      "ocean sunset",
+      "beach night",
+      "turtle ocean",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": 6.47,
+     "pick": "pix:8011"
+    },
+    {
+     "id": "finale-08",
+     "type": "stock",
+     "query": "ocean sunset",
+     "queries": [
+      "sea turtle swimming",
+      "baby turtles sea",
+      "beach night",
+      "turtle ocean",
+      "sea turtle",
+      "turtle underwater",
+      "ocean waves",
+      "beach",
+      "jellyfish",
+      "ocean",
+      "sea",
+      "waves",
+      "sand",
+      "sunset sea",
+      "underwater"
+     ],
+     "dur": "rest",
+     "pick": "pix:204565"
+    }
+   ]
+  }
+ ]
+}
