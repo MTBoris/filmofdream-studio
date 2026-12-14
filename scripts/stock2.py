@@ -300,6 +300,29 @@ TOPIC_PROFILES = {
              "oranges, orchards, Andes salt flats and high lagoons, flamingos, vicunas, volcanoes, mountain foothills allowed; "
              "no people/faces/hands, toys/cartoons/CGI/jewelry/stickers, pesticides/spraying, dead insects, mining, cars/roads, "
              "tropics, bears; 16:9, no black bars"),
+    "caucasus-horse": dict(   # 019 red horse of Andrikota: Caucasus mountains, gorges, rocks, rock shelters, horses (no riding), steppe
+        allow=set(), vessels=False,
+        forbid={"rider", "riding", "ride", "horseback", "saddle", "saddled", "bridle", "jockey", "race", "racing", "derby",
+                "rodeo", "cowboy", "polo", "show jumping", "jumping", "dressage", "equestrian", "competition", "carriage",
+                "cart", "wagon", "sleigh", "horseshoe", "stable", "barn", "farm", "ranch", "fence", "paddock", "zoo",
+                "toy", "toys", "cartoon", "3d", "animation", "render", "cgi", "unicorn", "pegasus", "carousel", "statue",
+                "sculpture", "painting", "painted", "drawing", "graffiti artist", "spray can", "street art", "mural",
+                "hand", "hands", "child", "children", "kid", "kids", "girl", "boy", "woman", "man", "people", "person",
+                "face", "portrait", "tourist", "tourists", "hiker", "climber", "climbing", "hotel", "resort", "city", "traffic",
+                "car", "cars", "road", "highway", "truck", "jeep", "motorbike", "bicycle", "ski", "skiing", "snowboard",
+                "lift", "cable car", "flag", "church", "mosque", "temple", "monastery", "cross", "dead", "death", "skull",
+                "skeleton", "bones", "blood", "hunt", "hunting", "weapon", "sword", "war", "soldier", "battle", "fire",
+                "halloween", "horror", "christmas", "fireworks", "concert", "tropical", "palm", "palms", "beach"},
+        any={"caucasus", "mountain", "mountains", "gorge", "canyon", "ravine", "valley", "cliff", "cliffs", "rock", "rocks",
+             "granite", "stone", "stones", "cave", "grotto", "overhang", "moss", "lichen", "river", "stream", "mountain river",
+             "waterfall", "horse", "horses", "mare", "foal", "stallion", "herd", "wild horse", "wild horses", "mustang",
+             "przewalski", "mane", "steppe", "grassland", "meadow", "pasture", "hills", "hill", "kurgan", "mound", "clay",
+             "ochre", "pigment", "red", "dust", "light", "torch", "lantern", "night", "stars", "sky", "clouds", "fog", "mist",
+             "sunrise", "sunset", "snow", "elbrus", "glacier"},
+        note="Caucasus and horses: Caucasus mountains, gorges, mountain rivers, granite rocks, rock shelters, caves, moss and "
+             "lichen, horses grazing/running free, foals, herds, steppe and hills, clay/ochre, mist and night sky allowed; no "
+             "people/faces/hands, riding/saddles/races/farms/fences/zoos, toys/CGI/paintings/street art, roads/cars, ski "
+             "resorts, religious buildings, weapons, bones; 16:9, no black bars"),
     "deep-sea": dict(   # 016 dragon mollusc: deep sea, dark water, seabed mud, bubbles, deep-sea animals, ROVs, microscopes (no people)
         allow=set(), vessels=True,
         forbid={"diver", "diving", "scuba", "snorkel", "snorkeling", "snorkelling", "swimmer", "swimming", "freediving",
