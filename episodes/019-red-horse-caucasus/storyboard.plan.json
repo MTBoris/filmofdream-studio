@@ -1,0 +1,674 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 019 (red ochre horse, Andrikota ravine, Karachay-Cherkessia). English overlays. The painting itself is never shown (IA RAS photos are not free).",
+ "stock_profile": "caucasus-horse",
+ "max_shot": 7.0,
+ "fallback": [
+  "caucasus mountains",
+  "mountain gorge"
+ ],
+ "scenes": {
+  "hook": {
+   "queries": [
+    "caucasus mountains",
+    "rock cliff",
+    "granite rock",
+    "stone wall moss",
+    "mountain gorge"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "For decades",
+     "data": {
+      "text": "20th-century inscriptions on the rock",
+      "sub": "and underneath them…"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "A small red horse",
+     "data": {
+      "text": "A small red horse, painted with ochre",
+      "sub": "first estimate: 5,000–6,000 years old"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "wild horses",
+    "horse mane wind",
+    "horses running",
+    "foal"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Was this a wild horse",
+     "data": {
+      "text": "Wild or tamed?",
+      "sub": "even the scientists can't tell yet"
+     }
+    }
+   ]
+  },
+  "place": {
+   "queries": [
+    "caucasus mountains",
+    "mountain river",
+    "elbrus",
+    "mountain valley",
+    "gorge",
+    "caucasus"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "This is Karachay-Cherkessia",
+     "data": {
+      "title": "North Caucasus",
+      "center": [
+       44.2,
+       41.6
+      ],
+      "span_km": 480,
+      "borders": true,
+      "marker": {
+       "lat": 43.78,
+       "lon": 41.9,
+       "label": "Andrikota ravine"
+      },
+      "points": [
+       {
+        "lat": 43.35,
+        "lon": 42.44,
+        "label": "Mt Elbrus"
+       },
+       {
+        "lat": 44.61,
+        "lon": 40.1,
+        "label": "Maykop"
+       },
+       {
+        "lat": 44.39,
+        "lon": 40.66,
+        "label": "Klady"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 43.6,
+        "lon": 39.0,
+        "label": "BLACK SEA"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Mount Elbrus",
+     "data": {
+      "text": "Kuban River",
+      "sub": "from Mount Elbrus ≈ 870 km to the Sea of Azov"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Its name is Andrikota",
+     "data": {
+      "text": "Andrikota ravine",
+      "sub": "left bank of the Kuban · near Kumysh"
+     }
+    }
+   ]
+  },
+  "find": {
+   "queries": [
+    "rock shelter",
+    "granite rock",
+    "cave entrance",
+    "mountain rocks",
+    "stone texture",
+    "moss rock"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Institute of Archaeology",
+     "data": {
+      "text": "Institute of Archaeology",
+      "sub": "Russian Academy of Sciences"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "mapping and documenting",
+     "data": {
+      "text": "Mapping all rock art",
+      "sub": "of Karachay-Cherkessia · Russian Science Foundation grant"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Vladimir Markovin",
+     "data": {
+      "text": "Looking for medieval engravings",
+      "sub": "described by Vladimir Markovin"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "a faint colored spot",
+     "data": {
+      "text": "A faint red spot",
+      "sub": "in a rock shelter"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "more than a hundred and thirty years",
+     "data": {
+      "value": "130+",
+      "label": "years of study",
+      "unit": "",
+      "note": "no detailed timeline yet (Umar Kochkarov)"
+     }
+    }
+   ]
+  },
+  "enhance": {
+   "queries": [
+    "rock texture",
+    "stone macro",
+    "satellite earth",
+    "mars",
+    "stars night sky",
+    "red rock"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "three-dimensional model",
+     "data": {
+      "text": "3D photogrammetric model",
+      "sub": "+ boosting faint color differences"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "does not say which software",
+     "data": {
+      "text": "Which software? Not stated",
+      "sub": "the general idea has a history"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "In nineteen ninety-six",
+     "data": {
+      "value": "1996",
+      "label": "decorrelation stretch",
+      "unit": "",
+      "note": "Ronald Alley · NASA JPL",
+      "group": false
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Jon Harman",
+     "data": {
+      "text": "≈ 2005: Jon Harman",
+      "sub": "sees Mars images → a plug-in for faded rock art"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "At Angkor Wat",
+     "data": {
+      "text": "Angkor Wat, Cambodia",
+      "sub": "≈ 200 hidden paintings, incl. riders on horseback"
+     }
+    }
+   ]
+  },
+  "horse": {
+   "queries": [
+    "granite rock",
+    "rock overhang",
+    "stone wall",
+    "horse silhouette",
+    "horse profile",
+    "cave"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "About twenty-one centimeters",
+     "data": {
+      "value": "21 × 13",
+      "label": "the red horse",
+      "unit": "cm",
+      "note": "about 8 × 5 inches · one solid silhouette in profile",
+      "group": false
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The body is long",
+     "data": {
+      "text": "Long body · marked withers",
+      "sub": "short legs · massive head"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Other painted animals",
+     "data": {
+      "text": "Unusually accurate",
+      "sub": "other painted animals here are schematic"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "there is a second figure",
+     "data": {
+      "text": "≈ 30 cm to the left: a trapezoid",
+      "sub": "too damaged to interpret"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "works like a roof",
+     "data": {
+      "text": "The overhang works like a roof",
+      "sub": "no rain, almost no sun"
+     }
+    }
+   ]
+  },
+  "ochre": {
+   "queries": [
+    "red clay",
+    "red soil",
+    "red rock",
+    "pigment powder",
+    "red sand",
+    "cave"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "clay colored by hematite",
+     "data": {
+      "text": "Ochre = clay + hematite",
+      "sub": "iron oxide · does not wash away or decay"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Blombos Cave",
+     "data": {
+      "text": "Blombos Cave, South Africa",
+      "sub": "paint kit in an abalone shell · ≈ 100,000 years"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "seventy-three thousand years",
+     "data": {
+      "value": "73,000",
+      "label": "years old",
+      "unit": "",
+      "note": "a red mark on stone: the earliest known drawing"
+     }
+    }
+   ]
+  },
+  "maykop": {
+   "queries": [
+    "steppe",
+    "grassland hills",
+    "burial mound",
+    "caucasus foothills",
+    "gold",
+    "hills"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Maykop and Novosvobodnaya",
+     "data": {
+      "text": "Maykop – Novosvobodnaya",
+      "sub": "4th – early 3rd millennium BC · Early Bronze Age"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "eighteen ninety-seven",
+     "data": {
+      "value": "1897",
+      "label": "Maykop kurgan",
+      "unit": "",
+      "note": "excavated by Nikolay Veselovsky · ≈ 10 m high",
+      "group": false
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "gold and silver figurines",
+     "data": {
+      "text": "Gold and silver bulls",
+      "sub": "now in the Hermitage, St Petersburg"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "David Anthony",
+     "data": {
+      "text": "≈ 3700–3100 BC",
+      "sub": "the time of the first cities of Mesopotamia"
+     }
+    }
+   ]
+  },
+  "klady": {
+   "queries": [
+    "stone slabs",
+    "dolmen",
+    "megalith",
+    "ancient stones",
+    "dark cave",
+    "torch light"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "A place called Klady",
+     "data": {
+      "text": "Klady · Novosvobodnaya",
+      "sub": "Republic of Adygea"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Alexei Rezepkin",
+     "data": {
+      "text": "Alexei Rezepkin",
+      "sub": "≈ 30 years of excavations"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "only two colors",
+     "data": {
+      "text": "Only two colors",
+      "sub": "black and ochre red"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "horses are running in a circle",
+     "data": {
+      "text": "Horses running counterclockwise",
+      "sub": "around a figure without a face"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "closest match",
+     "data": {
+      "text": "Closest match to the Andrikota horse",
+      "sub": "but one parallel is not enough"
+     }
+    }
+   ]
+  },
+  "wild": {
+   "queries": [
+    "wild horses",
+    "przewalski horse",
+    "steppe",
+    "horses grazing",
+    "herd of horses",
+    "horses running",
+    "kazakhstan steppe"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "called Botai",
+     "data": {
+      "text": "Botai, northern Kazakhstan",
+      "sub": "≈ 5,500 years ago"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "More than ninety-five percent",
+     "data": {
+      "value": "> 95",
+      "label": "of bones at Botai sites are horse bones",
+      "unit": "%",
+      "note": "mare's milk in pots · manure in pens"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "in twenty eighteen",
+     "data": {
+      "text": "2018: DNA",
+      "sub": "Botai horses → Przewalski's horses, not ours"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "two hundred seventy-three",
+     "data": {
+      "value": "273",
+      "label": "ancient horse genomes",
+      "unit": "",
+      "note": "2021 · 162 scientists"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "About twenty-two hundred",
+     "data": {
+      "text": "≈ 2200 BC",
+      "sub": "steppes north of the Black Sea and Caspian + northern Caucasus"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "They were calmer",
+     "data": {
+      "text": "Calmer, with stronger backs",
+      "sub": "from the Atlantic to Mongolia in a few centuries"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "caucasus mountains",
+    "mountain sunset",
+    "rock cliff",
+    "horses",
+    "mountain night stars",
+    "gorge"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The best guess",
+     "data": {
+      "text": "Best guess: Maykop – Novosvobodnaya",
+      "sub": "only one parallel supports it"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Even the scientists",
+     "data": {
+      "text": "Wild or tamed?",
+      "sub": "still open"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Now the team wants",
+     "data": {
+      "text": "Next: the grotto, nearby rocks",
+      "sub": "and new digital records of the Klady paintings"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "What do you think",
+     "data": {
+      "text": "What could the trapezoid be?",
+      "sub": "tell us in the comments"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Karachay-Cherkessia, Caucasus Mountains, Abishira-Akhuba, Lazurnoe Lake rocks.jpg",
+   "motion": "push-in"
+  },
+  "place-02": {
+   "type": "external-image",
+   "source": "commons:File:Karachayevsk, Republic of Karachayevo-Cherkessya, Caucasus, Russia. Kuban river 13.JPG",
+   "motion": "pan-right",
+   "caption": "The Kuban near Karachayevsk"
+  },
+  "place-03": {
+   "type": "external-image",
+   "source": "commons:File:Mount Elbrus from the southeast.JPG",
+   "motion": "push-in",
+   "caption": "Mount Elbrus"
+  },
+  "place-04": {
+   "type": "external-image",
+   "source": "commons:File:Karachayevsk, Republic of Karachayevo-Cherkessya, Caucasus, Russia. Kuban river 11.JPG",
+   "motion": "pan-left"
+  },
+  "place-06": {
+   "type": "external-image",
+   "source": "commons:File:The Kuban River at the Stone Bridge, Tashkepure.jpg",
+   "motion": "push-in",
+   "caption": "The Kuban · old postcard"
+  },
+  "find-04": {
+   "type": "external-image",
+   "source": "commons:File:Balanced rock, Atsgara Valley, Caucasus Mountains.jpg",
+   "motion": "pan-right",
+   "caption": "Karachay-Cherkessia"
+  },
+  "enhance-04": {
+   "type": "external-image",
+   "source": "commons:File:Terra spacecraft model.png",
+   "motion": "push-in",
+   "caption": "NASA's Terra satellite (model)"
+  },
+  "enhance-05": {
+   "type": "external-image",
+   "source": "commons:File:Alluvial fan, Taklimakan Desert, XinJiang Province, China, NASA, ASTER.jpg",
+   "motion": "push-in",
+   "caption": "an ASTER image from Terra"
+  },
+  "enhance-08": {
+   "type": "external-image",
+   "source": "nasa:PIA16057",
+   "motion": "pan-right",
+   "caption": "Mars from orbit · NASA"
+  },
+  "enhance-11": {
+   "type": "external-image",
+   "source": "commons:File:Angkor Wat with its reflection (cropped).jpg",
+   "motion": "push-in"
+  },
+  "enhance-12": {
+   "type": "external-image",
+   "source": "commons:File:2016 Angkor, Angkor Wat, Brama Angkor Wat (21).jpg",
+   "motion": "pull-out"
+  },
+  "ochre-02": {
+   "type": "external-image",
+   "source": "commons:File:Earthy hematite (Black Hills, South Dakota, USA) 9.jpg",
+   "motion": "push-in",
+   "caption": "earthy hematite"
+  },
+  "ochre-03": {
+   "type": "external-image",
+   "source": "commons:File:Earthy hematite (Black Hills, South Dakota, USA) 2.jpg",
+   "motion": "pan-left"
+  },
+  "maykop-03": {
+   "type": "video",
+   "source": "veo:maykop_mound",
+   "veo": {
+    "prompt": "Early Bronze Age, about 3500 BC, a huge freshly built earthen burial mound on a green plain at the foot of the snowy Caucasus mountains, wild horses grazing far away, morning mist, no people, no text, no logos, documentary style, slow aerial drift forward",
+    "seconds": 7
+   }
+  },
+  "maykop-05": {
+   "type": "external-image",
+   "source": "commons:File:Кромлех кургана 04.JPG",
+   "motion": "push-in",
+   "caption": "an excavated kurgan · stone ring"
+  },
+  "maykop-06": {
+   "type": "external-image",
+   "source": "commons:File:Hermitage West facade Saint Petersburg central wing.jpg",
+   "motion": "pan-right",
+   "caption": "The Hermitage, St Petersburg"
+  },
+  "klady-02": {
+   "type": "external-image",
+   "source": "commons:File:Dolmen (Steingrab) bei der Staniza Zárskaja, unweit von Maikop, im Gebiet der Tscherkessen.jpg",
+   "motion": "push-in",
+   "caption": "a stone tomb near Maykop · 19th-century drawing"
+  },
+  "klady-04": {
+   "type": "external-image",
+   "source": "commons:File:Dolmen (near Kizinka).JPG",
+   "motion": "push-in",
+   "caption": "a stone tomb with a porthole · Western Caucasus"
+  },
+  "klady-06": {
+   "type": "video",
+   "source": "veo:klady_tomb",
+   "veo": {
+    "prompt": "Inside a small prehistoric stone tomb built of large flat stone slabs, about 3500 BC, a round porthole opening in the front slab, faint simple paintings in black and red ochre on the slabs: bows, quivers and tiny running horses, warm flickering light, dust in the air, no people, no text, no logos, documentary style, slow camera push-in",
+    "seconds": 7
+   }
+  },
+  "wild-02": {
+   "type": "external-image",
+   "source": "commons:File:Przewalski's Horse (02710137).jpg",
+   "motion": "push-in",
+   "caption": "Przewalski's horse"
+  },
+  "wild-05": {
+   "type": "external-image",
+   "source": "commons:File:20150429 Schoeningen PrzewalskiPferd DSC05760 PtrQs.jpg",
+   "motion": "pan-left",
+   "caption": "Przewalski's horse"
+  },
+  "wild-09": {
+   "type": "external-image",
+   "source": "commons:File:Przewalski's horse in Bugu-Ene Zoo, Karakol.jpg",
+   "motion": "pan-right"
+  },
+  "finale-03": {
+   "type": "external-image",
+   "source": "commons:File:Zagedan Lakes, Clouds over mountain lake, Caucasus Mountains.jpg",
+   "motion": "pan-left"
+  }
+ },
+ "picks": {}
+}
