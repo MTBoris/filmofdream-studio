@@ -568,21 +568,9 @@
    "motion": "pan-right",
    "caption": "Karachay-Cherkessia"
   },
-  "enhance-04": {
-   "type": "external-image",
-   "source": "commons:File:Terra spacecraft model.png",
-   "motion": "push-in",
-   "caption": "NASA's Terra satellite (model)"
-  },
-  "enhance-05": {
-   "type": "external-image",
-   "source": "commons:File:Alluvial fan, Taklimakan Desert, XinJiang Province, China, NASA, ASTER.jpg",
-   "motion": "push-in",
-   "caption": "an ASTER image from Terra"
-  },
   "enhance-08": {
    "type": "external-image",
-   "source": "nasa:PIA16057",
+   "source": "nasa:PIA16000",
    "motion": "pan-right",
    "caption": "Mars from orbit · NASA"
   },
@@ -643,13 +631,13 @@
    "type": "video",
    "source": "veo:klady_tomb",
    "veo": {
-    "prompt": "Inside a small prehistoric stone tomb built of large flat stone slabs, about 3500 BC, a round porthole opening in the front slab, faint simple paintings in black and red ochre on the slabs: bows, quivers and tiny running horses, warm flickering light, dust in the air, no people, no text, no logos, documentary style, slow camera push-in",
+    "prompt": "Inside a small prehistoric stone tomb built of large flat stone slabs, about 3500 BC, a round porthole opening in the front slab, on the side slabs a few faint simple paintings in black and red ochre: an unstrung bow next to a quiver, and a small row of tiny running horses, no human figures painted anywhere, soft warm daylight from the porthole, no fire, no torch, dust in the air, no people, no text, no logos, documentary style, slow camera push-in",
     "seconds": 7
    }
   },
   "wild-02": {
    "type": "external-image",
-   "source": "commons:File:Przewalski's Horse (02710137).jpg",
+   "source": "commons:File:Przewalski's horse in Bugu-Ene Zoo, Karakol 2.jpg",
    "motion": "push-in",
    "caption": "Przewalski's horse"
   },
@@ -668,7 +656,198 @@
    "type": "external-image",
    "source": "commons:File:Zagedan Lakes, Clouds over mountain lake, Caucasus Mountains.jpg",
    "motion": "pan-left"
+  },
+  "find-02": {
+   "query": "cliff face",
+   "queries": [
+    "cliff face",
+    "rock wall",
+    "mountain cliff"
+   ]
+  },
+  "find-05": {
+   "query": "rock wall texture",
+   "queries": [
+    "rock wall texture",
+    "cliff closeup",
+    "granite wall"
+   ]
+  },
+  "enhance-01": {
+   "query": "rock surface",
+   "queries": [
+    "rock surface",
+    "stone surface closeup",
+    "lichen rock"
+   ]
+  },
+  "enhance-02": {
+   "query": "rock closeup",
+   "queries": [
+    "rock closeup",
+    "stone detail",
+    "granite closeup"
+   ]
+  },
+  "enhance-04": {
+   "query": "earth from space",
+   "queries": [
+    "earth from space",
+    "planet earth orbit",
+    "earth rotation"
+   ]
+  },
+  "enhance-05": {
+   "query": "satellite view",
+   "queries": [
+    "satellite view",
+    "aerial desert",
+    "earth from space clouds"
+   ]
+  },
+  "enhance-10": {
+   "query": "red desert rocks",
+   "queries": [
+    "red desert rocks",
+    "desert canyon",
+    "rocky desert"
+   ]
+  },
+  "horse-03": {
+   "query": "rock wall shadow",
+   "queries": [
+    "rock wall shadow",
+    "cliff shadow",
+    "stone cliff"
+   ]
+  },
+  "horse-05": {
+   "query": "horse grazing",
+   "queries": [
+    "horse grazing",
+    "horse side view",
+    "brown horse meadow"
+   ]
+  },
+  "horse-09": {
+   "query": "rain on rocks",
+   "queries": [
+    "rain on rocks",
+    "rock overhang rain",
+    "cliff rain"
+   ]
+  },
+  "ochre-01": {
+   "query": "red earth",
+   "queries": [
+    "red earth",
+    "red soil",
+    "red dirt"
+   ]
+  },
+  "ochre-04": {
+   "query": "coastal cave",
+   "queries": [
+    "coastal cave",
+    "sea cave",
+    "cave by the sea"
+   ]
+  },
+  "klady-05": {
+   "query": "cave wall",
+   "queries": [
+    "cave wall",
+    "dark cave",
+    "cave interior"
+   ]
+  },
+  "klady-08": {
+   "query": "horses running herd",
+   "queries": [
+    "horses running herd",
+    "herd galloping",
+    "horses galloping"
+   ]
+  },
+  "klady-09": {
+   "query": "stone slab",
+   "queries": [
+    "stone slab",
+    "old stones moss",
+    "ancient stone"
+   ]
+  },
+  "klady-10": {
+   "query": "caucasus mountains",
+   "queries": [
+    "caucasus mountains",
+    "mountain ridge clouds",
+    "mountain valley"
+   ]
+  },
+  "klady-11": {
+   "query": "mountain gorge mist",
+   "queries": [
+    "mountain gorge mist",
+    "foggy mountains",
+    "misty valley"
+   ]
   }
  },
- "picks": {}
+ "picks": {
+  "hook-02": "pix:246856",
+  "hook-03": "pix:132759",
+  "hook-04": "pix:218358",
+  "hook-05": "pix:85373",
+  "hook_question-01": "pix:222112",
+  "hook_question-02": "pix:223666",
+  "hook_question-03": "pix:273289",
+  "hook_question-04": "pix:26296",
+  "place-01": "pix:90564",
+  "place-05": "pix:47213",
+  "find-01": "pix:110724",
+  "find-03": "pix:222638",
+  "find-06": "pix:159627",
+  "find-07": "pix:279956",
+  "find-08": "pix:330841",
+  "find-09": "pix:358556",
+  "find-10": "pix:230924",
+  "enhance-03": "pix:238",
+  "enhance-06": "pix:102360",
+  "enhance-07": "pix:165041",
+  "enhance-09": "pix:83928",
+  "horse-01": "pix:138221",
+  "horse-02": "pix:337794",
+  "horse-04": "pix:41155",
+  "horse-06": "pix:64745",
+  "horse-07": "pix:27108",
+  "horse-08": "pix:111601",
+  "ochre-05": "pix:158350",
+  "ochre-06": "pix:112569",
+  "maykop-01": "pix:351028",
+  "maykop-02": "pix:87642",
+  "maykop-04": "pix:118710",
+  "maykop-07": "pix:191986",
+  "maykop-08": "pix:110249",
+  "klady-01": "pix:133996",
+  "klady-03": "pix:133993",
+  "klady-07": "pix:76908",
+  "wild-01": "pix:133583",
+  "wild-03": "pix:110286",
+  "wild-04": "pix:83830",
+  "wild-06": "pix:380991",
+  "wild-07": "pix:80690",
+  "wild-08": "pix:76171",
+  "wild-10": "pix:117327",
+  "wild-11": "pix:119154",
+  "finale-01": "pix:178262",
+  "finale-02": "pix:2266",
+  "finale-04": "pix:111320",
+  "finale-05": "pix:42396",
+  "finale-06": "pix:158088",
+  "finale-07": "pix:91473",
+  "finale-08": "pix:260397",
+  "finale-09": "pix:24515",
+  "finale-10": "pix:128863"
+ }
 }
