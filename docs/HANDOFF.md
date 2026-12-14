@@ -1,4 +1,42 @@
-# HANDOFF — Film of Dream (state on 2026-12-13, late night)
+# HANDOFF — Film of Dream (state on 2026-12-14, late evening)
+
+## Episode 019 «The red horse of Andrikota» — uploaded UNLISTED (scheduled run, 2026-12-14)
+**Кратко для Бориса (по-русски):**
+- **019 — «Under Old Graffiti in the Caucasus, Archaeologists Found a Red Horse. It May Be 5,000 Years Old»** — https://youtu.be/wzFXyhuHJJI
+  (unlisted, категория 24, обложка стоит — проверено yt-check). Длина **8:46**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2026-12-22, 14:00 UTC** — следующий свободный день (yt-check 2026-12-14: запланированы 012-en 12-15 02:00,
+  013-en 12-15, 014-en 12-16, 015-en 12-17, 016-en 12-18, 017-en 12-19, 009-en 12-20, 018 12-21).
+- Тема: в балке Андрикота (Карачаево-Черкесия, левый берег Кубани у аула Кумыш) археологи ИА РАН нашли под надписями туристов
+  XX века роспись охрой — лошадь ≈ 21 × 13 см и рядом непонятную трапецию; предварительно ранняя бронза (майкопско-новосвободненская
+  общность), оценка «5–6 тыс. лет» — РГ. Источник — **русский** (пресс-релиз ИА РАН через «Научную Россию», ТАСС, «Наука Mail» 30.11,
+  РГ 11.12.2026). Вокруг: «NASA-трюк» decorrelation stretch, охра (Бломбос), Майкопский курган 1897 г., расписная гробница в Кладах
+  (Резепкин), Ботай и ДНК домашней лошади (2018, 2021). Настроение: загадочное (после 016 загадочного, 017 трогательного, 018 смешного).
+- **YouTube проверен** (yt-search, 2 прогона): EN — только Shorts 0:36 (Cryptling) и португальский ролик 1:03; RU — ничего.
+  Отброшенные темы (стульчак в египетской гробнице, бирюзовая ящерица Перу — уже есть 8:42 на испанском, скальп с Рюгена и др.) — в `script.md`.
+- **Саму роспись в видео не показываем**: фото ИА РАН не под свободной лицензией (в описании так и написано). Вместо неё — скалы,
+  навесы, карта Кавказа, карточка «21 × 13 cm».
+- **Реконструкции Omni Flash: 3 клипа = $1.47** (курган 3500 до н. э.; гробница в Кладах — первая версия нарисовала людей-лучников и
+  костёр, которых в настоящей росписи нет, поэтому переснята с другим промптом; в видео 2 клипа). **Декабрь: $9.73 из $30.**
+  `containsSyntheticMedia: true` отправлен при загрузке, в описании строка про ИИ.
+- Мелочи, на которые стоит глянуть: подпись RECONSTRUCTION ставится кодом в левый верхний угол (в shots.json есть), но на листах
+  кадров её закрывает метка времени — проверьте глазами на 4:55 и 6:02; счётчики «130+», «73,000», «273» показывают промежуточные
+  числа при анимации; 6:42 и 7:24 — лошади Пржевальского в зоопарке (стена на фоне); 8:40 — лошади на лугу, сзади склад; дольмены
+  в 5:36 и 5:48 — европейские (без подписей), в 6:19 — западнокавказский с подписью «Western Caucasus»; рисунок дольмена у Майкопа
+  XIX века с подписью в 5:51. В описании — имя автора фото Кубани кириллицей («Александр Корчик», так требует лицензия CC BY-SA).
+  Произношение (ASR, послушать): Novosvobodnaya → «novosibirsk» (4:49!), Karachay-Cherkessia → «karakachurkessia» (0:45),
+  Andrikota → «andrakoda», Kumysh → «kyumish», Botai → «boitai», Przewalski → «prowalski», kurgan → «kergon».
+
+**Details (Claude Code):**
+- Folder `episodes/019-red-horse-caucasus` (`"language": "en"`, en-US-AndrewNeural, 1392 words). Subscribe #1: word «subscribe» at 0:36,
+  #2 at 8:40. Uploaded by `upload-built.yml` (run 49406062983) from the reviewed build run **49400438698**.
+- Pictures: 19 Commons/NASA photos (Kuban near Karachayevsk, Elbrus, Karachay-Cherkessia rocks by V. Argenberg, Angkor Wat, hematite,
+  Hermitage, Kizinka dolmen, Erckert's 19th-century dolmen drawing, Przewalski's horses, Mars PIA16000), 73 Pixabay clips (new stock profile
+  `caucasus-horse`: no riding/farms/zoos/people), 2 Omni clips, North Caucasus map, English overlays. Refused by the face detector (false
+  hits): Terra model, ASTER image, Blue Marble, Brittany satellite image, Mars PIA16057, one Przewalski photo — replaced; faces_ok not used.
+- Build 1 (49391019657) review → PR #229: PD postcard of the Kuban had a printed **Russian caption** in frame (1:16) → stock; kurgan
+  stone-ring photo (Cyrillic credit, uncertain site) → stock; dolmen drawing off the «Klady» label; British menhir (6:20) → Caucasus dolmen.
+  Build 2 reviewed (all 9 frame sheets, every 2 s): no Cyrillic in frames/shots.json, no people or faces, no riding, no logos.
+- Lesson: an old Russian postcard on Commons carries its printed caption — check the bottom edge of scans before using them.
 
 ## Episode 018 «The flightless ladybug of the Andes» — first NEW English episode — uploaded UNLISTED (scheduled run, 2026-12-13)
 **Кратко для Бориса (по-русски):**

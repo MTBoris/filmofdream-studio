@@ -89,3 +89,14 @@
 - «Centuries before modern domestic horses»: майкопская эпоха 3700–3000 до н. э. (Anthony; Rezepkin 3600–3000), домашняя лошадь DOM2 ≈ 2200 до н. э. (CNRS) — разница 8–15 веков, только «если догадка верна».
 - Пржевальский: KU 2018 — «feral descendants of Botai horses… no truly wild horses today».
 - Произношение (Andrew, en-US): Karachay-Cherkessia, Kuban, Kumysh, Andrikota, Markovin, Kochkarov, Maykop, Novosvobodnaya, Veselovsky, Klady, Rezepkin, Botai, Przewalski — проверить по `asr-diff.md`.
+
+## Картинки в сборке (Claude Code, 2026-12-14)
+- Загружено unlisted: https://youtu.be/wzFXyhuHJJI (сборка 49400438698, 8:46). Подробности и мелкие недочёты — `docs/HANDOFF.md`.
+- Реальные фото Commons/NASA (все прошли `realimg.py check`): Кубань у Карачаевска (Александр Корчик, CC BY-SA 3.0), Эльбрус (SKas, CC BY-SA 4.0),
+  скалы Карачаево-Черкесии (Vyacheslav Argenberg, CC BY 4.0 ×3), Ангкор-Ват (Satdeep Gill; Marcin Konsek, CC BY-SA 4.0), гематит (James St. John, CC BY 2.0 ×2),
+  Эрмитаж (Wolfgang Moroder, CC BY-SA 3.0), дольмен у Кизинки (Dmitry89, CC BY-SA 4.0), рисунок дольмена у Майкопа (Roderich von Erckert, PD),
+  лошади Пржевальского (PtrQs; Adam Harangozó ×2, CC BY-SA 4.0), Марс PIA16000 (NASA, PD).
+- Отказ детектора лиц (ложные срабатывания): модель спутника Terra, снимок ASTER, Blue Marble, Бретань из космоса, Марс PIA16057, одна лошадь Пржевальского — заменены.
+- Ревью сборки 1: открытка «Кубань у Каменного моста» (PD) несла русскую подпись в кадре → сток; кромлех кургана (кириллица в кредите, неясно место) → сток;
+  британский менгир → дольмен Западного Кавказа; рисунок дольмена убран из-под надписи «Klady · Novosvobodnaya».
+- Реконструкции: курган (maykop-03) и гробница в Кладах (klady-06; первая версия с нарисованными лучниками и костром отброшена, $0.49 потрачено).
