@@ -1,0 +1,2196 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.23,
+   "source": "commons:File:Karachay-Cherkessia, Caucasus Mountains, Abishira-Akhuba, Lazurnoe Lake rocks.jpg",
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 5.23,
+   "asset_id": "commons-karachay-cherkessia-caucasus-mountains-abishira-akhuba-lazur"
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "rock cliff",
+   "queries": [
+    "caucasus mountains",
+    "granite rock",
+    "stone wall moss",
+    "mountain gorge"
+   ],
+   "dur": 5.23,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "For decades",
+    "data": {
+     "text": "20th-century inscriptions on the rock",
+     "sub": "and underneath them…",
+     "km_label": "km"
+    },
+    "start": 7.47,
+    "end": 10.46
+   },
+   "pick": 246856,
+   "scene": "hook",
+   "n": 1,
+   "start": 5.23,
+   "end": 10.46
+  },
+  {
+   "id": "hook-03",
+   "type": "stock",
+   "query": "granite rock",
+   "queries": [
+    "caucasus mountains",
+    "rock cliff",
+    "stone wall moss",
+    "mountain gorge"
+   ],
+   "dur": 4.49,
+   "pick": 132759,
+   "scene": "hook",
+   "n": 2,
+   "start": 10.46,
+   "end": 14.95
+  },
+  {
+   "id": "hook-04",
+   "type": "stock",
+   "query": "stone wall moss",
+   "queries": [
+    "caucasus mountains",
+    "rock cliff",
+    "granite rock",
+    "mountain gorge"
+   ],
+   "dur": 4.49,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "A small red horse",
+    "data": {
+     "text": "A small red horse, painted with ochre",
+     "sub": "first estimate: 5,000–6,000 years old",
+     "km_label": "km"
+    },
+    "start": 16.446,
+    "end": 19.44
+   },
+   "pick": 218358,
+   "scene": "hook",
+   "n": 3,
+   "start": 14.95,
+   "end": 19.44
+  },
+  {
+   "id": "hook-05",
+   "type": "stock",
+   "query": "mountain gorge",
+   "queries": [
+    "caucasus mountains",
+    "rock cliff",
+    "granite rock",
+    "stone wall moss"
+   ],
+   "dur": 4.29,
+   "pick": 85373,
+   "scene": "hook",
+   "n": 4,
+   "start": 19.44,
+   "end": 23.73
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "wild horses",
+   "queries": [
+    "horse mane wind",
+    "horses running",
+    "foal",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 3.94,
+   "pick": 222112,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 23.73,
+   "end": 27.67
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "horse mane wind",
+   "queries": [
+    "wild horses",
+    "horses running",
+    "foal",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.61,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Was this a wild horse",
+    "data": {
+     "text": "Wild or tamed?",
+     "sub": "even the scientists can't tell yet",
+     "km_label": "km"
+    },
+    "start": 28.267,
+    "end": 33.28
+   },
+   "pick": 223666,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 27.67,
+   "end": 33.28
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "horses running",
+   "queries": [
+    "wild horses",
+    "horse mane wind",
+    "foal",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.61,
+   "pick": 273289,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 33.28,
+   "end": 38.89
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "foal",
+   "queries": [
+    "wild horses",
+    "horse mane wind",
+    "horses running",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.6,
+   "pick": 26296,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 38.89,
+   "end": 44.49
+  },
+  {
+   "id": "place-01",
+   "type": "stock",
+   "query": "caucasus mountains",
+   "queries": [
+    "mountain river",
+    "elbrus",
+    "mountain valley",
+    "gorge",
+    "caucasus",
+    "mountain gorge"
+   ],
+   "dur": 5.98,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "This is Karachay-Cherkessia",
+    "data": {
+     "title": "North Caucasus",
+     "center": [
+      44.2,
+      41.6
+     ],
+     "span_km": 480,
+     "borders": true,
+     "marker": {
+      "lat": 43.78,
+      "lon": 41.9,
+      "label": "Andrikota ravine"
+     },
+     "points": [
+      {
+       "lat": 43.35,
+       "lon": 42.44,
+       "label": "Mt Elbrus"
+      },
+      {
+       "lat": 44.61,
+       "lon": 40.1,
+       "label": "Maykop"
+      },
+      {
+       "lat": 44.39,
+       "lon": 40.66,
+       "label": "Klady"
+      }
+     ],
+     "areas": [
+      {
+       "lat": 43.6,
+       "lon": 39.0,
+       "label": "BLACK SEA"
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 44.52,
+    "end": 50.47
+   },
+   "pick": 90564,
+   "scene": "place",
+   "n": 0,
+   "start": 44.49,
+   "end": 50.47
+  },
+  {
+   "id": "place-02",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.98,
+   "source": "commons:File:Karachayevsk, Republic of Karachayevo-Cherkessya, Caucasus, Russia. Kuban river 13.JPG",
+   "caption": "The Kuban near Karachayevsk",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Mount Elbrus",
+    "data": {
+     "text": "Kuban River",
+     "sub": "from Mount Elbrus ≈ 870 km to the Sea of Azov",
+     "km_label": "km"
+    },
+    "start": 53.323,
+    "end": 56.45
+   },
+   "scene": "place",
+   "n": 1,
+   "start": 50.47,
+   "end": 56.45,
+   "asset_id": "commons-karachayevsk-republic-of-karachayevo-cherkessya-caucasus-rus"
+  },
+  {
+   "id": "place-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.98,
+   "source": "commons:File:Mount Elbrus from the southeast.JPG",
+   "caption": "Mount Elbrus",
+   "scene": "place",
+   "n": 2,
+   "start": 56.45,
+   "end": 62.43,
+   "asset_id": "commons-mount-elbrus-from-the-southeast"
+  },
+  {
+   "id": "place-04",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.98,
+   "source": "commons:File:Karachayevsk, Republic of Karachayevo-Cherkessya, Caucasus, Russia. Kuban river 11.JPG",
+   "scene": "place",
+   "n": 3,
+   "start": 62.43,
+   "end": 68.41,
+   "asset_id": "commons-karachayevsk-republic-of-karachayevo-cherkessya-caucasus-rus"
+  },
+  {
+   "id": "place-05",
+   "type": "stock",
+   "query": "gorge",
+   "queries": [
+    "caucasus mountains",
+    "mountain river",
+    "elbrus",
+    "mountain valley",
+    "caucasus",
+    "mountain gorge"
+   ],
+   "dur": 5.98,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Its name is Andrikota",
+    "data": {
+     "text": "Andrikota ravine",
+     "sub": "left bank of the Kuban · near Kumysh",
+     "km_label": "km"
+    },
+    "start": 69.003,
+    "end": 74.39
+   },
+   "pick": 47213,
+   "scene": "place",
+   "n": 4,
+   "start": 68.41,
+   "end": 74.39
+  },
+  {
+   "id": "place-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.0,
+   "source": "commons:File:The Kuban River at the Stone Bridge, Tashkepure.jpg",
+   "caption": "The Kuban · old postcard",
+   "scene": "place",
+   "n": 5,
+   "start": 74.39,
+   "end": 80.39,
+   "asset_id": "commons-the-kuban-river-at-the-stone-bridge-tashkepure"
+  },
+  {
+   "id": "find-01",
+   "type": "stock",
+   "query": "rock shelter",
+   "queries": [
+    "granite rock",
+    "cave entrance",
+    "mountain rocks",
+    "stone texture",
+    "moss rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.28,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Institute of Archaeology",
+    "data": {
+     "text": "Institute of Archaeology",
+     "sub": "Russian Academy of Sciences",
+     "km_label": "km"
+    },
+    "start": 81.515,
+    "end": 85.67
+   },
+   "pick": 110724,
+   "scene": "find",
+   "n": 0,
+   "start": 80.39,
+   "end": 85.67
+  },
+  {
+   "id": "find-02",
+   "type": "stock",
+   "query": "granite rock",
+   "queries": [
+    "rock shelter",
+    "cave entrance",
+    "mountain rocks",
+    "stone texture",
+    "moss rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.28,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "mapping and documenting",
+    "data": {
+     "text": "Mapping all rock art",
+     "sub": "of Karachay-Cherkessia · Russian Science Foundation grant",
+     "km_label": "km"
+    },
+    "start": 87.949,
+    "end": 90.95
+   },
+   "pick": 86733,
+   "scene": "find",
+   "n": 1,
+   "start": 85.67,
+   "end": 90.95
+  },
+  {
+   "id": "find-03",
+   "type": "stock",
+   "query": "cave entrance",
+   "queries": [
+    "rock shelter",
+    "granite rock",
+    "mountain rocks",
+    "stone texture",
+    "moss rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 4.37,
+   "pick": 222638,
+   "scene": "find",
+   "n": 2,
+   "start": 90.95,
+   "end": 95.32
+  },
+  {
+   "id": "find-04",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 4.37,
+   "source": "commons:File:Balanced rock, Atsgara Valley, Caucasus Mountains.jpg",
+   "caption": "Karachay-Cherkessia",
+   "scene": "find",
+   "n": 3,
+   "start": 95.32,
+   "end": 99.69,
+   "asset_id": "commons-balanced-rock-atsgara-valley-caucasus-mountains"
+  },
+  {
+   "id": "find-05",
+   "type": "stock",
+   "query": "stone texture",
+   "queries": [
+    "rock shelter",
+    "granite rock",
+    "cave entrance",
+    "mountain rocks",
+    "moss rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 4.37,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Vladimir Markovin",
+    "data": {
+     "text": "Looking for medieval engravings",
+     "sub": "described by Vladimir Markovin",
+     "km_label": "km"
+    },
+    "start": 101.067,
+    "end": 104.06
+   },
+   "pick": 13252,
+   "scene": "find",
+   "n": 4,
+   "start": 99.69,
+   "end": 104.06
+  },
+  {
+   "id": "find-06",
+   "type": "stock",
+   "query": "moss rock",
+   "queries": [
+    "rock shelter",
+    "granite rock",
+    "cave entrance",
+    "mountain rocks",
+    "stone texture",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 2.96,
+   "pick": 159627,
+   "scene": "find",
+   "n": 5,
+   "start": 104.06,
+   "end": 107.02
+  },
+  {
+   "id": "find-07",
+   "type": "stock",
+   "query": "rock shelter",
+   "queries": [
+    "granite rock",
+    "cave entrance",
+    "mountain rocks",
+    "stone texture",
+    "moss rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.17,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "a faint colored spot",
+    "data": {
+     "text": "A faint red spot",
+     "sub": "in a rock shelter",
+     "km_label": "km"
+    },
+    "start": 107.622,
+    "end": 112.19
+   },
+   "pick": 279956,
+   "scene": "find",
+   "n": 6,
+   "start": 107.02,
+   "end": 112.19
+  },
+  {
+   "id": "find-08",
+   "type": "stock",
+   "query": "granite rock",
+   "queries": [
+    "rock shelter",
+    "cave entrance",
+    "mountain rocks",
+    "stone texture",
+    "moss rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.17,
+   "pick": 330841,
+   "scene": "find",
+   "n": 7,
+   "start": 112.19,
+   "end": 117.36
+  },
+  {
+   "id": "find-09",
+   "type": "stock",
+   "query": "cave entrance",
+   "queries": [
+    "rock shelter",
+    "granite rock",
+    "mountain rocks",
+    "stone texture",
+    "moss rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.17,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "more than a hundred and thirty years",
+    "data": {
+     "value": "130+",
+     "label": "years of study",
+     "unit": "",
+     "note": "no detailed timeline yet (Umar Kochkarov)",
+     "km_label": "km"
+    },
+    "start": 119.537,
+    "end": 122.53
+   },
+   "pick": 358556,
+   "scene": "find",
+   "n": 8,
+   "start": 117.36,
+   "end": 122.53
+  },
+  {
+   "id": "find-10",
+   "type": "stock",
+   "query": "mountain rocks",
+   "queries": [
+    "rock shelter",
+    "granite rock",
+    "cave entrance",
+    "stone texture",
+    "moss rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 4.54,
+   "pick": 230924,
+   "scene": "find",
+   "n": 9,
+   "start": 122.53,
+   "end": 127.07
+  },
+  {
+   "id": "enhance-01",
+   "type": "stock",
+   "query": "rock texture",
+   "queries": [
+    "stone macro",
+    "satellite earth",
+    "mars",
+    "stars night sky",
+    "red rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.06,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "three-dimensional model",
+    "data": {
+     "text": "3D photogrammetric model",
+     "sub": "+ boosting faint color differences",
+     "km_label": "km"
+    },
+    "start": 127.724,
+    "end": 133.13
+   },
+   "pick": 132006,
+   "scene": "enhance",
+   "n": 0,
+   "start": 127.07,
+   "end": 133.13
+  },
+  {
+   "id": "enhance-02",
+   "type": "stock",
+   "query": "stone macro",
+   "queries": [
+    "rock texture",
+    "satellite earth",
+    "mars",
+    "stars night sky",
+    "red rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.06,
+   "pick": 124832,
+   "scene": "enhance",
+   "n": 1,
+   "start": 133.13,
+   "end": 139.19
+  },
+  {
+   "id": "enhance-03",
+   "type": "stock",
+   "query": "satellite earth",
+   "queries": [
+    "rock texture",
+    "stone macro",
+    "mars",
+    "stars night sky",
+    "red rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.06,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "does not say which software",
+    "data": {
+     "text": "Which software? Not stated",
+     "sub": "the general idea has a history",
+     "km_label": "km"
+    },
+    "start": 142.253,
+    "end": 145.25
+   },
+   "pick": 26967,
+   "scene": "enhance",
+   "n": 2,
+   "start": 139.19,
+   "end": 145.25
+  },
+  {
+   "id": "enhance-04",
+   "type": "stock",
+   "query": "mars",
+   "queries": [
+    "rock texture",
+    "stone macro",
+    "satellite earth",
+    "stars night sky",
+    "red rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.6,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "In nineteen ninety-six",
+    "data": {
+     "value": "1996",
+     "label": "decorrelation stretch",
+     "unit": "",
+     "note": "Ronald Alley · NASA JPL",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 147.855,
+    "end": 150.85
+   },
+   "pick": 238,
+   "scene": "enhance",
+   "n": 3,
+   "start": 145.25,
+   "end": 150.85
+  },
+  {
+   "id": "enhance-05",
+   "type": "stock",
+   "query": "stars night sky",
+   "queries": [
+    "rock texture",
+    "stone macro",
+    "satellite earth",
+    "mars",
+    "red rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.08,
+   "pick": 128158,
+   "scene": "enhance",
+   "n": 4,
+   "start": 150.85,
+   "end": 155.93
+  },
+  {
+   "id": "enhance-06",
+   "type": "stock",
+   "query": "red rock",
+   "queries": [
+    "rock texture",
+    "stone macro",
+    "satellite earth",
+    "mars",
+    "stars night sky",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.08,
+   "pick": 102360,
+   "scene": "enhance",
+   "n": 5,
+   "start": 155.93,
+   "end": 161.01
+  },
+  {
+   "id": "enhance-07",
+   "type": "stock",
+   "query": "rock texture",
+   "queries": [
+    "stone macro",
+    "satellite earth",
+    "mars",
+    "stars night sky",
+    "red rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.08,
+   "pick": 165041,
+   "scene": "enhance",
+   "n": 6,
+   "start": 161.01,
+   "end": 166.09
+  },
+  {
+   "id": "enhance-08",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.08,
+   "source": "nasa:PIA16000",
+   "caption": "Mars from orbit · NASA",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Jon Harman",
+    "data": {
+     "text": "≈ 2005: Jon Harman",
+     "sub": "sees Mars images → a plug-in for faded rock art",
+     "km_label": "km"
+    },
+    "start": 167.722,
+    "end": 171.17
+   },
+   "scene": "enhance",
+   "n": 7,
+   "start": 166.09,
+   "end": 171.17,
+   "asset_id": "nasa-pia16000"
+  },
+  {
+   "id": "enhance-09",
+   "type": "stock",
+   "query": "satellite earth",
+   "queries": [
+    "rock texture",
+    "stone macro",
+    "mars",
+    "stars night sky",
+    "red rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.08,
+   "pick": 83928,
+   "scene": "enhance",
+   "n": 8,
+   "start": 171.17,
+   "end": 176.25
+  },
+  {
+   "id": "enhance-10",
+   "type": "stock",
+   "query": "mars",
+   "queries": [
+    "rock texture",
+    "stone macro",
+    "satellite earth",
+    "stars night sky",
+    "red rock",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.08,
+   "pick": 76819,
+   "scene": "enhance",
+   "n": 9,
+   "start": 176.25,
+   "end": 181.33
+  },
+  {
+   "id": "enhance-11",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.08,
+   "source": "commons:File:Angkor Wat with its reflection (cropped).jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "At Angkor Wat",
+    "data": {
+     "text": "Angkor Wat, Cambodia",
+     "sub": "≈ 200 hidden paintings, incl. riders on horseback",
+     "km_label": "km"
+    },
+    "start": 182.754,
+    "end": 186.41
+   },
+   "scene": "enhance",
+   "n": 10,
+   "start": 181.33,
+   "end": 186.41,
+   "asset_id": "commons-angkor-wat-with-its-reflection-cropped"
+  },
+  {
+   "id": "enhance-12",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 5.1,
+   "source": "commons:File:2016 Angkor, Angkor Wat, Brama Angkor Wat (21).jpg",
+   "scene": "enhance",
+   "n": 11,
+   "start": 186.41,
+   "end": 191.51,
+   "asset_id": "commons-2016-angkor-angkor-wat-brama-angkor-wat-21"
+  },
+  {
+   "id": "horse-01",
+   "type": "stock",
+   "query": "granite rock",
+   "queries": [
+    "rock overhang",
+    "stone wall",
+    "horse silhouette",
+    "horse profile",
+    "cave",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 3.39,
+   "pick": 138221,
+   "scene": "horse",
+   "n": 0,
+   "start": 191.51,
+   "end": 194.9
+  },
+  {
+   "id": "horse-02",
+   "type": "stock",
+   "query": "rock overhang",
+   "queries": [
+    "granite rock",
+    "stone wall",
+    "horse silhouette",
+    "horse profile",
+    "cave",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 4.78,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "About twenty-one centimeters",
+    "data": {
+     "value": "21 × 13",
+     "label": "the red horse",
+     "unit": "cm",
+     "note": "about 8 × 5 inches · one solid silhouette in profile",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 195.495,
+    "end": 199.68
+   },
+   "pick": 337794,
+   "scene": "horse",
+   "n": 1,
+   "start": 194.9,
+   "end": 199.68
+  },
+  {
+   "id": "horse-03",
+   "type": "stock",
+   "query": "stone wall",
+   "queries": [
+    "granite rock",
+    "rock overhang",
+    "horse silhouette",
+    "horse profile",
+    "cave",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 4.78,
+   "pick": 110621,
+   "scene": "horse",
+   "n": 2,
+   "start": 199.68,
+   "end": 204.46
+  },
+  {
+   "id": "horse-04",
+   "type": "stock",
+   "query": "horse silhouette",
+   "queries": [
+    "granite rock",
+    "rock overhang",
+    "stone wall",
+    "horse profile",
+    "cave",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.77,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The body is long",
+    "data": {
+     "text": "Long body · marked withers",
+     "sub": "short legs · massive head",
+     "km_label": "km"
+    },
+    "start": 205.052,
+    "end": 210.23
+   },
+   "pick": 41155,
+   "scene": "horse",
+   "n": 3,
+   "start": 204.46,
+   "end": 210.23
+  },
+  {
+   "id": "horse-05",
+   "type": "stock",
+   "query": "horse profile",
+   "queries": [
+    "granite rock",
+    "rock overhang",
+    "stone wall",
+    "horse silhouette",
+    "cave",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.77,
+   "pick": 131227,
+   "scene": "horse",
+   "n": 4,
+   "start": 210.23,
+   "end": 216.0
+  },
+  {
+   "id": "horse-06",
+   "type": "stock",
+   "query": "cave",
+   "queries": [
+    "granite rock",
+    "rock overhang",
+    "stone wall",
+    "horse silhouette",
+    "horse profile",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.28,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Other painted animals",
+    "data": {
+     "text": "Unusually accurate",
+     "sub": "other painted animals here are schematic",
+     "km_label": "km"
+    },
+    "start": 216.587,
+    "end": 222.28
+   },
+   "pick": 64745,
+   "scene": "horse",
+   "n": 5,
+   "start": 216.0,
+   "end": 222.28
+  },
+  {
+   "id": "horse-07",
+   "type": "stock",
+   "query": "granite rock",
+   "queries": [
+    "rock overhang",
+    "stone wall",
+    "horse silhouette",
+    "horse profile",
+    "cave",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.28,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "there is a second figure",
+    "data": {
+     "text": "≈ 30 cm to the left: a trapezoid",
+     "sub": "too damaged to interpret",
+     "km_label": "km"
+    },
+    "start": 225.279,
+    "end": 228.56
+   },
+   "pick": 27108,
+   "scene": "horse",
+   "n": 6,
+   "start": 222.28,
+   "end": 228.56
+  },
+  {
+   "id": "horse-08",
+   "type": "stock",
+   "query": "rock overhang",
+   "queries": [
+    "granite rock",
+    "stone wall",
+    "horse silhouette",
+    "horse profile",
+    "cave",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.28,
+   "pick": 111601,
+   "scene": "horse",
+   "n": 7,
+   "start": 228.56,
+   "end": 234.84
+  },
+  {
+   "id": "horse-09",
+   "type": "stock",
+   "query": "stone wall",
+   "queries": [
+    "granite rock",
+    "rock overhang",
+    "horse silhouette",
+    "horse profile",
+    "cave",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.28,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "works like a roof",
+    "data": {
+     "text": "The overhang works like a roof",
+     "sub": "no rain, almost no sun",
+     "km_label": "km"
+    },
+    "start": 235.914,
+    "end": 241.12
+   },
+   "pick": 279683,
+   "scene": "horse",
+   "n": 8,
+   "start": 234.84,
+   "end": 241.12
+  },
+  {
+   "id": "ochre-01",
+   "type": "stock",
+   "query": "red clay",
+   "queries": [
+    "red soil",
+    "red rock",
+    "pigment powder",
+    "red sand",
+    "cave",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.52,
+   "pick": 213836,
+   "scene": "ochre",
+   "n": 0,
+   "start": 241.12,
+   "end": 246.64
+  },
+  {
+   "id": "ochre-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.87,
+   "source": "commons:File:Earthy hematite (Black Hills, South Dakota, USA) 9.jpg",
+   "caption": "earthy hematite",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "clay colored by hematite",
+    "data": {
+     "text": "Ochre = clay + hematite",
+     "sub": "iron oxide · does not wash away or decay",
+     "km_label": "km"
+    },
+    "start": 247.239,
+    "end": 253.51
+   },
+   "scene": "ochre",
+   "n": 1,
+   "start": 246.64,
+   "end": 253.51,
+   "asset_id": "commons-earthy-hematite-black-hills-south-dakota-usa-9"
+  },
+  {
+   "id": "ochre-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.87,
+   "source": "commons:File:Earthy hematite (Black Hills, South Dakota, USA) 2.jpg",
+   "scene": "ochre",
+   "n": 2,
+   "start": 253.51,
+   "end": 260.38,
+   "asset_id": "commons-earthy-hematite-black-hills-south-dakota-usa-2"
+  },
+  {
+   "id": "ochre-04",
+   "type": "stock",
+   "query": "pigment powder",
+   "queries": [
+    "red clay",
+    "red soil",
+    "red rock",
+    "red sand",
+    "cave",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 7.47,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Blombos Cave",
+    "data": {
+     "text": "Blombos Cave, South Africa",
+     "sub": "paint kit in an abalone shell · ≈ 100,000 years",
+     "km_label": "km"
+    },
+    "start": 260.988,
+    "end": 267.85
+   },
+   "pick": 61941,
+   "scene": "ochre",
+   "n": 3,
+   "start": 260.38,
+   "end": 267.85
+  },
+  {
+   "id": "ochre-05",
+   "type": "stock",
+   "query": "red sand",
+   "queries": [
+    "red clay",
+    "red soil",
+    "red rock",
+    "pigment powder",
+    "cave",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 7.47,
+   "pick": 158350,
+   "scene": "ochre",
+   "n": 4,
+   "start": 267.85,
+   "end": 275.32
+  },
+  {
+   "id": "ochre-06",
+   "type": "stock",
+   "query": "cave",
+   "queries": [
+    "red clay",
+    "red soil",
+    "red rock",
+    "pigment powder",
+    "red sand",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 7.47,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "seventy-three thousand years",
+    "data": {
+     "value": "73,000",
+     "label": "years old",
+     "unit": "",
+     "note": "a red mark on stone: the earliest known drawing",
+     "km_label": "km"
+    },
+    "start": 276.099,
+    "end": 282.79
+   },
+   "pick": 112569,
+   "scene": "ochre",
+   "n": 5,
+   "start": 275.32,
+   "end": 282.79
+  },
+  {
+   "id": "maykop-01",
+   "type": "stock",
+   "query": "steppe",
+   "queries": [
+    "grassland hills",
+    "burial mound",
+    "caucasus foothills",
+    "gold",
+    "hills",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.52,
+   "pick": 351028,
+   "scene": "maykop",
+   "n": 0,
+   "start": 282.79,
+   "end": 288.31
+  },
+  {
+   "id": "maykop-02",
+   "type": "stock",
+   "query": "grassland hills",
+   "queries": [
+    "steppe",
+    "burial mound",
+    "caucasus foothills",
+    "gold",
+    "hills",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.77,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Maykop and Novosvobodnaya",
+    "data": {
+     "text": "Maykop – Novosvobodnaya",
+     "sub": "4th – early 3rd millennium BC · Early Bronze Age",
+     "km_label": "km"
+    },
+    "start": 288.907,
+    "end": 295.08
+   },
+   "pick": 87642,
+   "scene": "maykop",
+   "n": 1,
+   "start": 288.31,
+   "end": 295.08
+  },
+  {
+   "id": "maykop-03",
+   "type": "video",
+   "source": "veo:maykop_mound",
+   "dur": 6.77,
+   "veo": {
+    "prompt": "Early Bronze Age, about 3500 BC, a huge freshly built earthen burial mound on a green plain at the foot of the snowy Caucasus mountains, wild horses grazing far away, morning mist, no people, no text, no logos, documentary style, slow aerial drift forward",
+    "seconds": 7
+   },
+   "scene": "maykop",
+   "n": 2,
+   "start": 295.08,
+   "end": 301.85,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "maykop-04",
+   "type": "stock",
+   "query": "caucasus foothills",
+   "queries": [
+    "steppe",
+    "grassland hills",
+    "burial mound",
+    "gold",
+    "hills",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.77,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "eighteen ninety-seven",
+    "data": {
+     "value": "1897",
+     "label": "Maykop kurgan",
+     "unit": "",
+     "note": "excavated by Nikolay Veselovsky · ≈ 10 m high",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 302.405,
+    "end": 308.62
+   },
+   "pick": 118710,
+   "scene": "maykop",
+   "n": 3,
+   "start": 301.85,
+   "end": 308.62
+  },
+  {
+   "id": "maykop-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.77,
+   "source": "commons:File:Кромлех кургана 04.JPG",
+   "caption": "an excavated kurgan · stone ring",
+   "scene": "maykop",
+   "n": 4,
+   "start": 308.62,
+   "end": 315.39,
+   "asset_id": "commons-04"
+  },
+  {
+   "id": "maykop-06",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.77,
+   "source": "commons:File:Hermitage West facade Saint Petersburg central wing.jpg",
+   "caption": "The Hermitage, St Petersburg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "gold and silver figurines",
+    "data": {
+     "text": "Gold and silver bulls",
+     "sub": "now in the Hermitage, St Petersburg",
+     "km_label": "km"
+    },
+    "start": 316.861,
+    "end": 322.16
+   },
+   "scene": "maykop",
+   "n": 5,
+   "start": 315.39,
+   "end": 322.16,
+   "asset_id": "commons-hermitage-west-facade-saint-petersburg-central-wing"
+  },
+  {
+   "id": "maykop-07",
+   "type": "stock",
+   "query": "steppe",
+   "queries": [
+    "grassland hills",
+    "burial mound",
+    "caucasus foothills",
+    "gold",
+    "hills",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.77,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "David Anthony",
+    "data": {
+     "text": "≈ 3700–3100 BC",
+     "sub": "the time of the first cities of Mesopotamia",
+     "km_label": "km"
+    },
+    "start": 324.451,
+    "end": 328.93
+   },
+   "pick": 191986,
+   "scene": "maykop",
+   "n": 6,
+   "start": 322.16,
+   "end": 328.93
+  },
+  {
+   "id": "maykop-08",
+   "type": "stock",
+   "query": "grassland hills",
+   "queries": [
+    "steppe",
+    "burial mound",
+    "caucasus foothills",
+    "gold",
+    "hills",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.75,
+   "pick": 110249,
+   "scene": "maykop",
+   "n": 7,
+   "start": 328.93,
+   "end": 335.68
+  },
+  {
+   "id": "klady-01",
+   "type": "stock",
+   "query": "stone slabs",
+   "queries": [
+    "dolmen",
+    "megalith",
+    "ancient stones",
+    "dark cave",
+    "torch light",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 4.76,
+   "pick": 133996,
+   "scene": "klady",
+   "n": 0,
+   "start": 335.68,
+   "end": 340.44
+  },
+  {
+   "id": "klady-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.48,
+   "source": "commons:File:Dolmen (Steingrab) bei der Staniza Zárskaja, unweit von Maikop, im Gebiet der Tscherkessen.jpg",
+   "caption": "a stone tomb near Maykop · 19th-century drawing",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "A place called Klady",
+    "data": {
+     "text": "Klady · Novosvobodnaya",
+     "sub": "Republic of Adygea",
+     "km_label": "km"
+    },
+    "start": 341.036,
+    "end": 345.92
+   },
+   "scene": "klady",
+   "n": 1,
+   "start": 340.44,
+   "end": 345.92,
+   "asset_id": "commons-dolmen-steingrab-bei-der-staniza-z-rskaja-unweit-von-maikop-"
+  },
+  {
+   "id": "klady-03",
+   "type": "stock",
+   "query": "megalith",
+   "queries": [
+    "stone slabs",
+    "dolmen",
+    "ancient stones",
+    "dark cave",
+    "torch light",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.48,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Alexei Rezepkin",
+    "data": {
+     "text": "Alexei Rezepkin",
+     "sub": "≈ 30 years of excavations",
+     "km_label": "km"
+    },
+    "start": 347.364,
+    "end": 351.4
+   },
+   "pick": 133993,
+   "scene": "klady",
+   "n": 2,
+   "start": 345.92,
+   "end": 351.4
+  },
+  {
+   "id": "klady-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.48,
+   "source": "commons:File:Dolmen (near Kizinka).JPG",
+   "caption": "a stone tomb with a porthole · Western Caucasus",
+   "scene": "klady",
+   "n": 3,
+   "start": 351.4,
+   "end": 356.88,
+   "asset_id": "commons-dolmen-near-kizinka"
+  },
+  {
+   "id": "klady-05",
+   "type": "stock",
+   "query": "dark cave",
+   "queries": [
+    "stone slabs",
+    "dolmen",
+    "megalith",
+    "ancient stones",
+    "torch light",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.48,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "only two colors",
+    "data": {
+     "text": "Only two colors",
+     "sub": "black and ochre red",
+     "km_label": "km"
+    },
+    "start": 358.568,
+    "end": 362.36
+   },
+   "pick": 358558,
+   "scene": "klady",
+   "n": 4,
+   "start": 356.88,
+   "end": 362.36
+  },
+  {
+   "id": "klady-06",
+   "type": "video",
+   "source": "veo:klady_tomb",
+   "dur": 5.48,
+   "veo": {
+    "prompt": "Inside a small prehistoric stone tomb built of large flat stone slabs, about 3500 BC, a round porthole opening in the front slab, on the side slabs a few faint simple paintings in black and red ochre: an unstrung bow next to a quiver, and a small row of tiny running horses, no human figures painted anywhere, soft warm daylight from the porthole, no fire, no torch, dust in the air, no people, no text, no logos, documentary style, slow camera push-in",
+    "seconds": 7
+   },
+   "scene": "klady",
+   "n": 5,
+   "start": 362.36,
+   "end": 367.84,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "klady-07",
+   "type": "stock",
+   "query": "stone slabs",
+   "queries": [
+    "dolmen",
+    "megalith",
+    "ancient stones",
+    "dark cave",
+    "torch light",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.48,
+   "pick": 76908,
+   "scene": "klady",
+   "n": 6,
+   "start": 367.84,
+   "end": 373.32
+  },
+  {
+   "id": "klady-08",
+   "type": "stock",
+   "query": "dolmen",
+   "queries": [
+    "stone slabs",
+    "megalith",
+    "ancient stones",
+    "dark cave",
+    "torch light",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.8,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "horses are running in a circle",
+    "data": {
+     "text": "Horses running counterclockwise",
+     "sub": "around a figure without a face",
+     "km_label": "km"
+    },
+    "start": 373.922,
+    "end": 379.12
+   },
+   "pick": 386663,
+   "scene": "klady",
+   "n": 7,
+   "start": 373.32,
+   "end": 379.12
+  },
+  {
+   "id": "klady-09",
+   "type": "stock",
+   "query": "megalith",
+   "queries": [
+    "stone slabs",
+    "dolmen",
+    "ancient stones",
+    "dark cave",
+    "torch light",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.8,
+   "pick": 152140,
+   "scene": "klady",
+   "n": 8,
+   "start": 379.12,
+   "end": 384.92
+  },
+  {
+   "id": "klady-10",
+   "type": "stock",
+   "query": "ancient stones",
+   "queries": [
+    "stone slabs",
+    "dolmen",
+    "megalith",
+    "dark cave",
+    "torch light",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.8,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "closest match",
+    "data": {
+     "text": "Closest match to the Andrikota horse",
+     "sub": "but one parallel is not enough",
+     "km_label": "km"
+    },
+    "start": 387.709,
+    "end": 390.72
+   },
+   "pick": 105801,
+   "scene": "klady",
+   "n": 9,
+   "start": 384.92,
+   "end": 390.72
+  },
+  {
+   "id": "klady-11",
+   "type": "stock",
+   "query": "dark cave",
+   "queries": [
+    "stone slabs",
+    "dolmen",
+    "megalith",
+    "ancient stones",
+    "torch light",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.15,
+   "pick": 47604,
+   "scene": "klady",
+   "n": 10,
+   "start": 390.72,
+   "end": 395.87
+  },
+  {
+   "id": "wild-01",
+   "type": "stock",
+   "query": "wild horses",
+   "queries": [
+    "przewalski horse",
+    "steppe",
+    "horses grazing",
+    "herd of horses",
+    "horses running",
+    "kazakhstan steppe",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.97,
+   "pick": 133583,
+   "scene": "wild",
+   "n": 0,
+   "start": 395.87,
+   "end": 401.84
+  },
+  {
+   "id": "wild-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.97,
+   "source": "commons:File:Przewalski's horse in Bugu-Ene Zoo, Karakol 2.jpg",
+   "caption": "Przewalski's horse",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "called Botai",
+    "data": {
+     "text": "Botai, northern Kazakhstan",
+     "sub": "≈ 5,500 years ago",
+     "km_label": "km"
+    },
+    "start": 404.508,
+    "end": 407.81
+   },
+   "scene": "wild",
+   "n": 1,
+   "start": 401.84,
+   "end": 407.81,
+   "asset_id": "commons-przewalski-s-horse-in-bugu-ene-zoo-karakol-2"
+  },
+  {
+   "id": "wild-03",
+   "type": "stock",
+   "query": "steppe",
+   "queries": [
+    "wild horses",
+    "przewalski horse",
+    "horses grazing",
+    "herd of horses",
+    "horses running",
+    "kazakhstan steppe",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.97,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "More than ninety-five percent",
+    "data": {
+     "value": "> 95",
+     "label": "of bones at Botai sites are horse bones",
+     "unit": "%",
+     "note": "mare's milk in pots · manure in pens",
+     "km_label": "km"
+    },
+    "start": 409.851,
+    "end": 413.78
+   },
+   "pick": 110286,
+   "scene": "wild",
+   "n": 2,
+   "start": 407.81,
+   "end": 413.78
+  },
+  {
+   "id": "wild-04",
+   "type": "stock",
+   "query": "horses grazing",
+   "queries": [
+    "wild horses",
+    "przewalski horse",
+    "steppe",
+    "herd of horses",
+    "horses running",
+    "kazakhstan steppe",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.97,
+   "pick": 83830,
+   "scene": "wild",
+   "n": 3,
+   "start": 413.78,
+   "end": 419.75
+  },
+  {
+   "id": "wild-05",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.97,
+   "source": "commons:File:20150429 Schoeningen PrzewalskiPferd DSC05760 PtrQs.jpg",
+   "caption": "Przewalski's horse",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "in twenty eighteen",
+    "data": {
+     "text": "2018: DNA",
+     "sub": "Botai horses → Przewalski's horses, not ours",
+     "km_label": "km"
+    },
+    "start": 420.56,
+    "end": 425.72
+   },
+   "scene": "wild",
+   "n": 4,
+   "start": 419.75,
+   "end": 425.72,
+   "asset_id": "commons-20150429-schoeningen-przewalskipferd-dsc05760-ptrqs"
+  },
+  {
+   "id": "wild-06",
+   "type": "stock",
+   "query": "horses running",
+   "queries": [
+    "wild horses",
+    "przewalski horse",
+    "steppe",
+    "horses grazing",
+    "herd of horses",
+    "kazakhstan steppe",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.97,
+   "pick": 380991,
+   "scene": "wild",
+   "n": 5,
+   "start": 425.72,
+   "end": 431.69
+  },
+  {
+   "id": "wild-07",
+   "type": "stock",
+   "query": "kazakhstan steppe",
+   "queries": [
+    "wild horses",
+    "przewalski horse",
+    "steppe",
+    "horses grazing",
+    "herd of horses",
+    "horses running",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.97,
+   "pick": 80690,
+   "scene": "wild",
+   "n": 6,
+   "start": 431.69,
+   "end": 437.66
+  },
+  {
+   "id": "wild-08",
+   "type": "stock",
+   "query": "wild horses",
+   "queries": [
+    "przewalski horse",
+    "steppe",
+    "horses grazing",
+    "herd of horses",
+    "horses running",
+    "kazakhstan steppe",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.97,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "two hundred seventy-three",
+    "data": {
+     "value": "273",
+     "label": "ancient horse genomes",
+     "unit": "",
+     "note": "2021 · 162 scientists",
+     "km_label": "km"
+    },
+    "start": 438.908,
+    "end": 443.63
+   },
+   "pick": 76171,
+   "scene": "wild",
+   "n": 7,
+   "start": 437.66,
+   "end": 443.63
+  },
+  {
+   "id": "wild-09",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.97,
+   "source": "commons:File:Przewalski's horse in Bugu-Ene Zoo, Karakol.jpg",
+   "scene": "wild",
+   "n": 8,
+   "start": 443.63,
+   "end": 449.6,
+   "asset_id": "commons-przewalski-s-horse-in-bugu-ene-zoo-karakol"
+  },
+  {
+   "id": "wild-10",
+   "type": "stock",
+   "query": "steppe",
+   "queries": [
+    "wild horses",
+    "przewalski horse",
+    "horses grazing",
+    "herd of horses",
+    "horses running",
+    "kazakhstan steppe",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 5.97,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "About twenty-two hundred",
+    "data": {
+     "text": "≈ 2200 BC",
+     "sub": "steppes north of the Black Sea and Caspian + northern Caucasus",
+     "km_label": "km"
+    },
+    "start": 450.587,
+    "end": 455.57
+   },
+   "pick": 117327,
+   "scene": "wild",
+   "n": 9,
+   "start": 449.6,
+   "end": 455.57
+  },
+  {
+   "id": "wild-11",
+   "type": "stock",
+   "query": "horses grazing",
+   "queries": [
+    "wild horses",
+    "przewalski horse",
+    "steppe",
+    "herd of horses",
+    "horses running",
+    "kazakhstan steppe",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
+   "dur": 6.02,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "They were calmer",
+    "data": {
+     "text": "Calmer, with stronger backs",
+     "sub": "from the Atlantic to Mongolia in a few centuries",
+     "km_label": "km"
+    },
+    "start": 458.179,
+    "end": 461.59
+   },
+   "pick": 119154,
+   "scene": "wild",
+   "n": 10,
+   "start": 455.57,
+   "end": 461.59
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "caucasus mountains",
+   "queries": [
+    "mountain sunset",
+    "rock cliff",
+    "horses",
+    "mountain night stars",
+    "gorge",
+    "mountain gorge"
+   ],
+   "dur": 4.67,
+   "pick": 178262,
+   "scene": "finale",
+   "n": 0,
+   "start": 461.59,
+   "end": 466.26
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "mountain sunset",
+   "queries": [
+    "caucasus mountains",
+    "rock cliff",
+    "horses",
+    "mountain night stars",
+    "gorge",
+    "mountain gorge"
+   ],
+   "dur": 6.11,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The best guess",
+    "data": {
+     "text": "Best guess: Maykop – Novosvobodnaya",
+     "sub": "only one parallel supports it",
+     "km_label": "km"
+    },
+    "start": 466.86,
+    "end": 472.37
+   },
+   "pick": 2266,
+   "scene": "finale",
+   "n": 1,
+   "start": 466.26,
+   "end": 472.37
+  },
+  {
+   "id": "finale-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.11,
+   "source": "commons:File:Zagedan Lakes, Clouds over mountain lake, Caucasus Mountains.jpg",
+   "scene": "finale",
+   "n": 2,
+   "start": 472.37,
+   "end": 478.48,
+   "asset_id": "commons-zagedan-lakes-clouds-over-mountain-lake-caucasus-mountains"
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "horses",
+   "queries": [
+    "caucasus mountains",
+    "mountain sunset",
+    "rock cliff",
+    "mountain night stars",
+    "gorge",
+    "mountain gorge"
+   ],
+   "dur": 6.87,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Even the scientists",
+    "data": {
+     "text": "Wild or tamed?",
+     "sub": "still open",
+     "km_label": "km"
+    },
+    "start": 479.087,
+    "end": 485.35
+   },
+   "pick": 111320,
+   "scene": "finale",
+   "n": 3,
+   "start": 478.48,
+   "end": 485.35
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "mountain night stars",
+   "queries": [
+    "caucasus mountains",
+    "mountain sunset",
+    "rock cliff",
+    "horses",
+    "gorge",
+    "mountain gorge"
+   ],
+   "dur": 6.87,
+   "pick": 42396,
+   "scene": "finale",
+   "n": 4,
+   "start": 485.35,
+   "end": 492.22
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "gorge",
+   "queries": [
+    "caucasus mountains",
+    "mountain sunset",
+    "rock cliff",
+    "horses",
+    "mountain night stars",
+    "mountain gorge"
+   ],
+   "dur": 6.87,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Now the team wants",
+    "data": {
+     "text": "Next: the grotto, nearby rocks",
+     "sub": "and new digital records of the Klady paintings",
+     "km_label": "km"
+    },
+    "start": 493.344,
+    "end": 499.09
+   },
+   "pick": 158088,
+   "scene": "finale",
+   "n": 5,
+   "start": 492.22,
+   "end": 499.09
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "caucasus mountains",
+   "queries": [
+    "mountain sunset",
+    "rock cliff",
+    "horses",
+    "mountain night stars",
+    "gorge",
+    "mountain gorge"
+   ],
+   "dur": 6.87,
+   "pick": 91473,
+   "scene": "finale",
+   "n": 6,
+   "start": 499.09,
+   "end": 505.96
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "mountain sunset",
+   "queries": [
+    "caucasus mountains",
+    "rock cliff",
+    "horses",
+    "mountain night stars",
+    "gorge",
+    "mountain gorge"
+   ],
+   "dur": 6.87,
+   "pick": 260397,
+   "scene": "finale",
+   "n": 7,
+   "start": 505.96,
+   "end": 512.83
+  },
+  {
+   "id": "finale-09",
+   "type": "stock",
+   "query": "rock cliff",
+   "queries": [
+    "caucasus mountains",
+    "mountain sunset",
+    "horses",
+    "mountain night stars",
+    "gorge",
+    "mountain gorge"
+   ],
+   "dur": 6.87,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "What do you think",
+    "data": {
+     "text": "What could the trapezoid be?",
+     "sub": "tell us in the comments",
+     "km_label": "km"
+    },
+    "start": 512.994,
+    "end": 519.7
+   },
+   "pick": 24515,
+   "scene": "finale",
+   "n": 8,
+   "start": 512.83,
+   "end": 519.7
+  },
+  {
+   "id": "finale-10",
+   "type": "stock",
+   "query": "horses",
+   "queries": [
+    "caucasus mountains",
+    "mountain sunset",
+    "rock cliff",
+    "mountain night stars",
+    "gorge",
+    "mountain gorge"
+   ],
+   "dur": 6.89,
+   "pick": 128863,
+   "scene": "finale",
+   "n": 9,
+   "start": 519.7,
+   "end": 526.59
+  }
+ ],
+ "assets": {}
+}
