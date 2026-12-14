@@ -240,7 +240,8 @@
   "rock",
   "art",
   "of",
-  "karakacherkessia",
+  "caricature",
+  "caesia",
   "with",
   "a",
   "grant",
@@ -270,7 +271,7 @@
   "once",
   "described",
   "near",
-  "kyumysh",
+  "kumysh",
   "but",
   "in",
   "one",
@@ -296,7 +297,7 @@
   "the",
   "expedition",
   "umar",
-  "kachkarov",
+  "khachkarov",
   "says",
   "something",
   "surprising",
@@ -341,6 +342,7 @@
   "of",
   "the",
   "rock",
+  "s",
   "surface",
   "for",
   "many",
@@ -401,7 +403,7 @@
   "a",
   "trick",
   "called",
-  "de",
+  "day",
   "correlation",
   "stretch",
   "it",
@@ -512,7 +514,7 @@
   "small",
   "about",
   "21",
-  "centimeters",
+  "cm",
   "long",
   "roughly",
   "8",
@@ -520,7 +522,7 @@
   "and",
   "about",
   "13",
-  "centimeters",
+  "cm",
   "tall",
   "it",
   "is",
@@ -670,7 +672,6 @@
   "does",
   "not",
   "decay",
-  "day",
   "people",
   "ground",
   "it",
@@ -760,9 +761,11 @@
   "them",
   "of",
   "the",
-  "maykop",
+  "make",
+  "up",
   "and",
-  "novosibirsk",
+  "novas",
+  "bodhneya",
   "cultures",
   "these",
   "people",
@@ -773,10 +776,10 @@
   "caucasus",
   "in",
   "the",
-  "fourth",
+  "4th",
   "and",
   "early",
-  "third",
+  "3rd",
   "millennium",
   "before",
   "our",
@@ -807,7 +810,7 @@
   "the",
   "city",
   "of",
-  "maykop",
+  "makop",
   "it",
   "was",
   "about",
@@ -900,7 +903,7 @@
   "the",
   "village",
   "of",
-  "novosvobodnia",
+  "novosibodnaya",
   "for",
   "about",
   "30",
@@ -1002,7 +1005,7 @@
   "middle",
   "of",
   "the",
-  "fourth",
+  "4th",
   "millennium",
   "before",
   "our",
@@ -1101,8 +1104,9 @@
   "their",
   "pottery",
   "there",
+  "were",
   "even",
-  "pins",
+  "pens",
   "with",
   "old",
   "manure",
@@ -1229,16 +1233,17 @@
   "people",
   "of",
   "the",
-  "maykop",
+  "make",
+  "up",
   "and",
-  "novos",
-  "vobodna",
+  "novoslovo",
+  "bodnia",
   "world",
   "roughly",
   "five",
   "to",
-  "6",
-  "000",
+  "six",
+  "thousand",
   "years",
   "ago",
   "but",
@@ -1434,19 +1439,8 @@
    "t": 91.2,
    "op": "replace",
    "expected": "Karachay-Cherkessia Karachay-Cherkessia",
-   "heard": "karakacherkessia",
+   "heard": "caricature caesia",
    "line": "Archaeologists from the Institute of Archaeology of the Russian Academy of Sciences came here with a specific task. They are mapping and documenting all the rock art of Karachay-Cherkessia, with a grant from the Russian Science Foundation.",
-   "flags": [
-    "name"
-   ],
-   "minor": false
-  },
-  {
-   "t": 104.1,
-   "op": "replace",
-   "expected": "Kumysh",
-   "heard": "kyumysh",
-   "line": "They were looking for something else. Medieval engravings, scratched into the rock, which the archaeologist Vladimir Markovin had once described near Kumysh.",
    "flags": [
     "name"
    ],
@@ -1456,7 +1450,7 @@
    "t": 114.0,
    "op": "replace",
    "expected": "Kochkarov",
-   "heard": "kachkarov",
+   "heard": "khachkarov",
    "line": "The head of the expedition, Umar Kochkarov, says something surprising about this region. People have studied its rock paintings for more than a hundred and thirty years. And there is still no detailed timeline of when they were made. So every new site matters.",
    "flags": [
     "name"
@@ -1473,6 +1467,15 @@
    "minor": false
   },
   {
+   "t": 129.3,
+   "op": "insert",
+   "expected": "",
+   "heard": "s",
+   "line": "The team made a three-dimensional model of the rock surface, from many high-resolution photographs. Then they used an experimental method that boosts very faint differences in color.",
+   "flags": [],
+   "minor": false
+  },
+  {
    "t": 130.1,
    "op": "replace",
    "expected": "from",
@@ -1482,7 +1485,7 @@
    "minor": false
   },
   {
-   "t": 148.0,
+   "t": 147.9,
    "op": "delete",
    "expected": "nineteen ninety-six ninety-six",
    "heard": "",
@@ -1491,16 +1494,16 @@
    "minor": false
   },
   {
-   "t": 153.8,
+   "t": 153.7,
    "op": "replace",
    "expected": "decorrelation",
-   "heard": "de correlation",
+   "heard": "day correlation",
    "line": "In nineteen ninety-six, Ronald Alley at NASA's Jet Propulsion Laboratory described a trick called decorrelation stretch. It was used on images from NASA's Terra satellite. It stretches the colors in a picture, so tiny differences become easy to see.",
    "flags": [],
-   "minor": true
+   "minor": false
   },
   {
-   "t": 164.0,
+   "t": 163.7,
    "op": "delete",
    "expected": "two thousand and five",
    "heard": "",
@@ -1529,16 +1532,16 @@
    "minor": false
   },
   {
-   "t": 195.5,
-   "op": "delete",
-   "expected": "twenty-one twenty-one",
-   "heard": "",
+   "t": 196.4,
+   "op": "replace",
+   "expected": "twenty-one twenty-one centimeters",
+   "heard": "cm",
    "line": "It is small. About twenty-one centimeters long, roughly eight inches, and about thirteen centimeters tall. It is painted as one solid silhouette, in profile.",
    "flags": [],
    "minor": false
   },
   {
-   "t": 197.7,
+   "t": 197.6,
    "op": "delete",
    "expected": "eight",
    "heard": "",
@@ -1547,10 +1550,10 @@
    "minor": false
   },
   {
-   "t": 199.2,
-   "op": "delete",
-   "expected": "thirteen",
-   "heard": "",
+   "t": 200.1,
+   "op": "replace",
+   "expected": "thirteen centimeters",
+   "heard": "cm",
    "line": "It is small. About twenty-one centimeters long, roughly eight inches, and about thirteen centimeters tall. It is painted as one solid silhouette, in profile.",
    "flags": [],
    "minor": false
@@ -1561,15 +1564,6 @@
    "expected": "thirty",
    "heard": "",
    "line": "About thirty centimeters to the left, there is a second figure. A trapezoid. It is so badly preserved that nobody can say what it means.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 255.2,
-   "op": "insert",
-   "expected": "",
-   "heard": "day",
-   "line": "It is simply clay colored by hematite, a red mineral that contains iron oxide. It does not wash away easily, and it does not decay. People ground it into powder and mixed it with water, saliva or egg white.",
    "flags": [],
    "minor": false
   },
@@ -1585,7 +1579,7 @@
    "minor": true
   },
   {
-   "t": 269.8,
+   "t": 269.9,
    "op": "delete",
    "expected": "a hundred thousand",
    "heard": "",
@@ -1594,7 +1588,7 @@
    "minor": false
   },
   {
-   "t": 275.5,
+   "t": 275.4,
    "op": "delete",
    "expected": "seventy-three seventy-three thousand",
    "heard": "",
@@ -1603,10 +1597,10 @@
    "minor": false
   },
   {
-   "t": 289.8,
+   "t": 289.1,
    "op": "replace",
-   "expected": "Novosvobodnaya",
-   "heard": "novosibirsk",
+   "expected": "Maykop",
+   "heard": "make up",
    "line": "The researchers have a careful guess. The style reminds them of the Maykop and Novosvobodnaya cultures. These people lived in the North Caucasus in the fourth and early third millennium before our era. The early Bronze Age.",
    "flags": [
     "name"
@@ -1614,7 +1608,36 @@
    "minor": false
   },
   {
-   "t": 302.3,
+   "t": 289.8,
+   "op": "replace",
+   "expected": "Novosvobodnaya",
+   "heard": "novas bodhneya",
+   "line": "The researchers have a careful guess. The style reminds them of the Maykop and Novosvobodnaya cultures. These people lived in the North Caucasus in the fourth and early third millennium before our era. The early Bronze Age.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
+   "t": 294.1,
+   "op": "delete",
+   "expected": "fourth",
+   "heard": "",
+   "line": "The researchers have a careful guess. The style reminds them of the Maykop and Novosvobodnaya cultures. These people lived in the North Caucasus in the fourth and early third millennium before our era. The early Bronze Age.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 295.0,
+   "op": "delete",
+   "expected": "third",
+   "heard": "",
+   "line": "The researchers have a careful guess. The style reminds them of the Maykop and Novosvobodnaya cultures. These people lived in the North Caucasus in the fourth and early third millennium before our era. The early Bronze Age.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 302.4,
    "op": "delete",
    "expected": "eighteen ninety-seven ninety-seven",
    "heard": "",
@@ -1640,6 +1663,17 @@
    "heard": "kergon",
    "line": "They are famous because of one huge burial mound. In eighteen ninety-seven, the archaeologist Nikolay Veselovsky excavated a kurgan near the city of Maykop. It was about ten meters high.",
    "flags": [],
+   "minor": false
+  },
+  {
+   "t": 308.8,
+   "op": "replace",
+   "expected": "Maykop",
+   "heard": "makop",
+   "line": "They are famous because of one huge burial mound. In eighteen ninety-seven, the archaeologist Nikolay Veselovsky excavated a kurgan near the city of Maykop. It was about ten meters high.",
+   "flags": [
+    "name"
+   ],
    "minor": false
   },
   {
@@ -1672,7 +1706,7 @@
    "minor": false
   },
   {
-   "t": 328.1,
+   "t": 328.2,
    "op": "delete",
    "expected": "thirty-one thirty-one hundred",
    "heard": "",
@@ -1692,7 +1726,7 @@
    "minor": false
   },
   {
-   "t": 341.8,
+   "t": 341.7,
    "op": "replace",
    "expected": "Klady",
    "heard": "clady",
@@ -1706,7 +1740,7 @@
    "t": 343.4,
    "op": "replace",
    "expected": "Novosvobodnaya",
-   "heard": "novosvobodnia",
+   "heard": "novosibodnaya",
    "line": "But the most important clue is a tomb not far away, in the republic of Adygea. A place called Klady, near the village of Novosvobodnaya.",
    "flags": [
     "name"
@@ -1714,7 +1748,7 @@
    "minor": false
   },
   {
-   "t": 345.1,
+   "t": 345.0,
    "op": "delete",
    "expected": "thirty",
    "heard": "",
@@ -1728,6 +1762,15 @@
    "expected": "mound number twenty-eight twenty-eight",
    "heard": "mount no",
    "line": "For about thirty years, the archaeologist Alexei Rezepkin excavated the burial mounds there. In one of them, mound number twenty-eight, there was a stone tomb with paintings on its walls.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 382.0,
+   "op": "delete",
+   "expected": "fourth",
+   "heard": "",
+   "line": "Rezepkin dated the oldest painting in these tombs to about the middle of the fourth millennium before our era.",
    "flags": [],
    "minor": false
   },
@@ -1765,7 +1808,7 @@
    "minor": false
   },
   {
-   "t": 407.6,
+   "t": 407.8,
    "op": "delete",
    "expected": "fifty-five fifty-five hundred",
    "heard": "",
@@ -1774,7 +1817,7 @@
    "minor": false
   },
   {
-   "t": 410.1,
+   "t": 410.0,
    "op": "delete",
    "expected": "ninety-five ninety-five percent",
    "heard": "",
@@ -1791,24 +1834,6 @@
    "flags": [
     "name"
    ],
-   "minor": false
-  },
-  {
-   "t": 417.4,
-   "op": "delete",
-   "expected": "were",
-   "heard": "",
-   "line": "For a long time, the oldest evidence of horse taming came from a culture called Botai, in northern Kazakhstan, about fifty-five hundred years ago. More than ninety-five percent of the bones at Botai sites are horse bones. Traces of mare's milk were found in their pottery. There were even pens with old manure in the soil.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 418.0,
-   "op": "replace",
-   "expected": "pens",
-   "heard": "pins",
-   "line": "For a long time, the oldest evidence of horse taming came from a culture called Botai, in northern Kazakhstan, about fifty-five hundred years ago. More than ninety-five percent of the bones at Botai sites are horse bones. Traces of mare's milk were found in their pottery. There were even pens with old manure in the soil.",
-   "flags": [],
    "minor": false
   },
   {
@@ -1870,7 +1895,7 @@
    "minor": false
   },
   {
-   "t": 446.0,
+   "t": 446.1,
    "op": "replace",
    "expected": "steppes",
    "heard": "steps",
@@ -1899,10 +1924,10 @@
    "minor": false
   },
   {
-   "t": 469.2,
+   "t": 468.5,
    "op": "replace",
-   "expected": "Novosvobodnaya",
-   "heard": "novos vobodna",
+   "expected": "Maykop",
+   "heard": "make up",
    "line": "We don't know for sure. The best guess is people of the Maykop and Novosvobodnaya world, roughly five to six thousand years ago. But only one parallel supports it.",
    "flags": [
     "name"
@@ -1910,12 +1935,14 @@
    "minor": false
   },
   {
-   "t": 471.7,
-   "op": "delete",
-   "expected": "six thousand",
-   "heard": "",
+   "t": 469.3,
+   "op": "replace",
+   "expected": "Novosvobodnaya",
+   "heard": "novoslovo bodnia",
    "line": "We don't know for sure. The best guess is people of the Maykop and Novosvobodnaya world, roughly five to six thousand years ago. But only one parallel supports it.",
-   "flags": [],
+   "flags": [
+    "name"
+   ],
    "minor": false
   },
   {

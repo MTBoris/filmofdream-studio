@@ -330,16 +330,22 @@
   },
   {
    "id": "place-06",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "caucasus",
+   "queries": [
+    "caucasus mountains",
+    "mountain river",
+    "elbrus",
+    "mountain valley",
+    "gorge",
+    "mountain gorge"
+   ],
    "dur": 6.0,
-   "source": "commons:File:The Kuban River at the Stone Bridge, Tashkepure.jpg",
-   "caption": "The Kuban · old postcard",
+   "pick": 223244,
    "scene": "place",
    "n": 5,
    "start": 74.39,
-   "end": 80.39,
-   "asset_id": "commons-the-kuban-river-at-the-stone-bridge-tashkepure"
+   "end": 80.39
   },
   {
    "id": "find-01",
@@ -1346,16 +1352,23 @@
   },
   {
    "id": "maykop-05",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "gold",
+   "queries": [
+    "steppe",
+    "grassland hills",
+    "burial mound",
+    "caucasus foothills",
+    "hills",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
    "dur": 6.77,
-   "source": "commons:File:Кромлех кургана 04.JPG",
-   "caption": "an excavated kurgan · stone ring",
+   "pick": 312229,
    "scene": "maykop",
    "n": 4,
    "start": 308.62,
-   "end": 315.39,
-   "asset_id": "commons-04"
+   "end": 315.39
   },
   {
    "id": "maykop-06",
@@ -1454,11 +1467,18 @@
   },
   {
    "id": "klady-02",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "dolmen",
+   "queries": [
+    "stone slabs",
+    "megalith",
+    "ancient stones",
+    "dark cave",
+    "torch light",
+    "caucasus mountains",
+    "mountain gorge"
+   ],
    "dur": 5.48,
-   "source": "commons:File:Dolmen (Steingrab) bei der Staniza Zárskaja, unweit von Maikop, im Gebiet der Tscherkessen.jpg",
-   "caption": "a stone tomb near Maykop · 19th-century drawing",
    "overlay": {
     "template": "lower-third",
     "cue": "A place called Klady",
@@ -1470,11 +1490,11 @@
     "start": 341.036,
     "end": 345.92
    },
+   "pick": 138276,
    "scene": "klady",
    "n": 1,
    "start": 340.44,
-   "end": 345.92,
-   "asset_id": "commons-dolmen-steingrab-bei-der-staniza-z-rskaja-unweit-von-maikop-"
+   "end": 345.92
   },
   {
    "id": "klady-03",
@@ -1512,13 +1532,13 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 5.48,
-   "source": "commons:File:Dolmen (near Kizinka).JPG",
-   "caption": "a stone tomb with a porthole · Western Caucasus",
+   "source": "commons:File:Dolmen (Steingrab) bei der Staniza Zárskaja, unweit von Maikop, im Gebiet der Tscherkessen.jpg",
+   "caption": "a stone tomb near Maykop · 19th-century drawing",
    "scene": "klady",
    "n": 3,
    "start": 351.4,
    "end": 356.88,
-   "asset_id": "commons-dolmen-near-kizinka"
+   "asset_id": "commons-dolmen-steingrab-bei-der-staniza-z-rskaja-unweit-von-maikop-"
   },
   {
    "id": "klady-05",
@@ -1619,23 +1639,16 @@
   },
   {
    "id": "klady-09",
-   "type": "stock",
-   "query": "megalith",
-   "queries": [
-    "stone slabs",
-    "dolmen",
-    "ancient stones",
-    "dark cave",
-    "torch light",
-    "caucasus mountains",
-    "mountain gorge"
-   ],
+   "type": "external-image",
+   "motion": "push-in",
    "dur": 5.8,
-   "pick": 152140,
+   "source": "commons:File:Dolmen (near Kizinka).JPG",
+   "caption": "a stone tomb with a porthole · Western Caucasus",
    "scene": "klady",
    "n": 8,
    "start": 379.12,
-   "end": 384.92
+   "end": 384.92,
+   "asset_id": "commons-dolmen-near-kizinka"
   },
   {
    "id": "klady-10",
