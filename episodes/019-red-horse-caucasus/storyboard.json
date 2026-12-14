@@ -310,10 +310,15 @@
     {
      "id": "find-02",
      "type": "stock",
-     "query": "cliff face",
+     "query": "granite rock",
      "queries": [
-      "rock wall",
-      "mountain cliff"
+      "rock shelter",
+      "cave entrance",
+      "mountain rocks",
+      "stone texture",
+      "moss rock",
+      "caucasus mountains",
+      "mountain gorge"
      ],
      "dur": 5.28,
      "overlay": {
@@ -323,7 +328,8 @@
        "text": "Mapping all rock art",
        "sub": "of Karachay-Cherkessia · Russian Science Foundation grant"
       }
-     }
+     },
+     "pick": "pix:86733"
     },
     {
      "id": "find-03",
@@ -352,10 +358,15 @@
     {
      "id": "find-05",
      "type": "stock",
-     "query": "rock wall texture",
+     "query": "stone texture",
      "queries": [
-      "cliff closeup",
-      "granite wall"
+      "rock shelter",
+      "granite rock",
+      "cave entrance",
+      "mountain rocks",
+      "moss rock",
+      "caucasus mountains",
+      "mountain gorge"
      ],
      "dur": 4.37,
      "overlay": {
@@ -365,7 +376,8 @@
        "text": "Looking for medieval engravings",
        "sub": "described by Vladimir Markovin"
       }
-     }
+     },
+     "pick": "pix:13252"
     },
     {
      "id": "find-06",
@@ -474,10 +486,15 @@
     {
      "id": "enhance-01",
      "type": "stock",
-     "query": "rock surface",
+     "query": "rock texture",
      "queries": [
-      "stone surface closeup",
-      "lichen rock"
+      "stone macro",
+      "satellite earth",
+      "mars",
+      "stars night sky",
+      "red rock",
+      "caucasus mountains",
+      "mountain gorge"
      ],
      "dur": 6.06,
      "overlay": {
@@ -487,17 +504,24 @@
        "text": "3D photogrammetric model",
        "sub": "+ boosting faint color differences"
       }
-     }
+     },
+     "pick": "pix:132006"
     },
     {
      "id": "enhance-02",
      "type": "stock",
-     "query": "rock closeup",
+     "query": "stone macro",
      "queries": [
-      "stone detail",
-      "granite closeup"
+      "rock texture",
+      "satellite earth",
+      "mars",
+      "stars night sky",
+      "red rock",
+      "caucasus mountains",
+      "mountain gorge"
      ],
-     "dur": 6.06
+     "dur": 6.06,
+     "pick": "pix:124832"
     },
     {
      "id": "enhance-03",
@@ -521,15 +545,20 @@
        "sub": "the general idea has a history"
       }
      },
-     "pick": "pix:238"
+     "pick": "pix:26967"
     },
     {
      "id": "enhance-04",
      "type": "stock",
-     "query": "earth from space",
+     "query": "mars",
      "queries": [
-      "planet earth orbit",
-      "earth rotation"
+      "rock texture",
+      "stone macro",
+      "satellite earth",
+      "stars night sky",
+      "red rock",
+      "caucasus mountains",
+      "mountain gorge"
      ],
      "dur": 5.6,
      "overlay": {
@@ -542,17 +571,24 @@
        "note": "Ronald Alley · NASA JPL",
        "group": false
       }
-     }
+     },
+     "pick": "pix:238"
     },
     {
      "id": "enhance-05",
      "type": "stock",
-     "query": "satellite view",
+     "query": "stars night sky",
      "queries": [
-      "aerial desert",
-      "earth from space clouds"
+      "rock texture",
+      "stone macro",
+      "satellite earth",
+      "mars",
+      "red rock",
+      "caucasus mountains",
+      "mountain gorge"
      ],
-     "dur": 5.08
+     "dur": 5.08,
+     "pick": "pix:128158"
     },
     {
      "id": "enhance-06",
@@ -621,12 +657,18 @@
     {
      "id": "enhance-10",
      "type": "stock",
-     "query": "red desert rocks",
+     "query": "mars",
      "queries": [
-      "desert canyon",
-      "rocky desert"
+      "rock texture",
+      "stone macro",
+      "satellite earth",
+      "stars night sky",
+      "red rock",
+      "caucasus mountains",
+      "mountain gorge"
      ],
-     "dur": 5.08
+     "dur": 5.08,
+     "pick": "pix:76819"
     },
     {
      "id": "enhance-11",
@@ -702,12 +744,18 @@
     {
      "id": "horse-03",
      "type": "stock",
-     "query": "rock wall shadow",
+     "query": "stone wall",
      "queries": [
-      "cliff shadow",
-      "stone cliff"
+      "granite rock",
+      "rock overhang",
+      "horse silhouette",
+      "horse profile",
+      "cave",
+      "caucasus mountains",
+      "mountain gorge"
      ],
-     "dur": 4.78
+     "dur": 4.78,
+     "pick": "pix:110621"
     },
     {
      "id": "horse-04",
@@ -736,12 +784,18 @@
     {
      "id": "horse-05",
      "type": "stock",
-     "query": "horse grazing",
+     "query": "horse profile",
      "queries": [
-      "horse side view",
-      "brown horse meadow"
+      "granite rock",
+      "rock overhang",
+      "stone wall",
+      "horse silhouette",
+      "cave",
+      "caucasus mountains",
+      "mountain gorge"
      ],
-     "dur": 5.77
+     "dur": 5.77,
+     "pick": "pix:131227"
     },
     {
      "id": "horse-06",
@@ -810,10 +864,15 @@
     {
      "id": "horse-09",
      "type": "stock",
-     "query": "rain on rocks",
+     "query": "stone wall",
      "queries": [
-      "rock overhang rain",
-      "cliff rain"
+      "granite rock",
+      "rock overhang",
+      "horse silhouette",
+      "horse profile",
+      "cave",
+      "caucasus mountains",
+      "mountain gorge"
      ],
      "dur": "rest",
      "overlay": {
@@ -823,7 +882,8 @@
        "text": "The overhang works like a roof",
        "sub": "no rain, almost no sun"
       }
-     }
+     },
+     "pick": "pix:279683"
     }
    ]
   },
@@ -834,12 +894,18 @@
     {
      "id": "ochre-01",
      "type": "stock",
-     "query": "red earth",
+     "query": "red clay",
      "queries": [
       "red soil",
-      "red dirt"
+      "red rock",
+      "pigment powder",
+      "red sand",
+      "cave",
+      "caucasus mountains",
+      "mountain gorge"
      ],
-     "dur": 5.52
+     "dur": 5.52,
+     "pick": "pix:213836"
     },
     {
      "id": "ochre-02",
@@ -867,10 +933,15 @@
     {
      "id": "ochre-04",
      "type": "stock",
-     "query": "coastal cave",
+     "query": "pigment powder",
      "queries": [
-      "sea cave",
-      "cave by the sea"
+      "red clay",
+      "red soil",
+      "red rock",
+      "red sand",
+      "cave",
+      "caucasus mountains",
+      "mountain gorge"
      ],
      "dur": 7.47,
      "overlay": {
@@ -880,7 +951,8 @@
        "text": "Blombos Cave, South Africa",
        "sub": "paint kit in an abalone shell · ≈ 100,000 years"
       }
-     }
+     },
+     "pick": "pix:61941"
     },
     {
      "id": "ochre-05",
@@ -1144,10 +1216,15 @@
     {
      "id": "klady-05",
      "type": "stock",
-     "query": "cave wall",
+     "query": "dark cave",
      "queries": [
-      "dark cave",
-      "cave interior"
+      "stone slabs",
+      "dolmen",
+      "megalith",
+      "ancient stones",
+      "torch light",
+      "caucasus mountains",
+      "mountain gorge"
      ],
      "dur": 5.48,
      "overlay": {
@@ -1157,7 +1234,8 @@
        "text": "Only two colors",
        "sub": "black and ochre red"
       }
-     }
+     },
+     "pick": "pix:358558"
     },
     {
      "id": "klady-06",
@@ -1188,10 +1266,15 @@
     {
      "id": "klady-08",
      "type": "stock",
-     "query": "horses running herd",
+     "query": "dolmen",
      "queries": [
-      "herd galloping",
-      "horses galloping"
+      "stone slabs",
+      "megalith",
+      "ancient stones",
+      "dark cave",
+      "torch light",
+      "caucasus mountains",
+      "mountain gorge"
      ],
      "dur": 5.8,
      "overlay": {
@@ -1201,25 +1284,37 @@
        "text": "Horses running counterclockwise",
        "sub": "around a figure without a face"
       }
-     }
+     },
+     "pick": "pix:386663"
     },
     {
      "id": "klady-09",
      "type": "stock",
-     "query": "stone slab",
+     "query": "megalith",
      "queries": [
-      "old stones moss",
-      "ancient stone"
+      "stone slabs",
+      "dolmen",
+      "ancient stones",
+      "dark cave",
+      "torch light",
+      "caucasus mountains",
+      "mountain gorge"
      ],
-     "dur": 5.8
+     "dur": 5.8,
+     "pick": "pix:152140"
     },
     {
      "id": "klady-10",
      "type": "stock",
-     "query": "caucasus mountains",
+     "query": "ancient stones",
      "queries": [
-      "mountain ridge clouds",
-      "mountain valley"
+      "stone slabs",
+      "dolmen",
+      "megalith",
+      "dark cave",
+      "torch light",
+      "caucasus mountains",
+      "mountain gorge"
      ],
      "dur": 5.8,
      "overlay": {
@@ -1229,17 +1324,24 @@
        "text": "Closest match to the Andrikota horse",
        "sub": "but one parallel is not enough"
       }
-     }
+     },
+     "pick": "pix:105801"
     },
     {
      "id": "klady-11",
      "type": "stock",
-     "query": "mountain gorge mist",
+     "query": "dark cave",
      "queries": [
-      "foggy mountains",
-      "misty valley"
+      "stone slabs",
+      "dolmen",
+      "megalith",
+      "ancient stones",
+      "torch light",
+      "caucasus mountains",
+      "mountain gorge"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:47604"
     }
    ]
   },
