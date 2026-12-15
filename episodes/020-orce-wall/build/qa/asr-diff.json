@@ -507,7 +507,7 @@
   "hill",
   "was",
   "famous",
-  "lawn",
+  "long",
   "before",
   "the",
   "new",
@@ -681,7 +681,7 @@
   "centuries",
   "the",
   "local",
-  "jean",
+  "gene",
   "pool",
   "changed",
   "almost",
@@ -722,7 +722,9 @@
   "buttons",
   "were",
   "attached",
+  "to",
   "clothing",
+  "in",
   "in",
   "2018",
   "a",
@@ -790,7 +792,7 @@
   "years",
   "ago",
   "and",
-  "orse",
+  "horse",
   "is",
   "not",
   "alone",
@@ -1502,7 +1504,7 @@
    "minor": false
   },
   {
-   "t": 102.0,
+   "t": 102.1,
    "op": "delete",
    "expected": "three",
    "heard": "",
@@ -1582,15 +1584,6 @@
    "minor": false
   },
   {
-   "t": 191.6,
-   "op": "replace",
-   "expected": "long",
-   "heard": "lawn",
-   "line": "But this hill was famous long before the new wall. Because of its pottery.",
-   "flags": [],
-   "minor": false
-  },
-  {
    "t": 207.5,
    "op": "delete",
    "expected": "nineteen-oh-four nineteen-oh-four nineteen-oh-four",
@@ -1611,7 +1604,7 @@
    "minor": false
   },
   {
-   "t": 213.6,
+   "t": 213.7,
    "op": "replace",
    "expected": "twenty-eight twenty-eight hundred B C",
    "heard": "bc",
@@ -1631,15 +1624,6 @@
    "minor": false
   },
   {
-   "t": 256.3,
-   "op": "replace",
-   "expected": "gene",
-   "heard": "jean",
-   "line": "But in Britain, the Beaker style arrived together with new people. Within a few centuries, the local gene pool changed almost completely.",
-   "flags": [],
-   "minor": false
-  },
-  {
    "t": 261.3,
    "op": "replace",
    "expected": "Orce",
@@ -1651,7 +1635,7 @@
    "minor": false
   },
   {
-   "t": 264.6,
+   "t": 264.4,
    "op": "delete",
    "expected": "nineteen sixty-three sixty-three",
    "heard": "",
@@ -1660,7 +1644,7 @@
    "minor": false
   },
   {
-   "t": 265.8,
+   "t": 265.9,
    "op": "delete",
    "expected": "nineteen seventy",
    "heard": "",
@@ -1687,19 +1671,10 @@
    "minor": false
   },
   {
-   "t": 275.8,
-   "op": "delete",
-   "expected": "to",
-   "heard": "",
-   "line": "In the old excavations, from nineteen sixty-three to nineteen seventy, archaeologists found thirty-one small ivory objects on this hill. Pendants, and buttons. Signs of wear suggest the buttons were attached to clothing.",
-   "flags": [],
-   "minor": false
-  },
-  {
    "t": 277.2,
-   "op": "delete",
+   "op": "replace",
    "expected": "twenty eighteen",
-   "heard": "",
+   "heard": "in",
    "line": "In twenty eighteen, a team from Granada and Gothenburg looked at where this ivory came from. Some of it was hippopotamus ivory, used from the very beginning of the settlement. A few pieces came from whales and wild boars.",
    "flags": [],
    "minor": false
@@ -1716,7 +1691,7 @@
    "minor": false
   },
   {
-   "t": 299.7,
+   "t": 299.6,
    "op": "replace",
    "expected": "Granada",
    "heard": "grenada",
@@ -1736,10 +1711,10 @@
    "minor": false
   },
   {
-   "t": 303.6,
+   "t": 303.7,
    "op": "replace",
    "expected": "Orce",
-   "heard": "orse",
+   "heard": "horse",
    "line": "And Orce is not alone. Asian elephant ivory has turned up at other Copper Age sites in southern Spain too, like Los Millares.",
    "flags": [
     "name"
