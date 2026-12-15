@@ -1,4 +1,44 @@
-# HANDOFF — Film of Dream (state on 2026-12-14, late evening)
+# HANDOFF — Film of Dream (state on 2026-12-15, night)
+
+## Episode 020 «The 4,500-year-old wall of Orce» — uploaded UNLISTED (scheduled run, 2026-12-15)
+**Кратко для Бориса (по-русски):**
+- **020 — «Archaeologists Uncovered a 4,500-Year-Old Wall in Spain. Someone Had Built a House Against It»** — https://youtu.be/Ay2ClT4LBdg
+  (unlisted, категория 24, обложка стоит — проверено yt-check и логом загрузки). Длина **8:45**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2026-12-23, 14:00 UTC** — следующий свободный день (yt-check 2026-12-15: 017-en 12-19, 009-en 12-20,
+  018 12-21 запланированы; 019 пока unlisted без даты — по плану 12-22).
+- Тема: в Орсе (нагорье Гранады, Андалусия) Университет Гранады после 20+ лет перерыва раскопал на холме Серро-де-ла-Вирхен
+  45+ м доисторической стены (≈ 4500 лет, до 3 м высотой) и впервые — бронзовую хижину ≈ 4000 лет, пристроенную снаружи к стене
+  (зернотёрки, керамика, 5 ткацких грузил). Источник — **испанский**, свежий (УГР / Nova Ciencia, EFE, Andalucía Información —
+  15.12.2026). Вокруг: колоколовидные кубки и ДНК 2018, слоновая кость азиатских и африканских слонов и бегемотов (Pau et al. 2018),
+  культура Эль-Аргар, «человек из Орсе» 1983 (оказался лошадью) и зуб из Барранко-Леон 1,4 млн лет.
+  Настроение: удивительное (после загадочного 019). Детские захоронения из пресс-релиза в тексте не упоминаются.
+- **YouTube проверен** (yt-search run 49633972274): на английском — ни одного видео о находке; на испанском — только Short 1:31
+  и ролик Palarq 0:57 (2024, о прошлой кампании). Отброшенные темы — в `script.md`.
+- **Фото раскопок УГР не под свободной лицензией** — самой стены и хижины в кадре нет; вместо них реконструкции (с надписью
+  RECONSTRUCTION), фото Лос-Мильяреса с подписью «not Orce», пейзажи нагорья Гранады.
+- **Реконструкции Omni Flash: 3 клипа = $1.47** (поселение ≈ 2500 до н. э., хижина у стены, озеро с бегемотами 1,4 млн лет назад;
+  все с первого раза). **Декабрь: $11.20 из $30.** `containsSyntheticMedia: true`, в описании строка про ИИ.
+- Мелочи, на которые стоит глянуть: 1:58–2:02 розовые бедленды (Кения, без подписи) под «≈ 2000 BC»; лошади Пржевальского и пони
+  (6:32–6:40) под «A young horse?» — это про ошибку с черепом, не про Орсе; фото бегемота из музея Орсе с испанской табличкой (7:14);
+  слоны и бегемоты — африканские/азиатские из стока; счётчики «43+», «≈ 0», «782+», «852» показывают промежуточные числа при анимации;
+  некоторые финальные кадры (8:02–8:30) — луга/дубы не из Андалусии.
+  Произношение (ASR, послушать): Orce → «orse/ors» (так и надо — «ОР-се»; Andrew местами говорит по-английски «орс»), Gibert →
+  «gibbard» (6:22), Venta Micena → «ventimicena», Argaric → «argeric», Abercromby → «abercrombie» (так и произносится).
+
+**Details (Claude Code):**
+- Folder `episodes/020-orce-wall` (`"language": "en"`, en-US-AndrewNeural, 1398 words). Subscribe #1: word «subscribe» at 0:39,
+  #2 at 8:39. Uploaded by `upload-built.yml` (run 49669096700) from the reviewed build run **49663044262**.
+- Pictures: 23 Commons photos (Altiplano de Granada, Orce ×2, La Sagra ×2, Los Millares ×5, quern, loom weight, esparto ×2,
+  Bell Beakers in Berlin ×2, Tagus estuary, Bell Beaker map (CC0), Guadix, Baza, giant deer, Oldowan chopper, Hippopotamus antiquus
+  (Orce museum), Homotherium), 65 Pixabay clips (new stock profile `iberia-prehistory`), 3 Omni clips, 2 code maps, English overlays.
+  Refused by the face detector (false hits): NM Prague loom weights, Purullena badland, Oldowan toolkit, Orce hippo photo 01,
+  Sierra de La Sagra, saddle quern 2 — replaced; faces_ok not used.
+- Builds: 1 (49644962541) rendered, stopped at `fill_meta`: a Commons author string «… (España) —> Locutus Borg» put «>» into the
+  description → PR #237 (credits get → ‹ ›, test). Review 1 → PR #238 (building facade, cows under the euro fact, highway in the Baza
+  photo, green Asturian forests in the «future» scene). Build 2a stopped on Pixabay HTTP 429, 2b on a 4:3 clip (PR #239). Build 2
+  (49656814853) review → PR #240 (cyan-sky aerial, Ronda cliff with a hotel). Build 3 reviewed (all 9 frame sheets, every 2 s): no
+  Cyrillic, no people or faces, no logos, no graves/bones of people, no weapons.
+
 
 ## Episode 019 «The red horse of Andrikota» — uploaded UNLISTED (scheduled run, 2026-12-14)
 **Кратко для Бориса (по-русски):**
