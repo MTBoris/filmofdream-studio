@@ -1,0 +1,2220 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.1,
+   "source": "commons:File:Altiplano de Granada.jpg",
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 5.1,
+   "asset_id": "commons-altiplano-de-granada"
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "stone wall",
+   "queries": [
+    "dry hills spain",
+    "ancient stone wall",
+    "ruins stone",
+    "andalusia hills",
+    "badlands",
+    "dry hills"
+   ],
+   "dur": 5.1,
+   "pick": 32978,
+   "scene": "hook",
+   "n": 1,
+   "start": 5.1,
+   "end": 10.2
+  },
+  {
+   "id": "hook-03",
+   "type": "stock",
+   "query": "ancient stone wall",
+   "queries": [
+    "dry hills spain",
+    "stone wall",
+    "ruins stone",
+    "andalusia hills",
+    "badlands",
+    "dry hills"
+   ],
+   "dur": 5.1,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "more than forty-five meters",
+    "data": {
+     "value": "45+",
+     "label": "of prehistoric wall",
+     "unit": "m",
+     "note": "≈ 4,500 years old · almost 3 m high",
+     "km_label": "km"
+    },
+    "start": 10.656,
+    "end": 15.3
+   },
+   "pick": 33068,
+   "scene": "hook",
+   "n": 2,
+   "start": 10.2,
+   "end": 15.3
+  },
+  {
+   "id": "hook-04",
+   "type": "stock",
+   "query": "ruins stone",
+   "queries": [
+    "dry hills spain",
+    "stone wall",
+    "ancient stone wall",
+    "andalusia hills",
+    "badlands",
+    "dry hills"
+   ],
+   "dur": 5.1,
+   "pick": 87419,
+   "scene": "hook",
+   "n": 3,
+   "start": 15.3,
+   "end": 20.4
+  },
+  {
+   "id": "hook-05",
+   "type": "stock",
+   "query": "andalusia hills",
+   "queries": [
+    "dry hills spain",
+    "stone wall",
+    "ancient stone wall",
+    "ruins stone",
+    "badlands",
+    "dry hills"
+   ],
+   "dur": 5.08,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "someone built a house",
+    "data": {
+     "text": "A house against the outside",
+     "sub": "≈ 4,000 years ago",
+     "km_label": "km"
+    },
+    "start": 21.396,
+    "end": 25.48
+   },
+   "pick": 266152,
+   "scene": "hook",
+   "n": 4,
+   "start": 20.4,
+   "end": 25.48
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "hills sunset",
+   "queries": [
+    "dry landscape",
+    "stone wall sunset",
+    "valley spain",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.98,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Why would anyone",
+    "data": {
+     "text": "Why live outside the wall?",
+     "sub": "and why keep coming back to this hill?",
+     "km_label": "km"
+    },
+    "start": 25.507,
+    "end": 32.46
+   },
+   "pick": 309587,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 25.48,
+   "end": 32.46
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "dry landscape",
+   "queries": [
+    "hills sunset",
+    "stone wall sunset",
+    "valley spain",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.98,
+   "pick": 89835,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 32.46,
+   "end": 39.44
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "stone wall sunset",
+   "queries": [
+    "hills sunset",
+    "dry landscape",
+    "valley spain",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.99,
+   "pick": 203712,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 39.44,
+   "end": 46.43
+  },
+  {
+   "id": "place-01",
+   "type": "stock",
+   "query": "andalusia landscape",
+   "queries": [
+    "granada mountains",
+    "dry hills",
+    "badlands spain",
+    "plateau",
+    "olive trees hills",
+    "river valley",
+    "stone wall"
+   ],
+   "dur": 4.88,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "The town is called Orce",
+    "data": {
+     "title": "Southern Spain",
+     "center": [
+      37.6,
+      -3.3
+     ],
+     "span_km": 420,
+     "borders": true,
+     "marker": {
+      "lat": 37.72,
+      "lon": -2.48,
+      "label": "Orce"
+     },
+     "points": [
+      {
+       "lat": 37.18,
+       "lon": -3.6,
+       "label": "Granada"
+      },
+      {
+       "lat": 36.84,
+       "lon": -2.46,
+       "label": "Almería"
+      },
+      {
+       "lat": 37.06,
+       "lon": -2.52,
+       "label": "Los Millares"
+      },
+      {
+       "lat": 37.24,
+       "lon": -1.92,
+       "label": "El Argar"
+      }
+     ],
+     "areas": [
+      {
+       "lat": 36.3,
+       "lon": -2.6,
+       "label": "MEDITERRANEAN SEA"
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 46.467,
+    "end": 51.31
+   },
+   "pick": 156618,
+   "scene": "place",
+   "n": 0,
+   "start": 46.43,
+   "end": 51.31
+  },
+  {
+   "id": "place-02",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 4.88,
+   "source": "commons:File:View over Rooftops of Orce, Spain - panoramio.jpg",
+   "caption": "Orce today",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "more than nine hundred meters",
+    "data": {
+     "text": "Orce · Granada highlands",
+     "sub": "> 900 m above sea level · ≈ 1,100 people",
+     "km_label": "km"
+    },
+    "start": 51.664,
+    "end": 56.19
+   },
+   "scene": "place",
+   "n": 1,
+   "start": 51.31,
+   "end": 56.19,
+   "asset_id": "commons-view-over-rooftops-of-orce-spain-panoramio"
+  },
+  {
+   "id": "place-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.88,
+   "source": "commons:File:PANORAMICA DE ORCE - panoramio.jpg",
+   "caption": "Orce, Granada highlands",
+   "scene": "place",
+   "n": 2,
+   "start": 56.19,
+   "end": 61.07,
+   "asset_id": "commons-panoramica-de-orce-panoramio"
+  },
+  {
+   "id": "place-04",
+   "type": "stock",
+   "query": "badlands spain",
+   "queries": [
+    "andalusia landscape",
+    "granada mountains",
+    "dry hills",
+    "plateau",
+    "olive trees hills",
+    "river valley",
+    "stone wall"
+   ],
+   "dur": 4.88,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Its name is Cerro de la Virgen",
+    "data": {
+     "text": "Cerro de la Virgen",
+     "sub": "“the Hill of the Virgin” · above the Orce River valley",
+     "km_label": "km"
+    },
+    "start": 62.936,
+    "end": 65.95
+   },
+   "pick": 207703,
+   "scene": "place",
+   "n": 3,
+   "start": 61.07,
+   "end": 65.95
+  },
+  {
+   "id": "place-05",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 3.4,
+   "source": "commons:File:La Sagra (5312884313).jpg",
+   "caption": "Granada highlands · La Sagra mountain",
+   "scene": "place",
+   "n": 4,
+   "start": 65.95,
+   "end": 69.35,
+   "asset_id": "commons-la-sagra-5312884313"
+  },
+  {
+   "id": "place-06",
+   "type": "stock",
+   "query": "olive trees hills",
+   "queries": [
+    "andalusia landscape",
+    "granada mountains",
+    "dry hills",
+    "badlands spain",
+    "plateau",
+    "river valley",
+    "stone wall"
+   ],
+   "dur": 4.73,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "in nineteen sixty-one",
+    "data": {
+     "text": "Site found in 1961",
+     "sub": "today a protected heritage site",
+     "km_label": "km"
+    },
+    "start": 69.932,
+    "end": 74.08
+   },
+   "pick": 298218,
+   "scene": "place",
+   "n": 5,
+   "start": 69.35,
+   "end": 74.08
+  },
+  {
+   "id": "place-07",
+   "type": "stock",
+   "query": "river valley",
+   "queries": [
+    "andalusia landscape",
+    "granada mountains",
+    "dry hills",
+    "badlands spain",
+    "plateau",
+    "olive trees hills",
+    "stone wall"
+   ],
+   "dur": 4.72,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "for more than twenty years",
+    "data": {
+     "text": "20+ years",
+     "sub": "without a dig",
+     "km_label": "km"
+    },
+    "start": 74.845,
+    "end": 78.8
+   },
+   "pick": 72596,
+   "scene": "place",
+   "n": 6,
+   "start": 74.08,
+   "end": 78.8
+  },
+  {
+   "id": "dig-01",
+   "type": "stock",
+   "query": "archaeology excavation",
+   "queries": [
+    "archaeological dig",
+    "trowel soil",
+    "stone wall",
+    "ancient ruins stones",
+    "dry stone wall",
+    "dry hills"
+   ],
+   "dur": 6.92,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "University of Granada",
+    "data": {
+     "text": "University of Granada",
+     "sub": "Julián Martínez · Juan Antonio Cámara · since October 2026",
+     "km_label": "km"
+    },
+    "start": 80.451,
+    "end": 85.72
+   },
+   "pick": 66272,
+   "scene": "dig",
+   "n": 0,
+   "start": 78.8,
+   "end": 85.72
+  },
+  {
+   "id": "dig-02",
+   "type": "stock",
+   "query": "archaeological dig",
+   "queries": [
+    "archaeology excavation",
+    "trowel soil",
+    "stone wall",
+    "ancient ruins stones",
+    "dry stone wall",
+    "dry hills"
+   ],
+   "dur": 6.92,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "nearly one million euros",
+    "data": {
+     "value": "≈ 1",
+     "label": "million euros",
+     "unit": "",
+     "note": "Spain's Ministry of Culture · 2026/27",
+     "km_label": "km"
+    },
+    "start": 89.641,
+    "end": 92.64
+   },
+   "pick": 225519,
+   "scene": "dig",
+   "n": 1,
+   "start": 85.72,
+   "end": 92.64
+  },
+  {
+   "id": "dig-03",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 4.06,
+   "source": "commons:File:Enclave Arqueológico de Los Millares. Barbacana..jpg",
+   "caption": "Copper Age walls at Los Millares, Almería · not Orce",
+   "scene": "dig",
+   "n": 2,
+   "start": 92.64,
+   "end": 96.7,
+   "asset_id": "commons-enclave-arqueol-gico-de-los-millares-barbacana"
+  },
+  {
+   "id": "dig-04",
+   "type": "stock",
+   "query": "stone wall",
+   "queries": [
+    "archaeology excavation",
+    "archaeological dig",
+    "trowel soil",
+    "ancient ruins stones",
+    "dry stone wall",
+    "dry hills"
+   ],
+   "dur": 6.72,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "More than forty-five meters",
+    "data": {
+     "value": "45+",
+     "label": "of wall",
+     "unit": "m",
+     "note": "main face almost 3 m high",
+     "km_label": "km"
+    },
+    "start": 97.304,
+    "end": 103.42
+   },
+   "pick": 164232,
+   "scene": "dig",
+   "n": 3,
+   "start": 96.7,
+   "end": 103.42
+  },
+  {
+   "id": "dig-05",
+   "type": "stock",
+   "query": "ancient ruins stones",
+   "queries": [
+    "archaeology excavation",
+    "archaeological dig",
+    "trowel soil",
+    "stone wall",
+    "dry stone wall",
+    "dry hills"
+   ],
+   "dur": 6.72,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "first built between",
+    "data": {
+     "text": "2550–2500 BC",
+     "sub": "the wall is built",
+     "km_label": "km"
+    },
+    "start": 106.46,
+    "end": 110.14
+   },
+   "pick": 131293,
+   "scene": "dig",
+   "n": 4,
+   "start": 103.42,
+   "end": 110.14
+  },
+  {
+   "id": "dig-06",
+   "type": "video",
+   "source": "veo:orce_settlement",
+   "dur": 6.72,
+   "veo": {
+    "prompt": "Copper Age hilltop settlement in dry southern Spain, about 2500 BC: a thick dry-stone wall with round bastions on a natural spur above a river valley, small round huts with adobe walls and reed roofs behind it, thin smoke from one hearth, dry hills and distant mountains, golden morning light, no people, no text, no logos, documentary style, slow aerial drift",
+    "seconds": 7
+   },
+   "overlay": {
+    "template": "lower-third",
+    "cue": "rebuilt around",
+    "data": {
+     "text": "≈ 2200 BC",
+     "sub": "rebuilt · the Bronze Age begins",
+     "km_label": "km"
+    },
+    "start": 112.74,
+    "end": 116.86
+   },
+   "scene": "dig",
+   "n": 5,
+   "start": 110.14,
+   "end": 116.86,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "dig-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.72,
+   "source": "commons:File:Los Millares (29256009570).jpg",
+   "caption": "Los Millares, a Copper Age site in Almería",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "changed once more",
+    "data": {
+     "text": "≈ 2000 BC",
+     "sub": "changed again · a new culture arrives",
+     "km_label": "km"
+    },
+    "start": 117.569,
+    "end": 123.58
+   },
+   "scene": "dig",
+   "n": 6,
+   "start": 116.86,
+   "end": 123.58,
+   "asset_id": "commons-los-millares-29256009570"
+  },
+  {
+   "id": "house-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.64,
+   "source": "commons:File:Los Millares. Cabaña excavada al interior de la Línea II.jpg",
+   "caption": "a Copper Age hut at Los Millares · not Orce",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "simple hut on the south side",
+    "data": {
+     "text": "A simple hut",
+     "sub": "outside the wall · south side · ≈ 4,000 years",
+     "km_label": "km"
+    },
+    "start": 125.814,
+    "end": 130.22
+   },
+   "scene": "house",
+   "n": 0,
+   "start": 123.58,
+   "end": 130.22,
+   "asset_id": "commons-los-millares-caba-a-excavada-al-interior-de-la-l-nea-ii"
+  },
+  {
+   "id": "house-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.65,
+   "source": "commons:File:Saddle Quern and Rubbing Stone.jpg",
+   "caption": "a prehistoric hand mill · museum, not from Orce",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "hand mills and grinding stones",
+    "data": {
+     "text": "Hand mills · grinding stones",
+     "sub": "for grain",
+     "km_label": "km"
+    },
+    "start": 133.566,
+    "end": 136.87
+   },
+   "scene": "house",
+   "n": 1,
+   "start": 130.22,
+   "end": 136.87,
+   "asset_id": "commons-saddle-quern-and-rubbing-stone"
+  },
+  {
+   "id": "house-03",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.64,
+   "source": "commons:File:Neolithic, Loomweight (FindID 514865).jpg",
+   "caption": "a prehistoric loom weight · not from Orce",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "five loom weights",
+    "data": {
+     "value": "5",
+     "label": "loom weights",
+     "unit": "",
+     "note": "+ pottery",
+     "km_label": "km"
+    },
+    "start": 139.487,
+    "end": 143.51
+   },
+   "scene": "house",
+   "n": 2,
+   "start": 136.87,
+   "end": 143.51,
+   "asset_id": "commons-neolithic-loomweight-findid-514865"
+  },
+  {
+   "id": "house-04",
+   "type": "stock",
+   "query": "wheat grain",
+   "queries": [
+    "stone hut",
+    "millstone",
+    "grinding grain",
+    "clay pottery",
+    "loom weaving",
+    "weaving threads",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.65,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "first Bronze Age home",
+    "data": {
+     "text": "First Bronze Age home at the site",
+     "sub": "1960s–70s digs: graves, but no houses",
+     "km_label": "km"
+    },
+    "start": 145.586,
+    "end": 150.16
+   },
+   "pick": 17285,
+   "scene": "house",
+   "n": 3,
+   "start": 143.51,
+   "end": 150.16
+  },
+  {
+   "id": "house-05",
+   "type": "video",
+   "source": "veo:orce_hut",
+   "dur": 6.65,
+   "veo": {
+    "prompt": "Bronze Age, about 2000 BC, a small hut of stones and mud leaning against the outside of a massive dry-stone wall on a dry hillside in southern Spain; in front of it a flat stone hand mill with grain, clay pots and a simple upright loom with clay weights hanging from the threads, warm evening light, no people, no text, no logos, documentary style, slow push-in",
+    "seconds": 7
+   },
+   "scene": "house",
+   "n": 4,
+   "start": 150.16,
+   "end": 156.81,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "house-06",
+   "type": "stock",
+   "query": "loom weaving",
+   "queries": [
+    "stone hut",
+    "millstone",
+    "grinding grain",
+    "wheat grain",
+    "clay pottery",
+    "weaving threads",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.64,
+   "pick": 122879,
+   "scene": "house",
+   "n": 5,
+   "start": 156.81,
+   "end": 163.45
+  },
+  {
+   "id": "fire-01",
+   "type": "stock",
+   "query": "embers",
+   "queries": [
+    "campfire night",
+    "fire flames",
+    "burnt wood",
+    "dry grass",
+    "straw basket",
+    "seeds",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.38,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "burned again and again",
+    "data": {
+     "text": "Burned again and again",
+     "sub": "fire preserved what usually rots",
+     "km_label": "km"
+    },
+    "start": 169.043,
+    "end": 169.83
+   },
+   "pick": 8625,
+   "scene": "fire",
+   "n": 0,
+   "start": 163.45,
+   "end": 169.83
+  },
+  {
+   "id": "fire-02",
+   "type": "stock",
+   "query": "campfire night",
+   "queries": [
+    "embers",
+    "fire flames",
+    "burnt wood",
+    "dry grass",
+    "straw basket",
+    "seeds",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.39,
+   "pick": 257593,
+   "scene": "fire",
+   "n": 1,
+   "start": 169.83,
+   "end": 176.22
+  },
+  {
+   "id": "fire-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 7.13,
+   "source": "commons:File:Esparto (Stipa tenacissima) en la Marina de Cope.jpg",
+   "caption": "esparto grass",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The fires preserved wood",
+    "data": {
+     "text": "Preserved by fire",
+     "sub": "wood · seeds · esparto grass mats",
+     "km_label": "km"
+    },
+    "start": 176.82,
+    "end": 183.35
+   },
+   "scene": "fire",
+   "n": 2,
+   "start": 176.22,
+   "end": 183.35,
+   "asset_id": "commons-esparto-stipa-tenacissima-en-la-marina-de-cope"
+  },
+  {
+   "id": "fire-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.13,
+   "source": "commons:File:Stipa tenacissima (48099263832).jpg",
+   "scene": "fire",
+   "n": 3,
+   "start": 183.35,
+   "end": 190.48,
+   "asset_id": "commons-stipa-tenacissima-48099263832"
+  },
+  {
+   "id": "beakers-01",
+   "type": "stock",
+   "query": "clay pottery",
+   "queries": [
+    "ancient pottery",
+    "ceramic pot",
+    "clay cup",
+    "pottery wheel clay",
+    "museum pottery",
+    "mead honey",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.48,
+   "pick": 64916,
+   "scene": "beakers",
+   "n": 0,
+   "start": 190.48,
+   "end": 195.96
+  },
+  {
+   "id": "beakers-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.48,
+   "source": "commons:File:Museum für Vor- und Frühgeschichte Berlin 026.jpg",
+   "caption": "Bell Beakers · museum in Berlin",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "one of the highest concentrations",
+    "data": {
+     "text": "Bell Beaker pottery",
+     "sub": "one of the highest concentrations in Europe",
+     "km_label": "km"
+    },
+    "start": 196.847,
+    "end": 201.44
+   },
+   "scene": "beakers",
+   "n": 1,
+   "start": 195.96,
+   "end": 201.44,
+   "asset_id": "commons-museum-f-r-vor-und-fr-hgeschichte-berlin-026"
+  },
+  {
+   "id": "beakers-03",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.48,
+   "source": "commons:File:Museum für Vor- und Frühgeschichte Berlin 026a.JPG",
+   "scene": "beakers",
+   "n": 2,
+   "start": 201.44,
+   "end": 206.92,
+   "asset_id": "commons-museum-f-r-vor-und-fr-hgeschichte-berlin-026a"
+  },
+  {
+   "id": "beakers-04",
+   "type": "stock",
+   "query": "clay cup",
+   "queries": [
+    "clay pottery",
+    "ancient pottery",
+    "ceramic pot",
+    "pottery wheel clay",
+    "museum pottery",
+    "mead honey",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.85,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "in nineteen-oh-four",
+    "data": {
+     "value": "1904",
+     "label": "the name “Bell Beaker”",
+     "unit": "",
+     "note": "John Abercromby",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 207.531,
+    "end": 212.77
+   },
+   "pick": 377895,
+   "scene": "beakers",
+   "n": 3,
+   "start": 206.92,
+   "end": 212.77
+  },
+  {
+   "id": "beakers-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.85,
+   "source": "commons:File:Tague estuary aerial view 2017-04 --3.jpg",
+   "caption": "Tagus estuary, Portugal",
+   "scene": "beakers",
+   "n": 4,
+   "start": 212.77,
+   "end": 218.62,
+   "asset_id": "commons-tague-estuary-aerial-view-2017-04-3"
+  },
+  {
+   "id": "beakers-06",
+   "type": "stock",
+   "query": "museum pottery",
+   "queries": [
+    "clay pottery",
+    "ancient pottery",
+    "ceramic pot",
+    "clay cup",
+    "pottery wheel clay",
+    "mead honey",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.85,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "From there, beakers spread",
+    "data": {
+     "title": "Bell Beakers spread",
+     "center": [
+      45.0,
+      0.0
+     ],
+     "span_km": 3000,
+     "borders": false,
+     "marker": {
+      "lat": 38.7,
+      "lon": -9.1,
+      "label": "Tagus estuary"
+     },
+     "points": [
+      {
+       "lat": 52.5,
+       "lon": -1.5,
+       "label": "Britain"
+      },
+      {
+       "lat": 53.2,
+       "lon": -8.0,
+       "label": "Ireland"
+      },
+      {
+       "lat": 37.5,
+       "lon": 14.2,
+       "label": "Sicily"
+      },
+      {
+       "lat": 34.0,
+       "lon": -6.0,
+       "label": "North Africa"
+      },
+      {
+       "lat": 37.72,
+       "lon": -2.48,
+       "label": "Orce"
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 220.515,
+    "end": 224.47
+   },
+   "pick": 338855,
+   "scene": "beakers",
+   "n": 5,
+   "start": 218.62,
+   "end": 224.47
+  },
+  {
+   "id": "beakers-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.85,
+   "source": "commons:File:Bell Beaker Culture.png",
+   "caption": "Bell Beaker culture · map by Maptist",
+   "scene": "beakers",
+   "n": 6,
+   "start": 224.47,
+   "end": 230.32,
+   "asset_id": "commons-bell-beaker-culture"
+  },
+  {
+   "id": "beakers-08",
+   "type": "stock",
+   "query": "clay pottery",
+   "queries": [
+    "ancient pottery",
+    "ceramic pot",
+    "clay cup",
+    "pottery wheel clay",
+    "museum pottery",
+    "mead honey",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.85,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "traces of beer and mead",
+    "data": {
+     "text": "Beer and mead",
+     "sub": "residues in some beakers",
+     "km_label": "km"
+    },
+    "start": 232.527,
+    "end": 236.17
+   },
+   "pick": 281975,
+   "scene": "beakers",
+   "n": 7,
+   "start": 230.32,
+   "end": 236.17
+  },
+  {
+   "id": "beakers-09",
+   "type": "stock",
+   "query": "ancient pottery",
+   "queries": [
+    "clay pottery",
+    "ceramic pot",
+    "clay cup",
+    "pottery wheel clay",
+    "museum pottery",
+    "mead honey",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.85,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "In twenty eighteen",
+    "data": {
+     "text": "2018: ancient DNA",
+     "sub": "Iberia vs Central Europe: only distantly related",
+     "km_label": "km"
+    },
+    "start": 238.455,
+    "end": 242.02
+   },
+   "pick": 71631,
+   "scene": "beakers",
+   "n": 8,
+   "start": 236.17,
+   "end": 242.02
+  },
+  {
+   "id": "beakers-10",
+   "type": "stock",
+   "query": "ceramic pot",
+   "queries": [
+    "clay pottery",
+    "ancient pottery",
+    "clay cup",
+    "pottery wheel clay",
+    "museum pottery",
+    "mead honey",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.85,
+   "pick": 156035,
+   "scene": "beakers",
+   "n": 9,
+   "start": 242.02,
+   "end": 247.87
+  },
+  {
+   "id": "beakers-11",
+   "type": "stock",
+   "query": "clay cup",
+   "queries": [
+    "clay pottery",
+    "ancient pottery",
+    "ceramic pot",
+    "pottery wheel clay",
+    "museum pottery",
+    "mead honey",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.85,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "in Britain, the Beaker style",
+    "data": {
+     "text": "Britain",
+     "sub": "new people · gene pool changed almost completely",
+     "km_label": "km"
+    },
+    "start": 250.453,
+    "end": 253.72
+   },
+   "pick": 189844,
+   "scene": "beakers",
+   "n": 10,
+   "start": 247.87,
+   "end": 253.72
+  },
+  {
+   "id": "beakers-12",
+   "type": "stock",
+   "query": "pottery wheel clay",
+   "queries": [
+    "clay pottery",
+    "ancient pottery",
+    "ceramic pot",
+    "clay cup",
+    "museum pottery",
+    "mead honey",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.9,
+   "pick": 207701,
+   "scene": "beakers",
+   "n": 11,
+   "start": 253.72,
+   "end": 259.62
+  },
+  {
+   "id": "ivory-01",
+   "type": "stock",
+   "query": "elephant",
+   "queries": [
+    "elephants",
+    "hippopotamus",
+    "hippo water",
+    "asian elephant",
+    "mediterranean sea",
+    "ivory",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 4.17,
+   "pick": 167714,
+   "scene": "ivory",
+   "n": 0,
+   "start": 259.62,
+   "end": 263.79
+  },
+  {
+   "id": "ivory-02",
+   "type": "stock",
+   "query": "elephants",
+   "queries": [
+    "elephant",
+    "hippopotamus",
+    "hippo water",
+    "asian elephant",
+    "mediterranean sea",
+    "ivory",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 4.17,
+   "pick": 91775,
+   "scene": "ivory",
+   "n": 1,
+   "start": 263.79,
+   "end": 267.96
+  },
+  {
+   "id": "ivory-03",
+   "type": "stock",
+   "query": "hippopotamus",
+   "queries": [
+    "elephant",
+    "elephants",
+    "hippo water",
+    "asian elephant",
+    "mediterranean sea",
+    "ivory",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.08,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "thirty-one small ivory objects",
+    "data": {
+     "value": "31",
+     "label": "ivory objects",
+     "unit": "",
+     "note": "excavations 1963–1970 · pendants and buttons",
+     "km_label": "km"
+    },
+    "start": 268.56,
+    "end": 273.04
+   },
+   "pick": 199813,
+   "scene": "ivory",
+   "n": 2,
+   "start": 267.96,
+   "end": 273.04
+  },
+  {
+   "id": "ivory-04",
+   "type": "stock",
+   "query": "hippo water",
+   "queries": [
+    "elephant",
+    "elephants",
+    "hippopotamus",
+    "asian elephant",
+    "mediterranean sea",
+    "ivory",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.08,
+   "pick": 134202,
+   "scene": "ivory",
+   "n": 3,
+   "start": 273.04,
+   "end": 278.12
+  },
+  {
+   "id": "ivory-05",
+   "type": "stock",
+   "query": "asian elephant",
+   "queries": [
+    "elephant",
+    "elephants",
+    "hippopotamus",
+    "hippo water",
+    "mediterranean sea",
+    "ivory",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.08,
+   "pick": 184069,
+   "scene": "ivory",
+   "n": 4,
+   "start": 278.12,
+   "end": 283.2
+  },
+  {
+   "id": "ivory-06",
+   "type": "stock",
+   "query": "mediterranean sea",
+   "queries": [
+    "elephant",
+    "elephants",
+    "hippopotamus",
+    "hippo water",
+    "asian elephant",
+    "ivory",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 4.63,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "hippopotamus ivory",
+    "data": {
+     "text": "Hippopotamus ivory",
+     "sub": "from the very beginning of the settlement",
+     "km_label": "km"
+    },
+    "start": 283.799,
+    "end": 287.83
+   },
+   "pick": 388016,
+   "scene": "ivory",
+   "n": 5,
+   "start": 283.2,
+   "end": 287.83
+  },
+  {
+   "id": "ivory-07",
+   "type": "stock",
+   "query": "ivory",
+   "queries": [
+    "elephant",
+    "elephants",
+    "hippopotamus",
+    "hippo water",
+    "asian elephant",
+    "mediterranean sea",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 4.63,
+   "pick": 120038,
+   "scene": "ivory",
+   "n": 6,
+   "start": 287.83,
+   "end": 292.46
+  },
+  {
+   "id": "ivory-08",
+   "type": "stock",
+   "query": "elephant",
+   "queries": [
+    "elephants",
+    "hippopotamus",
+    "hippo water",
+    "asian elephant",
+    "mediterranean sea",
+    "ivory",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.33,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "From African elephants",
+    "data": {
+     "text": "African and Asian elephant ivory",
+     "sub": "Pau et al., Complutum 2018",
+     "km_label": "km"
+    },
+    "start": 293.063,
+    "end": 297.79
+   },
+   "pick": 126211,
+   "scene": "ivory",
+   "n": 7,
+   "start": 292.46,
+   "end": 297.79
+  },
+  {
+   "id": "ivory-09",
+   "type": "stock",
+   "query": "elephants",
+   "queries": [
+    "elephant",
+    "hippopotamus",
+    "hippo water",
+    "asian elephant",
+    "mediterranean sea",
+    "ivory",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.33,
+   "pick": 215845,
+   "scene": "ivory",
+   "n": 8,
+   "start": 297.79,
+   "end": 303.12
+  },
+  {
+   "id": "ivory-10",
+   "type": "stock",
+   "query": "hippopotamus",
+   "queries": [
+    "elephant",
+    "elephants",
+    "hippo water",
+    "asian elephant",
+    "mediterranean sea",
+    "ivory",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.33,
+   "pick": 244134,
+   "scene": "ivory",
+   "n": 9,
+   "start": 303.12,
+   "end": 308.45
+  },
+  {
+   "id": "ivory-11",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.33,
+   "source": "commons:File:Los Millares. Taller metalúrgico..jpg",
+   "caption": "Los Millares, Almería",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "like Los Millares",
+    "data": {
+     "text": "Los Millares",
+     "sub": "Asian ivory found there too",
+     "km_label": "km"
+    },
+    "start": 309.715,
+    "end": 313.78
+   },
+   "scene": "ivory",
+   "n": 10,
+   "start": 308.45,
+   "end": 313.78,
+   "asset_id": "commons-los-millares-taller-metal-rgico"
+  },
+  {
+   "id": "ivory-12",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.33,
+   "source": "commons:File:Enclave Arqueológico de Los Millares. Zona interpretativa..jpg",
+   "scene": "ivory",
+   "n": 11,
+   "start": 313.78,
+   "end": 319.11,
+   "asset_id": "commons-enclave-arqueol-gico-de-los-millares-zona-interpretativa"
+  },
+  {
+   "id": "ivory-13",
+   "type": "stock",
+   "query": "mediterranean sea",
+   "queries": [
+    "elephant",
+    "elephants",
+    "hippopotamus",
+    "hippo water",
+    "asian elephant",
+    "ivory",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.94,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "That is still a hypothesis",
+    "data": {
+     "text": "Two routes? (hypothesis)",
+     "sub": "Africa → Atlantic coast · Asia → across the Mediterranean",
+     "km_label": "km"
+    },
+    "start": 319.721,
+    "end": 326.05
+   },
+   "pick": 134824,
+   "scene": "ivory",
+   "n": 12,
+   "start": 319.11,
+   "end": 326.05
+  },
+  {
+   "id": "argar-01",
+   "type": "stock",
+   "query": "silver",
+   "queries": [
+    "copper ore",
+    "bronze metal",
+    "mountains spain",
+    "steep hill",
+    "dry hills",
+    "almeria desert",
+    "stone wall"
+   ],
+   "dur": 4.15,
+   "pick": 366135,
+   "scene": "argar",
+   "n": 0,
+   "start": 326.05,
+   "end": 330.2
+  },
+  {
+   "id": "argar-02",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 4.15,
+   "source": "commons:File:El altiplano de Baza.jpg",
+   "caption": "Granada highlands near Baza",
+   "scene": "argar",
+   "n": 1,
+   "start": 330.2,
+   "end": 334.35,
+   "asset_id": "commons-el-altiplano-de-baza"
+  },
+  {
+   "id": "argar-03",
+   "type": "stock",
+   "query": "bronze metal",
+   "queries": [
+    "silver",
+    "copper ore",
+    "mountains spain",
+    "steep hill",
+    "dry hills",
+    "almeria desert",
+    "stone wall"
+   ],
+   "dur": 5.93,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "named after El Argar",
+    "data": {
+     "text": "Argaric culture",
+     "sub": "≈ 2200–1550 BC · named after El Argar, Almería",
+     "km_label": "km"
+    },
+    "start": 334.948,
+    "end": 340.28
+   },
+   "pick": 207702,
+   "scene": "argar",
+   "n": 2,
+   "start": 334.35,
+   "end": 340.28
+  },
+  {
+   "id": "argar-04",
+   "type": "stock",
+   "query": "mountains spain",
+   "queries": [
+    "silver",
+    "copper ore",
+    "bronze metal",
+    "steep hill",
+    "dry hills",
+    "almeria desert",
+    "stone wall"
+   ],
+   "dur": 5.93,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "the size of modern Belgium",
+    "data": {
+     "text": "At its height",
+     "sub": "an area about the size of Belgium",
+     "km_label": "km"
+    },
+    "start": 345.171,
+    "end": 346.21
+   },
+   "pick": 25737,
+   "scene": "argar",
+   "n": 3,
+   "start": 340.28,
+   "end": 346.21
+  },
+  {
+   "id": "argar-05",
+   "type": "stock",
+   "query": "steep hill",
+   "queries": [
+    "silver",
+    "copper ore",
+    "bronze metal",
+    "mountains spain",
+    "dry hills",
+    "almeria desert",
+    "stone wall"
+   ],
+   "dur": 5.93,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "bronze, silver and gold",
+    "data": {
+     "text": "Bronze · silver · gold",
+     "sub": "mined and worked",
+     "km_label": "km"
+    },
+    "start": 349.13,
+    "end": 352.14
+   },
+   "pick": 23184,
+   "scene": "argar",
+   "n": 4,
+   "start": 346.21,
+   "end": 352.14
+  },
+  {
+   "id": "argar-06",
+   "type": "stock",
+   "query": "dry hills",
+   "queries": [
+    "silver",
+    "copper ore",
+    "bronze metal",
+    "mountains spain",
+    "steep hill",
+    "almeria desert",
+    "stone wall"
+   ],
+   "dur": 5.81,
+   "pick": 105021,
+   "scene": "argar",
+   "n": 5,
+   "start": 352.14,
+   "end": 357.95
+  },
+  {
+   "id": "argar-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.81,
+   "source": "commons:File:Terrain near Guadix.jpg",
+   "scene": "argar",
+   "n": 6,
+   "start": 357.95,
+   "end": 363.76,
+   "asset_id": "commons-terrain-near-guadix"
+  },
+  {
+   "id": "argar-08",
+   "type": "stock",
+   "query": "silver",
+   "queries": [
+    "copper ore",
+    "bronze metal",
+    "mountains spain",
+    "steep hill",
+    "dry hills",
+    "almeria desert",
+    "stone wall"
+   ],
+   "dur": 5.81,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "people stayed",
+    "data": {
+     "text": "Orce: people stayed",
+     "sub": "Copper Age → Bronze Age on the same hill · rare",
+     "km_label": "km"
+    },
+    "start": 366.431,
+    "end": 369.57
+   },
+   "pick": 313795,
+   "scene": "argar",
+   "n": 7,
+   "start": 363.76,
+   "end": 369.57
+  },
+  {
+   "id": "argar-09",
+   "type": "stock",
+   "query": "copper ore",
+   "queries": [
+    "silver",
+    "bronze metal",
+    "mountains spain",
+    "steep hill",
+    "dry hills",
+    "almeria desert",
+    "stone wall"
+   ],
+   "dur": 5.78,
+   "pick": 304330,
+   "scene": "argar",
+   "n": 8,
+   "start": 369.57,
+   "end": 375.35
+  },
+  {
+   "id": "deep_past-01",
+   "type": "stock",
+   "query": "fossil",
+   "queries": [
+    "fossils rock",
+    "badlands",
+    "lake reeds",
+    "hippopotamus",
+    "deer antlers",
+    "stone tools",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 3.78,
+   "pick": 248632,
+   "scene": "deep_past",
+   "n": 0,
+   "start": 375.35,
+   "end": 379.13
+  },
+  {
+   "id": "deep_past-02",
+   "type": "stock",
+   "query": "fossils rock",
+   "queries": [
+    "fossil",
+    "badlands",
+    "lake reeds",
+    "hippopotamus",
+    "deer antlers",
+    "stone tools",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.58,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "In nineteen eighty-three",
+    "data": {
+     "value": "1983",
+     "label": "“the oldest human in Europe”",
+     "unit": "",
+     "note": "Venta Micena · Josep Gibert",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 379.731,
+    "end": 384.71
+   },
+   "pick": 344336,
+   "scene": "deep_past",
+   "n": 1,
+   "start": 379.13,
+   "end": 384.71
+  },
+  {
+   "id": "deep_past-03",
+   "type": "stock",
+   "query": "badlands",
+   "queries": [
+    "fossil",
+    "fossils rock",
+    "lake reeds",
+    "hippopotamus",
+    "deer antlers",
+    "stone tools",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.58,
+   "pick": 105031,
+   "scene": "deep_past",
+   "n": 2,
+   "start": 384.71,
+   "end": 390.29
+  },
+  {
+   "id": "deep_past-04",
+   "type": "stock",
+   "query": "lake reeds",
+   "queries": [
+    "fossil",
+    "fossils rock",
+    "badlands",
+    "hippopotamus",
+    "deer antlers",
+    "stone tools",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.58,
+   "pick": 222112,
+   "scene": "deep_past",
+   "n": 3,
+   "start": 390.29,
+   "end": 395.87
+  },
+  {
+   "id": "deep_past-05",
+   "type": "stock",
+   "query": "hippopotamus",
+   "queries": [
+    "fossil",
+    "fossils rock",
+    "badlands",
+    "lake reeds",
+    "deer antlers",
+    "stone tools",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.58,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "A young horse",
+    "data": {
+     "text": "A young horse?",
+     "sub": "most researchers: an extinct kind of horse",
+     "km_label": "km"
+    },
+    "start": 397.455,
+    "end": 401.45
+   },
+   "pick": 26296,
+   "scene": "deep_past",
+   "n": 4,
+   "start": 395.87,
+   "end": 401.45
+  },
+  {
+   "id": "deep_past-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.58,
+   "source": "commons:File:Megaloceros giganteus Paris 25 05 2013 01.jpg",
+   "caption": "giant deer (Megaloceros) · Paris",
+   "scene": "deep_past",
+   "n": 5,
+   "start": 401.45,
+   "end": 407.03,
+   "asset_id": "commons-megaloceros-giganteus-paris-25-05-2013-01"
+  },
+  {
+   "id": "deep_past-07",
+   "type": "stock",
+   "query": "stone tools",
+   "queries": [
+    "fossil",
+    "fossils rock",
+    "badlands",
+    "lake reeds",
+    "hippopotamus",
+    "deer antlers",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.43,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "anatomy of a mistake",
+    "data": {
+     "text": "“The Orce skull: anatomy of a mistake”",
+     "sub": "Moyà-Solà & Köhler, 1997",
+     "km_label": "km"
+    },
+    "start": 407.645,
+    "end": 413.46
+   },
+   "pick": 117670,
+   "scene": "deep_past",
+   "n": 6,
+   "start": 407.03,
+   "end": 413.46
+  },
+  {
+   "id": "deep_past-08",
+   "type": "video",
+   "source": "veo:baza_lake",
+   "dur": 6.43,
+   "veo": {
+    "prompt": "Early Pleistocene lake shore in southern Spain, about 1.4 million years ago: a shallow lake with reeds, a few hippopotamuses in the water, giant deer with huge antlers grazing on the far shore, dry hills under a pale sky, no people, no text, no logos, documentary style, slow aerial drift",
+    "seconds": 7
+   },
+   "scene": "deep_past",
+   "n": 7,
+   "start": 413.46,
+   "end": 419.89,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "deep_past-09",
+   "type": "stock",
+   "query": "fossils rock",
+   "queries": [
+    "fossil",
+    "badlands",
+    "lake reeds",
+    "hippopotamus",
+    "deer antlers",
+    "stone tools",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.43,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "one point four million years",
+    "data": {
+     "value": "≈ 1.4",
+     "label": "million years",
+     "unit": "",
+     "note": "milk tooth · Barranco León",
+     "km_label": "km"
+    },
+    "start": 422.34,
+    "end": 426.32
+   },
+   "pick": 91191,
+   "scene": "deep_past",
+   "n": 8,
+   "start": 419.89,
+   "end": 426.32
+  },
+  {
+   "id": "deep_past-10",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.43,
+   "source": "commons:File:Oldowan tradition chopper.jpg",
+   "caption": "an Oldowan-type stone tool · not from Orce",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "More than a thousand stone tools",
+    "data": {
+     "value": "1,000+",
+     "label": "stone tools",
+     "unit": "",
+     "note": "+ hippos · giant deer · saber-toothed cat?",
+     "km_label": "km"
+    },
+    "start": 429.116,
+    "end": 432.75
+   },
+   "scene": "deep_past",
+   "n": 9,
+   "start": 426.32,
+   "end": 432.75,
+   "asset_id": "commons-oldowan-tradition-chopper"
+  },
+  {
+   "id": "deep_past-11",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.43,
+   "source": "commons:File:Hippopotamus antiquus. Museo de Prehistoria de Orce.02.jpg",
+   "caption": "Hippopotamus antiquus · Museum of Prehistory, Orce",
+   "scene": "deep_past",
+   "n": 10,
+   "start": 432.75,
+   "end": 439.18,
+   "asset_id": "commons-hippopotamus-antiquus-museo-de-prehistoria-de-orce-02"
+  },
+  {
+   "id": "deep_past-12",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.43,
+   "source": "commons:File:Homotherium crenatidens fabrini MNHN.jpg",
+   "caption": "Homotherium, a saber-toothed cat · Paris",
+   "scene": "deep_past",
+   "n": 11,
+   "start": 439.18,
+   "end": 445.61,
+   "asset_id": "commons-homotherium-crenatidens-fabrini-mnhn"
+  },
+  {
+   "id": "future-01",
+   "type": "stock",
+   "query": "archaeology excavation",
+   "queries": [
+    "stone wall sunset",
+    "hills spain",
+    "dry hills path",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.55,
+   "pick": 202906,
+   "scene": "future",
+   "n": 0,
+   "start": 445.61,
+   "end": 451.16
+  },
+  {
+   "id": "future-02",
+   "type": "stock",
+   "query": "stone wall sunset",
+   "queries": [
+    "archaeology excavation",
+    "hills spain",
+    "dry hills path",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 5.55,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "March twenty twenty-seven",
+    "data": {
+     "text": "Dig until March 2027",
+     "sub": "next: inside the settlement",
+     "km_label": "km"
+    },
+    "start": 451.268,
+    "end": 456.71
+   },
+   "pick": 56261,
+   "scene": "future",
+   "n": 1,
+   "start": 451.16,
+   "end": 456.71
+  },
+  {
+   "id": "future-03",
+   "type": "stock",
+   "query": "hills spain",
+   "queries": [
+    "archaeology excavation",
+    "stone wall sunset",
+    "dry hills path",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.58,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "adobe huts",
+    "data": {
+     "text": "Next targets",
+     "sub": "Copper Age adobe huts · Bronze Age tombs",
+     "km_label": "km"
+    },
+    "start": 457.308,
+    "end": 463.29
+   },
+   "pick": 226711,
+   "scene": "future",
+   "n": 2,
+   "start": 456.71,
+   "end": 463.29
+  },
+  {
+   "id": "future-04",
+   "type": "stock",
+   "query": "dry hills path",
+   "queries": [
+    "archaeology excavation",
+    "stone wall sunset",
+    "hills spain",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.58,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "nine hundred and forty meters",
+    "data": {
+     "value": "940",
+     "label": "m fence",
+     "unit": "",
+     "note": "+ paths, parking, visitor centre",
+     "km_label": "km"
+    },
+    "start": 464.871,
+    "end": 469.87
+   },
+   "pick": 209485,
+   "scene": "future",
+   "n": 3,
+   "start": 463.29,
+   "end": 469.87
+  },
+  {
+   "id": "future-05",
+   "type": "stock",
+   "query": "archaeology excavation",
+   "queries": [
+    "stone wall sunset",
+    "hills spain",
+    "dry hills path",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 6.58,
+   "pick": 19607,
+   "scene": "future",
+   "n": 4,
+   "start": 469.87,
+   "end": 476.45
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "hills sunset",
+   "queries": [
+    "stone wall sunset",
+    "andalusia sunset",
+    "night sky hills",
+    "dry landscape sunset",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 4.89,
+   "pick": 1040,
+   "scene": "finale",
+   "n": 0,
+   "start": 476.45,
+   "end": 481.34
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "stone wall sunset",
+   "queries": [
+    "hills sunset",
+    "andalusia sunset",
+    "night sky hills",
+    "dry landscape sunset",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 7.33,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "we don't know yet",
+    "data": {
+     "text": "Why outside the wall?",
+     "sub": "not known yet · people lived and worked outside, too",
+     "km_label": "km"
+    },
+    "start": 481.939,
+    "end": 488.67
+   },
+   "pick": 118964,
+   "scene": "finale",
+   "n": 1,
+   "start": 481.34,
+   "end": 488.67
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "andalusia sunset",
+   "queries": [
+    "hills sunset",
+    "stone wall sunset",
+    "night sky hills",
+    "dry landscape sunset",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 7.33,
+   "pick": 126910,
+   "scene": "finale",
+   "n": 2,
+   "start": 488.67,
+   "end": 496.0
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "night sky hills",
+   "queries": [
+    "hills sunset",
+    "stone wall sunset",
+    "andalusia sunset",
+    "dry landscape sunset",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 7.33,
+   "pick": 38396,
+   "scene": "finale",
+   "n": 3,
+   "start": 496.0,
+   "end": 503.33
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "dry landscape sunset",
+   "queries": [
+    "hills sunset",
+    "stone wall sunset",
+    "andalusia sunset",
+    "night sky hills",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 7.33,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "they kept rebuilding the same wall",
+    "data": {
+     "text": "The same wall, rebuilt",
+     "sub": "Copper Age → Bell Beakers → Bronze Age → Argaric",
+     "km_label": "km"
+    },
+    "start": 503.747,
+    "end": 510.66
+   },
+   "pick": 118958,
+   "scene": "finale",
+   "n": 4,
+   "start": 503.33,
+   "end": 510.66
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "hills sunset",
+   "queries": [
+    "stone wall sunset",
+    "andalusia sunset",
+    "night sky hills",
+    "dry landscape sunset",
+    "dry hills",
+    "stone wall"
+   ],
+   "dur": 7.33,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Tell us in the comments",
+    "data": {
+     "text": "Why this hill?",
+     "sub": "tell us in the comments",
+     "km_label": "km"
+    },
+    "start": 514.818,
+    "end": 517.99
+   },
+   "pick": 110609,
+   "scene": "finale",
+   "n": 5,
+   "start": 510.66,
+   "end": 517.99
+  },
+  {
+   "id": "finale-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.35,
+   "source": "commons:File:SIERRA DE LA SAGRA (GRANADA).jpg",
+   "scene": "finale",
+   "n": 6,
+   "start": 517.99,
+   "end": 525.34,
+   "asset_id": "commons-sierra-de-la-sagra-granada"
+  }
+ ],
+ "assets": {}
+}
