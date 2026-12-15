@@ -99,6 +99,10 @@ if len(sys.argv) > 4:
     for k, path in enumerate(sys.argv[4:]):
         if os.path.exists(path):
             assets.update({f"{k}:{i}": v for i, v in json.load(open(path, encoding="utf-8")).items()})
+    for a in assets.values():   # authors' own Commons text may hold «—>» etc.; YouTube refuses < and > (020: «… (España) —> Locutus Borg»)
+        for key in ("credit", "author", "title"):
+            if isinstance(a.get(key), str):
+                a[key] = a[key].replace("—>", "→").replace("->", "→").replace("<-", "←").replace("<", "‹").replace(">", "›")
     credits = list(dict.fromkeys(a["credit"] for a in assets.values() if a.get("credit")))
     block = "\n".join(credits)
     base = len(m["description"].replace("{IMAGE_CREDITS}", ""))
