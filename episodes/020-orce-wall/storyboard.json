@@ -17,12 +17,17 @@
     {
      "id": "hook-02",
      "type": "stock",
-     "query": "dry stone wall",
+     "query": "stone wall",
      "queries": [
-      "stone wall countryside",
-      "old stone wall"
+      "dry hills spain",
+      "ancient stone wall",
+      "ruins stone",
+      "andalusia hills",
+      "badlands",
+      "dry hills"
      ],
-     "dur": 5.1
+     "dur": 5.1,
+     "pick": "pix:32978"
     },
     {
      "id": "hook-03",
@@ -52,12 +57,17 @@
     {
      "id": "hook-04",
      "type": "stock",
-     "query": "stone wall texture",
+     "query": "ruins stone",
      "queries": [
-      "rock wall",
-      "stone masonry"
+      "dry hills spain",
+      "stone wall",
+      "ancient stone wall",
+      "andalusia hills",
+      "badlands",
+      "dry hills"
      ],
-     "dur": 5.1
+     "dur": 5.1,
+     "pick": "pix:87419"
     },
     {
      "id": "hook-05",
@@ -320,10 +330,14 @@
     {
      "id": "dig-01",
      "type": "stock",
-     "query": "trowel",
+     "query": "archaeology excavation",
      "queries": [
-      "archaeologist brush",
-      "excavation soil"
+      "archaeological dig",
+      "trowel soil",
+      "stone wall",
+      "ancient ruins stones",
+      "dry stone wall",
+      "dry hills"
      ],
      "dur": 6.92,
      "overlay": {
@@ -333,15 +347,20 @@
        "text": "University of Granada",
        "sub": "Julián Martínez · Juan Antonio Cámara · since October 2026"
       }
-     }
+     },
+     "pick": "pix:66272"
     },
     {
      "id": "dig-02",
      "type": "stock",
-     "query": "spain countryside",
+     "query": "archaeological dig",
      "queries": [
-      "andalusia countryside",
-      "rural spain"
+      "archaeology excavation",
+      "trowel soil",
+      "stone wall",
+      "ancient ruins stones",
+      "dry stone wall",
+      "dry hills"
      ],
      "dur": 6.92,
      "overlay": {
@@ -353,7 +372,8 @@
        "unit": "",
        "note": "Spain's Ministry of Culture · 2026/27"
       }
-     }
+     },
+     "pick": "pix:225519"
     },
     {
      "id": "dig-03",
@@ -366,10 +386,14 @@
     {
      "id": "dig-04",
      "type": "stock",
-     "query": "stone wall closeup",
+     "query": "stone wall",
      "queries": [
+      "archaeology excavation",
+      "archaeological dig",
+      "trowel soil",
+      "ancient ruins stones",
       "dry stone wall",
-      "stones wall"
+      "dry hills"
      ],
      "dur": 6.72,
      "overlay": {
@@ -381,15 +405,20 @@
        "unit": "m",
        "note": "main face almost 3 m high"
       }
-     }
+     },
+     "pick": "pix:164232"
     },
     {
      "id": "dig-05",
      "type": "stock",
-     "query": "archaeological site",
+     "query": "ancient ruins stones",
      "queries": [
-      "ancient ruins",
-      "ruins"
+      "archaeology excavation",
+      "archaeological dig",
+      "trowel soil",
+      "stone wall",
+      "dry stone wall",
+      "dry hills"
      ],
      "dur": 6.72,
      "overlay": {
@@ -399,7 +428,8 @@
        "text": "2550–2500 BC",
        "sub": "the wall is built"
       }
-     }
+     },
+     "pick": "pix:131293"
     },
     {
      "id": "dig-06",
@@ -443,13 +473,11 @@
    "shots": [
     {
      "id": "house-01",
-     "type": "stock",
-     "query": "stone shelter",
-     "queries": [
-      "shepherd hut",
-      "stone hut"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.64,
+     "source": "commons:File:Los Millares. Cabaña excavada al interior de la Línea II.jpg",
+     "caption": "a Copper Age hut at Los Millares · not Orce",
      "overlay": {
       "template": "lower-third",
       "cue": "simple hut on the south side",
@@ -838,10 +866,16 @@
     {
      "id": "beakers-11",
      "type": "stock",
-     "query": "english countryside",
+     "query": "clay cup",
      "queries": [
-      "british landscape",
-      "england hills"
+      "clay pottery",
+      "ancient pottery",
+      "ceramic pot",
+      "pottery wheel clay",
+      "museum pottery",
+      "mead honey",
+      "dry hills",
+      "stone wall"
      ],
      "dur": 5.85,
      "overlay": {
@@ -851,7 +885,8 @@
        "text": "Britain",
        "sub": "new people · gene pool changed almost completely"
       }
-     }
+     },
+     "pick": "pix:189844"
     },
     {
      "id": "beakers-12",
@@ -891,7 +926,7 @@
       "stone wall"
      ],
      "dur": 4.17,
-     "pick": "pix:215845"
+     "pick": "pix:167714"
     },
     {
      "id": "ivory-02",
@@ -908,7 +943,7 @@
       "stone wall"
      ],
      "dur": 4.17,
-     "pick": "pix:126211"
+     "pick": "pix:91775"
     },
     {
      "id": "ivory-03",
@@ -935,7 +970,7 @@
        "note": "excavations 1963–1970 · pendants and buttons"
       }
      },
-     "pick": "pix:202630"
+     "pick": "pix:199813"
     },
     {
      "id": "ivory-04",
@@ -952,7 +987,7 @@
       "stone wall"
      ],
      "dur": 5.08,
-     "pick": "pix:167714"
+     "pick": "pix:134202"
     },
     {
      "id": "ivory-05",
@@ -969,7 +1004,7 @@
       "stone wall"
      ],
      "dur": 5.08,
-     "pick": "pix:91775"
+     "pick": "pix:184069"
     },
     {
      "id": "ivory-06",
@@ -999,18 +1034,33 @@
     {
      "id": "ivory-07",
      "type": "stock",
-     "query": "elephant tusks",
+     "query": "ivory",
      "queries": [
-      "elephant walking"
+      "elephant",
+      "elephants",
+      "hippopotamus",
+      "hippo water",
+      "asian elephant",
+      "mediterranean sea",
+      "dry hills",
+      "stone wall"
      ],
-     "dur": 4.63
+     "dur": 4.63,
+     "pick": "pix:120038"
     },
     {
      "id": "ivory-08",
      "type": "stock",
-     "query": "african elephant",
+     "query": "elephant",
      "queries": [
-      "elephant savanna"
+      "elephants",
+      "hippopotamus",
+      "hippo water",
+      "asian elephant",
+      "mediterranean sea",
+      "ivory",
+      "dry hills",
+      "stone wall"
      ],
      "dur": 5.33,
      "overlay": {
@@ -1020,25 +1070,42 @@
        "text": "African and Asian elephant ivory",
        "sub": "Pau et al., Complutum 2018"
       }
-     }
+     },
+     "pick": "pix:126211"
     },
     {
      "id": "ivory-09",
      "type": "stock",
-     "query": "asian elephant",
+     "query": "elephants",
      "queries": [
-      "elephant india"
+      "elephant",
+      "hippopotamus",
+      "hippo water",
+      "asian elephant",
+      "mediterranean sea",
+      "ivory",
+      "dry hills",
+      "stone wall"
      ],
-     "dur": 5.33
+     "dur": 5.33,
+     "pick": "pix:215845"
     },
     {
      "id": "ivory-10",
      "type": "stock",
-     "query": "elephant herd",
+     "query": "hippopotamus",
      "queries": [
-      "elephants walking"
+      "elephant",
+      "elephants",
+      "hippo water",
+      "asian elephant",
+      "mediterranean sea",
+      "ivory",
+      "dry hills",
+      "stone wall"
      ],
-     "dur": 5.33
+     "dur": 5.33,
+     "pick": "pix:244134"
     },
     {
      "id": "ivory-11",
@@ -1097,30 +1164,39 @@
     {
      "id": "argar-01",
      "type": "stock",
-     "query": "sierra nevada spain",
+     "query": "silver",
      "queries": [
-      "spain mountains",
-      "mountains almeria"
+      "copper ore",
+      "bronze metal",
+      "mountains spain",
+      "steep hill",
+      "dry hills",
+      "almeria desert",
+      "stone wall"
      ],
-     "dur": 4.15
+     "dur": 4.15,
+     "pick": "pix:366135"
     },
     {
      "id": "argar-02",
-     "type": "stock",
-     "query": "copper ore",
-     "queries": [
-      "malachite",
-      "copper mineral"
-     ],
-     "dur": 4.15
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 4.15,
+     "source": "commons:File:El altiplano de Baza.jpg",
+     "caption": "Granada highlands near Baza"
     },
     {
      "id": "argar-03",
      "type": "stock",
-     "query": "tabernas desert",
+     "query": "bronze metal",
      "queries": [
+      "silver",
+      "copper ore",
+      "mountains spain",
+      "steep hill",
+      "dry hills",
       "almeria desert",
-      "desert spain"
+      "stone wall"
      ],
      "dur": 5.93,
      "overlay": {
@@ -1130,7 +1206,8 @@
        "text": "Argaric culture",
        "sub": "≈ 2200–1550 BC · named after El Argar, Almería"
       }
-     }
+     },
+     "pick": "pix:207702"
     },
     {
      "id": "argar-04",
@@ -1159,11 +1236,15 @@
     {
      "id": "argar-05",
      "type": "stock",
-     "query": "silver ore",
+     "query": "steep hill",
      "queries": [
-      "gold nugget",
-      "native silver",
-      "minerals"
+      "silver",
+      "copper ore",
+      "bronze metal",
+      "mountains spain",
+      "dry hills",
+      "almeria desert",
+      "stone wall"
      ],
      "dur": 5.93,
      "overlay": {
@@ -1173,7 +1254,8 @@
        "text": "Bronze · silver · gold",
        "sub": "mined and worked"
       }
-     }
+     },
+     "pick": "pix:23184"
     },
     {
      "id": "argar-06",
@@ -1309,20 +1391,33 @@
     {
      "id": "deep_past-04",
      "type": "stock",
-     "query": "wild horse",
+     "query": "lake reeds",
      "queries": [
-      "horses grazing",
-      "horse meadow"
+      "fossil",
+      "fossils rock",
+      "badlands",
+      "hippopotamus",
+      "deer antlers",
+      "stone tools",
+      "dry hills",
+      "stone wall"
      ],
-     "dur": 5.58
+     "dur": 5.58,
+     "pick": "pix:222112"
     },
     {
      "id": "deep_past-05",
      "type": "stock",
-     "query": "foal",
+     "query": "hippopotamus",
      "queries": [
-      "young horse",
-      "horse foal"
+      "fossil",
+      "fossils rock",
+      "badlands",
+      "lake reeds",
+      "deer antlers",
+      "stone tools",
+      "dry hills",
+      "stone wall"
      ],
      "dur": 5.58,
      "overlay": {
@@ -1332,7 +1427,8 @@
        "text": "A young horse?",
        "sub": "most researchers: an extinct kind of horse"
       }
-     }
+     },
+     "pick": "pix:26296"
     },
     {
      "id": "deep_past-06",
@@ -1461,10 +1557,13 @@
     {
      "id": "future-02",
      "type": "stock",
-     "query": "golden hour hills",
+     "query": "stone wall sunset",
      "queries": [
-      "sunset hills",
-      "hills evening"
+      "archaeology excavation",
+      "hills spain",
+      "dry hills path",
+      "dry hills",
+      "stone wall"
      ],
      "dur": 5.55,
      "overlay": {
@@ -1474,15 +1573,21 @@
        "text": "Dig until March 2027",
        "sub": "next: inside the settlement"
       }
-     }
+     },
+     "pick": "pix:56261"
     },
     {
      "id": "future-03",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "hills spain",
+     "queries": [
+      "archaeology excavation",
+      "stone wall sunset",
+      "dry hills path",
+      "dry hills",
+      "stone wall"
+     ],
      "dur": 6.58,
-     "source": "commons:File:Los Millares. Cabaña excavada al interior de la Línea II.jpg",
-     "caption": "a Copper Age hut at Los Millares · not Orce",
      "overlay": {
       "template": "lower-third",
       "cue": "adobe huts",
@@ -1490,15 +1595,19 @@
        "text": "Next targets",
        "sub": "Copper Age adobe huts · Bronze Age tombs"
       }
-     }
+     },
+     "pick": "pix:226711"
     },
     {
      "id": "future-04",
      "type": "stock",
-     "query": "olive grove",
+     "query": "dry hills path",
      "queries": [
-      "olive trees",
-      "almond trees"
+      "archaeology excavation",
+      "stone wall sunset",
+      "hills spain",
+      "dry hills",
+      "stone wall"
      ],
      "dur": 6.58,
      "overlay": {
@@ -1510,17 +1619,22 @@
        "unit": "",
        "note": "+ paths, parking, visitor centre"
       }
-     }
+     },
+     "pick": "pix:209485"
     },
     {
      "id": "future-05",
      "type": "stock",
-     "query": "dirt path",
+     "query": "archaeology excavation",
      "queries": [
-      "country path",
-      "path field"
+      "stone wall sunset",
+      "hills spain",
+      "dry hills path",
+      "dry hills",
+      "stone wall"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:19607"
     }
    ]
   },
