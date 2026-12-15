@@ -323,6 +323,32 @@ TOPIC_PROFILES = {
              "lichen, horses grazing/running free, foals, herds, steppe and hills, clay/ochre, mist and night sky allowed; no "
              "people/faces/hands, riding/saddles/races/farms/fences/zoos, toys/CGI/paintings/street art, roads/cars, ski "
              "resorts, religious buildings, weapons, bones; 16:9, no black bars"),
+    "iberia-prehistory": dict(   # 020 Orce wall: dry Andalusian hills, stone walls/ruins, pottery, grain/mills, weaving, fire, ivory animals
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "people", "person", "face", "portrait",
+                "tourist", "tourists", "hiker", "worker", "farmer", "city", "traffic", "car", "cars", "road", "highway",
+                "street", "truck", "tractor", "jeep", "motorbike", "bicycle", "hotel", "resort", "pool", "golf", "alhambra",
+                "seville", "madrid", "barcelona", "cathedral", "church", "mosque", "temple", "monastery", "cross", "chapel",
+                "flag", "castle", "fortress", "knight", "medieval", "roman", "colosseum", "rome", "greece", "greek",
+                "acropolis", "egypt", "pyramid", "pyramids", "maya", "inca", "machu picchu", "angkor", "china",
+                "great wall", "skull", "skeleton", "bones", "grave", "cemetery", "tomb", "mummy", "dead", "death", "blood",
+                "weapon", "sword", "war", "soldier", "battle", "hunt", "hunting", "zoo", "circus", "cage", "riding",
+                "safari", "tusk trade", "pub", "bar", "beer glass", "bottle", "glass", "restaurant", "plastic",
+                "factory", "industrial", "toy", "toys", "cartoon", "3d", "animation", "render", "cgi", "halloween",
+                "horror", "christmas", "fireworks", "concert", "festival", "wedding", "tropical", "palm", "palms",
+                "jungle", "beach", "snow", "ski", "explosion", "wildfire", "forest fire", "burning house", "firefighter"},
+        any={"spain", "andalusia", "granada", "hills", "hill", "dry", "arid", "desert", "badlands", "steppe", "olive",
+             "olives", "almond", "mountain", "mountains", "valley", "river", "plateau", "stone", "stones", "rock", "rocks",
+             "wall", "walls", "stone wall", "ruins", "ruin", "ancient", "prehistoric", "archaeology", "excavation", "pottery",
+             "clay", "ceramic", "pot", "pots", "jar", "vessel", "grain", "wheat", "barley", "flour", "mill", "millstone",
+             "grinding", "loom", "weaving", "thread", "yarn", "wool", "fire", "embers", "flame", "flames", "campfire",
+             "grass", "straw", "basket", "wicker", "seeds", "ivory", "elephant", "elephants", "hippo", "hippopotamus",
+             "deer", "lake", "reeds", "sky", "clouds", "sunset", "sunrise", "night", "stars", "sea", "mediterranean",
+             "coast", "copper", "silver", "metal", "button", "buttons", "beads"},
+        note="Prehistoric Iberia: dry Andalusian hills, badlands, olive/almond country, stone walls and ruins (no famous "
+             "monuments), pottery and clay, grain/flour/millstones, looms and threads, embers and campfires, grass and "
+             "baskets, elephants/hippos/deer in the wild, lakes with reeds allowed; no people/faces, cities/roads/cars, "
+             "churches/castles/famous ruins of other countries, graves/bones, weapons, zoos/circus, bars/bottles; 16:9"),
     "deep-sea": dict(   # 016 dragon mollusc: deep sea, dark water, seabed mud, bubbles, deep-sea animals, ROVs, microscopes (no people)
         allow=set(), vessels=True,
         forbid={"diver", "diving", "scuba", "snorkel", "snorkeling", "snorkelling", "swimmer", "swimming", "freediving",
