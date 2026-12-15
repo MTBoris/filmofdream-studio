@@ -1,0 +1,788 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 020 (Orce wall, Cerro de la Virgen, Granada). English overlays. UGR excavation photos are not free: the wall and the hut are never shown as photos.",
+ "stock_profile": "iberia-prehistory",
+ "max_shot": 7.0,
+ "fallback": [
+  "dry hills",
+  "stone wall"
+ ],
+ "scenes": {
+  "hook": {
+   "queries": [
+    "dry hills spain",
+    "stone wall",
+    "ancient stone wall",
+    "ruins stone",
+    "andalusia hills",
+    "badlands"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "more than forty-five meters",
+     "data": {
+      "value": "45+",
+      "label": "of prehistoric wall",
+      "unit": "m",
+      "note": "≈ 4,500 years old · almost 3 m high"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "someone built a house",
+     "data": {
+      "text": "A house against the outside",
+      "sub": "≈ 4,000 years ago"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "hills sunset",
+    "dry landscape",
+    "stone wall sunset",
+    "valley spain"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Why would anyone",
+     "data": {
+      "text": "Why live outside the wall?",
+      "sub": "and why keep coming back to this hill?"
+     }
+    }
+   ]
+  },
+  "place": {
+   "queries": [
+    "andalusia landscape",
+    "granada mountains",
+    "dry hills",
+    "badlands spain",
+    "plateau",
+    "olive trees hills",
+    "river valley"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "The town is called Orce",
+     "data": {
+      "title": "Southern Spain",
+      "center": [
+       37.6,
+       -3.3
+      ],
+      "span_km": 420,
+      "borders": true,
+      "marker": {
+       "lat": 37.72,
+       "lon": -2.48,
+       "label": "Orce"
+      },
+      "points": [
+       {
+        "lat": 37.18,
+        "lon": -3.6,
+        "label": "Granada"
+       },
+       {
+        "lat": 36.84,
+        "lon": -2.46,
+        "label": "Almería"
+       },
+       {
+        "lat": 37.06,
+        "lon": -2.52,
+        "label": "Los Millares"
+       },
+       {
+        "lat": 37.24,
+        "lon": -1.92,
+        "label": "El Argar"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 36.3,
+        "lon": -2.6,
+        "label": "MEDITERRANEAN SEA"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "more than nine hundred meters",
+     "data": {
+      "text": "Orce · Granada highlands",
+      "sub": "> 900 m above sea level · ≈ 1,100 people"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Its name is Cerro de la Virgen",
+     "data": {
+      "text": "Cerro de la Virgen",
+      "sub": "“the Hill of the Virgin” · above the Orce River valley"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "in nineteen sixty-one",
+     "data": {
+      "text": "Site found in 1961",
+      "sub": "today a protected heritage site"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "for more than twenty years",
+     "data": {
+      "text": "20+ years",
+      "sub": "without a dig"
+     }
+    }
+   ]
+  },
+  "dig": {
+   "queries": [
+    "archaeology excavation",
+    "archaeological dig",
+    "trowel soil",
+    "stone wall",
+    "ancient ruins stones",
+    "dry stone wall"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "University of Granada",
+     "data": {
+      "text": "University of Granada",
+      "sub": "Julián Martínez · Juan Antonio Cámara · since October 2026"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "nearly one million euros",
+     "data": {
+      "value": "≈ 1",
+      "label": "million euros",
+      "unit": "",
+      "note": "Spain's Ministry of Culture · 2026/27"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "More than forty-five meters",
+     "data": {
+      "value": "45+",
+      "label": "of wall",
+      "unit": "m",
+      "note": "main face almost 3 m high"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "first built between",
+     "data": {
+      "text": "2550–2500 BC",
+      "sub": "the wall is built"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "rebuilt around",
+     "data": {
+      "text": "≈ 2200 BC",
+      "sub": "rebuilt · the Bronze Age begins"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "changed once more",
+     "data": {
+      "text": "≈ 2000 BC",
+      "sub": "changed again · a new culture arrives"
+     }
+    }
+   ]
+  },
+  "house": {
+   "queries": [
+    "stone hut",
+    "millstone",
+    "grinding grain",
+    "wheat grain",
+    "clay pottery",
+    "loom weaving",
+    "weaving threads"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "simple hut on the south side",
+     "data": {
+      "text": "A simple hut",
+      "sub": "outside the wall · south side · ≈ 4,000 years"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "hand mills and grinding stones",
+     "data": {
+      "text": "Hand mills · grinding stones",
+      "sub": "for grain"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "five loom weights",
+     "data": {
+      "value": "5",
+      "label": "loom weights",
+      "unit": "",
+      "note": "+ pottery"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "first Bronze Age home",
+     "data": {
+      "text": "First Bronze Age home at the site",
+      "sub": "1960s–70s digs: graves, but no houses"
+     }
+    }
+   ]
+  },
+  "fire": {
+   "queries": [
+    "embers",
+    "campfire night",
+    "fire flames",
+    "burnt wood",
+    "dry grass",
+    "straw basket",
+    "seeds"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "burned again and again",
+     "data": {
+      "text": "Burned again and again",
+      "sub": "fire preserved what usually rots"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The fires preserved wood",
+     "data": {
+      "text": "Preserved by fire",
+      "sub": "wood · seeds · esparto grass mats"
+     }
+    }
+   ]
+  },
+  "beakers": {
+   "queries": [
+    "clay pottery",
+    "ancient pottery",
+    "ceramic pot",
+    "clay cup",
+    "pottery wheel clay",
+    "museum pottery",
+    "mead honey"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "one of the highest concentrations",
+     "data": {
+      "text": "Bell Beaker pottery",
+      "sub": "one of the highest concentrations in Europe"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "in nineteen-oh-four",
+     "data": {
+      "value": "1904",
+      "label": "the name “Bell Beaker”",
+      "unit": "",
+      "note": "John Abercromby",
+      "group": false
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "From there, beakers spread",
+     "data": {
+      "title": "Bell Beakers spread",
+      "center": [
+       45.0,
+       0.0
+      ],
+      "span_km": 3000,
+      "borders": false,
+      "marker": {
+       "lat": 38.7,
+       "lon": -9.1,
+       "label": "Tagus estuary"
+      },
+      "points": [
+       {
+        "lat": 52.5,
+        "lon": -1.5,
+        "label": "Britain"
+       },
+       {
+        "lat": 53.2,
+        "lon": -8.0,
+        "label": "Ireland"
+       },
+       {
+        "lat": 37.5,
+        "lon": 14.2,
+        "label": "Sicily"
+       },
+       {
+        "lat": 34.0,
+        "lon": -6.0,
+        "label": "North Africa"
+       },
+       {
+        "lat": 37.72,
+        "lon": -2.48,
+        "label": "Orce"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "traces of beer and mead",
+     "data": {
+      "text": "Beer and mead",
+      "sub": "residues in some beakers"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "In twenty eighteen",
+     "data": {
+      "text": "2018: ancient DNA",
+      "sub": "Iberia vs Central Europe: only distantly related"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "in Britain, the Beaker style",
+     "data": {
+      "text": "Britain",
+      "sub": "new people · gene pool changed almost completely"
+     }
+    }
+   ]
+  },
+  "ivory": {
+   "queries": [
+    "elephant",
+    "elephants",
+    "hippopotamus",
+    "hippo water",
+    "asian elephant",
+    "mediterranean sea",
+    "ivory"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "thirty-one small ivory objects",
+     "data": {
+      "value": "31",
+      "label": "ivory objects",
+      "unit": "",
+      "note": "excavations 1963–1970 · pendants and buttons"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "hippopotamus ivory",
+     "data": {
+      "text": "Hippopotamus ivory",
+      "sub": "from the very beginning of the settlement"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "From African elephants",
+     "data": {
+      "text": "African and Asian elephant ivory",
+      "sub": "Pau et al., Complutum 2018"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "like Los Millares",
+     "data": {
+      "text": "Los Millares",
+      "sub": "Asian ivory found there too"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "That is still a hypothesis",
+     "data": {
+      "text": "Two routes? (hypothesis)",
+      "sub": "Africa → Atlantic coast · Asia → across the Mediterranean"
+     }
+    }
+   ]
+  },
+  "argar": {
+   "queries": [
+    "silver",
+    "copper ore",
+    "bronze metal",
+    "mountains spain",
+    "steep hill",
+    "dry hills",
+    "almeria desert"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "named after El Argar",
+     "data": {
+      "text": "Argaric culture",
+      "sub": "≈ 2200–1550 BC · named after El Argar, Almería"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "the size of modern Belgium",
+     "data": {
+      "text": "At its height",
+      "sub": "an area about the size of Belgium"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "bronze, silver and gold",
+     "data": {
+      "text": "Bronze · silver · gold",
+      "sub": "mined and worked"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "people stayed",
+     "data": {
+      "text": "Orce: people stayed",
+      "sub": "Copper Age → Bronze Age on the same hill · rare"
+     }
+    }
+   ]
+  },
+  "deep_past": {
+   "queries": [
+    "fossil",
+    "fossils rock",
+    "badlands",
+    "lake reeds",
+    "hippopotamus",
+    "deer antlers",
+    "stone tools"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "In nineteen eighty-three",
+     "data": {
+      "value": "1983",
+      "label": "“the oldest human in Europe”",
+      "unit": "",
+      "note": "Venta Micena · Josep Gibert",
+      "group": false
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "A young horse",
+     "data": {
+      "text": "A young horse?",
+      "sub": "most researchers: an extinct kind of horse"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "anatomy of a mistake",
+     "data": {
+      "text": "“The Orce skull: anatomy of a mistake”",
+      "sub": "Moyà-Solà & Köhler, 1997"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "one point four million years",
+     "data": {
+      "value": "≈ 1.4",
+      "label": "million years",
+      "unit": "",
+      "note": "milk tooth · Barranco León"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "More than a thousand stone tools",
+     "data": {
+      "value": "1,000+",
+      "label": "stone tools",
+      "unit": "",
+      "note": "+ hippos · giant deer · saber-toothed cat?"
+     }
+    }
+   ]
+  },
+  "future": {
+   "queries": [
+    "archaeology excavation",
+    "stone wall sunset",
+    "hills spain",
+    "dry hills path"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "March twenty twenty-seven",
+     "data": {
+      "text": "Dig until March 2027",
+      "sub": "next: inside the settlement"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "adobe huts",
+     "data": {
+      "text": "Next targets",
+      "sub": "Copper Age adobe huts · Bronze Age tombs"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "nine hundred and forty meters",
+     "data": {
+      "value": "940",
+      "label": "m fence",
+      "unit": "",
+      "note": "+ paths, parking, visitor centre"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "hills sunset",
+    "stone wall sunset",
+    "andalusia sunset",
+    "night sky hills",
+    "dry landscape sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "we don't know yet",
+     "data": {
+      "text": "Why outside the wall?",
+      "sub": "not known yet · people lived and worked outside, too"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "they kept rebuilding the same wall",
+     "data": {
+      "text": "The same wall, rebuilt",
+      "sub": "Copper Age → Bell Beakers → Bronze Age → Argaric"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Tell us in the comments",
+     "data": {
+      "text": "Why this hill?",
+      "sub": "tell us in the comments"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Altiplano de Granada.jpg",
+   "motion": "push-in"
+  },
+  "place-02": {
+   "type": "external-image",
+   "source": "commons:File:View over Rooftops of Orce, Spain - panoramio.jpg",
+   "motion": "pan-right",
+   "caption": "Orce today"
+  },
+  "place-03": {
+   "type": "external-image",
+   "source": "commons:File:PANORAMICA DE ORCE - panoramio.jpg",
+   "motion": "push-in",
+   "caption": "Orce, Granada highlands"
+  },
+  "place-05": {
+   "type": "external-image",
+   "source": "commons:File:La Sagra (5312884313).jpg",
+   "motion": "pan-left",
+   "caption": "Granada highlands · La Sagra mountain"
+  },
+  "dig-03": {
+   "type": "external-image",
+   "source": "commons:File:Enclave Arqueológico de Los Millares. Barbacana..jpg",
+   "motion": "pan-right",
+   "caption": "Copper Age walls at Los Millares, Almería · not Orce"
+  },
+  "dig-06": {
+   "type": "video",
+   "source": "veo:orce_settlement",
+   "veo": {
+    "prompt": "Copper Age hilltop settlement in dry southern Spain, about 2500 BC: a thick dry-stone wall with round bastions on a natural spur above a river valley, small round huts with adobe walls and reed roofs behind it, thin smoke from one hearth, dry hills and distant mountains, golden morning light, no people, no text, no logos, documentary style, slow aerial drift",
+    "seconds": 7
+   }
+  },
+  "dig-07": {
+   "type": "external-image",
+   "source": "commons:File:Los Millares (29256009570).jpg",
+   "motion": "push-in",
+   "caption": "Los Millares, a Copper Age site in Almería"
+  },
+  "house-02": {
+   "type": "external-image",
+   "source": "commons:File:Saddle Quern and Rubbing Stone.jpg",
+   "motion": "push-in",
+   "caption": "a prehistoric hand mill · museum, not from Orce"
+  },
+  "house-03": {
+   "type": "external-image",
+   "source": "commons:File:Prehistoric Times of Bohemia, Moravia and Slovakia - NM Prague 08.JPG",
+   "motion": "pan-right",
+   "caption": "prehistoric loom weights · National Museum, Prague"
+  },
+  "house-05": {
+   "type": "video",
+   "source": "veo:orce_hut",
+   "veo": {
+    "prompt": "Bronze Age, about 2000 BC, a small hut of stones and mud leaning against the outside of a massive dry-stone wall on a dry hillside in southern Spain; in front of it a flat stone hand mill with grain, clay pots and a simple upright loom with clay weights hanging from the threads, warm evening light, no people, no text, no logos, documentary style, slow push-in",
+    "seconds": 7
+   }
+  },
+  "fire-03": {
+   "type": "external-image",
+   "source": "commons:File:Esparto (Stipa tenacissima) en la Marina de Cope.jpg",
+   "motion": "pan-left",
+   "caption": "esparto grass"
+  },
+  "fire-04": {
+   "type": "external-image",
+   "source": "commons:File:Stipa tenacissima (48099263832).jpg",
+   "motion": "push-in"
+  },
+  "beakers-02": {
+   "type": "external-image",
+   "source": "commons:File:Museum für Vor- und Frühgeschichte Berlin 026.jpg",
+   "motion": "push-in",
+   "caption": "Bell Beakers · museum in Berlin"
+  },
+  "beakers-03": {
+   "type": "external-image",
+   "source": "commons:File:Museum für Vor- und Frühgeschichte Berlin 026a.JPG",
+   "motion": "pan-right"
+  },
+  "beakers-05": {
+   "type": "external-image",
+   "source": "commons:File:Tague estuary aerial view 2017-04 --3.jpg",
+   "motion": "push-in",
+   "caption": "Tagus estuary, Portugal"
+  },
+  "beakers-07": {
+   "type": "external-image",
+   "source": "commons:File:Bell Beaker Culture.png",
+   "motion": "push-in",
+   "caption": "Bell Beaker culture · map by Maptist"
+  },
+  "ivory-11": {
+   "type": "external-image",
+   "source": "commons:File:Los Millares. Taller metalúrgico..jpg",
+   "motion": "pan-right",
+   "caption": "Los Millares, Almería"
+  },
+  "ivory-12": {
+   "type": "external-image",
+   "source": "commons:File:Enclave Arqueológico de Los Millares. Zona interpretativa..jpg",
+   "motion": "pan-left"
+  },
+  "argar-06": {
+   "type": "external-image",
+   "source": "commons:File:El badland de Purullena.JPG",
+   "motion": "pan-right",
+   "caption": "Granada highlands"
+  },
+  "argar-07": {
+   "type": "external-image",
+   "source": "commons:File:Terrain near Guadix.jpg",
+   "motion": "push-in"
+  },
+  "deep_past-08": {
+   "type": "video",
+   "source": "veo:baza_lake",
+   "veo": {
+    "prompt": "Early Pleistocene lake shore in southern Spain, about 1.4 million years ago: a shallow lake with reeds, a few hippopotamuses in the water, giant deer with huge antlers grazing on the far shore, dry hills under a pale sky, no people, no text, no logos, documentary style, slow aerial drift",
+    "seconds": 7
+   }
+  },
+  "deep_past-10": {
+   "type": "external-image",
+   "source": "commons:File:Oldowan toolkit.jpg",
+   "motion": "pan-right",
+   "caption": "Oldowan-type stone tools · museum, not from Orce"
+  },
+  "deep_past-11": {
+   "type": "external-image",
+   "source": "commons:File:Hippopotamus antiquus. Museo de Prehistoria de Orce.01.jpg",
+   "motion": "pan-left",
+   "caption": "Hippopotamus antiquus · Museum of Prehistory, Orce"
+  },
+  "deep_past-12": {
+   "type": "external-image",
+   "source": "commons:File:Homotherium crenatidens fabrini MNHN.jpg",
+   "motion": "push-in",
+   "caption": "Homotherium, a saber-toothed cat · Paris"
+  },
+  "deep_past-06": {
+   "type": "external-image",
+   "source": "commons:File:Megaloceros giganteus Paris 25 05 2013 01.jpg",
+   "motion": "push-in",
+   "caption": "giant deer (Megaloceros) · Paris"
+  },
+  "future-03": {
+   "type": "external-image",
+   "source": "commons:File:Los Millares. Cabaña excavada al interior de la Línea II.jpg",
+   "motion": "push-in",
+   "caption": "a Copper Age hut at Los Millares · not Orce"
+  },
+  "finale-07": {
+   "type": "external-image",
+   "source": "commons:File:Sierra de La Sagra.jpg",
+   "motion": "push-in"
+  }
+ },
+ "picks": {}
+}
