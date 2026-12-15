@@ -76,7 +76,7 @@
     "dry hills"
    ],
    "dur": 5.1,
-   "pick": 87419,
+   "pick": 344327,
    "scene": "hook",
    "n": 3,
    "start": 15.3,
@@ -372,7 +372,7 @@
     "olive trees hills",
     "stone wall"
    ],
-   "dur": 4.72,
+   "dur": 4.71,
    "overlay": {
     "template": "lower-third",
     "cue": "for more than twenty years",
@@ -382,13 +382,13 @@
      "km_label": "km"
     },
     "start": 74.845,
-    "end": 78.8
+    "end": 78.79
    },
    "pick": 72596,
    "scene": "place",
    "n": 6,
    "start": 74.08,
-   "end": 78.8
+   "end": 78.79
   },
   {
    "id": "dig-01",
@@ -412,13 +412,13 @@
      "km_label": "km"
     },
     "start": 80.451,
-    "end": 85.72
+    "end": 85.71
    },
    "pick": 66272,
    "scene": "dig",
    "n": 0,
-   "start": 78.8,
-   "end": 85.72
+   "start": 78.79,
+   "end": 85.71
   },
   {
    "id": "dig-02",
@@ -444,13 +444,13 @@
      "km_label": "km"
     },
     "start": 89.641,
-    "end": 92.64
+    "end": 92.63
    },
-   "pick": 225519,
+   "pick": 315262,
    "scene": "dig",
    "n": 1,
-   "start": 85.72,
-   "end": 92.64
+   "start": 85.71,
+   "end": 92.63
   },
   {
    "id": "dig-03",
@@ -461,8 +461,8 @@
    "caption": "Copper Age walls at Los Millares, Almería · not Orce",
    "scene": "dig",
    "n": 2,
-   "start": 92.64,
-   "end": 96.7,
+   "start": 92.63,
+   "end": 96.69,
    "asset_id": "commons-enclave-arqueol-gico-de-los-millares-barbacana"
   },
   {
@@ -489,13 +489,13 @@
      "km_label": "km"
     },
     "start": 97.304,
-    "end": 103.42
+    "end": 103.41
    },
    "pick": 164232,
    "scene": "dig",
    "n": 3,
-   "start": 96.7,
-   "end": 103.42
+   "start": 96.69,
+   "end": 103.41
   },
   {
    "id": "dig-05",
@@ -519,13 +519,13 @@
      "km_label": "km"
     },
     "start": 106.46,
-    "end": 110.14
+    "end": 110.13
    },
    "pick": 131293,
    "scene": "dig",
    "n": 4,
-   "start": 103.42,
-   "end": 110.14
+   "start": 103.41,
+   "end": 110.13
   },
   {
    "id": "dig-06",
@@ -545,21 +545,27 @@
      "km_label": "km"
     },
     "start": 112.74,
-    "end": 116.86
+    "end": 116.85
    },
    "scene": "dig",
    "n": 5,
-   "start": 110.14,
-   "end": 116.86,
+   "start": 110.13,
+   "end": 116.85,
    "label": "RECONSTRUCTION"
   },
   {
    "id": "dig-07",
-   "type": "external-image",
-   "motion": "push-in",
-   "dur": 6.72,
-   "source": "commons:File:Los Millares (29256009570).jpg",
-   "caption": "Los Millares, a Copper Age site in Almería",
+   "type": "stock",
+   "query": "archaeology excavation",
+   "queries": [
+    "archaeological dig",
+    "trowel soil",
+    "stone wall",
+    "ancient ruins stones",
+    "dry stone wall",
+    "dry hills"
+   ],
+   "dur": 6.73,
    "overlay": {
     "template": "lower-third",
     "cue": "changed once more",
@@ -571,11 +577,11 @@
     "start": 117.569,
     "end": 123.58
    },
+   "pick": 43953,
    "scene": "dig",
    "n": 6,
-   "start": 116.86,
-   "end": 123.58,
-   "asset_id": "commons-los-millares-29256009570"
+   "start": 116.85,
+   "end": 123.58
   },
   {
    "id": "house-01",
@@ -787,7 +793,7 @@
      "sub": "wood · seeds · esparto grass mats",
      "km_label": "km"
     },
-    "start": 176.82,
+    "start": 176.819,
     "end": 183.35
    },
    "scene": "fire",
@@ -1468,16 +1474,23 @@
   },
   {
    "id": "argar-02",
-   "type": "external-image",
-   "motion": "pan-right",
+   "type": "stock",
+   "query": "copper ore",
+   "queries": [
+    "silver",
+    "bronze metal",
+    "mountains spain",
+    "steep hill",
+    "dry hills",
+    "almeria desert",
+    "stone wall"
+   ],
    "dur": 4.15,
-   "source": "commons:File:El altiplano de Baza.jpg",
-   "caption": "Granada highlands near Baza",
+   "pick": 182137,
    "scene": "argar",
    "n": 1,
    "start": 330.2,
-   "end": 334.35,
-   "asset_id": "commons-el-altiplano-de-baza"
+   "end": 334.35
   },
   {
    "id": "argar-03",
@@ -1896,7 +1909,7 @@
      "note": "+ hippos · giant deer · saber-toothed cat?",
      "km_label": "km"
     },
-    "start": 429.116,
+    "start": 429.151,
     "end": 432.75
    },
    "scene": "deep_past",
@@ -1943,7 +1956,7 @@
     "stone wall"
    ],
    "dur": 5.55,
-   "pick": 202906,
+   "pick": 156619,
    "scene": "future",
    "n": 0,
    "start": 445.61,
@@ -1972,7 +1985,7 @@
     "start": 451.268,
     "end": 456.71
    },
-   "pick": 56261,
+   "pick": 154977,
    "scene": "future",
    "n": 1,
    "start": 451.16,
@@ -2001,7 +2014,7 @@
     "start": 457.308,
     "end": 463.29
    },
-   "pick": 226711,
+   "pick": 366079,
    "scene": "future",
    "n": 2,
    "start": 456.71,
@@ -2032,7 +2045,7 @@
     "start": 464.871,
     "end": 469.87
    },
-   "pick": 209485,
+   "pick": 111483,
    "scene": "future",
    "n": 3,
    "start": 463.29,
@@ -2050,7 +2063,7 @@
     "stone wall"
    ],
    "dur": 6.58,
-   "pick": 19607,
+   "pick": 111488,
    "scene": "future",
    "n": 4,
    "start": 469.87,

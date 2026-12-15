@@ -67,7 +67,7 @@
       "dry hills"
      ],
      "dur": 5.1,
-     "pick": "pix:87419"
+     "pick": "pix:344327"
     },
     {
      "id": "hook-05",
@@ -373,7 +373,7 @@
        "note": "Spain's Ministry of Culture · 2026/27"
       }
      },
-     "pick": "pix:225519"
+     "pick": "pix:315262"
     },
     {
      "id": "dig-03",
@@ -451,11 +451,17 @@
     },
     {
      "id": "dig-07",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "archaeology excavation",
+     "queries": [
+      "archaeological dig",
+      "trowel soil",
+      "stone wall",
+      "ancient ruins stones",
+      "dry stone wall",
+      "dry hills"
+     ],
      "dur": "rest",
-     "source": "commons:File:Los Millares (29256009570).jpg",
-     "caption": "Los Millares, a Copper Age site in Almería",
      "overlay": {
       "template": "lower-third",
       "cue": "changed once more",
@@ -463,7 +469,8 @@
        "text": "≈ 2000 BC",
        "sub": "changed again · a new culture arrives"
       }
-     }
+     },
+     "pick": "pix:43953"
     }
    ]
   },
@@ -1179,11 +1186,19 @@
     },
     {
      "id": "argar-02",
-     "type": "external-image",
-     "motion": "pan-right",
+     "type": "stock",
+     "query": "copper ore",
+     "queries": [
+      "silver",
+      "bronze metal",
+      "mountains spain",
+      "steep hill",
+      "dry hills",
+      "almeria desert",
+      "stone wall"
+     ],
      "dur": 4.15,
-     "source": "commons:File:El altiplano de Baza.jpg",
-     "caption": "Granada highlands near Baza"
+     "pick": "pix:182137"
     },
     {
      "id": "argar-03",
@@ -1552,7 +1567,7 @@
       "stone wall"
      ],
      "dur": 5.55,
-     "pick": "pix:202906"
+     "pick": "pix:156619"
     },
     {
      "id": "future-02",
@@ -1574,7 +1589,7 @@
        "sub": "next: inside the settlement"
       }
      },
-     "pick": "pix:56261"
+     "pick": "pix:154977"
     },
     {
      "id": "future-03",
@@ -1596,7 +1611,7 @@
        "sub": "Copper Age adobe huts · Bronze Age tombs"
       }
      },
-     "pick": "pix:226711"
+     "pick": "pix:366079"
     },
     {
      "id": "future-04",
@@ -1620,7 +1635,7 @@
        "note": "+ paths, parking, visitor centre"
       }
      },
-     "pick": "pix:209485"
+     "pick": "pix:111483"
     },
     {
      "id": "future-05",
@@ -1634,7 +1649,7 @@
       "stone wall"
      ],
      "dur": "rest",
-     "pick": "pix:19607"
+     "pick": "pix:111488"
     }
    ]
   },
