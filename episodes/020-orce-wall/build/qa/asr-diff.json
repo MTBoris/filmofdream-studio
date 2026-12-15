@@ -507,7 +507,7 @@
   "hill",
   "was",
   "famous",
-  "long",
+  "lawn",
   "before",
   "the",
   "new",
@@ -681,7 +681,7 @@
   "centuries",
   "the",
   "local",
-  "gene",
+  "jean",
   "pool",
   "changed",
   "almost",
@@ -728,7 +728,7 @@
   "a",
   "team",
   "from",
-  "granada",
+  "grenada",
   "and",
   "gothenburg",
   "looked",
@@ -782,7 +782,7 @@
   "the",
   "highlands",
   "of",
-  "granada",
+  "grenada",
   "more",
   "than",
   "4",
@@ -1582,6 +1582,15 @@
    "minor": false
   },
   {
+   "t": 191.6,
+   "op": "replace",
+   "expected": "long",
+   "heard": "lawn",
+   "line": "But this hill was famous long before the new wall. Because of its pottery.",
+   "flags": [],
+   "minor": false
+  },
+  {
    "t": 207.5,
    "op": "delete",
    "expected": "nineteen-oh-four nineteen-oh-four nineteen-oh-four",
@@ -1622,6 +1631,15 @@
    "minor": false
   },
   {
+   "t": 256.3,
+   "op": "replace",
+   "expected": "gene",
+   "heard": "jean",
+   "line": "But in Britain, the Beaker style arrived together with new people. Within a few centuries, the local gene pool changed almost completely.",
+   "flags": [],
+   "minor": false
+  },
+  {
    "t": 261.3,
    "op": "replace",
    "expected": "Orce",
@@ -1633,7 +1651,7 @@
    "minor": false
   },
   {
-   "t": 264.3,
+   "t": 264.6,
    "op": "delete",
    "expected": "nineteen sixty-three sixty-three",
    "heard": "",
@@ -1684,6 +1702,28 @@
    "heard": "",
    "line": "In twenty eighteen, a team from Granada and Gothenburg looked at where this ivory came from. Some of it was hippopotamus ivory, used from the very beginning of the settlement. A few pieces came from whales and wild boars.",
    "flags": [],
+   "minor": false
+  },
+  {
+   "t": 279.1,
+   "op": "replace",
+   "expected": "Granada",
+   "heard": "grenada",
+   "line": "In twenty eighteen, a team from Granada and Gothenburg looked at where this ivory came from. Some of it was hippopotamus ivory, used from the very beginning of the settlement. A few pieces came from whales and wild boars.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
+   "t": 299.7,
+   "op": "replace",
+   "expected": "Granada",
+   "heard": "grenada",
+   "line": "Asian elephant ivory, in the highlands of Granada, more than four thousand years ago.",
+   "flags": [
+    "name"
+   ],
    "minor": false
   },
   {
@@ -1853,7 +1893,7 @@
    "minor": false
   },
   {
-   "t": 382.2,
+   "t": 382.3,
    "op": "replace",
    "expected": "Josep Gibert",
    "heard": "giuseppe gibbard",
@@ -1897,7 +1937,7 @@
    "minor": false
   },
   {
-   "t": 406.7,
+   "t": 406.6,
    "op": "replace",
    "expected": "Orce",
    "heard": "orse",
@@ -1908,7 +1948,7 @@
    "minor": false
   },
   {
-   "t": 409.5,
+   "t": 409.6,
    "op": "replace",
    "expected": "Gibert",
    "heard": "gibbert",

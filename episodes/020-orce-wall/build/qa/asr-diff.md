@@ -1,6 +1,6 @@
 # ASR check: what the recogniser heard vs narration.txt
 
-Audio `out/narration.wav`, faster-whisper `medium`, en. 1430 words compared (numbers and punctuation ignored); **63 differences** to listen to, 31 of them in names / stress-marked words / homographs.
+Audio `out/narration.wav`, faster-whisper `medium`, en. 1430 words compared (numbers and punctuation ignored); **67 differences** to listen to, 33 of them in names / stress-marked words / homographs.
 
 Recognition shows wrong words and mangled names, **not stress**: рóга / рогá look the same in text. A difference is a place to LISTEN to, not always an error (Whisper also mishears).
 
@@ -20,6 +20,8 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 3:30 | Abercromby | abercrombie | name | Bell Beakers are cups shaped like an upside-down bell. The name was introduced in ninet… |
 | 3:33 | twenty-eight twenty-eight hundred B C | bc | name | This style appeared as early as twenty-eight hundred B.C. The earliest so-called mariti… |
 | 4:21 | Orce | morse | name | And here is my favorite detail from Orce. |
+| 4:39 | Granada | grenada | name | In twenty eighteen, a team from Granada and Gothenburg looked at where this ivory came … |
+| 4:59 | Granada | grenada | name | Asian elephant ivory, in the highlands of Granada, more than four thousand years ago. |
 | 5:03 | Orce | orse | name | And Orce is not alone. Asian elephant ivory has turned up at other Copper Age sites in … |
 | 5:10 | Millares | millars | name | And Orce is not alone. Asian elephant ivory has turned up at other Copper Age sites in … |
 | 5:29 | two thousand B C | bc | name | Now, about those newcomers. Around two thousand B.C., when the wall was changed again, … |
@@ -55,8 +57,10 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 1:47 | twenty-five twenty-five fifty | — |  | According to the team, the wall was first built between twenty-five fifty and twenty-fi… |
 | 1:50 | did | — |  | And it did not stay the same. It was rebuilt around twenty-two hundred B.C., at the sta… |
 | 3:05 | esparto | asparto |  | The fires preserved wood from the old defenses. They preserved seeds. And even pieces o… |
+| 3:11 | long | lawn |  | But this hill was famous long before the new wall. Because of its pottery. |
 | 3:27 | nineteen-oh-four nineteen-oh-four nineteen-oh-four | — |  | Bell Beakers are cups shaped like an upside-down bell. The name was introduced in ninet… |
 | 3:58 | twenty eighteen | — |  | And then DNA added a twist. In twenty eighteen, a large genetic study found that the ea… |
+| 4:16 | gene | jean |  | But in Britain, the Beaker style arrived together with new people. Within a few centuri… |
 | 4:24 | nineteen sixty-three sixty-three | — |  | In the old excavations, from nineteen sixty-three to nineteen seventy, archaeologists f… |
 | 4:25 | nineteen seventy | — |  | In the old excavations, from nineteen sixty-three to nineteen seventy, archaeologists f… |
 | 4:28 | thirty-one thirty-one | — |  | In the old excavations, from nineteen sixty-three to nineteen seventy, archaeologists f… |
