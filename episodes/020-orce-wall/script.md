@@ -96,3 +96,7 @@
 - Слоновая кость: Pau et al. 2018 (рефераты *Complutum*) — 31 предмет, бегемот с начала заселения, африканский и азиатский слон, кит, кабан; азиатская кость продолжается в ранней бронзе. Lоs Millares и гипотеза двух путей — García Sanjuán et al. (Валенсина).
 - Детские захоронения в урнах (есть в пресс-релизе) — сознательно не упоминаются (правило «без трагедий/детского»).
 - Произношение (Andrew, en-US): Orce, Cerro de la Virgen, Julián Martínez, Juan Antonio Cámara, Tagus, Abercromby, Los Millares, Almería, El Argar, Argaric, Josep Gibert, Venta Micena, Barranco León — проверить по `asr-diff.md`.
+
+## Картинки в сборке (Claude Code, 2026-12-15)
+- Загружено unlisted: https://youtu.be/Ay2ClT4LBdg (сборка 49663044262, 8:45). Подробности и мелкие недочёты — `docs/HANDOFF.md`.
+- Реконструкции: поселение (dig-06), хижина у стены (house-05), озеро Баса 1,4 млн лет (deep_past-08) — $1.47.
