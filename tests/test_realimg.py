@@ -196,3 +196,16 @@ def test_check_writes_one_line_per_source(tmp_path, monkeypatch):
     assert lines[1].startswith("REFUSED") and "face" in lines[1]
     assert lines[2].startswith("REFUSED") and "bad source" in lines[2]
     assert out.read_text(encoding="utf-8").count("\n") == 3
+
+
+def test_fill_meta_replaces_angle_brackets_in_credits(tmp_path):
+    # 020: a Commons author string «José-Manuel Benito Álvarez (España) —> Locutus Borg» made YouTube refuse the description
+    meta = {"title": "t", "description": "Video\n{CHAPTERS}\n{IMAGE_CREDITS}", "chapters": [["a", "Start"]]}
+    (tmp_path / "m.json").write_text(json.dumps(meta), encoding="utf-8")
+    (tmp_path / "tl.json").write_text(json.dumps({"scenes": [{"scene": "a", "start": 0}]}))
+    (tmp_path / "assets.json").write_text(json.dumps({"x": {"credit": "«Chopper» — J. B. (España) —> Locutus Borg, CC BY-SA 2.5 <x>"}}),
+                                          encoding="utf-8")
+    subprocess.run([sys.executable, "scripts/fill_meta.py", str(tmp_path / "m.json"), str(tmp_path / "tl.json"),
+                    str(tmp_path / "out.json"), str(tmp_path / "assets.json")], check=True)
+    d = json.load(open(tmp_path / "out.json", encoding="utf-8"))["description"]
+    assert "<" not in d and ">" not in d and "→ Locutus Borg" in d
