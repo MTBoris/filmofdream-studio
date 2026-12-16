@@ -644,65 +644,11 @@
    "motion": "pan-left",
    "caption": "Lagonaki Plateau in winter"
   },
-  "return-12": {
-   "query": "wisent",
-   "queries": [
-    "wisent",
-    "zubr",
-    "bison bonasus",
-    "european bison forest",
-    "european bison winter",
-    "european bison walking"
-   ]
-  },
-  "scout-01": {
-   "query": "wisent",
-   "queries": [
-    "wisent",
-    "zubr",
-    "bison bonasus",
-    "european bison forest",
-    "european bison winter",
-    "european bison walking"
-   ]
-  },
   "finale-03": {
-   "query": "wisent",
-   "queries": [
-    "wisent",
-    "zubr",
-    "bison bonasus",
-    "european bison forest",
-    "european bison winter",
-    "european bison walking"
-   ]
-  },
-  "mountains-03": {
-   "query": "wisent",
-   "queries": [
-    "wisent",
-    "zubr",
-    "bison bonasus",
-    "european bison forest",
-    "european bison winter",
-    "european bison walking"
-   ]
-  },
-  "hook_question-03": {
-   "query": "snowy forest",
-   "queries": [
-    "empty snowy forest",
-    "winter forest fog",
-    "snow forest mountain"
-   ]
-  },
-  "trail-09": {
-   "query": "mountain forest fog",
-   "queries": [
-    "foggy mountain forest",
-    "forest ridge mist",
-    "beech forest mountain"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Zubr03.jpg",
+   "motion": "push-in",
+   "caption": "European bison · Askania-Nova"
   }
  },
  "picks": {
@@ -774,6 +720,11 @@
   "finale-05": "pix:258980",
   "finale-06": "pix:226354",
   "finale-07": "pix:203406",
-  "hook_question-02": "pix:127517"
+  "hook_question-02": "pix:127517",
+  "hook_question-03": "pix:243875",
+  "trail-09": "pix:59291",
+  "return-12": "pix:198398",
+  "mountains-03": "pix:330323",
+  "scout-01": "pix:260397"
  }
 }

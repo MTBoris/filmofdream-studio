@@ -121,11 +121,13 @@
     {
      "id": "hook_question-03",
      "type": "stock",
-     "query": "snowy forest",
+     "query": "bison snow",
      "queries": [
-      "empty snowy forest",
-      "winter forest fog",
-      "snow forest mountain"
+      "caucasus mountains",
+      "black sea mountains",
+      "mountain clouds",
+      "mountain forest",
+      "european bison"
      ],
      "dur": 7.39,
      "overlay": {
@@ -136,7 +138,8 @@
        "label": "wild wisent left in 1927",
        "unit": ""
       }
-     }
+     },
+     "pick": "pix:243875"
     },
     {
      "id": "hook_question-04",
@@ -378,11 +381,17 @@
     {
      "id": "trail-09",
      "type": "stock",
-     "query": "mountain forest fog",
+     "query": "black sea coast",
      "queries": [
-      "foggy mountain forest",
-      "forest ridge mist",
-      "beech forest mountain"
+      "caucasus mountains",
+      "mountain forest",
+      "alpine meadow",
+      "mountain trail",
+      "mountain ridge",
+      "mountain lake",
+      "fir forest",
+      "mountain pass",
+      "european bison"
      ],
      "dur": 6.23,
      "overlay": {
@@ -392,7 +401,8 @@
        "text": "Sergei Trepet",
        "sub": "leading researcher, Caucasus Nature Reserve"
       }
-     }
+     },
+     "pick": "pix:59291"
     },
     {
      "id": "trail-10",
@@ -1027,15 +1037,21 @@
     {
      "id": "return-12",
      "type": "stock",
-     "query": "wisent",
+     "query": "bison herd",
      "queries": [
-      "zubr",
-      "bison bonasus",
-      "european bison forest",
-      "european bison winter",
-      "european bison walking"
+      "european bison",
+      "bison calf",
+      "steppe",
+      "mountain forest",
+      "bison meadow",
+      "bison family",
+      "fir forest",
+      "bison herd forest",
+      "alpine meadow",
+      "bison snow"
      ],
-     "dur": 4.78
+     "dur": 4.78,
+     "pick": "pix:198398"
     },
     {
      "id": "return-13",
@@ -1221,15 +1237,17 @@
     {
      "id": "mountains-03",
      "type": "stock",
-     "query": "wisent",
+     "query": "bison snow",
      "queries": [
-      "zubr",
-      "bison bonasus",
-      "european bison forest",
-      "european bison winter",
-      "european bison walking"
+      "alpine meadow",
+      "mountain forest",
+      "fir forest snow",
+      "mountain valley",
+      "bison grazing",
+      "european bison"
      ],
-     "dur": 5.75
+     "dur": 5.75,
+     "pick": "pix:330323"
     },
     {
      "id": "mountains-04",
@@ -1545,13 +1563,18 @@
     {
      "id": "scout-01",
      "type": "stock",
-     "query": "wisent",
+     "query": "bison forest",
      "queries": [
-      "zubr",
-      "bison bonasus",
-      "european bison forest",
-      "european bison winter",
-      "european bison walking"
+      "mountain plateau",
+      "alpine meadow",
+      "mountain meadow fog",
+      "bison walking",
+      "winter mountains",
+      "snow forest",
+      "camera trap",
+      "bison snow",
+      "mountain forest",
+      "european bison"
      ],
      "dur": 6.5,
      "overlay": {
@@ -1561,7 +1584,8 @@
        "text": "Scouts",
        "sub": "alone or in small groups · settling can take years"
       }
-     }
+     },
+     "pick": "pix:260397"
     },
     {
      "id": "scout-02",
@@ -1754,16 +1778,11 @@
     },
     {
      "id": "finale-03",
-     "type": "stock",
-     "query": "wisent",
-     "queries": [
-      "zubr",
-      "bison bonasus",
-      "european bison forest",
-      "european bison winter",
-      "european bison walking"
-     ],
-     "dur": 6.92
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.92,
+     "source": "commons:File:Zubr03.jpg",
+     "caption": "European bison · Askania-Nova"
     },
     {
      "id": "finale-04",
