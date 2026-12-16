@@ -120,6 +120,7 @@ def validate_structure(sb):
         hint = " (this looks like the old v1 format: scene -> shots; v2 needs {\"version\": 2, \"scenes\": [...]})" if isinstance(sb, dict) else ""
         return ["storyboard has no 'scenes' list" + hint], warns
     seen_scenes, seen_ids = set(), set()
+    id_sources = {}   # asset id -> the source it was made from
     if sb.get("stock_profile", "open-water") not in STOCK_PROFILES:
         errs.append(f"stock_profile must be one of {STOCK_PROFILES}, got {sb.get('stock_profile')!r}")
     for sc in sb["scenes"]:
@@ -175,6 +176,11 @@ def validate_structure(sb):
                     errs.append(f"{where}: bad source {s['source']!r} (commons:File:Name.jpg, nasa:ID, pexels:photo:ID)")
                 elif s.get("source") and t != "external-image":
                     errs.append(f"{where}: 'source' belongs on an external-image shot")
+                if aid and s.get("source"):   # 021: two Cyrillic Commons names slugged to one id -> the same photo twice
+                    prev = id_sources.setdefault(aid, s["source"])
+                    if prev != s["source"]:
+                        errs.append(f"{where}: asset id {aid!r} is made from two different sources ({prev!r} and "
+                                    f"{s['source']!r}) - set an explicit 'asset_id' on one of the shots")
                 if not aid:
                     errs.append(f"{where}: {t} shot needs 'asset_id'")
                 elif t == "external-image" and not s.get("source"):

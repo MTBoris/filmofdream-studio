@@ -183,3 +183,16 @@ def test_every_stock2_profile_is_accepted_by_sb2():
     """A new stock profile must be added both in stock2.PROFILES and in sb2.STOCK_PROFILES (017: 'sea-turtles' was refused)."""
     import stock2
     assert set(stock2.PROFILES) == set(sb2.STOCK_PROFILES)
+
+
+def test_two_sources_with_one_asset_id_are_refused():
+    """021: «Силуэт Фишта в облаках.jpg» and «Вид на Фишт с Оштена.jpg» both slugged to 'commons' -> one photo twice."""
+    b = board()
+    b["scenes"][1]["shots"] = [
+        {"id": "b1", "type": "external-image", "source": "commons:File:Силуэт Фишта в облаках.jpg", "dur": 10},
+        {"id": "b2", "type": "external-image", "source": "commons:File:Вид на Фишт с Оштена.jpg", "dur": 10}]
+    errs, _ = sb2.validate_structure(b)
+    assert any("two different sources" in e for e in errs)
+    b["scenes"][1]["shots"][1]["asset_id"] = "commons-fisht-from-oshten"
+    errs, _ = sb2.validate_structure(b)
+    assert not any("two different sources" in e for e in errs)
