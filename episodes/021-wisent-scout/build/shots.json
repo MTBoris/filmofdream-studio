@@ -1,0 +1,2255 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.26,
+   "source": "commons:File:Массив Ачешбок, Адыгея, Acheshbok, Adygea.jpg",
+   "caption": "Western Caucasus · Adygea",
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 6.26,
+   "asset_id": "commons-acheshbok-adygea"
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "european bison",
+   "queries": [
+    "mountain meadow",
+    "caucasus mountains",
+    "bison",
+    "mountain trail",
+    "forest ridge",
+    "mountain forest"
+   ],
+   "dur": 6.26,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "A wisent. A European bison",
+    "data": {
+     "text": "Summer 2026 · Caucasus Nature Reserve",
+     "sub": "a wisent far from its usual range",
+     "km_label": "km"
+    },
+    "start": 6.807,
+    "end": 12.52
+   },
+   "pick": 305924,
+   "scene": "hook",
+   "n": 1,
+   "start": 6.26,
+   "end": 12.52
+  },
+  {
+   "id": "hook-03",
+   "type": "stock",
+   "query": "caucasus mountains",
+   "queries": [
+    "mountain meadow",
+    "european bison",
+    "bison",
+    "mountain trail",
+    "forest ridge",
+    "mountain forest"
+   ],
+   "dur": 6.26,
+   "pick": 90564,
+   "scene": "hook",
+   "n": 2,
+   "start": 12.52,
+   "end": 18.78
+  },
+  {
+   "id": "hook-04",
+   "type": "stock",
+   "query": "bison",
+   "queries": [
+    "mountain meadow",
+    "european bison",
+    "caucasus mountains",
+    "mountain trail",
+    "forest ridge",
+    "mountain forest"
+   ],
+   "dur": 6.27,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Scientists have a word",
+    "data": {
+     "text": "“A scout”",
+     "sub": "what scientists call animals like this",
+     "km_label": "km"
+    },
+    "start": 20.717,
+    "end": 25.05
+   },
+   "pick": 168787,
+   "scene": "hook",
+   "n": 3,
+   "start": 18.78,
+   "end": 25.05
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "caucasus mountains",
+   "queries": [
+    "black sea mountains",
+    "bison snow",
+    "mountain clouds",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 4.47,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Why would one of the heaviest",
+    "data": {
+     "text": "Why cross the mountains?",
+     "sub": "and how did wisent come back at all?",
+     "km_label": "km"
+    },
+    "start": 25.084,
+    "end": 29.52
+   },
+   "pick": 178262,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 25.05,
+   "end": 29.52
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "black sea mountains",
+   "queries": [
+    "caucasus mountains",
+    "bison snow",
+    "mountain clouds",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 4.47,
+   "pick": 127517,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 29.52,
+   "end": 33.99
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "bison snow",
+   "queries": [
+    "caucasus mountains",
+    "black sea mountains",
+    "mountain clouds",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 7.39,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "there were none left in the wild",
+    "data": {
+     "value": "0",
+     "label": "wild wisent left in 1927",
+     "unit": "",
+     "km_label": "km"
+    },
+    "start": 34.584,
+    "end": 41.38
+   },
+   "pick": 243875,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 33.99,
+   "end": 41.38
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "mountain clouds",
+   "queries": [
+    "caucasus mountains",
+    "black sea mountains",
+    "bison snow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 7.38,
+   "pick": 34608,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 41.38,
+   "end": 48.76
+  },
+  {
+   "id": "trail-01",
+   "type": "stock",
+   "query": "caucasus mountains",
+   "queries": [
+    "mountain forest",
+    "alpine meadow",
+    "mountain trail",
+    "mountain ridge",
+    "mountain lake",
+    "fir forest",
+    "mountain pass",
+    "black sea coast",
+    "european bison"
+   ],
+   "dur": 4.18,
+   "pick": 91473,
+   "scene": "trail",
+   "n": 0,
+   "start": 48.76,
+   "end": 52.94
+  },
+  {
+   "id": "trail-02",
+   "type": "stock",
+   "query": "mountain forest",
+   "queries": [
+    "caucasus mountains",
+    "alpine meadow",
+    "mountain trail",
+    "mountain ridge",
+    "mountain lake",
+    "fir forest",
+    "mountain pass",
+    "black sea coast",
+    "european bison"
+   ],
+   "dur": 5.54,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "two thousand eight hundred square kilometers",
+    "data": {
+     "value": "≈ 2,800",
+     "label": "Caucasus Nature Reserve",
+     "unit": "km²",
+     "note": "founded in 1924",
+     "km_label": "km"
+    },
+    "start": 53.537,
+    "end": 58.48
+   },
+   "pick": 335040,
+   "scene": "trail",
+   "n": 1,
+   "start": 52.94,
+   "end": 58.48
+  },
+  {
+   "id": "trail-03",
+   "type": "stock",
+   "query": "alpine meadow",
+   "queries": [
+    "caucasus mountains",
+    "mountain forest",
+    "mountain trail",
+    "mountain ridge",
+    "mountain lake",
+    "fir forest",
+    "mountain pass",
+    "black sea coast",
+    "european bison"
+   ],
+   "dur": 5.54,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Mavrikoshka",
+    "data": {
+     "text": "Mt Mavrikoshka · Cherkessky Pass",
+     "sub": "a male wisent, photographed by hikers",
+     "km_label": "km"
+    },
+    "start": 63.52,
+    "end": 64.02
+   },
+   "pick": 2266,
+   "scene": "trail",
+   "n": 2,
+   "start": 58.48,
+   "end": 64.02
+  },
+  {
+   "id": "trail-04",
+   "type": "stock",
+   "query": "mountain trail",
+   "queries": [
+    "caucasus mountains",
+    "mountain forest",
+    "alpine meadow",
+    "mountain ridge",
+    "mountain lake",
+    "fir forest",
+    "mountain pass",
+    "black sea coast",
+    "european bison"
+   ],
+   "dur": 5.54,
+   "pick": 82216,
+   "scene": "trail",
+   "n": 3,
+   "start": 64.02,
+   "end": 69.56
+  },
+  {
+   "id": "trail-05",
+   "type": "stock",
+   "query": "mountain ridge",
+   "queries": [
+    "caucasus mountains",
+    "mountain forest",
+    "alpine meadow",
+    "mountain trail",
+    "mountain lake",
+    "fir forest",
+    "mountain pass",
+    "black sea coast",
+    "european bison"
+   ],
+   "dur": 6.23,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "route number thirty",
+    "data": {
+     "text": "Route No. 30",
+     "sub": "“Across the mountains to the sea” · Guzeripl → Black Sea",
+     "km_label": "km"
+    },
+    "start": 70.156,
+    "end": 75.79
+   },
+   "pick": 22512,
+   "scene": "trail",
+   "n": 4,
+   "start": 69.56,
+   "end": 75.79
+  },
+  {
+   "id": "trail-06",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.23,
+   "source": "commons:File:Oshten view 2024.jpg",
+   "caption": "Toward Guzeripl, from Mount Oshten",
+   "scene": "trail",
+   "n": 5,
+   "start": 75.79,
+   "end": 82.02,
+   "asset_id": "commons-oshten-view-2024"
+  },
+  {
+   "id": "trail-07",
+   "type": "stock",
+   "query": "fir forest",
+   "queries": [
+    "caucasus mountains",
+    "mountain forest",
+    "alpine meadow",
+    "mountain trail",
+    "mountain ridge",
+    "mountain lake",
+    "mountain pass",
+    "black sea coast",
+    "european bison"
+   ],
+   "dur": 6.23,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "three camera traps",
+    "data": {
+     "title": "Western Caucasus",
+     "center": [
+      43.9,
+      39.95
+     ],
+     "span_km": 95,
+     "borders": false,
+     "marker": {
+      "lat": 43.983,
+      "lon": 40.117,
+      "label": "Guzeripl"
+     },
+     "points": [
+      {
+       "lat": 43.938,
+       "lon": 39.803,
+       "label": "Lake Khuko"
+      },
+      {
+       "lat": 43.941,
+       "lon": 39.902,
+       "label": "Mt Fisht"
+      },
+      {
+       "lat": 43.585,
+       "lon": 39.723,
+       "label": "Sochi"
+      }
+     ],
+     "areas": [
+      {
+       "lat": 43.45,
+       "lon": 39.35,
+       "label": "BLACK SEA"
+      },
+      {
+       "lat": 44.1,
+       "lon": 40.0,
+       "label": "LAGONAKI",
+       "size": 24
+      }
+     ],
+     "lines": [
+      {
+       "points": [
+        [
+         43.983,
+         40.117
+        ],
+        [
+         43.938,
+         39.803
+        ]
+       ],
+       "label": "≥ 25 km straight · ≈ 40 km on foot",
+       "label_at": [
+        44.02,
+        39.96
+       ]
+      }
+     ],
+     "km_label": "km"
+    },
+    "start": 84.135,
+    "end": 88.25
+   },
+   "pick": 143485,
+   "scene": "trail",
+   "n": 6,
+   "start": 82.02,
+   "end": 88.25
+  },
+  {
+   "id": "trail-08",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.23,
+   "source": "commons:File:Oshten mountain.jpg",
+   "caption": "Mount Oshten · Western Caucasus",
+   "scene": "trail",
+   "n": 7,
+   "start": 88.25,
+   "end": 94.48,
+   "asset_id": "commons-oshten-mountain"
+  },
+  {
+   "id": "trail-09",
+   "type": "stock",
+   "query": "black sea coast",
+   "queries": [
+    "caucasus mountains",
+    "mountain forest",
+    "alpine meadow",
+    "mountain trail",
+    "mountain ridge",
+    "mountain lake",
+    "fir forest",
+    "mountain pass",
+    "european bison"
+   ],
+   "dur": 6.23,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Sergei Trepet",
+    "data": {
+     "text": "Sergei Trepet",
+     "sub": "leading researcher, Caucasus Nature Reserve",
+     "km_label": "km"
+    },
+    "start": 97.693,
+    "end": 100.71
+   },
+   "pick": 59291,
+   "scene": "trail",
+   "n": 8,
+   "start": 94.48,
+   "end": 100.71
+  },
+  {
+   "id": "trail-10",
+   "type": "stock",
+   "query": "caucasus mountains",
+   "queries": [
+    "mountain forest",
+    "alpine meadow",
+    "mountain trail",
+    "mountain ridge",
+    "mountain lake",
+    "fir forest",
+    "mountain pass",
+    "black sea coast",
+    "european bison"
+   ],
+   "dur": 4.88,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "at least twenty-five kilometers",
+    "data": {
+     "value": "25+",
+     "label": "in a straight line",
+     "unit": "km",
+     "note": "≈ 40 km over the mountains",
+     "km_label": "km"
+    },
+    "start": 102.575,
+    "end": 105.59
+   },
+   "pick": 92810,
+   "scene": "trail",
+   "n": 9,
+   "start": 100.71,
+   "end": 105.59
+  },
+  {
+   "id": "trail-11",
+   "type": "stock",
+   "query": "mountain forest",
+   "queries": [
+    "caucasus mountains",
+    "alpine meadow",
+    "mountain trail",
+    "mountain ridge",
+    "mountain lake",
+    "fir forest",
+    "mountain pass",
+    "black sea coast",
+    "european bison"
+   ],
+   "dur": 4.5,
+   "pick": 16011,
+   "scene": "trail",
+   "n": 10,
+   "start": 105.59,
+   "end": 110.09
+  },
+  {
+   "id": "trail-12",
+   "type": "stock",
+   "query": "alpine meadow",
+   "queries": [
+    "caucasus mountains",
+    "mountain forest",
+    "mountain trail",
+    "mountain ridge",
+    "mountain lake",
+    "fir forest",
+    "mountain pass",
+    "black sea coast",
+    "european bison"
+   ],
+   "dur": 7.29,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "not one animal, but a small group",
+    "data": {
+     "text": "Maybe a small group",
+     "sub": "one male in the hikers' photo",
+     "km_label": "km"
+    },
+    "start": 110.67,
+    "end": 117.38
+   },
+   "pick": 44023,
+   "scene": "trail",
+   "n": 11,
+   "start": 110.09,
+   "end": 117.38
+  },
+  {
+   "id": "giant-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.17,
+   "source": "commons:File:Bison bonasus bonasus.jpg",
+   "caption": "European bison in winter · Germany",
+   "scene": "giant",
+   "n": 0,
+   "start": 117.38,
+   "end": 123.55,
+   "asset_id": "commons-bison-bonasus-bonasus"
+  },
+  {
+   "id": "giant-02",
+   "type": "stock",
+   "query": "bison forest",
+   "queries": [
+    "european bison",
+    "bison meadow",
+    "bison bull",
+    "bison running",
+    "river crossing animal",
+    "mountain forest"
+   ],
+   "dur": 6.17,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "nine hundred and twenty kilograms",
+    "data": {
+     "value": "≈ 920",
+     "label": "max. weight of a bull",
+     "unit": "kg",
+     "note": "≈ 2,000 lb · up to ≈ 2 m tall",
+     "km_label": "km"
+    },
+    "start": 126.416,
+    "end": 129.72
+   },
+   "pick": 107415,
+   "scene": "giant",
+   "n": 1,
+   "start": 123.55,
+   "end": 129.72
+  },
+  {
+   "id": "giant-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.17,
+   "source": "commons:File:Flachlandwisent (Bison bonasus bonasus).jpg",
+   "caption": "European bison · Germany",
+   "scene": "giant",
+   "n": 2,
+   "start": 129.72,
+   "end": 135.89,
+   "asset_id": "commons-flachlandwisent-bison-bonasus-bonasus"
+  },
+  {
+   "id": "giant-04",
+   "type": "stock",
+   "query": "bison bull",
+   "queries": [
+    "european bison",
+    "bison forest",
+    "bison meadow",
+    "bison running",
+    "river crossing animal",
+    "mountain forest"
+   ],
+   "dur": 6.17,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "jump four to five meters",
+    "data": {
+     "value": "4–5",
+     "label": "jump length",
+     "unit": "m",
+     "km_label": "km"
+    },
+    "start": 139.061,
+    "end": 142.06
+   },
+   "pick": 32612,
+   "scene": "giant",
+   "n": 3,
+   "start": 135.89,
+   "end": 142.06
+  },
+  {
+   "id": "giant-05",
+   "type": "stock",
+   "query": "bison running",
+   "queries": [
+    "european bison",
+    "bison forest",
+    "bison meadow",
+    "bison bull",
+    "river crossing animal",
+    "mountain forest"
+   ],
+   "dur": 6.04,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "two point two meters high",
+    "data": {
+     "text": "A 2.2 m fence",
+     "sub": "cleared after an 11 m run",
+     "km_label": "km"
+    },
+    "start": 143.219,
+    "end": 148.1
+   },
+   "pick": 9584,
+   "scene": "giant",
+   "n": 4,
+   "start": 142.06,
+   "end": 148.1
+  },
+  {
+   "id": "giant-06",
+   "type": "stock",
+   "query": "river crossing animal",
+   "queries": [
+    "european bison",
+    "bison forest",
+    "bison meadow",
+    "bison bull",
+    "bison running",
+    "mountain forest"
+   ],
+   "dur": 6.05,
+   "pick": 93905,
+   "scene": "giant",
+   "n": 5,
+   "start": 148.1,
+   "end": 154.15
+  },
+  {
+   "id": "vanished-01",
+   "type": "stock",
+   "query": "misty forest",
+   "queries": [
+    "winter forest",
+    "empty meadow",
+    "bison herd",
+    "fog forest",
+    "old trees",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 4.47,
+   "pick": 311440,
+   "scene": "vanished",
+   "n": 0,
+   "start": 154.15,
+   "end": 158.62
+  },
+  {
+   "id": "vanished-02",
+   "type": "stock",
+   "query": "winter forest",
+   "queries": [
+    "misty forest",
+    "empty meadow",
+    "bison herd",
+    "fog forest",
+    "old trees",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 7.14,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "In the eighteen sixties",
+    "data": {
+     "text": "1860s ≈ 2,000 · 1917 ≈ 500–600",
+     "sub": "1921: ≈ 50 · wisent in the Caucasus",
+     "km_label": "km"
+    },
+    "start": 159.216,
+    "end": 165.76
+   },
+   "pick": 154586,
+   "scene": "vanished",
+   "n": 1,
+   "start": 158.62,
+   "end": 165.76
+  },
+  {
+   "id": "vanished-03",
+   "type": "stock",
+   "query": "empty meadow",
+   "queries": [
+    "misty forest",
+    "winter forest",
+    "bison herd",
+    "fog forest",
+    "old trees",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 7.14,
+   "pick": 63405,
+   "scene": "vanished",
+   "n": 2,
+   "start": 165.76,
+   "end": 172.9
+  },
+  {
+   "id": "vanished-04",
+   "type": "video",
+   "source": "veo:caucasus_herd_1850",
+   "dur": 7.14,
+   "veo": {
+    "prompt": "Wide shot of a small herd of European bison (wisent) walking slowly between tall bare beech trees in a snowy forest of the western Caucasus mountains, about the year 1850, light snowfall, misty mountains behind, the animals stay in the middle distance, no people, no text, no logos, documentary style, slow push-in",
+    "seconds": 7
+   },
+   "scene": "vanished",
+   "n": 3,
+   "start": 172.9,
+   "end": 180.04,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "vanished-05",
+   "type": "stock",
+   "query": "fog forest",
+   "queries": [
+    "misty forest",
+    "winter forest",
+    "empty meadow",
+    "bison herd",
+    "old trees",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 7.14,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "only forty-eight wisent",
+    "data": {
+     "value": "48",
+     "label": "wisent left in the world · 1927",
+     "unit": "",
+     "note": "all in zoos",
+     "km_label": "km"
+    },
+    "start": 183.98,
+    "end": 187.18
+   },
+   "pick": 382582,
+   "scene": "vanished",
+   "n": 4,
+   "start": 180.04,
+   "end": 187.18
+  },
+  {
+   "id": "vanished-06",
+   "type": "stock",
+   "query": "old trees",
+   "queries": [
+    "misty forest",
+    "winter forest",
+    "empty meadow",
+    "bison herd",
+    "fog forest",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 7.12,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "exactly one hundred years",
+    "data": {
+     "text": "1927 → 2027",
+     "sub": "100 years",
+     "km_label": "km"
+    },
+    "start": 190.771,
+    "end": 194.3
+   },
+   "pick": 223574,
+   "scene": "vanished",
+   "n": 5,
+   "start": 187.18,
+   "end": 194.3
+  },
+  {
+   "id": "kaukasus-01",
+   "type": "stock",
+   "query": "european bison",
+   "queries": [
+    "bison bull",
+    "bison portrait",
+    "caucasus mountains",
+    "forest bison",
+    "mountain forest"
+   ],
+   "dur": 3.88,
+   "pick": 92809,
+   "scene": "kaukasus",
+   "n": 0,
+   "start": 194.3,
+   "end": 198.18
+  },
+  {
+   "id": "kaukasus-02",
+   "type": "stock",
+   "query": "bison bull",
+   "queries": [
+    "european bison",
+    "bison portrait",
+    "caucasus mountains",
+    "forest bison",
+    "mountain forest"
+   ],
+   "dur": 6.19,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "born in the Caucasus Mountains",
+    "data": {
+     "text": "Kaukasus",
+     "sub": "bull · born 1907 in the Caucasus · Germany 1908–1925",
+     "km_label": "km"
+    },
+    "start": 198.775,
+    "end": 204.37
+   },
+   "pick": 204412,
+   "scene": "kaukasus",
+   "n": 1,
+   "start": 198.18,
+   "end": 204.37
+  },
+  {
+   "id": "kaukasus-03",
+   "type": "stock",
+   "query": "bison portrait",
+   "queries": [
+    "european bison",
+    "bison bull",
+    "caucasus mountains",
+    "forest bison",
+    "mountain forest"
+   ],
+   "dur": 6.19,
+   "pick": 118818,
+   "scene": "kaukasus",
+   "n": 2,
+   "start": 204.37,
+   "end": 210.56
+  },
+  {
+   "id": "kaukasus-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.19,
+   "source": "commons:File:Bison bonasus (Linnaeus 1758).jpg",
+   "caption": "A wisent of the lowland-Caucasian line · Germany",
+   "scene": "kaukasus",
+   "n": 3,
+   "start": 210.56,
+   "end": 216.75,
+   "asset_id": "commons-bison-bonasus-linnaeus-1758"
+  },
+  {
+   "id": "kaukasus-05",
+   "type": "stock",
+   "query": "forest bison",
+   "queries": [
+    "european bison",
+    "bison bull",
+    "bison portrait",
+    "caucasus mountains",
+    "mountain forest"
+   ],
+   "dur": 6.19,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "just twelve ancestors",
+    "data": {
+     "value": "12",
+     "label": "ancestors of every wisent alive",
+     "unit": "",
+     "note": "only one from the Caucasus",
+     "km_label": "km"
+    },
+    "start": 219.06,
+    "end": 222.94
+   },
+   "pick": 98894,
+   "scene": "kaukasus",
+   "n": 4,
+   "start": 216.75,
+   "end": 222.94
+  },
+  {
+   "id": "kaukasus-06",
+   "type": "stock",
+   "query": "european bison",
+   "queries": [
+    "bison bull",
+    "bison portrait",
+    "caucasus mountains",
+    "forest bison",
+    "mountain forest"
+   ],
+   "dur": 6.19,
+   "pick": 102600,
+   "scene": "kaukasus",
+   "n": 5,
+   "start": 222.94,
+   "end": 229.13
+  },
+  {
+   "id": "kaukasus-07",
+   "type": "stock",
+   "query": "bison bull",
+   "queries": [
+    "european bison",
+    "bison portrait",
+    "caucasus mountains",
+    "forest bison",
+    "mountain forest"
+   ],
+   "dur": 6.2,
+   "pick": 92955,
+   "scene": "kaukasus",
+   "n": 6,
+   "start": 229.13,
+   "end": 235.33
+  },
+  {
+   "id": "return-01",
+   "type": "stock",
+   "query": "bison herd",
+   "queries": [
+    "european bison",
+    "bison calf",
+    "steppe",
+    "mountain forest",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 3.77,
+   "pick": 98897,
+   "scene": "return",
+   "n": 0,
+   "start": 235.33,
+   "end": 239.1
+  },
+  {
+   "id": "return-02",
+   "type": "stock",
+   "query": "european bison",
+   "queries": [
+    "bison herd",
+    "bison calf",
+    "steppe",
+    "mountain forest",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 3.77,
+   "pick": 191986,
+   "scene": "return",
+   "n": 1,
+   "start": 239.1,
+   "end": 242.87
+  },
+  {
+   "id": "return-03",
+   "type": "stock",
+   "query": "bison calf",
+   "queries": [
+    "bison herd",
+    "european bison",
+    "steppe",
+    "mountain forest",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 4.36,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "named Bodo",
+    "data": {
+     "text": "Bodo",
+     "sub": "purebred bull · bought in Germany, 1933",
+     "km_label": "km"
+    },
+    "start": 243.469,
+    "end": 247.23
+   },
+   "pick": 200888,
+   "scene": "return",
+   "n": 2,
+   "start": 242.87,
+   "end": 247.23
+  },
+  {
+   "id": "return-04",
+   "type": "stock",
+   "query": "steppe",
+   "queries": [
+    "bison herd",
+    "european bison",
+    "bison calf",
+    "mountain forest",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 4.36,
+   "pick": 110286,
+   "scene": "return",
+   "n": 3,
+   "start": 247.23,
+   "end": 251.59
+  },
+  {
+   "id": "return-05",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 4.36,
+   "source": "commons:File:Wisent herd and Ruddy Shelducks in Askania-Nova, Ukraine.jpg",
+   "caption": "Askania-Nova steppe reserve · today",
+   "scene": "return",
+   "n": 4,
+   "start": 251.59,
+   "end": 255.95,
+   "asset_id": "commons-wisent-herd-and-ruddy-shelducks-in-askania-nova-ukraine"
+  },
+  {
+   "id": "return-06",
+   "type": "stock",
+   "query": "bison meadow",
+   "queries": [
+    "bison herd",
+    "european bison",
+    "bison calf",
+    "steppe",
+    "mountain forest",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 4.95,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "On the first of August",
+    "data": {
+     "text": "1 August 1940 · five animals",
+     "sub": "Zhuravl · Zhanka · Lira · Volna · Yerunya",
+     "km_label": "km"
+    },
+    "start": 256.558,
+    "end": 260.9
+   },
+   "pick": 41469,
+   "scene": "return",
+   "n": 5,
+   "start": 255.95,
+   "end": 260.9
+  },
+  {
+   "id": "return-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.95,
+   "source": "commons:File:Wisent herd and Common Cranes in Askania-Nova, Ukraine.jpg",
+   "caption": "Wisent and cranes · Askania-Nova, today",
+   "scene": "return",
+   "n": 6,
+   "start": 260.9,
+   "end": 265.85,
+   "asset_id": "commons-wisent-herd-and-common-cranes-in-askania-nova-ukraine"
+  },
+  {
+   "id": "return-08",
+   "type": "video",
+   "source": "veo:caucasus_pen_1940",
+   "dur": 4.95,
+   "veo": {
+    "prompt": "Summer 1940 in the Caucasus mountains: a simple wooden fenced paddock at the edge of a fir and beech forest, five dark European bison standing inside on green grass, morning mist on the slopes, no people, no text, no logos, documentary style, slow aerial drift",
+    "seconds": 7
+   },
+   "scene": "return",
+   "n": 7,
+   "start": 265.85,
+   "end": 270.8,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "return-09",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.95,
+   "source": "commons:File:Bison bison bison GNP 04.jpg",
+   "caption": "American bison",
+   "scene": "return",
+   "n": 8,
+   "start": 270.8,
+   "end": 275.75,
+   "asset_id": "commons-bison-bison-bison-gnp-04"
+  },
+  {
+   "id": "return-10",
+   "type": "stock",
+   "query": "alpine meadow",
+   "queries": [
+    "bison herd",
+    "european bison",
+    "bison calf",
+    "steppe",
+    "mountain forest",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "bison snow"
+   ],
+   "dur": 4.95,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "the first calf was born",
+    "data": {
+     "text": "7 October 1940",
+     "sub": "first calf in the reserve: Valkiriya",
+     "km_label": "km"
+    },
+    "start": 277.708,
+    "end": 280.7
+   },
+   "pick": 25477,
+   "scene": "return",
+   "n": 9,
+   "start": 275.75,
+   "end": 280.7
+  },
+  {
+   "id": "return-11",
+   "type": "stock",
+   "query": "bison snow",
+   "queries": [
+    "bison herd",
+    "european bison",
+    "bison calf",
+    "steppe",
+    "mountain forest",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow"
+   ],
+   "dur": 4.78,
+   "pick": 200827,
+   "scene": "return",
+   "n": 10,
+   "start": 280.7,
+   "end": 285.48
+  },
+  {
+   "id": "return-12",
+   "type": "stock",
+   "query": "bison herd",
+   "queries": [
+    "european bison",
+    "bison calf",
+    "steppe",
+    "mountain forest",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 4.78,
+   "pick": 198398,
+   "scene": "return",
+   "n": 11,
+   "start": 285.48,
+   "end": 290.26
+  },
+  {
+   "id": "return-13",
+   "type": "stock",
+   "query": "european bison",
+   "queries": [
+    "bison herd",
+    "bison calf",
+    "steppe",
+    "mountain forest",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 4.78,
+   "pick": 61995,
+   "scene": "return",
+   "n": 12,
+   "start": 290.26,
+   "end": 295.04
+  },
+  {
+   "id": "return-14",
+   "type": "stock",
+   "query": "bison calf",
+   "queries": [
+    "bison herd",
+    "european bison",
+    "steppe",
+    "mountain forest",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 4.78,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "By nineteen fifty-two",
+    "data": {
+     "text": "1952 ≈ 50 · 1960 200+",
+     "sub": "1986: ≈ 1,370 wisent",
+     "km_label": "km"
+    },
+    "start": 295.81,
+    "end": 299.82
+   },
+   "pick": 263208,
+   "scene": "return",
+   "n": 13,
+   "start": 295.04,
+   "end": 299.82
+  },
+  {
+   "id": "return-15",
+   "type": "stock",
+   "query": "steppe",
+   "queries": [
+    "bison herd",
+    "european bison",
+    "bison calf",
+    "mountain forest",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 4.78,
+   "pick": 7418,
+   "scene": "return",
+   "n": 14,
+   "start": 299.82,
+   "end": 304.6
+  },
+  {
+   "id": "return-16",
+   "type": "stock",
+   "query": "mountain forest",
+   "queries": [
+    "bison herd",
+    "european bison",
+    "bison calf",
+    "steppe",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 4.78,
+   "pick": 144966,
+   "scene": "return",
+   "n": 15,
+   "start": 304.6,
+   "end": 309.38
+  },
+  {
+   "id": "return-17",
+   "type": "stock",
+   "query": "bison meadow",
+   "queries": [
+    "bison herd",
+    "european bison",
+    "bison calf",
+    "steppe",
+    "mountain forest",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 4.78,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "the highland bison",
+    "data": {
+     "text": "“Highland bison”",
+     "sub": "a name from 2000 · disputed",
+     "km_label": "km"
+    },
+    "start": 310.469,
+    "end": 314.16
+   },
+   "pick": 227765,
+   "scene": "return",
+   "n": 16,
+   "start": 309.38,
+   "end": 314.16
+  },
+  {
+   "id": "return-18",
+   "type": "stock",
+   "query": "bison family",
+   "queries": [
+    "bison herd",
+    "european bison",
+    "bison calf",
+    "steppe",
+    "mountain forest",
+    "bison meadow",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "dur": 4.76,
+   "pick": 145381,
+   "scene": "return",
+   "n": 17,
+   "start": 314.16,
+   "end": 318.92
+  },
+  {
+   "id": "mountains-01",
+   "type": "stock",
+   "query": "alpine meadow",
+   "queries": [
+    "mountain forest",
+    "bison snow",
+    "fir forest snow",
+    "mountain valley",
+    "bison grazing",
+    "european bison"
+   ],
+   "dur": 5.75,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "six or seven hundred meters",
+    "data": {
+     "text": "≈ 600–2,700 m",
+     "sub": "above sea level",
+     "km_label": "km"
+    },
+    "start": 320.643,
+    "end": 324.67
+   },
+   "pick": 334259,
+   "scene": "mountains",
+   "n": 0,
+   "start": 318.92,
+   "end": 324.67
+  },
+  {
+   "id": "mountains-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.75,
+   "source": "commons:File:Bolshoy Tkhach, Adygea, Большой Тхач, куэста, Адыгея.jpg",
+   "caption": "Bolshoy Tkhach · Adygea",
+   "scene": "mountains",
+   "n": 1,
+   "start": 324.67,
+   "end": 330.42,
+   "asset_id": "commons-bolshoy-tkhach-adygea"
+  },
+  {
+   "id": "mountains-03",
+   "type": "stock",
+   "query": "bison snow",
+   "queries": [
+    "alpine meadow",
+    "mountain forest",
+    "fir forest snow",
+    "mountain valley",
+    "bison grazing",
+    "european bison"
+   ],
+   "dur": 5.75,
+   "pick": 330323,
+   "scene": "mountains",
+   "n": 2,
+   "start": 330.42,
+   "end": 336.17
+  },
+  {
+   "id": "mountains-04",
+   "type": "stock",
+   "query": "fir forest snow",
+   "queries": [
+    "alpine meadow",
+    "mountain forest",
+    "bison snow",
+    "mountain valley",
+    "bison grazing",
+    "european bison"
+   ],
+   "dur": 5.75,
+   "pick": 2507,
+   "scene": "mountains",
+   "n": 3,
+   "start": 336.17,
+   "end": 341.92
+  },
+  {
+   "id": "mountains-05",
+   "type": "stock",
+   "query": "mountain valley",
+   "queries": [
+    "alpine meadow",
+    "mountain forest",
+    "bison snow",
+    "fir forest snow",
+    "bison grazing",
+    "european bison"
+   ],
+   "dur": 5.73,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "three hundred and fifty different plants",
+    "data": {
+     "value": "≈ 350",
+     "label": "plant species on the menu",
+     "unit": "",
+     "km_label": "km"
+    },
+    "start": 342.418,
+    "end": 347.65
+   },
+   "pick": 27148,
+   "scene": "mountains",
+   "n": 4,
+   "start": 341.92,
+   "end": 347.65
+  },
+  {
+   "id": "old_roads-01",
+   "type": "stock",
+   "query": "mountain river",
+   "queries": [
+    "river valley forest",
+    "foothills",
+    "bison forest",
+    "bison winter",
+    "camera trap",
+    "bison herd",
+    "alpine meadow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 3.4,
+   "pick": 38678,
+   "scene": "old_roads",
+   "n": 0,
+   "start": 347.65,
+   "end": 351.05
+  },
+  {
+   "id": "old_roads-02",
+   "type": "stock",
+   "query": "river valley forest",
+   "queries": [
+    "mountain river",
+    "foothills",
+    "bison forest",
+    "bison winter",
+    "camera trap",
+    "bison herd",
+    "alpine meadow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.11,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "About two hundred years ago",
+    "data": {
+     "text": "≈ 200 years ago",
+     "sub": "herds wintered in the foothills",
+     "km_label": "km"
+    },
+    "start": 351.652,
+    "end": 357.16
+   },
+   "pick": 33893,
+   "scene": "old_roads",
+   "n": 1,
+   "start": 351.05,
+   "end": 357.16
+  },
+  {
+   "id": "old_roads-03",
+   "type": "stock",
+   "query": "foothills",
+   "queries": [
+    "mountain river",
+    "river valley forest",
+    "bison forest",
+    "bison winter",
+    "camera trap",
+    "bison herd",
+    "alpine meadow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.11,
+   "pick": 233745,
+   "scene": "old_roads",
+   "n": 2,
+   "start": 357.16,
+   "end": 363.27
+  },
+  {
+   "id": "old_roads-04",
+   "type": "stock",
+   "query": "bison forest",
+   "queries": [
+    "mountain river",
+    "river valley forest",
+    "foothills",
+    "bison winter",
+    "camera trap",
+    "bison herd",
+    "alpine meadow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.11,
+   "pick": 8837,
+   "scene": "old_roads",
+   "n": 3,
+   "start": 363.27,
+   "end": 369.38
+  },
+  {
+   "id": "old_roads-05",
+   "type": "stock",
+   "query": "bison winter",
+   "queries": [
+    "mountain river",
+    "river valley forest",
+    "foothills",
+    "bison forest",
+    "camera trap",
+    "bison herd",
+    "alpine meadow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.11,
+   "pick": 187068,
+   "scene": "old_roads",
+   "n": 4,
+   "start": 369.38,
+   "end": 375.49
+  },
+  {
+   "id": "old_roads-06",
+   "type": "stock",
+   "query": "camera trap",
+   "queries": [
+    "mountain river",
+    "river valley forest",
+    "foothills",
+    "bison forest",
+    "bison winter",
+    "bison herd",
+    "alpine meadow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.11,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "more than fourteen hundred wisent",
+    "data": {
+     "value": "1,400+",
+     "label": "wisent · summer 2025",
+     "unit": "",
+     "note": "the most in ≈ 40 years",
+     "km_label": "km"
+    },
+    "start": 378.6,
+    "end": 381.6
+   },
+   "pick": 224253,
+   "scene": "old_roads",
+   "n": 5,
+   "start": 375.49,
+   "end": 381.6
+  },
+  {
+   "id": "old_roads-07",
+   "type": "stock",
+   "query": "bison herd",
+   "queries": [
+    "mountain river",
+    "river valley forest",
+    "foothills",
+    "bison forest",
+    "bison winter",
+    "camera trap",
+    "alpine meadow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.02,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "in January twenty twenty-six",
+    "data": {
+     "text": "January 2026 · Belaya River valley",
+     "sub": "an old bull on a camera trap",
+     "km_label": "km"
+    },
+    "start": 383.749,
+    "end": 387.62
+   },
+   "pick": 154331,
+   "scene": "old_roads",
+   "n": 6,
+   "start": 381.6,
+   "end": 387.62
+  },
+  {
+   "id": "old_roads-08",
+   "type": "stock",
+   "query": "alpine meadow",
+   "queries": [
+    "mountain river",
+    "river valley forest",
+    "foothills",
+    "bison forest",
+    "bison winter",
+    "camera trap",
+    "bison herd",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.02,
+   "pick": 345050,
+   "scene": "old_roads",
+   "n": 7,
+   "start": 387.62,
+   "end": 393.64
+  },
+  {
+   "id": "old_roads-09",
+   "type": "stock",
+   "query": "mountain forest",
+   "queries": [
+    "mountain river",
+    "river valley forest",
+    "foothills",
+    "bison forest",
+    "bison winter",
+    "camera trap",
+    "bison herd",
+    "alpine meadow",
+    "european bison"
+   ],
+   "dur": 6.02,
+   "pick": 230882,
+   "scene": "old_roads",
+   "n": 8,
+   "start": 393.64,
+   "end": 399.66
+  },
+  {
+   "id": "old_roads-10",
+   "type": "stock",
+   "query": "mountain river",
+   "queries": [
+    "river valley forest",
+    "foothills",
+    "bison forest",
+    "bison winter",
+    "camera trap",
+    "bison herd",
+    "alpine meadow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.02,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "about nine hundred and twenty wisent",
+    "data": {
+     "value": "≈ 920",
+     "label": "seen in one week · July 2026",
+     "unit": "",
+     "note": "total: 1,350–1,400",
+     "km_label": "km"
+    },
+    "start": 401.929,
+    "end": 405.68
+   },
+   "pick": 176706,
+   "scene": "old_roads",
+   "n": 9,
+   "start": 399.66,
+   "end": 405.68
+  },
+  {
+   "id": "old_roads-11",
+   "type": "stock",
+   "query": "river valley forest",
+   "queries": [
+    "mountain river",
+    "foothills",
+    "bison forest",
+    "bison winter",
+    "camera trap",
+    "bison herd",
+    "alpine meadow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.02,
+   "pick": 69049,
+   "scene": "old_roads",
+   "n": 10,
+   "start": 405.68,
+   "end": 411.7
+  },
+  {
+   "id": "old_roads-12",
+   "type": "stock",
+   "query": "foothills",
+   "queries": [
+    "mountain river",
+    "river valley forest",
+    "bison forest",
+    "bison winter",
+    "camera trap",
+    "bison herd",
+    "alpine meadow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.04,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "left bank of the Belaya",
+    "data": {
+     "text": "Left bank of the Belaya",
+     "sub": "first confirmed wisent",
+     "km_label": "km"
+    },
+    "start": 413.733,
+    "end": 417.74
+   },
+   "pick": 302807,
+   "scene": "old_roads",
+   "n": 11,
+   "start": 411.7,
+   "end": 417.74
+  },
+  {
+   "id": "scout-01",
+   "type": "stock",
+   "query": "bison forest",
+   "queries": [
+    "mountain plateau",
+    "alpine meadow",
+    "mountain meadow fog",
+    "bison walking",
+    "winter mountains",
+    "snow forest",
+    "camera trap",
+    "bison snow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.5,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Scientists have a special word",
+    "data": {
+     "text": "Scouts",
+     "sub": "alone or in small groups · settling can take years",
+     "km_label": "km"
+    },
+    "start": 417.79,
+    "end": 424.24
+   },
+   "pick": 260397,
+   "scene": "scout",
+   "n": 0,
+   "start": 417.74,
+   "end": 424.24
+  },
+  {
+   "id": "scout-02",
+   "type": "stock",
+   "query": "mountain plateau",
+   "queries": [
+    "bison forest",
+    "alpine meadow",
+    "mountain meadow fog",
+    "bison walking",
+    "winter mountains",
+    "snow forest",
+    "camera trap",
+    "bison snow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.5,
+   "pick": 32816,
+   "scene": "scout",
+   "n": 1,
+   "start": 424.24,
+   "end": 430.74
+  },
+  {
+   "id": "scout-03",
+   "type": "stock",
+   "query": "alpine meadow",
+   "queries": [
+    "bison forest",
+    "mountain plateau",
+    "mountain meadow fog",
+    "bison walking",
+    "winter mountains",
+    "snow forest",
+    "camera trap",
+    "bison snow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.5,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "In September and October",
+    "data": {
+     "text": "September–October 2026",
+     "sub": "camera traps · near the Lagonaki Plateau",
+     "km_label": "km"
+    },
+    "start": 432.416,
+    "end": 437.24
+   },
+   "pick": 230899,
+   "scene": "scout",
+   "n": 2,
+   "start": 430.74,
+   "end": 437.24
+  },
+  {
+   "id": "scout-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.5,
+   "source": "commons:File:Силуэт Фишта в облаках.jpg",
+   "caption": "Mount Fisht in the clouds",
+   "scene": "scout",
+   "n": 3,
+   "start": 437.24,
+   "end": 443.74,
+   "asset_id": "commons-"
+  },
+  {
+   "id": "scout-05",
+   "type": "stock",
+   "query": "bison walking",
+   "queries": [
+    "bison forest",
+    "mountain plateau",
+    "alpine meadow",
+    "mountain meadow fog",
+    "winter mountains",
+    "snow forest",
+    "camera trap",
+    "bison snow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.5,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "could one day hold a large group",
+    "data": {
+     "text": "Lagonaki",
+     "sub": "a possible new home for a large group",
+     "km_label": "km"
+    },
+    "start": 445.796,
+    "end": 450.24
+   },
+   "pick": 262338,
+   "scene": "scout",
+   "n": 4,
+   "start": 443.74,
+   "end": 450.24
+  },
+  {
+   "id": "scout-06",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.5,
+   "source": "commons:File:Krasnodar Krai. Apsheronsky District. Lago-Naki P6111675 2575.jpg",
+   "caption": "Lagonaki Plateau",
+   "scene": "scout",
+   "n": 5,
+   "start": 450.24,
+   "end": 456.74,
+   "asset_id": "commons-krasnodar-krai-apsheronsky-district-lago-naki-p6111675-2575"
+  },
+  {
+   "id": "scout-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.5,
+   "source": "commons:File:Вид на Фишт с Оштена.jpg",
+   "caption": "Mount Fisht, seen from Oshten",
+   "scene": "scout",
+   "n": 6,
+   "start": 456.74,
+   "end": 463.24,
+   "asset_id": "commons-"
+  },
+  {
+   "id": "scout-08",
+   "type": "stock",
+   "query": "camera trap",
+   "queries": [
+    "bison forest",
+    "mountain plateau",
+    "alpine meadow",
+    "mountain meadow fog",
+    "bison walking",
+    "winter mountains",
+    "snow forest",
+    "bison snow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.5,
+   "pick": 324399,
+   "scene": "scout",
+   "n": 7,
+   "start": 463.24,
+   "end": 469.74
+  },
+  {
+   "id": "scout-09",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.5,
+   "source": "commons:File:Panorama plato L-N.jpg",
+   "caption": "Lagonaki Plateau in winter",
+   "scene": "scout",
+   "n": 8,
+   "start": 469.74,
+   "end": 476.24,
+   "asset_id": "commons-panorama-plato-l-n"
+  },
+  {
+   "id": "scout-10",
+   "type": "stock",
+   "query": "bison forest",
+   "queries": [
+    "mountain plateau",
+    "alpine meadow",
+    "mountain meadow fog",
+    "bison walking",
+    "winter mountains",
+    "snow forest",
+    "camera trap",
+    "bison snow",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.46,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The reserve expects the new pictures",
+    "data": {
+     "text": "New pictures",
+     "sub": "at the end of winter",
+     "km_label": "km"
+    },
+    "start": 478.827,
+    "end": 482.7
+   },
+   "pick": 234392,
+   "scene": "scout",
+   "n": 9,
+   "start": 476.24,
+   "end": 482.7
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "bison snow",
+   "queries": [
+    "mountain sunset",
+    "bison herd",
+    "caucasus mountains",
+    "bison forest",
+    "mountain clouds sunset",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.92,
+   "pick": 146782,
+   "scene": "finale",
+   "n": 0,
+   "start": 482.7,
+   "end": 489.62
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "mountain sunset",
+   "queries": [
+    "bison snow",
+    "bison herd",
+    "caucasus mountains",
+    "bison forest",
+    "mountain clouds sunset",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.92,
+   "pick": 203681,
+   "scene": "finale",
+   "n": 1,
+   "start": 489.62,
+   "end": 496.54
+  },
+  {
+   "id": "finale-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.92,
+   "source": "commons:File:Zubr03.jpg",
+   "caption": "European bison · Askania-Nova",
+   "scene": "finale",
+   "n": 2,
+   "start": 496.54,
+   "end": 503.46,
+   "asset_id": "commons-zubr03"
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "caucasus mountains",
+   "queries": [
+    "bison snow",
+    "mountain sunset",
+    "bison herd",
+    "bison forest",
+    "mountain clouds sunset",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.92,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "more than a thousand live here again",
+    "data": {
+     "text": "1927: none in the wild",
+     "sub": "today: ≈ 1,400 in the reserve",
+     "km_label": "km"
+    },
+    "start": 506.728,
+    "end": 510.38
+   },
+   "pick": 327654,
+   "scene": "finale",
+   "n": 3,
+   "start": 503.46,
+   "end": 510.38
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "bison forest",
+   "queries": [
+    "bison snow",
+    "mountain sunset",
+    "bison herd",
+    "caucasus mountains",
+    "mountain clouds sunset",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.92,
+   "pick": 258980,
+   "scene": "finale",
+   "n": 4,
+   "start": 510.38,
+   "end": 517.3
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "mountain clouds sunset",
+   "queries": [
+    "bison snow",
+    "mountain sunset",
+    "bison herd",
+    "caucasus mountains",
+    "bison forest",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.92,
+   "pick": 226354,
+   "scene": "finale",
+   "n": 5,
+   "start": 517.3,
+   "end": 524.22
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "bison snow",
+   "queries": [
+    "mountain sunset",
+    "bison herd",
+    "caucasus mountains",
+    "bison forest",
+    "mountain clouds sunset",
+    "mountain forest",
+    "european bison"
+   ],
+   "dur": 6.89,
+   "pick": 203406,
+   "scene": "finale",
+   "n": 6,
+   "start": 524.22,
+   "end": 531.11
+  }
+ ],
+ "assets": {}
+}
