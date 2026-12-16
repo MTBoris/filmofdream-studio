@@ -578,7 +578,7 @@
    "type": "video",
    "source": "veo:caucasus_herd_1850",
    "veo": {
-    "prompt": "A herd of European bison (wisent) in a misty beech forest of the western Caucasus mountains in winter, about the year 1850, snow on the ground, steam from their breath, mountains behind, no people, no text, no logos, documentary style, slow push-in",
+    "prompt": "Wide shot of a small herd of European bison (wisent) walking slowly between tall bare beech trees in a snowy forest of the western Caucasus mountains, about the year 1850, light snowfall, misty mountains behind, the animals stay in the middle distance, no people, no text, no logos, documentary style, slow push-in",
     "seconds": 7
    }
   },
@@ -643,7 +643,137 @@
    "source": "commons:File:Panorama plato L-N.jpg",
    "motion": "pan-left",
    "caption": "Lagonaki Plateau in winter"
+  },
+  "return-12": {
+   "query": "wisent",
+   "queries": [
+    "wisent",
+    "zubr",
+    "bison bonasus",
+    "european bison forest",
+    "european bison winter",
+    "european bison walking"
+   ]
+  },
+  "scout-01": {
+   "query": "wisent",
+   "queries": [
+    "wisent",
+    "zubr",
+    "bison bonasus",
+    "european bison forest",
+    "european bison winter",
+    "european bison walking"
+   ]
+  },
+  "finale-03": {
+   "query": "wisent",
+   "queries": [
+    "wisent",
+    "zubr",
+    "bison bonasus",
+    "european bison forest",
+    "european bison winter",
+    "european bison walking"
+   ]
+  },
+  "mountains-03": {
+   "query": "wisent",
+   "queries": [
+    "wisent",
+    "zubr",
+    "bison bonasus",
+    "european bison forest",
+    "european bison winter",
+    "european bison walking"
+   ]
+  },
+  "hook_question-03": {
+   "query": "snowy forest",
+   "queries": [
+    "empty snowy forest",
+    "winter forest fog",
+    "snow forest mountain"
+   ]
+  },
+  "trail-09": {
+   "query": "mountain forest fog",
+   "queries": [
+    "foggy mountain forest",
+    "forest ridge mist",
+    "beech forest mountain"
+   ]
   }
  },
- "picks": {}
+ "picks": {
+  "hook-02": "pix:305924",
+  "hook-03": "pix:90564",
+  "hook-04": "pix:168787",
+  "hook_question-01": "pix:178262",
+  "hook_question-04": "pix:34608",
+  "trail-01": "pix:91473",
+  "trail-02": "pix:335040",
+  "trail-03": "pix:2266",
+  "trail-04": "pix:82216",
+  "trail-05": "pix:22512",
+  "trail-07": "pix:143485",
+  "trail-10": "pix:92810",
+  "trail-11": "pix:16011",
+  "trail-12": "pix:44023",
+  "giant-02": "pix:107415",
+  "giant-04": "pix:32612",
+  "giant-05": "pix:9584",
+  "giant-06": "pix:93905",
+  "vanished-01": "pix:311440",
+  "vanished-02": "pix:154586",
+  "vanished-03": "pix:63405",
+  "vanished-05": "pix:382582",
+  "vanished-06": "pix:223574",
+  "kaukasus-01": "pix:92809",
+  "kaukasus-02": "pix:204412",
+  "kaukasus-03": "pix:118818",
+  "kaukasus-05": "pix:98894",
+  "kaukasus-06": "pix:102600",
+  "kaukasus-07": "pix:92955",
+  "return-01": "pix:98897",
+  "return-02": "pix:191986",
+  "return-03": "pix:200888",
+  "return-04": "pix:110286",
+  "return-06": "pix:41469",
+  "return-10": "pix:25477",
+  "return-11": "pix:200827",
+  "return-13": "pix:61995",
+  "return-14": "pix:263208",
+  "return-15": "pix:7418",
+  "return-16": "pix:144966",
+  "return-17": "pix:227765",
+  "return-18": "pix:145381",
+  "mountains-01": "pix:334259",
+  "mountains-04": "pix:2507",
+  "mountains-05": "pix:27148",
+  "old_roads-01": "pix:38678",
+  "old_roads-02": "pix:33893",
+  "old_roads-03": "pix:233745",
+  "old_roads-04": "pix:8837",
+  "old_roads-05": "pix:187068",
+  "old_roads-06": "pix:224253",
+  "old_roads-07": "pix:154331",
+  "old_roads-08": "pix:345050",
+  "old_roads-09": "pix:230882",
+  "old_roads-10": "pix:176706",
+  "old_roads-11": "pix:69049",
+  "old_roads-12": "pix:302807",
+  "scout-02": "pix:32816",
+  "scout-03": "pix:230899",
+  "scout-05": "pix:262338",
+  "scout-08": "pix:324399",
+  "scout-10": "pix:234392",
+  "finale-01": "pix:146782",
+  "finale-02": "pix:203681",
+  "finale-04": "pix:327654",
+  "finale-05": "pix:258980",
+  "finale-06": "pix:226354",
+  "finale-07": "pix:203406",
+  "hook_question-02": "pix:127517"
+ }
 }

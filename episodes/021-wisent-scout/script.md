@@ -59,7 +59,7 @@
 ## Реконструкции
 | Сцена | Промпт | Сек | Почему нет съёмок |
 |---|---|---|---|
-| vanished | A herd of European bison (wisent) in a misty beech forest of the western Caucasus mountains in winter, about the year 1850, snow on the ground, steam from their breath, mountains behind, no people, no text, no logos, documentary style, slow push-in | 7 | прошлое: дикие кавказские зубры XIX века |
+| vanished | Wide shot of a small herd of European bison (wisent) walking slowly between tall bare beech trees in a snowy forest of the western Caucasus mountains, about the year 1850, light snowfall, misty mountains behind, the animals stay in the middle distance, no people, no text, no logos, documentary style, slow push-in | 7 | прошлое: дикие кавказские зубры XIX века (v2: в первой версии пар изо рта превращался в белые пятна на шкуре — артефакт) |
 | return | Summer 1940 in the Caucasus mountains: a simple wooden fenced paddock at the edge of a fir and beech forest, five dark European bison standing inside on green grass, morning mist on the slopes, no people, no text, no logos, documentary style, slow aerial drift | 7 | прошлое: выпуск пяти зубров в 1940 году |
 
 ## Сцены, факты и источники
