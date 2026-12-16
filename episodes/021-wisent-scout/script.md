@@ -88,3 +88,7 @@
 - Valkiriya: пол телёнка в источнике прямо не назван → в тексте только «The calf was named Valkiriya».
 - «Highland bison» (*B. b. montanus*, 2000) — Википедия: «without scientific basis» → «Others say there is no scientific basis for it».
 - Произношение (Andrew, en-US): wisent, Mavrikoshka, Cherkessky, Guzeripl, Khuko, Kaukasus, Askania-Nova, Zhuravl, Zhanka, Lira, Volna, Yerunya, Valkiriya, Khamyshki, Dakhovskaya, Psebay, Nemtsev, Belaya, Lagonaki, Fisht, Trepet — проверить по `asr-diff.md`.
+
+## Картинки в сборке (Claude Code, 2026-12-16)
+- Загружено unlisted: https://youtu.be/0NDNK6v1EE0 (сборка 49920627648, 8:51). Подробности и мелкие недочёты — `docs/HANDOFF.md`.
+- Реконструкции: стадо в зимнем лесу ≈ 1850 (vanished-04, v2), загон 1940 (return-08) — $1.47 вместе с бракованной v1.

@@ -1,4 +1,48 @@
-# HANDOFF — Film of Dream (state on 2026-12-15, night)
+# HANDOFF — Film of Dream (state on 2026-12-16, night)
+
+## Episode 021 «The wisent scout of the Caucasus» — uploaded UNLISTED (scheduled run, 2026-12-16)
+**Кратко для Бориса (по-русски):**
+- **021 — «Hikers Met a Wild Bison Where None Had Been Seen. Scientists Call It a Scout»** — https://youtu.be/0NDNK6v1EE0
+  (unlisted, категория 24, обложка стоит, `containsSyntheticMedia: true` — проверено yt-check и логом загрузки). Длина **8:51**.
+  Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2026-12-24, 14:00 UTC** — следующий свободный день (yt-check 2026-12-16: 015-en 12-17, 016-en 12-18, 017-en 12-19,
+  009-en 12-20, 018 12-21 запланированы; 019 и 020 пока unlisted без даты — по плану 12-22 и 12-23).
+- Тема: летом 2026 туристы сфотографировали зубра на склоне горы Маврикошка у Черкесского перевала (маршрут №30 «Через горы к морю»),
+  фотоловушки на хребте Хуко засняли проходы зубров — от Гузерипля ≥ 25 км по прямой, ≈ 40 км по горам (С. Трепет). Учёные называют таких
+  зверей «разведчиками»; в сентябре–октябре их снова сняли у Лагонаки; останется ли зубр на зиму — станет ясно в конце зимы.
+  Вокруг: исчезновение диких зубров (1927, 48 зверей в зоопарках), бык Kaukasus — единственный кавказский из 12 предков всех зубров,
+  пять гибридов из Аскании-Новы 1940 г. и первый телёнок Valkiriya, как зубры стали горными, учёт 2025–2026. Настроение: **трогательное**
+  (после удивительного 020). Источник — **русский** (пресс-служба Кавказского заповедника через Кубань 24 и BFM 12.12, РГ/Ведомости/РГО 9.10,
+  сайт заповедника); второй источник по истории — Википедия (European bison, Caucasian wisent).
+- **YouTube проверен** (yt-search run 49890231997): о разведчике — ни одного видео ни на одном языке; о кавказских горных зубрах на
+  английском — только 3:55 о вымершем подвиде; общие ролики «зубр вернулся в Европу» (Mossy Earth) есть — у нас другой угол. Отброшенные
+  темы («собакомордая» летучая мышь — уже 15 английских Shorts, ситула из Малопольши, летучие мыши «за углом» и др.) — в `script.md`.
+- **Самого «разведчика» в видео нет**: фото туристов и фотоловушек заповедника не под свободной лицензией. Вместо него — фото Commons
+  (горы Адыгеи, Оштен, Фишт, Лагонаки, зубры из Германии и Аскании-Новы, американский бизон с подписью), стоковые зубры, карта.
+- **Реконструкции Omni Flash: 3 запроса = $1.47** (стадо зубров в зимнем буковом лесу ≈ 1850 — первая версия ушла в брак: пар изо рта
+  превратился в белые пятна на шкуре, переснято; загон с пятью зубрами, 1940). В видео 2 клипа. **Декабрь: $12.67 из $30.**
+- Мелочи, на которые стоит глянуть: на Pixabay всего ≈ 9 клипов европейских зубров — поэтому много пейзажей; сток не с Кавказа
+  (Альпы, Японские Альпы, Татры и т. п.) без подписей; счётчики «913 kg», «3–5 m», «1,360+», «347» показывают промежуточные числа при
+  анимации; 4:12–4:24 два похожих бледных фото Аскании-Новы (стадо внизу кадра, птицы в небе); 8:18 — фото зубра в пыльной ванне
+  (Аскания-Нова) под словами о Кавказе; карта Западного Кавказа (1:26) небольшая. В описании два автора фото кириллицей
+  (Роман Микрюков, Кравченко Микита — так требует лицензия CC BY-SA). Произношение (ASR, послушать): Guzeripl → «guzerapal»,
+  Khuko → «cucco», Askania-Nova → «iskanyinova», Zhuravl → «zirvil», Psebay → «seabay», Belaya → «belia», Lagonaki → «laginaki».
+
+**Details (Claude Code):**
+- Folder `episodes/021-wisent-scout` (`"language": "en"`, en-US-AndrewNeural, 1387 words). Subscribe #1: word «subscribe» at 0:41,
+  #2 at 8:42. Uploaded by `upload-built.yml` (run 49926840593) from the reviewed build run **49920627648**.
+- Pictures: 15 Commons photos, 74 Pixabay clips (new stock profile `wisent-mountains`), 2 Omni clips, Western Caucasus map (Guzeripl,
+  Lake Khuko, Mt Fisht, Sochi, Lagonaki; coordinates: Wikipedia / aroundus.com, Sochi and the Lagonaki label approximate), English overlays. Refused by the face detector (false hits on
+  bison faces): Wiking ×1, Białowieża male, Hardehausen, American bison k5680, Yellowstone bison, Białowieża calf, Bison bonasus 4.tif —
+  replaced; faces_ok not used.
+- Builds: 1 stopped at `sb2 check` (two timelines: last cue after the 7 s shot) → lower-thirds (#248); 2 stopped at stock fetch (pix:41469
+  has no 1280 16:9 rendition, #249); 3 review → #250 (ski-lift tower 0:54, town by a lake 1:52, yak-like muzzle under «Kaukasus» 3:20,
+  **the same Fisht photo twice**: two Cyrillic Commons names slugged to one asset id `commons`); 4 review → #251 (small hiker at the bottom of
+  the Fisht-from-Oshten photo → crop to top). Build 5 reviewed (all 9 frame sheets, every 2 s): no Cyrillic in frames/shots.json, no people
+  or faces, no logos, no hunting/dead animals, no ski resorts or towns.
+- Pipeline fixes: `sb2.validate_structure` refuses two different sources with one asset id (test); `sb_plan` kept `focus_y` only when
+  truthy, so `focus_y: 0` was dropped (fixed, test). Lesson: give Cyrillic Commons files an explicit `asset_id`.
+
 
 ## Episode 020 «The 4,500-year-old wall of Orce» — uploaded UNLISTED (scheduled run, 2026-12-15)
 **Кратко для Бориса (по-русски):**
