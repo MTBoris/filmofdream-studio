@@ -470,8 +470,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.17,
-     "source": "commons:File:Wisent - European bison - Bison bonasus 2 - Wiking.jpg",
-     "caption": "European bison · Białowieża Forest, Poland"
+     "source": "commons:File:Bison bonasus bonasus.jpg",
+     "caption": "European bison in winter · Germany"
     },
     {
      "id": "giant-02",
@@ -502,8 +502,8 @@
      "type": "external-image",
      "motion": "pan-left",
      "dur": 6.17,
-     "source": "commons:File:European bison (Bison bonasus) male Białowieza.jpg",
-     "caption": "European bison bull · Białowieża, Poland"
+     "source": "commons:File:Flachlandwisent (Bison bonasus bonasus).jpg",
+     "caption": "European bison · Germany"
     },
     {
      "id": "giant-04",
@@ -781,11 +781,16 @@
     },
     {
      "id": "kaukasus-06",
-     "type": "external-image",
-     "motion": "pan-right",
-     "dur": 6.19,
-     "source": "commons:File:Hardehausen - 2017-07-23 - Bergwisente (28).jpg",
-     "caption": "Wisent with Caucasian ancestry · Germany"
+     "type": "stock",
+     "query": "european bison",
+     "queries": [
+      "bison bull",
+      "bison portrait",
+      "caucasus mountains",
+      "forest bison",
+      "mountain forest"
+     ],
+     "dur": 6.19
     },
     {
      "id": "kaukasus-07",
@@ -943,7 +948,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 4.95,
-     "source": "commons:File:American bison k5680-1.jpg",
+     "source": "commons:File:Bison bison bison GNP 04.jpg",
      "caption": "American bison"
     },
     {
