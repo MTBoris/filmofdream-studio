@@ -135,3 +135,16 @@ def test_overlay_given_up_with_fewer_shots_is_retried_after_a_new_split():
             cue = 5.28 if s["overlay"]["cue"] == "это мезолит" else 13.9
             assert t0 + d - cue >= 2.9, (s["id"], t0, d, cue)
         t0 += d
+
+
+def test_focus_y_zero_is_kept(tmp_path):
+    """021: focus_y 0 (keep the top of a tall photo) was dropped because 0 is falsy."""
+    import json
+    plan = {"stock_profile": "nature-lake", "max_shot": 7.5, "fallback": ["lake"],
+            "shots": {"a-01": {"type": "external-image", "source": "commons:File:X.jpg", "focus_y": 0.0}},
+            "scenes": {"a": {"queries": ["flamingo"]}, "b": {"queries": ["savanna"]}}}
+    p, t, o = tmp_path / "plan.json", tmp_path / "tl.json", tmp_path / "sb.json"
+    p.write_text(json.dumps(plan))
+    t.write_text(json.dumps(timeline(), ensure_ascii=False))
+    sb_plan.main(str(p), str(t), str(o))
+    assert json.loads(o.read_text())["scenes"][0]["shots"][0]["focus_y"] == 0.0

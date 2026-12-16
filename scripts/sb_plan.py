@@ -98,7 +98,7 @@ def scene_shots(name, w0, w1, spec, words, max_shot, fallback, overrides=None):
         if (o or {}).get("type") in ("image", "external-image"):   # a picture drawn by code (map, schema) or a real photo
             shot = {"id": sid, "type": o["type"], "motion": o.get("motion", "push-in"), "dur": shot["dur"]}
             for key in ("asset_id", "source", "faces_ok", "focus_y"):
-                if o.get(key):
+                if o.get(key) not in (None, ""):   # focus_y 0 (top of the picture) is a real value
                     shot[key] = o[key]
         if (o or {}).get("type") == "video":   # real Pexels video or AI reconstruction (Omni Flash) (scripts/realimg.py, scripts/veo.py)
             shot = {"id": sid, "type": "video", "source": o["source"], "dur": shot["dur"]}
