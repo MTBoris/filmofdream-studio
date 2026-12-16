@@ -1,0 +1,655 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 021 (wisent scout, Caucasus Nature Reserve). English overlays. The reserve's and tourists' photos of the scout are not free: never shown; stock wisent are captioned as illustrations or by their real place.",
+ "stock_profile": "wisent-mountains",
+ "max_shot": 7.0,
+ "fallback": [
+  "mountain forest",
+  "european bison"
+ ],
+ "scenes": {
+  "hook": {
+   "queries": [
+    "mountain meadow",
+    "european bison",
+    "caucasus mountains",
+    "bison",
+    "mountain trail",
+    "forest ridge"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "A wisent. A European bison",
+     "data": {
+      "text": "Summer 2026 · Caucasus Nature Reserve",
+      "sub": "a wisent far from its usual range"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Scientists have a word",
+     "data": {
+      "text": "“A scout”",
+      "sub": "what scientists call animals like this"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "caucasus mountains",
+    "black sea mountains",
+    "bison snow",
+    "mountain clouds"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Why would one of the heaviest",
+     "data": {
+      "text": "Why cross the mountains?",
+      "sub": "and how did wisent come back at all?"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "there were none left in the wild",
+     "data": {
+      "value": "0",
+      "label": "wild wisent left in 1927",
+      "unit": ""
+     }
+    }
+   ]
+  },
+  "trail": {
+   "queries": [
+    "caucasus mountains",
+    "mountain forest",
+    "alpine meadow",
+    "mountain trail",
+    "mountain ridge",
+    "mountain lake",
+    "fir forest",
+    "mountain pass",
+    "black sea coast"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "two thousand eight hundred square kilometers",
+     "data": {
+      "value": "≈ 2,800",
+      "label": "Caucasus Nature Reserve",
+      "unit": "km²",
+      "note": "founded in 1924"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Mavrikoshka",
+     "data": {
+      "text": "Mt Mavrikoshka · Cherkessky Pass",
+      "sub": "a male wisent, photographed by hikers"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "route number thirty",
+     "data": {
+      "text": "Route No. 30",
+      "sub": "“Across the mountains to the sea” · Guzeripl → Black Sea"
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "three camera traps",
+     "data": {
+      "title": "Western Caucasus",
+      "center": [
+       43.9,
+       39.95
+      ],
+      "span_km": 95,
+      "borders": false,
+      "marker": {
+       "lat": 43.983,
+       "lon": 40.117,
+       "label": "Guzeripl"
+      },
+      "points": [
+       {
+        "lat": 43.938,
+        "lon": 39.803,
+        "label": "Lake Khuko"
+       },
+       {
+        "lat": 43.941,
+        "lon": 39.902,
+        "label": "Mt Fisht"
+       },
+       {
+        "lat": 43.585,
+        "lon": 39.723,
+        "label": "Sochi"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 43.45,
+        "lon": 39.35,
+        "label": "BLACK SEA"
+       },
+       {
+        "lat": 44.1,
+        "lon": 40.0,
+        "label": "LAGONAKI",
+        "size": 24
+       }
+      ],
+      "lines": [
+       {
+        "points": [
+         [
+          43.983,
+          40.117
+         ],
+         [
+          43.938,
+          39.803
+         ]
+        ],
+        "label": "≥ 25 km straight · ≈ 40 km on foot",
+        "label_at": [
+         44.02,
+         39.96
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Sergei Trepet",
+     "data": {
+      "text": "Sergei Trepet",
+      "sub": "leading researcher, Caucasus Nature Reserve"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "at least twenty-five kilometers",
+     "data": {
+      "value": "25+",
+      "label": "in a straight line",
+      "unit": "km",
+      "note": "≈ 40 km over the mountains"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "not one animal, but a small group",
+     "data": {
+      "text": "Maybe a small group",
+      "sub": "one male in the hikers' photo"
+     }
+    }
+   ]
+  },
+  "giant": {
+   "queries": [
+    "european bison",
+    "bison forest",
+    "bison meadow",
+    "bison bull",
+    "bison running",
+    "river crossing animal"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "nine hundred and twenty kilograms",
+     "data": {
+      "value": "≈ 920",
+      "label": "max. weight of a bull",
+      "unit": "kg",
+      "note": "≈ 2,000 lb · up to ≈ 2 m tall"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "jump four to five meters",
+     "data": {
+      "value": "4–5",
+      "label": "jump length",
+      "unit": "m"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "two point two meters high",
+     "data": {
+      "text": "A 2.2 m fence",
+      "sub": "cleared after an 11 m run"
+     }
+    }
+   ]
+  },
+  "vanished": {
+   "queries": [
+    "misty forest",
+    "winter forest",
+    "empty meadow",
+    "bison herd",
+    "fog forest",
+    "old trees"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-timeline",
+     "cue": "In the eighteen sixties",
+     "data": {
+      "events": [
+       {
+        "date": "1860s",
+        "label": "≈ 2,000 in the Caucasus"
+       },
+       {
+        "date": "1917",
+        "label": "≈ 500–600",
+        "cue": "nineteen seventeen"
+       },
+       {
+        "date": "1921",
+        "label": "≈ 50",
+        "cue": "nineteen twenty-one"
+       }
+      ]
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "only forty-eight wisent",
+     "data": {
+      "value": "48",
+      "label": "wisent left in the world · 1927",
+      "unit": "",
+      "note": "all in zoos"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "exactly one hundred years",
+     "data": {
+      "text": "1927 → 2027",
+      "sub": "100 years"
+     }
+    }
+   ]
+  },
+  "kaukasus": {
+   "queries": [
+    "european bison",
+    "bison bull",
+    "bison portrait",
+    "caucasus mountains",
+    "forest bison"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "born in the Caucasus Mountains",
+     "data": {
+      "text": "Kaukasus",
+      "sub": "bull · born 1907 in the Caucasus · Germany 1908–1925"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "just twelve ancestors",
+     "data": {
+      "value": "12",
+      "label": "ancestors of every wisent alive",
+      "unit": "",
+      "note": "only one from the Caucasus"
+     }
+    }
+   ]
+  },
+  "return": {
+   "queries": [
+    "bison herd",
+    "european bison",
+    "bison calf",
+    "steppe",
+    "mountain forest",
+    "bison meadow",
+    "bison family",
+    "fir forest",
+    "bison herd forest",
+    "alpine meadow",
+    "bison snow"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "named Bodo",
+     "data": {
+      "text": "Bodo",
+      "sub": "purebred bull · bought in Germany, 1933"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "On the first of August",
+     "data": {
+      "text": "1 August 1940 · five animals",
+      "sub": "Zhuravl · Zhanka · Lira · Volna · Yerunya"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "the first calf was born",
+     "data": {
+      "text": "7 October 1940",
+      "sub": "first calf in the reserve: Valkiriya"
+     }
+    },
+    {
+     "template": "ocean-timeline",
+     "cue": "By nineteen fifty-two",
+     "data": {
+      "events": [
+       {
+        "date": "1952",
+        "label": "≈ 50"
+       },
+       {
+        "date": "1960",
+        "label": "200+",
+        "cue": "nineteen sixty"
+       },
+       {
+        "date": "1986",
+        "label": "≈ 1,370",
+        "cue": "nineteen eighty-six"
+       }
+      ]
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "the highland bison",
+     "data": {
+      "text": "“Highland bison”",
+      "sub": "a name from 2000 · disputed"
+     }
+    }
+   ]
+  },
+  "mountains": {
+   "queries": [
+    "alpine meadow",
+    "mountain forest",
+    "bison snow",
+    "fir forest snow",
+    "mountain valley",
+    "bison grazing"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "six or seven hundred meters",
+     "data": {
+      "text": "≈ 600–2,700 m",
+      "sub": "above sea level"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "three hundred and fifty different plants",
+     "data": {
+      "value": "≈ 350",
+      "label": "plant species on the menu",
+      "unit": ""
+     }
+    }
+   ]
+  },
+  "old_roads": {
+   "queries": [
+    "mountain river",
+    "river valley forest",
+    "foothills",
+    "bison forest",
+    "bison winter",
+    "camera trap",
+    "bison herd",
+    "alpine meadow",
+    "mountain forest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "About two hundred years ago",
+     "data": {
+      "text": "≈ 200 years ago",
+      "sub": "herds wintered in the foothills"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "more than fourteen hundred wisent",
+     "data": {
+      "value": "1,400+",
+      "label": "wisent · summer 2025",
+      "unit": "",
+      "note": "the most in ≈ 40 years"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "in January twenty twenty-six",
+     "data": {
+      "text": "January 2026 · Belaya River valley",
+      "sub": "an old bull on a camera trap"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "about nine hundred and twenty wisent",
+     "data": {
+      "value": "≈ 920",
+      "label": "seen in one week · July 2026",
+      "unit": "",
+      "note": "total: 1,350–1,400"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "left bank of the Belaya",
+     "data": {
+      "text": "Left bank of the Belaya",
+      "sub": "first confirmed wisent"
+     }
+    }
+   ]
+  },
+  "scout": {
+   "queries": [
+    "bison forest",
+    "mountain plateau",
+    "alpine meadow",
+    "mountain meadow fog",
+    "bison walking",
+    "winter mountains",
+    "snow forest",
+    "camera trap",
+    "bison snow"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Scientists have a special word",
+     "data": {
+      "text": "Scouts",
+      "sub": "alone or in small groups · settling can take years"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "In September and October",
+     "data": {
+      "text": "September–October 2026",
+      "sub": "camera traps · near the Lagonaki Plateau"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "could one day hold a large group",
+     "data": {
+      "text": "Lagonaki",
+      "sub": "a possible new home for a large group"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The reserve expects the new pictures",
+     "data": {
+      "text": "New pictures",
+      "sub": "at the end of winter"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "bison snow",
+    "mountain sunset",
+    "bison herd",
+    "caucasus mountains",
+    "bison forest",
+    "mountain clouds sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "more than a thousand live here again",
+     "data": {
+      "text": "1927: none in the wild",
+      "sub": "today: ≈ 1,400 in the reserve"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Массив Ачешбок, Адыгея, Acheshbok, Adygea.jpg",
+   "motion": "push-in",
+   "caption": "Western Caucasus · Adygea"
+  },
+  "trail-06": {
+   "type": "external-image",
+   "source": "commons:File:Oshten view 2024.jpg",
+   "motion": "pan-right",
+   "caption": "Toward Guzeripl, from Mount Oshten"
+  },
+  "trail-08": {
+   "type": "external-image",
+   "source": "commons:File:Oshten mountain.jpg",
+   "motion": "pan-left",
+   "caption": "Mount Oshten · Western Caucasus"
+  },
+  "giant-01": {
+   "type": "external-image",
+   "source": "commons:File:Wisent - European bison - Bison bonasus 2 - Wiking.jpg",
+   "motion": "push-in",
+   "caption": "European bison · Białowieża Forest, Poland"
+  },
+  "giant-03": {
+   "type": "external-image",
+   "source": "commons:File:European bison (Bison bonasus) male Białowieza.jpg",
+   "motion": "pan-left",
+   "caption": "European bison bull · Białowieża, Poland"
+  },
+  "vanished-04": {
+   "type": "video",
+   "source": "veo:caucasus_herd_1850",
+   "veo": {
+    "prompt": "A herd of European bison (wisent) in a misty beech forest of the western Caucasus mountains in winter, about the year 1850, snow on the ground, steam from their breath, mountains behind, no people, no text, no logos, documentary style, slow push-in",
+    "seconds": 7
+   }
+  },
+  "kaukasus-04": {
+   "type": "external-image",
+   "source": "commons:File:Bison bonasus (Linnaeus 1758).jpg",
+   "motion": "push-in",
+   "caption": "A wisent of the lowland-Caucasian line · Germany"
+  },
+  "kaukasus-06": {
+   "type": "external-image",
+   "source": "commons:File:Hardehausen - 2017-07-23 - Bergwisente (28).jpg",
+   "motion": "pan-right",
+   "caption": "Wisent with Caucasian ancestry · Germany"
+  },
+  "return-05": {
+   "type": "external-image",
+   "source": "commons:File:Wisent herd and Ruddy Shelducks in Askania-Nova, Ukraine.jpg",
+   "motion": "pan-right",
+   "caption": "Askania-Nova steppe reserve · today"
+  },
+  "return-07": {
+   "type": "external-image",
+   "source": "commons:File:Wisent herd and Common Cranes in Askania-Nova, Ukraine.jpg",
+   "motion": "push-in",
+   "caption": "Wisent and cranes · Askania-Nova, today"
+  },
+  "return-08": {
+   "type": "video",
+   "source": "veo:caucasus_pen_1940",
+   "veo": {
+    "prompt": "Summer 1940 in the Caucasus mountains: a simple wooden fenced paddock at the edge of a fir and beech forest, five dark European bison standing inside on green grass, morning mist on the slopes, no people, no text, no logos, documentary style, slow aerial drift",
+    "seconds": 7
+   }
+  },
+  "return-09": {
+   "type": "external-image",
+   "source": "commons:File:American bison k5680-1.jpg",
+   "motion": "push-in",
+   "caption": "American bison"
+  },
+  "mountains-02": {
+   "type": "external-image",
+   "source": "commons:File:Bolshoy Tkhach, Adygea, Большой Тхач, куэста, Адыгея.jpg",
+   "motion": "push-in",
+   "caption": "Bolshoy Tkhach · Adygea"
+  },
+  "scout-04": {
+   "type": "external-image",
+   "source": "commons:File:Силуэт Фишта в облаках.jpg",
+   "motion": "push-in",
+   "caption": "Mount Fisht in the clouds"
+  },
+  "scout-06": {
+   "type": "external-image",
+   "source": "commons:File:Krasnodar Krai. Apsheronsky District. Lago-Naki P6111675 2575.jpg",
+   "motion": "pan-right",
+   "caption": "Lagonaki Plateau"
+  },
+  "scout-07": {
+   "type": "external-image",
+   "source": "commons:File:Вид на Фишт с Оштена.jpg",
+   "motion": "push-in",
+   "caption": "Mount Fisht, seen from Oshten"
+  },
+  "scout-09": {
+   "type": "external-image",
+   "source": "commons:File:Panorama plato L-N.jpg",
+   "motion": "pan-left",
+   "caption": "Lagonaki Plateau in winter"
+  }
+ },
+ "picks": {}
+}
