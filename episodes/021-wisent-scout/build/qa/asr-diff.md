@@ -12,20 +12,20 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 1:20 | Guzeripl | guzerapal | name | He was standing next to a famous hiking trail, route number thirty. Its name is simple.… |
 | 1:26 | Khuko | cucco | name | Then three camera traps along a ridge called Khuko recorded wisent passing by, several … |
 | 1:34 | Khuko | cucco | name | Then three camera traps along a ridge called Khuko recorded wisent passing by, several … |
-| 1:38 | Sergei Trepet | sergey treypet | name | A leading researcher at the reserve, Sergei Trepet, did the math. In a straight line fr… |
+| 1:38 | Sergei | sergey | name | A leading researcher at the reserve, Sergei Trepet, did the math. In a straight line fr… |
 | 1:41 | Guzeripl | guzerapal | name | A leading researcher at the reserve, Sergei Trepet, did the math. In a straight line fr… |
 | 3:27 | Kaukasus | caucasus | name | He was born in the Caucasus Mountains in nineteen-oh-seven. A year later, he was taken … |
 | 3:41 | Kaukasus | caucasus | name | Today, every wisent in the world comes from just twelve ancestors. And Kaukasus is one … |
 | 4:13 | Askania-Nova Askania-Nova | iskanyinova | name | In June nineteen forty, an expedition chose animals at Askania-Nova, a famous steppe re… |
-| 4:21 | Zhuravl | zirvil | name | In June nineteen forty, an expedition chose animals at Askania-Nova, a famous steppe re… |
+| 4:21 | Zhuravl | zirval | name | In June nineteen forty, an expedition chose animals at Askania-Nova, a famous steppe re… |
 | 4:25 | Zhanka | janka | name | In June nineteen forty, an expedition chose animals at Askania-Nova, a famous steppe re… |
 | 4:27 | Yerunya | yarunia | name | In June nineteen forty, an expedition chose animals at Askania-Nova, a famous steppe re… |
 | 4:44 | Valkiriya | valkyria | name | On the seventh of October, nineteen forty, the first calf was born in the reserve. The … |
 | 6:00 | Khamyshki Dakhovskaya | kamishki dachovskaya | name | About two hundred years ago, wisent herds made long seasonal journeys. In winter, they … |
 | 6:02 | Psebay | seabay | name | About two hundred years ago, wisent herds made long seasonal journeys. In winter, they … |
 | 6:10 | Belaya | belia | name | In the nineteen eighties, when there were many wisent again, the zoologist Nemtsev reco… |
-| 6:27 | Belaya | belia | name | And in January twenty twenty-six, a camera trap in the Belaya River valley, near Guzeri… |
-| 6:28 | Guzeripl | guzeripel | name | And in January twenty twenty-six, a camera trap in the Belaya River valley, near Guzeri… |
+| 6:27 | Belaya | bellia | name | And in January twenty twenty-six, a camera trap in the Belaya River valley, near Guzeri… |
+| 6:28 | Guzeripl | guiserupil | name | And in January twenty twenty-six, a camera trap in the Belaya River valley, near Guzeri… |
 | 6:54 | Belaya | bellia | name | And for the first time, wisent were confirmed on the left bank of the Belaya. Exactly w… |
 | 7:17 | Lagonaki | laginaki | name | In September and October, camera traps caught the wisent again. This time near the Lago… |
 | 7:24 | Lagonaki | laginaki | name | And this matters. According to the scientists, the Lagonaki area could one day hold a l… |
@@ -41,7 +41,7 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 0:31 | wisent | wissink |  | Why would one of the heaviest animals in Europe climb across a mountain range, toward t… |
 | 0:53 | two thousand eight hundred | — |  | The place is the Caucasus Nature Reserve, in the south of Russia. It covers about two t… |
 | 1:01 | wisent | wiscent |  | This summer, tourists photographed a male wisent on the slope of a mountain called Mavr… |
-| 1:10 | thirty | — |  | He was standing next to a famous hiking trail, route number thirty. Its name is simple.… |
+| 1:10 | number thirty | — |  | He was standing next to a famous hiking trail, route number thirty. Its name is simple.… |
 | 1:42 | twenty-five twenty-five | — |  | A leading researcher at the reserve, Sergei Trepet, did the math. In a straight line fr… |
 | 1:48 | forty Trepet | trapet |  | A leading researcher at the reserve, Sergei Trepet, did the math. In a straight line fr… |
 | 2:06 | nine hundred and twenty | — |  | The European bison is the heaviest wild land animal still living in Europe. A big bull … |
@@ -79,7 +79,7 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 4:55 | nineteen fifty-two fifty-two | — |  | By nineteen fifty-two, there were about fifty animals. By nineteen sixty, more than two… |
 | 4:57 | fifty | — |  | By nineteen fifty-two, there were about fifty animals. By nineteen sixty, more than two… |
 | 4:59 | nineteen sixty | — |  | By nineteen fifty-two, there were about fifty animals. By nineteen sixty, more than two… |
-| 5:01 | two hundred | — |  | By nineteen fifty-two, there were about fifty animals. By nineteen sixty, more than two… |
+| 5:00 | two hundred | — |  | By nineteen fifty-two, there were about fifty animals. By nineteen sixty, more than two… |
 | 5:02 | nineteen eighty-six eighty-six | — |  | By nineteen fifty-two, there were about fifty animals. By nineteen sixty, more than two… |
 | 5:03 | thirteen hundred and seventy | — |  | By nineteen fifty-two, there were about fifty animals. By nineteen sixty, more than two… |
 | 5:19 | wisent | wiscent |  | Here, wisent live from about six or seven hundred meters up to about two thousand seven… |
@@ -110,4 +110,4 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 8:04 | forty | — |  | So, why would a wisent walk forty kilometers across the mountains? |
 | 8:23 | wisent | wiscent |  | A hundred years ago, the wild wisent of the Caucasus were gone. Today, more than a thou… |
 
-Not listed: 2 places where only the recogniser's spelling differs but the sound is the same (гарпун/горпун, доггер-банка/доггер банка) - see the json.
+Not listed: 3 places where only the recogniser's spelling differs but the sound is the same (гарпун/горпун, доггер-банка/доггер банка) - see the json.

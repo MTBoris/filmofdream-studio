@@ -185,7 +185,6 @@
   "hiking",
   "trail",
   "route",
-  "number",
   "30",
   "its",
   "name",
@@ -261,7 +260,7 @@
   "the",
   "reserve",
   "sergey",
-  "treypet",
+  "trepet",
   "did",
   "the",
   "math",
@@ -629,7 +628,8 @@
   "in",
   "1933",
   "a",
-  "purebred",
+  "pure",
+  "bred",
   "bull",
   "named",
   "bodo",
@@ -681,7 +681,7 @@
   "a",
   "bull",
   "called",
-  "zirvil",
+  "zirval",
   "which",
   "means",
   "crane",
@@ -974,11 +974,11 @@
   "trap",
   "in",
   "the",
-  "belia",
+  "bellia",
   "river",
   "valley",
   "near",
-  "guzeripel",
+  "guiserupil",
   "caught",
   "an",
   "old",
@@ -1412,9 +1412,9 @@
    "minor": false
   },
   {
-   "t": 70.4,
+   "t": 70.2,
    "op": "delete",
-   "expected": "thirty",
+   "expected": "number thirty",
    "heard": "",
    "line": "He was standing next to a famous hiking trail, route number thirty. Its name is simple. \"Across the mountains to the sea.\" In Soviet times, it was one of the most popular hiking routes in the country. It starts in the village of Guzeripl, and ends at the Black Sea coast.",
    "flags": [],
@@ -1465,8 +1465,8 @@
   {
    "t": 98.0,
    "op": "replace",
-   "expected": "Sergei Trepet",
-   "heard": "sergey treypet",
+   "expected": "Sergei",
+   "heard": "sergey",
    "line": "A leading researcher at the reserve, Sergei Trepet, did the math. In a straight line from Guzeripl, that is at least twenty-five kilometers. Over this rough mountain ground, it is more like forty.",
    "flags": [
     "name"
@@ -1638,7 +1638,7 @@
    "minor": false
   },
   {
-   "t": 182.3,
+   "t": 182.4,
    "op": "delete",
    "expected": "nineteen twenty-seven twenty-seven",
    "heard": "",
@@ -1665,7 +1665,7 @@
    "minor": false
   },
   {
-   "t": 200.4,
+   "t": 200.3,
    "op": "delete",
    "expected": "nineteen-oh-seven nineteen-oh-seven nineteen-oh-seven",
    "heard": "",
@@ -1768,6 +1768,15 @@
    "minor": false
   },
   {
+   "t": 242.6,
+   "op": "replace",
+   "expected": "purebred",
+   "heard": "pure bred",
+   "line": "In nineteen thirty-three, a purebred bull named Bodo was bought in Germany. According to the reserve, he carried a large share of Caucasian blood.",
+   "flags": [],
+   "minor": true
+  },
+  {
    "t": 250.2,
    "op": "delete",
    "expected": "nineteen forty",
@@ -1809,7 +1818,7 @@
    "t": 261.6,
    "op": "replace",
    "expected": "Zhuravl",
-   "heard": "zirvil",
+   "heard": "zirval",
    "line": "In June nineteen forty, an expedition chose animals at Askania-Nova, a famous steppe reserve. On the first of August, five of them were let into a pen in the mountains. A bull called Zhuravl, which means \"Crane\". And four cows. Zhanka, Lira, Volna, and Yerunya.",
    "flags": [
     "name"
@@ -1904,7 +1913,7 @@
    "minor": false
   },
   {
-   "t": 301.0,
+   "t": 300.9,
    "op": "delete",
    "expected": "two hundred",
    "heard": "",
@@ -1967,7 +1976,7 @@
    "minor": false
   },
   {
-   "t": 342.2,
+   "t": 342.1,
    "op": "delete",
    "expected": "three hundred and fifty",
    "heard": "",
@@ -1976,7 +1985,7 @@
    "minor": false
   },
   {
-   "t": 346.3,
+   "t": 346.2,
    "op": "replace",
    "expected": "licks",
    "heard": "lakes",
@@ -2003,7 +2012,7 @@
    "minor": false
   },
   {
-   "t": 353.7,
+   "t": 353.8,
    "op": "replace",
    "expected": "wisent",
    "heard": "wiscent",
@@ -2012,7 +2021,7 @@
    "minor": false
   },
   {
-   "t": 360.5,
+   "t": 360.6,
    "op": "replace",
    "expected": "Khamyshki Dakhovskaya",
    "heard": "kamishki dachovskaya",
@@ -2052,7 +2061,7 @@
    "minor": false
   },
   {
-   "t": 370.2,
+   "t": 370.1,
    "op": "replace",
    "expected": "Belaya",
    "heard": "belia",
@@ -2102,7 +2111,7 @@
    "t": 387.0,
    "op": "replace",
    "expected": "Belaya",
-   "heard": "belia",
+   "heard": "bellia",
    "line": "And in January twenty twenty-six, a camera trap in the Belaya River valley, near Guzeripl, caught an old bull. The reserve called it a unique case. An animal returning to a place its kind had once left.",
    "flags": [
     "name"
@@ -2113,7 +2122,7 @@
    "t": 388.6,
    "op": "replace",
    "expected": "Guzeripl",
-   "heard": "guzeripel",
+   "heard": "guiserupil",
    "line": "And in January twenty twenty-six, a camera trap in the Belaya River valley, near Guzeripl, caught an old bull. The reserve called it a unique case. An animal returning to a place its kind had once left.",
    "flags": [
     "name"
@@ -2157,7 +2166,7 @@
    "minor": false
   },
   {
-   "t": 414.7,
+   "t": 414.8,
    "op": "replace",
    "expected": "Belaya",
    "heard": "bellia",
@@ -2188,7 +2197,7 @@
    "minor": false
   },
   {
-   "t": 444.8,
+   "t": 444.9,
    "op": "replace",
    "expected": "Lagonaki",
    "heard": "laginaki",
@@ -2199,7 +2208,7 @@
    "minor": false
   },
   {
-   "t": 448.0,
+   "t": 448.1,
    "op": "replace",
    "expected": "wisent",
    "heard": "wiscent",
