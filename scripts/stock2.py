@@ -349,6 +349,29 @@ TOPIC_PROFILES = {
              "monuments), pottery and clay, grain/flour/millstones, looms and threads, embers and campfires, grass and "
              "baskets, elephants/hippos/deer in the wild, lakes with reeds allowed; no people/faces, cities/roads/cars, "
              "churches/castles/famous ruins of other countries, graves/bones, weapons, zoos/circus, bars/bottles; 16:9"),
+    "wisent-mountains": dict(   # 021 wisent scout: European bison, Caucasus mountains, beech/fir forests, alpine meadows, snow
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "people", "person", "face", "portrait",
+                "tourist", "tourists", "hiker", "hikers", "climber", "skier", "farmer", "cowboy", "rodeo", "ranch", "farm",
+                "cow", "cows", "cattle", "dairy", "yak", "buffalo", "water buffalo", "american bison", "yellowstone",
+                "prairie", "plains", "grand teton", "wyoming", "montana", "dakota", "custer", "zoo", "enclosure", "cage",
+                "circus", "city", "traffic", "car", "cars", "road", "highway", "street", "truck", "tractor", "jeep",
+                "motorbike", "bicycle", "hotel", "resort", "ski", "skiing", "snowboard", "lift", "cable car", "flag",
+                "church", "mosque", "temple", "monastery", "cross", "castle", "dead", "death", "carcass", "skull",
+                "skeleton", "bones", "blood", "hunt", "hunting", "hunter", "rifle", "gun", "weapon", "war", "soldier",
+                "meat", "steak", "burger", "leather", "toy", "toys", "cartoon", "3d", "animation", "render", "cgi",
+                "statue", "sculpture", "painting", "halloween", "horror", "christmas", "fireworks", "concert", "tropical",
+                "palm", "palms", "beach", "desert"},
+        any={"bison", "wisent", "european bison", "bison bonasus", "zubr", "aurochs", "herd", "horns", "caucasus",
+             "mountain", "mountains", "alpine", "meadow", "meadows", "pasture", "valley", "ridge", "peak", "slope", "pass",
+             "plateau", "forest", "beech", "fir", "spruce", "woods", "trees", "river", "stream", "mountain river",
+             "waterfall", "lake", "mountain lake", "fog", "mist", "clouds", "snow", "winter", "frost", "sunrise",
+             "sunset", "sky", "stars", "night", "grass", "trail", "path", "rocks", "rock", "moss", "camera trap", "wildlife",
+             "nature", "black sea", "sea", "coast"},
+        note="Wisent and mountains: European bison (wild-looking, no zoo/enclosure), Caucasus/alpine mountains, beech and "
+             "fir forests, alpine meadows, mountain lakes and rivers, snow, fog, night sky allowed; no people/faces/hikers, "
+             "American bison/prairies/Yellowstone, cattle/farms, zoos, roads/cars, ski resorts, hunting/carcasses, "
+             "religious buildings, toys/CGI/paintings; 16:9, no black bars"),
     "deep-sea": dict(   # 016 dragon mollusc: deep sea, dark water, seabed mud, bubbles, deep-sea animals, ROVs, microscopes (no people)
         allow=set(), vessels=True,
         forbid={"diver", "diving", "scuba", "snorkel", "snorkeling", "snorkelling", "swimmer", "swimming", "freediving",
