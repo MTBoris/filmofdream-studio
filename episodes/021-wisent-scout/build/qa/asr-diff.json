@@ -80,7 +80,7 @@
   "and",
   "how",
   "did",
-  "wissink",
+  "wisint",
   "get",
   "here",
   "at",
@@ -260,7 +260,7 @@
   "the",
   "reserve",
   "sergey",
-  "trepet",
+  "treypet",
   "did",
   "the",
   "math",
@@ -371,9 +371,9 @@
   "wiscent",
   "can",
   "jump",
-  "four",
+  "4",
   "to",
-  "five",
+  "5",
   "meters",
   "in",
   "length",
@@ -566,7 +566,7 @@
   "comes",
   "from",
   "just",
-  "12",
+  "twelve",
   "ancestors",
   "and",
   "caucasus",
@@ -887,7 +887,7 @@
   "lakes",
   "and",
   "the",
-  "wiscent",
+  "wissent",
   "seemed",
   "to",
   "remember",
@@ -899,7 +899,7 @@
   "200",
   "years",
   "ago",
-  "wiscent",
+  "wissent",
   "herds",
   "made",
   "long",
@@ -928,7 +928,7 @@
   "there",
   "were",
   "many",
-  "wiscent",
+  "wissent",
   "again",
   "the",
   "zoologist",
@@ -974,11 +974,11 @@
   "trap",
   "in",
   "the",
-  "bellia",
+  "belia",
   "river",
   "valley",
   "near",
-  "guiserupil",
+  "guiserapel",
   "caught",
   "an",
   "old",
@@ -1013,7 +1013,7 @@
   "saw",
   "about",
   "920",
-  "wiscent",
+  "wissent",
   "with",
   "their",
   "own",
@@ -1034,7 +1034,7 @@
   "the",
   "first",
   "time",
-  "wiscent",
+  "wissent",
   "were",
   "confirmed",
   "on",
@@ -1103,7 +1103,7 @@
   "time",
   "near",
   "the",
-  "laginaki",
+  "laganaki",
   "plateau",
   "a",
   "wide",
@@ -1119,7 +1119,7 @@
   "the",
   "scientists",
   "the",
-  "laginaki",
+  "laganaki",
   "area",
   "could",
   "one",
@@ -1151,11 +1151,12 @@
   "animals",
   "graze",
   "on",
-  "laginaki",
+  "laganaki",
   "and",
   "on",
   "the",
   "slopes",
+  "of",
   "mount",
   "fisht",
   "scientists",
@@ -1377,7 +1378,7 @@
    "t": 31.4,
    "op": "replace",
    "expected": "wisent",
-   "heard": "wissink",
+   "heard": "wisint",
    "line": "Why would one of the heaviest animals in Europe climb across a mountain range, toward the Black Sea? And how did wisent get here at all, when a hundred years ago, there were none left in the wild?",
    "flags": [],
    "minor": false
@@ -1465,8 +1466,8 @@
   {
    "t": 98.0,
    "op": "replace",
-   "expected": "Sergei",
-   "heard": "sergey",
+   "expected": "Sergei Trepet",
+   "heard": "sergey treypet",
    "line": "A leading researcher at the reserve, Sergei Trepet, did the math. In a straight line from Guzeripl, that is at least twenty-five kilometers. Over this rough mountain ground, it is more like forty.",
    "flags": [
     "name"
@@ -1557,6 +1558,24 @@
    "minor": false
   },
   {
+   "t": 139.1,
+   "op": "delete",
+   "expected": "four",
+   "heard": "",
+   "line": "They look heavy and slow. But the reserve's scientists describe something else. An adult wisent can jump four to five meters in length. One animal cleared a fence two point two meters high, after a run of just eleven meters.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 139.8,
+   "op": "delete",
+   "expected": "five",
+   "heard": "",
+   "line": "They look heavy and slow. But the reserve's scientists describe something else. An adult wisent can jump four to five meters in length. One animal cleared a fence two point two meters high, after a run of just eleven meters.",
+   "flags": [],
+   "minor": false
+  },
+  {
    "t": 143.0,
    "op": "delete",
    "expected": "two point two",
@@ -1638,7 +1657,7 @@
    "minor": false
   },
   {
-   "t": 182.4,
+   "t": 182.3,
    "op": "delete",
    "expected": "nineteen twenty-seven twenty-seven",
    "heard": "",
@@ -1665,7 +1684,7 @@
    "minor": false
   },
   {
-   "t": 200.3,
+   "t": 200.4,
    "op": "delete",
    "expected": "nineteen-oh-seven nineteen-oh-seven nineteen-oh-seven",
    "heard": "",
@@ -1707,15 +1726,6 @@
    "op": "replace",
    "expected": "wisent",
    "heard": "wiscent",
-   "line": "Today, every wisent in the world comes from just twelve ancestors. And Kaukasus is one of them. He is the only one who came from these mountains.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 219.1,
-   "op": "delete",
-   "expected": "twelve",
-   "heard": "",
    "line": "Today, every wisent in the world comes from just twelve ancestors. And Kaukasus is one of them. He is the only one who came from these mountains.",
    "flags": [],
    "minor": false
@@ -1904,7 +1914,7 @@
    "minor": false
   },
   {
-   "t": 299.4,
+   "t": 299.3,
    "op": "delete",
    "expected": "nineteen sixty",
    "heard": "",
@@ -1913,7 +1923,7 @@
    "minor": false
   },
   {
-   "t": 300.9,
+   "t": 301.0,
    "op": "delete",
    "expected": "two hundred",
    "heard": "",
@@ -1976,7 +1986,7 @@
    "minor": false
   },
   {
-   "t": 342.1,
+   "t": 342.2,
    "op": "delete",
    "expected": "three hundred and fifty",
    "heard": "",
@@ -1985,7 +1995,7 @@
    "minor": false
   },
   {
-   "t": 346.2,
+   "t": 346.3,
    "op": "replace",
    "expected": "licks",
    "heard": "lakes",
@@ -1997,7 +2007,7 @@
    "t": 348.1,
    "op": "replace",
    "expected": "wisent seem",
-   "heard": "wiscent seemed",
+   "heard": "wissent seemed",
    "line": "And the wisent seem to remember something that people forgot.",
    "flags": [],
    "minor": false
@@ -2012,16 +2022,16 @@
    "minor": false
   },
   {
-   "t": 353.8,
+   "t": 353.7,
    "op": "replace",
    "expected": "wisent",
-   "heard": "wiscent",
+   "heard": "wissent",
    "line": "About two hundred years ago, wisent herds made long seasonal journeys. In winter, they came down to the foothills, close to villages like Khamyshki, Dakhovskaya and Psebay.",
    "flags": [],
-   "minor": false
+   "minor": true
   },
   {
-   "t": 360.6,
+   "t": 360.5,
    "op": "replace",
    "expected": "Khamyshki Dakhovskaya",
    "heard": "kamishki dachovskaya",
@@ -2055,13 +2065,13 @@
    "t": 365.8,
    "op": "replace",
    "expected": "wisent",
-   "heard": "wiscent",
+   "heard": "wissent",
    "line": "In the nineteen eighties, when there were many wisent again, the zoologist Nemtsev recorded one crossing the Belaya River. But hard years followed, and the expansion stopped.",
    "flags": [],
-   "minor": false
+   "minor": true
   },
   {
-   "t": 370.1,
+   "t": 370.2,
    "op": "replace",
    "expected": "Belaya",
    "heard": "belia",
@@ -2111,7 +2121,7 @@
    "t": 387.0,
    "op": "replace",
    "expected": "Belaya",
-   "heard": "bellia",
+   "heard": "belia",
    "line": "And in January twenty twenty-six, a camera trap in the Belaya River valley, near Guzeripl, caught an old bull. The reserve called it a unique case. An animal returning to a place its kind had once left.",
    "flags": [
     "name"
@@ -2122,7 +2132,7 @@
    "t": 388.6,
    "op": "replace",
    "expected": "Guzeripl",
-   "heard": "guiserupil",
+   "heard": "guiserapel",
    "line": "And in January twenty twenty-six, a camera trap in the Belaya River valley, near Guzeripl, caught an old bull. The reserve called it a unique case. An animal returning to a place its kind had once left.",
    "flags": [
     "name"
@@ -2133,7 +2143,7 @@
    "t": 403.5,
    "op": "replace",
    "expected": "nine hundred and twenty wisent",
-   "heard": "wiscent",
+   "heard": "wissent",
    "line": "This July, scientists counted again. In one week, they saw about nine hundred and twenty wisent with their own eyes. The whole population is estimated at thirteen hundred and fifty to fourteen hundred.",
    "flags": [],
    "minor": false
@@ -2148,7 +2158,7 @@
    "minor": false
   },
   {
-   "t": 408.8,
+   "t": 408.7,
    "op": "delete",
    "expected": "fourteen hundred",
    "heard": "",
@@ -2160,13 +2170,13 @@
    "t": 412.6,
    "op": "replace",
    "expected": "wisent",
-   "heard": "wiscent",
+   "heard": "wissent",
    "line": "And for the first time, wisent were confirmed on the left bank of the Belaya. Exactly where our scout was walking.",
    "flags": [],
-   "minor": false
+   "minor": true
   },
   {
-   "t": 414.8,
+   "t": 414.7,
    "op": "replace",
    "expected": "Belaya",
    "heard": "bellia",
@@ -2177,7 +2187,7 @@
    "minor": false
   },
   {
-   "t": 435.5,
+   "t": 435.6,
    "op": "replace",
    "expected": "wisent",
    "heard": "wiscent",
@@ -2189,7 +2199,7 @@
    "t": 437.4,
    "op": "replace",
    "expected": "Lagonaki",
-   "heard": "laginaki",
+   "heard": "laganaki",
    "line": "In September and October, camera traps caught the wisent again. This time near the Lagonaki Plateau, a wide highland near Mount Fisht.",
    "flags": [
     "name"
@@ -2197,10 +2207,10 @@
    "minor": false
   },
   {
-   "t": 444.9,
+   "t": 444.8,
    "op": "replace",
    "expected": "Lagonaki",
-   "heard": "laginaki",
+   "heard": "laganaki",
    "line": "And this matters. According to the scientists, the Lagonaki area could one day hold a large group of wisent. That would make the survival of the mountain wisent much more secure.",
    "flags": [
     "name"
@@ -2208,7 +2218,7 @@
    "minor": false
   },
   {
-   "t": 448.1,
+   "t": 448.0,
    "op": "replace",
    "expected": "wisent",
    "heard": "wiscent",
@@ -2229,20 +2239,11 @@
    "t": 455.7,
    "op": "replace",
    "expected": "Lagonaki",
-   "heard": "laginaki",
+   "heard": "laganaki",
    "line": "But there is a problem. Farm animals graze on Lagonaki and on the slopes of Mount Fisht. Scientists worry about diseases and conflicts between wild and farm animals. Trepet says the wisent could become one more reason to end grazing on the plateau.",
    "flags": [
     "name"
    ],
-   "minor": false
-  },
-  {
-   "t": 457.2,
-   "op": "delete",
-   "expected": "of",
-   "heard": "",
-   "line": "But there is a problem. Farm animals graze on Lagonaki and on the slopes of Mount Fisht. Scientists worry about diseases and conflicts between wild and farm animals. Trepet says the wisent could become one more reason to end grazing on the plateau.",
-   "flags": [],
    "minor": false
   },
   {
@@ -2257,7 +2258,7 @@
    "minor": false
   },
   {
-   "t": 465.0,
+   "t": 464.9,
    "op": "replace",
    "expected": "wisent",
    "heard": "wiscent",
