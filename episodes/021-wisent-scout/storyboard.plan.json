@@ -246,25 +246,11 @@
    ],
    "overlays": [
     {
-     "template": "ocean-timeline",
+     "template": "lower-third",
      "cue": "In the eighteen sixties",
      "data": {
-      "events": [
-       {
-        "date": "1860s",
-        "label": "≈ 2,000 in the Caucasus"
-       },
-       {
-        "date": "1917",
-        "label": "≈ 500–600",
-        "cue": "nineteen seventeen"
-       },
-       {
-        "date": "1921",
-        "label": "≈ 50",
-        "cue": "nineteen twenty-one"
-       }
-      ]
+      "text": "1860s ≈ 2,000 · 1917 ≈ 500–600",
+      "sub": "1921: ≈ 50 · wisent in the Caucasus"
      }
     },
     {
@@ -356,25 +342,11 @@
      }
     },
     {
-     "template": "ocean-timeline",
+     "template": "lower-third",
      "cue": "By nineteen fifty-two",
      "data": {
-      "events": [
-       {
-        "date": "1952",
-        "label": "≈ 50"
-       },
-       {
-        "date": "1960",
-        "label": "200+",
-        "cue": "nineteen sixty"
-       },
-       {
-        "date": "1986",
-        "label": "≈ 1,370",
-        "cue": "nineteen eighty-six"
-       }
-      ]
+      "text": "1952 ≈ 50 · 1960 200+",
+      "sub": "1986: ≈ 1,370 wisent"
      }
     },
     {
