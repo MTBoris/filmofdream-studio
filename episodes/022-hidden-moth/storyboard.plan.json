@@ -1,0 +1,765 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 022 (hidden bear moth, Arctia kuberskayae). English overlays. Photos of the new species are not free: never shown; stock/Commons tiger moths are captioned by their real species or left generic.",
+ "stock_profile": "tiger-moth",
+ "max_shot": 7.0,
+ "fallback": [
+  "moth night",
+  "mountain tundra"
+ ],
+ "scenes": {
+  "hook": {
+   "queries": [
+    "moth night",
+    "siberia mountains",
+    "moth macro",
+    "insect collection",
+    "mountain tundra",
+    "moth wings"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "In nineteen fourteen",
+     "data": {
+      "text": "1914",
+      "sub": "a moth collected in the mountains of eastern Russia"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "under the wrong name",
+     "data": {
+      "text": "112 years",
+      "sub": "under the wrong name"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "This autumn",
+     "data": {
+      "text": "2026: a new species",
+      "sub": "described by Russian entomologists"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "moth macro",
+    "museum collection",
+    "moth wings",
+    "mountain fog",
+    "tiger moth",
+    "night forest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "How can a new animal hide",
+     "data": {
+      "text": "Hidden for 112 years?",
+      "sub": "and who caught the mistake?"
+     }
+    }
+   ]
+  },
+  "find": {
+   "queries": [
+    "siberia mountains",
+    "mountain tundra",
+    "larch forest",
+    "mountain ridge",
+    "tiger moth",
+    "moth wings",
+    "mountain valley",
+    "taiga"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Olga Kuberskaya",
+     "data": {
+      "text": "Olga Kuberskaya",
+      "sub": "entomologist, Russian Far East"
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "a long chain of mountains",
+     "data": {
+      "title": "Russian Far East",
+      "center": [
+       55.6,
+       129.5
+      ],
+      "span_km": 1900,
+      "borders": true,
+      "marker": {
+       "lat": 55.68,
+       "lon": 130.15,
+       "label": "Toko-Stanovik"
+      },
+      "points": [
+       {
+        "lat": 51.93,
+        "lon": 134.6,
+        "label": "Bureya Reserve"
+       },
+       {
+        "lat": 48.48,
+        "lon": 135.07,
+        "label": "Khabarovsk"
+       },
+       {
+        "lat": 62.03,
+        "lon": 129.73,
+        "label": "Yakutsk"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 56.9,
+        "lon": 124.0,
+        "label": "STANOVOY RANGE",
+        "size": 24
+       },
+       {
+        "lat": 60.2,
+        "lon": 121.5,
+        "label": "YAKUTIA"
+       },
+       {
+        "lat": 53.6,
+        "lon": 126.6,
+        "label": "AMUR REGION"
+       }
+      ],
+      "note": "Stanovoy Range ≈ 700 km"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Lapland tiger moth",
+     "data": {
+      "text": "Looks like: the Lapland tiger moth",
+      "sub": "but the wing pattern was odd"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Evgeny Koshkin",
+     "data": {
+      "text": "Evgeny Koshkin",
+      "sub": "entomologist, Russian Academy of Sciences"
+     }
+    }
+   ]
+  },
+  "doubt": {
+   "queries": [
+    "mountain tundra",
+    "mountain ridge sunset",
+    "rocky mountain slope",
+    "moth macro",
+    "lichen tundra",
+    "tiger moth"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Bureya Nature Reserve",
+     "data": {
+      "text": "≈ 4 years earlier",
+      "sub": "Bureya Nature Reserve · Dusse-Alin ridge · mountain tundra"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "just an unusual Lapland tiger moth",
+     "data": {
+      "text": "“Just an unusual Lapland tiger moth”",
+      "sub": "his first conclusion"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "he was amazed",
+     "data": {
+      "text": "Compared side by side",
+      "sub": "the difference was real"
+     }
+    }
+   ]
+  },
+  "drawer": {
+   "queries": [
+    "insect collection",
+    "butterfly collection",
+    "museum",
+    "old cabinet",
+    "moth collection",
+    "microscope insect",
+    "old books",
+    "specimen"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Zoological Institute in Saint Petersburg",
+     "data": {
+      "text": "Zoological Institute · Saint Petersburg",
+      "sub": "and Moscow State University"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "more than sixty million",
+     "data": {
+      "value": "60,000,000+",
+      "label": "items in the collections",
+      "unit": "",
+      "note": "Zoological Institute RAS · history from 1714",
+      "group": true
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "collected in nineteen fourteen",
+     "data": {
+      "text": "1914 · Stanovoy Range",
+      "sub": "collected by Vitaly Dorogostaisky"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "it had been labeled",
+     "data": {
+      "text": "For 112 years: “Lapland tiger moth”",
+      "sub": "the wrong name"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Why did nobody notice",
+     "data": {
+      "text": "Why so long?",
+      "sub": "very variable · rare in collections"
+     }
+    }
+   ]
+  },
+  "name": {
+   "queries": [
+    "tiger moth",
+    "moth wings",
+    "mountain tundra",
+    "moth macro",
+    "arctic tundra",
+    "mountain flowers",
+    "larch forest"
+   ],
+   "overlays": [
+    {
+     "template": "title-card",
+     "cue": "Arctia kuberskayae",
+     "data": {
+      "title": "Arctia kuberskayae",
+      "subtitle": "Kuberskaya's bear moth · Koshkin, 2026"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "more than five centimeters",
+     "data": {
+      "value": "5+",
+      "label": "wingspan",
+      "unit": "cm",
+      "note": "≈ 2 inches"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "double loop",
+     "data": {
+      "text": "A double loop",
+      "sub": "light band at the base of the front wing"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "eighteen hundred meters",
+     "data": {
+      "value": "≈ 1,800",
+      "label": "mountain tundra, up to",
+      "unit": "m",
+      "group": true
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "shares the land",
+     "data": {
+      "text": "Same lands, different homes",
+      "sub": "with the Lapland tiger moth"
+     }
+    }
+   ]
+  },
+  "bears": {
+   "queries": [
+    "hairy caterpillar",
+    "caterpillar",
+    "tiger moth",
+    "garden tiger moth",
+    "moth wings",
+    "caterpillar leaf",
+    "moth orange"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "arktos",
+     "data": {
+      "text": "arktos = “bear”",
+      "sub": "Greek root of Arctiinae"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "about eleven thousand species",
+     "data": {
+      "value": "≈ 11,000",
+      "label": "species of tiger moths",
+      "unit": "",
+      "group": true
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "garden tiger moth",
+     "data": {
+      "text": "Garden tiger moth",
+      "sub": "a cousin of the new species"
+     }
+    }
+   ]
+  },
+  "bats": {
+   "queries": [
+    "bat flying",
+    "bats night",
+    "moth night",
+    "bat",
+    "moth light",
+    "night sky",
+    "bats dusk",
+    "moth flying"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Wake Forest University",
+     "data": {
+      "text": "2009 · Wake Forest University",
+      "sub": "Bertholdia trigona, Arizona"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "about one time in five",
+     "data": {
+      "value": "≈ 1 in 5",
+      "label": "attacks that caught a clicking moth",
+      "unit": ""
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "first conclusive evidence",
+     "data": {
+      "text": "Sonar jamming",
+      "sub": "first conclusive evidence in a moth"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "forty-five hundred clicks per second",
+     "data": {
+      "value": "≈ 4,500",
+      "label": "clicks per second",
+      "unit": "",
+      "group": true
+     }
+    }
+   ]
+  },
+  "forecast": {
+   "queries": [
+    "woolly bear caterpillar",
+    "hairy caterpillar",
+    "autumn leaves",
+    "caterpillar",
+    "frost",
+    "first snow",
+    "autumn forest",
+    "caterpillar crawling",
+    "winter"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Isabella tiger moth",
+     "data": {
+      "text": "Isabella tiger moth",
+      "sub": "its caterpillar: the woolly bear"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "a wide brown band means a mild winter",
+     "data": {
+      "text": "Wide band = mild winter?",
+      "sub": "narrow band = hard winter? (folklore)"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Howard Curran",
+     "data": {
+      "text": "1948 · Howard Curran",
+      "sub": "American Museum of Natural History · 15 caterpillars"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "woolly bear festivals",
+     "data": {
+      "text": "Vermilion, Ohio",
+      "sub": "woolly bear festival since 1973"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "no evidence that it works",
+     "data": {
+      "text": "No evidence",
+      "sub": "the band changes as it grows"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Its heart stops",
+     "data": {
+      "text": "Frozen for winter",
+      "sub": "and alive again in spring"
+     }
+    }
+   ]
+  },
+  "arctic": {
+   "queries": [
+    "arctic tundra",
+    "tundra",
+    "snow mountains",
+    "dwarf birch",
+    "blueberry",
+    "hairy caterpillar",
+    "frost",
+    "lichen",
+    "mountain tundra"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Arctic woolly bear moth",
+     "data": {
+      "text": "Arctic woolly bear moth",
+      "sub": "Canada · Greenland · Wrangel Island"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "about seven years",
+     "data": {
+      "value": "≈ 7",
+      "label": "years as a caterpillar",
+      "unit": "years",
+      "note": "survives −70 °C"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "dwarf birch",
+     "data": {
+      "text": "Lapland tiger moth",
+      "sub": "food: dwarf birch, bog bilberry · 2+ winters as a caterpillar"
+     }
+    }
+   ]
+  },
+  "barcode": {
+   "queries": [
+    "dna",
+    "laboratory",
+    "microscope",
+    "moth macro",
+    "butterfly",
+    "test tubes",
+    "moth wings",
+    "science"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "DNA barcode",
+     "data": {
+      "text": "DNA barcode",
+      "sub": "a short piece of one gene"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Costa Rica",
+     "data": {
+      "text": "2004 · Costa Rica",
+      "sub": "one “species” → at least 10"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "about three percent",
+     "data": {
+      "value": "≈ 3",
+      "label": "DNA barcode difference",
+      "unit": "%",
+      "note": "plus differences in anatomy"
+     }
+    }
+   ]
+  },
+  "shelf": {
+   "queries": [
+    "museum",
+    "insect collection",
+    "old cabinet",
+    "butterfly collection",
+    "dust light",
+    "old books"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "six hundred species",
+     "data": {
+      "value": "600",
+      "label": "species described in 2007",
+      "unit": "",
+      "note": "random sample · study of 2012"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "about twenty-one years",
+     "data": {
+      "value": "≈ 21",
+      "label": "years from collection to name",
+      "unit": "years",
+      "note": "on average"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "almost never recognized",
+     "data": {
+      "text": "“Almost never recognized in the field”",
+      "sub": "Benoît Fontaine et al., 2012"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "moth night",
+    "mountain tundra sunset",
+    "moth light",
+    "mountains dusk",
+    "night sky stars",
+    "insect collection",
+    "moth wings"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "In plain sight",
+     "data": {
+      "text": "In plain sight",
+      "sub": "looked like a moth everyone knew"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Tell us in the comments",
+     "data": {
+      "text": "Tell us in the comments"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook-02": {
+   "type": "external-image",
+   "source": "commons:File:Озеро Большое Токко (1) 01.jpg",
+   "motion": "pan-right",
+   "caption": "Stanovoy Range · Yakutia",
+   "asset_id": "commons-toko-lake-rubets"
+  },
+  "find-01": {
+   "type": "external-image",
+   "source": "commons:File:Становой хребет на границе Якутии и Амурской области.jpg",
+   "motion": "push-in",
+   "caption": "Stanovoy Range · Yakutia–Amur border",
+   "asset_id": "commons-stanovoy-border"
+  },
+  "find-03": {
+   "type": "external-image",
+   "source": "commons:File:Larix gmelinii Neryungrinskiy Rayon 1.jpg",
+   "motion": "pan-left",
+   "caption": "Larch forest · southern Yakutia"
+  },
+  "find-04": {
+   "type": "external-image",
+   "source": "commons:File:Pararctia lapponica SLU.JPG",
+   "motion": "push-in",
+   "caption": "Lapland tiger moth · museum specimen"
+  },
+  "doubt-02": {
+   "type": "external-image",
+   "source": "commons:File:Закат в горах Дуссе-Алинь.JPG",
+   "motion": "pan-right",
+   "caption": "Dusse-Alin mountains",
+   "asset_id": "commons-dusse-alin-sunset"
+  },
+  "doubt-03": {
+   "type": "external-image",
+   "source": "commons:File:Озеро Медвежье Буриеинский заповедник.jpg",
+   "motion": "push-in",
+   "caption": "Bureya Nature Reserve",
+   "asset_id": "commons-bureya-medvezhye-flowers"
+  },
+  "doubt-05": {
+   "type": "external-image",
+   "source": "commons:File:Озеро Медвежье заповедник.JPG",
+   "motion": "pan-left",
+   "caption": "Bureya Nature Reserve",
+   "asset_id": "commons-medvezhye-zapovednik"
+  },
+  "drawer-03": {
+   "type": "external-image",
+   "source": "commons:File:Kunstkamera SPB.jpg",
+   "motion": "pan-right",
+   "caption": "Kunstkamera · Saint Petersburg"
+  },
+  "drawer-06": {
+   "type": "video",
+   "source": "veo:expedition_camp_1914",
+   "veo": {
+    "prompt": "Summer 1914 in remote Siberian mountains: a simple canvas expedition tent on stony mountain tundra with low dwarf birch, a wooden specimen box and an old butterfly net leaning against a rock, larch forest in the valley below, soft evening light, no people, no text, no logos, documentary style, slow push-in",
+    "seconds": 7
+   }
+  },
+  "drawer-07": {
+   "type": "video",
+   "source": "veo:museum_drawers_1914",
+   "veo": {
+    "prompt": "Early 20th century natural history museum storeroom: tall dark wooden cabinets with many shallow drawers, one drawer pulled out showing neat rows of pinned brown and orange moths with small handwritten paper labels, dust in a beam of window light, no people, no text, no logos, documentary style, slow push-in",
+    "seconds": 7
+   }
+  },
+  "bears-05": {
+   "type": "external-image",
+   "source": "commons:File:Arctia caja 2010.jpg",
+   "motion": "push-in",
+   "caption": "Garden tiger moth"
+  },
+  "bears-06": {
+   "type": "external-image",
+   "source": "commons:File:Two garden tiger moth caterpillars.jpg",
+   "motion": "pan-right",
+   "caption": "Garden tiger moth caterpillars"
+  },
+  "bats-05": {
+   "type": "external-image",
+   "source": "commons:File:Bertholdiatrigona.jpg",
+   "motion": "push-in",
+   "caption": "Bertholdia trigona"
+  },
+  "bats-08": {
+   "type": "external-image",
+   "source": "commons:File:Bertholdia trigona YPM ENT 815393.jpg",
+   "motion": "push-in",
+   "caption": "Bertholdia trigona · museum specimen"
+  },
+  "forecast-01": {
+   "type": "external-image",
+   "source": "commons:File:Pyrrharctia isabella (5037471010).jpg",
+   "motion": "pan-right",
+   "caption": "Woolly bear · caterpillar of the Isabella tiger moth"
+  },
+  "forecast-02": {
+   "type": "external-image",
+   "source": "commons:File:Pyrrharctia isabella – Isabella Tiger Moth (14842796231).jpg",
+   "motion": "push-in",
+   "caption": "Isabella tiger moth"
+  },
+  "forecast-10": {
+   "type": "external-image",
+   "source": "commons:File:IC Pyrrharctia isabella caterpillar.JPG",
+   "motion": "push-in",
+   "caption": "Woolly bear"
+  },
+  "arctic-02": {
+   "type": "external-image",
+   "source": "commons:File:Gynaephora groenlandica 5917592.jpg",
+   "motion": "push-in",
+   "caption": "Arctic woolly bear moth caterpillar",
+   "focus_y": 0.5
+  },
+  "arctic-03": {
+   "type": "external-image",
+   "source": "commons:File:Wrangel Island.jpg",
+   "motion": "pan-right",
+   "caption": "Wrangel Island"
+  },
+  "arctic-04": {
+   "type": "external-image",
+   "source": "commons:File:Betula nana kz07.jpg",
+   "motion": "push-in",
+   "caption": "Dwarf birch"
+  },
+  "arctic-05": {
+   "type": "external-image",
+   "source": "commons:File:Vaccinium uliginosum kz22.jpg",
+   "motion": "pan-left",
+   "caption": "Bog bilberry"
+  },
+  "barcode-05": {
+   "type": "external-image",
+   "source": "commons:File:Two-barred flasher (Astraptes fulgerator).jpg",
+   "motion": "push-in",
+   "caption": "Astraptes fulgerator"
+  },
+  "shelf-02": {
+   "type": "external-image",
+   "source": "commons:File:Insect specimen drawer New Zealand Arthropod Collection.jpg",
+   "motion": "push-in",
+   "caption": "Insect collection · New Zealand"
+  },
+  "shelf-04": {
+   "type": "external-image",
+   "source": "commons:File:JJ Joicey cabinet Haslemere Educational Museum drawer no 14.jpg",
+   "motion": "pan-right",
+   "caption": "Insect drawer · Haslemere Educational Museum"
+  }
+ }
+}
