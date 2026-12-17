@@ -101,3 +101,8 @@
 - Штрихкод: «≈ 3 %» — «Наука Mail»; Astraptes — PNAS 2004 (484 бабочки пытались секвенировать; «more than four hundred»).
 - «21 год» — среднее 20,7 (ScienceDaily / Current Biology 2012).
 - Произношение (Andrew, en-US): Kuberskaya, Koshkin, Stanovoy, Bureya, Dusse-Alin, Kunstkamera, Dorogostaisky, Arctia kuberskayae, Arctiinae, arktos, Bertholdia trigona, Vermilion, Gynaephora (не в тексте), Transbaikalia — проверить по `asr-diff.md`.
+
+## Картинки в сборке (Claude Code, 2026-12-17)
+- Загружено unlisted: https://youtu.be/QMO1cTKi2w4 (сборка 50143943978, 9:02). Подробности и мелкие недочёты — `docs/HANDOFF.md`.
+- Реконструкции: лагерь экспедиции 1914 (drawer-06), музейный ящик начала XX века (drawer-07) — $0.98.
+- Правило этого выпуска: другие виды бабочек не стоят под названием и фактами нового вида (титр, размах крыльев, «double loop», 3 %).

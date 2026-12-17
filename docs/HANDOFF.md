@@ -1,4 +1,53 @@
-# HANDOFF — Film of Dream (state on 2026-12-16, night)
+# HANDOFF — Film of Dream (state on 2026-12-17, evening)
+
+## Episode 022 «The bear moth hidden in a museum for 112 years» — uploaded UNLISTED (scheduled run, 2026-12-17)
+**Кратко для Бориса (по-русски):**
+- **022 — «A Moth Sat in a Museum for 112 Years Under the Wrong Name. It Was a New Species»** — https://youtu.be/QMO1cTKi2w4
+  (unlisted, категория 24, обложка стоит — проверено yt-check и логом загрузки; `containsSyntheticMedia: true` отправляется
+  `yt_upload.py` всегда). Длина **9:02**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2026-12-25, 14:00 UTC** — следующий свободный день (yt-check 2026-12-17: 018 12-21, 019 12-22, 020 12-23,
+  021 12-24 — все запланированы, private + publishAt).
+- Тема: новый вид бабочки-медведицы *Arctia (Pararctia) kuberskayae* — «медведица Куберской». Энтомолог Ольга Куберская привезла со
+  Станового хребта двух странных самцов, похожих на лапландскую медведицу; Евгений Кошкин (ИВЭП ДВО РАН) вспомнил такой же
+  экземпляр, пойманный им ≈ 4 года назад в Буреинском заповеднике (хребет Дуссе-Алинь); в коллекциях ЗИН РАН и МГУ нашёлся экземпляр
+  **1914 года** (сборщик В. Дорогостайский) под именем лапландской медведицы — 112 лет под чужим именем. Описание — журнал
+  *Ecologica Montenegrina* (ноябрь 2026). Вокруг: почему «медведицы» (греч. arktos), садовая медведица и её яды, моль *Bertholdia*,
+  глушащая сонар летучих мышей (Wake Forest, 2009), гусеница-«синоптик» woolly bear (Curran 1948, фестиваль в Вермилионе с 1973),
+  арктическая гусеница — 7 лет и −70 °C, ДНК-штрихкоды (Astraptes: «один вид» оказался ≥ 10), новые виды ждут описания ≈ 21 год.
+  Настроение: **удивительное / смешное** (после трогательного 021). Источник — **русский** (Наука Mail, Lenta.ru 25.11; Ведомости 15.12;
+  «Поиск» 16.12.2026 — итоги года «Заповедного Приамурья»), английских новостей нет.
+- **YouTube проверен** (yt-search run 50109938737): о находке — ни одного видео ни на одном языке (EN и RU). Отброшенные темы (акула,
+  найденная по роликам YouTube, — уже 5+ английских Shorts и ролик 10:10; выгребная яма в Помпеях — тема извержения; двустворка в
+  пищеводе морского ежа — широко в англ. прессе; «летающая» змея в Камеруне и др.) — в `script.md`.
+- **Самой медведицы Куберской в видео нет**: фото Росзаповедцентра/ИВЭП не под свободной лицензией. Вместо неё — фото музейного
+  экземпляра **лапландской медведицы** (Commons, с подписью; на обложке плашка «it hid under this moth's name» — честно: это двойник),
+  садовая медведица, *Bertholdia trigona*, woolly bear, горы Станового хребта и Буреинского заповедника, Кунсткамера.
+  При проверке листов кадров убрал все места, где **другие бабочки стояли под фактами о новом виде** (титр с названием, «5+ cm»,
+  «double loop», «3 %») — там теперь пейзажи/лаборатория.
+- **Реконструкции Omni Flash: 2 клипа = $0.98** (лагерь экспедиции 1914 г. на Становом хребте без людей; музейный ящик с наколотыми
+  бабочками начала XX века; оба с первого раза). **Декабрь: $13.65 из $30.**
+- Мелочи, на которые стоит глянуть: подпись RECONSTRUCTION на 2:12 и 2:18 в листах кадров закрыта меткой времени — проверьте глазами;
+  сток с бабочками на Pixabay беден — в сценах про «медведиц вообще» есть пестрянки (burnet moths), гусеницы бабочек-крапивниц,
+  тигровый данаид и т. п. без подписей; на 0:42 фото Станового хребта с дорогой в долине; горы стока — Альпы/Норвегия/Фудзи (4:06)
+  без подписей; финал (8:13–9:02) — почти одни закаты; счётчики «≈ 3,689», «567», «≈ 6 years», «≈ 16 years» показывают
+  промежуточные числа при анимации. Произношение (ASR, послушать): Kuberskaya → «kuburskaya», Koshkin → «kashkin», Dusse-Alin →
+  «dus alan», Bureya → «burya», Chukotka → «chikaka» (3:05), Transbaikalia → «transbicalia», Arctiinae → «arctini».
+- Параллельно в репозитории идёт другая сессия с выпуском **023** (piebald tapir, PR #261/#262) — я её не трогал.
+
+**Details (Claude Code):**
+- Folder `episodes/022-hidden-moth` (`"language": "en"`, en-US-AndrewNeural, 1403 words). Subscribe #1: word «subscribe» at 0:32,
+  #2 at 8:54. Uploaded by `upload-built.yml` (run 50151245281) from the reviewed build run **50143943978**.
+- Pictures: 24 Commons photos, 62 Pixabay clips (new stock profile `tiger-moth`, PR #254), 2 Omni clips, Russian Far East map
+  (Toko-Stanovik 55.68N 130.15E, Bureya Reserve 51.93N 134.60E — Wikipedia; Khabarovsk, Yakutsk approximate; region labels
+  approximate), English overlays. Refused by the face detector (false hits on moths, bats, drawers): 14 Commons files — replaced.
+- Builds: 1 stopped at stock fetch (bats-09 pix:128010 tagged 3d/animation, #258); 2 rendered, stopped at `fill_meta`
+  (description 5,605 > 5,000 chars) → review 1 + shorter sources (#259); 3 stopped at QA (doubt-04 pix:226572 and finale-02
+  pix:220121 are the same file on Pixabay, #260); 4 stopped at narration (Azure HTTP 429 «Downstream Service Throttled», probably
+  together with the parallel 023 session) → rerun 5 minutes later; build 5 reviewed (all 10 frame sheets, every 2 s): no people/faces
+  (gloved hands in lab clips, one hand on a notebook), no logos, no Cyrillic in frames/shots.json, no other species under the new
+  moth's name. Thumbnail badge redrawn over the build's thumbnail (#263).
+- Lesson: when the main animal has no free photo, never put a look-alike under its name/facts — use landscapes or lab shots there.
+  Realimg queries with many ';' parts fail («File name too long» for the extra folder) — keep ≤ 5 short queries per run.
 
 ## Episode 021 «The wisent scout of the Caucasus» — uploaded UNLISTED (scheduled run, 2026-12-16)
 **Кратко для Бориса (по-русски):**
