@@ -366,10 +366,15 @@
     {
      "id": "livia-06",
      "type": "stock",
-     "query": "river valley aerial",
+     "query": "ancient stones",
      "queries": [
-      "valley river fields",
-      "river bend aerial"
+      "roman coins",
+      "ancient coins",
+      "marble ruins",
+      "roman columns",
+      "river valley",
+      "lake",
+      "ancient ruins"
      ],
      "dur": "rest",
      "overlay": {
@@ -379,7 +384,8 @@
        "text": "Livia · and a river goddess",
        "sub": "on coins of Augusta"
       }
-     }
+     },
+     "pick": "pix:85520"
     }
    ]
   },
@@ -543,12 +549,22 @@
     {
      "id": "city-10",
      "type": "stock",
-     "query": "ancient manuscript",
+     "query": "ruins sunset",
      "queries": [
-      "old book pages",
-      "parchment"
+      "roman ruins",
+      "colonnade",
+      "ancient theater",
+      "roman bath ruins",
+      "ancient columns",
+      "roman road",
+      "ancient city ruins",
+      "necropolis",
+      "marble columns",
+      "lake",
+      "ancient ruins"
      ],
-     "dur": 6.2
+     "dur": 6.2,
+     "pick": "pix:141525"
     },
     {
      "id": "city-11",
@@ -632,12 +648,17 @@
     {
      "id": "engineer-04",
      "type": "stock",
-     "query": "valley fields aerial",
+     "query": "fields valley",
      "queries": [
-      "farmland hills aerial",
-      "green valley"
+      "dam construction",
+      "river valley",
+      "old survey",
+      "ancient stones field",
+      "lake",
+      "ancient ruins"
      ],
-     "dur": 7.17
+     "dur": 7.17,
+     "pick": "pix:119582"
     },
     {
      "id": "engineer-05",
@@ -704,13 +725,11 @@
     },
     {
      "id": "gough-04",
-     "type": "stock",
-     "query": "stone ruins field",
-     "queries": [
-      "ancient ruins",
-      "ruins grass"
-     ],
-     "dur": 4.91
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.91,
+     "source": "commons:File:Anavarza ancient Anazarbus 2764.jpg",
+     "caption": "Anazarbus · Cilicia"
     },
     {
      "id": "gough-05",
@@ -755,10 +774,15 @@
     {
      "id": "gough-07",
      "type": "stock",
-     "query": "ancient stone blocks",
+     "query": "ancient coins",
      "queries": [
-      "archaeological site",
-      "ruins stones"
+      "old camera",
+      "ruins field",
+      "roman columns",
+      "old notebook",
+      "stone ruins",
+      "lake",
+      "ancient ruins"
      ],
      "dur": 4.91,
      "overlay": {
@@ -768,17 +792,24 @@
        "text": "“Augusta Ciliciae”",
        "sub": "Anatolian Studies 6, 1956"
       }
-     }
+     },
+     "pick": "pix:229874"
     },
     {
      "id": "gough-08",
      "type": "stock",
-     "query": "old photographs",
+     "query": "old camera",
      "queries": [
-      "vintage photos",
-      "old documents"
+      "ancient coins",
+      "ruins field",
+      "roman columns",
+      "old notebook",
+      "stone ruins",
+      "lake",
+      "ancient ruins"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:108941"
     }
    ]
   },
@@ -789,20 +820,31 @@
     {
      "id": "akok-01",
      "type": "stock",
-     "query": "archaeological site",
+     "query": "excavation",
      "queries": [
-      "ancient ruins field",
-      "excavation site ruins"
+      "archaeology dig",
+      "ruins",
+      "measuring",
+      "old map",
+      "sunset ruins",
+      "lake",
+      "ancient ruins"
      ],
-     "dur": 5.48
+     "dur": 5.48,
+     "pick": "pix:172470"
     },
     {
      "id": "akok-02",
      "type": "stock",
-     "query": "ruins columns",
+     "query": "archaeology dig",
      "queries": [
-      "fallen columns",
-      "ancient columns ruins"
+      "excavation",
+      "ruins",
+      "measuring",
+      "old map",
+      "sunset ruins",
+      "lake",
+      "ancient ruins"
      ],
      "dur": 5.48,
      "overlay": {
@@ -812,15 +854,21 @@
        "text": "September 1955 · Mahmut Akok",
        "sub": "architect and archaeologist"
       }
-     }
+     },
+     "pick": "pix:172471"
     },
     {
      "id": "akok-03",
      "type": "stock",
-     "query": "stone wall ruins",
+     "query": "ruins",
      "queries": [
-      "ancient wall",
-      "old stone wall"
+      "excavation",
+      "archaeology dig",
+      "measuring",
+      "old map",
+      "sunset ruins",
+      "lake",
+      "ancient ruins"
      ],
      "dur": 4.48,
      "overlay": {
@@ -831,7 +879,8 @@
        "label": "days to save what he could",
        "unit": "days"
       }
-     }
+     },
+     "pick": "pix:201528"
     },
     {
      "id": "akok-04",
@@ -992,12 +1041,17 @@
     {
      "id": "sarcophagus-04",
      "type": "stock",
-     "query": "carved stone",
+     "query": "stone relief",
      "queries": [
-      "stone carving",
-      "marble relief"
+      "ancient coins",
+      "marble",
+      "museum",
+      "old papers",
+      "lake",
+      "ancient ruins"
      ],
-     "dur": 5.79
+     "dur": 5.79,
+     "pick": "pix:46347"
     },
     {
      "id": "sarcophagus-05",
@@ -1025,12 +1079,17 @@
     {
      "id": "sarcophagus-06",
      "type": "stock",
-     "query": "old coins",
+     "query": "ancient coins",
      "queries": [
-      "coins macro",
-      "antique coins"
+      "marble",
+      "museum",
+      "stone relief",
+      "old papers",
+      "lake",
+      "ancient ruins"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:176798"
     }
    ]
   },
@@ -1444,10 +1503,14 @@
     {
      "id": "drowned-05",
      "type": "stock",
-     "query": "sand dunes",
+     "query": "sand",
      "queries": [
-      "sand wind",
-      "sand texture"
+      "mosaic",
+      "roman mosaic",
+      "dam lake",
+      "river euphrates",
+      "lake",
+      "ancient ruins"
      ],
      "dur": "rest",
      "overlay": {
@@ -1457,7 +1520,8 @@
        "text": "Augusta: 1 day + 10 days",
        "sub": "1955"
       }
-     }
+     },
+     "pick": "pix:284557"
     }
    ]
   },
