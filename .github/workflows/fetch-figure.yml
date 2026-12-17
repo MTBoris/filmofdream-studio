@@ -1,0 +1,40 @@
+name: Fetch an open-access figure
+# Downloads one figure of an open-access (CC BY) journal article into EP/build/figures/<name>.jpg, so it can be
+# cropped into assets/ by hand. Only hosts of open-access journals are allowed (the sandbox cannot reach them).
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "Episode folder, e.g. episodes/023-piebald-tapir", required: true}
+      url: {description: "Image URL (https, allowed hosts: minio.scielo.br, www.scielo.br)", required: true}
+      name: {description: "File name without extension (letters, digits, - _)", required: true}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and check
+        env:
+          EP: ${{ inputs.episode }}
+          URL: ${{ inputs.url }}
+          NAME: ${{ inputs.name }}
+        run: |
+          case "$EP" in episodes/[0-9][0-9][0-9]-*) ;; *) echo "bad episode $EP"; exit 1;; esac
+          [ -d "$EP" ] || { echo "no folder $EP"; exit 1; }
+          echo "$NAME" | grep -Eq '^[A-Za-z0-9_-]{1,60}$' || { echo "bad name"; exit 1; }
+          host=$(python3 -c 'import os,urllib.parse as u; p=u.urlparse(os.environ["URL"]); print(p.hostname if p.scheme=="https" else "")')
+          case "$host" in minio.scielo.br|www.scielo.br) ;; *) echo "host not allowed: $host"; exit 1;; esac
+          mkdir -p "$EP/build/figures"
+          curl -fsSL --max-time 120 -o "$EP/build/figures/$NAME.jpg" "$URL"
+          file "$EP/build/figures/$NAME.jpg" | tee /dev/stderr | grep -q 'image data' || { echo "not an image"; exit 1; }
+      - name: Commit
+        env:
+          EP: ${{ inputs.episode }}
+          URL: ${{ inputs.url }}
+          NAME: ${{ inputs.name }}
+        run: |
+          echo "$URL" > "$EP/build/figures/$NAME.source.txt"
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add "$EP/build/figures" && git commit -m "Figure $NAME for $EP" && bash scripts/git_push_retry.sh
