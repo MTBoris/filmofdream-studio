@@ -1,0 +1,1548 @@
+{
+ "version": 2,
+ "stock_profile": "tapir-cerrado",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 16.99,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "savanna dusk",
+     "queries": [
+      "palm trees sunset",
+      "tapir",
+      "bushes night",
+      "savanna"
+     ],
+     "dur": 2.84
+    },
+    {
+     "id": "hook-02",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 7.07,
+     "asset_id": "piebald_night",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "a hidden camera clicked",
+      "data": {
+       "text": "Camera trap · Minas Gerais, Brazil",
+       "sub": "Veredas do Peruaçu State Park"
+      }
+     }
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "tapir",
+     "queries": [
+      "savanna dusk",
+      "palm trees sunset",
+      "bushes night",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 21.22,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "savanna night",
+     "queries": [
+      "tapir",
+      "stars night sky",
+      "palm trees dusk",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 5.3,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Is she an albino",
+      "data": {
+       "text": "Albino? Sick? In danger?",
+       "sub": "the mystery of the white tapir"
+      }
+     }
+    },
+    {
+     "id": "hook_question-02",
+     "type": "image",
+     "motion": "pan-left",
+     "dur": 5.31,
+     "asset_id": "piebald_calf_mother",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "stars night sky",
+     "queries": [
+      "savanna night",
+      "tapir",
+      "palm trees dusk",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 5.3
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "palm trees dusk",
+     "queries": [
+      "savanna night",
+      "tapir",
+      "stars night sky",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "camera",
+   "duration": 35.78,
+   "shots": [
+    {
+     "id": "camera-01",
+     "type": "stock",
+     "query": "camera trap",
+     "queries": [
+      "savanna",
+      "dry forest",
+      "tapir",
+      "bushes",
+      "sunrise savanna",
+      "sunset grassland",
+      "palm trees sunset"
+     ],
+     "dur": 5.81
+    },
+    {
+     "id": "camera-02",
+     "type": "stock",
+     "query": "savanna",
+     "queries": [
+      "camera trap",
+      "dry forest",
+      "tapir",
+      "bushes",
+      "sunrise savanna",
+      "sunset grassland",
+      "palm trees sunset"
+     ],
+     "dur": 5.81,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "thirty-nine camera traps",
+      "data": {
+       "value": 39,
+       "label": "camera traps",
+       "note": "September – mid-December 2024"
+      }
+     }
+    },
+    {
+     "id": "camera-03",
+     "type": "stock",
+     "query": "dry forest",
+     "queries": [
+      "camera trap",
+      "savanna",
+      "tapir",
+      "bushes",
+      "sunrise savanna",
+      "sunset grassland",
+      "palm trees sunset"
+     ],
+     "dur": 5.91,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "three thousand camera-days",
+      "data": {
+       "value": 3127,
+       "group": true,
+       "label": "camera-days of watching",
+       "unit": ""
+      }
+     }
+    },
+    {
+     "id": "camera-04",
+     "type": "stock",
+     "query": "tapir",
+     "queries": [
+      "camera trap",
+      "savanna",
+      "dry forest",
+      "bushes",
+      "sunrise savanna",
+      "sunset grassland",
+      "palm trees sunset"
+     ],
+     "dur": 4.56,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "three hundred and seven times",
+      "data": {
+       "text": "307 tapir records",
+       "sub": "286 ordinary · 21 of them: her"
+      }
+     }
+    },
+    {
+     "id": "camera-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.56,
+     "source": "commons:File:Lowland tapir (Tapirus terrestris) at the Rio Doce state park 001.png",
+     "caption": "An ordinary lowland tapir · Rio Doce State Park, Brazil"
+    },
+    {
+     "id": "camera-06",
+     "type": "image",
+     "motion": "none",
+     "dur": 4.56,
+     "asset_id": "camera_map",
+     "label": "STUDY MAP · Pinho et al. 2026 · CC BY 4.0",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Always at two cameras",
+      "data": {
+       "text": "2 cameras · 1.5 km apart",
+       "sub": "mostly at dusk and dawn"
+      }
+     }
+    },
+    {
+     "id": "camera-07",
+     "type": "stock",
+     "query": "sunset grassland",
+     "queries": [
+      "camera trap",
+      "savanna",
+      "dry forest",
+      "tapir",
+      "bushes",
+      "sunrise savanna",
+      "palm trees sunset"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "park",
+   "duration": 54.49,
+   "shots": [
+    {
+     "id": "park-01",
+     "type": "stock",
+     "query": "buriti palm",
+     "queries": [
+      "palm trees swamp",
+      "savanna brazil",
+      "cerrado",
+      "wetland palms",
+      "cave",
+      "canyon river",
+      "rock art",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.47,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "is called Veredas",
+      "data": {
+       "title": "Minas Gerais, Brazil",
+       "center": [
+        -16.8,
+        -45.6
+       ],
+       "span_km": 900,
+       "borders": true,
+       "marker": {
+        "lat": -14.97,
+        "lon": -44.66,
+        "label": "Veredas do Peruaçu State Park"
+       },
+       "points": [
+        {
+         "lat": -15.79,
+         "lon": -47.88,
+         "label": "Brasília"
+        },
+        {
+         "lat": -19.92,
+         "lon": -43.94,
+         "label": "Belo Horizonte"
+        }
+       ],
+       "note": "≈ 310 km²"
+      }
+     }
+    },
+    {
+     "id": "park-02",
+     "type": "stock",
+     "query": "palm trees swamp",
+     "queries": [
+      "buriti palm",
+      "savanna brazil",
+      "cerrado",
+      "wetland palms",
+      "cave",
+      "canyon river",
+      "rock art",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.47,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "This is the Cerrado",
+      "data": {
+       "text": "The Cerrado",
+       "sub": "tropical savanna · second only to the Amazon rainforest in Brazil"
+      }
+     }
+    },
+    {
+     "id": "park-03",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.47,
+     "source": "commons:File:Mountain landscape of Chapada dos Veadeiros – 2.jpg",
+     "caption": "Cerrado · Chapada dos Veadeiros, Goiás"
+    },
+    {
+     "id": "park-04",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 7.01,
+     "source": "commons:File:Grande Sertao Veredas 2.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Veredas. Wet, green places",
+      "data": {
+       "text": "Veredas",
+       "sub": "wet strips of the savanna, lined with buriti palms"
+      }
+     }
+    },
+    {
+     "id": "park-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.01,
+     "source": "commons:File:Grande Sertao Veredas 1.jpg",
+     "caption": "A vereda with buriti palms · Grande Sertão Veredas NP, Minas Gerais"
+    },
+    {
+     "id": "park-06",
+     "type": "stock",
+     "query": "cave",
+     "queries": [
+      "buriti palm",
+      "palm trees swamp",
+      "savanna brazil",
+      "cerrado",
+      "wetland palms",
+      "canyon river",
+      "rock art",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 7.01,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In twenty twenty-five",
+      "data": {
+       "text": "Peruaçu Caves · UNESCO 2025",
+       "sub": "≈ 500 caves · people here for 12,000+ years"
+      }
+     }
+    },
+    {
+     "id": "park-07",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.01,
+     "source": "commons:File:Travessia do rio Peruaçu na Gruta do Janelão.jpg",
+     "caption": "Peruaçu River inside the Janelão cave"
+    },
+    {
+     "id": "park-08",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Parque Nacional Cavernas do Peruacu Ascastilho 4.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "It is said to mean",
+      "data": {
+       "text": "Peruaçu",
+       "sub": "a name from the Xakriabá people: “big hole”"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "tapir",
+   "duration": 52.51,
+   "shots": [
+    {
+     "id": "tapir-01",
+     "type": "stock",
+     "query": "tapir",
+     "queries": [
+      "tapir walking",
+      "tapir water",
+      "tapir swimming",
+      "tapir eating",
+      "tapir forest",
+      "tapir mud",
+      "zebra",
+      "rhino",
+      "horse",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 5.83,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The South American tapir is",
+      "data": {
+       "text": "South American tapir",
+       "sub": "Tapirus terrestris · lowland tapir"
+      }
+     }
+    },
+    {
+     "id": "tapir-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.6,
+     "source": "commons:File:036 South American tapir in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+     "caption": "South American tapir · Encontro das Águas State Park, Brazil"
+    },
+    {
+     "id": "tapir-03",
+     "type": "stock",
+     "query": "tapir water",
+     "queries": [
+      "tapir",
+      "tapir walking",
+      "tapir swimming",
+      "tapir eating",
+      "tapir forest",
+      "tapir mud",
+      "zebra",
+      "rhino",
+      "horse",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.85,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "weighs from about",
+      "data": {
+       "value": [
+        150,
+        320
+       ],
+       "unit": "kg",
+       "label": "adult weight",
+       "note": "up to 2.5 m long"
+      }
+     }
+    },
+    {
+     "id": "tapir-04",
+     "type": "stock",
+     "query": "tapir swimming",
+     "queries": [
+      "tapir",
+      "tapir walking",
+      "tapir water",
+      "tapir eating",
+      "tapir forest",
+      "tapir mud",
+      "zebra",
+      "rhino",
+      "horse",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.85,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "closest living relatives",
+      "data": {
+       "text": "Closest relatives",
+       "sub": "horses, zebras, rhinos"
+      }
+     }
+    },
+    {
+     "id": "tapir-05",
+     "type": "stock",
+     "query": "tapir eating",
+     "queries": [
+      "tapir",
+      "tapir walking",
+      "tapir water",
+      "tapir swimming",
+      "tapir forest",
+      "tapir mud",
+      "zebra",
+      "rhino",
+      "horse",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.85
+    },
+    {
+     "id": "tapir-06",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.85,
+     "source": "commons:File:South American tapir (Tapirus terrestris) swimming Cristalino.jpg",
+     "caption": "Swimming tapir · Cristalino, Brazil"
+    },
+    {
+     "id": "tapir-07",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.85,
+     "source": "commons:File:Lowland Tapir (Tapirus terrestris) male (27546923604).jpg",
+     "caption": "Lowland tapir"
+    },
+    {
+     "id": "tapir-08",
+     "type": "stock",
+     "query": "zebra",
+     "queries": [
+      "tapir",
+      "tapir walking",
+      "tapir water",
+      "tapir swimming",
+      "tapir eating",
+      "tapir forest",
+      "tapir mud",
+      "rhino",
+      "horse",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Tupi language",
+      "data": {
+       "text": "tapi'ira",
+       "sub": "Old Tupi, roughly “thick” — for its thick hide"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "ancient",
+   "duration": 35.32,
+   "shots": [
+    {
+     "id": "ancient-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.23,
+     "source": "commons:File:File-Plesiocolipirus hancocki,-\"before tapir\" - skull & jaw,-Hancock Mammal Quarry, 40 Ma (cd0aaa22-ace5-478a-9ee3-7e807a098fa6).jpg",
+     "caption": "Plesiocolipirus, an early tapir relative · fossil skull, ≈ 40 million years old"
+    },
+    {
+     "id": "ancient-02",
+     "type": "video",
+     "source": "veo:eocene_tapiroid",
+     "dur": 5.23,
+     "veo": {
+      "prompt": "A misty subtropical forest about 45 million years ago: a small primitive tapir-like mammal with a short snout, slender legs and a plain brown coat walks slowly between ferns and broad-leaved trees near a swamp, soft morning light, no people, no text, no logos, documentary nature film style, slow push-in",
+      "seconds": 7
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "called tapiroids",
+      "data": {
+       "text": "Eocene",
+       "sub": "tapiroids · North America and Asia"
+      }
+     }
+    },
+    {
+     "id": "ancient-03",
+     "type": "stock",
+     "query": "jungle mist",
+     "queries": [
+      "ancient forest",
+      "river dawn",
+      "tapir",
+      "fossil",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 5.23,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Modern tapirs first appeared",
+      "data": {
+       "text": "Mid-Miocene",
+       "sub": "the first modern tapirs · Europe"
+      }
+     }
+    },
+    {
+     "id": "ancient-04",
+     "type": "video",
+     "source": "veo:ice_age_tapir",
+     "dur": 5.66,
+     "veo": {
+      "prompt": "Ice Age South America: a lowland tapir with a short trunk and a plain dark brown coat wades across a wide shallow river at dawn, grassy savanna and scattered palm trees on the far bank, mist over the water, no people, no text, no logos, documentary nature film style, slow pan",
+      "seconds": 7
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Great American Interchange",
+      "data": {
+       "text": "Pleistocene",
+       "sub": "tapirs reach South America"
+      }
+     }
+    },
+    {
+     "id": "ancient-05",
+     "type": "stock",
+     "query": "fossil",
+     "queries": [
+      "ancient forest",
+      "river dawn",
+      "jungle mist",
+      "tapir",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 4.78,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In North America, tapirs died out",
+      "data": {
+       "text": "≈ 12,000 years ago",
+       "sub": "tapirs gone from North America"
+      }
+     }
+    },
+    {
+     "id": "ancient-06",
+     "type": "stock",
+     "query": "ancient forest",
+     "queries": [
+      "river dawn",
+      "jungle mist",
+      "tapir",
+      "fossil",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 4.6
+    },
+    {
+     "id": "ancient-07",
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": "rest",
+     "source": "commons:File:Gruta do Janelão.JPG",
+     "caption": "Janelão cave · Peruaçu valley"
+    }
+   ]
+  },
+  {
+   "scene": "gardener",
+   "duration": 35.97,
+   "shots": [
+    {
+     "id": "gardener-01",
+     "type": "stock",
+     "query": "tapir eating",
+     "queries": [
+      "fruit forest floor",
+      "seeds",
+      "forest regrowth",
+      "tapir",
+      "rainforest",
+      "tapir walking",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 4.5
+    },
+    {
+     "id": "gardener-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.5,
+     "source": "commons:File:Fruto de aguaje (Mauritia flexuosa).jpg",
+     "caption": "Buriti palm fruits"
+    },
+    {
+     "id": "gardener-03",
+     "type": "stock",
+     "query": "seeds",
+     "queries": [
+      "tapir eating",
+      "fruit forest floor",
+      "forest regrowth",
+      "tapir",
+      "rainforest",
+      "tapir walking",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 4.5
+    },
+    {
+     "id": "gardener-04",
+     "type": "stock",
+     "query": "forest regrowth",
+     "queries": [
+      "tapir eating",
+      "fruit forest floor",
+      "seeds",
+      "tapir",
+      "rainforest",
+      "tapir walking",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 4.5
+    },
+    {
+     "id": "gardener-05",
+     "type": "stock",
+     "query": "tapir",
+     "queries": [
+      "tapir eating",
+      "fruit forest floor",
+      "seeds",
+      "forest regrowth",
+      "rainforest",
+      "tapir walking",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 4.5,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "more than sixty-two thousand seeds",
+      "data": {
+       "value": 62330,
+       "group": true,
+       "label": "seeds dropped by tapirs",
+       "note": "one plot burned every year · < 1% damaged"
+      }
+     }
+    },
+    {
+     "id": "gardener-06",
+     "type": "stock",
+     "query": "rainforest",
+     "queries": [
+      "tapir eating",
+      "fruit forest floor",
+      "seeds",
+      "forest regrowth",
+      "tapir",
+      "tapir walking",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 4.5
+    },
+    {
+     "id": "gardener-07",
+     "type": "stock",
+     "query": "tapir walking",
+     "queries": [
+      "tapir eating",
+      "fruit forest floor",
+      "seeds",
+      "forest regrowth",
+      "tapir",
+      "rainforest",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 4.5,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "as far as twelve miles",
+      "data": {
+       "text": "Up to 12 miles",
+       "sub": "≈ 19 km on foot"
+      }
+     }
+    },
+    {
+     "id": "gardener-08",
+     "type": "stock",
+     "query": "tapir eating",
+     "queries": [
+      "fruit forest floor",
+      "seeds",
+      "forest regrowth",
+      "tapir",
+      "rainforest",
+      "tapir walking",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "white",
+   "duration": 41.52,
+   "shots": [
+    {
+     "id": "white-01",
+     "type": "image",
+     "motion": "pan-right",
+     "dur": 6.57,
+     "asset_id": "piebald_calf_mother",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "She is an adult female",
+      "data": {
+       "text": "Adult female",
+       "sub": "white: belly, lower sides, whole left hind leg"
+      }
+     }
+    },
+    {
+     "id": "white-02",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 6.57,
+     "asset_id": "piebald_night",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+    },
+    {
+     "id": "white-03",
+     "type": "image",
+     "motion": "pan-left",
+     "dur": 6.57,
+     "asset_id": "piebald_face",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+    },
+    {
+     "id": "white-04",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 7.27,
+     "asset_id": "piebald_face",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And her eyes are dark",
+      "data": {
+       "text": "Normal dark eyes",
+       "sub": "the key to the mystery"
+      }
+     }
+    },
+    {
+     "id": "white-05",
+     "type": "image",
+     "motion": "pan-left",
+     "dur": 7.27,
+     "asset_id": "piebald_calf",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Walking beside her was a calf",
+      "data": {
+       "text": "Her calf",
+       "sub": "ordinary baby stripes and spots"
+      }
+     }
+    },
+    {
+     "id": "white-06",
+     "type": "image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "piebald_calf_mother",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "scene": "three_whites",
+   "duration": 49.06,
+   "shots": [
+    {
+     "id": "three_whites-01",
+     "type": "stock",
+     "query": "white deer",
+     "queries": [
+      "albino",
+      "white animal",
+      "forest",
+      "tapir",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 5.02,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The first is albinism",
+      "data": {
+       "text": "1 · Albinism",
+       "sub": "no melanin at all"
+      }
+     }
+    },
+    {
+     "id": "three_whites-02",
+     "type": "stock",
+     "query": "albino",
+     "queries": [
+      "white deer",
+      "white animal",
+      "forest",
+      "tapir",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 5.02
+    },
+    {
+     "id": "three_whites-03",
+     "type": "stock",
+     "query": "white animal",
+     "queries": [
+      "white deer",
+      "albino",
+      "forest",
+      "tapir",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.5,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The second is leucism",
+      "data": {
+       "text": "2 · Leucism",
+       "sub": "pigment lost, eyes stay dark"
+      }
+     }
+    },
+    {
+     "id": "three_whites-04",
+     "type": "stock",
+     "query": "forest",
+     "queries": [
+      "white deer",
+      "albino",
+      "white animal",
+      "tapir",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.5,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And the third is piebaldism",
+      "data": {
+       "text": "3 · Piebaldism",
+       "sub": "sharp, uneven patches · normal eyes"
+      }
+     }
+    },
+    {
+     "id": "three_whites-05",
+     "type": "image",
+     "motion": "pull-out",
+     "dur": 6.5,
+     "asset_id": "piebald_night",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+    },
+    {
+     "id": "three_whites-06",
+     "type": "stock",
+     "query": "white deer",
+     "queries": [
+      "albino",
+      "white animal",
+      "forest",
+      "tapir",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.5,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Pale tapirs have been seen before",
+      "data": {
+       "text": "Before: leucistic tapirs",
+       "sub": "Ecuador, Colombia · an albino in Brazil's Atlantic Forest"
+      }
+     }
+    },
+    {
+     "id": "three_whites-07",
+     "type": "stock",
+     "query": "albino",
+     "queries": [
+      "white deer",
+      "white animal",
+      "forest",
+      "tapir",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.5
+    },
+    {
+     "id": "three_whites-08",
+     "type": "stock",
+     "query": "white animal",
+     "queries": [
+      "white deer",
+      "albino",
+      "forest",
+      "tapir",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "first time a tapir with a pigmentation anomaly",
+      "data": {
+       "text": "First in the Cerrado",
+       "sub": "Pinho et al., Biota Neotropica, 2026"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "pied",
+   "duration": 56.36,
+   "shots": [
+    {
+     "id": "pied-01",
+     "type": "stock",
+     "query": "magpie",
+     "queries": [
+      "piebald horse",
+      "holstein cow",
+      "spotted horse",
+      "cows meadow",
+      "deer",
+      "fox",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 5.44
+    },
+    {
+     "id": "pied-02",
+     "type": "stock",
+     "query": "piebald horse",
+     "queries": [
+      "magpie",
+      "holstein cow",
+      "spotted horse",
+      "cows meadow",
+      "deer",
+      "fox",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 5.44
+    },
+    {
+     "id": "pied-03",
+     "type": "stock",
+     "query": "holstein cow",
+     "queries": [
+      "magpie",
+      "piebald horse",
+      "spotted horse",
+      "cows meadow",
+      "deer",
+      "fox",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 5.44,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "called the neural crest",
+      "data": {
+       "text": "Neural crest",
+       "sub": "where color cells start in the embryo"
+      }
+     }
+    },
+    {
+     "id": "pied-04",
+     "type": "stock",
+     "query": "spotted horse",
+     "queries": [
+      "magpie",
+      "piebald horse",
+      "holstein cow",
+      "cows meadow",
+      "deer",
+      "fox",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.67,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "If some of them never arrive",
+      "data": {
+       "text": "No color cells",
+       "sub": "→ no pigment → white hair"
+      }
+     }
+    },
+    {
+     "id": "pied-05",
+     "type": "stock",
+     "query": "cows meadow",
+     "queries": [
+      "magpie",
+      "piebald horse",
+      "holstein cow",
+      "spotted horse",
+      "deer",
+      "fox",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.67
+    },
+    {
+     "id": "pied-06",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.67,
+     "source": "commons:File:Eurasian magpie (10860).jpg",
+     "caption": "Eurasian magpie"
+    },
+    {
+     "id": "pied-07",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.67,
+     "source": "commons:File:Piebald horse in the Cotswolds.jpg",
+     "caption": "Piebald horse · England"
+    },
+    {
+     "id": "pied-08",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.67,
+     "source": "commons:File:069 Collared peccary in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+     "caption": "Collared peccary · Brazil (ordinary color)"
+    },
+    {
+     "id": "pied-09",
+     "type": "image",
+     "motion": "pull-out",
+     "dur": "rest",
+     "asset_id": "piebald_calf_mother",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Now, the list has a tapir",
+      "data": {
+       "text": "Piebald in South America",
+       "sub": "deer · collared peccaries · pampas foxes · now a tapir"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "danger",
+   "duration": 39.94,
+   "shots": [
+    {
+     "id": "danger-01",
+     "type": "stock",
+     "query": "tapir night",
+     "queries": [
+      "night forest",
+      "tapir",
+      "tapir calf",
+      "savanna dusk",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 4.93
+    },
+    {
+     "id": "danger-02",
+     "type": "stock",
+     "query": "night forest",
+     "queries": [
+      "tapir night",
+      "tapir",
+      "tapir calf",
+      "savanna dusk",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 4.93
+    },
+    {
+     "id": "danger-03",
+     "type": "stock",
+     "query": "tapir",
+     "queries": [
+      "tapir night",
+      "night forest",
+      "tapir calf",
+      "savanna dusk",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.02,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Fernando Pinho",
+      "data": {
+       "text": "Fernando Pinho",
+       "sub": "Instituto Biotrópicos"
+      }
+     }
+    },
+    {
+     "id": "danger-04",
+     "type": "image",
+     "motion": "pan-left",
+     "dur": 6.02,
+     "asset_id": "piebald_calf_mother",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+    },
+    {
+     "id": "danger-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.02,
+     "source": "commons:File:Tapirus terrestris - ....Christopher Borges.... - 356637817.jpeg",
+     "caption": "A lowland tapir calf · Brazil"
+    },
+    {
+     "id": "danger-06",
+     "type": "stock",
+     "query": "tapir night",
+     "queries": [
+      "night forest",
+      "tapir",
+      "tapir calf",
+      "savanna dusk",
+      "savanna",
+      "palm trees sunset"
+     ],
+     "dur": 6.02,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "A pregnancy lasts",
+      "data": {
+       "value": 13,
+       "unit": "months",
+       "label": "pregnancy",
+       "note": "usually 1 calf every ≈ 2 years"
+      }
+     }
+    },
+    {
+     "id": "danger-07",
+     "type": "image",
+     "motion": "pull-out",
+     "dur": "rest",
+     "asset_id": "piebald_face",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "she was seen again",
+      "data": {
+       "text": "Still there",
+       "sub": "seen again two years after the first pictures"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "worry",
+   "duration": 55.3,
+   "shots": [
+    {
+     "id": "worry-01",
+     "type": "stock",
+     "query": "savanna",
+     "queries": [
+      "palm trees",
+      "river",
+      "drought dry river",
+      "grassland",
+      "tapir",
+      "wetland",
+      "palm trees sunset"
+     ],
+     "dur": 6.16
+    },
+    {
+     "id": "worry-02",
+     "type": "stock",
+     "query": "palm trees",
+     "queries": [
+      "savanna",
+      "river",
+      "drought dry river",
+      "grassland",
+      "tapir",
+      "wetland",
+      "palm trees sunset"
+     ],
+     "dur": 6.16
+    },
+    {
+     "id": "worry-03",
+     "type": "stock",
+     "query": "river",
+     "queries": [
+      "savanna",
+      "palm trees",
+      "drought dry river",
+      "grassland",
+      "tapir",
+      "wetland",
+      "palm trees sunset"
+     ],
+     "dur": 7.16,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "most likely a rare, random event",
+      "data": {
+       "text": "Most likely random",
+       "sub": "genetic studies needed"
+      }
+     }
+    },
+    {
+     "id": "worry-04",
+     "type": "stock",
+     "query": "drought dry river",
+     "queries": [
+      "savanna",
+      "palm trees",
+      "river",
+      "grassland",
+      "tapir",
+      "wetland",
+      "palm trees sunset"
+     ],
+     "dur": 7.16
+    },
+    {
+     "id": "worry-05",
+     "type": "stock",
+     "query": "grassland",
+     "queries": [
+      "savanna",
+      "palm trees",
+      "river",
+      "drought dry river",
+      "tapir",
+      "wetland",
+      "palm trees sunset"
+     ],
+     "dur": 7.16
+    },
+    {
+     "id": "worry-06",
+     "type": "stock",
+     "query": "tapir",
+     "queries": [
+      "savanna",
+      "palm trees",
+      "river",
+      "drought dry river",
+      "grassland",
+      "wetland",
+      "palm trees sunset"
+     ],
+     "dur": 7.16,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "black maned wolf",
+      "data": {
+       "text": "Rare colors here: 2",
+       "sub": "black maned wolf (2017) · piebald tapir (2024)"
+      }
+     }
+    },
+    {
+     "id": "worry-07",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.16,
+     "source": "commons:File:Lobo Guará andando.jpg",
+     "caption": "Maned wolf (ordinary color)"
+    },
+    {
+     "id": "worry-08",
+     "type": "stock",
+     "query": "savanna",
+     "queries": [
+      "palm trees",
+      "river",
+      "drought dry river",
+      "grassland",
+      "tapir",
+      "wetland",
+      "palm trees sunset"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Healthy tapirs need connected land",
+      "data": {
+       "text": "Connected land",
+       "sub": "so tapirs can meet other tapirs"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 42.39,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "palm trees sunset",
+     "queries": [
+      "tapir",
+      "savanna sunset",
+      "river dusk",
+      "night sky",
+      "savanna"
+     ],
+     "dur": 6.06
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "tapir",
+     "queries": [
+      "palm trees sunset",
+      "savanna sunset",
+      "river dusk",
+      "night sky",
+      "savanna"
+     ],
+     "dur": 6.06
+    },
+    {
+     "id": "finale-03",
+     "type": "image",
+     "motion": "pull-out",
+     "dur": 6.06,
+     "asset_id": "piebald_night",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0",
+     "overlay": {
+      "template": "title-card",
+      "cue": "She is a piebald tapir",
+      "data": {
+       "title": "The piebald tapir",
+       "subtitle": "Veredas do Peruaçu · Minas Gerais"
+      }
+     }
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "river dusk",
+     "queries": [
+      "palm trees sunset",
+      "tapir",
+      "savanna sunset",
+      "night sky",
+      "savanna"
+     ],
+     "dur": 6.06
+    },
+    {
+     "id": "finale-05",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 6.06,
+     "asset_id": "piebald_calf",
+     "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "palm trees sunset",
+     "queries": [
+      "tapir",
+      "savanna sunset",
+      "river dusk",
+      "night sky",
+      "savanna"
+     ],
+     "dur": 6.06
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "tapir",
+     "queries": [
+      "palm trees sunset",
+      "savanna sunset",
+      "river dusk",
+      "night sky",
+      "savanna"
+     ],
+     "dur": "rest"
+    }
+   ]
+  }
+ ]
+}
