@@ -1,0 +1,1678 @@
+{
+ "version": 2,
+ "stock_profile": "drowned-city",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 21.67,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "lake aerial",
+     "queries": [
+      "lake shore drought",
+      "ancient theater ruins",
+      "cracked mud",
+      "lake mist",
+      "roman ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.42,
+     "pick": "pix:360527"
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "lake shore drought",
+     "queries": [
+      "lake aerial",
+      "ancient theater ruins",
+      "cracked mud",
+      "lake mist",
+      "roman ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.42,
+     "pick": "pix:217540"
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "ancient theater ruins",
+     "queries": [
+      "lake aerial",
+      "lake shore drought",
+      "cracked mud",
+      "lake mist",
+      "roman ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.42,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "stone steps rise out of the mud",
+      "data": {
+       "text": "Seyhan reservoir · Adana, Turkey",
+       "sub": "in dry autumns, theater steps appear"
+      }
+     },
+     "pick": "pix:216017"
+    },
+    {
+     "id": "hook-04",
+     "type": "stock",
+     "query": "cracked mud",
+     "queries": [
+      "lake aerial",
+      "lake shore drought",
+      "ancient theater ruins",
+      "lake mist",
+      "roman ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "drowned on purpose",
+      "data": {
+       "text": "Drowned in 1955",
+       "sub": "by a dam reservoir"
+      }
+     },
+     "pick": "pix:79224"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 21.0,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "roman columns",
+     "queries": [
+      "lake night",
+      "ancient coins",
+      "lake fog",
+      "ruins sunset",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 7.0,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Who built a city here",
+      "data": {
+       "text": "Who built it? Who drowned it?",
+       "sub": "and why guard it now?"
+      }
+     },
+     "pick": "pix:33241"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "lake night",
+     "queries": [
+      "roman columns",
+      "ancient coins",
+      "lake fog",
+      "ruins sunset",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 7.0,
+     "pick": "pix:37697"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "ancient coins",
+     "queries": [
+      "roman columns",
+      "lake night",
+      "lake fog",
+      "ruins sunset",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": "rest",
+     "pick": "pix:33239"
+    }
+   ]
+  },
+  {
+   "scene": "lake",
+   "duration": 30.66,
+   "shots": [
+    {
+     "id": "lake-01",
+     "type": "stock",
+     "query": "dam reservoir",
+     "queries": [
+      "lake aerial",
+      "river valley",
+      "lake hills",
+      "reservoir water",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.79,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "just north of the city of Adana",
+      "data": {
+       "title": "Adana · southern Turkey",
+       "center": [
+        37.12,
+        35.45
+       ],
+       "span_km": 120,
+       "borders": false,
+       "marker": {
+        "lat": 37.245,
+        "lon": 35.344,
+        "label": "Augusta (Gübe)"
+       },
+       "points": [
+        {
+         "lat": 37.0,
+         "lon": 35.32,
+         "label": "Adana"
+        },
+        {
+         "lat": 37.04,
+         "lon": 35.33,
+         "label": "Seyhan Dam"
+        },
+        {
+         "lat": 37.26,
+         "lon": 35.9,
+         "label": "Anazarbus"
+        }
+       ],
+       "areas": [
+        {
+         "lat": 36.72,
+         "lon": 35.25,
+         "label": "MEDITERRANEAN SEA",
+         "size": 22
+        }
+       ],
+       "note": "positions approximate"
+      }
+     },
+     "pick": "pix:147803"
+    },
+    {
+     "id": "lake-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.79,
+     "source": "commons:File:Seyhan Dam Lake Adana Türkiye 05.jpg",
+     "caption": "Seyhan reservoir shore · Adana",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "nineteen fifty-three",
+      "data": {
+       "value": "1953–1956",
+       "label": "Seyhan Dam built",
+       "unit": "",
+       "note": "funded by the World Bank",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "lake-03",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.79,
+     "source": "commons:File:Seyhan Dam Lake 20.jpg",
+     "caption": "Seyhan reservoir"
+    },
+    {
+     "id": "lake-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.79,
+     "source": "nasa:iss068e053748",
+     "caption": "Seyhan reservoir from the International Space Station",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "sixty-eight square kilometers",
+      "data": {
+       "value": "≈ 68",
+       "label": "reservoir surface",
+       "unit": "km²"
+      }
+     }
+    },
+    {
+     "id": "lake-05",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "asset_id": "commons-seyhan-saricam-01",
+     "source": "commons:File:Seyhan Dam Lake in Sarıçam 01.jpg",
+     "caption": "Seyhan reservoir · Sarıçam",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Gübe",
+      "data": {
+       "text": "Gübe",
+       "sub": "a village now under the lake"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "livia",
+   "duration": 40.69,
+   "shots": [
+    {
+     "id": "livia-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.48,
+     "source": "commons:File:Livia Drusilla Louvre Ma1233.jpg",
+     "faces_ok": "ancient portrait bust of the empress Livia (died AD 29), public domain photo",
+     "caption": "Livia · portrait bust, Louvre",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Livia, the wife of Augustus",
+      "data": {
+       "text": "Livia",
+       "sub": "wife of Augustus · married 51 years"
+      }
+     }
+    },
+    {
+     "id": "livia-02",
+     "type": "stock",
+     "query": "ancient coins",
+     "queries": [
+      "roman coins",
+      "marble ruins",
+      "roman columns",
+      "river valley",
+      "ancient stones",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 6.48,
+     "pick": "pix:72596"
+    },
+    {
+     "id": "livia-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.48,
+     "asset_id": "commons-augusta-coin-tiberius-2",
+     "source": "commons:File:Monnaie - Bronze, Augusta, Cilicie, Tibère - btv1b85322451 (2 of 2).jpg",
+     "faces_ok": "Roman coin portrait (public domain, Bibliothèque nationale de France)",
+     "caption": "Coin of Augusta · time of Tiberius · BnF",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Julia Augusta",
+      "data": {
+       "text": "AD 14: “Julia Augusta”",
+       "sub": "her new name, from Augustus' will"
+      }
+     }
+    },
+    {
+     "id": "livia-04",
+     "type": "stock",
+     "query": "roman columns",
+     "queries": [
+      "roman coins",
+      "ancient coins",
+      "marble ruins",
+      "river valley",
+      "ancient stones",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 6.48,
+     "pick": "pix:33893"
+    },
+    {
+     "id": "livia-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.38,
+     "asset_id": "commons-augusta-coin-tiberius-1",
+     "source": "commons:File:Monnaie - Bronze, Augusta, Cilicie, Tibère - btv1b85322451 (1 of 2).jpg",
+     "faces_ok": "Roman coin portrait (public domain, Bibliothèque nationale de France)",
+     "caption": "Coin of Augusta · time of Tiberius · BnF",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "around the year twenty",
+      "data": {
+       "text": "Oldest coins of Augusta: ≈ AD 20",
+       "sub": "the town may be a little older"
+      }
+     }
+    },
+    {
+     "id": "livia-06",
+     "type": "stock",
+     "query": "ancient stones",
+     "queries": [
+      "roman coins",
+      "ancient coins",
+      "marble ruins",
+      "roman columns",
+      "river valley",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "a river goddess",
+      "data": {
+       "text": "Livia · and a river goddess",
+       "sub": "on coins of Augusta"
+      }
+     },
+     "pick": "pix:85520"
+    }
+   ]
+  },
+  {
+   "scene": "city",
+   "duration": 66.27,
+   "shots": [
+    {
+     "id": "city-01",
+     "type": "stock",
+     "query": "roman ruins",
+     "queries": [
+      "colonnade",
+      "ancient theater",
+      "roman bath ruins",
+      "ancient columns",
+      "roman road",
+      "ancient city ruins",
+      "necropolis",
+      "marble columns",
+      "ruins sunset",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 6.32,
+     "pick": "pix:33242"
+    },
+    {
+     "id": "city-02",
+     "type": "video",
+     "source": "veo:augusta_city_150ad_v2",
+     "dur": 6.32,
+     "veo": {
+      "prompt": "Reconstruction of a small ancient Roman provincial town about 150 AD in a wide river valley of southern Anatolia: one long straight paved street lined on both sides with tall white marble columns, a second colonnaded street crossing it, a semicircular open-air stone theater cut into a low hill, a rectangular stone bath building, low stone houses with flat terracotta tile roofs and no glass windows, no domes, no minarets, no modern buildings, olive trees and fields, a calm river, soft morning light, slow aerial drift, no people, no text, no logos, documentary style",
+      "seconds": 7
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Two main streets lined with columns",
+      "data": {
+       "text": "Colonnaded streets · theater · bath",
+       "sub": "shops, a public hall, a triumphal arch"
+      }
+     }
+    },
+    {
+     "id": "city-03",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.32,
+     "source": "commons:File:HierapolisCastabalaBurgberg.jpg",
+     "caption": "Castabala, another Roman town in Cilicia (not Augusta)"
+    },
+    {
+     "id": "city-04",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.32,
+     "source": "commons:File:Akropolis anazarbos.jpg",
+     "caption": "Anazarbus · a Roman city nearby (not Augusta)",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "one to one and a half kilometers",
+      "data": {
+       "value": "1–1.5",
+       "label": "city across, with walls",
+       "unit": "km",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "city-05",
+     "type": "stock",
+     "query": "ancient columns",
+     "queries": [
+      "roman ruins",
+      "colonnade",
+      "ancient theater",
+      "roman bath ruins",
+      "roman road",
+      "ancient city ruins",
+      "necropolis",
+      "marble columns",
+      "ruins sunset",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.8,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "about sixty-two meters wide",
+      "data": {
+       "value": "≈ 62",
+       "label": "theater seating, across",
+       "unit": "m"
+      }
+     },
+     "pick": "pix:127761"
+    },
+    {
+     "id": "city-06",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.53,
+     "source": "commons:File:Castabala, Osmaniye theatre.jpg",
+     "caption": "Castabala · a Roman theater nearby (not Augusta)",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "a cemetery",
+      "data": {
+       "text": "Necropolis",
+       "sub": "stone coffins on the northern slope"
+      }
+     }
+    },
+    {
+     "id": "city-07",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.53,
+     "source": "commons:File:Kastabala Hierapolis, Turkey (39336063621).jpg",
+     "caption": "Castabala · a colonnaded street (not Augusta)"
+    },
+    {
+     "id": "city-08",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.53,
+     "source": "commons:File:Castabala, Osmaniye west.jpg",
+     "caption": "Castabala · Roman ruins (not Augusta)"
+    },
+    {
+     "id": "city-09",
+     "type": "stock",
+     "query": "marble columns",
+     "queries": [
+      "roman ruins",
+      "colonnade",
+      "ancient theater",
+      "roman bath ruins",
+      "ancient columns",
+      "roman road",
+      "ancient city ruins",
+      "necropolis",
+      "ruins sunset",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 6.2,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Tarianus",
+      "data": {
+       "text": "AD 431 · Council of Ephesus",
+       "sub": "Tarianus, bishop of Augusta"
+      }
+     },
+     "pick": "pix:32977"
+    },
+    {
+     "id": "city-10",
+     "type": "stock",
+     "query": "ruins sunset",
+     "queries": [
+      "roman ruins",
+      "colonnade",
+      "ancient theater",
+      "roman bath ruins",
+      "ancient columns",
+      "roman road",
+      "ancient city ruins",
+      "necropolis",
+      "marble columns",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 6.2,
+     "pick": "pix:141525"
+    },
+    {
+     "id": "city-11",
+     "type": "stock",
+     "query": "roman ruins",
+     "queries": [
+      "colonnade",
+      "ancient theater",
+      "roman bath ruins",
+      "ancient columns",
+      "roman road",
+      "ancient city ruins",
+      "necropolis",
+      "marble columns",
+      "ruins sunset",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": "rest",
+     "pick": "pix:73726"
+    }
+   ]
+  },
+  {
+   "scene": "engineer",
+   "duration": 31.72,
+   "shots": [
+    {
+     "id": "engineer-01",
+     "type": "stock",
+     "query": "dam construction",
+     "queries": [
+      "river valley",
+      "old survey",
+      "fields valley",
+      "ancient stones field",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.1,
+     "pick": "pix:156297"
+    },
+    {
+     "id": "engineer-02",
+     "type": "stock",
+     "query": "river valley",
+     "queries": [
+      "dam construction",
+      "old survey",
+      "fields valley",
+      "ancient stones field",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.1,
+     "pick": "pix:187064"
+    },
+    {
+     "id": "engineer-03",
+     "type": "stock",
+     "query": "old survey",
+     "queries": [
+      "dam construction",
+      "river valley",
+      "fields valley",
+      "ancient stones field",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 7.17,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "W. G. Mitchell",
+      "data": {
+       "text": "1953 · W. G. Mitchell",
+       "sub": "American engineer, Seyhan Dam survey"
+      }
+     },
+     "pick": "pix:73729"
+    },
+    {
+     "id": "engineer-04",
+     "type": "stock",
+     "query": "fields valley",
+     "queries": [
+      "dam construction",
+      "river valley",
+      "old survey",
+      "ancient stones field",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 7.17,
+     "pick": "pix:119582"
+    },
+    {
+     "id": "engineer-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Anazarbus klikya city south gate.jpg",
+     "caption": "Anazarbus, where the Goughs had worked",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Michael and Mary Gough",
+      "data": {
+       "text": "Michael & Mary Gough",
+       "sub": "British archaeologists, Anazarbus"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "gough",
+   "duration": 39.24,
+   "shots": [
+    {
+     "id": "gough-01",
+     "type": "stock",
+     "query": "ancient coins",
+     "queries": [
+      "old camera",
+      "ruins field",
+      "roman columns",
+      "old notebook",
+      "stone ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.91,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "tenth of September",
+      "data": {
+       "text": "10 September 1955",
+       "sub": "one day at Augusta"
+      }
+     },
+     "pick": "pix:33237"
+    },
+    {
+     "id": "gough-02",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 4.91,
+     "source": "commons:File:AnavarzaAkropolis2.JPG",
+     "caption": "Anazarbus · Cilicia"
+    },
+    {
+     "id": "gough-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.91,
+     "asset_id": "commons-augusta-coin-severus-1",
+     "source": "commons:File:Monnaie - Bronze, Augusta, Cilicie, Septime Sévère - btv1b8532260q (1 of 2).jpg",
+     "caption": "Coin of Augusta · Septimius Severus · BnF"
+    },
+    {
+     "id": "gough-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.91,
+     "source": "commons:File:Anavarza ancient Anazarbus 2764.jpg",
+     "caption": "Anazarbus · Cilicia"
+    },
+    {
+     "id": "gough-05",
+     "type": "stock",
+     "query": "old notebook",
+     "queries": [
+      "ancient coins",
+      "old camera",
+      "ruins field",
+      "roman columns",
+      "stone ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.91,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Mister Mitchell",
+      "data": {
+       "text": "“Mr. Mitchell's accurate observations”",
+       "sub": "Michael Gough, 1956"
+      }
+     },
+     "pick": "pix:41146"
+    },
+    {
+     "id": "gough-06",
+     "type": "stock",
+     "query": "stone ruins",
+     "queries": [
+      "ancient coins",
+      "old camera",
+      "ruins field",
+      "roman columns",
+      "old notebook",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.91,
+     "pick": "pix:89835"
+    },
+    {
+     "id": "gough-07",
+     "type": "stock",
+     "query": "ancient coins",
+     "queries": [
+      "old camera",
+      "ruins field",
+      "roman columns",
+      "old notebook",
+      "stone ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.91,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Augusta Ciliciae",
+      "data": {
+       "text": "“Augusta Ciliciae”",
+       "sub": "Anatolian Studies 6, 1956"
+      }
+     },
+     "pick": "pix:229874"
+    },
+    {
+     "id": "gough-08",
+     "type": "stock",
+     "query": "old camera",
+     "queries": [
+      "ancient coins",
+      "ruins field",
+      "roman columns",
+      "old notebook",
+      "stone ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": "rest",
+     "pick": "pix:108941"
+    }
+   ]
+  },
+  {
+   "scene": "akok",
+   "duration": 28.86,
+   "shots": [
+    {
+     "id": "akok-01",
+     "type": "stock",
+     "query": "excavation",
+     "queries": [
+      "archaeology dig",
+      "ruins",
+      "measuring",
+      "old map",
+      "sunset ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.48,
+     "pick": "pix:172470"
+    },
+    {
+     "id": "akok-02",
+     "type": "stock",
+     "query": "archaeology dig",
+     "queries": [
+      "excavation",
+      "ruins",
+      "measuring",
+      "old map",
+      "sunset ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.48,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Mahmut Akok",
+      "data": {
+       "text": "September 1955 · Mahmut Akok",
+       "sub": "architect and archaeologist"
+      }
+     },
+     "pick": "pix:172471"
+    },
+    {
+     "id": "akok-03",
+     "type": "stock",
+     "query": "ruins",
+     "queries": [
+      "excavation",
+      "archaeology dig",
+      "measuring",
+      "old map",
+      "sunset ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.48,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "about ten days",
+      "data": {
+       "value": "≈ 10",
+       "label": "days to save what he could",
+       "unit": "days"
+      }
+     },
+     "pick": "pix:201528"
+    },
+    {
+     "id": "akok-04",
+     "type": "stock",
+     "query": "measuring",
+     "queries": [
+      "excavation",
+      "archaeology dig",
+      "ruins",
+      "old map",
+      "sunset ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.48,
+     "pick": "pix:26452"
+    },
+    {
+     "id": "akok-05",
+     "type": "stock",
+     "query": "old map",
+     "queries": [
+      "excavation",
+      "archaeology dig",
+      "ruins",
+      "measuring",
+      "sunset ruins",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.48,
+     "pick": "pix:30087"
+    },
+    {
+     "id": "akok-06",
+     "type": "stock",
+     "query": "sunset ruins",
+     "queries": [
+      "excavation",
+      "archaeology dig",
+      "ruins",
+      "measuring",
+      "old map",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": "rest",
+     "pick": "pix:32978"
+    }
+   ]
+  },
+  {
+   "scene": "flood",
+   "duration": 18.58,
+   "shots": [
+    {
+     "id": "flood-01",
+     "type": "video",
+     "source": "veo:augusta_flood_1955",
+     "dur": 6.19,
+     "veo": {
+      "prompt": "Autumn 1955: calm brown reservoir water slowly rising over broken Roman marble columns and the stone seats of a ruined theater in an empty river valley, overcast sky, slow push-in, no people, no text, no logos, documentary style",
+      "seconds": 7
+     }
+    },
+    {
+     "id": "flood-02",
+     "type": "stock",
+     "query": "underwater stones",
+     "queries": [
+      "water rising",
+      "lake surface",
+      "underwater ruins",
+      "murky water",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 6.19,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "nine months of the year",
+      "data": {
+       "value": "≈ 9",
+       "label": "months a year under water",
+       "unit": "months"
+      }
+     },
+     "pick": "pix:154486"
+    },
+    {
+     "id": "flood-03",
+     "type": "stock",
+     "query": "lake surface",
+     "queries": [
+      "water rising",
+      "underwater stones",
+      "underwater ruins",
+      "murky water",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "about three meters below",
+      "data": {
+       "text": "2022 · underwater camera",
+       "sub": "walls and columns ≈ 3 m deep"
+      }
+     },
+     "pick": "pix:47499"
+    }
+   ]
+  },
+  {
+   "scene": "sarcophagus",
+   "duration": 30.97,
+   "shots": [
+    {
+     "id": "sarcophagus-01",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 3.9,
+     "source": "commons:File:Adana Archaeological Museum Corridor.jpg",
+     "caption": "Adana Museum"
+    },
+    {
+     "id": "sarcophagus-02",
+     "type": "stock",
+     "query": "marble",
+     "queries": [
+      "ancient coins",
+      "museum",
+      "stone relief",
+      "old papers",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 3.9,
+     "pick": "pix:34016"
+    },
+    {
+     "id": "sarcophagus-03",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.79,
+     "source": "commons:File:Adana Archaeological Museum View 0489 (2).jpg",
+     "caption": "Adana Museum",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Medusa",
+      "data": {
+       "text": "Medusa sarcophagus · 2nd century",
+       "sub": "now in the Adana Museum"
+      }
+     }
+    },
+    {
+     "id": "sarcophagus-04",
+     "type": "stock",
+     "query": "stone relief",
+     "queries": [
+      "ancient coins",
+      "marble",
+      "museum",
+      "old papers",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.79,
+     "pick": "pix:46347"
+    },
+    {
+     "id": "sarcophagus-05",
+     "type": "stock",
+     "query": "old papers",
+     "queries": [
+      "ancient coins",
+      "marble",
+      "museum",
+      "stone relief",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.79,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Mahmut Akok left",
+      "data": {
+       "text": "Akok's drawings, notes, photos",
+       "sub": "what is left of 1955"
+      }
+     },
+     "pick": "pix:329349"
+    },
+    {
+     "id": "sarcophagus-06",
+     "type": "stock",
+     "query": "ancient coins",
+     "queries": [
+      "marble",
+      "museum",
+      "stone relief",
+      "old papers",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": "rest",
+     "pick": "pix:176798"
+    }
+   ]
+  },
+  {
+   "scene": "rising",
+   "duration": 40.08,
+   "shots": [
+    {
+     "id": "rising-01",
+     "type": "stock",
+     "query": "lake shore drought",
+     "queries": [
+      "cracked mud",
+      "dry lake",
+      "low water",
+      "drought",
+      "shore stones",
+      "lake sunset",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 6.68,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "September twenty twenty-one",
+      "data": {
+       "text": "September 2021",
+       "sub": "Karaömerli · theater steps above water"
+      }
+     },
+     "pick": "pix:89771"
+    },
+    {
+     "id": "rising-02",
+     "type": "stock",
+     "query": "cracked mud",
+     "queries": [
+      "lake shore drought",
+      "dry lake",
+      "low water",
+      "drought",
+      "shore stones",
+      "lake sunset",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 6.68,
+     "pick": "pix:186465"
+    },
+    {
+     "id": "rising-03",
+     "type": "video",
+     "source": "veo:augusta_rising",
+     "dur": 6.68,
+     "veo": {
+      "prompt": "A dry, shrunken reservoir in autumn: curved stone steps of a ruined Roman theater and scattered column drums emerging from cracked grey mud at the water's edge, low sun, slow aerial drift, no people, no text, no logos, documentary style",
+      "seconds": 7
+     }
+    },
+    {
+     "id": "rising-04",
+     "type": "stock",
+     "query": "low water",
+     "queries": [
+      "lake shore drought",
+      "cracked mud",
+      "dry lake",
+      "drought",
+      "shore stones",
+      "lake sunset",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 6.68,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "bigger than a car",
+      "data": {
+       "text": "“Stones bigger than a car”",
+       "sub": "a local resident"
+      }
+     },
+     "pick": "pix:228088"
+    },
+    {
+     "id": "rising-05",
+     "type": "stock",
+     "query": "drought",
+     "queries": [
+      "lake shore drought",
+      "cracked mud",
+      "dry lake",
+      "low water",
+      "shore stones",
+      "lake sunset",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 6.68,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "it happened again",
+      "data": {
+       "text": "2023",
+       "sub": "again above water"
+      }
+     },
+     "pick": "pix:128924"
+    },
+    {
+     "id": "rising-06",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Seyhan Dam Lake 19.jpg",
+     "caption": "Seyhan reservoir",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "fifty-two years",
+      "data": {
+       "value": "52",
+       "label": "years: Turkey's driest water year (2025)",
+       "unit": "",
+       "note": "rainfall ≈ 27% below normal"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "guardians",
+   "duration": 50.5,
+   "shots": [
+    {
+     "id": "guardians-01",
+     "type": "stock",
+     "query": "lake night",
+     "queries": [
+      "moon night",
+      "shore at dusk",
+      "ruins night",
+      "lake fog",
+      "village hills",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.68,
+     "pick": "pix:28916"
+    },
+    {
+     "id": "guardians-02",
+     "type": "stock",
+     "query": "moon night",
+     "queries": [
+      "lake night",
+      "shore at dusk",
+      "ruins night",
+      "lake fog",
+      "village hills",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.68,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "treasure hunters came",
+      "data": {
+       "text": "2023 · treasure hunters",
+       "sub": "caught by villagers, handed to the gendarmerie"
+      }
+     },
+     "pick": "pix:29238"
+    },
+    {
+     "id": "guardians-03",
+     "type": "stock",
+     "query": "shore at dusk",
+     "queries": [
+      "lake night",
+      "moon night",
+      "ruins night",
+      "lake fog",
+      "village hills",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 3.95,
+     "pick": "pix:131985"
+    },
+    {
+     "id": "guardians-04",
+     "type": "stock",
+     "query": "ruins night",
+     "queries": [
+      "lake night",
+      "moon night",
+      "shore at dusk",
+      "lake fog",
+      "village hills",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 3.95,
+     "pick": "pix:205561"
+    },
+    {
+     "id": "guardians-05",
+     "type": "stock",
+     "query": "lake fog",
+     "queries": [
+      "lake night",
+      "moon night",
+      "shore at dusk",
+      "ruins night",
+      "village hills",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 3.95,
+     "pick": "pix:201424"
+    },
+    {
+     "id": "guardians-06",
+     "type": "stock",
+     "query": "village hills",
+     "queries": [
+      "lake night",
+      "moon night",
+      "shore at dusk",
+      "ruins night",
+      "lake fog",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.3,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "keep watch",
+      "data": {
+       "text": "“We keep watch”",
+       "sub": "a villager of Karaömerli"
+      }
+     },
+     "pick": "pix:75968"
+    },
+    {
+     "id": "guardians-07",
+     "type": "stock",
+     "query": "lake night",
+     "queries": [
+      "moon night",
+      "shore at dusk",
+      "ruins night",
+      "lake fog",
+      "village hills",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.3,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "eleventh of January",
+      "data": {
+       "text": "11 January 2026",
+       "sub": "first-degree archaeological site"
+      }
+     },
+     "pick": "pix:258132"
+    },
+    {
+     "id": "guardians-08",
+     "type": "stock",
+     "query": "moon night",
+     "queries": [
+      "lake night",
+      "shore at dusk",
+      "ruins night",
+      "lake fog",
+      "village hills",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.67,
+     "pick": "pix:174891"
+    },
+    {
+     "id": "guardians-09",
+     "type": "stock",
+     "query": "shore at dusk",
+     "queries": [
+      "lake night",
+      "moon night",
+      "ruins night",
+      "lake fog",
+      "village hills",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.67,
+     "pick": "pix:30062"
+    },
+    {
+     "id": "guardians-10",
+     "type": "stock",
+     "query": "ruins night",
+     "queries": [
+      "lake night",
+      "moon night",
+      "shore at dusk",
+      "lake fog",
+      "village hills",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 4.67,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "important, but late",
+      "data": {
+       "text": "“Important, but late”",
+       "sub": "historian Cezmi Yurtsever"
+      }
+     },
+     "pick": "pix:23567"
+    },
+    {
+     "id": "guardians-11",
+     "type": "stock",
+     "query": "lake fog",
+     "queries": [
+      "lake night",
+      "moon night",
+      "shore at dusk",
+      "ruins night",
+      "village hills",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": "rest",
+     "pick": "pix:188763"
+    }
+   ]
+  },
+  {
+   "scene": "drowned",
+   "duration": 34.28,
+   "shots": [
+    {
+     "id": "drowned-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.67,
+     "source": "commons:File:Zeugma museum.jpg",
+     "caption": "Zeugma Mosaic Museum · Gaziantep"
+    },
+    {
+     "id": "drowned-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.15,
+     "source": "commons:File:The Gypsy Girl Mosaic of Zeugma 1250575.png",
+     "faces_ok": "Roman mosaic portrait, about 2,000 years old, public domain",
+     "caption": "“Gypsy Girl” mosaic from Zeugma · Gaziantep",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Birecik Dam",
+      "data": {
+       "text": "Zeugma · 2000",
+       "sub": "Birecik Dam on the Euphrates"
+      }
+     }
+    },
+    {
+     "id": "drowned-03",
+     "type": "stock",
+     "query": "dam lake",
+     "queries": [
+      "mosaic",
+      "roman mosaic",
+      "river euphrates",
+      "sand",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 7.15,
+     "pick": "pix:213431"
+    },
+    {
+     "id": "drowned-04",
+     "type": "stock",
+     "query": "river euphrates",
+     "queries": [
+      "mosaic",
+      "roman mosaic",
+      "dam lake",
+      "sand",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 7.15,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Allianoi",
+      "data": {
+       "text": "Allianoi · 2010",
+       "sub": "buried in sand before a dam lake"
+      }
+     },
+     "pick": "pix:29440"
+    },
+    {
+     "id": "drowned-05",
+     "type": "stock",
+     "query": "sand",
+     "queries": [
+      "mosaic",
+      "roman mosaic",
+      "dam lake",
+      "river euphrates",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Augusta was not so lucky",
+      "data": {
+       "text": "Augusta: 1 day + 10 days",
+       "sub": "1955"
+      }
+     },
+     "pick": "pix:284557"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 49.19,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.09,
+     "asset_id": "commons-seyhan-saricam-02",
+     "source": "commons:File:Seyhan Dam Lake in Sarıçam 02.jpg",
+     "caption": "Seyhan reservoir · Sarıçam"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "ruins sunset",
+     "queries": [
+      "lake sunset",
+      "lake mist",
+      "calm water",
+      "lake night",
+      "ancient theater",
+      "lake aerial",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.95,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "It is a curtain",
+      "data": {
+       "text": "A curtain of water",
+       "sub": "closing in wet years, opening in dry ones"
+      }
+     },
+     "pick": "pix:15779"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "lake mist",
+     "queries": [
+      "lake sunset",
+      "ruins sunset",
+      "calm water",
+      "lake night",
+      "ancient theater",
+      "lake aerial",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.95,
+     "pick": "pix:162824"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "calm water",
+     "queries": [
+      "lake sunset",
+      "ruins sunset",
+      "lake mist",
+      "lake night",
+      "ancient theater",
+      "lake aerial",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.96,
+     "pick": "pix:286278"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "lake night",
+     "queries": [
+      "lake sunset",
+      "ruins sunset",
+      "lake mist",
+      "calm water",
+      "ancient theater",
+      "lake aerial",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.95,
+     "pick": "pix:383161"
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "ancient theater",
+     "queries": [
+      "lake sunset",
+      "ruins sunset",
+      "lake mist",
+      "calm water",
+      "lake night",
+      "lake aerial",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 5.95,
+     "pick": "pix:16504"
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "lake aerial",
+     "queries": [
+      "lake sunset",
+      "ruins sunset",
+      "lake mist",
+      "calm water",
+      "lake night",
+      "ancient theater",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": 7.16,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Tell us in the comments",
+      "data": {
+       "text": "Tell us in the comments"
+      }
+     },
+     "pick": "pix:127129"
+    },
+    {
+     "id": "finale-08",
+     "type": "stock",
+     "query": "lake sunset",
+     "queries": [
+      "ruins sunset",
+      "lake mist",
+      "calm water",
+      "lake night",
+      "ancient theater",
+      "lake aerial",
+      "lake",
+      "ancient ruins"
+     ],
+     "dur": "rest",
+     "pick": "pix:21551"
+    }
+   ]
+  }
+ ]
+}
