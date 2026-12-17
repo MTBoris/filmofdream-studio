@@ -1,12 +1,14 @@
 {
- "passed": true,
- "problems": [],
+ "passed": false,
+ "problems": [
+  "identical video files for shots: doubt-04, finale-02"
+ ],
  "info": {
   "duration_s": 542.8,
   "duration": "9:02",
   "shots": 90,
-  "stock_shots": 63,
-  "image_shots": 27,
+  "stock_shots": 62,
+  "image_shots": 28,
   "overlays": 45,
   "frames_every_s": 2.0,
   "sheets": [
@@ -21,6 +23,6 @@
    "sheet-09.jpg",
    "sheet-10.jpg"
   ],
-  "word_times": "azure"
+  "word_times": "mixed"
  }
 }

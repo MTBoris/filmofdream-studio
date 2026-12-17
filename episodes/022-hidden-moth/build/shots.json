@@ -418,7 +418,7 @@
     "start": 89.258,
     "end": 95.98
    },
-   "pick": 119876,
+   "pick": 226572,
    "scene": "doubt",
    "n": 3,
    "start": 88.67,
@@ -686,7 +686,7 @@
     "moth night"
    ],
    "dur": 5.34,
-   "pick": 37168,
+   "pick": 30087,
    "scene": "name",
    "n": 0,
    "start": 156.58,
@@ -717,7 +717,7 @@
     "start": 162.524,
     "end": 168.43
    },
-   "pick": 296646,
+   "pick": 102950,
    "scene": "name",
    "n": 1,
    "start": 161.92,
@@ -750,7 +750,7 @@
     "start": 170.752,
     "end": 174.94
    },
-   "pick": 76247,
+   "pick": 260397,
    "scene": "name",
    "n": 2,
    "start": 168.43,
@@ -781,7 +781,7 @@
     "start": 179.73,
     "end": 181.45
    },
-   "pick": 109392,
+   "pick": 22512,
    "scene": "name",
    "n": 3,
    "start": 174.94,
@@ -907,7 +907,7 @@
      "sub": "Greek root of Arctiinae",
      "km_label": "km"
     },
-    "start": 207.787,
+    "start": 207.788,
     "end": 211.94
    },
    "scene": "bears",
@@ -962,7 +962,7 @@
      "group": true,
      "km_label": "km"
     },
-    "start": 218.025,
+    "start": 218.026,
     "end": 224.28
    },
    "pick": 40841,
@@ -986,7 +986,7 @@
      "sub": "a cousin of the new species",
      "km_label": "km"
     },
-    "start": 226.456,
+    "start": 226.458,
     "end": 231.13
    },
    "scene": "bears",
@@ -1065,7 +1065,7 @@
     "mountain tundra"
    ],
    "dur": 6.12,
-   "pick": 144597,
+   "pick": 90877,
    "scene": "bats",
    "n": 1,
    "start": 250.95,
@@ -1120,7 +1120,7 @@
      "sub": "Bertholdia trigona, Arizona",
      "km_label": "km"
     },
-    "start": 269.922,
+    "start": 269.924,
     "end": 275.76
    },
    "scene": "bats",
@@ -1174,7 +1174,7 @@
      "unit": "",
      "km_label": "km"
     },
-    "start": 282.818,
+    "start": 282.819,
     "end": 289.47
    },
    "pick": 7215,
@@ -1198,7 +1198,7 @@
      "sub": "first conclusive evidence in a moth",
      "km_label": "km"
     },
-    "start": 293.362,
+    "start": 293.364,
     "end": 296.73
    },
    "scene": "bats",
@@ -1232,7 +1232,7 @@
      "group": true,
      "km_label": "km"
     },
-    "start": 301.07,
+    "start": 301.071,
     "end": 304.01
    },
    "pick": 368458,
@@ -1269,7 +1269,7 @@
      "sub": "its caterpillar: the woolly bear",
      "km_label": "km"
     },
-    "start": 312.128,
+    "start": 312.13,
     "end": 316.55
    },
    "scene": "forecast",
@@ -1303,7 +1303,7 @@
      "sub": "narrow band = hard winter? (folklore)",
      "km_label": "km"
     },
-    "start": 319.815,
+    "start": 319.817,
     "end": 322.82
    },
    "pick": 242945,
@@ -1329,7 +1329,7 @@
     "mountain tundra"
    ],
    "dur": 3.59,
-   "pick": 16077,
+   "pick": 390823,
    "scene": "forecast",
    "n": 3,
    "start": 322.82,
@@ -1360,7 +1360,7 @@
      "sub": "American Museum of Natural History · 15 caterpillars",
      "km_label": "km"
     },
-    "start": 327.006,
+    "start": 327.007,
     "end": 331.79
    },
    "pick": 61818,
@@ -1417,21 +1417,11 @@
   },
   {
    "id": "forecast-08",
-   "type": "stock",
-   "query": "caterpillar crawling",
-   "queries": [
-    "woolly bear caterpillar",
-    "hairy caterpillar",
-    "autumn leaves",
-    "caterpillar",
-    "frost",
-    "first snow",
-    "autumn forest",
-    "winter",
-    "moth night",
-    "mountain tundra"
-   ],
+   "type": "external-image",
+   "motion": "push-in",
    "dur": 5.99,
+   "source": "commons:File:Isabella Cub.jpg",
+   "caption": "Woolly bear",
    "overlay": {
     "template": "lower-third",
     "cue": "woolly bear festivals",
@@ -1440,14 +1430,14 @@
      "sub": "woolly bear festival since 1973",
      "km_label": "km"
     },
-    "start": 343.148,
+    "start": 343.15,
     "end": 348.54
    },
-   "pick": 130026,
    "scene": "forecast",
    "n": 7,
    "start": 342.55,
-   "end": 348.54
+   "end": 348.54,
+   "asset_id": "commons-isabella-cub"
   },
   {
    "id": "forecast-09",
@@ -1476,7 +1466,7 @@
    "id": "forecast-10",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 7.17,
+   "dur": 7.16,
    "source": "commons:File:IC Pyrrharctia isabella caterpillar.JPG",
    "caption": "Woolly bear",
    "overlay": {
@@ -1487,13 +1477,13 @@
      "sub": "the band changes as it grows",
      "km_label": "km"
     },
-    "start": 355.123,
-    "end": 361.7
+    "start": 355.124,
+    "end": 361.69
    },
    "scene": "forecast",
    "n": 9,
    "start": 354.53,
-   "end": 361.7,
+   "end": 361.69,
    "asset_id": "commons-ic-pyrrharctia-isabella-caterpillar"
   },
   {
@@ -1512,12 +1502,12 @@
     "moth night",
     "mountain tundra"
    ],
-   "dur": 7.17,
+   "dur": 7.16,
    "pick": 4446,
    "scene": "forecast",
    "n": 10,
-   "start": 361.7,
-   "end": 368.87
+   "start": 361.69,
+   "end": 368.85
   },
   {
    "id": "forecast-12",
@@ -1535,7 +1525,7 @@
     "moth night",
     "mountain tundra"
    ],
-   "dur": 7.14,
+   "dur": 7.17,
    "overlay": {
     "template": "lower-third",
     "cue": "Its heart stops",
@@ -1544,14 +1534,14 @@
      "sub": "and alive again in spring",
      "km_label": "km"
     },
-    "start": 371.08,
-    "end": 376.01
+    "start": 371.081,
+    "end": 376.02
    },
    "pick": 50831,
    "scene": "forecast",
    "n": 11,
-   "start": 368.87,
-   "end": 376.01
+   "start": 368.85,
+   "end": 376.02
   },
   {
    "id": "arctic-01",
@@ -1568,12 +1558,12 @@
     "mountain tundra",
     "moth night"
    ],
-   "dur": 3.42,
+   "dur": 3.43,
    "pick": 62007,
    "scene": "arctic",
    "n": 0,
-   "start": 376.01,
-   "end": 379.43
+   "start": 376.02,
+   "end": 379.45
   },
   {
    "id": "arctic-02",
@@ -1591,13 +1581,13 @@
      "sub": "Canada · Greenland · Wrangel Island",
      "km_label": "km"
     },
-    "start": 380.036,
-    "end": 384.93
+    "start": 380.038,
+    "end": 384.95
    },
    "scene": "arctic",
    "n": 1,
-   "start": 379.43,
-   "end": 384.93,
+   "start": 379.45,
+   "end": 384.95,
    "asset_id": "commons-gynaephora-groenlandica-5917592"
   },
   {
@@ -1609,8 +1599,8 @@
    "caption": "Wrangel Island",
    "scene": "arctic",
    "n": 2,
-   "start": 384.93,
-   "end": 390.43,
+   "start": 384.95,
+   "end": 390.45,
    "asset_id": "commons-wrangel-island"
   },
   {
@@ -1630,13 +1620,13 @@
      "note": "survives −70 °C",
      "km_label": "km"
     },
-    "start": 391.029,
-    "end": 397.4
+    "start": 391.03,
+    "end": 397.42
    },
    "scene": "arctic",
    "n": 3,
-   "start": 390.43,
-   "end": 397.4,
+   "start": 390.45,
+   "end": 397.42,
    "asset_id": "commons-betula-nana-kz07"
   },
   {
@@ -1648,8 +1638,8 @@
    "caption": "Bog bilberry",
    "scene": "arctic",
    "n": 4,
-   "start": 397.4,
-   "end": 404.37,
+   "start": 397.42,
+   "end": 404.39,
    "asset_id": "commons-vaccinium-uliginosum-kz22"
   },
   {
@@ -1676,14 +1666,14 @@
      "sub": "food: dwarf birch, bog bilberry · 2+ winters as a caterpillar",
      "km_label": "km"
     },
-    "start": 407.808,
-    "end": 411.34
+    "start": 407.809,
+    "end": 411.36
    },
    "pick": 25477,
    "scene": "arctic",
    "n": 5,
-   "start": 404.37,
-   "end": 411.34
+   "start": 404.39,
+   "end": 411.36
   },
   {
    "id": "arctic-07",
@@ -1700,11 +1690,11 @@
     "mountain tundra",
     "moth night"
    ],
-   "dur": 6.96,
+   "dur": 6.94,
    "pick": 7105,
    "scene": "arctic",
    "n": 6,
-   "start": 411.34,
+   "start": 411.36,
    "end": 418.3
   },
   {
@@ -1753,7 +1743,7 @@
      "sub": "a short piece of one gene",
      "km_label": "km"
     },
-    "start": 427.811,
+    "start": 427.813,
     "end": 431.06
    },
    "pick": 76396,
@@ -1786,20 +1776,11 @@
   },
   {
    "id": "barcode-04",
-   "type": "stock",
-   "query": "moth macro",
-   "queries": [
-    "dna",
-    "laboratory",
-    "microscope",
-    "butterfly",
-    "test tubes",
-    "moth wings",
-    "science",
-    "moth night",
-    "mountain tundra"
-   ],
+   "type": "external-image",
+   "motion": "push-in",
    "dur": 6.87,
+   "source": "commons:File:Two-barred flasher (Astraptes fulgerator).jpg",
+   "caption": "Astraptes fulgerator",
    "overlay": {
     "template": "lower-third",
     "cue": "Costa Rica",
@@ -1808,27 +1789,36 @@
      "sub": "one “species” → at least 10",
      "km_label": "km"
     },
-    "start": 438.034,
+    "start": 438.035,
     "end": 444.31
    },
-   "pick": 12060,
    "scene": "barcode",
    "n": 3,
    "start": 437.44,
-   "end": 444.31
+   "end": 444.31,
+   "asset_id": "commons-two-barred-flasher-astraptes-fulgerator"
   },
   {
    "id": "barcode-05",
-   "type": "external-image",
-   "motion": "push-in",
-   "dur": 6.86,
-   "source": "commons:File:Two-barred flasher (Astraptes fulgerator).jpg",
-   "caption": "Astraptes fulgerator",
+   "type": "stock",
+   "query": "butterfly",
+   "queries": [
+    "dna",
+    "laboratory",
+    "microscope",
+    "moth macro",
+    "test tubes",
+    "moth wings",
+    "science",
+    "moth night",
+    "mountain tundra"
+   ],
+   "dur": 6.87,
+   "pick": 12060,
    "scene": "barcode",
    "n": 4,
    "start": 444.31,
-   "end": 451.17,
-   "asset_id": "commons-two-barred-flasher-astraptes-fulgerator"
+   "end": 451.18
   },
   {
    "id": "barcode-06",
@@ -1845,7 +1835,7 @@
     "moth night",
     "mountain tundra"
    ],
-   "dur": 6.86,
+   "dur": 6.85,
    "overlay": {
     "template": "ocean-fact",
     "cue": "about three percent",
@@ -1856,13 +1846,13 @@
      "note": "plus differences in anatomy",
      "km_label": "km"
     },
-    "start": 452.314,
+    "start": 452.316,
     "end": 458.03
    },
-   "pick": 345137,
+   "pick": 216230,
    "scene": "barcode",
    "n": 5,
-   "start": 451.17,
+   "start": 451.18,
    "end": 458.03
   },
   {
@@ -1907,7 +1897,7 @@
      "note": "random sample · study of 2012",
      "km_label": "km"
     },
-    "start": 464.741,
+    "start": 464.743,
     "end": 468.19
    },
    "pick": 12159,
@@ -1939,7 +1929,7 @@
      "note": "on average",
      "km_label": "km"
     },
-    "start": 469.188,
+    "start": 469.19,
     "end": 473.27
    },
    "pick": 24014,
@@ -2020,7 +2010,7 @@
      "sub": "Benoît Fontaine et al., 2012",
      "km_label": "km"
     },
-    "start": 489.811,
+    "start": 489.812,
     "end": 493.61
    },
    "pick": 62002,
@@ -2071,7 +2061,7 @@
      "sub": "looked like a moth everyone knew",
      "km_label": "km"
     },
-    "start": 499.049,
+    "start": 499.05,
     "end": 503.99
    },
    "pick": 220121,
@@ -2181,7 +2171,7 @@
      "text": "Tell us in the comments",
      "km_label": "km"
     },
-    "start": 527.342,
+    "start": 527.344,
     "end": 531.69
    },
    "pick": 204657,
