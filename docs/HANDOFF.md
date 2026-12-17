@@ -1,4 +1,45 @@
-# HANDOFF — Film of Dream (state on 2026-12-17, evening)
+# HANDOFF — Film of Dream (state on 2026-12-17, night)
+
+## Episode 023 «The piebald tapir of the Cerrado» — uploaded UNLISTED (scheduled run, 2026-12-17)
+**Кратко для Бориса (по-русски):**
+- **023 — «A Camera in Brazil Caught a Tapir With White Patches. Scientists Had Never Recorded One Like Her»** — https://youtu.be/FNfu6Oozt9Q
+  (unlisted, категория 24 — проверено yt-check; обложка стоит — лог загрузки; `containsSyntheticMedia: true` отправляет `yt_upload.py`).
+  Длина **8:56**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2026-12-26, 14:00 UTC** — следующий день после 022 (по плану 12-25; 018–021 запланированы на 12-21…12-24).
+  Расписание 022 я не проверял (yt-check без id список не выводит) — если 022 поставите на другой день, сдвиньте и 023.
+- Тема: фотоловушки Instituto Biotrópicos в парке Veredas do Peruaçu (север Минас-Жерайс, Серрадо) сняли самку равнинного тапира
+  с большими белыми пятнами — пегость (piebaldism): глаза нормальные, детёныш обычный (полосатый), самку видели и через 2 года.
+  Статья Pinho et al., *Biota Neotropica* 2026 (**CC BY 4.0** — поэтому в видео есть **настоящие кадры самой тапирши** и карта
+  фотоловушек из статьи); пресс-релиз правительства Минас-Жерайс 16.12.2026. Вокруг: Серрадо и вереды с пальмами бурити, пещеры
+  Перуасу (ЮНЕСКО 2025), кто такой тапир, древняя родословная, тапир-«садовник», альбинизм / лейкизм / пегость, откуда пятна
+  (нервный гребень), опасна ли белая шкура, тревожный ли это знак. Настроение: **загадочное** (после смешного/удивительного 022).
+  Источник — **португальский (Бразилия)**.
+- **YouTube проверен** (yt-search run 50146092369 + поиск по youtube.com): на английском — только Short 0:23 (17.12.2026) и игровые
+  ролики (в игре theHunter есть «пегий тапир»); длинных видео о находке нет ни на одном языке. Отброшенные темы — в `script.md`.
+- **Реконструкции Omni Flash: 2 клипа = $0.98** (тапироид эоцена в лесу; тапир переходит реку в ледниковой Южной Америке; оба с
+  первого раза, подпись RECONSTRUCTION). **Декабрь всего: $16.59 из $30** (по `data/veo_spend.json`, все выпуски месяца).
+- Мелочи, на которые стоит глянуть: кадры тапирши из статьи повторяются (6 кадров на ≈ 9 мин, 4 разных снимка); на кадрах статьи
+  я убрал буквы панелей (A)(C) и логотип фотоловушки — на месте букв видно лёгкое размытие (4:20, 4:48); под «Pale tapirs have
+  been seen before» (5:24) — белая лань (fallow deer), не тапир; сцена про родственников — зебры и белый носорог из Африки
+  с подписью; много пейзажей Шапада-дус-Веадейрус (Гояс) — это тоже Серрадо, но не сам парк; счётчики «36», «2,956», «148–315»,
+  «9 months», «25,044» показывают промежуточные числа при анимации. Произношение (ASR): tapir → «taper» (так и говорят в США),
+  Peruassu → «peroassu», Xakriaba → «zacriaba», Cerrado → «serato», Pinho → «pinyu».
+
+**Details (Claude Code):**
+- Folder `episodes/023-piebald-tapir` (`"language": "en"`, en-US-AndrewNeural, ≈ 1400 words). Subscribe #1: word «subscribe» at 0:30,
+  #2 at 8:48. Uploaded by `upload-built.yml` (run 50174735849) from the reviewed build run **50169023963**.
+- New workflow **Fetch an open-access figure** (`fetch-figure.yml`): downloads one figure of a CC BY article (hosts minio.scielo.br /
+  www.scielo.br only) into `build/figures/`; the panels were cropped by hand into `assets/piebald_*.jpg` (blurred 16:9 background,
+  panel letters and the Bushnell logo removed) and `assets/camera_map.jpg`. Credit line in the description.
+- Pictures: 6 camera-trap frames + study map (CC BY 4.0), 31 Commons photos (all through `realimg.py check`; 14 refused by the face
+  detector on tapirs/caves/wolf/peccary — replaced, faces_ok not used), 40 Pixabay clips (new stock profile `tapir-cerrado`; the first
+  candidate run was full of African savanna animals — the profile now drops them), 2 Omni clips, Minas Gerais map, English overlays.
+- Builds: 1 rendered but stopped at `fill_meta` (description 5,118 > 5,000) — review of its 9 frame sheets: cows clip with a striped
+  post at the edge (pied-03) → aerial herd; description shortened (#273). Build 2 reviewed: no Cyrillic, no people or faces, no logos,
+  no hunting/dead animals, no fire.
+- Note: a parallel session is working on `claude/ep024-augusta` (024) — not touched by this run.
+
+
 
 ## Episode 022 «The bear moth hidden in a museum for 112 years» — uploaded UNLISTED (scheduled run, 2026-12-17)
 **Кратко для Бориса (по-русски):**
