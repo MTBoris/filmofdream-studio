@@ -1,0 +1,721 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 023 (piebald tapir, Veredas do Peruaçu State Park, Brazil). English overlays. The piebald female is shown ONLY in the camera-trap frames of Pinho et al. 2026 (CC BY 4.0, assets piebald_*); stock/Commons tapirs are never captioned as her.",
+ "stock_profile": "tapir-cerrado",
+ "max_shot": 7.0,
+ "fallback": [
+  "savanna",
+  "palm trees sunset"
+ ],
+ "scenes": {
+  "hook": {
+   "queries": [
+    "savanna dusk",
+    "palm trees sunset",
+    "tapir",
+    "bushes night"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "a hidden camera clicked",
+     "data": {
+      "text": "Camera trap · Minas Gerais, Brazil",
+      "sub": "Veredas do Peruaçu State Park"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "savanna night",
+    "tapir",
+    "stars night sky",
+    "palm trees dusk"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Is she an albino",
+     "data": {
+      "text": "Albino? Sick? In danger?",
+      "sub": "the mystery of the white tapir"
+     }
+    }
+   ]
+  },
+  "camera": {
+   "queries": [
+    "camera trap",
+    "savanna",
+    "dry forest",
+    "tapir",
+    "bushes",
+    "sunrise savanna",
+    "sunset grassland"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "thirty-nine camera traps",
+     "data": {
+      "value": 39,
+      "label": "camera traps",
+      "note": "September – mid-December 2024"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "three thousand camera-days",
+     "data": {
+      "value": 3127,
+      "group": true,
+      "label": "camera-days of watching",
+      "unit": ""
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "three hundred and seven times",
+     "data": {
+      "text": "307 tapir records",
+      "sub": "286 ordinary · 21 of them: her"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Always at two cameras",
+     "data": {
+      "text": "2 cameras · 1.5 km apart",
+      "sub": "mostly at dusk and dawn"
+     }
+    }
+   ]
+  },
+  "park": {
+   "queries": [
+    "buriti palm",
+    "palm trees swamp",
+    "savanna brazil",
+    "cerrado",
+    "wetland palms",
+    "cave",
+    "canyon river",
+    "rock art"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "is called Veredas",
+     "data": {
+      "title": "Minas Gerais, Brazil",
+      "center": [
+       -16.8,
+       -45.6
+      ],
+      "span_km": 900,
+      "borders": true,
+      "marker": {
+       "lat": -14.97,
+       "lon": -44.66,
+       "label": "Veredas do Peruaçu State Park"
+      },
+      "points": [
+       {
+        "lat": -15.79,
+        "lon": -47.88,
+        "label": "Brasília"
+       },
+       {
+        "lat": -19.92,
+        "lon": -43.94,
+        "label": "Belo Horizonte"
+       }
+      ],
+      "note": "≈ 310 km²"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "This is the Cerrado",
+     "data": {
+      "text": "The Cerrado",
+      "sub": "tropical savanna · second only to the Amazon rainforest in Brazil"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Veredas. Wet, green places",
+     "data": {
+      "text": "Veredas",
+      "sub": "wet strips of the savanna, lined with buriti palms"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "In twenty twenty-five",
+     "data": {
+      "text": "Peruaçu Caves · UNESCO 2025",
+      "sub": "≈ 500 caves · people here for 12,000+ years"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "It is said to mean",
+     "data": {
+      "text": "Peruaçu",
+      "sub": "a name from the Xakriabá people: “big hole”"
+     }
+    }
+   ]
+  },
+  "tapir": {
+   "queries": [
+    "tapir",
+    "tapir walking",
+    "tapir water",
+    "tapir swimming",
+    "tapir eating",
+    "tapir forest",
+    "tapir mud",
+    "zebra",
+    "rhino",
+    "horse"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The South American tapir is",
+     "data": {
+      "text": "South American tapir",
+      "sub": "Tapirus terrestris · lowland tapir"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "weighs from about",
+     "data": {
+      "value": [
+       150,
+       320
+      ],
+      "unit": "kg",
+      "label": "adult weight",
+      "note": "up to 2.5 m long"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "closest living relatives",
+     "data": {
+      "text": "Closest relatives",
+      "sub": "horses, zebras, rhinos"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Tupi language",
+     "data": {
+      "text": "tapi'ira",
+      "sub": "Old Tupi, roughly “thick” — for its thick hide"
+     }
+    }
+   ]
+  },
+  "ancient": {
+   "queries": [
+    "ancient forest",
+    "river dawn",
+    "jungle mist",
+    "tapir",
+    "fossil"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "called tapiroids",
+     "data": {
+      "text": "Eocene",
+      "sub": "tapiroids · North America and Asia"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Modern tapirs first appeared",
+     "data": {
+      "text": "Mid-Miocene",
+      "sub": "the first modern tapirs · Europe"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Great American Interchange",
+     "data": {
+      "text": "Pleistocene",
+      "sub": "tapirs reach South America"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "In North America, tapirs died out",
+     "data": {
+      "text": "≈ 12,000 years ago",
+      "sub": "tapirs gone from North America"
+     }
+    }
+   ]
+  },
+  "gardener": {
+   "queries": [
+    "tapir eating",
+    "fruit forest floor",
+    "seeds",
+    "forest regrowth",
+    "tapir",
+    "rainforest",
+    "tapir walking"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "more than sixty-two thousand seeds",
+     "data": {
+      "value": 62330,
+      "group": true,
+      "label": "seeds dropped by tapirs",
+      "note": "one plot burned every year · < 1% damaged"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "as far as twelve miles",
+     "data": {
+      "text": "Up to 12 miles",
+      "sub": "≈ 19 km on foot"
+     }
+    }
+   ]
+  },
+  "white": {
+   "queries": [
+    "tapir",
+    "bushes",
+    "dry forest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "She is an adult female",
+     "data": {
+      "text": "Adult female",
+      "sub": "white: belly, lower sides, whole left hind leg"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "And her eyes are dark",
+     "data": {
+      "text": "Normal dark eyes",
+      "sub": "the key to the mystery"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Walking beside her was a calf",
+     "data": {
+      "text": "Her calf",
+      "sub": "ordinary baby stripes and spots"
+     }
+    }
+   ]
+  },
+  "three_whites": {
+   "queries": [
+    "white deer",
+    "albino",
+    "white animal",
+    "forest",
+    "tapir"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The first is albinism",
+     "data": {
+      "text": "1 · Albinism",
+      "sub": "no melanin at all"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The second is leucism",
+     "data": {
+      "text": "2 · Leucism",
+      "sub": "pigment lost, eyes stay dark"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "And the third is piebaldism",
+     "data": {
+      "text": "3 · Piebaldism",
+      "sub": "sharp, uneven patches · normal eyes"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Pale tapirs have been seen before",
+     "data": {
+      "text": "Before: leucistic tapirs",
+      "sub": "Ecuador, Colombia · an albino in Brazil's Atlantic Forest"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "first time a tapir with a pigmentation anomaly",
+     "data": {
+      "text": "First in the Cerrado",
+      "sub": "Pinho et al., Biota Neotropica, 2026"
+     }
+    }
+   ]
+  },
+  "pied": {
+   "queries": [
+    "magpie",
+    "piebald horse",
+    "holstein cow",
+    "spotted horse",
+    "cows meadow",
+    "deer",
+    "fox"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "called the neural crest",
+     "data": {
+      "text": "Neural crest",
+      "sub": "where color cells start in the embryo"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "If some of them never arrive",
+     "data": {
+      "text": "No color cells",
+      "sub": "→ no pigment → white hair"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Now, the list has a tapir",
+     "data": {
+      "text": "Piebald in South America",
+      "sub": "deer · collared peccaries · pampas foxes · now a tapir"
+     }
+    }
+   ]
+  },
+  "danger": {
+   "queries": [
+    "tapir night",
+    "night forest",
+    "tapir",
+    "tapir calf",
+    "savanna dusk"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Fernando Pinho",
+     "data": {
+      "text": "Fernando Pinho",
+      "sub": "Instituto Biotrópicos"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "A pregnancy lasts",
+     "data": {
+      "value": 13,
+      "unit": "months",
+      "label": "pregnancy",
+      "note": "usually 1 calf every ≈ 2 years"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "she was seen again",
+     "data": {
+      "text": "Still there",
+      "sub": "seen again two years after the first pictures"
+     }
+    }
+   ]
+  },
+  "worry": {
+   "queries": [
+    "savanna",
+    "palm trees",
+    "river",
+    "drought dry river",
+    "grassland",
+    "tapir",
+    "wetland"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "most likely a rare, random event",
+     "data": {
+      "text": "Most likely random",
+      "sub": "genetic studies needed"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "black maned wolf",
+     "data": {
+      "text": "Rare colors here: 2",
+      "sub": "black maned wolf (2017) · piebald tapir (2024)"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Healthy tapirs need connected land",
+     "data": {
+      "text": "Connected land",
+      "sub": "so tapirs can meet other tapirs"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "palm trees sunset",
+    "tapir",
+    "savanna sunset",
+    "river dusk",
+    "night sky"
+   ],
+   "overlays": [
+    {
+     "template": "title-card",
+     "cue": "She is a piebald tapir",
+     "data": {
+      "title": "The piebald tapir",
+      "subtitle": "Veredas do Peruaçu · Minas Gerais"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook-02": {
+   "type": "image",
+   "asset_id": "piebald_night",
+   "motion": "push-in",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "hook_question-02": {
+   "type": "image",
+   "asset_id": "piebald_calf_mother",
+   "motion": "pan-left",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "camera-05": {
+   "type": "external-image",
+   "source": "commons:File:Lowland tapir (Tapirus terrestris) at the Rio Doce state park 001.png",
+   "motion": "push-in",
+   "caption": "An ordinary lowland tapir · Rio Doce State Park, Brazil"
+  },
+  "camera-06": {
+   "type": "image",
+   "asset_id": "camera_map",
+   "motion": "none",
+   "label": "STUDY MAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "park-03": {
+   "type": "external-image",
+   "source": "commons:File:Mountain landscape of Chapada dos Veadeiros – 2.jpg",
+   "motion": "pan-right",
+   "caption": "Cerrado · Chapada dos Veadeiros, Goiás"
+  },
+  "park-05": {
+   "type": "external-image",
+   "source": "commons:File:Grande Sertao Veredas 1.jpg",
+   "motion": "push-in",
+   "caption": "A vereda with buriti palms · Grande Sertão Veredas NP, Minas Gerais"
+  },
+  "park-04": {
+   "type": "external-image",
+   "source": "commons:File:Grande Sertao Veredas 2.jpg",
+   "motion": "pan-left"
+  },
+  "park-07": {
+   "type": "external-image",
+   "source": "commons:File:Travessia do rio Peruaçu na Gruta do Janelão.jpg",
+   "motion": "push-in",
+   "caption": "Peruaçu River inside the Janelão cave"
+  },
+  "park-08": {
+   "type": "external-image",
+   "source": "commons:File:Parque Nacional Cavernas do Peruacu Ascastilho 4.jpg",
+   "motion": "push-in"
+  },
+  "tapir-02": {
+   "type": "external-image",
+   "source": "commons:File:036 South American tapir in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+   "motion": "push-in",
+   "caption": "South American tapir · Encontro das Águas State Park, Brazil"
+  },
+  "tapir-06": {
+   "type": "external-image",
+   "source": "commons:File:South American tapir (Tapirus terrestris) swimming Cristalino.jpg",
+   "motion": "pan-right",
+   "caption": "Swimming tapir · Cristalino, Brazil"
+  },
+  "tapir-07": {
+   "type": "external-image",
+   "source": "commons:File:Lowland Tapir (Tapirus terrestris) male (27546923604).jpg",
+   "motion": "push-in",
+   "caption": "Lowland tapir"
+  },
+  "ancient-01": {
+   "type": "external-image",
+   "source": "commons:File:File-Plesiocolipirus hancocki,-\"before tapir\" - skull & jaw,-Hancock Mammal Quarry, 40 Ma (cd0aaa22-ace5-478a-9ee3-7e807a098fa6).jpg",
+   "motion": "push-in",
+   "caption": "Plesiocolipirus, an early tapir relative · fossil skull, ≈ 40 million years old"
+  },
+  "ancient-02": {
+   "type": "video",
+   "source": "veo:eocene_tapiroid",
+   "veo": {
+    "prompt": "A misty subtropical forest about 45 million years ago: a small primitive tapir-like mammal with a short snout, slender legs and a plain brown coat walks slowly between ferns and broad-leaved trees near a swamp, soft morning light, no people, no text, no logos, documentary nature film style, slow push-in",
+    "seconds": 7
+   }
+  },
+  "ancient-04": {
+   "type": "video",
+   "source": "veo:ice_age_tapir",
+   "veo": {
+    "prompt": "Ice Age South America: a lowland tapir with a short trunk and a plain dark brown coat wades across a wide shallow river at dawn, grassy savanna and scattered palm trees on the far bank, mist over the water, no people, no text, no logos, documentary nature film style, slow pan",
+    "seconds": 7
+   }
+  },
+  "ancient-07": {
+   "type": "external-image",
+   "source": "commons:File:Gruta do Janelão.JPG",
+   "motion": "pull-out",
+   "caption": "Janelão cave · Peruaçu valley"
+  },
+  "gardener-02": {
+   "type": "external-image",
+   "source": "commons:File:Fruto de aguaje (Mauritia flexuosa).jpg",
+   "motion": "push-in",
+   "caption": "Buriti palm fruits"
+  },
+  "white-01": {
+   "type": "image",
+   "asset_id": "piebald_calf_mother",
+   "motion": "pan-right",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "white-02": {
+   "type": "image",
+   "asset_id": "piebald_night",
+   "motion": "push-in",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "white-03": {
+   "type": "image",
+   "asset_id": "piebald_face",
+   "motion": "pan-left",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "white-04": {
+   "type": "image",
+   "asset_id": "piebald_face",
+   "motion": "push-in",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "white-05": {
+   "type": "image",
+   "asset_id": "piebald_calf",
+   "motion": "pan-left",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "white-06": {
+   "type": "image",
+   "asset_id": "piebald_calf_mother",
+   "motion": "push-in",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "three_whites-05": {
+   "type": "image",
+   "asset_id": "piebald_night",
+   "motion": "pull-out",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "pied-06": {
+   "type": "external-image",
+   "source": "commons:File:Eurasian magpie (10860).jpg",
+   "motion": "push-in",
+   "caption": "Eurasian magpie"
+  },
+  "pied-07": {
+   "type": "external-image",
+   "source": "commons:File:Piebald horse in the Cotswolds.jpg",
+   "motion": "push-in",
+   "caption": "Piebald horse · England"
+  },
+  "pied-08": {
+   "type": "external-image",
+   "source": "commons:File:069 Collared peccary in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+   "motion": "push-in",
+   "caption": "Collared peccary · Brazil (ordinary color)"
+  },
+  "pied-09": {
+   "type": "image",
+   "asset_id": "piebald_calf_mother",
+   "motion": "pull-out",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "danger-04": {
+   "type": "image",
+   "asset_id": "piebald_calf_mother",
+   "motion": "pan-left",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "danger-05": {
+   "type": "external-image",
+   "source": "commons:File:Tapirus terrestris - ....Christopher Borges.... - 356637817.jpeg",
+   "motion": "push-in",
+   "caption": "A lowland tapir calf · Brazil"
+  },
+  "danger-07": {
+   "type": "image",
+   "asset_id": "piebald_face",
+   "motion": "pull-out",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "worry-07": {
+   "type": "external-image",
+   "source": "commons:File:Lobo Guará andando.jpg",
+   "motion": "push-in",
+   "caption": "Maned wolf (ordinary color)"
+  },
+  "finale-03": {
+   "type": "image",
+   "asset_id": "piebald_night",
+   "motion": "pull-out",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "finale-05": {
+   "type": "image",
+   "asset_id": "piebald_calf",
+   "motion": "push-in",
+   "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  }
+ }
+}
