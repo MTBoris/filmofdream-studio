@@ -1,0 +1,962 @@
+{
+ "tapir: равнинный тапир в природе": {
+  "query": "Tapirus terrestris",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "tapir: детёныш тапира (пятна и полосы)": {
+  "query": "Tapirus terrestris calf",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "park: вереды с пальмами бурити": {
+  "query": "vereda buriti",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "park: пальма бурити": {
+  "query": "Mauritia flexuosa",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "park: Серрадо": {
+  "query": "Cerrado Minas Gerais",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "park: пещеры Перуасу (вход Жанелан)": {
+  "query": "Gruta do Janelão",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "park: наскальные рисунки Перуасу": {
+  "query": "Peruaçu rock art",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "park: долина / каньон Перуасу": {
+  "query": "Parque Nacional Cavernas do Peruaçu",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "ancient: ископаемый тапироид (скелет/реконструкция в музее)": {
+  "query": "Heptodon fossil",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "ancient: череп/скелет тапира в музее": {
+  "query": "Tapirus skeleton",
+  "candidates": [
+   {
+    "source": "commons:File:Tapirus veroensis AMNH.jpg",
+    "title": "Tapirus veroensis AMNH",
+    "author": "Jonathan Chen",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tapirus_veroensis_AMNH.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tapirus_veroensis_AMNH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 2120,
+    "height": 1538,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tapirus_veroensis_AMNH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Tapirus veroensis|Self-published work|Mammal fossils in the American Museum of Natural History",
+    "description": "Tapirus veroensi skeleton (AMNH 39406) on display at the American Museum of Natural History.",
+    "credit": "«Tapirus veroensis AMNH» — Jonathan Chen, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tapirus_veroensis_AMNH.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Tapirus polkensis.jpg",
+    "title": "Tapirus polkensis",
+    "author": "Zilantophis",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tapirus_polkensis.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Tapirus_polkensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 2079,
+    "height": 2772,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/12/Tapirus_polkensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Self-published work|Tapirus skeletons|Ambiguous location in EXIF",
+    "description": "Fossil replicas on display at the Gray Fossil Site & Museum, including Tapirus polkensis.",
+    "credit": "«Tapirus polkensis» — Zilantophis, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tapirus_polkensis.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Tapirus wabbi fossil.jpg",
+    "title": "Tapirus wabbi fossil",
+    "author": "Lokolauti9",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tapirus_wabbi_fossil.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Tapirus_wabbi_fossil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1318,
+    "height": 1080,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/32/Tapirus_wabbi_fossil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Artiodactyla fossils|Self-published work|Tapirus skeletons",
+    "description": "Fósil de T. wabbi en el Museo de Florida",
+    "credit": "«Tapirus wabbi fossil» — Lokolauti9, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tapirus_wabbi_fossil.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Tapirus (Megatapirus) augustus skull compared to Tapirus veroensis.jpg",
+    "title": "Tapirus (Megatapirus) augustus skull compared to Tapirus veroensis",
+    "author": "Bloopityboop",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tapirus_(Megatapirus)_augustus_skull_compared_to_Tapirus_veroensis.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Tapirus_%28Megatapirus%29_augustus_skull_compared_to_Tapirus_veroensis.jpg/1920px-Tapirus_%28Megatapirus%29_augustus_skull_compared_to_Tapirus_veroensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3024,
+    "height": 4032,
+    "mime": "image/jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Tapirus_%28Megatapirus%29_augustus_skull_compared_to_Tapirus_veroensis.jpg/1920px-Tapirus_%28Megatapirus%29_augustus_skull_compared_to_Tapirus_veroensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Tapirus veroensis|Tapirus augustus|Self-published work|Fossils in the American Museum of Natural History",
+    "description": "The T. augustus skull is AMNH 18748, collected in Wanxian, Sichuan, China, in 1922-1923 by W. Granger. The T. veroensis skeleton was labelled as T. excelsus (a synonym).",
+    "credit": "«Tapirus (Megatapirus) augustus skull compared to Tapirus veroensis» — Bloopityboop, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tapirus_(Megatapirus)_augustus_skull_compared_to_Tapirus_veroensis.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Tapirus americanus - skelet - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ22000277.tif",
+    "title": "Tapirus americanus - skelet - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ22000277",
+    "author": "Iconographia Zoologica",
+    "license": "Public domain",
+    "license_code": "pd",
+    "page": "https://commons.wikimedia.org/wiki/File:Tapirus_americanus_-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000277.tif",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tapirus_americanus_-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000277.tif/lossy-page1-3840px-Tapirus_americanus_-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000277.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5447,
+    "height": 3789,
+    "mime": "image/tiff",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tapirus_americanus_-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000277.tif/lossy-page1-3840px-Tapirus_americanus_-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000277.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Files with no machine-readable author|PD-old-70-expired|Artworks without Wikidata item|PD-Art (PD-old-70-expired)|Artworks with known accession number|CC-PD-Mark|Tapirus terrestris (illustrations)|Images from the Special Collections of the University of Amsterdam|GWToolset Batch Upload|Tapirus terrestris anatomy|Tapirus skeletons|Tapirus in Iconographia Zoologica",
+    "description": "Tapirus americanus - skelet",
+    "credit": "«Tapirus americanus - skelet - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ22000277» — Iconographia Zoologica, Public domain, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tapirus_americanus_-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000277.tif",
+    "problems": []
+   },
+   {
+    "source": "commons:File:South American Tapir skeleton at MAV-USP.jpg",
+    "title": "South American Tapir skeleton at MAV-USP",
+    "author": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:South_American_Tapir_skeleton_at_MAV-USP.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/South_American_Tapir_skeleton_at_MAV-USP.jpg/3840px-South_American_Tapir_skeleton_at_MAV-USP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3872,
+    "height": 2592,
+    "mime": "image/jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/South_American_Tapir_skeleton_at_MAV-USP.jpg/3840px-South_American_Tapir_skeleton_at_MAV-USP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "All files by NeuroMat|NeuroMat's partnership with Museum of Veterinary Anatomy FMVZ USP|Items with VRTS permission confirmed|Tapirus terrestris anatomy|Tapirus skeletons|Mammal skeletons at the Museum of Veterinary Anatomy FMVZ USP",
+    "description": "South American Tapir skeleton. “Tapirus terrestris . Specimen of South American Tapir skeleton prepared by the bone maceration technique and on display at the Museum of Veterinary Anatomy, FMVZ USP.",
+    "credit": "«South American Tapir skeleton at MAV-USP» — Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:South_American_Tapir_skeleton_at_MAV-USP.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Tapirus spec. - skelet - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ22000301.tif",
+    "title": "Tapirus spec. - skelet - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ22000301",
+    "author": "Iconographia Zoologica",
+    "license": "Public domain",
+    "license_code": "pd",
+    "page": "https://commons.wikimedia.org/wiki/File:Tapirus_spec._-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000301.tif",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Tapirus_spec._-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000301.tif/lossy-page1-1920px-Tapirus_spec._-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000301.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2539,
+    "height": 3198,
+    "mime": "image/tiff",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Tapirus_spec._-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000301.tif/lossy-page1-1920px-Tapirus_spec._-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000301.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Files with no machine-readable author|PD-old-70-expired|Artworks without Wikidata item|PD-Art (PD-old-70-expired)|Artworks with known accession number|CC-PD-Mark|Images from the Special Collections of the University of Amsterdam|GWToolset Batch Upload|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|Tapiridae illustrations|Tapirus skeletons|Tapirus in Iconographia Zoologica",
+    "description": "Tapirus spec. - skelet",
+    "credit": "«Tapirus spec. - skelet - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ22000301» — Iconographia Zoologica, Public domain, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tapirus_spec._-_skelet_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22000301.tif",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Gray Fossil Site & Museum Exhibits.jpg",
+    "title": "Gray Fossil Site & Museum Exhibits",
+    "author": "Zilantophis",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gray_Fossil_Site_%26_Museum_Exhibits.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Gray_Fossil_Site_%26_Museum_Exhibits.jpg/3840px-Gray_Fossil_Site_%26_Museum_Exhibits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4032,
+    "height": 3024,
+    "mime": "image/jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Gray_Fossil_Site_%26_Museum_Exhibits.jpg/3840px-Gray_Fossil_Site_%26_Museum_Exhibits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Gray Fossil Site|Self-published work|Unidentified Alligator|Skeletons in museums|Teleoceras skeletal mounts|Tapirus skeletons|Ambiguous location in EXIF",
+    "description": "Fossil replicas on display at the Gray Fossil Site & Museum, including two tapirs (Tapirus polkensis, middle and right), an alligator (far left), and one rhinoceros (Teleoceras aepysoma, back left).",
+    "credit": "«Gray Fossil Site & Museum Exhibits» — Zilantophis, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gray_Fossil_Site_%26_Museum_Exhibits.jpg",
+    "problems": []
+   }
+  ],
+  "refused": [
+   {
+    "source": "commons:File:TapirSkelLyd2.png",
+    "why": [
+     "too small: 985 px"
+    ]
+   },
+   {
+    "source": "commons:File:Squelettes nb.JPG",
+    "why": [
+     "licence not allowed: FAL"
+    ]
+   },
+   {
+    "source": "commons:File:Annales du Muséum d'histoire naturelle (1804) (18223161989).jpg",
+    "why": [
+     "licence not allowed: No restrictions"
+    ]
+   },
+   {
+    "source": "commons:File:On the anatomy of vertebrates (electronic resource) (1866) (14568653688).jpg",
+    "why": [
+     "licence not allowed: No restrictions"
+    ]
+   }
+  ],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "gardener: помёт/следы тапира, семена": {
+  "query": "tapir tracks",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "three_whites: лейкистический/белый олень или другой зверь": {
+  "query": "leucistic deer",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "pied: сорока": {
+  "query": "Pica pica",
+  "candidates": [
+   {
+    "source": "commons:File:Pica pica pica MHNT.ZOO.2010.11.169.1.jpg",
+    "title": "Pica pica pica MHNT.ZOO.2010.11.169.1",
+    "author": "Roger Culos",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pica_pica_pica_MHNT.ZOO.2010.11.169.1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Pica_pica_pica_MHNT.ZOO.2010.11.169.1.jpg/3840px-Pica_pica_pica_MHNT.ZOO.2010.11.169.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4252,
+    "height": 2835,
+    "mime": "image/jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Pica_pica_pica_MHNT.ZOO.2010.11.169.1.jpg/3840px-Pica_pica_pica_MHNT.ZOO.2010.11.169.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Birds of France|Self-published work|Supported by Projet Phoebus|Media supported by Wikimedia France|Pica pica eggs|Files with coordinates missing SDC location of creation|Bird eggs on black background|Passeriformes eggs of the Muséum de Toulouse|Images by Ercé Ornithology",
+    "description": "Eggs of Eurasian magpie ; collection of Jacques Perrin de Brichambaut.",
+    "credit": "«Pica pica pica MHNT.ZOO.2010.11.169.1» — Roger Culos, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pica_pica_pica_MHNT.ZOO.2010.11.169.1.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Eurasian magpie 2024 03 03 02.jpg",
+    "title": "Eurasian magpie 2024 03 03 02",
+    "author": "Alexis Lours",
+    "license": "CC BY 4.0",
+    "license_code": "cc-by-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_2024_03_03_02.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Eurasian_magpie_2024_03_03_02.jpg/3840px-Eurasian_magpie_2024_03_03_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6960,
+    "height": 4640,
+    "mime": "image/jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Eurasian_magpie_2024_03_03_02.jpg/3840px-Eurasian_magpie_2024_03_03_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Self-published work|Featured pictures of Hauts-de-Seine|Pica pica in Hauts-de-Seine|Photos by Alexis Lours|Featured photos by Alexis Lours|QI photos by Alexis Lours|Files with coordinates missing SDC location of creation (48° N, 2° E)",
+    "description": "An Eurasian magpie ( Pica pica ) in Gennevilliers, France.",
+    "credit": "«Eurasian magpie 2024 03 03 02» — Alexis Lours, CC BY 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Eurasian_magpie_2024_03_03_02.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Madagascar magpie-robin (Copsychus albospecularis pica) female.jpg",
+    "title": "Madagascar magpie-robin (Copsychus albospecularis pica) female",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madagascar_magpie-robin_(Copsychus_albospecularis_pica)_female.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Madagascar_magpie-robin_%28Copsychus_albospecularis_pica%29_female.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 3622,
+    "height": 2415,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Madagascar_magpie-robin_%28Copsychus_albospecularis_pica%29_female.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Copsychus albospecularis|Images with annotations|Featured pictures of Madagascar|Photographs by Charlesjsharp|Self-published work|Featured pictures on Wikipedia, English|Commons featured desktop backgrounds|Featured pictures by Charlesjsharp|Featured pictures on Wikipedia, Persian|Featured pictures of Muscicapidae|Passeriformes of Madagascar|Files with coordinates missing SDC location of creation|Featured pictures by Charlesjsharp/Madagascar|Madagascar photographs taken on 2018-12-01|Aves in left lateral aspect|Birds in December 2018|Featured pictures of birds by Charlesjsharp|Featured pictures on English Wikipedia by Charlesjsharp",
+    "description": "Madagascar magpie-robin ( Copsychus albospecularis pica ) female, Montagne d’Ambre National Park, Madagascar",
+    "credit": "«Madagascar magpie-robin (Copsychus albospecularis pica) female» — Charles J. Sharp, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Madagascar_magpie-robin_(Copsychus_albospecularis_pica)_female.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Cittarium pica 01.JPG",
+    "title": "Cittarium pica 01",
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "license_code": "cc-by-sa-3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cittarium_pica_01.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Cittarium_pica_01.JPG/3840px-Cittarium_pica_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6000,
+    "height": 3657,
+    "mime": "image/jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Cittarium_pica_01.JPG/3840px-Cittarium_pica_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Cittarium pica|GFDL|Taken with Canon EOS 500D|License migration redundant|Self-published work|Focus stacking images of Mollusca",
+    "description": "West Indian Top Shell; Diameter 5.0 cm; Originating from the Caribbean; Shell of own collection, therefore not geocoded.",
+    "credit": "«Cittarium pica 01» — H. Zell, CC BY-SA 3.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Cittarium_pica_01.JPG",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Eurasian magpie (Pica pica).jpg",
+    "title": "Eurasian magpie (Pica pica)",
+    "author": "Alexis Lours",
+    "license": "CC BY 4.0",
+    "license_code": "cc-by-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_(Pica_pica).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Eurasian_magpie_%28Pica_pica%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 2432,
+    "height": 3648,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Eurasian_magpie_%28Pica_pica%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Self-published work|Pica pica in Val-d'Oise|Photos by Alexis Lours|QI photos by Alexis Lours|Île-de-France photographs taken on 2021-11-27|Files with coordinates missing SDC location of creation (49° N, 2° E)|Nature of Bouffémont|Photos of Pica pica by Alexis Lours",
+    "description": "Eurasian magpie ( Pica pica ) on a rock after rain. Showing iridescence of the tail feathers. Picture taken in Bouffémont, France.",
+    "credit": "«Eurasian magpie (Pica pica)» — Alexis Lours, CC BY 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Eurasian_magpie_(Pica_pica).jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Pica pica mauritanica MHNT.ZOO.2010.11.169.9.jpg",
+    "title": "Pica pica mauritanica MHNT.ZOO.2010.11.169.9",
+    "author": "Roger Culos",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pica_pica_mauritanica_MHNT.ZOO.2010.11.169.9.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pica_pica_mauritanica_MHNT.ZOO.2010.11.169.9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 3780,
+    "height": 2362,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pica_pica_mauritanica_MHNT.ZOO.2010.11.169.9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Pica mauritanica|Self-published work|Supported by Projet Phoebus|Media supported by Wikimedia France|Files with coordinates missing SDC location of creation|Bird eggs on black background|Passeriformes eggs of the Muséum de Toulouse|Images by Ercé Ornithology",
+    "description": "Egg of Eurasian magpie ; collection of Jacques Perrin de Brichambaut.",
+    "credit": "«Pica pica mauritanica MHNT.ZOO.2010.11.169.9» — Roger Culos, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pica_pica_mauritanica_MHNT.ZOO.2010.11.169.9.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Urraca (Pica pica), Almuradiel, Ciudad Real, España, 2021-12-19, DD 12.jpg",
+    "title": "Urraca (Pica pica), Almuradiel, Ciudad Real, España, 2021-12-19, DD 12",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Urraca_(Pica_pica),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_12.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_12.jpg/3840px-Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 7311,
+    "height": 3291,
+    "mime": "image/jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_12.jpg/3840px-Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Pica pica melanotos|Taken with Canon EOS 5DS R|Self-published work|Birds of Castile-La Mancha|Images of Spain by User:Poco a poco|Images by User:Poco a poco|Spain photographs taken on 2021-12-19|Images by User:Poco a poco taken in 2021",
+    "description": "Eurasian magpie ( Pica pica ), Almuradiel, Ciudad Real, Spain.",
+    "credit": "«Urraca (Pica pica), Almuradiel, Ciudad Real, España, 2021-12-19, DD 12» — Diego Delso, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Urraca_(Pica_pica),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_12.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Urraca (Pica pica), Almuradiel, Ciudad Real, España, 2021-12-19, DD 17.jpg",
+    "title": "Urraca (Pica pica), Almuradiel, Ciudad Real, España, 2021-12-19, DD 17",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Urraca_(Pica_pica),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_17.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_17.jpg/3840px-Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4393,
+    "height": 4393,
+    "mime": "image/jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_17.jpg/3840px-Urraca_%28Pica_pica%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Pica pica melanotos|Taken with Canon EOS 5DS R|Self-published work|Birds of Castile-La Mancha|Images of Spain by User:Poco a poco|Images by User:Poco a poco|Spain photographs taken on 2021-12-19|Images by User:Poco a poco taken in 2021",
+    "description": "Eurasian magpie ( Pica pica ), Almuradiel, Ciudad Real, Spain.",
+    "credit": "«Urraca (Pica pica), Almuradiel, Ciudad Real, España, 2021-12-19, DD 17» — Diego Delso, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Urraca_(Pica_pica),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_17.jpg",
+    "problems": []
+   },
+   {
+    "source": "nasa:KSC-20161117-PH_KLS02_0025",
+    "title": "GOES-R Science Briefing",
+    "author": "NASA/Kim Shiflett",
+    "license": "Public domain (NASA)",
+    "page": "https://images.nasa.gov/details/KSC-20161117-PH_KLS02_0025",
+    "thumb": "https://images-assets.nasa.gov/image/KSC-20161117-PH_KLS02_0025/KSC-20161117-PH_KLS02_0025~medium.jpg",
+    "description": "In the Kennedy Space Center's Press Site auditorium, Joseph A. Pica, director of the National Weather Service Office of Observations, speaks to the media during a mission briefing on the Geostationary Operational Environmental Satellite (GOES-R). GOES-R is the first satellite in a series of next-generation GOES satellites for NOAA, the National Oceanographic and Atmospheric Administration. It will",
+    "keywords": "GOES-R, Weather, NOAA, Launch Services Program, Atlas V, United Launch Alliance",
+    "credit": "«GOES-R Science Briefing» — NASA/Kim Shiflett, public domain, NASA Image Library: https://images.nasa.gov/details/KSC-20161117-PH_KLS02_0025",
+    "problems": []
+   },
+   {
+    "source": "nasa:VAFB-20171112-PH_KLS02_0006",
+    "title": "Delta II JPSS-1 Mission Science Briefing",
+    "author": "NASA/ Kim Shiflett",
+    "license": "Public domain (NASA)",
+    "page": "https://images.nasa.gov/details/VAFB-20171112-PH_KLS02_0006",
+    "thumb": "https://images-assets.nasa.gov/image/VAFB-20171112-PH_KLS02_0006/VAFB-20171112-PH_KLS02_0006~medium.jpg",
+    "description": "At Vandenberg Air Force Base in California, Joe Pica, director of NOAA’s National Weather Service Office of Observations, speaks to members of the media during a briefing focused on research planned for the Joint Polar Satellite System-1, or JPSS-1. Built by Ball Aerospace and Technologies Corp. of Boulder, Colorado, JPSS is the first in a series four next-generation environmental satellites in a ",
+    "keywords": "Joint Polar Satellite System-1, JPSS-1, Delta II, Launch Services Program, United Launch Alliance, Vandenberg AFB",
+    "credit": "«Delta II JPSS-1 Mission Science Briefing» — NASA/ Kim Shiflett, public domain, NASA Image Library: https://images.nasa.gov/details/VAFB-20171112-PH_KLS02_0006",
+    "problems": []
+   },
+   {
+    "source": "nasa:VAFB-20171112-PH_KLS02_0013",
+    "title": "Delta II JPSS-1 Mission Science Briefing",
+    "author": "NASA/ Kim Shiflett",
+    "license": "Public domain (NASA)",
+    "page": "https://images.nasa.gov/details/VAFB-20171112-PH_KLS02_0013",
+    "thumb": "https://images-assets.nasa.gov/image/VAFB-20171112-PH_KLS02_0013/VAFB-20171112-PH_KLS02_0013~medium.jpg",
+    "description": "At Vandenberg Air Force Base in California, Joe Pica, director of NOAA’s National Weather Service Office of Observations, speaks to members of the media during a briefing focused on research planned for the Joint Polar Satellite System-1, or JPSS-1. Built by Ball Aerospace and Technologies Corp. of Boulder, Colorado, JPSS is the first in a series four next-generation environmental satellites in a ",
+    "keywords": "Joint Polar Satellite System-1, JPSS-1, Delta II, Launch Services Program, United Launch Alliance, Vandenberg AFB",
+    "credit": "«Delta II JPSS-1 Mission Science Briefing» — NASA/ Kim Shiflett, public domain, NASA Image Library: https://images.nasa.gov/details/VAFB-20171112-PH_KLS02_0013",
+    "problems": []
+   },
+   {
+    "source": "nasa:KSC-20161117-PH_KLS02_0097",
+    "title": "GOES-R Science Briefing",
+    "author": "NASA/Kim Shiflett",
+    "license": "Public domain (NASA)",
+    "page": "https://images.nasa.gov/details/KSC-20161117-PH_KLS02_0097",
+    "thumb": "https://images-assets.nasa.gov/image/KSC-20161117-PH_KLS02_0097/KSC-20161117-PH_KLS02_0097~medium.jpg",
+    "description": "In the Kennedy Space Center's Press Site auditorium, members of the media participate in a mission briefing on the Geostationary Operational Environmental Satellite (GOES-R). Briefing participants included Steven Goodman, NOAA's GOES-R program scientist, and Joseph A. Pica, director of the National Weather Service Office of Observations. GOES-R is the first satellite in a series of next-generation",
+    "keywords": "GOES-R, Weather, NOAA, Launch Services Program, Atlas V, United Launch Alliance",
+    "credit": "«GOES-R Science Briefing» — NASA/Kim Shiflett, public domain, NASA Image Library: https://images.nasa.gov/details/KSC-20161117-PH_KLS02_0097",
+    "problems": []
+   },
+   {
+    "source": "nasa:KSC-20161117-PH_KLS02_0079",
+    "title": "GOES-R Science Briefing",
+    "author": "NASA/Kim Shiflett",
+    "license": "Public domain (NASA)",
+    "page": "https://images.nasa.gov/details/KSC-20161117-PH_KLS02_0079",
+    "thumb": "https://images-assets.nasa.gov/image/KSC-20161117-PH_KLS02_0079/KSC-20161117-PH_KLS02_0079~medium.jpg",
+    "description": "In the Kennedy Space Center's Press Site auditorium, members of the media participate in a mission briefing on the Geostationary Operational Environmental Satellite (GOES-R). Briefing participants from left are: Steven Goodman, NOAA's GOES-R program scientist; Joseph A. Pica, director of the National Weather Service Office of Observations; and Sandra Cauffman, deputy director of NASA's Earth Scien",
+    "keywords": "GOES-R, Weather, NOAA, Launch Services Program, Atlas V, United Launch Alliance",
+    "credit": "«GOES-R Science Briefing» — NASA/Kim Shiflett, public domain, NASA Image Library: https://images.nasa.gov/details/KSC-20161117-PH_KLS02_0079",
+    "problems": []
+   },
+   {
+    "source": "nasa:KSC-20180228-PH_KLS01_0110",
+    "title": "GOES-S NASA Social",
+    "author": "NASA/Kim Shiflett",
+    "license": "Public domain (NASA)",
+    "page": "https://images.nasa.gov/details/KSC-20180228-PH_KLS01_0110",
+    "thumb": "https://images-assets.nasa.gov/image/KSC-20180228-PH_KLS01_0110/KSC-20180228-PH_KLS01_0110~medium.jpg",
+    "description": "Joe Pica, director of the Office of Observations for the National Oceanic and Atmospheric Administration's, or NOAA’s, National Weather Service, speaks to members of social media in the Kennedy Space Center’s Press Site auditorium. The briefing focused on the Geostationary Operational Environmental Satellite, or GOES-S, the second spacecraft in a series of next-generation NOAA weather satellites. ",
+    "keywords": "GOES-S, Geostationary Operational Environmental Satellite, NOAA, National Oceanic and Atmospheric Administration, NASA, GSFC, Goddard Space Flight Center, LSP, Launch Services Program, KSC, Kennedy Space Center, ULA, United Launch Alliance, Atlas V-541, SLC-41, CCAFS, Cape Canaveral Air Force Station, Astrotech, Astrotech Space Operations, Lockheed Martin, Harris Corporation, ABI, Advanced Baseline Imager, SEISS, Space Environment In-Situ Suite, Magnetometer, GLM, Geostationary Lightning Mapper, EXIS, Extreme Ultraviolet and X-ray Irradiance Sensors, SUVI, Solar Ultraviolet Imager",
+    "credit": "«GOES-S NASA Social» — NASA/Kim Shiflett, public domain, NASA Image Library: https://images.nasa.gov/details/KSC-20180228-PH_KLS01_0110",
+    "problems": []
+   },
+   {
+    "source": "nasa:KSC-20161117-PH_KLS02_0061",
+    "title": "GOES-R Science Briefing",
+    "author": "NASA/Kim Shiflett",
+    "license": "Public domain (NASA)",
+    "page": "https://images.nasa.gov/details/KSC-20161117-PH_KLS02_0061",
+    "thumb": "https://images-assets.nasa.gov/image/KSC-20161117-PH_KLS02_0061/KSC-20161117-PH_KLS02_0061~medium.jpg",
+    "description": "In the Kennedy Space Center's Press Site auditorium, members of the media participate in a mission briefing on the Geostationary Operational Environmental Satellite (GOES-R). Briefing participants from left are: Steven Goodman, NOAA's GOES-R program scientist; Joseph A. Pica, director of the National Weather Service Office of Observations; Sandra Cauffman, deputy director of NASA's Earth Science D",
+    "keywords": "GOES-R, Weather, NOAA, Launch Services Program, Atlas V, United Launch Alliance",
+    "credit": "«GOES-R Science Briefing» — NASA/Kim Shiflett, public domain, NASA Image Library: https://images.nasa.gov/details/KSC-20161117-PH_KLS02_0061",
+    "problems": []
+   },
+   {
+    "source": "nasa:KSC-20161117-PH_KLS02_0008",
+    "title": "GOES-R Science Briefing",
+    "author": "NASA/Kim Shiflett",
+    "license": "Public domain (NASA)",
+    "page": "https://images.nasa.gov/details/KSC-20161117-PH_KLS02_0008",
+    "thumb": "https://images-assets.nasa.gov/image/KSC-20161117-PH_KLS02_0008/KSC-20161117-PH_KLS02_0008~medium.jpg",
+    "description": "In the Kennedy Space Center's Press Site auditorium, members of the media participate in a mission briefing on the Geostationary Operational Environmental Satellite (GOES-R). Briefing participants from left are: Sean Potter of NASA Communications; Steven Goodman, NOAA's GOES-R program scientist; Joseph A. Pica, director of the National Weather Service Office of Observations; Sandra Cauffman, deput",
+    "keywords": "GOES-R, Weather, NOAA, Launch Services Program, Atlas V, United Launch Alliance",
+    "credit": "«GOES-R Science Briefing» — NASA/Kim Shiflett, public domain, NASA Image Library: https://images.nasa.gov/details/KSC-20161117-PH_KLS02_0008",
+    "problems": []
+   }
+  ],
+  "refused": [
+   {
+    "source": "commons:File:P. pica, Krefeld (DE) -- 2023 -- 0653.jpg",
+    "why": [
+     "licence not allowed: FAL"
+    ]
+   }
+  ],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "pied: пегая лошадь": {
+  "query": "piebald horse",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "pied: голштинская корова": {
+  "query": "Holstein cow",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "pied: ошейниковый пекари": {
+  "query": "Dicotyles tajacu",
+  "candidates": [
+   {
+    "source": "commons:File:Baquiro de Collar (Dicotyles tajacu).jpg",
+    "title": "Baquiro de Collar (Dicotyles tajacu)",
+    "author": "Faunaram",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baquiro_de_Collar_(Dicotyles_tajacu).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Baquiro_de_Collar_%28Dicotyles_tajacu%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1657,
+    "height": 2563,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Baquiro_de_Collar_%28Dicotyles_tajacu%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Self-published work|Zoológico de Paraguaná|Pecari tajacu in zoos",
+    "description": "Dicotyles tajacu in Paraguana's Zoo, Venezuela",
+    "credit": "«Baquiro de Collar (Dicotyles tajacu)» — Faunaram, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Baquiro_de_Collar_(Dicotyles_tajacu).jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Reproducción en cautiverio de Dicotyles tajacu en Zoológico de Paraguaná.jpg",
+    "title": "Reproducción en cautiverio de Dicotyles tajacu en Zoológico de Paraguaná",
+    "author": "Faunaram",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reproducci%C3%B3n_en_cautiverio_de_Dicotyles_tajacu_en_Zool%C3%B3gico_de_Paraguan%C3%A1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Reproducci%C3%B3n_en_cautiverio_de_Dicotyles_tajacu_en_Zool%C3%B3gico_de_Paraguan%C3%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1380,
+    "height": 1826,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/68/Reproducci%C3%B3n_en_cautiverio_de_Dicotyles_tajacu_en_Zool%C3%B3gico_de_Paraguan%C3%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Self-published work|Zoológico de Paraguaná|Pecari tajacu in zoos|Dicotyles tajacu (juvenile)",
+    "description": "Hembra de Baquiro de Collar (Dicotyles tajacu) con sus 2 crías en el Zoológico de Paraguaná, Falcón - Venezuela",
+    "credit": "«Reproducción en cautiverio de Dicotyles tajacu en Zoológico de Paraguaná» — Faunaram, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Reproducci%C3%B3n_en_cautiverio_de_Dicotyles_tajacu_en_Zool%C3%B3gico_de_Paraguan%C3%A1.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Pecarí de collar, (Dicotyles tajacu), Uruguay, 2016.jpg",
+    "title": "Pecarí de collar, (Dicotyles tajacu), Uruguay, 2016",
+    "author": "Enrique Manuel González González",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pecar%C3%AD_de_collar,_(Dicotyles_tajacu),_Uruguay,_2016.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Pecar%C3%AD_de_collar%2C_%28Dicotyles_tajacu%29%2C_Uruguay%2C_2016.jpg/3840px-Pecar%C3%AD_de_collar%2C_%28Dicotyles_tajacu%29%2C_Uruguay%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4608,
+    "height": 3456,
+    "mime": "image/jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Pecar%C3%AD_de_collar%2C_%28Dicotyles_tajacu%29%2C_Uruguay%2C_2016.jpg/3840px-Pecar%C3%AD_de_collar%2C_%28Dicotyles_tajacu%29%2C_Uruguay%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Pecari tajacu|Files provided by Museo Nacional de Historia Natural de Uruguay",
+    "description": "Dicotyles tajacu",
+    "credit": "«Pecarí de collar, (Dicotyles tajacu), Uruguay, 2016» — Enrique Manuel González González, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pecar%C3%AD_de_collar,_(Dicotyles_tajacu),_Uruguay,_2016.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Pecarí de Collar (Dicotyles angulatus).jpg",
+    "title": "Pecarí de Collar (Dicotyles angulatus)",
+    "author": "Tatianaguzman05",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pecar%C3%AD_de_Collar_(Dicotyles_angulatus).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Pecar%C3%AD_de_Collar_%28Dicotyles_angulatus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 3264,
+    "height": 2448,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Pecar%C3%AD_de_Collar_%28Dicotyles_angulatus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Pecari tajacu|Sierra de Manantlán Biosphere Reserve|Self-published work|Taken with Stealth Cam STC-P36|Mammals on trail cameras",
+    "description": "Pecarí de Collar (Dicotyles angulatus) Fotografía de fauna silvestre captada con cámara trampa estación la Joyas - Reserva Manantlán - Autlán de Navarro estado de Jalisco.",
+    "credit": "«Pecarí de Collar (Dicotyles angulatus)» — Tatianaguzman05, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pecar%C3%AD_de_Collar_(Dicotyles_angulatus).jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:ETH-BIB-Chancho de Monte (Dicotyles Tajacoli)-Dia 247-12372.tif",
+    "title": "ETH-BIB-Chancho de Monte (Dicotyles Tajacoli)-Dia 247-12372",
+    "author": "Leo Wehrli",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Chancho_de_Monte_(Dicotyles_Tajacoli)-Dia_247-12372.tif",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/ETH-BIB-Chancho_de_Monte_%28Dicotyles_Tajacoli%29-Dia_247-12372.tif/lossy-page1-3840px-ETH-BIB-Chancho_de_Monte_%28Dicotyles_Tajacoli%29-Dia_247-12372.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3896,
+    "height": 2200,
+    "mime": "image/tiff",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/ETH-BIB-Chancho_de_Monte_%28Dicotyles_Tajacoli%29-Dia_247-12372.tif/lossy-page1-3840px-ETH-BIB-Chancho_de_Monte_%28Dicotyles_Tajacoli%29-Dia_247-12372.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Pecari tajacu|Media contributed by the ETH-Bibliothek|All media supported by Wikimedia CH|GWToolset Batch Upload|ETH-BIB Leo Wehrli - Nature",
+    "description": "",
+    "credit": "«ETH-BIB-Chancho de Monte (Dicotyles Tajacoli)-Dia 247-12372» — Leo Wehrli, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:ETH-BIB-Chancho_de_Monte_(Dicotyles_Tajacoli)-Dia_247-12372.tif",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Dicotyles torquatus - ingewanden - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ21900219.tif",
+    "title": "Dicotyles torquatus - ingewanden - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ21900219",
+    "author": "Iconographia Zoologica",
+    "license": "Public domain",
+    "license_code": "pd",
+    "page": "https://commons.wikimedia.org/wiki/File:Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900219.tif",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900219.tif/lossy-page1-1920px-Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900219.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2462,
+    "height": 3165,
+    "mime": "image/tiff",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900219.tif/lossy-page1-1920px-Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900219.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Files with no machine-readable author|PD-old-70-expired|Artworks without Wikidata item|PD-Art (PD-old-70-expired)|Artworks with known accession number|CC-PD-Mark|Images from the Special Collections of the University of Amsterdam|GWToolset Batch Upload|Pecari tajacu (illustrations)|Pecari tajacu anatomy|Dicotyles in Iconographia Zoologica",
+    "description": "Dicotyles torquatus - ingewanden",
+    "credit": "«Dicotyles torquatus - ingewanden - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ21900219» — Iconographia Zoologica, Public domain, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900219.tif",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Dicotyles torquatus - ingewanden - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ21900229.tif",
+    "title": "Dicotyles torquatus - ingewanden - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ21900229",
+    "author": "Iconographia Zoologica",
+    "license": "Public domain",
+    "license_code": "pd",
+    "page": "https://commons.wikimedia.org/wiki/File:Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900229.tif",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900229.tif/lossy-page1-1920px-Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900229.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2379,
+    "height": 3108,
+    "mime": "image/tiff",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900229.tif/lossy-page1-1920px-Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900229.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Files with no machine-readable author|PD-old-70-expired|Artworks without Wikidata item|PD-Art (PD-old-70-expired)|Artworks with known accession number|CC-PD-Mark|Images from the Special Collections of the University of Amsterdam|GWToolset Batch Upload|Pecari tajacu (illustrations)|Pecari tajacu anatomy|Dicotyles in Iconographia Zoologica",
+    "description": "Dicotyles torquatus - ingewanden",
+    "credit": "«Dicotyles torquatus - ingewanden - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ21900229» — Iconographia Zoologica, Public domain, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900229.tif",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Dicotyles torquatus - ingewanden - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ21900227.tif",
+    "title": "Dicotyles torquatus - ingewanden - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ21900227",
+    "author": "Iconographia Zoologica",
+    "license": "Public domain",
+    "license_code": "pd",
+    "page": "https://commons.wikimedia.org/wiki/File:Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900227.tif",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900227.tif/lossy-page1-1920px-Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900227.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2383,
+    "height": 3108,
+    "mime": "image/tiff",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900227.tif/lossy-page1-1920px-Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900227.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Files with no machine-readable author|PD-old-70-expired|Artworks without Wikidata item|PD-Art (PD-old-70-expired)|Artworks with known accession number|CC-PD-Mark|Images from the Special Collections of the University of Amsterdam|GWToolset Batch Upload|Pecari tajacu (illustrations)|Pecari tajacu anatomy|Dicotyles in Iconographia Zoologica",
+    "description": "Dicotyles torquatus - ingewanden",
+    "credit": "«Dicotyles torquatus - ingewanden - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ21900227» — Iconographia Zoologica, Public domain, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dicotyles_torquatus_-_ingewanden_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ21900227.tif",
+    "problems": []
+   }
+  ],
+  "refused": [
+   {
+    "source": "commons:File:Dicotyles tajacu range.png",
+    "why": [
+     "too small: 338 px"
+    ]
+   },
+   {
+    "source": "commons:File:Collared Peccary crossing the road (cropped).jpg",
+    "why": [
+     "too small: 499 px"
+    ]
+   },
+   {
+    "source": "commons:File:EB1911 Peccary - Dicotyles tajacu.jpg",
+    "why": [
+     "too small: 713 px"
+    ]
+   },
+   {
+    "source": "commons:File:Collared peccary02 - melbourne zoo.jpg",
+    "why": [
+     "licence not allowed: GFDL 1.2"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 152 (17294550415).jpg",
+    "why": [
+     "too small: 800 px"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 143 (17106738258).jpg",
+    "why": [
+     "too small: 800 px"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 136 (17108348059).jpg",
+    "why": [
+     "too small: 800 px"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 149 (17106781838).jpg",
+    "why": [
+     "too small: 800 px"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 131 (17106785998).jpg",
+    "why": [
+     "too small: 800 px"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 132 (17107005990).jpg",
+    "why": [
+     "too small: 800 px"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 139 (17292725692).jpg",
+    "why": [
+     "too small: 800 px"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 140 (17294553585).jpg",
+    "why": [
+     "too small: 800 px"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 134 (16674305403).jpg",
+    "why": [
+     "too small: 800 px"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 148 (17108345389).jpg",
+    "why": [
+     "too small: 800 px"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 135 (17294065881).jpg",
+    "why": [
+     "too small: 533 px"
+    ]
+   },
+   {
+    "source": "commons:File:E Pambilar 0803 150 (17294062231).jpg",
+    "why": [
+     "too small: 800 px"
+    ]
+   }
+  ],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "pied: пампасная лисица": {
+  "query": "Lycalopex gymnocercus",
+  "candidates": [],
+  "refused": [],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ },
+ "worry: гривистый волк": {
+  "query": "Chrysocyon brachyurus",
+  "candidates": [
+   {
+    "source": "commons:File:Lobo Guará andando.jpg",
+    "title": "Lobo Guará andando",
+    "author": "Jonathan Wilkins",
+    "license": "CC BY-SA 3.0",
+    "license_code": "cc-by-sa-3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lobo_Guar%C3%A1_andando.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Lobo_Guar%C3%A1_andando.jpg/3840px-Lobo_Guar%C3%A1_andando.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5904,
+    "height": 3820,
+    "mime": "image/jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Lobo_Guar%C3%A1_andando.jpg/3840px-Lobo_Guar%C3%A1_andando.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Taken with Canon EOS 60D|Self-published work|Featured pictures on Wikipedia, Hebrew|Images from Wiki Loves Earth 2014 in Brazil|Images from Wiki Loves Earth 2014|2013 in Minas Gerais|Uploaded via Campaign:wle-br|Files with coordinates missing SDC location of creation|Brazil photographs taken on 2013-02-27|Images from Wiki Loves Earth missing SDC location of creation|Mammals of Serra da Canastra National Park|Chrysocyon brachyurus in Brazil|Side views of maned wolves",
+    "description": "The Maned Wolf (Chrysocyon brachyurus) endangered species",
+    "credit": "«Lobo Guará andando» — Jonathan Wilkins, CC BY-SA 3.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Lobo_Guar%C3%A1_andando.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Guara wolf heart (Chrysocyon brachyurus).jpg",
+    "title": "Guara wolf heart (Chrysocyon brachyurus)",
+    "author": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Guara_wolf_heart_(Chrysocyon_brachyurus).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Guara_wolf_heart_%28Chrysocyon_brachyurus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 2557,
+    "height": 3820,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Guara_wolf_heart_%28Chrysocyon_brachyurus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "All files by NeuroMat|NeuroMat's partnership with Museum of Veterinary Anatomy FMVZ USP|Items with VRTS permission confirmed|December 2015 in São Paulo|Diaphanization|Gelatin injection|Brazil photographs taken on 2015-12-10|Chrysocyon brachyurus anatomy|Mammal hearts at the Museum of Veterinary Anatomy FMVZ USP",
+    "description": "Guara wolf heart (Chrysocyon brachyurus). Gelatin injection and Spalteholz diaphanization – specimen clarified for visualization of anatomical structures on display at the Museum of Veterinary Anatomy, FMVZ USP. Spalteholz diaphanization is a tissue clearing technique, described here . This file was",
+    "credit": "«Guara wolf heart (Chrysocyon brachyurus)» — Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Guara_wolf_heart_(Chrysocyon_brachyurus).jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Chrysocyon brachyurus 205682420.jpg",
+    "title": "Chrysocyon brachyurus 205682420",
+    "author": "Whaldener Endo",
+    "license": "CC0",
+    "license_code": "cc0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chrysocyon_brachyurus_205682420.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Chrysocyon_brachyurus_205682420.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 2048,
+    "height": 1265,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Chrysocyon_brachyurus_205682420.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "CC-Zero|Passa Quatro|Mammals of Minas Gerais|Media from iNaturalist|INaturalist images reviewed by iNaturalistReviewBot|Files with coordinates missing SDC location of creation|Uploaded with iNaturalist2Commons|Brazil photographs taken on 2014-04-16|Canidae looking at viewer|Chrysocyon brachyurus in Brazil",
+    "description": "Maned Wolf ( Chrysocyon brachyurus )",
+    "credit": "«Chrysocyon brachyurus 205682420» — Whaldener Endo, CC0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chrysocyon_brachyurus_205682420.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Chrysocyon brachyurus -.JPG",
+    "title": "Chrysocyon brachyurus -",
+    "author": "Salix",
+    "license": "CC BY-SA 3.0",
+    "license_code": "cc-by-sa-3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chrysocyon_brachyurus_-.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Chrysocyon_brachyurus_-.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 3072,
+    "height": 2304,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Chrysocyon_brachyurus_-.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "GFDL|Taken with Sony DSC-T50|License migration redundant|Self-published work|Uploaded by Salix|Information field template with formatting|Photographs taken on 2007-11-02|Chrysocyon brachyurus in Wilhelma Zoo",
+    "description": "Loup à crinière ( Chrysocyon brachyurus ). Wilhelma zoo - Stuttgart - Germany",
+    "credit": "«Chrysocyon brachyurus -» — Salix, CC BY-SA 3.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chrysocyon_brachyurus_-.JPG",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Chrysocyon brachyurus no Parque Nacional da Serra da Canastra por Celso Ferrarezi Jr (07).jpg",
+    "title": "Chrysocyon brachyurus no Parque Nacional da Serra da Canastra por Celso Ferrarezi Jr (07)",
+    "author": "Ferrarezi Jr.",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_(07).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_%2807%29.jpg/3840px-Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6000,
+    "height": 4000,
+    "mime": "image/jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_%2807%29.jpg/3840px-Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "categories": "Self-published work|Uploaded via Campaign:wle-br|Images from Wiki Loves Earth 2020|Images from Wiki Loves Earth 2020 in Brazil|Brazil photographs taken on 2014-07-28|Images from Wiki Loves Earth 2020 in Brazil - Minas Gerais|Images from Wiki Loves Earth missing SDC depicts|Images from Wiki Loves Earth missing SDC location of creation|Canidae heads|Mammals of Serra da Canastra National Park|Images from Wiki Loves Earth 2020 in Brazil - Best 115|Chrysocyon brachyurus in Brazil",
+    "description": "Parque Nacional da Serra da Canastra de nível Federal, localizado (a) em Vargem Bonita (MG), São Roque de Minas (MG), São João Batista do Glória (MG), Sacramento (MG), Delfinópolis (MG), Capitólio (MG)",
+    "credit": "«Chrysocyon brachyurus no Parque Nacional da Serra da Canastra por Celso Ferrarezi Jr (07)» — Ferrarezi Jr., CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chrysocyon_brachyurus_no_Parque_Nacional_da_Serra_da_Canastra_por_Celso_Ferrarezi_Jr_(07).jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Maned wolf “Chrysocyon brachyurus”.jpg",
+    "title": "Maned wolf “Chrysocyon brachyurus”",
+    "author": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva edited by Rodrigo Tetsuo Argenton",
+    "license": "CC BY-SA 4.0",
+    "license_code": "cc-by-sa-4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maned_wolf_%E2%80%9CChrysocyon_brachyurus%E2%80%9D.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Maned_wolf_%E2%80%9CChrysocyon_brachyurus%E2%80%9D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 2325,
+    "height": 2906,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Maned_wolf_%E2%80%9CChrysocyon_brachyurus%E2%80%9D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Retouched pictures|All files by NeuroMat|NeuroMat's partnership with Museum of Veterinary Anatomy FMVZ USP|Uploaded with pattypan|Maceration (bone)|Items with VRTS permission confirmed|Canidae skeletons|Chrysocyon brachyurus anatomy|Photos improved by Rodrigo Tetsuo Argenton|Mammal skeletons at the Museum of Veterinary Anatomy FMVZ USP",
+    "description": "Specimen of maned wolf skeleton prepared by the bone maceration technique and on display at the Museum of Veterinary Anatomy, FMVZ USP",
+    "credit": "«Maned wolf “Chrysocyon brachyurus”» — Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva edited by Rodrigo Tetsuo Argenton, CC BY-SA 4.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Maned_wolf_%E2%80%9CChrysocyon_brachyurus%E2%80%9D.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Maehnenwolf Chrysocyon brachyurus Tierpark Hellabrunn-12.jpg",
+    "title": "Maehnenwolf Chrysocyon brachyurus Tierpark Hellabrunn-12",
+    "author": "Rufus46",
+    "license": "CC BY-SA 3.0",
+    "license_code": "cc-by-sa-3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maehnenwolf_Chrysocyon_brachyurus_Tierpark_Hellabrunn-12.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Maehnenwolf_Chrysocyon_brachyurus_Tierpark_Hellabrunn-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 3474,
+    "height": 3372,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Maehnenwolf_Chrysocyon_brachyurus_Tierpark_Hellabrunn-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Germany photographs taken on 2014-10-10|Photographs by User:Rufus46|2014 in Tierpark Hellabrunn|Carnivora on grass in Germany|Chrysocyon brachyurus in Tierpark Hellabrunn",
+    "description": "Mähnenwolf (Chrysocyon brachyurus), Tierpark Hellabrunn, München",
+    "credit": "«Maehnenwolf Chrysocyon brachyurus Tierpark Hellabrunn-12» — Rufus46, CC BY-SA 3.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Maehnenwolf_Chrysocyon_brachyurus_Tierpark_Hellabrunn-12.jpg",
+    "problems": []
+   },
+   {
+    "source": "commons:File:Maehnenwolf Chrysocyon brachyurus Tierpark Hellabrunn-5.jpg",
+    "title": "Maehnenwolf Chrysocyon brachyurus Tierpark Hellabrunn-5",
+    "author": "Rufus46",
+    "license": "CC BY-SA 3.0",
+    "license_code": "cc-by-sa-3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maehnenwolf_Chrysocyon_brachyurus_Tierpark_Hellabrunn-5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Maehnenwolf_Chrysocyon_brachyurus_Tierpark_Hellabrunn-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 2316,
+    "height": 2628,
+    "mime": "image/jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Maehnenwolf_Chrysocyon_brachyurus_Tierpark_Hellabrunn-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "categories": "Germany photographs taken on 2014-09-05|Photographs by User:Rufus46|2014 in Tierpark Hellabrunn|Carnivora on grass in Germany|Mammals on green background|Chrysocyon brachyurus in Tierpark Hellabrunn",
+    "description": "Tierpark Hellabrunn, Mähnenwolf, Chrysocyon brachyurus",
+    "credit": "«Maehnenwolf Chrysocyon brachyurus Tierpark Hellabrunn-5» — Rufus46, CC BY-SA 3.0, Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Maehnenwolf_Chrysocyon_brachyurus_Tierpark_Hellabrunn-5.jpg",
+    "problems": []
+   }
+  ],
+  "refused": [
+   {
+    "source": "commons:File:Aguara guazu (Chrysocyon brachyurus), Uruguay, 1998.jpg",
+    "why": [
+     "too small: 771 px"
+    ]
+   },
+   {
+    "source": "commons:File:Chrysocyon brachyurus 219279653.jpg",
+    "why": [
+     "too small: 1153 px"
+    ]
+   },
+   {
+    "source": "commons:File:Chrysocyon brachyurus 53668869.jpg",
+    "why": [
+     "too small: 1168 px"
+    ]
+   },
+   {
+    "source": "commons:File:Chrysocyon brachyurus, Petrópolis, 2019 2.png",
+    "why": [
+     "too small: 274 px"
+    ]
+   },
+   {
+    "source": "commons:File:Chrysocyon brachyurus, Petrópolis, 2019.png",
+    "why": [
+     "too small: 844 px"
+    ]
+   },
+   {
+    "source": "commons:File:Chrysocyon brachyurus, Petrópolis, 2019 3.png",
+    "why": [
+     "too small: 274 px"
+    ]
+   },
+   {
+    "source": "commons:File:Chrysocyon.brachyurus.jpg",
+    "why": [
+     "too small: 1239 px"
+    ]
+   }
+  ],
+  "notes": [
+   "PEXELS_API_KEY is not set: Pexels is skipped (Boris has to create the key, see docs/HANDOFF.md)"
+  ]
+ }
+}
