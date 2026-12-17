@@ -340,7 +340,7 @@
   "scientist",
   "named",
   "vitaly",
-  "dorogostesky",
+  "dorogosteskiy",
   "for",
   "more",
   "than",
@@ -470,14 +470,14 @@
   "800",
   "meters",
   "from",
-  "chicaca",
+  "chikaka",
   "and",
   "magadan",
   "through",
   "yakutia",
   "and",
   "northern",
-  "transbaikalia",
+  "transbicalia",
   "to",
   "the",
   "amur",
@@ -544,7 +544,7 @@
   "people",
   "call",
   "them",
-  "woolly",
+  "wooly",
   "bears",
   "there",
   "are",
@@ -765,8 +765,7 @@
   "moth",
   "makes",
   "about",
-  "4",
-  "500",
+  "4500",
   "clicks",
   "per",
   "second",
@@ -984,7 +983,7 @@
   "greenland",
   "and",
   "on",
-  "rangel",
+  "wrangell",
   "island",
   "in",
   "russia",
@@ -1029,8 +1028,7 @@
   "cold",
   "world",
   "too",
-  "it",
-  "s",
+  "its",
   "relative",
   "the",
   "lapland",
@@ -1384,9 +1382,7 @@
   "discovery",
   "wherever",
   "it",
-  "leads",
-  "thank",
-  "you"
+  "leads"
  ],
  "diffs": [
   {
@@ -1526,7 +1522,7 @@
    "t": 135.8,
    "op": "replace",
    "expected": "Dorogostaisky",
-   "heard": "dorogostesky",
+   "heard": "dorogosteskiy",
    "line": "And there, in the drawers, they found it. A moth with the same strange pattern, collected in nineteen fourteen on the Stanovoy Range, by a scientist named Vitaly Dorogostaisky.",
    "flags": [
     "name"
@@ -1565,10 +1561,21 @@
    "minor": false
   },
   {
-   "t": 185.8,
+   "t": 185.9,
    "op": "replace",
    "expected": "Chukotka",
-   "heard": "chicaca",
+   "heard": "chikaka",
+   "line": "It lives in mountain tundra, up to about eighteen hundred meters. From Chukotka and Magadan, through Yakutia and northern Transbaikalia, to the Amur region and Khabarovsk.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
+   "t": 189.6,
+   "op": "replace",
+   "expected": "Transbaikalia",
+   "heard": "transbicalia",
    "line": "It lives in mountain tundra, up to about eighteen hundred meters. From Chukotka and Magadan, through Yakutia and northern Transbaikalia, to the Amur region and Khabarovsk.",
    "flags": [
     "name"
@@ -1594,6 +1601,15 @@
    "line": "The scientific name of the whole group, Arctiinae, comes from the Greek word arktos. It means bear. The reason is the caterpillars. Many of them are covered in thick hair. In English, people call them woolly bears.",
    "flags": [],
    "minor": false
+  },
+  {
+   "t": 216.0,
+   "op": "replace",
+   "expected": "woolly",
+   "heard": "wooly",
+   "line": "The scientific name of the whole group, Arctiinae, comes from the Greek word arktos. It means bear. The reason is the caterpillars. Many of them are covered in thick hair. In English, people call them woolly bears.",
+   "flags": [],
+   "minor": true
   },
   {
    "t": 218.1,
@@ -1623,7 +1639,7 @@
    "minor": false
   },
   {
-   "t": 324.5,
+   "t": 325.7,
    "op": "delete",
    "expected": "nineteen forty-eight forty-eight",
    "heard": "",
@@ -1664,12 +1680,12 @@
    "t": 385.5,
    "op": "replace",
    "expected": "Wrangel",
-   "heard": "rangel",
+   "heard": "wrangell",
    "line": "And the far north has another hairy caterpillar with the same nickname. The Arctic woolly bear moth lives on the islands of the Canadian Arctic, in Greenland, and on Wrangel Island in Russia.",
    "flags": [
     "name"
    ],
-   "minor": false
+   "minor": true
   },
   {
    "t": 397.1,
@@ -1681,18 +1697,7 @@
    "minor": false
   },
   {
-   "t": 402.1,
-   "op": "replace",
-   "expected": "Its",
-   "heard": "it s",
-   "line": "Our new moth lives in a cold world too. Its relative, the Lapland tiger moth, lives in the tundra. Its caterpillars eat dwarf birch and bog bilberry, and they usually spend at least two winters as caterpillars.",
-   "flags": [
-    "name"
-   ],
-   "minor": true
-  },
-  {
-   "t": 433.8,
+   "t": 434.0,
    "op": "delete",
    "expected": "two thousand four",
    "heard": "",
@@ -1728,7 +1733,7 @@
    "minor": false
   },
   {
-   "t": 461.1,
+   "t": 461.5,
    "op": "delete",
    "expected": "two thousand twelve",
    "heard": "",
@@ -1787,15 +1792,6 @@
    "expected": "nineteen fourteen",
    "heard": "",
    "line": "The moth from nineteen fourteen never changed. Only the people looking at it did. And somewhere in the world's museum drawers, there are surely more animals waiting for their real names.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 542.6,
-   "op": "insert",
-   "expected": "",
-   "heard": "thank you",
-   "line": "And if you want more true stories about small discoveries with big histories, subscribe to Film of Dream. Next time, we will follow another discovery, wherever it leads.",
    "flags": [],
    "minor": false
   }
