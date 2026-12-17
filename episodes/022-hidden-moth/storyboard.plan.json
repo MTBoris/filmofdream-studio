@@ -539,12 +539,13 @@
   },
   "shelf": {
    "queries": [
-    "museum",
     "insect collection",
-    "old cabinet",
+    "moth macro",
     "butterfly collection",
-    "dust light",
-    "old books"
+    "moth night",
+    "hairy caterpillar",
+    "mountain tundra",
+    "moth wings"
    ],
    "overlays": [
     {
@@ -760,6 +761,165 @@
    "source": "commons:File:JJ Joicey cabinet Haslemere Educational Museum drawer no 14.jpg",
    "motion": "pan-right",
    "caption": "Insect drawer · Haslemere Educational Museum"
+  },
+  "hook_question-02": {
+   "type": "external-image",
+   "source": "commons:File:(MHNT) Arctia caja caja - Ciechanow Poland - male dorsal.jpg",
+   "motion": "push-in",
+   "caption": "Garden tiger moth · museum specimen"
+  },
+  "drawer-01": {
+   "type": "external-image",
+   "source": "commons:File:University Embakment 1.jpg",
+   "motion": "pan-right",
+   "caption": "University Embankment · Saint Petersburg"
+  },
+  "bears-02": {
+   "type": "external-image",
+   "source": "commons:File:Arctia caja 130692576.jpg",
+   "motion": "push-in",
+   "caption": "Garden tiger moth caterpillar: a “woolly bear”"
+  },
+  "bears-03": {
+   "type": "external-image",
+   "source": "commons:File:Arctia caja - caterpillar 1 (HS).JPG",
+   "motion": "pan-left",
+   "caption": "Garden tiger moth caterpillar"
+  },
+  "bats-04": {
+   "type": "external-image",
+   "source": "commons:File:Big Brown Bats (Eptesicus fuscus).jpg",
+   "motion": "push-in",
+   "caption": "Big brown bats"
+  },
+  "bats-06": {
+   "type": "external-image",
+   "source": "commons:File:Big Brown Bat (Eptesicus fuscus) - Flickr - GregTheBusker.jpg",
+   "motion": "pan-right",
+   "caption": "Big brown bats at rest"
+  },
+  "barcode-04": {
+   "type": "external-image",
+   "source": "commons:File:Two-barred flasher (Astraptes fulgerator azul).jpg",
+   "motion": "push-in",
+   "caption": "Astraptes fulgerator"
+  },
+  "drawer-04": {
+   "query": "antique",
+   "queries": [
+    "vintage key",
+    "old letters",
+    "old map"
+   ]
+  },
+  "drawer-05": {
+   "query": "butterfly wings",
+   "queries": [
+    "butterfly macro",
+    "moth on wall"
+   ]
+  },
+  "drawer-08": {
+   "query": "magnifying glass",
+   "queries": [
+    "old map",
+    "vintage compass"
+   ]
+  },
+  "drawer-09": {
+   "query": "old paper",
+   "queries": [
+    "parchment",
+    "vintage"
+   ]
+  },
+  "name-01": {
+   "query": "tiger moth",
+   "queries": [
+    "jersey tiger",
+    "moth on flower"
+   ]
+  },
+  "name-03": {
+   "query": "moth",
+   "queries": [
+    "night butterfly",
+    "moth macro"
+   ]
+  },
+  "name-04": {
+   "query": "butterfly wings macro",
+   "queries": [
+    "wing pattern",
+    "moth wing"
+   ]
+  },
+  "bears-07": {
+   "query": "cinnabar moth",
+   "queries": [
+    "red moth",
+    "burnet moth"
+   ]
+  },
+  "bats-01": {
+   "query": "bat flying night",
+   "queries": [
+    "bats cave",
+    "bats flying"
+   ]
+  },
+  "barcode-03": {
+   "query": "test tube rack",
+   "queries": [
+    "pipette",
+    "laboratory samples"
+   ]
   }
+ },
+ "picks": {
+  "hook-01": "pix:330841",
+  "hook-03": "pix:172452",
+  "hook_question-01": "pix:123610",
+  "hook_question-03": "pix:54130",
+  "find-02": "pix:62017",
+  "find-05": "pix:297954",
+  "find-06": "pix:24099",
+  "doubt-01": "pix:102949",
+  "doubt-04": "pix:119876",
+  "drawer-02": "pix:113483",
+  "name-02": "pix:296646",
+  "name-05": "pix:227765",
+  "name-06": "pix:44023",
+  "bears-01": "pix:49508",
+  "bears-04": "pix:40841",
+  "bats-02": "pix:144597",
+  "bats-03": "pix:22555",
+  "bats-07": "pix:7215",
+  "bats-09": "pix:128010",
+  "forecast-03": "pix:242945",
+  "forecast-04": "pix:16077",
+  "forecast-05": "pix:61818",
+  "forecast-06": "pix:188021",
+  "forecast-07": "pix:313145",
+  "forecast-08": "pix:130026",
+  "forecast-09": "pix:142579",
+  "forecast-11": "pix:4446",
+  "forecast-12": "pix:50831",
+  "arctic-01": "pix:62007",
+  "arctic-06": "pix:25477",
+  "arctic-07": "pix:7105",
+  "barcode-01": "pix:76395",
+  "barcode-02": "pix:76396",
+  "barcode-06": "pix:345137",
+  "finale-01": "pix:203681",
+  "finale-02": "pix:220121",
+  "finale-03": "pix:221156",
+  "finale-04": "pix:312258",
+  "finale-05": "pix:379001",
+  "finale-06": "pix:152483",
+  "finale-07": "pix:204657",
+  "finale-08": "pix:200678",
+  "finale-09": "pix:146045",
+  "name-07": "pix:311442"
  }
 }
