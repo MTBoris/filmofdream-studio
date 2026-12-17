@@ -423,6 +423,25 @@ TOPIC_PROFILES = {
              "buriti palms, wetlands/rivers, dusk and night, caves/canyons (no tourists), magpies, pied cows/horses, deer "
              "allowed; no people/faces/riders, Malayan tapirs, pigs/boars, big cats/hunting/prey, fire, roads/cars, "
              "toys/CGI/paintings; 16:9, no black bars"),
+    "drowned-city": dict(   # 024 Augusta under the Seyhan reservoir: lakes/reservoirs, low water, dry mud, Roman ruins, columns, theaters, coins
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "people", "person", "face", "portrait",
+                "tourist", "tourists", "crowd", "selfie", "hiker", "swimmer", "swimming", "diver", "bride", "wedding",
+                "colosseum", "rome", "roman forum", "pompeii", "vatican", "athens", "acropolis", "parthenon", "petra",
+                "city", "traffic", "car", "cars", "road", "highway", "street", "truck", "bus", "building", "skyscraper",
+                "hotel", "resort", "pool", "beach", "boat", "boats", "ship", "yacht", "kayak", "fishing", "fisherman",
+                "flag", "church", "mosque", "temple", "cross", "statue", "dead", "death", "skull", "blood", "flood victims",
+                "disaster", "war", "soldier", "gun", "toy", "toys", "cartoon", "3d", "animation", "render", "cgi", "ai",
+                "illustration", "painting", "drawing", "halloween", "horror", "christmas", "fireworks", "concert",
+                "tropical", "palm", "palms", "snow", "ski"},
+        any={"lake", "reservoir", "dam", "water", "river", "shore", "shoreline", "drought", "dry", "mud", "cracked",
+             "low water", "ruins", "ruin", "ancient", "roman", "columns", "column", "colonnade", "theater", "theatre",
+             "amphitheater", "stone", "stones", "marble", "archaeology", "excavation", "coin", "coins", "history",
+             "valley", "hills", "fields", "mist", "fog", "clouds", "sky", "sunset", "sunrise", "night", "moon", "stars",
+             "underwater", "waves", "reflection", "turkey", "anatolia", "landscape", "nature"},
+        note="Drowned Roman city: lakes and reservoirs, low water and cracked mud, Roman ruins/columns/theaters (no famous "
+             "sites, no people), coins, valleys, mist, underwater stones allowed; no people/faces/tourists/divers, Rome/"
+             "Pompeii/Athens, cities/roads/buildings, boats, religious buildings, statues, disasters; 16:9, no black bars"),
     "deep-sea": dict(   # 016 dragon mollusc: deep sea, dark water, seabed mud, bubbles, deep-sea animals, ROVs, microscopes (no people)
         allow=set(), vessels=True,
         forbid={"diver", "diving", "scuba", "snorkel", "snorkeling", "snorkelling", "swimmer", "swimming", "freediving",
