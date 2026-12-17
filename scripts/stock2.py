@@ -372,6 +372,28 @@ TOPIC_PROFILES = {
              "fir forests, alpine meadows, mountain lakes and rivers, snow, fog, night sky allowed; no people/faces/hikers, "
              "American bison/prairies/Yellowstone, cattle/farms, zoos, roads/cars, ski resorts, hunting/carcasses, "
              "religious buildings, toys/CGI/paintings; 16:9, no black bars"),
+    "tiger-moth": dict(   # 022 hidden bear moth: tiger moths, woolly bear caterpillars, bats at night, mountain tundra, larch taiga, museum insect drawers
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "people", "person", "face", "portrait",
+                "tourist", "tourists", "hiker", "hikers", "climber", "skier", "hand", "hands", "finger", "fingers", "holding",
+                "pet", "zoo", "cage", "city", "traffic", "car", "cars", "road", "highway", "street", "truck", "building",
+                "hotel", "resort", "ski", "skiing", "lift", "flag", "church", "temple", "castle", "dead", "death", "squashed",
+                "blood", "pest", "pesticide", "spray", "cabbage", "vegetable", "garden pest", "food", "eating", "vampire",
+                "halloween", "horror", "scary", "spooky", "witch", "christmas", "fireworks", "concert", "toy", "toys",
+                "cartoon", "3d", "animation", "render", "cgi", "ai", "illustration", "painting", "drawing", "statue",
+                "tropical", "palm", "palms", "beach", "desert", "swallowtail", "monarch", "morpho", "tattoo", "jewelry"},
+        any={"moth", "moths", "tiger moth", "garden tiger", "wood tiger", "arctia", "caterpillar", "caterpillars", "woolly bear",
+             "hairy caterpillar", "larva", "insect", "insects", "butterfly", "lepidoptera", "wings", "night", "dusk", "lamp",
+             "light", "bat", "bats", "flying", "tundra", "mountain", "mountains", "alpine", "ridge", "peak", "slope", "valley",
+             "larch", "taiga", "forest", "birch", "dwarf birch", "blueberry", "bilberry", "cloudberry", "moss", "lichen",
+             "rocks", "rock", "stone", "lake", "river", "fog", "mist", "clouds", "snow", "winter", "frost", "ice", "autumn",
+             "fall", "leaves", "leaf", "grass", "flowers", "meadow", "sky", "stars", "sunset", "sunrise", "siberia", "arctic",
+             "museum", "collection", "specimen", "pinned", "drawer", "cabinet", "microscope", "laboratory", "dna",
+             "nature", "wildlife", "macro"},
+        note="Tiger moths and woolly bears: moths/caterpillars (macro), bats flying at dusk/night, mountain tundra, larch "
+             "taiga, dwarf birch/berries, snow and frost, autumn leaves, museum insect collections and microscopes allowed; "
+             "no people/faces/hands, pests on vegetables, dead insects, Halloween/vampires, tropical butterflies, "
+             "toys/CGI/paintings; 16:9, no black bars"),
     "deep-sea": dict(   # 016 dragon mollusc: deep sea, dark water, seabed mud, bubbles, deep-sea animals, ROVs, microscopes (no people)
         allow=set(), vessels=True,
         forbid={"diver", "diving", "scuba", "snorkel", "snorkeling", "snorkelling", "swimmer", "swimming", "freediving",
