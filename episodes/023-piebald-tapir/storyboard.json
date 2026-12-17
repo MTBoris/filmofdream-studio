@@ -42,7 +42,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:336591"
     }
    ]
   },
@@ -69,7 +70,8 @@
        "text": "Albino? Sick? In danger?",
        "sub": "the mystery of the white tapir"
       }
-     }
+     },
+     "pick": "pix:368458"
     },
     {
      "id": "hook_question-02",
@@ -90,7 +92,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 5.3
+     "dur": 5.3,
+     "pick": "pix:23567"
     },
     {
      "id": "hook_question-04",
@@ -103,7 +106,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:159390"
     }
    ]
   },
@@ -141,7 +145,8 @@
        "label": "camera traps",
        "note": "September – mid-December 2024"
       }
-     }
+     },
+     "pick": "pix:234735"
     },
     {
      "id": "camera-03",
@@ -166,22 +171,15 @@
        "label": "camera-days of watching",
        "unit": ""
       }
-     }
+     },
+     "pick": "pix:197946"
     },
     {
      "id": "camera-04",
-     "type": "stock",
-     "query": "bushes",
-     "queries": [
-      "dry forest",
-      "tropical forest",
-      "forest floor leaves",
-      "sunrise forest",
-      "grassland sunset",
-      "forest trail",
-      "palm trees"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 4.56,
+     "source": "commons:File:Lowland Tapir (Tapirus terrestris) male (28716858253).jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "three hundred and seven times",
@@ -228,7 +226,8 @@
       "grassland sunset",
       "palm trees"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:87529"
     }
    ]
   },
@@ -281,7 +280,8 @@
        ],
        "note": "≈ 310 km²"
       }
-     }
+     },
+     "pick": "pix:363"
     },
     {
      "id": "park-02",
@@ -351,7 +351,8 @@
        "text": "Peruaçu Caves · UNESCO 2025",
        "sub": "≈ 500 caves · people here for 12,000+ years"
       }
-     }
+     },
+     "pick": "pix:64745"
     },
     {
      "id": "park-07",
@@ -427,18 +428,10 @@
     },
     {
      "id": "tapir-04",
-     "type": "stock",
-     "query": "jungle river",
-     "queries": [
-      "tapir",
-      "horse running",
-      "horses grazing",
-      "mud",
-      "forest stream",
-      "tropical forest",
-      "palm trees"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.85,
+     "source": "commons:File:Plains zebras (Equus quagga) Maputo.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "closest living relatives",
@@ -538,7 +531,8 @@
        "text": "Mid-Miocene",
        "sub": "the first modern tapirs · Europe"
       }
-     }
+     },
+     "pick": "pix:168742"
     },
     {
      "id": "ancient-04",
@@ -577,7 +571,8 @@
        "text": "≈ 12,000 years ago",
        "sub": "tapirs gone from North America"
       }
-     }
+     },
+     "pick": "pix:158516"
     },
     {
      "id": "ancient-06",
@@ -590,7 +585,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 4.6
+     "dur": 4.6,
+     "pick": "pix:214622"
     },
     {
      "id": "ancient-07",
@@ -636,7 +632,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 4.5
+     "dur": 4.5,
+     "pick": "pix:37447"
     },
     {
      "id": "gardener-04",
@@ -652,7 +649,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 4.5
+     "dur": 4.5,
+     "pick": "pix:163304"
     },
     {
      "id": "gardener-05",
@@ -678,7 +676,8 @@
        "label": "seeds dropped by tapirs",
        "note": "one plot burned every year · < 1% damaged"
       }
-     }
+     },
+     "pick": "pix:29584"
     },
     {
      "id": "gardener-06",
@@ -694,7 +693,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 4.5
+     "dur": 4.5,
+     "pick": "pix:265333"
     },
     {
      "id": "gardener-07",
@@ -718,7 +718,8 @@
        "text": "Up to 12 miles",
        "sub": "≈ 19 km on foot"
       }
-     }
+     },
+     "pick": "pix:216060"
     },
     {
      "id": "gardener-08",
@@ -734,7 +735,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:210305"
     }
    ]
   },
@@ -840,7 +842,8 @@
        "text": "1 · Albinism",
        "sub": "no melanin at all"
       }
-     }
+     },
+     "pick": "pix:200081"
     },
     {
      "id": "three_whites-02",
@@ -854,7 +857,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 5.02
+     "dur": 5.02,
+     "pick": "pix:187646"
     },
     {
      "id": "three_whites-03",
@@ -876,7 +880,8 @@
        "text": "2 · Leucism",
        "sub": "pigment lost, eyes stay dark"
       }
-     }
+     },
+     "pick": "pix:53485"
     },
     {
      "id": "three_whites-04",
@@ -898,7 +903,8 @@
        "text": "3 · Piebaldism",
        "sub": "sharp, uneven patches · normal eyes"
       }
-     }
+     },
+     "pick": "pix:238617"
     },
     {
      "id": "three_whites-05",
@@ -928,7 +934,8 @@
        "text": "Before: leucistic tapirs",
        "sub": "Ecuador, Colombia · an albino in Brazil's Atlantic Forest"
       }
-     }
+     },
+     "pick": "pix:72789"
     },
     {
      "id": "three_whites-07",
@@ -942,21 +949,15 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 6.5
+     "dur": 6.5,
+     "pick": "pix:90992"
     },
     {
      "id": "three_whites-08",
-     "type": "stock",
-     "query": "deer",
-     "queries": [
-      "white deer",
-      "fallow deer",
-      "white bird",
-      "forest",
-      "tropical forest",
-      "palm trees"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": "rest",
+     "source": "commons:File:Ocorrência do Cerrado em Gouveia.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "first time a tapir with a pigmentation anomaly",
@@ -985,7 +986,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 5.44
+     "dur": 5.44,
+     "pick": "pix:108891"
     },
     {
      "id": "pied-02",
@@ -1000,7 +1002,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 5.44
+     "dur": 5.44,
+     "pick": "pix:123043"
     },
     {
      "id": "pied-03",
@@ -1023,7 +1026,8 @@
        "text": "Neural crest",
        "sub": "where color cells start in the embryo"
       }
-     }
+     },
+     "pick": "pix:8369"
     },
     {
      "id": "pied-04",
@@ -1046,7 +1050,8 @@
        "text": "No color cells",
        "sub": "→ no pigment → white hair"
       }
-     }
+     },
+     "pick": "pix:26296"
     },
     {
      "id": "pied-05",
@@ -1061,7 +1066,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 6.67
+     "dur": 6.67,
+     "pick": "pix:232839"
     },
     {
      "id": "pied-06",
@@ -1119,7 +1125,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 4.93
+     "dur": 4.93,
+     "pick": "pix:37697"
     },
     {
      "id": "danger-02",
@@ -1131,7 +1138,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 4.93
+     "dur": 4.93,
+     "pick": "pix:75968"
     },
     {
      "id": "danger-03",
@@ -1151,7 +1159,8 @@
        "text": "Fernando Pinho",
        "sub": "Instituto Biotrópicos"
       }
-     }
+     },
+     "pick": "pix:199035"
     },
     {
      "id": "danger-04",
@@ -1189,7 +1198,8 @@
        "label": "pregnancy",
        "note": "usually 1 calf every ≈ 2 years"
       }
-     }
+     },
+     "pick": "pix:2145"
     },
     {
      "id": "danger-07",
@@ -1234,7 +1244,8 @@
       "rainforest aerial",
       "tropical forest"
      ],
-     "dur": 6.16
+     "dur": 6.16,
+     "pick": "pix:239088"
     },
     {
      "id": "worry-03",
@@ -1257,7 +1268,8 @@
        "text": "Most likely random",
        "sub": "genetic studies needed"
       }
-     }
+     },
+     "pick": "pix:111825"
     },
     {
      "id": "worry-04",
@@ -1296,7 +1308,8 @@
        "text": "Rare colors here: 2",
        "sub": "black maned wolf (2017) · piebald tapir (2024)"
       }
-     }
+     },
+     "pick": "pix:199294"
     },
     {
      "id": "worry-07",
@@ -1327,7 +1340,8 @@
        "text": "Connected land",
        "sub": "so tapirs can meet other tapirs"
       }
-     }
+     },
+     "pick": "pix:90029"
     }
    ]
   },
@@ -1355,7 +1369,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 6.06
+     "dur": 6.06,
+     "pick": "pix:4359"
     },
     {
      "id": "finale-03",
@@ -1385,7 +1400,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": 6.06
+     "dur": 6.06,
+     "pick": "pix:134395"
     },
     {
      "id": "finale-05",
@@ -1415,7 +1431,8 @@
       "tropical forest",
       "palm trees"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:25040"
     }
    ]
   }
