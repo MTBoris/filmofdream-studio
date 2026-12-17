@@ -36,9 +36,9 @@
 **Details (Claude Code):**
 - Folder `episodes/024-drowned-augusta` (`"language": "en"`, en-US-AndrewNeural, 1305 words). Subscribe #1: word «subscribe» at 0:35,
   #2 at 8:15. Uploaded by `upload-built.yml` (run 50178785253) from the reviewed build run **50173500835**.
-- Pictures: 25 Commons/NASA photos, 62 Pixabay clips (new stock profile `drowned-city`, PR #268), 3 Omni clips, Adana map.
+- Pictures: 22 Commons/NASA photos, 62 Pixabay clips (new stock profile `drowned-city`, PR #268), 3 Omni clips, Adana map.
   `realimg check` refused 12 Commons files (false face hits on ruins, coins, a bust); 10 replaced. `faces_ok` (ancient art only) is set
-  on the Louvre bust of Livia, two BnF coins of Augusta and the Zeugma «Gypsy Girl» mosaic — the build used them (check mode ignores faces_ok).
+  on the Louvre bust of Livia, two BnF coins of Augusta (Tiberius) and the Zeugma «Gypsy Girl» mosaic — the build used them (check mode ignores faces_ok).
 - Builds: 1 rendered, stopped at `fill_meta` (description 5,403 > 5,000); review 1 → #274 (child's portrait photo in a candle clip 4:10,
   modern building behind ruins 1:56, house on a weir 3:02, dunes under the Augusta line 7:28). Build 2 reviewed (changed places checked
   on the frame sheets; the rest as in build 1): no people/faces close up, no logos, no Cyrillic drawn, no agency photos.
