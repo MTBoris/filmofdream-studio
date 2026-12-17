@@ -350,7 +350,7 @@
        "sub": "his first conclusion"
       }
      },
-     "pick": "pix:119876"
+     "pick": "pix:226572"
     },
     {
      "id": "doubt-05",
@@ -564,7 +564,7 @@
       "moth night"
      ],
      "dur": 5.34,
-     "pick": "pix:37168"
+     "pick": "pix:30087"
     },
     {
      "id": "name-02",
@@ -588,7 +588,7 @@
        "subtitle": "Kuberskaya's bear moth · Koshkin, 2026"
       }
      },
-     "pick": "pix:296646"
+     "pick": "pix:102950"
     },
     {
      "id": "name-03",
@@ -614,7 +614,7 @@
        "note": "≈ 2 inches"
       }
      },
-     "pick": "pix:76247"
+     "pick": "pix:260397"
     },
     {
      "id": "name-04",
@@ -638,7 +638,7 @@
        "sub": "light band at the base of the front wing"
       }
      },
-     "pick": "pix:109392"
+     "pick": "pix:22512"
     },
     {
      "id": "name-05",
@@ -868,7 +868,7 @@
       "mountain tundra"
      ],
      "dur": 6.12,
-     "pick": "pix:144597"
+     "pick": "pix:90877"
     },
     {
      "id": "bats-03",
@@ -1001,7 +1001,7 @@
   },
   {
    "scene": "forecast",
-   "duration": 72.01,
+   "duration": 72.0,
    "shots": [
     {
      "id": "forecast-01",
@@ -1071,7 +1071,7 @@
       "mountain tundra"
      ],
      "dur": 3.59,
-     "pick": "pix:16077"
+     "pick": "pix:390823"
     },
     {
      "id": "forecast-05",
@@ -1140,21 +1140,11 @@
     },
     {
      "id": "forecast-08",
-     "type": "stock",
-     "query": "caterpillar crawling",
-     "queries": [
-      "woolly bear caterpillar",
-      "hairy caterpillar",
-      "autumn leaves",
-      "caterpillar",
-      "frost",
-      "first snow",
-      "autumn forest",
-      "winter",
-      "moth night",
-      "mountain tundra"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.99,
+     "source": "commons:File:Isabella Cub.jpg",
+     "caption": "Woolly bear",
      "overlay": {
       "template": "lower-third",
       "cue": "woolly bear festivals",
@@ -1162,8 +1152,7 @@
        "text": "Vermilion, Ohio",
        "sub": "woolly bear festival since 1973"
       }
-     },
-     "pick": "pix:130026"
+     }
     },
     {
      "id": "forecast-09",
@@ -1188,7 +1177,7 @@
      "id": "forecast-10",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 7.17,
+     "dur": 7.16,
      "source": "commons:File:IC Pyrrharctia isabella caterpillar.JPG",
      "caption": "Woolly bear",
      "overlay": {
@@ -1216,7 +1205,7 @@
       "moth night",
       "mountain tundra"
      ],
-     "dur": 7.17,
+     "dur": 7.16,
      "pick": "pix:4446"
     },
     {
@@ -1250,7 +1239,7 @@
   },
   {
    "scene": "arctic",
-   "duration": 42.28,
+   "duration": 42.29,
    "shots": [
     {
      "id": "arctic-01",
@@ -1267,7 +1256,7 @@
       "mountain tundra",
       "moth night"
      ],
-     "dur": 3.42,
+     "dur": 3.43,
      "pick": "pix:62007"
     },
     {
@@ -1435,20 +1424,11 @@
     },
     {
      "id": "barcode-04",
-     "type": "stock",
-     "query": "moth macro",
-     "queries": [
-      "dna",
-      "laboratory",
-      "microscope",
-      "butterfly",
-      "test tubes",
-      "moth wings",
-      "science",
-      "moth night",
-      "mountain tundra"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.87,
+     "source": "commons:File:Two-barred flasher (Astraptes fulgerator).jpg",
+     "caption": "Astraptes fulgerator",
      "overlay": {
       "template": "lower-third",
       "cue": "Costa Rica",
@@ -1456,16 +1436,25 @@
        "text": "2004 · Costa Rica",
        "sub": "one “species” → at least 10"
       }
-     },
-     "pick": "pix:12060"
+     }
     },
     {
      "id": "barcode-05",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 6.86,
-     "source": "commons:File:Two-barred flasher (Astraptes fulgerator).jpg",
-     "caption": "Astraptes fulgerator"
+     "type": "stock",
+     "query": "butterfly",
+     "queries": [
+      "dna",
+      "laboratory",
+      "microscope",
+      "moth macro",
+      "test tubes",
+      "moth wings",
+      "science",
+      "moth night",
+      "mountain tundra"
+     ],
+     "dur": 6.87,
+     "pick": "pix:12060"
     },
     {
      "id": "barcode-06",
@@ -1493,7 +1482,7 @@
        "note": "plus differences in anatomy"
       }
      },
-     "pick": "pix:345137"
+     "pick": "pix:216230"
     }
    ]
   },
