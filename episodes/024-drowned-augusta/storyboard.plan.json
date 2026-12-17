@@ -680,9 +680,9 @@
   },
   "city-04": {
    "type": "external-image",
-   "source": "commons:File:Anavarza Triumphal arch in Anazarbus 2754.jpg",
+   "source": "commons:File:Akropolis anazarbos.jpg",
    "motion": "pan-right",
-   "caption": "Anazarbus · Roman ruins nearby (not Augusta)"
+   "caption": "Anazarbus · a Roman city nearby (not Augusta)"
   },
   "city-06": {
    "type": "external-image",
@@ -697,11 +697,11 @@
    "caption": "Anazarbus · Cilicia"
   },
   "gough-04": {
-   "type": "external-image",
-   "source": "commons:File:Monnaie - Bronze, Augusta, Cilicie, Septime Sévère - btv1b8532260q (2 of 2).jpg",
-   "motion": "push-in",
-   "caption": "Coin of Augusta · reverse · BnF",
-   "asset_id": "commons-augusta-coin-severus-2"
+   "query": "stone ruins field",
+   "queries": [
+    "ancient ruins",
+    "ruins grass"
+   ]
   },
   "drowned-01": {
    "type": "external-image",
