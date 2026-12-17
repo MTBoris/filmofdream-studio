@@ -394,6 +394,29 @@ TOPIC_PROFILES = {
              "taiga, dwarf birch/berries, snow and frost, autumn leaves, museum insect collections and microscopes allowed; "
              "no people/faces/hands, pests on vegetables, dead insects, Halloween/vampires, tropical butterflies, "
              "toys/CGI/paintings; 16:9, no black bars"),
+    "tapir-cerrado": dict(   # 023 piebald tapir: tapirs, Brazilian savanna (Cerrado), buriti palms, wetlands, caves, magpies, pied cows/horses
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "people", "person", "face", "portrait",
+                "tourist", "tourists", "hiker", "hikers", "climber", "farmer", "cowboy", "rodeo", "rider", "riding",
+                "jockey", "saddle", "hand", "hands", "holding", "feeding", "pet", "cage", "fence", "enclosure", "circus",
+                "city", "traffic", "car", "cars", "road", "highway", "street", "truck", "tractor", "jeep", "building",
+                "hotel", "resort", "pool", "flag", "church", "temple", "castle", "dead", "death", "carcass", "skull",
+                "skeleton", "bones", "blood", "kill", "prey", "hunt", "hunting", "hunter", "attack", "rifle", "gun",
+                "weapon", "war", "meat", "steak", "slaughter", "pig", "pigs", "piglet", "boar", "wild boar", "hog",
+                "malayan tapir", "jaguar", "puma", "cougar", "leopard", "tiger", "lion", "fire", "burning", "flames",
+                "smoke", "toy", "toys", "cartoon", "3d", "animation", "render", "cgi", "statue", "sculpture", "painting",
+                "halloween", "horror", "christmas", "fireworks", "concert", "beach", "resort", "snow", "winter", "ski"},
+        any={"tapir", "tapirs", "anta", "tapirus", "brazil", "brazilian", "cerrado", "savanna", "savannah", "grassland",
+             "palm", "palms", "palm tree", "palm trees", "buriti", "swamp", "marsh", "wetland", "wetlands", "pantanal",
+             "river", "stream", "creek", "water", "pond", "lake", "mud", "forest", "jungle", "rainforest", "amazon",
+             "trees", "tree", "leaves", "leaf", "fruit", "fruits", "seed", "seeds", "grass", "dusk", "sunset", "sunrise",
+             "dawn", "evening", "night", "sky", "stars", "clouds", "mist", "fog", "cave", "caves", "canyon", "rock",
+             "rocks", "cliff", "magpie", "bird", "cow", "cows", "cattle", "holstein", "horse", "horses", "pinto",
+             "piebald", "deer", "fox", "nature", "wildlife", "camera trap"},
+        note="Tapirs and the Cerrado: lowland tapirs (wild-looking; zoo clips only without fences/people), Brazilian savanna, "
+             "buriti palms, wetlands/rivers, dusk and night, caves/canyons (no tourists), magpies, pied cows/horses, deer "
+             "allowed; no people/faces/riders, Malayan tapirs, pigs/boars, big cats/hunting/prey, fire, roads/cars, "
+             "toys/CGI/paintings; 16:9, no black bars"),
     "deep-sea": dict(   # 016 dragon mollusc: deep sea, dark water, seabed mud, bubbles, deep-sea animals, ROVs, microscopes (no people)
         allow=set(), vessels=True,
         forbid={"diver", "diving", "scuba", "snorkel", "snorkeling", "snorkelling", "swimmer", "swimming", "freediving",
