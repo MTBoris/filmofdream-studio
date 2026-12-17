@@ -1,6 +1,6 @@
 # ASR check: what the recogniser heard vs narration.txt
 
-Audio `out/narration.wav`, faster-whisper `medium`, en. 1407 words compared (numbers and punctuation ignored); **61 differences** to listen to, 10 of them in names / stress-marked words / homographs.
+Audio `out/narration.wav`, faster-whisper `medium`, en. 1407 words compared (numbers and punctuation ignored); **63 differences** to listen to, 12 of them in names / stress-marked words / homographs.
 
 Recognition shows wrong words and mangled names, **not stress**: рóга / рогá look the same in text. A difference is a place to LISTEN to, not always an error (Whisper also mishears).
 
@@ -8,16 +8,18 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 
 | time | expected | heard | flags | sentence |
 |---|---|---|---|---|
-| 1:14 | Veredas do Peruassu | vareda s du paroassu | name | The park is called Veredas do Peruassu. It lies in the north of Minas Gerais, and cover… |
+| 0:29 | subscribe to Film of Dream | — | name | If you like true stories about nature that you won't find in the news, subscribe to Fil… |
+| 1:14 | Veredas | vareda s | name | The park is called Veredas do Peruassu. It lies in the north of Minas Gerais, and cover… |
+| 1:15 | Peruassu | pero assu | name | The park is called Veredas do Peruassu. It lies in the north of Minas Gerais, and cover… |
 | 1:34 | Veredas | veritas | name | But the park is named after something wetter. Veredas. Wet, green places inside the sav… |
 | 1:48 | Peruassu | peroacea | name | The park also overlaps a protected area named after a famous neighbor, the Peruassu caves. |
 | 2:04 | Peruassu | peroassu | name | The name Peruassu comes from the Xakriaba people. It is said to mean "big hole". |
 | 2:05 | Xakriaba | zacriaba | name | The name Peruassu comes from the Xakriaba people. It is said to mean "big hole". |
 | 2:54 | Tapir | taper | name | Even the name is old. "Tapir" comes from the Tupi language of Brazil, from a word meani… |
-| 3:35 | Peruassu | peroassu | name | Around that time, people were already living in the Peruassu valley. |
-| 5:28 | Leucistic tapirs | lecystic tapers | name | Pale tapirs have been seen before. Leucistic tapirs in Ecuador and Colombia. An albino … |
-| 5:41 | Cerrado | serato | name | But according to the scientists, this is the first time a tapir with a pigmentation ano… |
-| 6:50 | Pinho | pinyu | name | Fernando Pinho, one of the researchers, says the white patches could in theory be a dis… |
+| 3:35 | Peruassu | paroassu | name | Around that time, people were already living in the Peruassu valley. |
+| 5:27 | Leucistic tapirs | lecystic tapers | name | Pale tapirs have been seen before. Leucistic tapirs in Ecuador and Colombia. An albino … |
+| 5:30 | An | and | name | Pale tapirs have been seen before. Leucistic tapirs in Ecuador and Colombia. An albino … |
+| 5:41 | Cerrado | serrato | name | But according to the scientists, this is the first time a tapir with a pigmentation ano… |
 
 ## Other differences
 
@@ -51,17 +53,17 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 4:06 | nineteen | — |  | And tapirs have been documented walking as far as twelve miles. That is about nineteen … |
 | 4:13 | tapir | taper |  | Now, back to our tapir. |
 | 4:30 | tapir | taper |  | There is one more, smaller white patch, low on her left front leg. The rest of her has … |
+| 4:31 | — | and |  | There is one more, smaller white patch, low on her left front leg. The rest of her has … |
 | 4:46 | tapir | taper |  | In five of the recordings, she was not alone. Walking beside her was a calf. A perfectl… |
 | 4:48 | tapir | taper |  | In five of the recordings, she was not alone. Walking beside her was a calf. A perfectl… |
-| 5:13 | piebaldism | pi baldism |  | And the third is piebaldism. Sharp, uneven white patches. Different on the left side an… |
 | 5:19 | normal eyes | normalize |  | And the third is piebaldism. Sharp, uneven white patches. Different on the left side an… |
 | 5:26 | tapirs | tapers |  | Pale tapirs have been seen before. Leucistic tapirs in Ecuador and Colombia. An albino … |
 | 5:31 | tapir | taper |  | Pale tapirs have been seen before. Leucistic tapirs in Ecuador and Colombia. An albino … |
 | 5:38 | tapir | taper |  | But according to the scientists, this is the first time a tapir with a pigmentation ano… |
-| 6:37 | tapir | taper |  | Here in South America, scientists have recorded piebaldism in several kinds of deer, in… |
+| 5:54 | neural crest | neurocrest |  | In a very young embryo, the cells that will later make color are born in one place, cal… |
+| 6:38 | tapir | taper |  | Here in South America, scientists have recorded piebaldism in several kinds of deer, in… |
 | 6:40 | tapir Tapirs | taper tapers |  | But is it dangerous to be a white tapir? |
 | 6:47 | tapirs | tapers |  | Tapirs are mostly active at night and at dusk. And jaguars and pumas are known to attac… |
-| 7:05 | tapirs | tapers |  | That matters, because tapirs have very few babies. A pregnancy lasts about thirteen mon… |
 | 7:08 | thirteen | — |  | That matters, because tapirs have very few babies. A pregnancy lasts about thirteen mon… |
 | 7:20 | tapir | taper |  | Could one white tapir be a warning sign? The researchers mention one possibility. If gr… |
 | 7:24 | tapirs | tapers |  | Could one white tapir be a warning sign? The researchers mention one possibility. If gr… |
@@ -75,4 +77,4 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 8:15 | tapir | taper |  | So, what happened to the white tapir? |
 | 8:29 | tapir | taper |  | She is a piebald tapir. According to the researchers, the first documented one. And she… |
 
-Not listed: 2 places where only the recogniser's spelling differs but the sound is the same (гарпун/горпун, доггер-банка/доггер банка) - see the json.
+Not listed: 0 places where only the recogniser's spelling differs but the sound is the same (гарпун/горпун, доггер-банка/доггер банка) - see the json.

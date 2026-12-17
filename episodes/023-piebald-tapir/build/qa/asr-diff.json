@@ -91,11 +91,6 @@
   "in",
   "the",
   "news",
-  "subscribe",
-  "to",
-  "film",
-  "of",
-  "dream",
   "every",
   "episode",
   "we",
@@ -154,8 +149,7 @@
   "camera",
   "days",
   "the",
-  "camera",
-  "s",
+  "cameras",
   "recorded",
   "tapers",
   "307",
@@ -201,8 +195,9 @@
   "called",
   "vareda",
   "s",
-  "du",
-  "paroassu",
+  "do",
+  "pero",
+  "assu",
   "it",
   "lies",
   "in",
@@ -461,8 +456,7 @@
   "roughly",
   "thick",
   "for",
-  "it",
-  "s",
+  "its",
   "thick",
   "hide",
   "and",
@@ -547,7 +541,7 @@
   "living",
   "in",
   "the",
-  "peroassu",
+  "paroassu",
   "valley",
   "and",
   "tapirs",
@@ -696,6 +690,7 @@
   "taper",
   "color",
   "and",
+  "and",
   "her",
   "eyes",
   "are",
@@ -801,8 +796,7 @@
   "the",
   "third",
   "is",
-  "pi",
-  "baldism",
+  "piebaldism",
   "sharp",
   "uneven",
   "white",
@@ -840,7 +834,7 @@
   "ecuador",
   "and",
   "colombia",
-  "an",
+  "and",
   "albino",
   "taper",
   "in",
@@ -869,7 +863,7 @@
   "recorded",
   "in",
   "the",
-  "serato",
+  "serrato",
   "so",
   "where",
   "do",
@@ -905,8 +899,7 @@
   "place",
   "called",
   "the",
-  "neural",
-  "crest",
+  "neurocrest",
   "then",
   "they",
   "travel",
@@ -1057,7 +1050,7 @@
   "at",
   "night",
   "fernando",
-  "pinyu",
+  "pinho",
   "one",
   "of",
   "the",
@@ -1095,7 +1088,7 @@
   "that",
   "matters",
   "because",
-  "tapers",
+  "tapirs",
   "have",
   "very",
   "few",
@@ -1415,6 +1408,17 @@
    "minor": false
   },
   {
+   "t": 29.4,
+   "op": "delete",
+   "expected": "subscribe to Film of Dream",
+   "heard": "",
+   "line": "If you like true stories about nature that you won't find in the news, subscribe to Film of Dream. Every episode, we take one fresh discovery and follow it all the way to the answer.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
    "t": 39.9,
    "op": "delete",
    "expected": "twenty twenty-four twenty-four",
@@ -1442,15 +1446,6 @@
    "minor": false
   },
   {
-   "t": 55.6,
-   "op": "replace",
-   "expected": "cameras",
-   "heard": "camera s",
-   "line": "The cameras recorded tapirs three hundred and seven times. Almost every time, it was an ordinary tapir.",
-   "flags": [],
-   "minor": true
-  },
-  {
    "t": 56.5,
    "op": "replace",
    "expected": "tapirs three hundred and seven",
@@ -1460,7 +1455,7 @@
    "minor": false
   },
   {
-   "t": 61.5,
+   "t": 61.6,
    "op": "replace",
    "expected": "tapir",
    "heard": "taper",
@@ -1469,7 +1464,7 @@
    "minor": false
   },
   {
-   "t": 63.0,
+   "t": 63.1,
    "op": "delete",
    "expected": "twenty-one twenty-one",
    "heard": "",
@@ -1480,8 +1475,19 @@
   {
    "t": 74.8,
    "op": "replace",
-   "expected": "Veredas do Peruassu",
-   "heard": "vareda s du paroassu",
+   "expected": "Veredas",
+   "heard": "vareda s",
+   "line": "The park is called Veredas do Peruassu. It lies in the north of Minas Gerais, and covers about three hundred and ten square kilometers.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
+   "t": 75.7,
+   "op": "replace",
+   "expected": "Peruassu",
+   "heard": "pero assu",
    "line": "The park is called Veredas do Peruassu. It lies in the north of Minas Gerais, and covers about three hundred and ten square kilometers.",
    "flags": [
     "name"
@@ -1529,7 +1535,7 @@
    "minor": false
   },
   {
-   "t": 110.3,
+   "t": 110.4,
    "op": "delete",
    "expected": "twenty twenty-five twenty-five",
    "heard": "",
@@ -1625,15 +1631,6 @@
    "minor": false
   },
   {
-   "t": 179.9,
-   "op": "replace",
-   "expected": "its",
-   "heard": "it s",
-   "line": "Even the name is old. \"Tapir\" comes from the Tupi language of Brazil, from a word meaning roughly \"thick\". For its thick hide.",
-   "flags": [],
-   "minor": true
-  },
-  {
    "t": 206.3,
    "op": "delete",
    "expected": "twelve thousand",
@@ -1646,7 +1643,7 @@
    "t": 215.0,
    "op": "replace",
    "expected": "Peruassu",
-   "heard": "peroassu",
+   "heard": "paroassu",
    "line": "Around that time, people were already living in the Peruassu valley.",
    "flags": [
     "name"
@@ -1654,7 +1651,7 @@
    "minor": false
   },
   {
-   "t": 221.1,
+   "t": 221.0,
    "op": "replace",
    "expected": "tapir",
    "heard": "taper",
@@ -1708,7 +1705,7 @@
    "minor": false
   },
   {
-   "t": 246.4,
+   "t": 246.3,
    "op": "delete",
    "expected": "nineteen",
    "heard": "",
@@ -1735,6 +1732,15 @@
    "minor": false
   },
   {
+   "t": 271.6,
+   "op": "insert",
+   "expected": "",
+   "heard": "and",
+   "line": "There is one more, smaller white patch, low on her left front leg. The rest of her has the normal tapir color.",
+   "flags": [],
+   "minor": false
+  },
+  {
    "t": 286.0,
    "op": "replace",
    "expected": "tapir",
@@ -1749,15 +1755,6 @@
    "expected": "tapir",
    "heard": "taper",
    "line": "In five of the recordings, she was not alone. Walking beside her was a calf. A perfectly ordinary little tapir, with the stripes and spots that all tapir babies wear as camouflage. And the mother appeared to be producing milk.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 313.2,
-   "op": "replace",
-   "expected": "piebaldism",
-   "heard": "pi baldism",
-   "line": "And the third is piebaldism. Sharp, uneven white patches. Different on the left side and the right side. And normal eyes.",
    "flags": [],
    "minor": false
   },
@@ -1780,10 +1777,21 @@
    "minor": false
   },
   {
-   "t": 328.2,
+   "t": 327.8,
    "op": "replace",
    "expected": "Leucistic tapirs",
    "heard": "lecystic tapers",
+   "line": "Pale tapirs have been seen before. Leucistic tapirs in Ecuador and Colombia. An albino tapir in Brazil's Atlantic Forest.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
+   "t": 330.7,
+   "op": "replace",
+   "expected": "An",
+   "heard": "and",
    "line": "Pale tapirs have been seen before. Leucistic tapirs in Ecuador and Colombia. An albino tapir in Brazil's Atlantic Forest.",
    "flags": [
     "name"
@@ -1812,7 +1820,7 @@
    "t": 341.4,
    "op": "replace",
    "expected": "Cerrado",
-   "heard": "serato",
+   "heard": "serrato",
    "line": "But according to the scientists, this is the first time a tapir with a pigmentation anomaly has been recorded in the Cerrado.",
    "flags": [
     "name"
@@ -1820,7 +1828,16 @@
    "minor": false
   },
   {
-   "t": 397.9,
+   "t": 354.1,
+   "op": "replace",
+   "expected": "neural crest",
+   "heard": "neurocrest",
+   "line": "In a very young embryo, the cells that will later make color are born in one place, called the neural crest. Then they travel through the body, to their places in the skin.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 398.0,
    "op": "replace",
    "expected": "tapir",
    "heard": "taper",
@@ -1843,26 +1860,6 @@
    "expected": "tapirs",
    "heard": "tapers",
    "line": "Tapirs are mostly active at night and at dusk. And jaguars and pumas are known to attack tapirs at night.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 410.2,
-   "op": "replace",
-   "expected": "Pinho",
-   "heard": "pinyu",
-   "line": "Fernando Pinho, one of the researchers, says the white patches could in theory be a disadvantage. They make her easier to notice.",
-   "flags": [
-    "name"
-   ],
-   "minor": false
-  },
-  {
-   "t": 425.2,
-   "op": "replace",
-   "expected": "tapirs",
-   "heard": "tapers",
-   "line": "That matters, because tapirs have very few babies. A pregnancy lasts about thirteen months. There is usually one calf, about every two years.",
    "flags": [],
    "minor": false
   },
