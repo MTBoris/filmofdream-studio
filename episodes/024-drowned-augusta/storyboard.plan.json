@@ -1,0 +1,682 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 024 (Augusta under the Seyhan reservoir). English overlays. No agency photos (AA/IHA/DHA). Stock ruins are never captioned as Augusta.",
+ "stock_profile": "drowned-city",
+ "max_shot": 7.0,
+ "fallback": [
+  "lake",
+  "ancient ruins"
+ ],
+ "scenes": {
+  "hook": {
+   "queries": [
+    "lake aerial",
+    "lake shore drought",
+    "ancient theater ruins",
+    "cracked mud",
+    "lake mist",
+    "roman ruins"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "stone steps rise out of the mud",
+     "data": {
+      "text": "Seyhan reservoir · Adana, Turkey",
+      "sub": "in dry autumns, theater steps appear"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "drowned on purpose",
+     "data": {
+      "text": "Drowned in 1955",
+      "sub": "by a dam reservoir"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "roman columns",
+    "lake night",
+    "ancient coins",
+    "lake fog",
+    "ruins sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Who built a city here",
+     "data": {
+      "text": "Who built it? Who drowned it?",
+      "sub": "and why guard it now?"
+     }
+    }
+   ]
+  },
+  "lake": {
+   "queries": [
+    "dam reservoir",
+    "lake aerial",
+    "river valley",
+    "lake hills",
+    "reservoir water"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "just north of the city of Adana",
+     "data": {
+      "title": "Adana · southern Turkey",
+      "center": [
+       37.12,
+       35.45
+      ],
+      "span_km": 120,
+      "borders": false,
+      "marker": {
+       "lat": 37.245,
+       "lon": 35.344,
+       "label": "Augusta (Gübe)"
+      },
+      "points": [
+       {
+        "lat": 37.0,
+        "lon": 35.32,
+        "label": "Adana"
+       },
+       {
+        "lat": 37.04,
+        "lon": 35.33,
+        "label": "Seyhan Dam"
+       },
+       {
+        "lat": 37.26,
+        "lon": 35.9,
+        "label": "Anazarbus"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 36.72,
+        "lon": 35.25,
+        "label": "MEDITERRANEAN SEA",
+        "size": 22
+       }
+      ],
+      "note": "positions approximate"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "nineteen fifty-three",
+     "data": {
+      "value": "1953–1956",
+      "label": "Seyhan Dam built",
+      "unit": "",
+      "note": "funded by the World Bank",
+      "group": false
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "sixty-eight square kilometers",
+     "data": {
+      "value": "≈ 68",
+      "label": "reservoir surface",
+      "unit": "km²"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Gübe",
+     "data": {
+      "text": "Gübe",
+      "sub": "a village now under the lake"
+     }
+    }
+   ]
+  },
+  "livia": {
+   "queries": [
+    "roman coins",
+    "ancient coins",
+    "marble ruins",
+    "roman columns",
+    "river valley",
+    "ancient stones"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Livia, the wife of Augustus",
+     "data": {
+      "text": "Livia",
+      "sub": "wife of Augustus · married 51 years"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Julia Augusta",
+     "data": {
+      "text": "AD 14: “Julia Augusta”",
+      "sub": "her new name, from Augustus' will"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "around the year twenty",
+     "data": {
+      "text": "Oldest coins of Augusta: ≈ AD 20",
+      "sub": "the town may be a little older"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "a river goddess",
+     "data": {
+      "text": "Livia · and a river goddess",
+      "sub": "on coins of Augusta"
+     }
+    }
+   ]
+  },
+  "city": {
+   "queries": [
+    "roman ruins",
+    "colonnade",
+    "ancient theater",
+    "roman bath ruins",
+    "ancient columns",
+    "roman road",
+    "ancient city ruins",
+    "necropolis",
+    "marble columns",
+    "ruins sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Two main streets lined with columns",
+     "data": {
+      "text": "Colonnaded streets · theater · bath",
+      "sub": "shops, a public hall, a triumphal arch"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "one to one and a half kilometers",
+     "data": {
+      "value": "1–1.5",
+      "label": "city across, with walls",
+      "unit": "km",
+      "group": false
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "about sixty-two meters wide",
+     "data": {
+      "value": "≈ 62",
+      "label": "theater seating, across",
+      "unit": "m"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "a cemetery",
+     "data": {
+      "text": "Necropolis",
+      "sub": "stone coffins on the northern slope"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Tarianus",
+     "data": {
+      "text": "AD 431 · Council of Ephesus",
+      "sub": "Tarianus, bishop of Augusta"
+     }
+    }
+   ]
+  },
+  "engineer": {
+   "queries": [
+    "dam construction",
+    "river valley",
+    "old survey",
+    "fields valley",
+    "ancient stones field"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "W. G. Mitchell",
+     "data": {
+      "text": "1953 · W. G. Mitchell",
+      "sub": "American engineer, Seyhan Dam survey"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Michael and Mary Gough",
+     "data": {
+      "text": "Michael & Mary Gough",
+      "sub": "British archaeologists, Anazarbus"
+     }
+    }
+   ]
+  },
+  "gough": {
+   "queries": [
+    "ancient coins",
+    "old camera",
+    "ruins field",
+    "roman columns",
+    "old notebook",
+    "stone ruins"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "tenth of September",
+     "data": {
+      "text": "10 September 1955",
+      "sub": "one day at Augusta"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Mister Mitchell",
+     "data": {
+      "text": "“Mr. Mitchell's accurate observations”",
+      "sub": "Michael Gough, 1956"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Augusta Ciliciae",
+     "data": {
+      "text": "“Augusta Ciliciae”",
+      "sub": "Anatolian Studies 6, 1956"
+     }
+    }
+   ]
+  },
+  "akok": {
+   "queries": [
+    "excavation",
+    "archaeology dig",
+    "ruins",
+    "measuring",
+    "old map",
+    "sunset ruins"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Mahmut Akok",
+     "data": {
+      "text": "September 1955 · Mahmut Akok",
+      "sub": "architect and archaeologist"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "about ten days",
+     "data": {
+      "value": "≈ 10",
+      "label": "days to save what he could",
+      "unit": "days"
+     }
+    }
+   ]
+  },
+  "flood": {
+   "queries": [
+    "water rising",
+    "underwater stones",
+    "lake surface",
+    "underwater ruins",
+    "murky water"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "nine months of the year",
+     "data": {
+      "value": "≈ 9",
+      "label": "months a year under water",
+      "unit": "months"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "about three meters below",
+     "data": {
+      "text": "2022 · underwater camera",
+      "sub": "walls and columns ≈ 3 m deep"
+     }
+    }
+   ]
+  },
+  "sarcophagus": {
+   "queries": [
+    "ancient coins",
+    "marble",
+    "museum",
+    "stone relief",
+    "old papers"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Medusa",
+     "data": {
+      "text": "Medusa sarcophagus · 2nd century",
+      "sub": "now in the Adana Museum"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Mahmut Akok left",
+     "data": {
+      "text": "Akok's drawings, notes, photos",
+      "sub": "what is left of 1955"
+     }
+    }
+   ]
+  },
+  "rising": {
+   "queries": [
+    "lake shore drought",
+    "cracked mud",
+    "dry lake",
+    "low water",
+    "drought",
+    "shore stones",
+    "lake sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "September twenty twenty-one",
+     "data": {
+      "text": "September 2021",
+      "sub": "Karaömerli · theater steps above water"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "bigger than a car",
+     "data": {
+      "text": "“Stones bigger than a car”",
+      "sub": "a local resident"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "it happened again",
+     "data": {
+      "text": "2023",
+      "sub": "again above water"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "fifty-two years",
+     "data": {
+      "value": "52",
+      "label": "years: Turkey's driest water year (2025)",
+      "unit": "",
+      "note": "rainfall ≈ 27% below normal"
+     }
+    }
+   ]
+  },
+  "guardians": {
+   "queries": [
+    "lake night",
+    "moon night",
+    "shore at dusk",
+    "ruins night",
+    "lake fog",
+    "village hills"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "treasure hunters came",
+     "data": {
+      "text": "2023 · treasure hunters",
+      "sub": "caught by villagers, handed to the gendarmerie"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "keep watch",
+     "data": {
+      "text": "“We keep watch”",
+      "sub": "a villager of Karaömerli"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "eleventh of January",
+     "data": {
+      "text": "11 January 2026",
+      "sub": "first-degree archaeological site"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "important, but late",
+     "data": {
+      "text": "“Important, but late”",
+      "sub": "historian Cezmi Yurtsever"
+     }
+    }
+   ]
+  },
+  "drowned": {
+   "queries": [
+    "mosaic",
+    "roman mosaic",
+    "dam lake",
+    "river euphrates",
+    "sand"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Birecik Dam",
+     "data": {
+      "text": "Zeugma · 2000",
+      "sub": "Birecik Dam on the Euphrates"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Allianoi",
+     "data": {
+      "text": "Allianoi · 2010",
+      "sub": "buried in sand before a dam lake"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Augusta was not so lucky",
+     "data": {
+      "text": "Augusta: 1 day + 10 days",
+      "sub": "1955"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "lake sunset",
+    "ruins sunset",
+    "lake mist",
+    "calm water",
+    "lake night",
+    "ancient theater",
+    "lake aerial"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "It is a curtain",
+     "data": {
+      "text": "A curtain of water",
+      "sub": "closing in wet years, opening in dry ones"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Tell us in the comments",
+     "data": {
+      "text": "Tell us in the comments"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "lake-02": {
+   "type": "external-image",
+   "source": "commons:File:Seyhan Dam Lake Adana Türkiye 05.jpg",
+   "motion": "push-in",
+   "caption": "Seyhan reservoir shore · Adana"
+  },
+  "lake-03": {
+   "type": "external-image",
+   "source": "commons:File:Seyhan Dam Lake 20.jpg",
+   "motion": "pan-right",
+   "caption": "Seyhan reservoir"
+  },
+  "lake-04": {
+   "type": "external-image",
+   "source": "nasa:iss068e053748",
+   "motion": "push-in",
+   "caption": "Seyhan reservoir from the International Space Station"
+  },
+  "lake-05": {
+   "type": "external-image",
+   "source": "commons:File:Seyhan Dam Lake in Sarıçam 01.jpg",
+   "motion": "pan-left",
+   "caption": "Seyhan reservoir · Sarıçam",
+   "asset_id": "commons-seyhan-saricam-01"
+  },
+  "livia-01": {
+   "type": "external-image",
+   "source": "commons:File:Livia Drusilla Louvre Ma1233.jpg",
+   "motion": "push-in",
+   "caption": "Livia · portrait bust, Louvre",
+   "faces_ok": "ancient portrait bust of the empress Livia (died AD 29), public domain photo"
+  },
+  "livia-03": {
+   "type": "external-image",
+   "source": "commons:File:Monnaie - Bronze, Augusta, Cilicie, Tibère - btv1b85322451 (2 of 2).jpg",
+   "motion": "push-in",
+   "caption": "Coin of Augusta · time of Tiberius · BnF",
+   "asset_id": "commons-augusta-coin-tiberius-2",
+   "faces_ok": "Roman coin portrait (public domain, Bibliothèque nationale de France)"
+  },
+  "livia-05": {
+   "type": "external-image",
+   "source": "commons:File:Monnaie - Bronze, Augusta, Cilicie, Tibère - btv1b85322451 (1 of 2).jpg",
+   "motion": "push-in",
+   "caption": "Coin of Augusta · time of Tiberius · BnF",
+   "asset_id": "commons-augusta-coin-tiberius-1",
+   "faces_ok": "Roman coin portrait (public domain, Bibliothèque nationale de France)"
+  },
+  "city-02": {
+   "type": "video",
+   "source": "veo:augusta_city_150ad",
+   "veo": {
+    "prompt": "A small Roman provincial town in a wide river valley of southern Anatolia, about 150 AD: two crossing streets lined with marble columns, a semicircular stone theater on a low hill, a bath building, red tile roofs, green fields and a river, soft morning light, slow aerial drift, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "city-03": {
+   "type": "external-image",
+   "source": "commons:File:HierapolisCastabalaBurgberg.jpg",
+   "motion": "pan-right",
+   "caption": "Castabala, another Roman town in Cilicia (not Augusta)"
+  },
+  "city-07": {
+   "type": "external-image",
+   "source": "commons:File:Kastabala Hierapolis, Turkey (39336063621).jpg",
+   "motion": "pan-right",
+   "caption": "Castabala · a colonnaded street (not Augusta)"
+  },
+  "city-08": {
+   "type": "external-image",
+   "source": "commons:File:Castabala, Osmaniye west.jpg",
+   "motion": "push-in",
+   "caption": "Castabala · Roman ruins (not Augusta)"
+  },
+  "engineer-05": {
+   "type": "external-image",
+   "source": "commons:File:Anazarbus klikya city south gate.jpg",
+   "motion": "push-in",
+   "caption": "Anazarbus, where the Goughs had worked"
+  },
+  "gough-03": {
+   "type": "external-image",
+   "source": "commons:File:Monnaie - Bronze, Augusta, Cilicie, Septime Sévère - btv1b8532260q (1 of 2).jpg",
+   "motion": "push-in",
+   "caption": "Coin of Augusta · Septimius Severus · BnF",
+   "asset_id": "commons-augusta-coin-severus-1"
+  },
+  "flood-01": {
+   "type": "video",
+   "source": "veo:augusta_flood_1955",
+   "veo": {
+    "prompt": "Autumn 1955: calm brown reservoir water slowly rising over broken Roman marble columns and the stone seats of a ruined theater in an empty river valley, overcast sky, slow push-in, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "sarcophagus-03": {
+   "type": "external-image",
+   "source": "commons:File:Adana Archaeological Museum View 0489 (2).jpg",
+   "motion": "pan-right",
+   "caption": "Adana Museum"
+  },
+  "rising-03": {
+   "type": "video",
+   "source": "veo:augusta_rising",
+   "veo": {
+    "prompt": "A dry, shrunken reservoir in autumn: curved stone steps of a ruined Roman theater and scattered column drums emerging from cracked grey mud at the water's edge, low sun, slow aerial drift, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "rising-06": {
+   "type": "external-image",
+   "source": "commons:File:Seyhan Dam Lake 19.jpg",
+   "motion": "pan-left",
+   "caption": "Seyhan reservoir"
+  },
+  "drowned-02": {
+   "type": "external-image",
+   "source": "commons:File:The Gypsy Girl Mosaic of Zeugma 1250575.png",
+   "motion": "push-in",
+   "caption": "“Gypsy Girl” mosaic from Zeugma · Gaziantep",
+   "faces_ok": "Roman mosaic portrait, about 2,000 years old, public domain"
+  },
+  "finale-01": {
+   "type": "external-image",
+   "source": "commons:File:Seyhan Dam Lake in Sarıçam 02.jpg",
+   "motion": "pan-right",
+   "caption": "Seyhan reservoir · Sarıçam",
+   "asset_id": "commons-seyhan-saricam-02"
+  },
+  "sarcophagus-01": {
+   "type": "external-image",
+   "source": "commons:File:Adana Archaeological Museum Corridor.jpg",
+   "motion": "pan-left",
+   "caption": "Adana Museum"
+  }
+ }
+}
