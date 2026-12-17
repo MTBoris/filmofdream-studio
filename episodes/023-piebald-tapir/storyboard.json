@@ -9,15 +9,11 @@
    "shots": [
     {
      "id": "hook-01",
-     "type": "stock",
-     "query": "savanna dusk",
-     "queries": [
-      "palm trees sunset",
-      "tapir",
-      "bushes night",
-      "savanna"
-     ],
-     "dur": 2.84
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 2.84,
+     "source": "commons:File:Pasto do Cerrado Mineiro ao pôr do sol.jpg",
+     "caption": "Cerrado at dusk · Minas Gerais"
     },
     {
      "id": "hook-02",
@@ -38,12 +34,13 @@
     {
      "id": "hook-03",
      "type": "stock",
-     "query": "tapir",
+     "query": "jungle dusk",
      "queries": [
-      "savanna dusk",
+      "tropical forest dusk",
       "palm trees sunset",
-      "bushes night",
-      "savanna"
+      "bushes",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": "rest"
     }
@@ -56,13 +53,13 @@
     {
      "id": "hook_question-01",
      "type": "stock",
-     "query": "savanna night",
+     "query": "night sky stars",
      "queries": [
-      "tapir",
-      "stars night sky",
-      "palm trees dusk",
-      "savanna",
-      "palm trees sunset"
+      "moon clouds night",
+      "jungle night",
+      "palm silhouette",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 5.3,
      "overlay": {
@@ -85,26 +82,26 @@
     {
      "id": "hook_question-03",
      "type": "stock",
-     "query": "stars night sky",
+     "query": "jungle night",
      "queries": [
-      "savanna night",
-      "tapir",
-      "palm trees dusk",
-      "savanna",
-      "palm trees sunset"
+      "night sky stars",
+      "moon clouds night",
+      "palm silhouette",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 5.3
     },
     {
      "id": "hook_question-04",
      "type": "stock",
-     "query": "palm trees dusk",
+     "query": "palm silhouette",
      "queries": [
-      "savanna night",
-      "tapir",
-      "stars night sky",
-      "savanna",
-      "palm trees sunset"
+      "night sky stars",
+      "moon clouds night",
+      "jungle night",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": "rest"
     }
@@ -116,31 +113,24 @@
    "shots": [
     {
      "id": "camera-01",
-     "type": "stock",
-     "query": "camera trap",
-     "queries": [
-      "savanna",
-      "dry forest",
-      "tapir",
-      "bushes",
-      "sunrise savanna",
-      "sunset grassland",
-      "palm trees sunset"
-     ],
-     "dur": 5.81
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 5.81,
+     "source": "commons:File:Cerrado em Gouveia.jpg",
+     "caption": "Cerrado · Gouveia, Minas Gerais"
     },
     {
      "id": "camera-02",
      "type": "stock",
-     "query": "savanna",
+     "query": "tropical forest",
      "queries": [
-      "camera trap",
       "dry forest",
-      "tapir",
+      "forest floor leaves",
       "bushes",
-      "sunrise savanna",
-      "sunset grassland",
-      "palm trees sunset"
+      "sunrise forest",
+      "grassland sunset",
+      "forest trail",
+      "palm trees"
      ],
      "dur": 5.81,
      "overlay": {
@@ -156,15 +146,15 @@
     {
      "id": "camera-03",
      "type": "stock",
-     "query": "dry forest",
+     "query": "forest floor leaves",
      "queries": [
-      "camera trap",
-      "savanna",
-      "tapir",
+      "dry forest",
+      "tropical forest",
       "bushes",
-      "sunrise savanna",
-      "sunset grassland",
-      "palm trees sunset"
+      "sunrise forest",
+      "grassland sunset",
+      "forest trail",
+      "palm trees"
      ],
      "dur": 5.91,
      "overlay": {
@@ -181,15 +171,15 @@
     {
      "id": "camera-04",
      "type": "stock",
-     "query": "tapir",
+     "query": "bushes",
      "queries": [
-      "camera trap",
-      "savanna",
       "dry forest",
-      "bushes",
-      "sunrise savanna",
-      "sunset grassland",
-      "palm trees sunset"
+      "tropical forest",
+      "forest floor leaves",
+      "sunrise forest",
+      "grassland sunset",
+      "forest trail",
+      "palm trees"
      ],
      "dur": 4.56,
      "overlay": {
@@ -228,15 +218,15 @@
     {
      "id": "camera-07",
      "type": "stock",
-     "query": "sunset grassland",
+     "query": "forest trail",
      "queries": [
-      "camera trap",
-      "savanna",
       "dry forest",
-      "tapir",
+      "tropical forest",
+      "forest floor leaves",
       "bushes",
-      "sunrise savanna",
-      "palm trees sunset"
+      "sunrise forest",
+      "grassland sunset",
+      "palm trees"
      ],
      "dur": "rest"
     }
@@ -249,17 +239,16 @@
     {
      "id": "park-01",
      "type": "stock",
-     "query": "buriti palm",
+     "query": "palm trees",
      "queries": [
-      "palm trees swamp",
-      "savanna brazil",
-      "cerrado",
-      "wetland palms",
+      "swamp",
+      "wetland",
+      "tropical river",
+      "limestone cave",
+      "stalactite cave",
       "cave",
       "canyon river",
-      "rock art",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest"
      ],
      "dur": 6.47,
      "overlay": {
@@ -296,20 +285,10 @@
     },
     {
      "id": "park-02",
-     "type": "stock",
-     "query": "palm trees swamp",
-     "queries": [
-      "buriti palm",
-      "savanna brazil",
-      "cerrado",
-      "wetland palms",
-      "cave",
-      "canyon river",
-      "rock art",
-      "savanna",
-      "palm trees sunset"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.47,
+     "source": "commons:File:Brazilian Savanna - Valley of the Areias River Cerrado - Vale do Rio Areias (50836988912).jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "This is the Cerrado",
@@ -353,17 +332,16 @@
     {
      "id": "park-06",
      "type": "stock",
-     "query": "cave",
+     "query": "stalactite cave",
      "queries": [
-      "buriti palm",
-      "palm trees swamp",
-      "savanna brazil",
-      "cerrado",
-      "wetland palms",
+      "palm trees",
+      "swamp",
+      "wetland",
+      "tropical river",
+      "limestone cave",
+      "cave",
       "canyon river",
-      "rock art",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest"
      ],
      "dur": 7.01,
      "overlay": {
@@ -380,15 +358,15 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 7.01,
-     "source": "commons:File:Travessia do rio Peruaçu na Gruta do Janelão.jpg",
-     "caption": "Peruaçu River inside the Janelão cave"
+     "source": "commons:File:Reflexo da Gruta do Janelão.jpg",
+     "caption": "Janelão cave · Cavernas do Peruaçu National Park"
     },
     {
      "id": "park-08",
      "type": "external-image",
      "motion": "push-in",
      "dur": "rest",
-     "source": "commons:File:Parque Nacional Cavernas do Peruacu Ascastilho 4.jpg",
+     "source": "commons:File:Claraboia da gruta do Janelão-2.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "It is said to mean",
@@ -406,22 +384,10 @@
    "shots": [
     {
      "id": "tapir-01",
-     "type": "stock",
-     "query": "tapir",
-     "queries": [
-      "tapir walking",
-      "tapir water",
-      "tapir swimming",
-      "tapir eating",
-      "tapir forest",
-      "tapir mud",
-      "zebra",
-      "rhino",
-      "horse",
-      "savanna",
-      "palm trees sunset"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.83,
+     "source": "commons:File:Tapir Pantanal II.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "The South American tapir is",
@@ -441,22 +407,10 @@
     },
     {
      "id": "tapir-03",
-     "type": "stock",
-     "query": "tapir water",
-     "queries": [
-      "tapir",
-      "tapir walking",
-      "tapir swimming",
-      "tapir eating",
-      "tapir forest",
-      "tapir mud",
-      "zebra",
-      "rhino",
-      "horse",
-      "savanna",
-      "palm trees sunset"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 6.85,
+     "source": "commons:File:Lowland Tapir (Tapirus terrestris) male (29050775020).jpg",
      "overlay": {
       "template": "ocean-fact",
       "cue": "weighs from about",
@@ -474,19 +428,15 @@
     {
      "id": "tapir-04",
      "type": "stock",
-     "query": "tapir swimming",
+     "query": "jungle river",
      "queries": [
       "tapir",
-      "tapir walking",
-      "tapir water",
-      "tapir eating",
-      "tapir forest",
-      "tapir mud",
-      "zebra",
-      "rhino",
-      "horse",
-      "savanna",
-      "palm trees sunset"
+      "horse running",
+      "horses grazing",
+      "mud",
+      "forest stream",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 6.85,
      "overlay": {
@@ -500,30 +450,19 @@
     },
     {
      "id": "tapir-05",
-     "type": "stock",
-     "query": "tapir eating",
-     "queries": [
-      "tapir",
-      "tapir walking",
-      "tapir water",
-      "tapir swimming",
-      "tapir forest",
-      "tapir mud",
-      "zebra",
-      "rhino",
-      "horse",
-      "savanna",
-      "palm trees sunset"
-     ],
-     "dur": 6.85
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.85,
+     "source": "commons:File:108 Male White rhinoceros walking in the Kalahari Desert of Namibia Photo by Giles Laurent.jpg",
+     "caption": "White rhinoceros · Namibia (a distant relative)"
     },
     {
      "id": "tapir-06",
      "type": "external-image",
-     "motion": "pan-right",
+     "motion": "push-in",
      "dur": 6.85,
-     "source": "commons:File:South American tapir (Tapirus terrestris) swimming Cristalino.jpg",
-     "caption": "Swimming tapir · Cristalino, Brazil"
+     "source": "commons:File:Danta en Canaima.jpg",
+     "caption": "Swimming tapir · Canaima, Venezuela"
     },
     {
      "id": "tapir-07",
@@ -535,22 +474,10 @@
     },
     {
      "id": "tapir-08",
-     "type": "stock",
-     "query": "zebra",
-     "queries": [
-      "tapir",
-      "tapir walking",
-      "tapir water",
-      "tapir swimming",
-      "tapir eating",
-      "tapir forest",
-      "tapir mud",
-      "rhino",
-      "horse",
-      "savanna",
-      "palm trees sunset"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": "rest",
+     "source": "commons:File:Anta pantanal.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "Tupi language",
@@ -595,14 +522,13 @@
     {
      "id": "ancient-03",
      "type": "stock",
-     "query": "jungle mist",
+     "query": "river dawn",
      "queries": [
-      "ancient forest",
-      "river dawn",
-      "tapir",
+      "jungle mist",
+      "rainforest",
       "fossil",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 5.23,
      "overlay": {
@@ -635,14 +561,13 @@
     {
      "id": "ancient-05",
      "type": "stock",
-     "query": "fossil",
+     "query": "jungle mist",
      "queries": [
-      "ancient forest",
+      "rainforest",
       "river dawn",
-      "jungle mist",
-      "tapir",
-      "savanna",
-      "palm trees sunset"
+      "fossil",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 4.78,
      "overlay": {
@@ -657,14 +582,13 @@
     {
      "id": "ancient-06",
      "type": "stock",
-     "query": "ancient forest",
+     "query": "rainforest",
      "queries": [
-      "river dawn",
       "jungle mist",
-      "tapir",
+      "river dawn",
       "fossil",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 4.6
     },
@@ -673,8 +597,8 @@
      "type": "external-image",
      "motion": "pull-out",
      "dur": "rest",
-     "source": "commons:File:Gruta do Janelão.JPG",
-     "caption": "Janelão cave · Peruaçu valley"
+     "source": "commons:File:Interior da Gruta do Janelão.jpg",
+     "caption": "Inside the Janelão cave · Peruaçu valley"
     }
    ]
   },
@@ -684,19 +608,11 @@
    "shots": [
     {
      "id": "gardener-01",
-     "type": "stock",
-     "query": "tapir eating",
-     "queries": [
-      "fruit forest floor",
-      "seeds",
-      "forest regrowth",
-      "tapir",
-      "rainforest",
-      "tapir walking",
-      "savanna",
-      "palm trees sunset"
-     ],
-     "dur": 4.5
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.5,
+     "source": "commons:File:6794 Pantanal tapir JF.jpg",
+     "caption": "Lowland tapir · Pantanal, Brazil"
     },
     {
      "id": "gardener-02",
@@ -717,8 +633,8 @@
       "tapir",
       "rainforest",
       "tapir walking",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 4.5
     },
@@ -733,8 +649,8 @@
       "tapir",
       "rainforest",
       "tapir walking",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 4.5
     },
@@ -749,8 +665,8 @@
       "forest regrowth",
       "rainforest",
       "tapir walking",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 4.5,
      "overlay": {
@@ -775,8 +691,8 @@
       "forest regrowth",
       "tapir",
       "tapir walking",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 4.5
     },
@@ -791,8 +707,8 @@
       "forest regrowth",
       "tapir",
       "rainforest",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 4.5,
      "overlay": {
@@ -815,8 +731,8 @@
       "tapir",
       "rainforest",
       "tapir walking",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": "rest"
     }
@@ -909,12 +825,12 @@
      "type": "stock",
      "query": "white deer",
      "queries": [
-      "albino",
-      "white animal",
+      "fallow deer",
+      "deer",
+      "white bird",
       "forest",
-      "tapir",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 5.02,
      "overlay": {
@@ -929,28 +845,28 @@
     {
      "id": "three_whites-02",
      "type": "stock",
-     "query": "albino",
+     "query": "fallow deer",
      "queries": [
       "white deer",
-      "white animal",
+      "deer",
+      "white bird",
       "forest",
-      "tapir",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 5.02
     },
     {
      "id": "three_whites-03",
      "type": "stock",
-     "query": "white animal",
+     "query": "deer",
      "queries": [
       "white deer",
-      "albino",
+      "fallow deer",
+      "white bird",
       "forest",
-      "tapir",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 6.5,
      "overlay": {
@@ -965,14 +881,14 @@
     {
      "id": "three_whites-04",
      "type": "stock",
-     "query": "forest",
+     "query": "white bird",
      "queries": [
       "white deer",
-      "albino",
-      "white animal",
-      "tapir",
-      "savanna",
-      "palm trees sunset"
+      "fallow deer",
+      "deer",
+      "forest",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 6.5,
      "overlay": {
@@ -997,12 +913,12 @@
      "type": "stock",
      "query": "white deer",
      "queries": [
-      "albino",
-      "white animal",
+      "fallow deer",
+      "deer",
+      "white bird",
       "forest",
-      "tapir",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 6.5,
      "overlay": {
@@ -1017,28 +933,28 @@
     {
      "id": "three_whites-07",
      "type": "stock",
-     "query": "albino",
+     "query": "fallow deer",
      "queries": [
       "white deer",
-      "white animal",
+      "deer",
+      "white bird",
       "forest",
-      "tapir",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 6.5
     },
     {
      "id": "three_whites-08",
      "type": "stock",
-     "query": "white animal",
+     "query": "deer",
      "queries": [
       "white deer",
-      "albino",
+      "fallow deer",
+      "white bird",
       "forest",
-      "tapir",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": "rest",
      "overlay": {
@@ -1063,12 +979,11 @@
      "queries": [
       "piebald horse",
       "holstein cow",
-      "spotted horse",
+      "horse",
       "cows meadow",
       "deer",
-      "fox",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 5.44
     },
@@ -1079,12 +994,11 @@
      "queries": [
       "magpie",
       "holstein cow",
-      "spotted horse",
+      "horse",
       "cows meadow",
       "deer",
-      "fox",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 5.44
     },
@@ -1095,12 +1009,11 @@
      "queries": [
       "magpie",
       "piebald horse",
-      "spotted horse",
+      "horse",
       "cows meadow",
       "deer",
-      "fox",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 5.44,
      "overlay": {
@@ -1115,16 +1028,15 @@
     {
      "id": "pied-04",
      "type": "stock",
-     "query": "spotted horse",
+     "query": "horse",
      "queries": [
       "magpie",
       "piebald horse",
       "holstein cow",
       "cows meadow",
       "deer",
-      "fox",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 6.67,
      "overlay": {
@@ -1144,11 +1056,10 @@
       "magpie",
       "piebald horse",
       "holstein cow",
-      "spotted horse",
+      "horse",
       "deer",
-      "fox",
-      "savanna",
-      "palm trees sunset"
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 6.67
     },
@@ -1173,8 +1084,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.67,
-     "source": "commons:File:069 Collared peccary in Encontro das Águas State Park Photo by Giles Laurent.jpg",
-     "caption": "Collared peccary · Brazil (ordinary color)"
+     "source": "commons:File:Tayassu tajacu.jpg",
+     "caption": "Collared peccary (ordinary color)"
     },
     {
      "id": "pied-09",
@@ -1201,42 +1112,36 @@
     {
      "id": "danger-01",
      "type": "stock",
-     "query": "tapir night",
+     "query": "night forest",
      "queries": [
-      "night forest",
-      "tapir",
-      "tapir calf",
-      "savanna dusk",
-      "savanna",
-      "palm trees sunset"
+      "moon night",
+      "jungle night",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 4.93
     },
     {
      "id": "danger-02",
      "type": "stock",
-     "query": "night forest",
+     "query": "moon night",
      "queries": [
-      "tapir night",
-      "tapir",
-      "tapir calf",
-      "savanna dusk",
-      "savanna",
-      "palm trees sunset"
+      "night forest",
+      "jungle night",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 4.93
     },
     {
      "id": "danger-03",
      "type": "stock",
-     "query": "tapir",
+     "query": "jungle night",
      "queries": [
-      "tapir night",
       "night forest",
-      "tapir calf",
-      "savanna dusk",
-      "savanna",
-      "palm trees sunset"
+      "moon night",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 6.02,
      "overlay": {
@@ -1267,14 +1172,12 @@
     {
      "id": "danger-06",
      "type": "stock",
-     "query": "tapir night",
+     "query": "moon night",
      "queries": [
       "night forest",
-      "tapir",
-      "tapir calf",
-      "savanna dusk",
-      "savanna",
-      "palm trees sunset"
+      "jungle night",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 6.02,
      "overlay": {
@@ -1312,46 +1215,39 @@
    "shots": [
     {
      "id": "worry-01",
-     "type": "stock",
-     "query": "savanna",
-     "queries": [
-      "palm trees",
-      "river",
-      "drought dry river",
-      "grassland",
-      "tapir",
-      "wetland",
-      "palm trees sunset"
-     ],
-     "dur": 6.16
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.16,
+     "source": "commons:File:Cerrado flower and vereda native vegetation in the back.jpg",
+     "caption": "Cerrado, with a vereda behind · Brazil"
     },
     {
      "id": "worry-02",
      "type": "stock",
-     "query": "palm trees",
+     "query": "tropical river",
      "queries": [
-      "savanna",
-      "river",
-      "drought dry river",
-      "grassland",
-      "tapir",
+      "palm trees",
+      "dry riverbed",
+      "drought",
+      "grass",
       "wetland",
-      "palm trees sunset"
+      "rainforest aerial",
+      "tropical forest"
      ],
      "dur": 6.16
     },
     {
      "id": "worry-03",
      "type": "stock",
-     "query": "river",
+     "query": "dry riverbed",
      "queries": [
-      "savanna",
       "palm trees",
-      "drought dry river",
-      "grassland",
-      "tapir",
+      "tropical river",
+      "drought",
+      "grass",
       "wetland",
-      "palm trees sunset"
+      "rainforest aerial",
+      "tropical forest"
      ],
      "dur": 7.16,
      "overlay": {
@@ -1365,46 +1261,32 @@
     },
     {
      "id": "worry-04",
-     "type": "stock",
-     "query": "drought dry river",
-     "queries": [
-      "savanna",
-      "palm trees",
-      "river",
-      "grassland",
-      "tapir",
-      "wetland",
-      "palm trees sunset"
-     ],
-     "dur": 7.16
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 7.16,
+     "source": "commons:File:Ocorrência do Cerrado em Gouveia - MG.jpg",
+     "caption": "Cerrado · Minas Gerais"
     },
     {
      "id": "worry-05",
-     "type": "stock",
-     "query": "grassland",
-     "queries": [
-      "savanna",
-      "palm trees",
-      "river",
-      "drought dry river",
-      "tapir",
-      "wetland",
-      "palm trees sunset"
-     ],
-     "dur": 7.16
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.16,
+     "source": "commons:File:Brazilian Tapir Harsha.jpg",
+     "caption": "Lowland tapir"
     },
     {
      "id": "worry-06",
      "type": "stock",
-     "query": "tapir",
+     "query": "wetland",
      "queries": [
-      "savanna",
       "palm trees",
-      "river",
-      "drought dry river",
-      "grassland",
-      "wetland",
-      "palm trees sunset"
+      "tropical river",
+      "dry riverbed",
+      "drought",
+      "grass",
+      "rainforest aerial",
+      "tropical forest"
      ],
      "dur": 7.16,
      "overlay": {
@@ -1421,21 +1303,21 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 7.16,
-     "source": "commons:File:Lobo Guará andando.jpg",
+     "source": "commons:File:Maned Wolf (16166629121).jpg",
      "caption": "Maned wolf (ordinary color)"
     },
     {
      "id": "worry-08",
      "type": "stock",
-     "query": "savanna",
+     "query": "palm trees",
      "queries": [
-      "palm trees",
-      "river",
-      "drought dry river",
-      "grassland",
-      "tapir",
+      "tropical river",
+      "dry riverbed",
+      "drought",
+      "grass",
       "wetland",
-      "palm trees sunset"
+      "rainforest aerial",
+      "tropical forest"
      ],
      "dur": "rest",
      "overlay": {
@@ -1455,27 +1337,23 @@
    "shots": [
     {
      "id": "finale-01",
-     "type": "stock",
-     "query": "palm trees sunset",
-     "queries": [
-      "tapir",
-      "savanna sunset",
-      "river dusk",
-      "night sky",
-      "savanna"
-     ],
-     "dur": 6.06
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.06,
+     "source": "commons:File:PARNA da Chapada dos Veadeiros - Andréa Favero(008).jpg",
+     "caption": "Cerrado at dusk · Chapada dos Veadeiros, Goiás"
     },
     {
      "id": "finale-02",
      "type": "stock",
-     "query": "tapir",
+     "query": "river sunset",
      "queries": [
       "palm trees sunset",
-      "savanna sunset",
-      "river dusk",
-      "night sky",
-      "savanna"
+      "jungle sunset",
+      "night sky stars",
+      "moon night",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 6.06
     },
@@ -1498,13 +1376,14 @@
     {
      "id": "finale-04",
      "type": "stock",
-     "query": "river dusk",
+     "query": "night sky stars",
      "queries": [
       "palm trees sunset",
-      "tapir",
-      "savanna sunset",
-      "night sky",
-      "savanna"
+      "river sunset",
+      "jungle sunset",
+      "moon night",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": 6.06
     },
@@ -1518,27 +1397,23 @@
     },
     {
      "id": "finale-06",
-     "type": "stock",
-     "query": "palm trees sunset",
-     "queries": [
-      "tapir",
-      "savanna sunset",
-      "river dusk",
-      "night sky",
-      "savanna"
-     ],
-     "dur": 6.06
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 6.06,
+     "source": "commons:File:Parque Nacional da Chapada dos Veadeiros Mirante da Janela.jpg",
+     "caption": "Cerrado at sunset · Chapada dos Veadeiros"
     },
     {
      "id": "finale-07",
      "type": "stock",
-     "query": "tapir",
+     "query": "river sunset",
      "queries": [
       "palm trees sunset",
-      "savanna sunset",
-      "river dusk",
-      "night sky",
-      "savanna"
+      "jungle sunset",
+      "night sky stars",
+      "moon night",
+      "tropical forest",
+      "palm trees"
      ],
      "dur": "rest"
     }

@@ -3,16 +3,16 @@
  "stock_profile": "tapir-cerrado",
  "max_shot": 7.0,
  "fallback": [
-  "savanna",
-  "palm trees sunset"
+  "tropical forest",
+  "palm trees"
  ],
  "scenes": {
   "hook": {
    "queries": [
-    "savanna dusk",
+    "tropical forest dusk",
     "palm trees sunset",
-    "tapir",
-    "bushes night"
+    "jungle dusk",
+    "bushes"
    ],
    "overlays": [
     {
@@ -27,10 +27,10 @@
   },
   "hook_question": {
    "queries": [
-    "savanna night",
-    "tapir",
-    "stars night sky",
-    "palm trees dusk"
+    "night sky stars",
+    "moon clouds night",
+    "jungle night",
+    "palm silhouette"
    ],
    "overlays": [
     {
@@ -45,13 +45,13 @@
   },
   "camera": {
    "queries": [
-    "camera trap",
-    "savanna",
     "dry forest",
-    "tapir",
+    "tropical forest",
+    "forest floor leaves",
     "bushes",
-    "sunrise savanna",
-    "sunset grassland"
+    "sunrise forest",
+    "grassland sunset",
+    "forest trail"
    ],
    "overlays": [
     {
@@ -93,14 +93,14 @@
   },
   "park": {
    "queries": [
-    "buriti palm",
-    "palm trees swamp",
-    "savanna brazil",
-    "cerrado",
-    "wetland palms",
+    "palm trees",
+    "swamp",
+    "wetland",
+    "tropical river",
+    "limestone cave",
+    "stalactite cave",
     "cave",
-    "canyon river",
-    "rock art"
+    "canyon river"
    ],
    "overlays": [
     {
@@ -171,15 +171,11 @@
   "tapir": {
    "queries": [
     "tapir",
-    "tapir walking",
-    "tapir water",
-    "tapir swimming",
-    "tapir eating",
-    "tapir forest",
-    "tapir mud",
-    "zebra",
-    "rhino",
-    "horse"
+    "horse running",
+    "horses grazing",
+    "jungle river",
+    "mud",
+    "forest stream"
    ],
    "overlays": [
     {
@@ -223,10 +219,9 @@
   },
   "ancient": {
    "queries": [
-    "ancient forest",
-    "river dawn",
     "jungle mist",
-    "tapir",
+    "rainforest",
+    "river dawn",
     "fossil"
    ],
    "overlays": [
@@ -297,9 +292,8 @@
   },
   "white": {
    "queries": [
-    "tapir",
-    "bushes",
-    "dry forest"
+    "dry forest",
+    "tropical forest"
    ],
    "overlays": [
     {
@@ -331,10 +325,10 @@
   "three_whites": {
    "queries": [
     "white deer",
-    "albino",
-    "white animal",
-    "forest",
-    "tapir"
+    "fallow deer",
+    "deer",
+    "white bird",
+    "forest"
    ],
    "overlays": [
     {
@@ -384,10 +378,9 @@
     "magpie",
     "piebald horse",
     "holstein cow",
-    "spotted horse",
+    "horse",
     "cows meadow",
-    "deer",
-    "fox"
+    "deer"
    ],
    "overlays": [
     {
@@ -418,11 +411,10 @@
   },
   "danger": {
    "queries": [
-    "tapir night",
     "night forest",
-    "tapir",
-    "tapir calf",
-    "savanna dusk"
+    "moon night",
+    "jungle night",
+    "tropical forest"
    ],
    "overlays": [
     {
@@ -455,13 +447,13 @@
   },
   "worry": {
    "queries": [
-    "savanna",
     "palm trees",
-    "river",
-    "drought dry river",
-    "grassland",
-    "tapir",
-    "wetland"
+    "tropical river",
+    "dry riverbed",
+    "drought",
+    "grass",
+    "wetland",
+    "rainforest aerial"
    ],
    "overlays": [
     {
@@ -493,10 +485,10 @@
   "finale": {
    "queries": [
     "palm trees sunset",
-    "tapir",
-    "savanna sunset",
-    "river dusk",
-    "night sky"
+    "river sunset",
+    "jungle sunset",
+    "night sky stars",
+    "moon night"
    ],
    "overlays": [
     {
@@ -554,13 +546,13 @@
   },
   "park-07": {
    "type": "external-image",
-   "source": "commons:File:Travessia do rio Peruaçu na Gruta do Janelão.jpg",
+   "source": "commons:File:Reflexo da Gruta do Janelão.jpg",
    "motion": "push-in",
-   "caption": "Peruaçu River inside the Janelão cave"
+   "caption": "Janelão cave · Cavernas do Peruaçu National Park"
   },
   "park-08": {
    "type": "external-image",
-   "source": "commons:File:Parque Nacional Cavernas do Peruacu Ascastilho 4.jpg",
+   "source": "commons:File:Claraboia da gruta do Janelão-2.jpg",
    "motion": "push-in"
   },
   "tapir-02": {
@@ -571,9 +563,9 @@
   },
   "tapir-06": {
    "type": "external-image",
-   "source": "commons:File:South American tapir (Tapirus terrestris) swimming Cristalino.jpg",
-   "motion": "pan-right",
-   "caption": "Swimming tapir · Cristalino, Brazil"
+   "source": "commons:File:Danta en Canaima.jpg",
+   "motion": "push-in",
+   "caption": "Swimming tapir · Canaima, Venezuela"
   },
   "tapir-07": {
    "type": "external-image",
@@ -605,9 +597,9 @@
   },
   "ancient-07": {
    "type": "external-image",
-   "source": "commons:File:Gruta do Janelão.JPG",
+   "source": "commons:File:Interior da Gruta do Janelão.jpg",
    "motion": "pull-out",
-   "caption": "Janelão cave · Peruaçu valley"
+   "caption": "Inside the Janelão cave · Peruaçu valley"
   },
   "gardener-02": {
    "type": "external-image",
@@ -671,9 +663,9 @@
   },
   "pied-08": {
    "type": "external-image",
-   "source": "commons:File:069 Collared peccary in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+   "source": "commons:File:Tayassu tajacu.jpg",
    "motion": "push-in",
-   "caption": "Collared peccary · Brazil (ordinary color)"
+   "caption": "Collared peccary (ordinary color)"
   },
   "pied-09": {
    "type": "image",
@@ -701,7 +693,7 @@
   },
   "worry-07": {
    "type": "external-image",
-   "source": "commons:File:Lobo Guará andando.jpg",
+   "source": "commons:File:Maned Wolf (16166629121).jpg",
    "motion": "push-in",
    "caption": "Maned wolf (ordinary color)"
   },
@@ -716,6 +708,80 @@
    "asset_id": "piebald_calf",
    "motion": "push-in",
    "label": "CAMERA TRAP · Pinho et al. 2026 · CC BY 4.0"
+  },
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Pasto do Cerrado Mineiro ao pôr do sol.jpg",
+   "motion": "pan-right",
+   "caption": "Cerrado at dusk · Minas Gerais"
+  },
+  "camera-01": {
+   "type": "external-image",
+   "source": "commons:File:Cerrado em Gouveia.jpg",
+   "motion": "pan-left",
+   "caption": "Cerrado · Gouveia, Minas Gerais"
+  },
+  "park-02": {
+   "type": "external-image",
+   "source": "commons:File:Brazilian Savanna - Valley of the Areias River Cerrado - Vale do Rio Areias (50836988912).jpg",
+   "motion": "push-in"
+  },
+  "tapir-01": {
+   "type": "external-image",
+   "source": "commons:File:Tapir Pantanal II.jpg",
+   "motion": "push-in"
+  },
+  "tapir-03": {
+   "type": "external-image",
+   "source": "commons:File:Lowland Tapir (Tapirus terrestris) male (29050775020).jpg",
+   "motion": "pan-left"
+  },
+  "tapir-05": {
+   "type": "external-image",
+   "source": "commons:File:108 Male White rhinoceros walking in the Kalahari Desert of Namibia Photo by Giles Laurent.jpg",
+   "motion": "pan-right",
+   "caption": "White rhinoceros · Namibia (a distant relative)"
+  },
+  "tapir-08": {
+   "type": "external-image",
+   "source": "commons:File:Anta pantanal.jpg",
+   "motion": "push-in"
+  },
+  "gardener-01": {
+   "type": "external-image",
+   "source": "commons:File:6794 Pantanal tapir JF.jpg",
+   "motion": "push-in",
+   "caption": "Lowland tapir · Pantanal, Brazil"
+  },
+  "worry-01": {
+   "type": "external-image",
+   "source": "commons:File:Cerrado flower and vereda native vegetation in the back.jpg",
+   "motion": "push-in",
+   "caption": "Cerrado, with a vereda behind · Brazil"
+  },
+  "worry-04": {
+   "type": "external-image",
+   "source": "commons:File:Ocorrência do Cerrado em Gouveia - MG.jpg",
+   "motion": "pan-right",
+   "caption": "Cerrado · Minas Gerais"
+  },
+  "worry-05": {
+   "type": "external-image",
+   "source": "commons:File:Brazilian Tapir Harsha.jpg",
+   "motion": "push-in",
+   "caption": "Lowland tapir"
+  },
+  "finale-01": {
+   "type": "external-image",
+   "source": "commons:File:PARNA da Chapada dos Veadeiros - Andréa Favero(008).jpg",
+   "motion": "pan-left",
+   "caption": "Cerrado at dusk · Chapada dos Veadeiros, Goiás"
+  },
+  "finale-06": {
+   "type": "external-image",
+   "source": "commons:File:Parque Nacional da Chapada dos Veadeiros Mirante da Janela.jpg",
+   "motion": "pull-out",
+   "caption": "Cerrado at sunset · Chapada dos Veadeiros"
   }
  }
 }
