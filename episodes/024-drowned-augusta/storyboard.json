@@ -20,7 +20,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 5.42
+     "dur": 5.42,
+     "pick": "pix:360527"
     },
     {
      "id": "hook-02",
@@ -35,7 +36,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 5.42
+     "dur": 5.42,
+     "pick": "pix:217540"
     },
     {
      "id": "hook-03",
@@ -58,7 +60,8 @@
        "text": "Seyhan reservoir · Adana, Turkey",
        "sub": "in dry autumns, theater steps appear"
       }
-     }
+     },
+     "pick": "pix:216017"
     },
     {
      "id": "hook-04",
@@ -81,7 +84,8 @@
        "text": "Drowned in 1955",
        "sub": "by a dam reservoir"
       }
-     }
+     },
+     "pick": "pix:79224"
     }
    ]
   },
@@ -109,7 +113,8 @@
        "text": "Who built it? Who drowned it?",
        "sub": "and why guard it now?"
       }
-     }
+     },
+     "pick": "pix:33241"
     },
     {
      "id": "hook_question-02",
@@ -123,7 +128,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 7.0
+     "dur": 7.0,
+     "pick": "pix:37697"
     },
     {
      "id": "hook_question-03",
@@ -137,7 +143,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:33239"
     }
    ]
   },
@@ -201,7 +208,8 @@
        ],
        "note": "positions approximate"
       }
-     }
+     },
+     "pick": "pix:147803"
     },
     {
      "id": "lake-02",
@@ -300,7 +308,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 6.48
+     "dur": 6.48,
+     "pick": "pix:72596"
     },
     {
      "id": "livia-03",
@@ -333,7 +342,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 6.48
+     "dur": 6.48,
+     "pick": "pix:33893"
     },
     {
      "id": "livia-05",
@@ -356,15 +366,10 @@
     {
      "id": "livia-06",
      "type": "stock",
-     "query": "ancient stones",
+     "query": "river valley aerial",
      "queries": [
-      "roman coins",
-      "ancient coins",
-      "marble ruins",
-      "roman columns",
-      "river valley",
-      "lake",
-      "ancient ruins"
+      "valley river fields",
+      "river bend aerial"
      ],
      "dur": "rest",
      "overlay": {
@@ -399,15 +404,16 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 6.32
+     "dur": 6.32,
+     "pick": "pix:33242"
     },
     {
      "id": "city-02",
      "type": "video",
-     "source": "veo:augusta_city_150ad",
+     "source": "veo:augusta_city_150ad_v2",
      "dur": 6.32,
      "veo": {
-      "prompt": "A small Roman provincial town in a wide river valley of southern Anatolia, about 150 AD: two crossing streets lined with marble columns, a semicircular stone theater on a low hill, a bath building, red tile roofs, green fields and a river, soft morning light, slow aerial drift, no people, no text, no logos, documentary style",
+      "prompt": "Reconstruction of a small ancient Roman provincial town about 150 AD in a wide river valley of southern Anatolia: one long straight paved street lined on both sides with tall white marble columns, a second colonnaded street crossing it, a semicircular open-air stone theater cut into a low hill, a rectangular stone bath building, low stone houses with flat terracotta tile roofs and no glass windows, no domes, no minarets, no modern buildings, olive trees and fields, a calm river, soft morning light, slow aerial drift, no people, no text, no logos, documentary style",
       "seconds": 7
      },
      "overlay": {
@@ -429,22 +435,11 @@
     },
     {
      "id": "city-04",
-     "type": "stock",
-     "query": "roman bath ruins",
-     "queries": [
-      "roman ruins",
-      "colonnade",
-      "ancient theater",
-      "ancient columns",
-      "roman road",
-      "ancient city ruins",
-      "necropolis",
-      "marble columns",
-      "ruins sunset",
-      "lake",
-      "ancient ruins"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 6.32,
+     "source": "commons:File:Akropolis anazarbos.jpg",
+     "caption": "Anazarbus · a Roman city nearby (not Augusta)",
      "overlay": {
       "template": "ocean-fact",
       "cue": "one to one and a half kilometers",
@@ -482,26 +477,16 @@
        "label": "theater seating, across",
        "unit": "m"
       }
-     }
+     },
+     "pick": "pix:127761"
     },
     {
      "id": "city-06",
-     "type": "stock",
-     "query": "roman road",
-     "queries": [
-      "roman ruins",
-      "colonnade",
-      "ancient theater",
-      "roman bath ruins",
-      "ancient columns",
-      "ancient city ruins",
-      "necropolis",
-      "marble columns",
-      "ruins sunset",
-      "lake",
-      "ancient ruins"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.53,
+     "source": "commons:File:Castabala, Osmaniye theatre.jpg",
+     "caption": "Castabala · a Roman theater nearby (not Augusta)",
      "overlay": {
       "template": "lower-third",
       "cue": "a cemetery",
@@ -552,24 +537,16 @@
        "text": "AD 431 · Council of Ephesus",
        "sub": "Tarianus, bishop of Augusta"
       }
-     }
+     },
+     "pick": "pix:32977"
     },
     {
      "id": "city-10",
      "type": "stock",
-     "query": "ruins sunset",
+     "query": "ancient manuscript",
      "queries": [
-      "roman ruins",
-      "colonnade",
-      "ancient theater",
-      "roman bath ruins",
-      "ancient columns",
-      "roman road",
-      "ancient city ruins",
-      "necropolis",
-      "marble columns",
-      "lake",
-      "ancient ruins"
+      "old book pages",
+      "parchment"
      ],
      "dur": 6.2
     },
@@ -590,7 +567,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:73726"
     }
    ]
   },
@@ -610,7 +588,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 5.1
+     "dur": 5.1,
+     "pick": "pix:156297"
     },
     {
      "id": "engineer-02",
@@ -624,7 +603,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 5.1
+     "dur": 5.1,
+     "pick": "pix:187064"
     },
     {
      "id": "engineer-03",
@@ -646,19 +626,16 @@
        "text": "1953 · W. G. Mitchell",
        "sub": "American engineer, Seyhan Dam survey"
       }
-     }
+     },
+     "pick": "pix:73729"
     },
     {
      "id": "engineer-04",
      "type": "stock",
-     "query": "fields valley",
+     "query": "valley fields aerial",
      "queries": [
-      "dam construction",
-      "river valley",
-      "old survey",
-      "ancient stones field",
-      "lake",
-      "ancient ruins"
+      "farmland hills aerial",
+      "green valley"
      ],
      "dur": 7.17
     },
@@ -705,22 +682,16 @@
        "text": "10 September 1955",
        "sub": "one day at Augusta"
       }
-     }
+     },
+     "pick": "pix:33237"
     },
     {
      "id": "gough-02",
-     "type": "stock",
-     "query": "old camera",
-     "queries": [
-      "ancient coins",
-      "ruins field",
-      "roman columns",
-      "old notebook",
-      "stone ruins",
-      "lake",
-      "ancient ruins"
-     ],
-     "dur": 4.91
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 4.91,
+     "source": "commons:File:AnavarzaAkropolis2.JPG",
+     "caption": "Anazarbus · Cilicia"
     },
     {
      "id": "gough-03",
@@ -734,15 +705,10 @@
     {
      "id": "gough-04",
      "type": "stock",
-     "query": "roman columns",
+     "query": "stone ruins field",
      "queries": [
-      "ancient coins",
-      "old camera",
-      "ruins field",
-      "old notebook",
-      "stone ruins",
-      "lake",
-      "ancient ruins"
+      "ancient ruins",
+      "ruins grass"
      ],
      "dur": 4.91
     },
@@ -767,7 +733,8 @@
        "text": "“Mr. Mitchell's accurate observations”",
        "sub": "Michael Gough, 1956"
       }
-     }
+     },
+     "pick": "pix:41146"
     },
     {
      "id": "gough-06",
@@ -782,20 +749,16 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 4.91
+     "dur": 4.91,
+     "pick": "pix:89835"
     },
     {
      "id": "gough-07",
      "type": "stock",
-     "query": "ancient coins",
+     "query": "ancient stone blocks",
      "queries": [
-      "old camera",
-      "ruins field",
-      "roman columns",
-      "old notebook",
-      "stone ruins",
-      "lake",
-      "ancient ruins"
+      "archaeological site",
+      "ruins stones"
      ],
      "dur": 4.91,
      "overlay": {
@@ -810,15 +773,10 @@
     {
      "id": "gough-08",
      "type": "stock",
-     "query": "old camera",
+     "query": "old photographs",
      "queries": [
-      "ancient coins",
-      "ruins field",
-      "roman columns",
-      "old notebook",
-      "stone ruins",
-      "lake",
-      "ancient ruins"
+      "vintage photos",
+      "old documents"
      ],
      "dur": "rest"
     }
@@ -831,30 +789,20 @@
     {
      "id": "akok-01",
      "type": "stock",
-     "query": "excavation",
+     "query": "archaeological site",
      "queries": [
-      "archaeology dig",
-      "ruins",
-      "measuring",
-      "old map",
-      "sunset ruins",
-      "lake",
-      "ancient ruins"
+      "ancient ruins field",
+      "excavation site ruins"
      ],
      "dur": 5.48
     },
     {
      "id": "akok-02",
      "type": "stock",
-     "query": "archaeology dig",
+     "query": "ruins columns",
      "queries": [
-      "excavation",
-      "ruins",
-      "measuring",
-      "old map",
-      "sunset ruins",
-      "lake",
-      "ancient ruins"
+      "fallen columns",
+      "ancient columns ruins"
      ],
      "dur": 5.48,
      "overlay": {
@@ -869,15 +817,10 @@
     {
      "id": "akok-03",
      "type": "stock",
-     "query": "ruins",
+     "query": "stone wall ruins",
      "queries": [
-      "excavation",
-      "archaeology dig",
-      "measuring",
-      "old map",
-      "sunset ruins",
-      "lake",
-      "ancient ruins"
+      "ancient wall",
+      "old stone wall"
      ],
      "dur": 4.48,
      "overlay": {
@@ -903,7 +846,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 4.48
+     "dur": 4.48,
+     "pick": "pix:26452"
     },
     {
      "id": "akok-05",
@@ -918,7 +862,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 4.48
+     "dur": 4.48,
+     "pick": "pix:30087"
     },
     {
      "id": "akok-06",
@@ -933,7 +878,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:32978"
     }
    ]
   },
@@ -972,7 +918,8 @@
        "label": "months a year under water",
        "unit": "months"
       }
-     }
+     },
+     "pick": "pix:154486"
     },
     {
      "id": "flood-03",
@@ -994,7 +941,8 @@
        "text": "2022 · underwater camera",
        "sub": "walls and columns ≈ 3 m deep"
       }
-     }
+     },
+     "pick": "pix:47499"
     }
    ]
   },
@@ -1022,7 +970,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 3.9
+     "dur": 3.9,
+     "pick": "pix:34016"
     },
     {
      "id": "sarcophagus-03",
@@ -1043,14 +992,10 @@
     {
      "id": "sarcophagus-04",
      "type": "stock",
-     "query": "stone relief",
+     "query": "carved stone",
      "queries": [
-      "ancient coins",
-      "marble",
-      "museum",
-      "old papers",
-      "lake",
-      "ancient ruins"
+      "stone carving",
+      "marble relief"
      ],
      "dur": 5.79
     },
@@ -1074,19 +1019,16 @@
        "text": "Akok's drawings, notes, photos",
        "sub": "what is left of 1955"
       }
-     }
+     },
+     "pick": "pix:329349"
     },
     {
      "id": "sarcophagus-06",
      "type": "stock",
-     "query": "ancient coins",
+     "query": "old coins",
      "queries": [
-      "marble",
-      "museum",
-      "stone relief",
-      "old papers",
-      "lake",
-      "ancient ruins"
+      "coins macro",
+      "antique coins"
      ],
      "dur": "rest"
     }
@@ -1118,7 +1060,8 @@
        "text": "September 2021",
        "sub": "Karaömerli · theater steps above water"
       }
-     }
+     },
+     "pick": "pix:89771"
     },
     {
      "id": "rising-02",
@@ -1134,7 +1077,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 6.68
+     "dur": 6.68,
+     "pick": "pix:186465"
     },
     {
      "id": "rising-03",
@@ -1168,7 +1112,8 @@
        "text": "“Stones bigger than a car”",
        "sub": "a local resident"
       }
-     }
+     },
+     "pick": "pix:228088"
     },
     {
      "id": "rising-05",
@@ -1192,7 +1137,8 @@
        "text": "2023",
        "sub": "again above water"
       }
-     }
+     },
+     "pick": "pix:128924"
     },
     {
      "id": "rising-06",
@@ -1231,7 +1177,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 4.68
+     "dur": 4.68,
+     "pick": "pix:28916"
     },
     {
      "id": "guardians-02",
@@ -1254,7 +1201,8 @@
        "text": "2023 · treasure hunters",
        "sub": "caught by villagers, handed to the gendarmerie"
       }
-     }
+     },
+     "pick": "pix:29238"
     },
     {
      "id": "guardians-03",
@@ -1269,7 +1217,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 3.95
+     "dur": 3.95,
+     "pick": "pix:131985"
     },
     {
      "id": "guardians-04",
@@ -1284,7 +1233,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 3.95
+     "dur": 3.95,
+     "pick": "pix:205561"
     },
     {
      "id": "guardians-05",
@@ -1299,7 +1249,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 3.95
+     "dur": 3.95,
+     "pick": "pix:201424"
     },
     {
      "id": "guardians-06",
@@ -1322,7 +1273,8 @@
        "text": "“We keep watch”",
        "sub": "a villager of Karaömerli"
       }
-     }
+     },
+     "pick": "pix:75968"
     },
     {
      "id": "guardians-07",
@@ -1345,7 +1297,8 @@
        "text": "11 January 2026",
        "sub": "first-degree archaeological site"
       }
-     }
+     },
+     "pick": "pix:258132"
     },
     {
      "id": "guardians-08",
@@ -1360,7 +1313,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 4.67
+     "dur": 4.67,
+     "pick": "pix:174891"
     },
     {
      "id": "guardians-09",
@@ -1375,7 +1329,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 4.67
+     "dur": 4.67,
+     "pick": "pix:30062"
     },
     {
      "id": "guardians-10",
@@ -1398,7 +1353,8 @@
        "text": "“Important, but late”",
        "sub": "historian Cezmi Yurtsever"
       }
-     }
+     },
+     "pick": "pix:23567"
     },
     {
      "id": "guardians-11",
@@ -1413,7 +1369,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:188763"
     }
    ]
   },
@@ -1423,17 +1380,11 @@
    "shots": [
     {
      "id": "drowned-01",
-     "type": "stock",
-     "query": "mosaic",
-     "queries": [
-      "roman mosaic",
-      "dam lake",
-      "river euphrates",
-      "sand",
-      "lake",
-      "ancient ruins"
-     ],
-     "dur": 5.67
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.67,
+     "source": "commons:File:Zeugma museum.jpg",
+     "caption": "Zeugma Mosaic Museum · Gaziantep"
     },
     {
      "id": "drowned-02",
@@ -1464,7 +1415,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 7.15
+     "dur": 7.15,
+     "pick": "pix:213431"
     },
     {
      "id": "drowned-04",
@@ -1486,19 +1438,16 @@
        "text": "Allianoi · 2010",
        "sub": "buried in sand before a dam lake"
       }
-     }
+     },
+     "pick": "pix:29440"
     },
     {
      "id": "drowned-05",
      "type": "stock",
-     "query": "sand",
+     "query": "sand dunes",
      "queries": [
-      "mosaic",
-      "roman mosaic",
-      "dam lake",
-      "river euphrates",
-      "lake",
-      "ancient ruins"
+      "sand wind",
+      "sand texture"
      ],
      "dur": "rest",
      "overlay": {
@@ -1547,7 +1496,8 @@
        "text": "A curtain of water",
        "sub": "closing in wet years, opening in dry ones"
       }
-     }
+     },
+     "pick": "pix:15779"
     },
     {
      "id": "finale-03",
@@ -1563,7 +1513,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 5.95
+     "dur": 5.95,
+     "pick": "pix:162824"
     },
     {
      "id": "finale-04",
@@ -1579,7 +1530,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 5.96
+     "dur": 5.96,
+     "pick": "pix:286278"
     },
     {
      "id": "finale-05",
@@ -1595,7 +1547,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 5.95
+     "dur": 5.95,
+     "pick": "pix:383161"
     },
     {
      "id": "finale-06",
@@ -1611,7 +1564,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": 5.95
+     "dur": 5.95,
+     "pick": "pix:16504"
     },
     {
      "id": "finale-07",
@@ -1634,7 +1588,8 @@
       "data": {
        "text": "Tell us in the comments"
       }
-     }
+     },
+     "pick": "pix:127129"
     },
     {
      "id": "finale-08",
@@ -1650,7 +1605,8 @@
       "lake",
       "ancient ruins"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:21551"
     }
    ]
   }

@@ -593,9 +593,9 @@
   },
   "city-02": {
    "type": "video",
-   "source": "veo:augusta_city_150ad",
+   "source": "veo:augusta_city_150ad_v2",
    "veo": {
-    "prompt": "A small Roman provincial town in a wide river valley of southern Anatolia, about 150 AD: two crossing streets lined with marble columns, a semicircular stone theater on a low hill, a bath building, red tile roofs, green fields and a river, soft morning light, slow aerial drift, no people, no text, no logos, documentary style",
+    "prompt": "Reconstruction of a small ancient Roman provincial town about 150 AD in a wide river valley of southern Anatolia: one long straight paved street lined on both sides with tall white marble columns, a second colonnaded street crossing it, a semicircular open-air stone theater cut into a low hill, a rectangular stone bath building, low stone houses with flat terracotta tile roofs and no glass windows, no domes, no minarets, no modern buildings, olive trees and fields, a calm river, soft morning light, slow aerial drift, no people, no text, no logos, documentary style",
     "seconds": 7
    }
   },
@@ -677,6 +677,167 @@
    "source": "commons:File:Adana Archaeological Museum Corridor.jpg",
    "motion": "pan-left",
    "caption": "Adana Museum"
+  },
+  "city-04": {
+   "type": "external-image",
+   "source": "commons:File:Akropolis anazarbos.jpg",
+   "motion": "pan-right",
+   "caption": "Anazarbus · a Roman city nearby (not Augusta)"
+  },
+  "city-06": {
+   "type": "external-image",
+   "source": "commons:File:Castabala, Osmaniye theatre.jpg",
+   "motion": "push-in",
+   "caption": "Castabala · a Roman theater nearby (not Augusta)"
+  },
+  "gough-02": {
+   "type": "external-image",
+   "source": "commons:File:AnavarzaAkropolis2.JPG",
+   "motion": "pan-left",
+   "caption": "Anazarbus · Cilicia"
+  },
+  "gough-04": {
+   "query": "stone ruins field",
+   "queries": [
+    "ancient ruins",
+    "ruins grass"
+   ]
+  },
+  "drowned-01": {
+   "type": "external-image",
+   "source": "commons:File:Zeugma museum.jpg",
+   "motion": "push-in",
+   "caption": "Zeugma Mosaic Museum · Gaziantep"
+  },
+  "livia-06": {
+   "query": "river valley aerial",
+   "queries": [
+    "valley river fields",
+    "river bend aerial"
+   ]
+  },
+  "engineer-04": {
+   "query": "valley fields aerial",
+   "queries": [
+    "farmland hills aerial",
+    "green valley"
+   ]
+  },
+  "gough-07": {
+   "query": "ancient stone blocks",
+   "queries": [
+    "archaeological site",
+    "ruins stones"
+   ]
+  },
+  "gough-08": {
+   "query": "old photographs",
+   "queries": [
+    "vintage photos",
+    "old documents"
+   ]
+  },
+  "akok-01": {
+   "query": "archaeological site",
+   "queries": [
+    "ancient ruins field",
+    "excavation site ruins"
+   ]
+  },
+  "akok-02": {
+   "query": "ruins columns",
+   "queries": [
+    "fallen columns",
+    "ancient columns ruins"
+   ]
+  },
+  "akok-03": {
+   "query": "stone wall ruins",
+   "queries": [
+    "ancient wall",
+    "old stone wall"
+   ]
+  },
+  "sarcophagus-06": {
+   "query": "old coins",
+   "queries": [
+    "coins macro",
+    "antique coins"
+   ]
+  },
+  "drowned-05": {
+   "query": "sand dunes",
+   "queries": [
+    "sand wind",
+    "sand texture"
+   ]
+  },
+  "city-10": {
+   "query": "ancient manuscript",
+   "queries": [
+    "old book pages",
+    "parchment"
+   ]
+  },
+  "sarcophagus-04": {
+   "query": "carved stone",
+   "queries": [
+    "stone carving",
+    "marble relief"
+   ]
   }
+ },
+ "picks": {
+  "hook-01": "pix:360527",
+  "hook-02": "pix:217540",
+  "hook-03": "pix:216017",
+  "hook-04": "pix:79224",
+  "hook_question-01": "pix:33241",
+  "hook_question-02": "pix:37697",
+  "hook_question-03": "pix:33239",
+  "lake-01": "pix:147803",
+  "livia-02": "pix:72596",
+  "livia-04": "pix:33893",
+  "city-01": "pix:33242",
+  "city-05": "pix:127761",
+  "city-09": "pix:32977",
+  "city-11": "pix:73726",
+  "engineer-01": "pix:156297",
+  "engineer-02": "pix:187064",
+  "engineer-03": "pix:73729",
+  "gough-01": "pix:33237",
+  "gough-05": "pix:41146",
+  "gough-06": "pix:89835",
+  "akok-04": "pix:26452",
+  "akok-05": "pix:30087",
+  "akok-06": "pix:32978",
+  "flood-02": "pix:154486",
+  "flood-03": "pix:47499",
+  "sarcophagus-02": "pix:34016",
+  "sarcophagus-05": "pix:329349",
+  "rising-01": "pix:89771",
+  "rising-02": "pix:186465",
+  "rising-04": "pix:228088",
+  "rising-05": "pix:128924",
+  "guardians-01": "pix:28916",
+  "guardians-02": "pix:29238",
+  "guardians-03": "pix:131985",
+  "guardians-04": "pix:205561",
+  "guardians-05": "pix:201424",
+  "guardians-06": "pix:75968",
+  "guardians-07": "pix:258132",
+  "guardians-08": "pix:174891",
+  "guardians-09": "pix:30062",
+  "guardians-10": "pix:23567",
+  "guardians-11": "pix:188763",
+  "drowned-04": "pix:29440",
+  "finale-02": "pix:15779",
+  "finale-03": "pix:162824",
+  "finale-04": "pix:286278",
+  "finale-05": "pix:383161",
+  "finale-06": "pix:16504",
+  "finale-07": "pix:127129",
+  "finale-08": "pix:21551",
+  "drowned-03": "pix:213431"
  }
 }
