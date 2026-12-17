@@ -37,9 +37,9 @@
 **Details (Claude Code):**
 - Folder `episodes/022-hidden-moth` (`"language": "en"`, en-US-AndrewNeural, 1403 words). Subscribe #1: word «subscribe» at 0:32,
   #2 at 8:54. Uploaded by `upload-built.yml` (run 50151245281) from the reviewed build run **50143943978**.
-- Pictures: 24 Commons photos, 62 Pixabay clips (new stock profile `tiger-moth`, PR #254), 2 Omni clips, Russian Far East map
+- Pictures: 26 Commons photos, 62 Pixabay clips (new stock profile `tiger-moth`, PR #254), 2 Omni clips, Russian Far East map
   (Toko-Stanovik 55.68N 130.15E, Bureya Reserve 51.93N 134.60E — Wikipedia; Khabarovsk, Yakutsk approximate; region labels
-  approximate), English overlays. Refused by the face detector (false hits on moths, bats, drawers): 14 Commons files — replaced.
+  approximate), English overlays. Refused by the face detector (false hits on moths, bats, drawers, landscapes): 19 Commons files — replaced; faces_ok not used.
 - Builds: 1 stopped at stock fetch (bats-09 pix:128010 tagged 3d/animation, #258); 2 rendered, stopped at `fill_meta`
   (description 5,605 > 5,000 chars) → review 1 + shorter sources (#259); 3 stopped at QA (doubt-04 pix:226572 and finale-02
   pix:220121 are the same file on Pixabay, #260); 4 stopped at narration (Azure HTTP 429 «Downstream Service Throttled», probably
