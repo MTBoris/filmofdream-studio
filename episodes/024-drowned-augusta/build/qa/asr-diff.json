@@ -367,7 +367,6 @@
   "to",
   "one",
   "and",
-  "a",
   "half",
   "kilometers",
   "across",
@@ -526,7 +525,7 @@
   "the",
   "village",
   "of",
-  "gyob",
+  "giub",
   "a",
   "bath",
   "a",
@@ -640,11 +639,11 @@
   "of",
   "the",
   "city",
-  "augustus",
-  "ciliciae",
+  "augusta",
+  "selissii",
   "augusta",
   "and",
-  "cilicia",
+  "selissia",
   "by",
   "then",
   "the",
@@ -671,7 +670,7 @@
   "and",
   "archaeologist",
   "mamed",
-  "akkak",
+  "akok",
   "with",
   "a",
   "small",
@@ -879,7 +878,7 @@
   "village",
   "of",
   "karo",
-  "murli",
+  "merli",
   "people",
   "could",
   "see",
@@ -1092,8 +1091,7 @@
   "flooded",
   "part",
   "of",
-  "z",
-  "gma",
+  "zyugma",
   "on",
   "the",
   "euphrates",
@@ -1115,7 +1113,6 @@
   "them",
   "are",
   "now",
-  "in",
   "a",
   "museum",
   "in",
@@ -1415,6 +1412,15 @@
    "minor": false
   },
   {
+   "t": 137.1,
+   "op": "delete",
+   "expected": "a",
+   "heard": "",
+   "line": "The Turkish archaeologist who mapped it later measured the city at about one to one and a half kilometers across, with walls around it. The seating area of the theater was about sixty-two meters wide.",
+   "flags": [],
+   "minor": false
+  },
+  {
    "t": 142.2,
    "op": "delete",
    "expected": "sixty-two sixty-two",
@@ -1472,7 +1478,7 @@
    "t": 199.6,
    "op": "replace",
    "expected": "G be",
-   "heard": "gyob",
+   "heard": "giub",
    "line": "In nineteen fifty-three, while he was scouting the valley for the new dam, he noticed ruins near the village of Gübe. A bath, a theater, a street lined with columns.",
    "flags": [
     "name"
@@ -1502,7 +1508,7 @@
    "minor": false
   },
   {
-   "t": 212.2,
+   "t": 212.3,
    "op": "delete",
    "expected": "tenth",
    "heard": "",
@@ -1553,10 +1559,10 @@
    "minor": false
   },
   {
-   "t": 243.1,
+   "t": 243.6,
    "op": "replace",
-   "expected": "Augusta",
-   "heard": "augustus",
+   "expected": "Ciliciae",
+   "heard": "selissii",
    "line": "The next year, his article came out in the journal Anatolian Studies. Its title was simply the name of the city. Augusta Ciliciae. Augusta in Cilicia.",
    "flags": [
     "name"
@@ -1566,10 +1572,12 @@
   {
    "t": 245.2,
    "op": "replace",
-   "expected": "in",
-   "heard": "and",
+   "expected": "in Cilicia",
+   "heard": "and selissia",
    "line": "The next year, his article came out in the journal Anatolian Studies. Its title was simply the name of the city. Augusta Ciliciae. Augusta in Cilicia.",
-   "flags": [],
+   "flags": [
+    "name"
+   ],
    "minor": false
   },
   {
@@ -1593,8 +1601,8 @@
   {
    "t": 259.5,
    "op": "replace",
-   "expected": "Mahmut Akok",
-   "heard": "mamed akkak",
+   "expected": "Mahmut",
+   "heard": "mamed",
    "line": "In September nineteen fifty-five, the Turkish authorities sent an architect and archaeologist, Mahmut Akok, with a small team.",
    "flags": [
     "name"
@@ -1602,7 +1610,7 @@
    "minor": false
   },
   {
-   "t": 262.6,
+   "t": 262.5,
    "op": "delete",
    "expected": "ten",
    "heard": "",
@@ -1687,8 +1695,8 @@
   {
    "t": 340.2,
    "op": "replace",
-   "expected": "Kara merli",
-   "heard": "karo murli",
+   "expected": "Kara",
+   "heard": "karo",
    "line": "In September twenty twenty-one, after a dry year, the lake dropped, and part of Augusta came out. Near the village of Karaömerli, people could see the curved steps of the theater, blocks of stone, and broken pottery on the shore.",
    "flags": [
     "name"
@@ -1790,7 +1798,7 @@
    "minor": false
   },
   {
-   "t": 425.1,
+   "t": 425.2,
    "op": "delete",
    "expected": "two thousand",
    "heard": "",
@@ -1813,11 +1821,20 @@
    "t": 428.5,
    "op": "replace",
    "expected": "Zeugma",
-   "heard": "z gma",
+   "heard": "zyugma",
    "line": "In the year two thousand, the Birecik Dam flooded part of Zeugma, on the Euphrates. Archaeologists had about a year of emergency digs to save its Roman mosaics. Many of them are now in a museum in Gaziantep.",
    "flags": [
     "name"
    ],
+   "minor": false
+  },
+  {
+   "t": 436.7,
+   "op": "delete",
+   "expected": "in",
+   "heard": "",
+   "line": "In the year two thousand, the Birecik Dam flooded part of Zeugma, on the Euphrates. Archaeologists had about a year of emergency digs to save its Roman mosaics. Many of them are now in a museum in Gaziantep.",
+   "flags": [],
    "minor": false
   },
   {
