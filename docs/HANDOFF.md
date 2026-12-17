@@ -1,4 +1,49 @@
-# HANDOFF — Film of Dream (state on 2026-12-17, night)
+# HANDOFF — Film of Dream (state on 2026-12-17, late night)
+
+## Episode 024 «Augusta, the Roman city under the Seyhan reservoir» — extra episode, uploaded UNLISTED (manual run of the daily task, 2026-12-17)
+**Кратко для Бориса (по-русски):**
+- **024 — «A Roman City Drowned in 1955 Keeps Rising From a Turkish Lake»** — https://youtu.be/azESgugeCZs
+  (unlisted, категория 24 — проверено yt-check; обложка стоит — лог загрузки; `containsSyntheticMedia: true` отправляет `yt_upload.py`).
+  Длина **8:23**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2026-12-27, 14:00 UTC** — после 022 (12-25, по плану) и 023 (12-26, по плану). yt-check 2026-12-17: 022 и 024 —
+  unlisted без даты.
+- Тема (выбрана заранее, «тебе решать» → решение Claude): римский город Augusta (Киликия), названный в честь Ливии, жены Августа, под
+  водохранилищем плотины Сейхан у Аданы. 1953 — американский инженер W. G. Mitchell заметил руины при изысканиях; 10.09.1955 — один день
+  у Майкла и Мэри Гоу (статья «Augusta Ciliciae», *Anatolian Studies* 6, 1956); сентябрь 1955 — ≈ 10 дней у Махмута Акока; потом вода.
+  Медузин саркофаг и монеты — в музее Аданы. В засуху 2021 и 2023 театр выходил из воды; в 2023 кладоискателей поймали жители и
+  сдали жандармам; 11.01.2026 водохранилище — археологическая зона 1-й степени. Коротко: засуха 2025 (минимум за 52 года), Зевгма, Аллианой.
+  Настроение: **загадочное**. Источники **турецкие** (AA, NTV, Sözcü, Türkiye Gazetesi, Cumhuriyet, Arkeofili, Bengü Türk) + первая
+  страница статьи Гоу 1956 + архив BIAA + Википедия.
+- **YouTube проверен** (yt-search run 50155736198): английских видео об Augusta нет; на турецком — новости 2021–2022 (1:00–4:57),
+  рассказ историка Cezmi Yurtsever 7:29, Shorts. Ролик «Ancient City Of Augusta Rises As Water Recedes», о котором шла речь при выборе
+  темы, мой поиск не нашёл.
+- **Что НЕ подтвердилось и поэтому не вошло в текст:** что город выходил из воды в 2026 году (NTV 28.05.2026 пишет только о статусе
+  зоны); «Gough работал в Анаварзе в 1955» — по Википедии он вёл обзор Анаварзы в 1949–1951, поэтому в тексте «had worked at Anazarbus».
+  Дата основания спорная (СМИ пишут «I в. до н. э.» и «58 до н. э. – 29 н. э.» — это годы жизни Ливии) → в тексте: «oldest coins ≈ AD 20,
+  town may be a little older». Расхождения — в `script.md` («Проверено»).
+- **Самой Augusta в кадре почти нет** (фото агентств не брали): Commons — водохранилище Сейхан (вкл. снимок с МКС), музей Аданы, бюст
+  Ливии (Лувр), монеты Augusta (BnF, PD), руины соседних Кастабалы и Аназарба **с подписью «not Augusta»**, мозаика «Цыганка» и музей
+  Зевгмы. Карта Аданы и водохранилища кодом (позиции приблизительные).
+- **Реконструкции Omni Flash: 4 запроса = $1.96** (город ≈ 150 г. — первая версия вышла с черепичными домами нового времени и
+  куполами, переснята; вода над колоннами и театром, 1955; театр выходит из обмелевшего озера). В видео 3 клипа.
+  **Декабрь: $16.59 из $30** (вместе с 023).
+- Мелочи, на которые стоит глянуть: подпись RECONSTRUCTION (2:02, 4:42, 5:44) на листах кадров закрыта меткой времени — в shots.json
+  она есть, проверьте глазами; сток руин — других мест (римский акведук в Испании 1:56, руины с колоннами 0:22–0:42, 4:12–4:22) без
+  подписи Augusta; у музея Зевгмы (7:02) мелкие фигуры людей вдали; плотина под «Allianoi · 2010» (7:22) — не та плотина, просто
+  иллюстрация; счётчики «67 km²», «5 months» показывают промежуточные числа при анимации. Произношение (ASR, послушать):
+  Seyhan → «sehan», Gübe → «giub», Gough → «goff» (так и произносится), Ciliciae → «selissii», Mahmut Akok → «mamedaqq», Karaömerli.
+
+**Details (Claude Code):**
+- Folder `episodes/024-drowned-augusta` (`"language": "en"`, en-US-AndrewNeural, 1305 words). Subscribe #1: word «subscribe» at 0:35,
+  #2 at 8:15. Uploaded by `upload-built.yml` (run 50178785253) from the reviewed build run **50173500835**.
+- Pictures: 23 Commons/NASA photos, 62 Pixabay clips (new stock profile `drowned-city`, PR #268), 3 Omni clips, Adana map.
+  Refused by the face detector (false hits on coins, busts, ruins, mosaics): 12 Commons files — replaced; `faces_ok` was set for the
+  Livia bust, the Augusta coins and the Zeugma mosaic (ancient art) but the detector still refused some; those were replaced too.
+- Builds: 1 rendered, stopped at `fill_meta` (description 5,403 > 5,000); review 1 → #274 (child's portrait photo in a candle clip 4:10,
+  modern building behind ruins 1:56, house on a weir 3:02, dunes under the Augusta line 7:28). Build 2 reviewed (changed places checked
+  on the frame sheets; the rest as in build 1): no people/faces close up, no logos, no Cyrillic drawn, no agency photos.
+- Lesson: the description limit (5,000 with credits) was hit twice today (022, 024) — keep meta.json under ≈ 3,400 characters before
+  {IMAGE_CREDITS} when there are 20+ Commons photos.
 
 ## Episode 023 «The piebald tapir of the Cerrado» — uploaded UNLISTED (scheduled run, 2026-12-17)
 **Кратко для Бориса (по-русски):**
