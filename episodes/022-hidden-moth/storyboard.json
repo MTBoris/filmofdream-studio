@@ -103,8 +103,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.36,
-     "source": "commons:File:(MHNT) Arctia caja caja - Ciechanow Poland - male dorsal.jpg",
-     "caption": "Garden tiger moth · museum specimen"
+     "source": "commons:File:Insect specimen drawer New Zealand Arthropod Collection.jpg",
+     "caption": "A museum insect drawer · New Zealand"
     },
     {
      "id": "hook_question-03",
@@ -431,23 +431,38 @@
     {
      "id": "drawer-04",
      "type": "stock",
-     "query": "antique",
+     "query": "old cabinet",
      "queries": [
-      "vintage key",
-      "old letters",
-      "old map"
+      "insect collection",
+      "butterfly collection",
+      "museum",
+      "moth collection",
+      "microscope insect",
+      "old books",
+      "specimen",
+      "moth night",
+      "mountain tundra"
      ],
-     "dur": 5.55
+     "dur": 5.55,
+     "pick": "pix:26452"
     },
     {
      "id": "drawer-05",
      "type": "stock",
-     "query": "butterfly wings",
+     "query": "moth collection",
      "queries": [
-      "butterfly macro",
-      "moth on wall"
+      "insect collection",
+      "butterfly collection",
+      "museum",
+      "old cabinet",
+      "microscope insect",
+      "old books",
+      "specimen",
+      "moth night",
+      "mountain tundra"
      ],
-     "dur": 5.55
+     "dur": 5.55,
+     "pick": "pix:29722"
     },
     {
      "id": "drawer-06",
@@ -488,10 +503,17 @@
     {
      "id": "drawer-08",
      "type": "stock",
-     "query": "magnifying glass",
+     "query": "specimen",
      "queries": [
-      "old map",
-      "vintage compass"
+      "insect collection",
+      "butterfly collection",
+      "museum",
+      "old cabinet",
+      "moth collection",
+      "microscope insect",
+      "old books",
+      "moth night",
+      "mountain tundra"
      ],
      "dur": 6.68,
      "overlay": {
@@ -501,17 +523,26 @@
        "text": "Why so long?",
        "sub": "very variable · rare in collections"
       }
-     }
+     },
+     "pick": "pix:122835"
     },
     {
      "id": "drawer-09",
      "type": "stock",
-     "query": "old paper",
+     "query": "insect collection",
      "queries": [
-      "parchment",
-      "vintage"
+      "butterfly collection",
+      "museum",
+      "old cabinet",
+      "moth collection",
+      "microscope insect",
+      "old books",
+      "specimen",
+      "moth night",
+      "mountain tundra"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:41146"
     }
    ]
   },
@@ -524,10 +555,16 @@
      "type": "stock",
      "query": "tiger moth",
      "queries": [
-      "jersey tiger",
-      "moth on flower"
+      "moth wings",
+      "mountain tundra",
+      "moth macro",
+      "arctic tundra",
+      "mountain flowers",
+      "larch forest",
+      "moth night"
      ],
-     "dur": 5.34
+     "dur": 5.34,
+     "pick": "pix:37168"
     },
     {
      "id": "name-02",
@@ -556,10 +593,15 @@
     {
      "id": "name-03",
      "type": "stock",
-     "query": "moth",
+     "query": "mountain tundra",
      "queries": [
-      "night butterfly",
-      "moth macro"
+      "tiger moth",
+      "moth wings",
+      "moth macro",
+      "arctic tundra",
+      "mountain flowers",
+      "larch forest",
+      "moth night"
      ],
      "dur": 6.51,
      "overlay": {
@@ -571,15 +613,21 @@
        "unit": "cm",
        "note": "≈ 2 inches"
       }
-     }
+     },
+     "pick": "pix:76247"
     },
     {
      "id": "name-04",
      "type": "stock",
-     "query": "butterfly wings macro",
+     "query": "moth macro",
      "queries": [
-      "wing pattern",
-      "moth wing"
+      "tiger moth",
+      "moth wings",
+      "mountain tundra",
+      "arctic tundra",
+      "mountain flowers",
+      "larch forest",
+      "moth night"
      ],
      "dur": 6.51,
      "overlay": {
@@ -589,7 +637,8 @@
        "text": "A double loop",
        "sub": "light band at the base of the front wing"
       }
-     }
+     },
+     "pick": "pix:109392"
     },
     {
      "id": "name-05",
@@ -698,11 +747,20 @@
     },
     {
      "id": "bears-03",
-     "type": "external-image",
-     "motion": "pan-left",
+     "type": "stock",
+     "query": "tiger moth",
+     "queries": [
+      "hairy caterpillar",
+      "caterpillar",
+      "garden tiger moth",
+      "moth wings",
+      "caterpillar leaf",
+      "moth orange",
+      "moth night",
+      "mountain tundra"
+     ],
      "dur": 5.49,
-     "source": "commons:File:Arctia caja - caterpillar 1 (HS).JPG",
-     "caption": "Garden tiger moth caterpillar"
+     "pick": "pix:85712"
     },
     {
      "id": "bears-04",
@@ -758,12 +816,19 @@
     {
      "id": "bears-07",
      "type": "stock",
-     "query": "cinnabar moth",
+     "query": "moth orange",
      "queries": [
-      "red moth",
-      "burnet moth"
+      "hairy caterpillar",
+      "caterpillar",
+      "tiger moth",
+      "garden tiger moth",
+      "moth wings",
+      "caterpillar leaf",
+      "moth night",
+      "mountain tundra"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:119636"
     }
    ]
   },
@@ -774,12 +839,19 @@
     {
      "id": "bats-01",
      "type": "stock",
-     "query": "bat flying night",
+     "query": "bat flying",
      "queries": [
-      "bats cave",
-      "bats flying"
+      "bats night",
+      "moth night",
+      "bat",
+      "moth light",
+      "night sky",
+      "bats dusk",
+      "moth flying",
+      "mountain tundra"
      ],
-     "dur": 6.12
+     "dur": 6.12,
+     "pick": "pix:202877"
     },
     {
      "id": "bats-02",
@@ -841,11 +913,20 @@
     },
     {
      "id": "bats-06",
-     "type": "external-image",
-     "motion": "pan-right",
+     "type": "stock",
+     "query": "night sky",
+     "queries": [
+      "bat flying",
+      "bats night",
+      "moth night",
+      "bat",
+      "moth light",
+      "bats dusk",
+      "moth flying",
+      "mountain tundra"
+     ],
      "dur": 6.45,
-     "source": "commons:File:Big Brown Bat (Eptesicus fuscus) - Flickr - GregTheBusker.jpg",
-     "caption": "Big brown bats at rest"
+     "pick": "pix:205561"
     },
     {
      "id": "bats-07",
@@ -1337,20 +1418,37 @@
     {
      "id": "barcode-03",
      "type": "stock",
-     "query": "test tube rack",
+     "query": "microscope",
      "queries": [
-      "pipette",
-      "laboratory samples"
+      "dna",
+      "laboratory",
+      "moth macro",
+      "butterfly",
+      "test tubes",
+      "moth wings",
+      "science",
+      "moth night",
+      "mountain tundra"
      ],
-     "dur": 6.38
+     "dur": 6.38,
+     "pick": "pix:216231"
     },
     {
      "id": "barcode-04",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "moth macro",
+     "queries": [
+      "dna",
+      "laboratory",
+      "microscope",
+      "butterfly",
+      "test tubes",
+      "moth wings",
+      "science",
+      "moth night",
+      "mountain tundra"
+     ],
      "dur": 6.87,
-     "source": "commons:File:Two-barred flasher (Astraptes fulgerator azul).jpg",
-     "caption": "Astraptes fulgerator",
      "overlay": {
       "template": "lower-third",
       "cue": "Costa Rica",
@@ -1358,7 +1456,8 @@
        "text": "2004 · Costa Rica",
        "sub": "one “species” → at least 10"
       }
-     }
+     },
+     "pick": "pix:12060"
     },
     {
      "id": "barcode-05",
@@ -1414,15 +1513,22 @@
       "mountain tundra",
       "moth wings"
      ],
-     "dur": 5.08
+     "dur": 5.08,
+     "pick": "pix:166341"
     },
     {
      "id": "shelf-02",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "moth macro",
+     "queries": [
+      "insect collection",
+      "butterfly collection",
+      "moth night",
+      "hairy caterpillar",
+      "mountain tundra",
+      "moth wings"
+     ],
      "dur": 5.08,
-     "source": "commons:File:Insect specimen drawer New Zealand Arthropod Collection.jpg",
-     "caption": "Insect collection · New Zealand",
      "overlay": {
       "template": "ocean-fact",
       "cue": "six hundred species",
@@ -1432,7 +1538,8 @@
        "unit": "",
        "note": "random sample · study of 2012"
       }
-     }
+     },
+     "pick": "pix:12159"
     },
     {
      "id": "shelf-03",
@@ -1456,7 +1563,8 @@
        "unit": "years",
        "note": "on average"
       }
-     }
+     },
+     "pick": "pix:24014"
     },
     {
      "id": "shelf-04",
@@ -1478,7 +1586,8 @@
       "mountain tundra",
       "moth wings"
      ],
-     "dur": 5.08
+     "dur": 5.08,
+     "pick": "pix:85710"
     },
     {
      "id": "shelf-06",
@@ -1492,7 +1601,8 @@
       "hairy caterpillar",
       "moth wings"
      ],
-     "dur": 5.08
+     "dur": 5.08,
+     "pick": "pix:74490"
     },
     {
      "id": "shelf-07",
@@ -1514,7 +1624,8 @@
        "text": "“Almost never recognized in the field”",
        "sub": "Benoît Fontaine et al., 2012"
       }
-     }
+     },
+     "pick": "pix:62002"
     }
    ]
   },
