@@ -31,7 +31,7 @@
 - New workflow **Fetch an open-access figure** (`fetch-figure.yml`): downloads one figure of a CC BY article (hosts minio.scielo.br /
   www.scielo.br only) into `build/figures/`; the panels were cropped by hand into `assets/piebald_*.jpg` (blurred 16:9 background,
   panel letters and the Bushnell logo removed) and `assets/camera_map.jpg`. Credit line in the description.
-- Pictures: 6 camera-trap frames + study map (CC BY 4.0), 31 Commons photos (all through `realimg.py check`; 10 refused by the face
+- Pictures: 6 camera-trap frames + study map (CC BY 4.0), 31 Commons photos (all through `realimg.py check`; 14 refused by the face
   detector on tapirs/caves/wolf/peccary — replaced, faces_ok not used), 40 Pixabay clips (new stock profile `tapir-cerrado`; the first
   candidate run was full of African savanna animals — the profile now drops them), 2 Omni clips, Minas Gerais map, English overlays.
 - Builds: 1 rendered but stopped at `fill_meta` (description 5,118 > 5,000) — review of its 9 frame sheets: cows clip with a striped
