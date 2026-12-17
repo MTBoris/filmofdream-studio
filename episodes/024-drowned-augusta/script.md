@@ -79,3 +79,7 @@
 - Инженер: BIAA — «W.G. Mitchell, American engineer, found it in 1953 during reconnaissance for the Seyhan Dam»; Гоу — «credit … to Mr. Mitchell's accurate observations».
 - Решение о статусе: дата публикации 11.01.2026 — NTV 28.05.2026 и Bengü Türk (AA) 11.01.2026.
 - Произношение (Andrew, en-US): Seyhan, Adana, Gübe, Karaömerli, Anazarbus, Ciliciae, Tarianus, Mahmut Akok, Gough, Zeugma, Birecik, Allianoi — проверить по `asr-diff.md`.
+
+## Картинки в сборке (Claude Code, 2026-12-17)
+- Загружено unlisted: https://youtu.be/azESgugeCZs (сборка 50173500835, 8:23). Подробности — `docs/HANDOFF.md`.
+- Реконструкции: город ≈ 150 г. (city-02, v2), вода над руинами 1955 (flood-01), театр в обмелевшем озере (rising-03) — $1.96 вместе с бракованной v1.
