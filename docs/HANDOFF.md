@@ -1,4 +1,46 @@
-# HANDOFF — Film of Dream (state on 2026-12-17, late night)
+# HANDOFF — Film of Dream (state on 2026-12-18)
+
+## Episode 025 «The fish in prism goggles» — uploaded UNLISTED (scheduled run, 2026-12-18)
+**Кратко для Бориса (по-русски):**
+- **025 — «A Student Put Prism Goggles on a Fish. Then It Started Missing Its Food»** — https://youtu.be/g82oT8jXuqI
+  (unlisted, категория 24 — проверено yt-check; обложка стоит — лог загрузки «thumbnail set»; `containsSyntheticMedia: true` отправляет `yt_upload.py`). Длина **8:34**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2026-12-28, 14:00 UTC** — следующий свободный день (yt-check 2026-12-18: 021 12-24, 022 12-25, 023 12-26,
+  024 12-27 — все private + publishAt).
+- Тема: студент 3-го курса Киотского университета Тайтиро Ода сделал для полосатых цихлид (convict cichlid) лёгкие очки с призмами —
+  корм кажется ближе. С обычными очками (акриловые пластинки) рыбы промахнулись 1 раз из 64, с призмами — 13 из 72 (≈ в 12 раз чаще),
+  и при промахах начинали открывать рот в среднем на 9,7 мм дальше от корма, чем при удачных попытках. Вывод авторов: цихлиды могут
+  оценивать расстояние двумя глазами (стереозрение); по-видимому, половины мозга рыбы сводят две картинки вместе. Статья Oda & Satoh, *Journal of Comparative Psychology*,
+  10.12.2026; пресс-релиз Киото 14.12.2026. Вокруг: как стереозрение работает у нас (6,5 см между глазами), стереоскоп Уитстона 1838,
+  случайно-точечные стереограммы Белы Юлеса (Bell Labs, ≈ 1956) и Magic Eye, богомолы в 3D-очках на пчелином воске (Ньюкасл, 2016),
+  каракатицы с очками на липучке (Миннесота / Вудс-Хол, 2020). Настроение: **смешное / удивительное** (после загадочных 023 и 024).
+  Источник — **японский** (Киотский университет, страница и PDF).
+- **YouTube проверен** (yt-search run 50376544349): на английском видео о рыбе в очках нет (только 52-секундный дайджест новостей Азии);
+  на японском — Shorts и ролик 6:33 с 1 просмотром; на испанском — Short. Отброшенные темы (древнейший гребнистый крокодил Тайваня —
+  уже 3 английских ролика 8–11 мин; выводок из 7 манулят в Тыве — не свежий; землеройка из Колорадо — в англ. прессе) — в `script.md`.
+- **Фото рыб в очках из Киото не под свободной лицензией** — в видео их нет. Очки на рыбе — только реконструкция с надписью
+  RECONSTRUCTION, в описании так и написано.
+- **Реконструкции Omni Flash: 3 клипа = $1.54** (рыба в очках с призмами у гранулы корма; каракатица в красно-синих очках перед экраном;
+  стол Уитстона 1838 со стереоскопом; все с первого раза). **Декабрь: $18.13 из $30.**
+- Мелочи, на которые стоит глянуть: подпись RECONSTRUCTION на листах кадров закрыта меткой времени (в shots.json есть) — проверьте глазами
+  на 2:00, 4:10, 5:54; в сценах про рыб вообще — сток с морскими/аквариумными рыбами разных видов без подписей (под словом «convict
+  cichlid» — только фото Commons самой цихлиды); 1:00 — цихлида в сачке (фото iNaturalist); 4:26 и 8:22 — пёстрая каракатица (другой
+  вид, без подписи); 5:12 — храм в Киото с меткой KYOTO под именем студента (метку на листах кадров тоже закрывает время); счётчики «8–9», «6.5 cm», «13 / 72», «9.7 mm» показывают
+  промежуточные числа при анимации. Сцена Юлеса (2:18–2:52) — случайные точки, нарисованные кодом (пара, рамка, красно-синий анаглиф,
+  автостереограмма со спрятанной рыбой). Произношение (ASR): Julesz → «bela gilesh» (2:23), Taichiro → «takeru» (5:13), Satoh → «sato».
+
+**Details (Claude Code):**
+- Folder `episodes/025-fish-goggles` (`"language": "en"`, en-US-AndrewNeural, 1384 words). Subscribe #1: word «subscribe» at 0:31,
+  #2 at 8:26. Uploaded by `upload-built.yml` (run 50399309544) from the reviewed build run **50392931796**.
+- Pictures: 16 Commons photos (convict cichlids ×3 + pale strain, prism, Wheatstone (PD Nadar photo, `faces_ok`), 2 PSM stereoscope
+  drawings, 3 mantises, MBL Lillie Lab, 3 European cuttlefish, Lake Tanganyika), 5 random-dot pictures drawn by code, 63 Pixabay clips
+  (new stock profile `fish-vision`), 3 Omni clips, Central America map, English overlays.
+  Refused by the face detector (false hits on fish/cuttlefish): Archocentrus female, Convicts Cichlids, Sepia DD62/DD02/DD63/DD64 —
+  replaced; `faces_ok` used only on the Wheatstone portrait.
+- Stock profile `fish-vision` had `vessels=False`, so every clip tagged «swimming» (all fish) was dropped → `vessels=True` with every
+  boat/diver word moved into `forbid` (#279). Realimg search with 5 «;» queries returned nothing → run one query per search.
+- Builds: 1 (50385420966) review → #281 (a grasshopper tagged «praying mantis» under the mantis line 8:16; Wheatstone engraving was
+  CC BY → PD photo; KYOTO label on the temple). Build 2 reviewed: the 3 changed shots checked on sheets 02/06/09, the other 6 sheets are pixel-identical to the reviewed build 1 — no people or faces (except the PD Wheatstone portrait), no logos, no Cyrillic in frames/shots.json/description, no fishing/dead fish, no look-alikes under the convict cichlid name; description 4,309 chars.
+
 
 ## Episode 024 «Augusta, the Roman city under the Seyhan reservoir» — extra episode, uploaded UNLISTED (manual run of the daily task, 2026-12-17)
 **Кратко для Бориса (по-русски):**

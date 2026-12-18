@@ -93,3 +93,8 @@
 - Каракатицы: число 11 (Smithsonian) в текст не вошло; «most pulled them off at first» — Smithsonian.
 - Мнения Оды и Сато — пересказ из PDF, без кавычек.
 - Произношение (Andrew, en-US): cichlid («SIK-lid»), Amatitlania, Wheatstone, Béla Julesz, Rossel, Taichiro Oda, Shun Satoh, Hakubi, Tanganyika, Malawi — проверить по `asr-diff.md`.
+
+## Картинки в сборке (Claude Code, 2026-12-18)
+- Загружено unlisted: https://youtu.be/g82oT8jXuqI (сборка 50392931796, 8:34). Подробности — `docs/HANDOFF.md`.
+- Реконструкции: стол Уитстона 1838 (wheatstone-02), каракатица в 3D-очках (cuttlefish-03), цихлида в очках с призмами (goggles-03) — $1.54.
+- Сцена Юлеса — 5 картинок из случайных точек, нарисованных кодом (`assets/random_dot_*.png`).
