@@ -1,0 +1,643 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 025 (Kyoto student's prism goggles for convict cichlids). English overlays. Kyoto University photos are not under a free license: the fish in goggles is only a labelled reconstruction. Other fish species never captioned as convict cichlids.",
+ "stock_profile": "fish-vision",
+ "max_shot": 7.0,
+ "fallback": [
+  "aquarium fish",
+  "tropical fish swimming"
+ ],
+ "scenes": {
+  "hook": {
+   "queries": [
+    "aquarium fish",
+    "cichlid",
+    "fish eye macro",
+    "fish feeding",
+    "fish swimming aquarium"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "A student in Japan",
+     "data": {
+      "text": "Kyoto University · 2026",
+      "sub": "a fish in prism goggles"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "fish eye",
+    "aquarium fish close",
+    "underwater light",
+    "fish tank"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "How does a fish know",
+     "data": {
+      "text": "Does a fish see in 3D?"
+     }
+    }
+   ]
+  },
+  "cichlid": {
+   "queries": [
+    "cichlid",
+    "convict cichlid",
+    "striped fish",
+    "aquarium fish",
+    "fish pair",
+    "fish babies"
+   ],
+   "overlays": [
+    {
+     "template": "title-card",
+     "cue": "Meet the fish",
+     "data": {
+      "title": "The convict cichlid",
+      "subtitle": "Amatitlania nigrofasciata"
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "Central America",
+     "data": {
+      "title": "Central America",
+      "center": [
+       12.5,
+       -85.5
+      ],
+      "span_km": 1700,
+      "borders": true,
+      "points": [
+       {
+        "lat": 15.5,
+        "lon": -90.3,
+        "label": "Guatemala"
+       },
+       {
+        "lat": 8.6,
+        "lon": -80.1,
+        "label": "Panama"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 11.0,
+        "lon": -91.5,
+        "label": "PACIFIC OCEAN",
+        "size": 20
+       },
+       {
+        "lat": 15.5,
+        "lon": -80.5,
+        "label": "CARIBBEAN SEA",
+        "size": 20
+       }
+      ],
+      "note": "native range: Guatemala to Panama (approximate)"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "eight or nine black stripes",
+     "data": {
+      "value": "8–9",
+      "label": "black stripes",
+      "unit": "",
+      "note": "≈ 12 cm long"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "British convicts",
+     "data": {
+      "text": "Why “convict”?",
+      "sub": "stripes like old prison uniforms"
+     }
+    }
+   ]
+  },
+  "depth": {
+   "queries": [
+    "eye macro",
+    "light bokeh",
+    "two lights",
+    "rainbow light",
+    "prism"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "six and a half centimeters",
+     "data": {
+      "value": "≈ 6.5",
+      "label": "between your eyes",
+      "unit": "cm"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Stereopsis",
+     "data": {
+      "text": "Stereopsis",
+      "sub": "seeing depth with two eyes"
+     }
+    }
+   ]
+  },
+  "wheatstone": {
+   "queries": [
+    "old book",
+    "antique optics",
+    "candle desk",
+    "vintage lens",
+    "old paper"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "eighteen thirty-eight",
+     "data": {
+      "text": "1838 · Charles Wheatstone",
+      "sub": "the stereoscope"
+     }
+    }
+   ]
+  },
+  "julesz": {
+   "queries": [
+    "static noise",
+    "dots pattern",
+    "black white pattern",
+    "abstract dots"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Bell Labs",
+     "data": {
+      "text": "≈ 1956 · Béla Julesz",
+      "sub": "random-dot images · Bell Labs"
+     }
+    }
+   ]
+  },
+  "animals": {
+   "queries": [
+    "cat eyes",
+    "owl eyes",
+    "frog",
+    "bird eye",
+    "animal eyes"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "In the nineteen sixties",
+     "data": {
+      "text": "1960s",
+      "sub": "depth cells in cats, then monkeys"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "give the animals glasses",
+     "data": {
+      "text": "How to ask an animal?",
+      "sub": "give it glasses"
+     }
+    }
+   ]
+  },
+  "mantis": {
+   "queries": [
+    "praying mantis",
+    "mantis",
+    "mantis hunting",
+    "insect macro"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Newcastle University",
+     "data": {
+      "text": "2016 · Newcastle University",
+      "sub": "3D glasses for praying mantises"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "blue and green",
+     "data": {
+      "text": "blue + green lenses",
+      "sub": "stuck on with beeswax"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Samuel Rossel",
+     "data": {
+      "text": "1980s · Samuel Rossel",
+      "sub": "tested mantises with prisms"
+     }
+    }
+   ]
+  },
+  "cuttlefish": {
+   "queries": [
+    "cuttlefish",
+    "cuttlefish underwater",
+    "squid",
+    "shrimp",
+    "octopus"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "In twenty twenty",
+     "data": {
+      "text": "2020 · University of Minnesota",
+      "sub": "experiments at Woods Hole, Massachusetts"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Velcro",
+     "data": {
+      "text": "Velcro + red/blue glasses",
+      "sub": "grass shrimp as treats"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "too close or too far",
+     "data": {
+      "text": "struck too close or too far",
+      "sub": "as the 3D shrimp moved"
+     }
+    }
+   ]
+  },
+  "fish_question": {
+   "queries": [
+    "fish school",
+    "river fish",
+    "fish swimming",
+    "underwater rocks"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "opposite half of the brain",
+     "data": {
+      "text": "each eye → the opposite half of the brain",
+      "sub": "in most fish"
+     }
+    }
+   ]
+  },
+  "student": {
+   "queries": [
+    "kyoto",
+    "japan autumn",
+    "laboratory",
+    "lake africa",
+    "underwater cichlids"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Taichiro Oda",
+     "data": {
+      "text": "Taichiro Oda",
+      "sub": "3rd-year student, Kyoto University"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Shun Satoh",
+     "data": {
+      "text": "Shun Satoh",
+      "sub": "Hakubi Center, Kyoto University"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Lake Tanganyika",
+     "data": {
+      "text": "Lake Tanganyika · Lake Malawi",
+      "sub": "where Satoh films young cichlids"
+     }
+    }
+   ]
+  },
+  "goggles": {
+   "queries": [
+    "prism",
+    "glass prism light",
+    "aquarium fish",
+    "fish food pellet",
+    "fish tank"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "A prism bends light",
+     "data": {
+      "text": "prism goggles",
+      "sub": "the food looks closer than it is"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "plain flat acrylic plates",
+     "data": {
+      "text": "control goggles",
+      "sub": "flat acrylic plates · same size and weight"
+     }
+    }
+   ]
+  },
+  "experiment": {
+   "queries": [
+    "fish eating",
+    "fish feeding",
+    "fish food",
+    "aquarium fish close"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "missed only once",
+     "data": {
+      "value": "1 / 64",
+      "label": "misses with plain goggles",
+      "unit": "",
+      "note": "≈ 1.5 %"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "missed thirteen times",
+     "data": {
+      "value": "13 / 72",
+      "label": "misses with prism goggles",
+      "unit": "",
+      "note": "≈ 18 %"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "nine point seven millimeters",
+     "data": {
+      "value": "9.7",
+      "label": "mouth opened too early",
+      "unit": "mm",
+      "note": "farther from the food than in hits"
+     }
+    }
+   ]
+  },
+  "meaning": {
+   "queries": [
+    "fish eye",
+    "cichlid",
+    "underwater light",
+    "fish swimming"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "binocular cues",
+     "data": {
+      "text": "Cichlid fish can use binocular cues",
+      "sub": "to estimate distance"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Journal of Comparative Psychology",
+     "data": {
+      "text": "Journal of Comparative Psychology",
+      "sub": "Oda & Satoh · 10 Dec 2026"
+     }
+    }
+   ]
+  },
+  "open_questions": {
+   "queries": [
+    "tropical fish",
+    "river fish",
+    "lake fish",
+    "coral fish"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "first step",
+     "data": {
+      "text": "“a first step”",
+      "sub": "many questions still open"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "aquarium fish",
+    "cichlid",
+    "fish swimming",
+    "underwater sunlight",
+    "mantis",
+    "cuttlefish"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Which animal",
+     "data": {
+      "text": "Which animal next?",
+      "sub": "tell us in the comments"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook-02": {
+   "type": "external-image",
+   "source": "commons:File:Archocentrus nigrofasciatus female.jpg",
+   "motion": "push-in",
+   "caption": "Convict cichlid",
+   "asset_id": "commons-convict-female"
+  },
+  "cichlid-01": {
+   "type": "external-image",
+   "source": "commons:File:Convicts Cichlids.jpg",
+   "motion": "pan-right",
+   "caption": "Convict cichlids · a pair",
+   "asset_id": "commons-convict-pair"
+  },
+  "cichlid-03": {
+   "type": "external-image",
+   "source": "commons:File:Amatitlania nigrofasciatus, Baltimore Aquarium.jpg",
+   "motion": "push-in",
+   "caption": "Convict cichlid · National Aquarium, Baltimore",
+   "asset_id": "commons-convict-baltimore"
+  },
+  "cichlid-04": {
+   "query": "aquarium plants water",
+   "queries": [
+    "fish tank bubbles",
+    "freshwater stream rocks"
+   ]
+  },
+  "cichlid-05": {
+   "type": "external-image",
+   "source": "commons:File:Convict cichlid (Amatitlania nigrofasciata).jpg",
+   "motion": "push-in",
+   "caption": "Convict cichlid",
+   "asset_id": "commons-convict-front"
+  },
+  "cichlid-06": {
+   "query": "freshwater stream rocks",
+   "queries": [
+    "river stones underwater",
+    "aquarium plants water"
+   ]
+  },
+  "cichlid-07": {
+   "query": "fish tank",
+   "queries": [
+    "aquarium plants water",
+    "aquarium fish"
+   ]
+  },
+  "cichlid-08": {
+   "type": "external-image",
+   "source": "commons:File:Pink Convict Cichlid.jpg",
+   "motion": "push-in",
+   "caption": "Convict cichlid · a pale aquarium strain",
+   "asset_id": "commons-convict-pink"
+  },
+  "depth-05": {
+   "type": "external-image",
+   "source": "commons:File:Prism flat rainbow.jpg",
+   "motion": "push-in",
+   "asset_id": "commons-prism-rainbow"
+  },
+  "wheatstone-01": {
+   "type": "external-image",
+   "source": "commons:File:Sir Charles Wheatstone. Wood engraving. Wellcome V0006262.jpg",
+   "motion": "push-in",
+   "caption": "Charles Wheatstone (1802–1875) · Wellcome Collection",
+   "asset_id": "commons-wheatstone-engraving",
+   "faces_ok": "public-domain 19th-century engraved portrait of the scientist Charles Wheatstone (died 1875)",
+   "focus_y": 0.2
+  },
+  "wheatstone-02": {
+   "type": "video",
+   "source": "veo:wheatstone_desk_1838",
+   "veo": {
+    "prompt": "A Victorian scientist's wooden desk in 1838 by a window: an early mirror stereoscope made of dark wood and brass, with two hand-drawn geometric line drawings standing on either side, an inkwell, quill and papers, soft window light and a candle, slow push-in, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "wheatstone-03": {
+   "type": "external-image",
+   "source": "commons:File:PSM V21 D049 Wheatstone stereoscope 1.jpg",
+   "motion": "push-in",
+   "caption": "Wheatstone's stereoscope · 19th-century drawing",
+   "asset_id": "commons-wheatstone-stereoscope-1"
+  },
+  "wheatstone-04": {
+   "type": "external-image",
+   "source": "commons:File:PSM V21 D051 Wheatstone stereoscope perspective view.jpg",
+   "motion": "pan-right",
+   "caption": "Wheatstone's stereoscope",
+   "asset_id": "commons-wheatstone-stereoscope-2"
+  },
+  "julesz-02": {
+   "type": "image",
+   "asset_id": "random_dot_pair",
+   "motion": "push-in",
+   "label": "RANDOM-DOT PAIR · drawn for this video"
+  },
+  "mantis-01": {
+   "type": "external-image",
+   "source": "commons:File:European praying mantis (Mantis religiosa) green female Dobruja.jpg",
+   "motion": "push-in",
+   "caption": "A praying mantis",
+   "asset_id": "commons-mantis-dobruja"
+  },
+  "mantis-03": {
+   "type": "external-image",
+   "source": "commons:File:Mantis religiosa, immature female, Sète 01.jpg",
+   "motion": "pan-left",
+   "caption": "A praying mantis",
+   "asset_id": "commons-mantis-sete"
+  },
+  "mantis-05": {
+   "type": "external-image",
+   "source": "commons:File:Praying Mantis - Carolina mantis (Stagmomantis carolina).jpg",
+   "motion": "push-in",
+   "caption": "A praying mantis",
+   "asset_id": "commons-mantis-carolina"
+  },
+  "cuttlefish-01": {
+   "type": "external-image",
+   "source": "commons:File:Lillie Laboratory Marine Biological Laboratory Main Building Woods Hole Massachusetts.jpg",
+   "motion": "push-in",
+   "caption": "Marine Biological Laboratory · Woods Hole",
+   "asset_id": "commons-mbl-lillie"
+  },
+  "cuttlefish-02": {
+   "type": "external-image",
+   "source": "commons:File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 62.jpg",
+   "motion": "push-in",
+   "caption": "European cuttlefish",
+   "asset_id": "commons-sepia-arrabida-62"
+  },
+  "cuttlefish-03": {
+   "type": "video",
+   "source": "veo:cuttlefish_3d_glasses",
+   "veo": {
+    "prompt": "A European cuttlefish hovering in a laboratory aquarium, wearing small red and blue 3D glasses attached between its eyes, facing a bright screen outside the glass that shows a small walking shrimp, dim laboratory light, slow push-in, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "cuttlefish-05": {
+   "type": "external-image",
+   "source": "commons:File:Sepia común (Sepia officinalis), Catania, Sicilia, Italia, 2025-04-04, DD 02.jpg",
+   "motion": "pan-right",
+   "caption": "European cuttlefish",
+   "asset_id": "commons-sepia-catania"
+  },
+  "cuttlefish-07": {
+   "type": "external-image",
+   "source": "commons:File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 63.jpg",
+   "motion": "push-in",
+   "caption": "European cuttlefish",
+   "asset_id": "commons-sepia-arrabida-63"
+  },
+  "student-04": {
+   "type": "external-image",
+   "source": "commons:File:Lake Tanganyika.jpg",
+   "motion": "pan-right",
+   "caption": "Lake Tanganyika",
+   "asset_id": "commons-lake-tanganyika"
+  },
+  "goggles-03": {
+   "type": "video",
+   "source": "veo:cichlid_prism_goggles",
+   "veo": {
+    "prompt": "A small grey-blue fish with eight black vertical stripes swims in a clean laboratory aquarium wearing tiny clear goggles with small glass prisms in front of its eyes, it approaches a single brown food pellet sinking in the water and opens its mouth a little too early, plain light background, macro, slow motion, no people, no hands, no text, no logos, documentary style",
+    "seconds": 8
+   }
+  }
+ }
+}
