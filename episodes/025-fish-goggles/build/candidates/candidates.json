@@ -1,0 +1,911 @@
+{
+ "rule": "Fish vision: aquarium and freshwater fish, cichlids, fish eyes close up, feeding pellets, prisms and light, mantises, cuttlefish, shrimp, rivers/lakes, labs without people; no people/hands/glasses-wearers, fishing, dead fish, seafood/cooking, sharks/whales, screens/brands, cities/roads, 16:9, no black bars",
+ "profile": [
+  "fish-vision"
+ ],
+ "candidates": {
+  "hook-01": [
+   {
+    "pick": "pix:204165",
+    "page": "https://pixabay.com/videos/id-204165/",
+    "duration": 36,
+    "tags": "aquarium, fish, sea, animal, ocean, exotic, tropical, nature, calm, peaceful, tunnel, submarine, coral, wild, deep"
+   },
+   {
+    "pick": "pix:132618",
+    "page": "https://pixabay.com/videos/id-132618/",
+    "duration": 45,
+    "tags": "snail, apple snail, aquarium, freshwater, underwater, mollusk, gastropod, shell, orange, crawling, aquatic-plant, gravel, fish-tank, close-up, nature, wildlife, animal, tentacle, aquarium-life, Pomacea-diffusa"
+   },
+   {
+    "pick": "pix:126012",
+    "page": "https://pixabay.com/videos/id-126012/",
+    "duration": 22,
+    "tags": "clown fish, ocean, aquarium, oceanarium, lisbon, portugal, nature"
+   }
+  ],
+  "hook-03": [
+   {
+    "pick": "pix:211664",
+    "page": "https://pixabay.com/videos/id-211664/",
+    "duration": 9,
+    "tags": "fish, marine life, underwater, close-up, eye, blue eye, head, scale, camouflage, mouth, saltwater fish, seabed, aquatic animal, ocean, sea floor, nature, wildlife, texture, macro, rocky seabed"
+   },
+   {
+    "pick": "pix:134184",
+    "page": "https://pixabay.com/videos/id-134184/",
+    "duration": 46,
+    "tags": "seagull, gull, bird, fish, ice, frozen lake, winter, snow, shoreline, reed, cloud, sky, wildlife, feeding, walking, pecking, wing flap, calling, pair, nature, cold"
+   },
+   {
+    "pick": "pix:42929",
+    "page": "https://pixabay.com/videos/id-42929/",
+    "duration": 15,
+    "tags": "catfish, fish, aquaculture, fish farming, feeding, feed, freshwater, river, Mekong, Vietnam, water, surface, splash, schooling, swarm, thrashing, fish pond, agriculture, abundance, close-up"
+   }
+  ],
+  "hook_question-01": [
+   {
+    "pick": "pix:21975",
+    "page": "https://pixabay.com/videos/id-21975/",
+    "duration": 15,
+    "tags": "fish, aquarium, underwater, colorful, water, sea, eyes"
+   },
+   {
+    "pick": "pix:127489",
+    "page": "https://pixabay.com/videos/id-127489/",
+    "duration": 15,
+    "tags": "flounder, flatfish, fish, underwater, sandy seabed, camouflage, close-up, marine life, fin, eye, resting, movement, aquarium, seabed, sand, brown, bottom-dweller, wildlife, nature, sea"
+   },
+   {
+    "pick": "pix:13021",
+    "page": "https://pixabay.com/videos/id-13021/",
+    "duration": 21,
+    "tags": "moray eel, eel, fish, mouth, jaw, mouth opening, mouth closing, underwater, aquarium, close-up, marine life, aquatic animal, predator, head, eye, blue, skin, movement, loop, wildlife"
+   }
+  ],
+  "hook_question-02": [
+   {
+    "pick": "pix:109332",
+    "page": "https://pixabay.com/videos/id-109332/",
+    "duration": 17,
+    "tags": "seahorse, fish, marine-animal, aquarium, underwater, marine-life, spotted, white, close-up, aquatic-plant, seaweed, tail, camouflage, slow-swimming, wildlife, blue-background, tropical, vertebrate, yellow, marine"
+   },
+   {
+    "pick": "pix:207996",
+    "page": "https://pixabay.com/videos/id-207996/",
+    "duration": 8,
+    "tags": "Malabar grouper, fish, grouper, marine fish, aquarium, Cairns Aquarium, Cairns, Australia, close-up, fish mouth, open mouth, gaping mouth, spotted, underwater, aquatic, marine life, sea life, tropical fish, mouth movement, blue"
+   },
+   {
+    "pick": "pix:126190",
+    "page": "https://pixabay.com/videos/id-126190/",
+    "duration": 5,
+    "tags": "moray eel, eel, spotted moray, fish, marine life, underwater, aquarium, rock, reef, habitat, aquatic, wildlife, nature, close-up, camouflage, pattern, blue light, open mouth, predator, sea"
+   }
+  ],
+  "hook_question-03": [
+   {
+    "pick": "pix:63560",
+    "page": "https://pixabay.com/videos/id-63560/",
+    "duration": 48,
+    "tags": "underwater, ocean, sea, water, wave, sunlight, sunbeam, light-ray, surface, ripple, blue, teal, marine, seascape, tranquility, beautiful wallpaper, nature, background, underwater-light, sun, reflection"
+   },
+   {
+    "pick": "pix:24265",
+    "page": "https://pixabay.com/videos/id-24265/",
+    "duration": 6,
+    "tags": "sea slug, nudibranch, mollusk, underwater, ocean, reef, seabed, macro, close-up, yellow, orange, cerata, texture, invertebrate, marine life, marine biology, natural light, camouflage, wildlife, underwater nature, macro photography"
+   },
+   {
+    "pick": "pix:7337",
+    "page": "https://pixabay.com/videos/id-7337/",
+    "duration": 30,
+    "tags": "water, underwater, sunlight, caustic, light, reflection, ripple, wave, golden, shimmer, surface, aquatic, abstract, texture, pattern, movement, nature, shallow water, sunbeam, refraction"
+   }
+  ],
+  "hook_question-04": [
+   {
+    "pick": "pix:3428",
+    "page": "https://pixabay.com/videos/id-3428/",
+    "duration": 8,
+    "tags": "fish spa, fish pedicure, Garra rufa, fish, foot, foot care, toe, sole, aquarium, water, tank, nibbling, exfoliation, skin care, beauty treatment, wellness, relaxation, hygiene, underwater, fish treatment"
+   },
+   {
+    "pick": "pix:387605",
+    "page": "https://pixabay.com/videos/id-387605/",
+    "duration": 7,
+    "tags": "mudskipper, boleophthalmus, fish, amphibious, mangroves, marine, wildlife, muddy, tropical, nature, exotic, fins, protruding, eyes, natural, wild"
+   },
+   {
+    "pick": "pix:88077",
+    "page": "https://pixabay.com/videos/id-88077/",
+    "duration": 8,
+    "tags": "mudskipper, fish, amphibious fish, mud, mudflat, water, wetland, intertidal zone, crawling, movement, wildlife, animal, close-up, nature, aquatic, shore, shallow water, eye, fin, brown, blue"
+   }
+  ],
+  "cichlid-02": [],
+  "cichlid-04": [
+   {
+    "pick": "pix:13020",
+    "page": "https://pixabay.com/videos/id-13020/",
+    "duration": 21,
+    "tags": "underwater, seagrass, aquatic plant, marine vegetation, water current, swaying, flowing, close-up, macro, texture, natural pattern, strand, green, beige, blue light, marine, underwater footage, tranquil, nature, aquarium"
+   }
+  ],
+  "cichlid-06": [
+   {
+    "pick": "pix:45363",
+    "page": "https://pixabay.com/videos/id-45363/",
+    "duration": 21,
+    "tags": "underwater, freshwater, river, riverbed, stone, pebble, gravel, rock, aquatic-plant, sunlight, ripple, clear-water, green-water, submerged, nature, aquatic-life, tranquil, underwater-landscape, stream, shallow-water, natural-habitat"
+   },
+   {
+    "pick": "pix:226759",
+    "page": "https://pixabay.com/videos/id-226759/",
+    "duration": 16,
+    "tags": "river, underwater, riverbed, freshwater, stream, water, current, rock, sand, stone, nature, aquatic, green water, turquoise, sunlight, sunbeam, ripple, sediment, clear water, Norway, northern Norway, underwater view"
+   }
+  ],
+  "cichlid-07": [],
+  "depth-01": [
+   {
+    "pick": "pix:211696",
+    "page": "https://pixabay.com/videos/id-211696/",
+    "duration": 7,
+    "tags": "fly, insect, rock, macro, close-up, wildlife, nature, red-eye, compound-eye, wing, leg, bristle, perched, profile, yellow-background, sunlight, shallow-depth-of-field, arthropod, bokeh, detail"
+   },
+   {
+    "pick": "pix:38134",
+    "page": "https://pixabay.com/videos/id-38134/",
+    "duration": 11,
+    "tags": "dragonfly, insect, macro, nature, wildlife, close-up, wing, compound-eye, orange, green, plant, stem, perch, resting, bokeh, shallow-depth-of-field, detail, fauna, outdoor, invertebrate, delicate, stillness"
+   },
+   {
+    "pick": "pix:39109",
+    "page": "https://pixabay.com/videos/id-39109/",
+    "duration": 20,
+    "tags": "dragonfly, yellow-winged-darter, insect, macro, close-up, wildlife, nature, stem, perch, takeoff, flight, wing, transparent-wing, orange, yellow, compound-eye, four-winged, detail, green-background, delicate, nature-macro"
+   }
+  ],
+  "depth-02": [
+   {
+    "pick": "pix:10711",
+    "page": "https://pixabay.com/videos/id-10711/",
+    "duration": 34,
+    "tags": "the bokeh, urban, round bokeh, light"
+   },
+   {
+    "pick": "pix:2369",
+    "page": "https://pixabay.com/videos/id-2369/",
+    "duration": 10,
+    "tags": "bokeh, flash, light, flare, overlay, layer, blue"
+   },
+   {
+    "pick": "pix:2248",
+    "page": "https://pixabay.com/videos/id-2248/",
+    "duration": 12,
+    "tags": "abstract, bokeh, particle, ember, glow, light, circle, defocused, dark, background, orange, red, flicker, floating, motion, sparkle, fire, warm, blur, beautiful wallpaper, texture"
+   }
+  ],
+  "depth-03": [
+   {
+    "pick": "pix:10391",
+    "page": "https://pixabay.com/videos/id-10391/",
+    "duration": 13,
+    "tags": "tea, glass-cup, beverage, herbal-tea, tea-leaf, spoon, flower, floral-pattern, amber, sunlight, table, hot-drink, transparent, close-up, still-life, warm-light, infusion, steeping, two, camera-pan"
+   },
+   {
+    "pick": "pix:130240",
+    "page": "https://pixabay.com/videos/id-130240/",
+    "duration": 14,
+    "tags": "euro, coin, two-euro coin, flame, fire, money, currency, energy, heat, inflation, price rise, energy cost, saving, close-up, macro, flicker, warm light, darkness, financial crisis, burning, symbol"
+   },
+   {
+    "pick": "pix:113595",
+    "page": "https://pixabay.com/videos/id-113595/",
+    "duration": 18,
+    "tags": "amaryllis, flower, bloom, petal, pink, white, green, stamen, stem, leaf, bulb-plant, ornamental-plant, houseplant, botany, flora, sunlight, close-up, natural-light, garden, spring, flowering, two"
+   }
+  ],
+  "depth-04": [
+   {
+    "pick": "pix:372048",
+    "page": "https://pixabay.com/videos/id-372048/",
+    "duration": 16,
+    "tags": "rainbow, rain, sunlight, light, sky, landscape, sun, hill, nature, weather, atmospheric, colorful, daytime, outdoor, greenery, hillside, cloudy, natural, serene, scenic"
+   },
+   {
+    "pick": "pix:3220",
+    "page": "https://pixabay.com/videos/id-3220/",
+    "duration": 10,
+    "tags": "crystal, prism, hanging ornament, pendant, glass, faceted, sparkle, sunlight, refraction, rainbow, reflection, window, blue sky, daylight, hanging, swinging, close-up, light, decoration, sun-catcher"
+   },
+   {
+    "pick": "pix:33141",
+    "page": "https://pixabay.com/videos/id-33141/",
+    "duration": 6,
+    "tags": "rainbow, palm tree, sky, cloud, sunlight, spectrum, color, light, atmosphere, tropical, weather, meteorology, optical phenomenon, arc, daytime, blue, multicolored, serenity, nature, clear sky"
+   }
+  ],
+  "julesz-01": [
+   {
+    "pick": "pix:175528",
+    "page": "https://pixabay.com/videos/id-175528/",
+    "duration": 25,
+    "tags": "butterfly, swallowtail, insect, flower, white flower, nectar, pollination, pollinator, wing, wing pattern, nature, wildlife, macro, close-up, green leaf, foliage, garden, green background, perched butterfly, white, black"
+   },
+   {
+    "pick": "pix:15503",
+    "page": "https://pixabay.com/videos/id-15503/",
+    "duration": 27,
+    "tags": "butterfly, swallowtail, insect, wildlife, nature, wing, antenna, leaf, foliage, macro, close-up, perched, resting, black, yellow, orange, white, green, torn-wing, pattern"
+   },
+   {
+    "pick": "pix:232938",
+    "page": "https://pixabay.com/videos/id-232938/",
+    "duration": 16,
+    "tags": "ocean, sea, wave, water, ripple, surface, monochrome, beautiful wallpaper, black-and-white, texture, abstract, nature, seascape, movement, choppy, dark, reflection, pattern, current, turbulent, background"
+   }
+  ],
+  "julesz-03": [
+   {
+    "pick": "pix:130024",
+    "page": "https://pixabay.com/videos/id-130024/",
+    "duration": 14,
+    "tags": "caterpillar, larva, insect, butterfly, plant, grass, leaf, stem, macro, close-up, nature, wildlife, garden, green, black-and-white, pattern, entomology, crawling, movement, outdoors"
+   },
+   {
+    "pick": "pix:170219",
+    "page": "https://pixabay.com/videos/id-170219/",
+    "duration": 25,
+    "tags": "dragonfly, insect, wing, compound-eye, macro, silhouette, monochrome, black-and-white, perch, post, nature, wildlife, close-up, wing-pattern, bokeh, outdoor, stillness, minimalism, delicate, translucent"
+   },
+   {
+    "pick": "pix:102674",
+    "page": "https://pixabay.com/videos/id-102674/",
+    "duration": 21,
+    "tags": "spiderweb, web, silk, garden, foliage, leaf, branch, plant, nature, outdoor, monochrome, black-and-white, grayscale, trap, intricate, radial pattern, symmetry, texture, natural background, vegetation, stillness, wildlife"
+   }
+  ],
+  "julesz-04": [
+   {
+    "pick": "pix:102664",
+    "page": "https://pixabay.com/videos/id-102664/",
+    "duration": 20,
+    "tags": "leaf, foliage, plant, nature, garden, tropical, botanical, lobed-leaf, close-up, texture, black-and-white, monochrome, vegetation, undergrowth, leaf-damage, hole, natural-pattern, shade, dense, leaf-texture, leaf-vein"
+   },
+   {
+    "pick": "pix:97954",
+    "page": "https://pixabay.com/videos/id-97954/",
+    "duration": 30,
+    "tags": "spiderweb, cobweb, silk, web, macro, close-up, nature, outdoors, plant, grass, black-and-white, monochrome, backlight, sunlight, texture, pattern, delicate, thread, shallow-focus, blur"
+   },
+   {
+    "pick": "pix:90147",
+    "page": "https://pixabay.com/videos/id-90147/",
+    "duration": 25,
+    "tags": "tree, branch, bark, tree-knot, cavity, lichen, wood, texture, close-up, black-and-white, monochrome, nature, forest, woodland, plant, outdoors, macro, natural-pattern, rough, static-shot, tree-branch"
+   }
+  ],
+  "julesz-05": [],
+  "animals-01": [
+   {
+    "pick": "pix:278205",
+    "page": "https://pixabay.com/videos/id-278205/",
+    "duration": 6,
+    "tags": "funny cat, cute cat, fluffy cat, garden cat, curious kitten, outdoor cat, feline close-up, adorable pet, green eyes, cat nature, exploring cat, cat under leaves, funny animals, cat in the wild, nature pet, domestic cat, relaxing cat, meow, pet video, cat lover"
+   },
+   {
+    "pick": "pix:206588",
+    "page": "https://pixabay.com/videos/id-206588/",
+    "duration": 28,
+    "tags": "cat, black cat, feline, eyes, pet, animal, cute"
+   },
+   {
+    "pick": "pix:381036",
+    "page": "https://pixabay.com/videos/id-381036/",
+    "duration": 26,
+    "tags": "owl, bird, nature, wildlife, grass, camouflage, outdoors, natural, feathers, plumage, eyes, predator, forest, green, brown, animal, environment, habitat, wild, birdwatching"
+   }
+  ],
+  "animals-02": [
+   {
+    "pick": "pix:113403",
+    "page": "https://pixabay.com/videos/id-113403/",
+    "duration": 15,
+    "tags": "frog, tree frog, amphibian, green, reed, plant stem, plant, wildlife, nature, close-up, macro, perched, climbing, movement, camouflage, natural habitat, depth of field, blurred background, bokeh, alert"
+   },
+   {
+    "pick": "pix:397",
+    "page": "https://pixabay.com/videos/id-397/",
+    "duration": 7,
+    "tags": "woodhouse's toad, animal, frog, amphibian, toad, water, slimy, eyes, looking, nostrils"
+   },
+   {
+    "pick": "pix:28247",
+    "page": "https://pixabay.com/videos/id-28247/",
+    "duration": 29,
+    "tags": "frog, amphibian, pond, water, duckweed, algae, wildlife, nature, spotted, camouflage, close-up, eye, reflection, aquatic, green, brown, floating, wetland, stillness, macro"
+   }
+  ],
+  "animals-03": [
+   {
+    "pick": "pix:106568",
+    "page": "https://pixabay.com/videos/id-106568/",
+    "duration": 17,
+    "tags": "frog, tree frog, amphibian, wildlife, animal, climbing, branch, leaf, tropical, rainforest, close-up, macro, green, orange, nature, arboreal, movement, camouflage, wet, eye, foot, crawling, habitat"
+   },
+   {
+    "pick": "pix:145779",
+    "page": "https://pixabay.com/videos/id-145779/",
+    "duration": 18,
+    "tags": "frog, green, lily-pad, pond, water, amphibian, wildlife, nature, animal, aquatic, leaf, floating, close-up, eye, habitat, pond-life, ripple, calm, reflection, green-frog"
+   },
+   {
+    "pick": "pix:108098",
+    "page": "https://pixabay.com/videos/id-108098/",
+    "duration": 11,
+    "tags": "frog, red-eyed tree frog, amphibian, tree frog, wildlife, tropical, rainforest, green, orange, leaf, plant, close-up, macro, perched, climbing, nature, animal, eye, camouflage, glossy"
+   }
+  ],
+  "animals-04": [
+   {
+    "pick": "pix:56136",
+    "page": "https://pixabay.com/videos/id-56136/",
+    "duration": 7,
+    "tags": "owl, bird, raptor, bird-of-prey, flight, flying, wing, feather, orange-eye, talon, forest, woodland, wildlife, nature, predator, nocturnal, tufted-owl, close-up, dramatic, camouflage, hunting"
+   },
+   {
+    "pick": "pix:126678",
+    "page": "https://pixabay.com/videos/id-126678/",
+    "duration": 18,
+    "tags": "vineyard, forest, summer, nature, drone, bird's eye view, aerial view, landscape"
+   },
+   {
+    "pick": "pix:182645",
+    "page": "https://pixabay.com/videos/id-182645/",
+    "duration": 13,
+    "tags": "kestrel, falcon, bird, bird of prey, raptor, wildlife, feather, plumage, perched, tree stump, talon, beak, yellow eye, alert, close-up, nature, forest, green, brown, gaze"
+   }
+  ],
+  "animals-05": [
+   {
+    "pick": "pix:171254",
+    "page": "https://pixabay.com/videos/id-171254/",
+    "duration": 10,
+    "tags": "frog, amphibian, golden frog, yellow, orange, wildlife, animal, macro, close-up, tropical, leaf, wet leaf, water droplet, nature, rainforest, colorful, sitting, eye, moist skin, small animal"
+   },
+   {
+    "pick": "pix:107294",
+    "page": "https://pixabay.com/videos/id-107294/",
+    "duration": 8,
+    "tags": "frog, amphibian, spotted-frog, tropical-frog, wildlife, animal, macro, close-up, orange, white, colorful, pattern, skin, eye, nature, habitat, exotic, small, profile, green-background, texture"
+   },
+   {
+    "pick": "pix:81254",
+    "page": "https://pixabay.com/videos/id-81254/",
+    "duration": 20,
+    "tags": "frog, amphibian, pond, water, wildlife, close-up, macro, frog eye, green frog, wetland, aquatic, water surface, vegetation, green, brown, camouflage, animal, nature, natural habitat, wet skin, stillness"
+   }
+  ],
+  "mantis-02": [
+   {
+    "pick": "pix:91706",
+    "page": "https://pixabay.com/videos/id-91706/",
+    "duration": 17,
+    "tags": "praying mantis, mantis, insect, arthropod, animal, wildlife, green, macro, close-up, grooming, cleaning, antenna, compound eye, foreleg, movement, nature, predator, camouflage, exoskeleton, entomology"
+   },
+   {
+    "pick": "pix:107581",
+    "page": "https://pixabay.com/videos/id-107581/",
+    "duration": 43,
+    "tags": "praying mantis, mantis, insect, bug, arthropod, macro, close-up, green, antenna, compound eye, predator, camouflage, wildlife, nature, grass, stem, leaf, head-turn, movement, bokeh, natural light"
+   },
+   {
+    "pick": "pix:303275",
+    "page": "https://pixabay.com/videos/id-303275/",
+    "duration": 25,
+    "tags": "praying, mantis, insect, nature, green, closeup, predator, antennae, camouflage, wildlife, forest, macro, outdoor, grasshopper, leaflike, predatory, environment, creature, animal, garden"
+   }
+  ],
+  "mantis-04": [
+   {
+    "pick": "pix:12060",
+    "page": "https://pixabay.com/videos/id-12060/",
+    "duration": 16,
+    "tags": "butterfly, marigold, flower, nectar, pollination, feeding, insect, macro, close-up, orange, wing, garden, botany, plant, blossom, wildlife, nature, outdoor, natural light, blooming, delicate"
+   },
+   {
+    "pick": "pix:172451",
+    "page": "https://pixabay.com/videos/id-172451/",
+    "duration": 29,
+    "tags": "butterfly, swallowtail, insect, nature, wildlife, flowers, pink, green, pollination, flight, wings, flora, fauna, macro, garden, outdoors, vibrant, beauty, delicate, summer"
+   },
+   {
+    "pick": "pix:364251",
+    "page": "https://pixabay.com/videos/id-364251/",
+    "duration": 60,
+    "tags": "butterfly, blue, nature, insect, leaf, wing, wildlife, macro, delicate, vibrant, close-up, green, environment, spring, natural, beauty, pollinator, peaceful, flora, outdoor"
+   }
+  ],
+  "mantis-06": [
+   {
+    "pick": "pix:216290",
+    "page": "https://pixabay.com/videos/id-216290/",
+    "duration": 11,
+    "tags": "mantis shrimp, crustacean, marine life, underwater, ocean, sea, tropical, macro, close-up, wildlife, animal, colorful, camouflage, eye, antenna, appendage, claw, seafloor, South Pacific, Solomon Islands, aquatic, biodiversity"
+   },
+   {
+    "pick": "pix:5007",
+    "page": "https://pixabay.com/videos/id-5007/",
+    "duration": 59,
+    "tags": "praying mantis, insect, green, camouflage, foliage, leaf, wildlife, nature, garden, flower, purple-flower, stem, sunlight, close-up, macro, predator, perching, movement, outdoor, botany, natural-habitat"
+   },
+   {
+    "pick": "pix:266760",
+    "page": "https://pixabay.com/videos/id-266760/",
+    "duration": 12,
+    "tags": "praying mantis, mantis, insect, macro, close-up, green, yellow flower, flower, garden, wildlife, predator, camouflage, hanging, wing, leaf, foliage, bokeh, nature, small predator, insect anatomy"
+   }
+  ],
+  "cuttlefish-04": [
+   {
+    "pick": "pix:5801",
+    "page": "https://pixabay.com/videos/id-5801/",
+    "duration": 20,
+    "tags": "cleaner shrimp, skunk cleaner shrimp, shrimp, aquarium, saltwater, marine-life, coral-reef, underwater, antenna, crustacean, invertebrate, red, yellow, white, reef-rock, tropical, fish, aquatic, close-up, sea-life, movement"
+   },
+   {
+    "pick": "pix:251990",
+    "page": "https://pixabay.com/videos/id-251990/",
+    "duration": 9,
+    "tags": "shrimp, coral shrimp, crustacean, underwater, marine life, coral reef, rock, red, white, striped, antenna, claw, invertebrate, sea, ocean, aquatic, wildlife, crawling, close-up, tropical"
+   },
+   {
+    "pick": "pix:251994",
+    "page": "https://pixabay.com/videos/id-251994/",
+    "duration": 11,
+    "tags": "shrimp, marine-animal, crustacean, underwater, reef, coral-reef, red, striped, white, antenna, marine-life, nature, subsea, rock, algae, detail, close-up, aquatic, marine, animal, natural-habitat"
+   }
+  ],
+  "cuttlefish-06": [
+   {
+    "pick": "pix:277227",
+    "page": "https://pixabay.com/videos/id-277227/",
+    "duration": 25,
+    "tags": "flamboyant cuttlefish, cuttlefish, cephalopod, mollusk, marine life, underwater, ocean, seawater, seabed, sand, coral, reef, crawling, movement, camouflage, warning coloration, purple, yellow, orange, wildlife, sea animal"
+   },
+   {
+    "pick": "pix:277225",
+    "page": "https://pixabay.com/videos/id-277225/",
+    "duration": 15,
+    "tags": "flamboyant cuttlefish, cuttlefish, cephalopod, marine life, underwater, ocean, seabed, sand, sandy bottom, benthic, camouflage, crawl, swim, fin, tentacle, mollusk, colorful, purple, yellow, wildlife"
+   },
+   {
+    "pick": "pix:283395",
+    "page": "https://pixabay.com/videos/id-283395/",
+    "duration": 14,
+    "tags": "octopus, cephalopod, marine-life, mollusk, tentacle, sucker, crawling, camouflage, mudflat, seabed, close-up, wildlife, ocean, aquatic, animal, soft-bodied, shallow-water, coastal, mud, brown, movement"
+   }
+  ],
+  "fish_question-01": [
+   {
+    "pick": "pix:41850",
+    "page": "https://pixabay.com/videos/id-41850/",
+    "duration": 23,
+    "tags": "waterfall, river, weir, fish-ladder, water, flow, current, foam, stream, dam, fish-pass, concrete, woodland, tree, foliage, green, sunlight, nature, outdoor, landscape"
+   },
+   {
+    "pick": "pix:186651",
+    "page": "https://pixabay.com/videos/id-186651/",
+    "duration": 26,
+    "tags": "gull, bird, flight, low-flying, landing, water, sea, clear water, turquoise water, waterbird, wildlife, nature, wing, white plumage, shallow water, water surface, gliding, group, bird behavior, underwater rocks"
+   }
+  ],
+  "fish_question-02": [],
+  "fish_question-03": [],
+  "fish_question-04": [],
+  "fish_question-05": [],
+  "fish_question-06": [],
+  "fish_question-07": [],
+  "student-01": [
+   {
+    "pick": "pix:373293",
+    "page": "https://pixabay.com/videos/id-373293/",
+    "duration": 24,
+    "tags": "landscape, railbridge, trainbridge, train, river, mountain, scenic, clouds, Japan, bridge, sky, nature, water, travel, evening, railway, transport, scenery, Kyoto, history"
+   },
+   {
+    "pick": "pix:208968",
+    "page": "https://pixabay.com/videos/id-208968/",
+    "duration": 10,
+    "tags": "petal, cherry-blossom, flower, water, river, floating, current, drift, spring, pink, white, nature, floral, reflection, water-surface, tranquil, close-up, outdoor, blossom, scenery, Japan, Kyoto"
+   },
+   {
+    "pick": "pix:334649",
+    "page": "https://pixabay.com/videos/id-334649/",
+    "duration": 10,
+    "tags": "kyoto, japan, garden"
+   }
+  ],
+  "student-02": [
+   {
+    "pick": "pix:380061",
+    "page": "https://pixabay.com/videos/id-380061/",
+    "duration": 12,
+    "tags": "damselfly, insect, leaf, macro, nature, forest, wings, wildlife, black, green, environment, closeup, greenery, japan, calopteryx, fly, autumn, habitat, natural, outdoors"
+   },
+   {
+    "pick": "pix:138123",
+    "page": "https://pixabay.com/videos/id-138123/",
+    "duration": 10,
+    "tags": "Kegon Falls, Nikko, Japan, waterfall, autumn, autumn foliage, landscape, nature, scenic, river, cliff, gorge, forest, mountain, cascade, water, overhead view, rock, green, golden foliage"
+   },
+   {
+    "pick": "pix:244023",
+    "page": "https://pixabay.com/videos/id-244023/",
+    "duration": 26,
+    "tags": "maple, leaf, branch, yellow, foliage, autumn, nature, tree, Japanese maple, green, sunlight, backlight, bokeh, forest, garden, close-up, outdoor, seasonal, canopy, serene, deciduous, vibrant"
+   }
+  ],
+  "student-03": [
+   {
+    "pick": "pix:76395",
+    "page": "https://pixabay.com/videos/id-76395/",
+    "duration": 13,
+    "tags": "laboratory, pipette, microplate, liquid-handling, automation, sample, chemistry, research, science, medical-laboratory, analysis, biotechnology, experiment, laboratory-equipment, precision, robotic, instrument, diagnostic-test, liquid, blue"
+   },
+   {
+    "pick": "pix:76396",
+    "page": "https://pixabay.com/videos/id-76396/",
+    "duration": 17,
+    "tags": "laboratory, test-tube, microtube, sample, specimen, rack, glove, scientist, research, analysis, diagnostic, medical, biotechnology, chemistry, equipment, sterile, close-up, handling, blue, yellow, sample-preparation"
+   },
+   {
+    "pick": "pix:4372",
+    "page": "https://pixabay.com/videos/id-4372/",
+    "duration": 11,
+    "tags": "laboratory, technician, scientist, respirator, lab-coat, glove, machine, industrial-equipment, control-panel, blue-light, research, technology, engineering, manufacturing, automation, precision, experiment, workplace, indoor, operation, protective-equipment"
+   }
+  ],
+  "student-05": [
+   {
+    "pick": "pix:226904",
+    "page": "https://pixabay.com/videos/id-226904/",
+    "duration": 7,
+    "tags": "Amanohashidate, Japan, Kyoto, Kansai, sandbar, pine forest, bay, coastline, sea, mountain, viewpoint, panorama, landscape, nature, tourism, travel, greenery, blue sky, sunny, scenic"
+   },
+   {
+    "pick": "pix:152960",
+    "page": "https://pixabay.com/videos/id-152960/",
+    "duration": 10,
+    "tags": "bonfire, campfire, fire, flames, kyoto, japan"
+   },
+   {
+    "pick": "pix:137196",
+    "page": "https://pixabay.com/videos/id-137196/",
+    "duration": 7,
+    "tags": "mountain, river, rock, Japanese Alps, Kamikochi, Japan, Nagano, travel, nature, landscape, alpine, forest, autumn foliage, blue sky, cloud, clear water, riverbank, stone, autumn, scenic"
+   }
+  ],
+  "goggles-01": [
+   {
+    "pick": "pix:220701",
+    "page": "https://pixabay.com/videos/id-220701/",
+    "duration": 9,
+    "tags": "crystal, ornament, decoration, hanging, crystal bead, prism, chandelier, faceted, glass, iridescent, sparkle, reflection, light, close-up, macro, bokeh, pendant, transparent, elegant, interior"
+   }
+  ],
+  "goggles-02": [],
+  "goggles-04": [],
+  "goggles-05": [],
+  "goggles-06": [],
+  "experiment-01": [
+   {
+    "pick": "pix:324063",
+    "page": "https://pixabay.com/videos/id-324063/",
+    "duration": 23,
+    "tags": "tricolored heron, bird, wildlife, wetlands, nature, avian, ornithology, eating, fish"
+   },
+   {
+    "pick": "pix:301681",
+    "page": "https://pixabay.com/videos/id-301681/",
+    "duration": 13,
+    "tags": "gull, juvenile, seabird, bird, feeding, fish, fish-remains, beak, feather, wing, flock, water, shore, wildlife, nature, scavenging, close-up, green-algae, movement, blur"
+   },
+   {
+    "pick": "pix:76059",
+    "page": "https://pixabay.com/videos/id-76059/",
+    "duration": 25,
+    "tags": "insect, wasp, fish, carcass, decay, feeding, scavenger, nature, macro, close-up, black-and-white, monochrome, wing, wildlife, ecosystem, carrion-feeding, biology, macro-photography, dead-animal, natural-process, outdoors"
+   }
+  ],
+  "experiment-02": [
+   {
+    "pick": "pix:120389",
+    "page": "https://pixabay.com/videos/id-120389/",
+    "duration": 39,
+    "tags": "garden eel, spotted pattern, eel, fish, aquarium, underwater, marine life, sandy seabed, sand, burrow, emerging, swaying, peeking, close-up, aquatic habitat, coral, blue light, purple, marine animal, aquarium tank"
+   }
+  ],
+  "experiment-03": [],
+  "experiment-04": [],
+  "experiment-05": [],
+  "experiment-06": [],
+  "meaning-01": [
+   {
+    "pick": "pix:104765",
+    "page": "https://pixabay.com/videos/id-104765/",
+    "duration": 7,
+    "tags": "aerial, drone, bird's-eye-view, winter, snow, fishing-village, Norway, Lofoten, coastal, mountain, harbor, red-house, cabin, waterfront, landscape, Arctic, sea, snow-covered, architecture, travel"
+   },
+   {
+    "pick": "pix:105237",
+    "page": "https://pixabay.com/videos/id-105237/",
+    "duration": 14,
+    "tags": "aerial-view, drone, Norway, Lofoten, fishing-village, harbor, snow, winter, coast, island, sea, red-house, rorbu, fishing-boat, coastal-village, snow-covered, landscape, architecture, travel, bird's-eye-view, Arctic, scenic"
+   },
+   {
+    "pick": "pix:13022",
+    "page": "https://pixabay.com/videos/id-13022/",
+    "duration": 37,
+    "tags": "crocodile, crocodilian, reptile, underwater, freshwater, riverbed, gravel, crawl, movement, tail, scale, armored-skin, wildlife, predator, carnivore, aquatic, natural-habitat, close-up, low-light, camouflage"
+   }
+  ],
+  "meaning-02": [
+   {
+    "pick": "pix:138960",
+    "page": "https://pixabay.com/videos/id-138960/",
+    "duration": 30,
+    "tags": "ocean, sea, water, turquoise, clear-water, shallow-water, aerial, overhead, seabed, sand, sandy-seabed, ripple, wave, sunlight, light-pattern, underwater, nature, abstract, texture, coast"
+   }
+  ],
+  "meaning-03": [],
+  "meaning-04": [],
+  "meaning-05": [],
+  "open_questions-01": [
+   {
+    "pick": "pix:8784",
+    "page": "https://pixabay.com/videos/id-8784/",
+    "duration": 104,
+    "tags": "acquarium, fish, sea, water, tropical, blue"
+   },
+   {
+    "pick": "pix:259362",
+    "page": "https://pixabay.com/videos/id-259362/",
+    "duration": 9,
+    "tags": "reef, sea, underwater, ocean, water, tropical, marine, dive, fish, animal, nature"
+   },
+   {
+    "pick": "pix:219676",
+    "page": "https://pixabay.com/videos/id-219676/",
+    "duration": 10,
+    "tags": "moray eel, eel, underwater, coral reef, tropical, marine life, fish, spotted, camouflage, close-up, hiding, curling, seabed, coral, rock, ocean, sea, Solomon Islands, South Pacific, wildlife, marine animal"
+   }
+  ],
+  "open_questions-02": [
+   {
+    "pick": "pix:216273",
+    "page": "https://pixabay.com/videos/id-216273/",
+    "duration": 11,
+    "tags": "ribbon eel, blue ribbon eel, moray eel, fish, marine life, underwater, ocean, coral reef, reef, crevice, emerging, open mouth, tropical, Solomon Islands, South Pacific, blue, yellow, wildlife, close-up, sea animal"
+   },
+   {
+    "pick": "pix:36911",
+    "page": "https://pixabay.com/videos/id-36911/",
+    "duration": 47,
+    "tags": "joint, fish, water, holiday, relaxation, weekend, tourism, lake"
+   },
+   {
+    "pick": "pix:371971",
+    "page": "https://pixabay.com/videos/id-371971/",
+    "duration": 6,
+    "tags": "lake, water, bird, duck, feathers, ornithology, colors, fish, animal, swim, bill, aquatic, wildlife, reflection, bright, green, sunny, park, bridge"
+   }
+  ],
+  "open_questions-03": [
+   {
+    "pick": "pix:136935",
+    "page": "https://pixabay.com/videos/id-136935/",
+    "duration": 9,
+    "tags": "lake, water, fish, tree, mountains, grass, green, nature, forest"
+   },
+   {
+    "pick": "pix:76370",
+    "page": "https://pixabay.com/videos/id-76370/",
+    "duration": 19,
+    "tags": "fish, fish skeleton, fish bone, spine, rib, dock, pier, lake, reed, shoreline, freshwater, wooden plank, sunlight, summer, outdoors, close-up, nature, remains, lakeside, tranquil"
+   },
+   {
+    "pick": "pix:131514",
+    "page": "https://pixabay.com/videos/id-131514/",
+    "duration": 10,
+    "tags": "fish, lake, reflection"
+   }
+  ],
+  "open_questions-04": [
+   {
+    "pick": "pix:51594",
+    "page": "https://pixabay.com/videos/id-51594/",
+    "duration": 12,
+    "tags": "coral reef, coral, fish, tropical fish, underwater, ocean, marine life, seabed, sea fan, brain coral, hard coral, reef fish, clear water, blue, orange, yellow, biodiversity, ecosystem, underwater world, nature, aquatic animal"
+   },
+   {
+    "pick": "pix:76355",
+    "page": "https://pixabay.com/videos/id-76355/",
+    "duration": 17,
+    "tags": "fish, fish skeleton, bone, fishbone, wooden pier, pier, lake, lakeside, water, reed, shoreline, sky, cloud, nature, outdoors, summer, daylight, close-up, shallow-focus, still-life, decay, travel, boardwalk"
+   }
+  ],
+  "finale-01": [
+   {
+    "pick": "pix:26640",
+    "page": "https://pixabay.com/videos/id-26640/",
+    "duration": 60,
+    "tags": "underwater, rock, seabed, water, seawater, turquoise, ripple, wave, sunlight, reflection, shallow-water, clear-water, marine, nature, stone, rock-formation, underwater-landscape, texture, movement, turquoise-water, rocky-seabed"
+   },
+   {
+    "pick": "pix:147192",
+    "page": "https://pixabay.com/videos/id-147192/",
+    "duration": 40,
+    "tags": "sea, ocean, wave, water, rocky-shore, coastline, clear-water, shallow-water, underwater-rock, sunlight, reflection, sparkle, ripple, seascape, horizon, distant-coast, blue, turquoise, summer, nature"
+   },
+   {
+    "pick": "pix:29547",
+    "page": "https://pixabay.com/videos/id-29547/",
+    "duration": 32,
+    "tags": "sea, ocean, water, rock, rocky shore, wave, sea foam, turquoise, clear water, shallow water, underwater, aerial view, coastline, coast, seascape, nature, sunlight, tide, motion"
+   }
+  ],
+  "finale-02": [
+   {
+    "pick": "pix:72942",
+    "page": "https://pixabay.com/videos/id-72942/",
+    "duration": 57,
+    "tags": "ocean, seawater, wave, rock, shoreline, tide-pool, clear-water, turquoise, green, sunlight, ripple, splash, coastal, nature, marine, shallow-water, underwater, reflection, erosion, cove"
+   },
+   {
+    "pick": "pix:120251",
+    "page": "https://pixabay.com/videos/id-120251/",
+    "duration": 58,
+    "tags": "river, stream, current, flowing-water, algae, aquatic-plant, riverbed, shallow-water, freshwater, ripple, sunlight, green, blue, nature, water-texture, close-up, tranquil, natural-pattern, underwater-vegetation, sunlight-reflection"
+   },
+   {
+    "pick": "pix:152903",
+    "page": "https://pixabay.com/videos/id-152903/",
+    "duration": 41,
+    "tags": "sea, water, shallow-water, rocky-seabed, rock, underwater, ripple, wave, sunlight, reflection, turquoise, green, texture, nature, aquatic, coast, ocean, stone, geology, overhead-view"
+   }
+  ],
+  "finale-03": [
+   {
+    "pick": "pix:19998",
+    "page": "https://pixabay.com/videos/id-19998/",
+    "duration": 52,
+    "tags": "sea, seawater, wave, rock, rocky shore, coast, turquoise water, clear water, sea foam, surf, tide, shallow water, underwater rock, ocean, nature, water movement, sunlight, coastal landscape, overhead view, brown"
+   },
+   {
+    "pick": "pix:154476",
+    "page": "https://pixabay.com/videos/id-154476/",
+    "duration": 42,
+    "tags": "sea, ocean, wave, ripple, turquoise, clear-water, shallow-water, rocky-seabed, underwater, water-surface, coast, beautiful wallpaper, sunlight, reflection, current, marine, nature, tranquil, aquatic, seascape, background"
+   },
+   {
+    "pick": "pix:227506",
+    "page": "https://pixabay.com/videos/id-227506/",
+    "duration": 34,
+    "tags": "ocean, sea, water, seawater, turquoise, clear-water, shallow-water, rock, seabed, underwater-rock, wave, ripple, rocky-reef, aquatic, nature, seascape, sunlight, texture, overhead-view, blue-green, tranquil"
+   }
+  ],
+  "finale-04": [
+   {
+    "pick": "pix:154485",
+    "page": "https://pixabay.com/videos/id-154485/",
+    "duration": 28,
+    "tags": "sea, clear-water, rock, coast, shallow-water, wave, ripple, algae, underwater, sunlight, nature, coastal, calm, green, seabed, tide, overhead-view, water, coastal-rock, natural-texture, summer"
+   },
+   {
+    "pick": "pix:138219",
+    "page": "https://pixabay.com/videos/id-138219/",
+    "duration": 19,
+    "tags": "sea, clear water, underwater, rock, algae, seabed, coast, shallow water, sunlight, ripple, aquatic, nature, marine, green, turquoise, tranquil, coastal, rocky seabed, overhead view, sunny, water movement"
+   },
+   {
+    "pick": "pix:72951",
+    "page": "https://pixabay.com/videos/id-72951/",
+    "duration": 60,
+    "tags": "ladder, rocky-shore, sea, wave, clear-water, underwater-rock, coastline, surf, sea-foam, tide, swimming-access, coastal-ladder, sunlight, turquoise, green, overhead-view, water-motion, nature, summer, seascape"
+   }
+  ],
+  "finale-05": [
+   {
+    "pick": "pix:122812",
+    "page": "https://pixabay.com/videos/id-122812/",
+    "duration": 28,
+    "tags": "mantis, insects, entomology, mantodea, nature"
+   },
+   {
+    "pick": "pix:266761",
+    "page": "https://pixabay.com/videos/id-266761/",
+    "duration": 8,
+    "tags": "praying mantis, mantis, insect, macro, close-up, green, yellow flower, flower, leaf, foliage, garden, wildlife, nature, predator, camouflage, antenna, leg, resting, hanging, bokeh"
+   },
+   {
+    "pick": "pix:120993",
+    "page": "https://pixabay.com/videos/id-120993/",
+    "duration": 14,
+    "tags": "praying mantis, mantis, European mantis, insect, green, wildlife, nature, close-up, macro, antenna, camouflage, predator, perched, side mirror, black, outdoors, hillside, shallow depth of field, sunlight, small"
+   }
+  ],
+  "finale-06": [
+   {
+    "pick": "pix:204390",
+    "page": "https://pixabay.com/videos/id-204390/",
+    "duration": 11,
+    "tags": "shallow water, clear water, seawater, seabed, sand, seagrass, seaweed, aquatic plant, coastal, shoreline, ripple, sunlight, marine ecosystem, underwater view, water surface, calm, algae, tidal water, nature, shallow sea"
+   },
+   {
+    "pick": "pix:172454",
+    "page": "https://pixabay.com/videos/id-172454/",
+    "duration": 25,
+    "tags": "water strider, insect, freshwater, pond, water surface, aquatic, algae, aquatic plant, underwater plant, wildlife, nature, pond ecosystem, water movement, overhead view, sunlight, blue water, shallow water, reflection, Gerridae, natural habitat, surface tension"
+   },
+   {
+    "pick": "pix:152510",
+    "page": "https://pixabay.com/videos/id-152510/",
+    "duration": 21,
+    "tags": "sea, coast, rocky-shore, clear-water, shallow-water, rock, algae, seaweed, seabed, underwater, turquoise, sunlight, wave, shoreline, coastal, nature, seascape, calm, water, stone"
+   }
+  ],
+  "finale-07": [
+   {
+    "pick": "pix:112309",
+    "page": "https://pixabay.com/videos/id-112309/",
+    "duration": 59,
+    "tags": "sea, rocky-coast, turquoise-water, rock, coastline, wave, cove, clear-water, ocean, coastal-landscape, nature, sunlight, sea-foam, underwater-rock, tranquil, turquoise, natural-texture, surf, coastal-water, natural-setting, calm-water"
+   },
+   {
+    "pick": "pix:192072",
+    "page": "https://pixabay.com/videos/id-192072/",
+    "duration": 13,
+    "tags": "ocean, sea, algae, plant, underwater, water, cymodocea, sunlight, nature, oceanic posidonia, posidoniacee, sardinia"
+   },
+   {
+    "pick": "pix:379244",
+    "page": "https://pixabay.com/videos/id-379244/",
+    "duration": 15,
+    "tags": "mantis, insect, nature, undergrowth, autumn, hiding, camouflage, wildlife, praying mantis, brown, natural habitat, leaf litter, flora, concealment, seasonal, forest floor, bug, woodland, small creature, fauna"
+   }
+  ]
+ },
+ "shortage": [
+  "cichlid-02 ('convict cichlid'): only 0 unique clip(s) instead of 3",
+  "cichlid-04 ('aquarium plants water'): only 1 unique clip(s) instead of 3",
+  "cichlid-06 ('freshwater stream rocks'): only 2 unique clip(s) instead of 3",
+  "cichlid-07 ('fish tank'): only 0 unique clip(s) instead of 3",
+  "julesz-05 ('static noise'): only 0 unique clip(s) instead of 3",
+  "fish_question-01 ('fish school'): only 2 unique clip(s) instead of 3",
+  "fish_question-02 ('river fish'): only 0 unique clip(s) instead of 3",
+  "fish_question-03 ('fish swimming'): only 0 unique clip(s) instead of 3",
+  "fish_question-04 ('underwater rocks'): only 0 unique clip(s) instead of 3",
+  "fish_question-05 ('fish school'): only 0 unique clip(s) instead of 3",
+  "fish_question-06 ('river fish'): only 0 unique clip(s) instead of 3",
+  "fish_question-07 ('fish swimming'): only 0 unique clip(s) instead of 3",
+  "goggles-01 ('prism'): only 1 unique clip(s) instead of 3",
+  "goggles-02 ('glass prism light'): only 0 unique clip(s) instead of 3",
+  "goggles-04 ('fish food pellet'): only 0 unique clip(s) instead of 3",
+  "goggles-05 ('fish tank'): only 0 unique clip(s) instead of 3",
+  "goggles-06 ('prism'): only 0 unique clip(s) instead of 3",
+  "experiment-02 ('fish feeding'): only 1 unique clip(s) instead of 3",
+  "experiment-03 ('fish food'): only 0 unique clip(s) instead of 3",
+  "experiment-04 ('aquarium fish close'): only 0 unique clip(s) instead of 3",
+  "experiment-05 ('fish eating'): only 0 unique clip(s) instead of 3",
+  "experiment-06 ('fish feeding'): only 0 unique clip(s) instead of 3",
+  "meaning-02 ('cichlid'): only 1 unique clip(s) instead of 3",
+  "meaning-03 ('underwater light'): only 0 unique clip(s) instead of 3",
+  "meaning-04 ('fish swimming'): only 0 unique clip(s) instead of 3",
+  "meaning-05 ('fish eye'): only 0 unique clip(s) instead of 3",
+  "open_questions-04 ('coral fish'): only 2 unique clip(s) instead of 3"
+ ]
+}
