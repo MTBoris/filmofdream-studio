@@ -30,12 +30,16 @@
     },
     {
      "id": "hook-02",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 5.68,
-     "asset_id": "commons-convict-female",
-     "source": "commons:File:Archocentrus nigrofasciatus female.jpg",
-     "caption": "Convict cichlid"
+     "type": "stock",
+     "query": "cichlid",
+     "queries": [
+      "aquarium fish",
+      "fish eye macro",
+      "fish feeding",
+      "fish swimming aquarium",
+      "tropical fish swimming"
+     ],
+     "dur": 5.68
     },
     {
      "id": "hook-03",
@@ -124,11 +128,11 @@
     {
      "id": "cichlid-01",
      "type": "external-image",
-     "motion": "pan-right",
+     "motion": "push-in",
      "dur": 5.25,
-     "asset_id": "commons-convict-pair",
-     "source": "commons:File:Convicts Cichlids.jpg",
-     "caption": "Convict cichlids · a pair",
+     "asset_id": "commons-convict-front",
+     "source": "commons:File:Convict cichlid (Amatitlania nigrofasciata).jpg",
+     "caption": "Convict cichlid",
      "overlay": {
       "template": "title-card",
       "cue": "Meet the fish",
@@ -141,13 +145,13 @@
     {
      "id": "cichlid-02",
      "type": "stock",
-     "query": "convict cichlid",
+     "query": "underwater cichlids",
      "queries": [
       "cichlid",
       "striped fish",
       "aquarium fish",
       "fish pair",
-      "fish babies",
+      "fish tank",
       "tropical fish swimming"
      ],
      "dur": 5.25,
@@ -217,7 +221,7 @@
      "query": "aquarium plants water",
      "queries": [
       "fish tank bubbles",
-      "freshwater stream rocks"
+      "fish tank"
      ],
      "dur": 3.77
     },
@@ -226,8 +230,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.42,
-     "asset_id": "commons-convict-front",
-     "source": "commons:File:Convict cichlid (Amatitlania nigrofasciata).jpg",
+     "asset_id": "commons-convict-inat-344412469",
+     "source": "commons:File:Amatitlania nigrofasciata 344412469.jpg",
      "caption": "Convict cichlid",
      "overlay": {
       "template": "lower-third",
@@ -241,7 +245,7 @@
     {
      "id": "cichlid-06",
      "type": "stock",
-     "query": "freshwater stream rocks",
+     "query": "river fish",
      "queries": [
       "river stones underwater",
       "aquarium plants water"
@@ -416,11 +420,11 @@
     {
      "id": "julesz-01",
      "type": "stock",
-     "query": "static noise",
+     "query": "black white pattern",
      "queries": [
-      "dots pattern",
-      "black white pattern",
-      "abstract dots",
+      "abstract pattern",
+      "pixel texture",
+      "grain texture",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -445,11 +449,11 @@
     {
      "id": "julesz-03",
      "type": "stock",
-     "query": "black white pattern",
+     "query": "pixel texture",
      "queries": [
-      "static noise",
-      "dots pattern",
-      "abstract dots",
+      "black white pattern",
+      "abstract pattern",
+      "grain texture",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -458,11 +462,11 @@
     {
      "id": "julesz-04",
      "type": "stock",
-     "query": "abstract dots",
+     "query": "grain texture",
      "queries": [
-      "static noise",
-      "dots pattern",
       "black white pattern",
+      "abstract pattern",
+      "pixel texture",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -471,11 +475,11 @@
     {
      "id": "julesz-05",
      "type": "stock",
-     "query": "static noise",
+     "query": "black white pattern",
      "queries": [
-      "dots pattern",
-      "black white pattern",
-      "abstract dots",
+      "abstract pattern",
+      "pixel texture",
+      "grain texture",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -602,8 +606,8 @@
      "query": "mantis",
      "queries": [
       "praying mantis",
-      "mantis hunting",
       "insect macro",
+      "mantis insect",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -629,11 +633,11 @@
     {
      "id": "mantis-04",
      "type": "stock",
-     "query": "insect macro",
+     "query": "mantis insect",
      "queries": [
       "praying mantis",
       "mantis",
-      "mantis hunting",
+      "insect macro",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -654,8 +658,8 @@
      "query": "mantis",
      "queries": [
       "praying mantis",
-      "mantis hunting",
       "insect macro",
+      "mantis insect",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -697,8 +701,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.5,
-     "asset_id": "commons-sepia-arrabida-62",
-     "source": "commons:File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 62.jpg",
+     "asset_id": "commons-sepia-tenerife-77",
+     "source": "commons:File:Sepia común (Sepia officinalis), franja marina Teno-Rasca, Tenerife, España, 2022-01-08, DD 77.jpg",
      "caption": "European cuttlefish"
     },
     {
@@ -722,12 +726,12 @@
     {
      "id": "cuttlefish-04",
      "type": "stock",
-     "query": "shrimp",
+     "query": "octopus",
      "queries": [
       "cuttlefish",
       "cuttlefish underwater",
-      "squid",
-      "octopus",
+      "shrimp",
+      "sea floor",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -738,8 +742,8 @@
      "type": "external-image",
      "motion": "pan-right",
      "dur": 5.5,
-     "asset_id": "commons-sepia-catania",
-     "source": "commons:File:Sepia común (Sepia officinalis), Catania, Sicilia, Italia, 2025-04-04, DD 02.jpg",
+     "asset_id": "commons-sepia-arrabida-2023-63",
+     "source": "commons:File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2023-07-26, DD 63.jpg",
      "caption": "European cuttlefish"
     },
     {
@@ -748,9 +752,9 @@
      "query": "cuttlefish",
      "queries": [
       "cuttlefish underwater",
-      "squid",
       "shrimp",
       "octopus",
+      "sea floor",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -769,8 +773,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": "rest",
-     "asset_id": "commons-sepia-arrabida-63",
-     "source": "commons:File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 63.jpg",
+     "asset_id": "commons-sepia-redsea-67",
+     "source": "commons:File:Sepia común (Sepia officinalis), mar Rojo, Egipto, 2023-04-16, DD 67.jpg",
      "caption": "European cuttlefish"
     }
    ]
@@ -986,7 +990,7 @@
      "queries": [
       "glass prism light",
       "aquarium fish",
-      "fish food pellet",
+      "fish feeding",
       "fish tank",
       "tropical fish swimming"
      ],
@@ -999,7 +1003,7 @@
      "queries": [
       "prism",
       "aquarium fish",
-      "fish food pellet",
+      "fish feeding",
       "fish tank",
       "tropical fish swimming"
      ],
@@ -1026,7 +1030,7 @@
     {
      "id": "goggles-04",
      "type": "stock",
-     "query": "fish food pellet",
+     "query": "fish feeding",
      "queries": [
       "prism",
       "glass prism light",
@@ -1044,7 +1048,7 @@
       "prism",
       "glass prism light",
       "aquarium fish",
-      "fish food pellet",
+      "fish feeding",
       "tropical fish swimming"
      ],
      "dur": 5.48,
@@ -1064,7 +1068,7 @@
      "queries": [
       "glass prism light",
       "aquarium fish",
-      "fish food pellet",
+      "fish feeding",
       "fish tank",
       "tropical fish swimming"
      ],
@@ -1079,11 +1083,11 @@
     {
      "id": "experiment-01",
      "type": "stock",
-     "query": "fish eating",
+     "query": "fish feeding",
      "queries": [
-      "fish feeding",
-      "fish food",
+      "fish eating",
       "aquarium fish close",
+      "fish swimming aquarium",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -1092,11 +1096,11 @@
     {
      "id": "experiment-02",
      "type": "stock",
-     "query": "fish feeding",
+     "query": "fish eating",
      "queries": [
-      "fish eating",
-      "fish food",
+      "fish feeding",
       "aquarium fish close",
+      "fish swimming aquarium",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -1115,11 +1119,11 @@
     {
      "id": "experiment-03",
      "type": "stock",
-     "query": "fish food",
+     "query": "aquarium fish close",
      "queries": [
-      "fish eating",
       "fish feeding",
-      "aquarium fish close",
+      "fish eating",
+      "fish swimming aquarium",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -1138,11 +1142,11 @@
     {
      "id": "experiment-04",
      "type": "stock",
-     "query": "aquarium fish close",
+     "query": "fish swimming aquarium",
      "queries": [
-      "fish eating",
       "fish feeding",
-      "fish food",
+      "fish eating",
+      "aquarium fish close",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -1151,11 +1155,11 @@
     {
      "id": "experiment-05",
      "type": "stock",
-     "query": "fish eating",
+     "query": "fish feeding",
      "queries": [
-      "fish feeding",
-      "fish food",
+      "fish eating",
       "aquarium fish close",
+      "fish swimming aquarium",
       "aquarium fish",
       "tropical fish swimming"
      ],
@@ -1174,11 +1178,11 @@
     {
      "id": "experiment-06",
      "type": "stock",
-     "query": "fish feeding",
+     "query": "fish eating",
      "queries": [
-      "fish eating",
-      "fish food",
+      "fish feeding",
       "aquarium fish close",
+      "fish swimming aquarium",
       "aquarium fish",
       "tropical fish swimming"
      ],
