@@ -442,6 +442,28 @@ TOPIC_PROFILES = {
         note="Drowned Roman city: lakes and reservoirs, low water and cracked mud, Roman ruins/columns/theaters (no famous "
              "sites, no people), coins, valleys, mist, underwater stones allowed; no people/faces/tourists/divers, Rome/"
              "Pompeii/Athens, cities/roads/buildings, boats, religious buildings, statues, disasters; 16:9, no black bars"),
+    "fish-vision": dict(   # 025 fish in prism goggles: aquarium fish, cichlids, fish eyes, feeding pellets, prisms/light, mantises, cuttlefish, shrimp
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "people", "person", "face", "portrait",
+                "eye exam", "optometrist", "glasses", "sunglasses", "spectacles", "eyeglasses", "hand", "hands", "finger",
+                "fingers", "holding", "diver", "diving", "scuba", "snorkel", "snorkeling", "swimmer", "swimming", "mermaid",
+                "fishing", "fisherman", "angler", "hook", "rod", "bait", "catch", "net", "dead", "death", "kill", "blood",
+                "seafood", "sushi", "cooking", "cook", "grill", "fried", "restaurant", "market", "food market", "dish",
+                "plate", "meal", "knife", "shark", "sharks", "orca", "whale", "dolphin", "city", "traffic", "car", "cars",
+                "road", "street", "building", "hotel", "resort", "pool", "beach", "boat", "boats", "ship", "flag", "church",
+                "temple", "shrine", "statue", "toy", "toys", "cartoon", "3d", "animation", "render", "cgi", "ai",
+                "illustration", "painting", "drawing", "halloween", "horror", "christmas", "fireworks", "concert", "party",
+                "disco", "laser show", "logo", "brand", "advertising", "text", "screen", "monitor", "computer", "phone",
+                "smartphone", "tv", "cinema", "movie theater", "snake", "spider", "cockroach", "worm", "parasite"},
+        any={"fish", "aquarium", "fish tank", "cichlid", "cichlids", "tropical fish", "freshwater", "underwater", "water",
+             "swim", "swims", "eye", "eyes", "macro", "close-up", "closeup", "feeding", "fish food", "pellet", "pellets",
+             "flakes", "prism", "rainbow", "light", "refraction", "glass", "lens", "spectrum", "mantis", "praying mantis",
+             "insect", "cuttlefish", "squid", "octopus", "cephalopod", "shrimp", "prawn", "lake", "river", "stream", "rocks",
+             "stones", "plants", "nature", "laboratory", "lab", "science", "microscope", "japan", "kyoto", "autumn",
+             "forest", "bubbles", "reflection", "sunlight", "rays"},
+        note="Fish vision: aquarium and freshwater fish, cichlids, fish eyes close up, feeding pellets, prisms and light, "
+             "mantises, cuttlefish, shrimp, rivers/lakes, labs without people; no people/hands/glasses-wearers, fishing, "
+             "dead fish, seafood/cooking, sharks/whales, screens/brands, cities/roads, 16:9, no black bars"),
     "deep-sea": dict(   # 016 dragon mollusc: deep sea, dark water, seabed mud, bubbles, deep-sea animals, ROVs, microscopes (no people)
         allow=set(), vessels=True,
         forbid={"diver", "diving", "scuba", "snorkel", "snorkeling", "snorkelling", "swimmer", "swimming", "freediving",
