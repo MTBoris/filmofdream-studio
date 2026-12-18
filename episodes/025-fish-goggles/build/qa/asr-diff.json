@@ -254,7 +254,7 @@
   "eyes",
   "are",
   "about",
-  "6",
+  "six",
   "and",
   "a",
   "half",
@@ -661,6 +661,7 @@
   "at",
   "first",
   "treats",
+  "of",
   "grass",
   "shrimp",
   "changed",
@@ -819,7 +820,7 @@
   "he",
   "knew",
   "well",
-  "judged",
+  "judge",
   "distance",
   "he",
   "went",
@@ -1357,15 +1358,6 @@
    "minor": false
   },
   {
-   "t": 94.8,
-   "op": "delete",
-   "expected": "six",
-   "heard": "",
-   "line": "Your eyes are about six and a half centimeters apart, so each one sees the world from a slightly different place. Your brain compares the two pictures. The bigger the difference, the closer the object.",
-   "flags": [],
-   "minor": false
-  },
-  {
    "t": 112.4,
    "op": "delete",
    "expected": "nineteenth",
@@ -1375,7 +1367,7 @@
    "minor": false
   },
   {
-   "t": 118.6,
+   "t": 118.5,
    "op": "delete",
    "expected": "eighteen thirty-eight thirty-eight",
    "heard": "",
@@ -1451,15 +1443,6 @@
    "minor": false
   },
   {
-   "t": 257.0,
-   "op": "delete",
-   "expected": "of",
-   "heard": "",
-   "line": "They glued a small piece of Velcro between the eyes of each cuttlefish, and attached red and blue glasses to it. Most of the animals pulled them off at first. Treats of grass shrimp changed their minds.",
-   "flags": [],
-   "minor": false
-  },
-  {
    "t": 313.9,
    "op": "replace",
    "expected": "Taichiro",
@@ -1468,15 +1451,6 @@
    "flags": [
     "name"
    ],
-   "minor": false
-  },
-  {
-   "t": 318.8,
-   "op": "replace",
-   "expected": "judge",
-   "heard": "judged",
-   "line": "At Kyoto University, a third-year student named Taichiro Oda wanted to know. He was curious how fish, animals he knew well, judge distance.",
-   "flags": [],
    "minor": false
   },
   {
@@ -1527,7 +1501,7 @@
    "minor": false
   },
   {
-   "t": 388.9,
+   "t": 389.0,
    "op": "delete",
    "expected": "thirteen",
    "heard": "",

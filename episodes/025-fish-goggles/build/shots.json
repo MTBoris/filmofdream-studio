@@ -457,11 +457,11 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.17,
-   "asset_id": "commons-wheatstone-engraving",
-   "source": "commons:File:Sir Charles Wheatstone. Wood engraving. Wellcome V0006262.jpg",
-   "faces_ok": "public-domain 19th-century engraved portrait of the scientist Charles Wheatstone (died 1875)",
-   "focus_y": 0.2,
-   "caption": "Charles Wheatstone (1802–1875) · Wellcome Collection",
+   "asset_id": "commons-wheatstone-nadar",
+   "source": "commons:File:Sir Chartier Wheatston (i.e. Charles Wheatstone) - btv1b53144571b.jpg",
+   "faces_ok": "public-domain 19th-century photograph (Atelier Nadar, BnF) of the scientist Charles Wheatstone, died 1875",
+   "focus_y": 0.4,
+   "caption": "Charles Wheatstone (1802–1875) · Atelier Nadar · BnF",
    "scene": "wheatstone",
    "n": 0,
    "start": 112.21,
@@ -1096,12 +1096,12 @@
     "aquarium fish",
     "tropical fish swimming"
    ],
-   "dur": 5.15,
+   "dur": 5.16,
    "pick": 182526,
    "scene": "fish_question",
    "n": 6,
    "start": 305.86,
-   "end": 311.01
+   "end": 311.02
   },
   {
    "id": "student-01",
@@ -1116,6 +1116,7 @@
     "tropical fish swimming"
    ],
    "dur": 5.88,
+   "label": "KYOTO",
    "overlay": {
     "template": "lower-third",
     "cue": "Taichiro Oda",
@@ -1124,14 +1125,14 @@
      "sub": "3rd-year student, Kyoto University",
      "km_label": "km"
     },
-    "start": 313.894,
-    "end": 316.89
+    "start": 313.897,
+    "end": 316.9
    },
    "pick": 334649,
    "scene": "student",
    "n": 0,
-   "start": 311.01,
-   "end": 316.89
+   "start": 311.02,
+   "end": 316.9
   },
   {
    "id": "student-02",
@@ -1149,8 +1150,8 @@
    "pick": 244023,
    "scene": "student",
    "n": 1,
-   "start": 316.89,
-   "end": 321.16
+   "start": 316.9,
+   "end": 321.17
   },
   {
    "id": "student-03",
@@ -1173,14 +1174,14 @@
      "sub": "Hakubi Center, Kyoto University",
      "km_label": "km"
     },
-    "start": 321.761,
-    "end": 327.76
+    "start": 321.764,
+    "end": 327.77
    },
    "pick": 76395,
    "scene": "student",
    "n": 2,
-   "start": 321.16,
-   "end": 327.76
+   "start": 321.17,
+   "end": 327.77
   },
   {
    "id": "student-04",
@@ -1192,8 +1193,8 @@
    "caption": "Lake Tanganyika",
    "scene": "student",
    "n": 3,
-   "start": 327.76,
-   "end": 334.36
+   "start": 327.77,
+   "end": 334.37
   },
   {
    "id": "student-05",
@@ -1207,7 +1208,7 @@
     "aquarium fish",
     "tropical fish swimming"
    ],
-   "dur": 6.61,
+   "dur": 6.6,
    "overlay": {
     "template": "lower-third",
     "cue": "Lake Tanganyika",
@@ -1216,13 +1217,13 @@
      "sub": "where Satoh films young cichlids",
      "km_label": "km"
     },
-    "start": 335.626,
+    "start": 335.629,
     "end": 340.97
    },
    "pick": 150227,
    "scene": "student",
    "n": 4,
-   "start": 334.36,
+   "start": 334.37,
    "end": 340.97
   },
   {
@@ -1278,7 +1279,7 @@
      "sub": "the food looks closer than it is",
      "km_label": "km"
     },
-    "start": 353.155,
+    "start": 353.158,
     "end": 357.41
    },
    "scene": "goggles",
@@ -1325,7 +1326,7 @@
      "sub": "flat acrylic plates · same size and weight",
      "km_label": "km"
     },
-    "start": 365.369,
+    "start": 365.372,
     "end": 368.37
    },
    "pick": 156111,
@@ -1345,12 +1346,12 @@
     "fish tank",
     "tropical fish swimming"
    ],
-   "dur": 5.04,
+   "dur": 5.05,
    "pick": 155546,
    "scene": "goggles",
    "n": 5,
    "start": 368.37,
-   "end": 373.41
+   "end": 373.42
   },
   {
    "id": "experiment-01",
@@ -1367,8 +1368,8 @@
    "pick": 46917,
    "scene": "experiment",
    "n": 0,
-   "start": 373.41,
-   "end": 380.09
+   "start": 373.42,
+   "end": 380.1
   },
   {
    "id": "experiment-02",
@@ -1392,14 +1393,14 @@
      "note": "≈ 1.5 %",
      "km_label": "km"
     },
-    "start": 381.251,
-    "end": 386.77
+    "start": 381.254,
+    "end": 386.78
    },
    "pick": 297708,
    "scene": "experiment",
    "n": 1,
-   "start": 380.09,
-   "end": 386.77
+   "start": 380.1,
+   "end": 386.78
   },
   {
    "id": "experiment-03",
@@ -1423,14 +1424,14 @@
      "note": "≈ 18 %",
      "km_label": "km"
     },
-    "start": 388.845,
-    "end": 393.45
+    "start": 388.848,
+    "end": 393.46
    },
    "pick": 40287,
    "scene": "experiment",
    "n": 2,
-   "start": 386.77,
-   "end": 393.45
+   "start": 386.78,
+   "end": 393.46
   },
   {
    "id": "experiment-04",
@@ -1447,8 +1448,8 @@
    "pick": 251966,
    "scene": "experiment",
    "n": 3,
-   "start": 393.45,
-   "end": 400.13
+   "start": 393.46,
+   "end": 400.14
   },
   {
    "id": "experiment-05",
@@ -1472,14 +1473,14 @@
      "note": "farther from the food than in hits",
      "km_label": "km"
     },
-    "start": 401.25,
-    "end": 406.81
+    "start": 401.253,
+    "end": 406.82
    },
    "pick": 156142,
    "scene": "experiment",
    "n": 4,
-   "start": 400.13,
-   "end": 406.81
+   "start": 400.14,
+   "end": 406.82
   },
   {
    "id": "experiment-06",
@@ -1492,11 +1493,11 @@
     "aquarium fish",
     "tropical fish swimming"
    ],
-   "dur": 6.67,
+   "dur": 6.66,
    "pick": 76603,
    "scene": "experiment",
    "n": 5,
-   "start": 406.81,
+   "start": 406.82,
    "end": 413.48
   },
   {
@@ -1537,7 +1538,7 @@
      "sub": "to estimate distance",
      "km_label": "km"
     },
-    "start": 417.394,
+    "start": 417.657,
     "end": 423.22
    },
    "pick": 208068,
@@ -1602,7 +1603,7 @@
      "sub": "Oda & Satoh · 10 Dec 2026",
      "km_label": "km"
     },
-    "start": 439.578,
+    "start": 439.581,
     "end": 442.5
    },
    "pick": 218869,
@@ -1631,7 +1632,7 @@
      "sub": "many questions still open",
      "km_label": "km"
     },
-    "start": 443.164,
+    "start": 443.167,
     "end": 448.86
    },
    "pick": 8784,
@@ -1791,10 +1792,10 @@
      "sub": "tell us in the comments",
      "km_label": "km"
     },
-    "start": 497.066,
+    "start": 497.069,
     "end": 501.32
    },
-   "pick": 374835,
+   "pick": 303275,
    "scene": "finale",
    "n": 4,
    "start": 494.64,
