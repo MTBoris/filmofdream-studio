@@ -46,11 +46,11 @@
   "cichlid": {
    "queries": [
     "cichlid",
-    "convict cichlid",
+    "underwater cichlids",
     "striped fish",
     "aquarium fish",
     "fish pair",
-    "fish babies"
+    "fish tank"
    ],
    "overlays": [
     {
@@ -170,10 +170,10 @@
   },
   "julesz": {
    "queries": [
-    "static noise",
-    "dots pattern",
     "black white pattern",
-    "abstract dots"
+    "abstract pattern",
+    "pixel texture",
+    "grain texture"
    ],
    "overlays": [
     {
@@ -217,8 +217,8 @@
    "queries": [
     "praying mantis",
     "mantis",
-    "mantis hunting",
-    "insect macro"
+    "insect macro",
+    "mantis insect"
    ],
    "overlays": [
     {
@@ -251,9 +251,9 @@
    "queries": [
     "cuttlefish",
     "cuttlefish underwater",
-    "squid",
     "shrimp",
-    "octopus"
+    "octopus",
+    "sea floor"
    ],
    "overlays": [
     {
@@ -340,7 +340,7 @@
     "prism",
     "glass prism light",
     "aquarium fish",
-    "fish food pellet",
+    "fish feeding",
     "fish tank"
    ],
    "overlays": [
@@ -364,10 +364,10 @@
   },
   "experiment": {
    "queries": [
-    "fish eating",
     "fish feeding",
-    "fish food",
-    "aquarium fish close"
+    "fish eating",
+    "aquarium fish close",
+    "fish swimming aquarium"
    ],
    "overlays": [
     {
@@ -468,19 +468,12 @@
   }
  },
  "shots": {
-  "hook-02": {
-   "type": "external-image",
-   "source": "commons:File:Archocentrus nigrofasciatus female.jpg",
-   "motion": "push-in",
-   "caption": "Convict cichlid",
-   "asset_id": "commons-convict-female"
-  },
   "cichlid-01": {
    "type": "external-image",
-   "source": "commons:File:Convicts Cichlids.jpg",
-   "motion": "pan-right",
-   "caption": "Convict cichlids · a pair",
-   "asset_id": "commons-convict-pair"
+   "source": "commons:File:Convict cichlid (Amatitlania nigrofasciata).jpg",
+   "motion": "push-in",
+   "caption": "Convict cichlid",
+   "asset_id": "commons-convict-front"
   },
   "cichlid-03": {
    "type": "external-image",
@@ -493,18 +486,18 @@
    "query": "aquarium plants water",
    "queries": [
     "fish tank bubbles",
-    "freshwater stream rocks"
+    "fish tank"
    ]
   },
   "cichlid-05": {
    "type": "external-image",
-   "source": "commons:File:Convict cichlid (Amatitlania nigrofasciata).jpg",
+   "source": "commons:File:Amatitlania nigrofasciata 344412469.jpg",
    "motion": "push-in",
    "caption": "Convict cichlid",
-   "asset_id": "commons-convict-front"
+   "asset_id": "commons-convict-inat-344412469"
   },
   "cichlid-06": {
-   "query": "freshwater stream rocks",
+   "query": "river fish",
    "queries": [
     "river stones underwater",
     "aquarium plants water"
@@ -597,10 +590,10 @@
   },
   "cuttlefish-02": {
    "type": "external-image",
-   "source": "commons:File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 62.jpg",
+   "source": "commons:File:Sepia común (Sepia officinalis), franja marina Teno-Rasca, Tenerife, España, 2022-01-08, DD 77.jpg",
    "motion": "push-in",
    "caption": "European cuttlefish",
-   "asset_id": "commons-sepia-arrabida-62"
+   "asset_id": "commons-sepia-tenerife-77"
   },
   "cuttlefish-03": {
    "type": "video",
@@ -612,17 +605,17 @@
   },
   "cuttlefish-05": {
    "type": "external-image",
-   "source": "commons:File:Sepia común (Sepia officinalis), Catania, Sicilia, Italia, 2025-04-04, DD 02.jpg",
+   "source": "commons:File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2023-07-26, DD 63.jpg",
    "motion": "pan-right",
    "caption": "European cuttlefish",
-   "asset_id": "commons-sepia-catania"
+   "asset_id": "commons-sepia-arrabida-2023-63"
   },
   "cuttlefish-07": {
    "type": "external-image",
-   "source": "commons:File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 63.jpg",
+   "source": "commons:File:Sepia común (Sepia officinalis), mar Rojo, Egipto, 2023-04-16, DD 67.jpg",
    "motion": "push-in",
    "caption": "European cuttlefish",
-   "asset_id": "commons-sepia-arrabida-63"
+   "asset_id": "commons-sepia-redsea-67"
   },
   "student-04": {
    "type": "external-image",

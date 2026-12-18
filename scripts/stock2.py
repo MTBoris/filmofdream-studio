@@ -443,10 +443,11 @@ TOPIC_PROFILES = {
              "sites, no people), coins, valleys, mist, underwater stones allowed; no people/faces/tourists/divers, Rome/"
              "Pompeii/Athens, cities/roads/buildings, boats, religious buildings, statues, disasters; 16:9, no black bars"),
     "fish-vision": dict(   # 025 fish in prism goggles: aquarium fish, cichlids, fish eyes, feeding pellets, prisms/light, mantises, cuttlefish, shrimp
-        allow=set(), vessels=False,
+        # vessels=True only so that fish tagged "swimming" pass; every boat/diver word is in "forbid" instead
+        allow=set(), vessels=True,
         forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "people", "person", "face", "portrait",
                 "eye exam", "optometrist", "glasses", "sunglasses", "spectacles", "eyeglasses", "hand", "hands", "finger",
-                "fingers", "holding", "diver", "diving", "scuba", "snorkel", "snorkeling", "swimmer", "swimming", "mermaid",
+                "fingers", "holding", "diver", "diving", "scuba", "snorkel", "snorkeling", "swimmer", "mermaid",
                 "fishing", "fisherman", "angler", "hook", "rod", "bait", "catch", "net", "dead", "death", "kill", "blood",
                 "seafood", "sushi", "cooking", "cook", "grill", "fried", "restaurant", "market", "food market", "dish",
                 "plate", "meal", "knife", "shark", "sharks", "orca", "whale", "dolphin", "city", "traffic", "car", "cars",
@@ -454,7 +455,10 @@ TOPIC_PROFILES = {
                 "temple", "shrine", "statue", "toy", "toys", "cartoon", "3d", "animation", "render", "cgi", "ai",
                 "illustration", "painting", "drawing", "halloween", "horror", "christmas", "fireworks", "concert", "party",
                 "disco", "laser show", "logo", "brand", "advertising", "text", "screen", "monitor", "computer", "phone",
-                "smartphone", "tv", "cinema", "movie theater", "snake", "spider", "cockroach", "worm", "parasite"},
+                "smartphone", "tv", "cinema", "movie theater", "snake", "spider", "cockroach", "worm", "parasite",
+                "foot", "feet", "leg", "legs", "spa", "pedicure", "swimmer", "boat", "ship", "ships", "yacht", "yachts",
+                "sailboat", "sailing", "motorboat", "speedboat", "ferry", "trawler", "cruise", "kayak", "canoe", "vessel",
+                "cargo", "tanker", "liner", "catamaran", "surfing", "surfer"},
         any={"fish", "aquarium", "fish tank", "cichlid", "cichlids", "tropical fish", "freshwater", "underwater", "water",
              "swim", "swims", "eye", "eyes", "macro", "close-up", "closeup", "feeding", "fish food", "pellet", "pellets",
              "flakes", "prism", "rainbow", "light", "refraction", "glass", "lens", "spectrum", "mantis", "praying mantis",
