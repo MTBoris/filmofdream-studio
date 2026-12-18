@@ -26,7 +26,8 @@
        "text": "Kyoto University · 2026",
        "sub": "a fish in prism goggles"
       }
-     }
+     },
+     "pick": "pix:166117"
     },
     {
      "id": "hook-02",
@@ -39,7 +40,8 @@
       "fish swimming aquarium",
       "tropical fish swimming"
      ],
-     "dur": 5.68
+     "dur": 5.68,
+     "pick": "pix:67436"
     },
     {
      "id": "hook-03",
@@ -52,7 +54,8 @@
       "fish swimming aquarium",
       "tropical fish swimming"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:211664"
     }
    ]
   },
@@ -78,7 +81,8 @@
       "data": {
        "text": "Does a fish see in 3D?"
       }
-     }
+     },
+     "pick": "pix:21975"
     },
     {
      "id": "hook_question-02",
@@ -91,7 +95,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.43
+     "dur": 5.43,
+     "pick": "pix:217271"
     },
     {
      "id": "hook_question-03",
@@ -104,7 +109,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.43
+     "dur": 5.43,
+     "pick": "pix:63560"
     },
     {
      "id": "hook_question-04",
@@ -117,7 +123,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:10801"
     }
    ]
   },
@@ -194,7 +201,8 @@
        ],
        "note": "native range: Guatemala to Panama (approximate)"
       }
-     }
+     },
+     "pick": "pix:50231"
     },
     {
      "id": "cichlid-03",
@@ -223,7 +231,8 @@
       "fish tank bubbles",
       "fish tank"
      ],
-     "dur": 3.77
+     "dur": 3.77,
+     "pick": "pix:27784"
     },
     {
      "id": "cichlid-05",
@@ -250,7 +259,8 @@
       "river stones underwater",
       "aquarium plants water"
      ],
-     "dur": 6.42
+     "dur": 6.42,
+     "pick": "pix:199308"
     },
     {
      "id": "cichlid-07",
@@ -260,7 +270,8 @@
       "aquarium plants water",
       "aquarium fish"
      ],
-     "dur": 6.42
+     "dur": 6.42,
+     "pick": "pix:108365"
     },
     {
      "id": "cichlid-08",
@@ -289,7 +300,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.25
+     "dur": 5.25,
+     "pick": "pix:227365"
     },
     {
      "id": "depth-02",
@@ -303,7 +315,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.25
+     "dur": 5.25,
+     "pick": "pix:10711"
     },
     {
      "id": "depth-03",
@@ -326,7 +339,8 @@
        "label": "between your eyes",
        "unit": "cm"
       }
-     }
+     },
+     "pick": "pix:113595"
     },
     {
      "id": "depth-04",
@@ -340,7 +354,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.92
+     "dur": 5.92,
+     "pick": "pix:3220"
     },
     {
      "id": "depth-05",
@@ -419,16 +434,11 @@
    "shots": [
     {
      "id": "julesz-01",
-     "type": "stock",
-     "query": "black white pattern",
-     "queries": [
-      "abstract pattern",
-      "pixel texture",
-      "grain texture",
-      "aquarium fish",
-      "tropical fish swimming"
-     ],
+     "type": "image",
+     "motion": "push-in",
      "dur": 6.89,
+     "asset_id": "random_dot_field",
+     "label": "RANDOM DOTS · drawn for this video",
      "overlay": {
       "template": "lower-third",
       "cue": "Bell Labs",
@@ -448,42 +458,27 @@
     },
     {
      "id": "julesz-03",
-     "type": "stock",
-     "query": "pixel texture",
-     "queries": [
-      "black white pattern",
-      "abstract pattern",
-      "grain texture",
-      "aquarium fish",
-      "tropical fish swimming"
-     ],
-     "dur": 6.89
+     "type": "image",
+     "motion": "push-in",
+     "dur": 6.89,
+     "asset_id": "random_dot_pair_marked",
+     "label": "THE SHIFTED SQUARE · drawn for this video"
     },
     {
      "id": "julesz-04",
-     "type": "stock",
-     "query": "grain texture",
-     "queries": [
-      "black white pattern",
-      "abstract pattern",
-      "pixel texture",
-      "aquarium fish",
-      "tropical fish swimming"
-     ],
-     "dur": 6.89
+     "type": "image",
+     "motion": "push-in",
+     "dur": 6.89,
+     "asset_id": "random_dot_anaglyph",
+     "label": "THE SAME PAIR AS RED/CYAN 3D · drawn for this video"
     },
     {
      "id": "julesz-05",
-     "type": "stock",
-     "query": "black white pattern",
-     "queries": [
-      "abstract pattern",
-      "pixel texture",
-      "grain texture",
-      "aquarium fish",
-      "tropical fish swimming"
-     ],
-     "dur": "rest"
+     "type": "image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "random_dot_autostereogram",
+     "label": "A HIDDEN FISH · random-dot autostereogram drawn for this video"
     }
    ]
   },
@@ -511,7 +506,8 @@
        "text": "1960s",
        "sub": "depth cells in cats, then monkeys"
       }
-     }
+     },
+     "pick": "pix:206588"
     },
     {
      "id": "animals-02",
@@ -525,7 +521,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.71
+     "dur": 5.71,
+     "pick": "pix:397"
     },
     {
      "id": "animals-03",
@@ -539,7 +536,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.71
+     "dur": 5.71,
+     "pick": "pix:108098"
     },
     {
      "id": "animals-04",
@@ -553,7 +551,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.71
+     "dur": 5.71,
+     "pick": "pix:182645"
     },
     {
      "id": "animals-05",
@@ -575,7 +574,8 @@
        "text": "How to ask an animal?",
        "sub": "give it glasses"
       }
-     }
+     },
+     "pick": "pix:81254"
     }
    ]
   },
@@ -611,7 +611,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.68
+     "dur": 5.68,
+     "pick": "pix:91706"
     },
     {
      "id": "mantis-03",
@@ -641,7 +642,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 6.41
+     "dur": 6.41,
+     "pick": "pix:266760"
     },
     {
      "id": "mantis-05",
@@ -671,7 +673,8 @@
        "text": "1980s · Samuel Rossel",
        "sub": "tested mantises with prisms"
       }
-     }
+     },
+     "pick": "pix:379244"
     }
    ]
   },
@@ -726,16 +729,12 @@
     {
      "id": "cuttlefish-04",
      "type": "stock",
-     "query": "octopus",
+     "query": "shrimp",
      "queries": [
-      "cuttlefish",
-      "cuttlefish underwater",
-      "shrimp",
-      "sea floor",
-      "aquarium fish",
-      "tropical fish swimming"
+      "cuttlefish"
      ],
-     "dur": 5.5
+     "dur": 5.5,
+     "pick": "pix:251990"
     },
     {
      "id": "cuttlefish-05",
@@ -766,7 +765,8 @@
        "text": "struck too close or too far",
        "sub": "as the 3D shrimp moved"
       }
-     }
+     },
+     "pick": "pix:277223"
     },
     {
      "id": "cuttlefish-07",
@@ -794,7 +794,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.15
+     "dur": 5.15,
+     "pick": "pix:123272"
     },
     {
      "id": "fish_question-02",
@@ -807,7 +808,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.15
+     "dur": 5.15,
+     "pick": "pix:174531"
     },
     {
      "id": "fish_question-03",
@@ -820,7 +822,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.15
+     "dur": 5.15,
+     "pick": "pix:10531"
     },
     {
      "id": "fish_question-04",
@@ -833,7 +836,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.15
+     "dur": 5.15,
+     "pick": "pix:239211"
     },
     {
      "id": "fish_question-05",
@@ -846,7 +850,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 5.15
+     "dur": 5.15,
+     "pick": "pix:59940"
     },
     {
      "id": "fish_question-06",
@@ -867,7 +872,8 @@
        "text": "each eye → the opposite half of the brain",
        "sub": "in most fish"
       }
-     }
+     },
+     "pick": "pix:190183"
     },
     {
      "id": "fish_question-07",
@@ -880,7 +886,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:182526"
     }
    ]
   },
@@ -908,7 +915,8 @@
        "text": "Taichiro Oda",
        "sub": "3rd-year student, Kyoto University"
       }
-     }
+     },
+     "pick": "pix:334649"
     },
     {
      "id": "student-02",
@@ -922,7 +930,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 4.27
+     "dur": 4.27,
+     "pick": "pix:244023"
     },
     {
      "id": "student-03",
@@ -944,7 +953,8 @@
        "text": "Shun Satoh",
        "sub": "Hakubi Center, Kyoto University"
       }
-     }
+     },
+     "pick": "pix:76395"
     },
     {
      "id": "student-04",
@@ -975,7 +985,8 @@
        "text": "Lake Tanganyika · Lake Malawi",
        "sub": "where Satoh films young cichlids"
       }
-     }
+     },
+     "pick": "pix:150227"
     }
    ]
   },
@@ -994,7 +1005,8 @@
       "fish tank",
       "tropical fish swimming"
      ],
-     "dur": 5.48
+     "dur": 5.48,
+     "pick": "pix:220701"
     },
     {
      "id": "goggles-02",
@@ -1007,7 +1019,8 @@
       "fish tank",
       "tropical fish swimming"
      ],
-     "dur": 5.48
+     "dur": 5.48,
+     "pick": "pix:156149"
     },
     {
      "id": "goggles-03",
@@ -1038,7 +1051,8 @@
       "fish tank",
       "tropical fish swimming"
      ],
-     "dur": 5.48
+     "dur": 5.48,
+     "pick": "pix:245966"
     },
     {
      "id": "goggles-05",
@@ -1059,7 +1073,8 @@
        "text": "control goggles",
        "sub": "flat acrylic plates · same size and weight"
       }
-     }
+     },
+     "pick": "pix:156111"
     },
     {
      "id": "goggles-06",
@@ -1072,7 +1087,8 @@
       "fish tank",
       "tropical fish swimming"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:155546"
     }
    ]
   },
@@ -1091,7 +1107,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 6.68
+     "dur": 6.68,
+     "pick": "pix:46917"
     },
     {
      "id": "experiment-02",
@@ -1114,7 +1131,8 @@
        "unit": "",
        "note": "≈ 1.5 %"
       }
-     }
+     },
+     "pick": "pix:297708"
     },
     {
      "id": "experiment-03",
@@ -1137,7 +1155,8 @@
        "unit": "",
        "note": "≈ 18 %"
       }
-     }
+     },
+     "pick": "pix:40287"
     },
     {
      "id": "experiment-04",
@@ -1150,7 +1169,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 6.68
+     "dur": 6.68,
+     "pick": "pix:251966"
     },
     {
      "id": "experiment-05",
@@ -1173,7 +1193,8 @@
        "unit": "mm",
        "note": "farther from the food than in hits"
       }
-     }
+     },
+     "pick": "pix:156142"
     },
     {
      "id": "experiment-06",
@@ -1186,7 +1207,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:76603"
     }
    ]
   },
@@ -1205,7 +1227,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 3.31
+     "dur": 3.31,
+     "pick": "pix:50662"
     },
     {
      "id": "meaning-02",
@@ -1226,7 +1249,8 @@
        "text": "Cichlid fish can use binocular cues",
        "sub": "to estimate distance"
       }
-     }
+     },
+     "pick": "pix:208068"
     },
     {
      "id": "meaning-03",
@@ -1239,7 +1263,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 6.43
+     "dur": 6.43,
+     "pick": "pix:24103"
     },
     {
      "id": "meaning-04",
@@ -1252,7 +1277,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 6.43
+     "dur": 6.43,
+     "pick": "pix:188285"
     },
     {
      "id": "meaning-05",
@@ -1273,7 +1299,8 @@
        "text": "Journal of Comparative Psychology",
        "sub": "Oda & Satoh · 10 Dec 2026"
       }
-     }
+     },
+     "pick": "pix:218869"
     }
    ]
   },
@@ -1300,7 +1327,8 @@
        "text": "“a first step”",
        "sub": "many questions still open"
       }
-     }
+     },
+     "pick": "pix:8784"
     },
     {
      "id": "open_questions-02",
@@ -1313,7 +1341,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 6.36
+     "dur": 6.36,
+     "pick": "pix:85684"
     },
     {
      "id": "open_questions-03",
@@ -1326,7 +1355,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": 6.35
+     "dur": 6.35,
+     "pick": "pix:36911"
     },
     {
      "id": "open_questions-04",
@@ -1339,7 +1369,8 @@
       "aquarium fish",
       "tropical fish swimming"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:51594"
     }
    ]
   },
@@ -1359,7 +1390,8 @@
       "cuttlefish",
       "tropical fish swimming"
      ],
-     "dur": 6.68
+     "dur": 6.68,
+     "pick": "pix:211375"
     },
     {
      "id": "finale-02",
@@ -1373,7 +1405,8 @@
       "cuttlefish",
       "tropical fish swimming"
      ],
-     "dur": 6.68
+     "dur": 6.68,
+     "pick": "pix:110107"
     },
     {
      "id": "finale-03",
@@ -1387,7 +1420,8 @@
       "cuttlefish",
       "tropical fish swimming"
      ],
-     "dur": 6.68
+     "dur": 6.68,
+     "pick": "pix:28144"
     },
     {
      "id": "finale-04",
@@ -1401,7 +1435,8 @@
       "cuttlefish",
       "tropical fish swimming"
      ],
-     "dur": 6.68
+     "dur": 6.68,
+     "pick": "pix:26640"
     },
     {
      "id": "finale-05",
@@ -1423,7 +1458,8 @@
        "text": "Which animal next?",
        "sub": "tell us in the comments"
       }
-     }
+     },
+     "pick": "pix:374835"
     },
     {
      "id": "finale-06",
@@ -1437,7 +1473,8 @@
       "mantis",
       "tropical fish swimming"
      ],
-     "dur": 6.68
+     "dur": 6.68,
+     "pick": "pix:277226"
     },
     {
      "id": "finale-07",
@@ -1451,7 +1488,8 @@
       "cuttlefish",
       "tropical fish swimming"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:238258"
     }
    ]
   }
