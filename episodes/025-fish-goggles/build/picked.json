@@ -1,0 +1,1497 @@
+{
+ "version": 2,
+ "stock_profile": "fish-vision",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 17.04,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "aquarium fish",
+     "queries": [
+      "cichlid",
+      "fish eye macro",
+      "fish feeding",
+      "fish swimming aquarium",
+      "tropical fish swimming"
+     ],
+     "dur": 5.68,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "A student in Japan",
+      "data": {
+       "text": "Kyoto University · 2026",
+       "sub": "a fish in prism goggles"
+      }
+     },
+     "pick": "pix:166117"
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "cichlid",
+     "queries": [
+      "aquarium fish",
+      "fish eye macro",
+      "fish feeding",
+      "fish swimming aquarium",
+      "tropical fish swimming"
+     ],
+     "dur": 5.68,
+     "pick": "pix:67436"
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "fish eye macro",
+     "queries": [
+      "aquarium fish",
+      "cichlid",
+      "fish feeding",
+      "fish swimming aquarium",
+      "tropical fish swimming"
+     ],
+     "dur": "rest",
+     "pick": "pix:211664"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 21.71,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "fish eye",
+     "queries": [
+      "aquarium fish close",
+      "underwater light",
+      "fish tank",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.43,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "How does a fish know",
+      "data": {
+       "text": "Does a fish see in 3D?"
+      }
+     },
+     "pick": "pix:21975"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "aquarium fish close",
+     "queries": [
+      "fish eye",
+      "underwater light",
+      "fish tank",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.43,
+     "pick": "pix:217271"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "underwater light",
+     "queries": [
+      "fish eye",
+      "aquarium fish close",
+      "fish tank",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.43,
+     "pick": "pix:63560"
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "fish tank",
+     "queries": [
+      "fish eye",
+      "aquarium fish close",
+      "underwater light",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": "rest",
+     "pick": "pix:10801"
+    }
+   ]
+  },
+  {
+   "scene": "cichlid",
+   "duration": 45.2,
+   "shots": [
+    {
+     "id": "cichlid-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.25,
+     "asset_id": "commons-convict-front",
+     "source": "commons:File:Convict cichlid (Amatitlania nigrofasciata).jpg",
+     "caption": "Convict cichlid",
+     "overlay": {
+      "template": "title-card",
+      "cue": "Meet the fish",
+      "data": {
+       "title": "The convict cichlid",
+       "subtitle": "Amatitlania nigrofasciata"
+      }
+     }
+    },
+    {
+     "id": "cichlid-02",
+     "type": "stock",
+     "query": "underwater cichlids",
+     "queries": [
+      "cichlid",
+      "striped fish",
+      "aquarium fish",
+      "fish pair",
+      "fish tank",
+      "tropical fish swimming"
+     ],
+     "dur": 5.25,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Central America",
+      "data": {
+       "title": "Central America",
+       "center": [
+        12.5,
+        -85.5
+       ],
+       "span_km": 1700,
+       "borders": true,
+       "points": [
+        {
+         "lat": 15.5,
+         "lon": -90.3,
+         "label": "Guatemala"
+        },
+        {
+         "lat": 8.6,
+         "lon": -80.1,
+         "label": "Panama"
+        }
+       ],
+       "areas": [
+        {
+         "lat": 11.0,
+         "lon": -91.5,
+         "label": "PACIFIC OCEAN",
+         "size": 20
+        },
+        {
+         "lat": 15.5,
+         "lon": -80.5,
+         "label": "CARIBBEAN SEA",
+         "size": 20
+        }
+       ],
+       "note": "native range: Guatemala to Panama (approximate)"
+      }
+     },
+     "pick": "pix:50231"
+    },
+    {
+     "id": "cichlid-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.25,
+     "asset_id": "commons-convict-baltimore",
+     "source": "commons:File:Amatitlania nigrofasciatus, Baltimore Aquarium.jpg",
+     "caption": "Convict cichlid · National Aquarium, Baltimore",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "eight or nine black stripes",
+      "data": {
+       "value": "8–9",
+       "label": "black stripes",
+       "unit": "",
+       "note": "≈ 12 cm long"
+      }
+     }
+    },
+    {
+     "id": "cichlid-04",
+     "type": "stock",
+     "query": "aquarium plants water",
+     "queries": [
+      "fish tank bubbles",
+      "fish tank"
+     ],
+     "dur": 3.77,
+     "pick": "pix:27784"
+    },
+    {
+     "id": "cichlid-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.42,
+     "asset_id": "commons-convict-inat-344412469",
+     "source": "commons:File:Amatitlania nigrofasciata 344412469.jpg",
+     "caption": "Convict cichlid",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "British convicts",
+      "data": {
+       "text": "Why “convict”?",
+       "sub": "stripes like old prison uniforms"
+      }
+     }
+    },
+    {
+     "id": "cichlid-06",
+     "type": "stock",
+     "query": "river fish",
+     "queries": [
+      "river stones underwater",
+      "aquarium plants water"
+     ],
+     "dur": 6.42,
+     "pick": "pix:199308"
+    },
+    {
+     "id": "cichlid-07",
+     "type": "stock",
+     "query": "fish tank",
+     "queries": [
+      "aquarium plants water",
+      "aquarium fish"
+     ],
+     "dur": 6.42,
+     "pick": "pix:108365"
+    },
+    {
+     "id": "cichlid-08",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "commons-convict-pink",
+     "source": "commons:File:Pink Convict Cichlid.jpg",
+     "caption": "Convict cichlid · a pale aquarium strain"
+    }
+   ]
+  },
+  {
+   "scene": "depth",
+   "duration": 28.26,
+   "shots": [
+    {
+     "id": "depth-01",
+     "type": "stock",
+     "query": "eye macro",
+     "queries": [
+      "light bokeh",
+      "two lights",
+      "rainbow light",
+      "prism",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.25,
+     "pick": "pix:227365"
+    },
+    {
+     "id": "depth-02",
+     "type": "stock",
+     "query": "light bokeh",
+     "queries": [
+      "eye macro",
+      "two lights",
+      "rainbow light",
+      "prism",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.25,
+     "pick": "pix:10711"
+    },
+    {
+     "id": "depth-03",
+     "type": "stock",
+     "query": "two lights",
+     "queries": [
+      "eye macro",
+      "light bokeh",
+      "rainbow light",
+      "prism",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.92,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "six and a half centimeters",
+      "data": {
+       "value": "≈ 6.5",
+       "label": "between your eyes",
+       "unit": "cm"
+      }
+     },
+     "pick": "pix:113595"
+    },
+    {
+     "id": "depth-04",
+     "type": "stock",
+     "query": "rainbow light",
+     "queries": [
+      "eye macro",
+      "light bokeh",
+      "two lights",
+      "prism",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.92,
+     "pick": "pix:3220"
+    },
+    {
+     "id": "depth-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "commons-prism-rainbow",
+     "source": "commons:File:Prism flat rainbow.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Stereopsis",
+      "data": {
+       "text": "Stereopsis",
+       "sub": "seeing depth with two eyes"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "wheatstone",
+   "duration": 24.66,
+   "shots": [
+    {
+     "id": "wheatstone-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.17,
+     "asset_id": "commons-wheatstone-engraving",
+     "source": "commons:File:Sir Charles Wheatstone. Wood engraving. Wellcome V0006262.jpg",
+     "faces_ok": "public-domain 19th-century engraved portrait of the scientist Charles Wheatstone (died 1875)",
+     "focus_y": 0.2,
+     "caption": "Charles Wheatstone (1802–1875) · Wellcome Collection"
+    },
+    {
+     "id": "wheatstone-02",
+     "type": "video",
+     "source": "veo:wheatstone_desk_1838",
+     "dur": 6.16,
+     "veo": {
+      "prompt": "A Victorian scientist's wooden desk in 1838 by a window: an early mirror stereoscope made of dark wood and brass, with two hand-drawn geometric line drawings standing on either side, an inkwell, quill and papers, soft window light and a candle, slow push-in, no people, no text, no logos, documentary style",
+      "seconds": 7
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "eighteen thirty-eight",
+      "data": {
+       "text": "1838 · Charles Wheatstone",
+       "sub": "the stereoscope"
+      }
+     }
+    },
+    {
+     "id": "wheatstone-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.17,
+     "asset_id": "commons-wheatstone-stereoscope-1",
+     "source": "commons:File:PSM V21 D049 Wheatstone stereoscope 1.jpg",
+     "caption": "Wheatstone's stereoscope · 19th-century drawing"
+    },
+    {
+     "id": "wheatstone-04",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": "rest",
+     "asset_id": "commons-wheatstone-stereoscope-2",
+     "source": "commons:File:PSM V21 D051 Wheatstone stereoscope perspective view.jpg",
+     "caption": "Wheatstone's stereoscope"
+    }
+   ]
+  },
+  {
+   "scene": "julesz",
+   "duration": 34.46,
+   "shots": [
+    {
+     "id": "julesz-01",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 6.89,
+     "asset_id": "random_dot_field",
+     "label": "RANDOM DOTS · drawn for this video",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Bell Labs",
+      "data": {
+       "text": "≈ 1956 · Béla Julesz",
+       "sub": "random-dot images · Bell Labs"
+      }
+     }
+    },
+    {
+     "id": "julesz-02",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 6.89,
+     "asset_id": "random_dot_pair",
+     "label": "RANDOM-DOT PAIR · drawn for this video"
+    },
+    {
+     "id": "julesz-03",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 6.89,
+     "asset_id": "random_dot_pair_marked",
+     "label": "THE SHIFTED SQUARE · drawn for this video"
+    },
+    {
+     "id": "julesz-04",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 6.89,
+     "asset_id": "random_dot_anaglyph",
+     "label": "THE SAME PAIR AS RED/CYAN 3D · drawn for this video"
+    },
+    {
+     "id": "julesz-05",
+     "type": "image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "random_dot_autostereogram",
+     "label": "A HIDDEN FISH · random-dot autostereogram drawn for this video"
+    }
+   ]
+  },
+  {
+   "scene": "animals",
+   "duration": 28.57,
+   "shots": [
+    {
+     "id": "animals-01",
+     "type": "stock",
+     "query": "cat eyes",
+     "queries": [
+      "owl eyes",
+      "frog",
+      "bird eye",
+      "animal eyes",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.71,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In the nineteen sixties",
+      "data": {
+       "text": "1960s",
+       "sub": "depth cells in cats, then monkeys"
+      }
+     },
+     "pick": "pix:206588"
+    },
+    {
+     "id": "animals-02",
+     "type": "stock",
+     "query": "owl eyes",
+     "queries": [
+      "cat eyes",
+      "frog",
+      "bird eye",
+      "animal eyes",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.71,
+     "pick": "pix:397"
+    },
+    {
+     "id": "animals-03",
+     "type": "stock",
+     "query": "frog",
+     "queries": [
+      "cat eyes",
+      "owl eyes",
+      "bird eye",
+      "animal eyes",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.71,
+     "pick": "pix:108098"
+    },
+    {
+     "id": "animals-04",
+     "type": "stock",
+     "query": "bird eye",
+     "queries": [
+      "cat eyes",
+      "owl eyes",
+      "frog",
+      "animal eyes",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.71,
+     "pick": "pix:182645"
+    },
+    {
+     "id": "animals-05",
+     "type": "stock",
+     "query": "animal eyes",
+     "queries": [
+      "cat eyes",
+      "owl eyes",
+      "frog",
+      "bird eye",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "give the animals glasses",
+      "data": {
+       "text": "How to ask an animal?",
+       "sub": "give it glasses"
+      }
+     },
+     "pick": "pix:81254"
+    }
+   ]
+  },
+  {
+   "scene": "mantis",
+   "duration": 36.97,
+   "shots": [
+    {
+     "id": "mantis-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.67,
+     "asset_id": "commons-mantis-dobruja",
+     "source": "commons:File:European praying mantis (Mantis religiosa) green female Dobruja.jpg",
+     "caption": "A praying mantis",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Newcastle University",
+      "data": {
+       "text": "2016 · Newcastle University",
+       "sub": "3D glasses for praying mantises"
+      }
+     }
+    },
+    {
+     "id": "mantis-02",
+     "type": "stock",
+     "query": "mantis",
+     "queries": [
+      "praying mantis",
+      "insect macro",
+      "mantis insect",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.68,
+     "pick": "pix:91706"
+    },
+    {
+     "id": "mantis-03",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.41,
+     "asset_id": "commons-mantis-sete",
+     "source": "commons:File:Mantis religiosa, immature female, Sète 01.jpg",
+     "caption": "A praying mantis",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "blue and green",
+      "data": {
+       "text": "blue + green lenses",
+       "sub": "stuck on with beeswax"
+      }
+     }
+    },
+    {
+     "id": "mantis-04",
+     "type": "stock",
+     "query": "mantis insect",
+     "queries": [
+      "praying mantis",
+      "mantis",
+      "insect macro",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.41,
+     "pick": "pix:266760"
+    },
+    {
+     "id": "mantis-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.41,
+     "asset_id": "commons-mantis-carolina",
+     "source": "commons:File:Praying Mantis - Carolina mantis (Stagmomantis carolina).jpg",
+     "caption": "A praying mantis"
+    },
+    {
+     "id": "mantis-06",
+     "type": "stock",
+     "query": "mantis",
+     "queries": [
+      "praying mantis",
+      "insect macro",
+      "mantis insect",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Samuel Rossel",
+      "data": {
+       "text": "1980s · Samuel Rossel",
+       "sub": "tested mantises with prisms"
+      }
+     },
+     "pick": "pix:379244"
+    }
+   ]
+  },
+  {
+   "scene": "cuttlefish",
+   "duration": 38.09,
+   "shots": [
+    {
+     "id": "cuttlefish-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.5,
+     "asset_id": "commons-mbl-lillie",
+     "source": "commons:File:Lillie Laboratory Marine Biological Laboratory Main Building Woods Hole Massachusetts.jpg",
+     "caption": "Marine Biological Laboratory · Woods Hole",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In twenty twenty",
+      "data": {
+       "text": "2020 · University of Minnesota",
+       "sub": "experiments at Woods Hole, Massachusetts"
+      }
+     }
+    },
+    {
+     "id": "cuttlefish-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.5,
+     "asset_id": "commons-sepia-tenerife-77",
+     "source": "commons:File:Sepia común (Sepia officinalis), franja marina Teno-Rasca, Tenerife, España, 2022-01-08, DD 77.jpg",
+     "caption": "European cuttlefish"
+    },
+    {
+     "id": "cuttlefish-03",
+     "type": "video",
+     "source": "veo:cuttlefish_3d_glasses",
+     "dur": 5.5,
+     "veo": {
+      "prompt": "A European cuttlefish hovering in a laboratory aquarium, wearing small red and blue 3D glasses attached between its eyes, facing a bright screen outside the glass that shows a small walking shrimp, dim laboratory light, slow push-in, no people, no text, no logos, documentary style",
+      "seconds": 7
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Velcro",
+      "data": {
+       "text": "Velcro + red/blue glasses",
+       "sub": "grass shrimp as treats"
+      }
+     }
+    },
+    {
+     "id": "cuttlefish-04",
+     "type": "stock",
+     "query": "shrimp",
+     "queries": [
+      "cuttlefish"
+     ],
+     "dur": 5.5,
+     "pick": "pix:251990"
+    },
+    {
+     "id": "cuttlefish-05",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.5,
+     "asset_id": "commons-sepia-arrabida-2023-63",
+     "source": "commons:File:Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2023-07-26, DD 63.jpg",
+     "caption": "European cuttlefish"
+    },
+    {
+     "id": "cuttlefish-06",
+     "type": "stock",
+     "query": "cuttlefish",
+     "queries": [
+      "cuttlefish underwater",
+      "shrimp",
+      "octopus",
+      "sea floor",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.5,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "too close or too far",
+      "data": {
+       "text": "struck too close or too far",
+       "sub": "as the 3D shrimp moved"
+      }
+     },
+     "pick": "pix:277223"
+    },
+    {
+     "id": "cuttlefish-07",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "commons-sepia-redsea-67",
+     "source": "commons:File:Sepia común (Sepia officinalis), mar Rojo, Egipto, 2023-04-16, DD 67.jpg",
+     "caption": "European cuttlefish"
+    }
+   ]
+  },
+  {
+   "scene": "fish_question",
+   "duration": 36.05,
+   "shots": [
+    {
+     "id": "fish_question-01",
+     "type": "stock",
+     "query": "fish school",
+     "queries": [
+      "river fish",
+      "fish swimming",
+      "underwater rocks",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.15,
+     "pick": "pix:123272"
+    },
+    {
+     "id": "fish_question-02",
+     "type": "stock",
+     "query": "river fish",
+     "queries": [
+      "fish school",
+      "fish swimming",
+      "underwater rocks",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.15,
+     "pick": "pix:174531"
+    },
+    {
+     "id": "fish_question-03",
+     "type": "stock",
+     "query": "fish swimming",
+     "queries": [
+      "fish school",
+      "river fish",
+      "underwater rocks",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.15,
+     "pick": "pix:10531"
+    },
+    {
+     "id": "fish_question-04",
+     "type": "stock",
+     "query": "underwater rocks",
+     "queries": [
+      "fish school",
+      "river fish",
+      "fish swimming",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.15,
+     "pick": "pix:239211"
+    },
+    {
+     "id": "fish_question-05",
+     "type": "stock",
+     "query": "fish school",
+     "queries": [
+      "river fish",
+      "fish swimming",
+      "underwater rocks",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.15,
+     "pick": "pix:59940"
+    },
+    {
+     "id": "fish_question-06",
+     "type": "stock",
+     "query": "river fish",
+     "queries": [
+      "fish school",
+      "fish swimming",
+      "underwater rocks",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.15,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "opposite half of the brain",
+      "data": {
+       "text": "each eye → the opposite half of the brain",
+       "sub": "in most fish"
+      }
+     },
+     "pick": "pix:190183"
+    },
+    {
+     "id": "fish_question-07",
+     "type": "stock",
+     "query": "fish swimming",
+     "queries": [
+      "fish school",
+      "river fish",
+      "underwater rocks",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": "rest",
+     "pick": "pix:182526"
+    }
+   ]
+  },
+  {
+   "scene": "student",
+   "duration": 29.96,
+   "shots": [
+    {
+     "id": "student-01",
+     "type": "stock",
+     "query": "kyoto",
+     "queries": [
+      "japan autumn",
+      "laboratory",
+      "lake africa",
+      "underwater cichlids",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 5.88,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Taichiro Oda",
+      "data": {
+       "text": "Taichiro Oda",
+       "sub": "3rd-year student, Kyoto University"
+      }
+     },
+     "pick": "pix:334649"
+    },
+    {
+     "id": "student-02",
+     "type": "stock",
+     "query": "japan autumn",
+     "queries": [
+      "kyoto",
+      "laboratory",
+      "lake africa",
+      "underwater cichlids",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 4.27,
+     "pick": "pix:244023"
+    },
+    {
+     "id": "student-03",
+     "type": "stock",
+     "query": "laboratory",
+     "queries": [
+      "kyoto",
+      "japan autumn",
+      "lake africa",
+      "underwater cichlids",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.6,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Shun Satoh",
+      "data": {
+       "text": "Shun Satoh",
+       "sub": "Hakubi Center, Kyoto University"
+      }
+     },
+     "pick": "pix:76395"
+    },
+    {
+     "id": "student-04",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.6,
+     "asset_id": "commons-lake-tanganyika",
+     "source": "commons:File:Lake Tanganyika.jpg",
+     "caption": "Lake Tanganyika"
+    },
+    {
+     "id": "student-05",
+     "type": "stock",
+     "query": "underwater cichlids",
+     "queries": [
+      "kyoto",
+      "japan autumn",
+      "laboratory",
+      "lake africa",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Lake Tanganyika",
+      "data": {
+       "text": "Lake Tanganyika · Lake Malawi",
+       "sub": "where Satoh films young cichlids"
+      }
+     },
+     "pick": "pix:150227"
+    }
+   ]
+  },
+  {
+   "scene": "goggles",
+   "duration": 32.44,
+   "shots": [
+    {
+     "id": "goggles-01",
+     "type": "stock",
+     "query": "prism",
+     "queries": [
+      "glass prism light",
+      "aquarium fish",
+      "fish feeding",
+      "fish tank",
+      "tropical fish swimming"
+     ],
+     "dur": 5.48,
+     "pick": "pix:220701"
+    },
+    {
+     "id": "goggles-02",
+     "type": "stock",
+     "query": "glass prism light",
+     "queries": [
+      "prism",
+      "aquarium fish",
+      "fish feeding",
+      "fish tank",
+      "tropical fish swimming"
+     ],
+     "dur": 5.48,
+     "pick": "pix:156149"
+    },
+    {
+     "id": "goggles-03",
+     "type": "video",
+     "source": "veo:cichlid_prism_goggles",
+     "dur": 5.48,
+     "veo": {
+      "prompt": "A small grey-blue fish with eight black vertical stripes swims in a clean laboratory aquarium wearing tiny clear goggles with small glass prisms in front of its eyes, it approaches a single brown food pellet sinking in the water and opens its mouth a little too early, plain light background, macro, slow motion, no people, no hands, no text, no logos, documentary style",
+      "seconds": 8
+     },
+     "overlay": {
+      "template": "lower-third",
+      "cue": "A prism bends light",
+      "data": {
+       "text": "prism goggles",
+       "sub": "the food looks closer than it is"
+      }
+     }
+    },
+    {
+     "id": "goggles-04",
+     "type": "stock",
+     "query": "fish feeding",
+     "queries": [
+      "prism",
+      "glass prism light",
+      "aquarium fish",
+      "fish tank",
+      "tropical fish swimming"
+     ],
+     "dur": 5.48,
+     "pick": "pix:245966"
+    },
+    {
+     "id": "goggles-05",
+     "type": "stock",
+     "query": "fish tank",
+     "queries": [
+      "prism",
+      "glass prism light",
+      "aquarium fish",
+      "fish feeding",
+      "tropical fish swimming"
+     ],
+     "dur": 5.48,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "plain flat acrylic plates",
+      "data": {
+       "text": "control goggles",
+       "sub": "flat acrylic plates · same size and weight"
+      }
+     },
+     "pick": "pix:156111"
+    },
+    {
+     "id": "goggles-06",
+     "type": "stock",
+     "query": "prism",
+     "queries": [
+      "glass prism light",
+      "aquarium fish",
+      "fish feeding",
+      "fish tank",
+      "tropical fish swimming"
+     ],
+     "dur": "rest",
+     "pick": "pix:155546"
+    }
+   ]
+  },
+  {
+   "scene": "experiment",
+   "duration": 40.07,
+   "shots": [
+    {
+     "id": "experiment-01",
+     "type": "stock",
+     "query": "fish feeding",
+     "queries": [
+      "fish eating",
+      "aquarium fish close",
+      "fish swimming aquarium",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.68,
+     "pick": "pix:46917"
+    },
+    {
+     "id": "experiment-02",
+     "type": "stock",
+     "query": "fish eating",
+     "queries": [
+      "fish feeding",
+      "aquarium fish close",
+      "fish swimming aquarium",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.68,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "missed only once",
+      "data": {
+       "value": "1 / 64",
+       "label": "misses with plain goggles",
+       "unit": "",
+       "note": "≈ 1.5 %"
+      }
+     },
+     "pick": "pix:297708"
+    },
+    {
+     "id": "experiment-03",
+     "type": "stock",
+     "query": "aquarium fish close",
+     "queries": [
+      "fish feeding",
+      "fish eating",
+      "fish swimming aquarium",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.68,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "missed thirteen times",
+      "data": {
+       "value": "13 / 72",
+       "label": "misses with prism goggles",
+       "unit": "",
+       "note": "≈ 18 %"
+      }
+     },
+     "pick": "pix:40287"
+    },
+    {
+     "id": "experiment-04",
+     "type": "stock",
+     "query": "fish swimming aquarium",
+     "queries": [
+      "fish feeding",
+      "fish eating",
+      "aquarium fish close",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.68,
+     "pick": "pix:251966"
+    },
+    {
+     "id": "experiment-05",
+     "type": "stock",
+     "query": "fish feeding",
+     "queries": [
+      "fish eating",
+      "aquarium fish close",
+      "fish swimming aquarium",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.68,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "nine point seven millimeters",
+      "data": {
+       "value": "9.7",
+       "label": "mouth opened too early",
+       "unit": "mm",
+       "note": "farther from the food than in hits"
+      }
+     },
+     "pick": "pix:156142"
+    },
+    {
+     "id": "experiment-06",
+     "type": "stock",
+     "query": "fish eating",
+     "queries": [
+      "fish feeding",
+      "aquarium fish close",
+      "fish swimming aquarium",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": "rest",
+     "pick": "pix:76603"
+    }
+   ]
+  },
+  {
+   "scene": "meaning",
+   "duration": 29.02,
+   "shots": [
+    {
+     "id": "meaning-01",
+     "type": "stock",
+     "query": "fish eye",
+     "queries": [
+      "cichlid",
+      "underwater light",
+      "fish swimming",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 3.31,
+     "pick": "pix:50662"
+    },
+    {
+     "id": "meaning-02",
+     "type": "stock",
+     "query": "cichlid",
+     "queries": [
+      "fish eye",
+      "underwater light",
+      "fish swimming",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.43,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "binocular cues",
+      "data": {
+       "text": "Cichlid fish can use binocular cues",
+       "sub": "to estimate distance"
+      }
+     },
+     "pick": "pix:208068"
+    },
+    {
+     "id": "meaning-03",
+     "type": "stock",
+     "query": "underwater light",
+     "queries": [
+      "fish eye",
+      "cichlid",
+      "fish swimming",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.43,
+     "pick": "pix:24103"
+    },
+    {
+     "id": "meaning-04",
+     "type": "stock",
+     "query": "fish swimming",
+     "queries": [
+      "fish eye",
+      "cichlid",
+      "underwater light",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.43,
+     "pick": "pix:188285"
+    },
+    {
+     "id": "meaning-05",
+     "type": "stock",
+     "query": "fish eye",
+     "queries": [
+      "cichlid",
+      "underwater light",
+      "fish swimming",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Journal of Comparative Psychology",
+      "data": {
+       "text": "Journal of Comparative Psychology",
+       "sub": "Oda & Satoh · 10 Dec 2026"
+      }
+     },
+     "pick": "pix:218869"
+    }
+   ]
+  },
+  {
+   "scene": "open_questions",
+   "duration": 25.42,
+   "shots": [
+    {
+     "id": "open_questions-01",
+     "type": "stock",
+     "query": "tropical fish",
+     "queries": [
+      "river fish",
+      "lake fish",
+      "coral fish",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.36,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "first step",
+      "data": {
+       "text": "“a first step”",
+       "sub": "many questions still open"
+      }
+     },
+     "pick": "pix:8784"
+    },
+    {
+     "id": "open_questions-02",
+     "type": "stock",
+     "query": "river fish",
+     "queries": [
+      "tropical fish",
+      "lake fish",
+      "coral fish",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.36,
+     "pick": "pix:85684"
+    },
+    {
+     "id": "open_questions-03",
+     "type": "stock",
+     "query": "lake fish",
+     "queries": [
+      "tropical fish",
+      "river fish",
+      "coral fish",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.35,
+     "pick": "pix:36911"
+    },
+    {
+     "id": "open_questions-04",
+     "type": "stock",
+     "query": "coral fish",
+     "queries": [
+      "tropical fish",
+      "river fish",
+      "lake fish",
+      "aquarium fish",
+      "tropical fish swimming"
+     ],
+     "dur": "rest",
+     "pick": "pix:51594"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 46.76,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "aquarium fish",
+     "queries": [
+      "cichlid",
+      "fish swimming",
+      "underwater sunlight",
+      "mantis",
+      "cuttlefish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.68,
+     "pick": "pix:211375"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "cichlid",
+     "queries": [
+      "aquarium fish",
+      "fish swimming",
+      "underwater sunlight",
+      "mantis",
+      "cuttlefish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.68,
+     "pick": "pix:110107"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "fish swimming",
+     "queries": [
+      "aquarium fish",
+      "cichlid",
+      "underwater sunlight",
+      "mantis",
+      "cuttlefish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.68,
+     "pick": "pix:28144"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "underwater sunlight",
+     "queries": [
+      "aquarium fish",
+      "cichlid",
+      "fish swimming",
+      "mantis",
+      "cuttlefish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.68,
+     "pick": "pix:26640"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "mantis",
+     "queries": [
+      "aquarium fish",
+      "cichlid",
+      "fish swimming",
+      "underwater sunlight",
+      "cuttlefish",
+      "tropical fish swimming"
+     ],
+     "dur": 6.68,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Which animal",
+      "data": {
+       "text": "Which animal next?",
+       "sub": "tell us in the comments"
+      }
+     },
+     "pick": "pix:374835"
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "cuttlefish",
+     "queries": [
+      "aquarium fish",
+      "cichlid",
+      "fish swimming",
+      "underwater sunlight",
+      "mantis",
+      "tropical fish swimming"
+     ],
+     "dur": 6.68,
+     "pick": "pix:277226"
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "aquarium fish",
+     "queries": [
+      "cichlid",
+      "fish swimming",
+      "underwater sunlight",
+      "mantis",
+      "cuttlefish",
+      "tropical fish swimming"
+     ],
+     "dur": "rest",
+     "pick": "pix:238258"
+    }
+   ]
+  }
+ ]
+}
