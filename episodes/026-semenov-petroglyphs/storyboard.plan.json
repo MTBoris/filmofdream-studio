@@ -500,13 +500,6 @@
   }
  },
  "shots": {
-  "hook-03": {
-   "type": "external-image",
-   "source": "commons:File:Закат на реке Коксу, 29.08.2021.jpg",
-   "motion": "push-in",
-   "asset_id": "commons-koksu-sunset",
-   "caption": "Koksu River valley, Kazakhstan · today"
-  },
   "hook_question-02": {
    "type": "external-image",
    "source": "commons:File:Koksu Petroglyphs.JPG",
@@ -523,15 +516,6 @@
    "caption": "Pyotr Semyonov · photo by Alexandre Quinet · BnF",
    "focus_y": 0.3,
    "faces_ok": "public-domain 19th-century photograph (Alexandre Quinet, BnF) of the geographer Pyotr Semyonov-Tyan-Shansky, died 1914"
-  },
-  "semyonov-02": {
-   "type": "external-image",
-   "source": "commons:File:Stieler, Joseph Karl - Alexander von Humboldt - 1843.jpg",
-   "motion": "push-in",
-   "asset_id": "commons-humboldt-stieler",
-   "caption": "Alexander von Humboldt · portrait by Joseph Stieler, 1843",
-   "focus_y": 0.3,
-   "faces_ok": "public-domain 1843 painting by Joseph Karl Stieler of the naturalist Alexander von Humboldt, died 1859"
   },
   "semyonov-04": {
    "type": "external-image",
@@ -571,9 +555,9 @@
   },
   "tian_shan-02": {
    "type": "external-image",
-   "source": "commons:File:Issyk kul Lake 1.jpg",
+   "source": "commons:File:Issyk-Kul, Kyrgyzstan (43713946455).jpg",
    "motion": "push-in",
-   "asset_id": "commons-issykkul-1",
+   "asset_id": "commons-issykkul-flickr",
    "caption": "Lake Issyk-Kul"
   },
   "tian_shan-04": {
@@ -599,9 +583,9 @@
   },
   "needle-01": {
    "type": "external-image",
-   "source": "commons:File:Tamgaly main petroglyph.jpg",
-   "motion": "pan-right",
-   "asset_id": "commons-tamgaly-main",
+   "source": "commons:File:Tamgaly Petroglyph Horse.jpg",
+   "motion": "push-in",
+   "asset_id": "commons-tamgaly-horse",
    "caption": "Tamgaly petroglyphs"
   },
   "needle-05": {
@@ -633,13 +617,6 @@
    "asset_id": "commons-tamgaly-deer-bull",
    "caption": "Tamgaly"
   },
-  "found-01": {
-   "type": "external-image",
-   "source": "commons:File:Koksu gate.jpg",
-   "motion": "push-in",
-   "asset_id": "commons-koksu-gate-1",
-   "caption": "Koksu River"
-  },
   "found-02": {
    "type": "video",
    "source": "veo:notebook_on_boulder",
@@ -654,13 +631,6 @@
    "motion": "push-in",
    "asset_id": "commons-koksu-wild-stone",
    "caption": "Rocks of the Koksu valley"
-  },
-  "deer-04": {
-   "type": "external-image",
-   "source": "commons:File:Placa en forma de cérvol tombat, trobada al túmul de Kostromskoy a Kuban, segle VII aC.JPG",
-   "motion": "push-in",
-   "asset_id": "commons-kostromskaya-stag",
-   "caption": "Scythian gold stag · Kostromskaya, 7th century BC"
   },
   "deer-05": {
    "type": "external-image",
@@ -679,11 +649,10 @@
   },
   "saka-06": {
    "type": "external-image",
-   "source": "commons:File:Золото сарматских вождей. Gold of the Sarmatian - Golden deer pendant.jpg",
+   "source": "commons:File:Placa en forma de cérvol tombat, trobada al túmul de Kostromskoy a Kuban, segle VII aC.JPG",
    "motion": "push-in",
-   "asset_id": "commons-sarmatian-deer",
-   "caption": "Golden deer · Sarmatian gold (Filippovka)",
-   "focus_y": 0.4
+   "asset_id": "commons-kostromskaya-stag",
+   "caption": "Scythian gold stag · Kostromskaya, 7th century BC"
   },
   "saka-08": {
    "type": "external-image",
@@ -701,15 +670,6 @@
     "seconds": 7
    }
   },
-  "friend-02": {
-   "type": "external-image",
-   "source": "commons:File:Valikhanov 1859.jpg",
-   "motion": "push-in",
-   "asset_id": "commons-valikhanov-1859",
-   "caption": "Shoqan Walikhanov · 1859",
-   "focus_y": 0.3,
-   "faces_ok": "public-domain 1859 photograph of the Kazakh scholar Shoqan Walikhanov, died 1865"
-  },
   "tamgaly_tas-01": {
    "type": "external-image",
    "source": "commons:File:Tamgaly-Tas Petroglyphs.JPG",
@@ -722,7 +682,8 @@
    "source": "commons:File:Tamgaly-Tas.JPG",
    "motion": "push-in",
    "asset_id": "commons-tamgalytas-2",
-   "caption": "Tamgaly-Tas"
+   "caption": "Tamgaly-Tas",
+   "faces_ok": "rock-carved Buddhist images of the 17th-18th century, no real faces"
   },
   "tamgaly_tas-03": {
    "type": "external-image",
@@ -737,6 +698,14 @@
    "motion": "push-in",
    "asset_id": "commons-khantengri-chapaev",
    "caption": "Tian Shan at sunset"
+  },
+  "deer-04": {
+   "type": "external-image",
+   "source": "commons:File:Arzhan deer pin.jpg",
+   "motion": "push-in",
+   "asset_id": "commons-arzhan-deer-pin",
+   "caption": "Gold deer pin · Arzhan, Tuva",
+   "focus_y": 0.2
   }
  },
  "picks": {}

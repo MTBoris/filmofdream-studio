@@ -43,12 +43,16 @@
     },
     {
      "id": "hook-03",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 5.98,
-     "asset_id": "commons-koksu-sunset",
-     "source": "commons:File:Закат на реке Коксу, 29.08.2021.jpg",
-     "caption": "Koksu River valley, Kazakhstan · today"
+     "type": "stock",
+     "query": "old notebook",
+     "queries": [
+      "mountain valley kazakhstan",
+      "boulder lichen",
+      "mountain river valley",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 5.98
     },
     {
      "id": "hook-04",
@@ -153,14 +157,17 @@
     },
     {
      "id": "semyonov-02",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "old map",
+     "queries": [
+      "old book",
+      "mountains clouds",
+      "snowy peaks",
+      "candle book",
+      "mountain valley",
+      "steppe"
+     ],
      "dur": 6.76,
-     "asset_id": "commons-humboldt-stieler",
-     "source": "commons:File:Stieler, Joseph Karl - Alexander von Humboldt - 1843.jpg",
-     "faces_ok": "public-domain 1843 painting by Joseph Karl Stieler of the naturalist Alexander von Humboldt, died 1859",
-     "focus_y": 0.3,
-     "caption": "Alexander von Humboldt · portrait by Joseph Stieler, 1843",
      "overlay": {
       "template": "lower-third",
       "cue": "In the eighteen fifties",
@@ -459,8 +466,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.45,
-     "asset_id": "commons-issykkul-1",
-     "source": "commons:File:Issyk kul Lake 1.jpg",
+     "asset_id": "commons-issykkul-flickr",
+     "source": "commons:File:Issyk-Kul, Kyrgyzstan (43713946455).jpg",
      "caption": "Lake Issyk-Kul"
     },
     {
@@ -617,10 +624,10 @@
     {
      "id": "needle-01",
      "type": "external-image",
-     "motion": "pan-right",
+     "motion": "push-in",
      "dur": 4.18,
-     "asset_id": "commons-tamgaly-main",
-     "source": "commons:File:Tamgaly main petroglyph.jpg",
+     "asset_id": "commons-tamgaly-horse",
+     "source": "commons:File:Tamgaly Petroglyph Horse.jpg",
      "caption": "Tamgaly petroglyphs"
     },
     {
@@ -956,12 +963,16 @@
    "shots": [
     {
      "id": "found-01",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "boulder",
+     "queries": [
+      "rock lichen",
+      "mountain valley autumn",
+      "stone texture",
+      "mountain valley",
+      "steppe"
+     ],
      "dur": 6.94,
-     "asset_id": "commons-koksu-gate-1",
-     "source": "commons:File:Koksu gate.jpg",
-     "caption": "Koksu River",
      "overlay": {
       "template": "lower-third",
       "cue": "On the thirteenth of October",
@@ -1064,9 +1075,10 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.68,
-     "asset_id": "commons-kostromskaya-stag",
-     "source": "commons:File:Placa en forma de cérvol tombat, trobada al túmul de Kostromskoy a Kuban, segle VII aC.JPG",
-     "caption": "Scythian gold stag · Kostromskaya, 7th century BC"
+     "asset_id": "commons-arzhan-deer-pin",
+     "source": "commons:File:Arzhan deer pin.jpg",
+     "focus_y": 0.2,
+     "caption": "Gold deer pin · Arzhan, Tuva"
     },
     {
      "id": "deer-05",
@@ -1168,10 +1180,9 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.34,
-     "asset_id": "commons-sarmatian-deer",
-     "source": "commons:File:Золото сарматских вождей. Gold of the Sarmatian - Golden deer pendant.jpg",
-     "focus_y": 0.4,
-     "caption": "Golden deer · Sarmatian gold (Filippovka)"
+     "asset_id": "commons-kostromskaya-stag",
+     "source": "commons:File:Placa en forma de cérvol tombat, trobada al túmul de Kostromskoy a Kuban, segle VII aC.JPG",
+     "caption": "Scythian gold stag · Kostromskaya, 7th century BC"
     },
     {
      "id": "saka-07",
@@ -1300,14 +1311,15 @@
     },
     {
      "id": "friend-02",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "mountains clouds",
+     "queries": [
+      "steppe sunset",
+      "old book",
+      "mountain valley",
+      "steppe"
+     ],
      "dur": 6.52,
-     "asset_id": "commons-valikhanov-1859",
-     "source": "commons:File:Valikhanov 1859.jpg",
-     "faces_ok": "public-domain 1859 photograph of the Kazakh scholar Shoqan Walikhanov, died 1865",
-     "focus_y": 0.3,
-     "caption": "Shoqan Walikhanov · 1859",
      "overlay": {
       "template": "lower-third",
       "cue": "a young Kazakh scholar named Shoqan Walikhanov",
@@ -1359,6 +1371,7 @@
      "dur": 6.51,
      "asset_id": "commons-tamgalytas-2",
      "source": "commons:File:Tamgaly-Tas.JPG",
+     "faces_ok": "rock-carved Buddhist images of the 17th-18th century, no real faces",
      "caption": "Tamgaly-Tas"
     },
     {
