@@ -468,6 +468,34 @@ TOPIC_PROFILES = {
         note="Fish vision: aquarium and freshwater fish, cichlids, fish eyes close up, feeding pellets, prisms and light, "
              "mantises, cuttlefish, shrimp, rivers/lakes, labs without people; no people/hands/glasses-wearers, fishing, "
              "dead fish, seafood/cooking, sharks/whales, screens/brands, cities/roads, 16:9, no black bars"),
+    "steppe-rockart": dict(   # 026 Semyonov's lost petroglyphs: Tian Shan / Kazakh mountains, steppe, boulders, deer, ibex, old notebooks, gold
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face", "portrait",
+                "hand", "hands", "tourist", "tourists", "hiker", "hikers", "climber", "climbing", "camper", "camping", "tent",
+                "selfie", "rider", "riding", "horseback", "saddle", "jockey", "race", "racing", "rodeo", "cowboy", "polo",
+                "kokpar", "farm", "ranch", "fence", "paddock", "zoo", "enclosure", "cage", "hunt", "hunting", "hunter",
+                "dead", "death", "skull", "skeleton", "bones", "blood", "carcass", "meat", "weapon", "gun", "rifle", "sword",
+                "war", "soldier", "battle", "fire", "wildfire", "city", "traffic", "car", "cars", "road", "highway", "truck",
+                "jeep", "motorbike", "bicycle", "building", "skyscraper", "hotel", "resort", "ski", "skiing", "snowboard",
+                "lift", "cable car", "flag", "church", "mosque", "temple", "monastery", "cross", "statue", "sculpture",
+                "toy", "toys", "cartoon", "3d", "animation", "render", "cgi", "ai", "illustration", "painting", "drawing",
+                "graffiti", "street art", "mural", "spray", "jewelry store", "ring", "wedding", "bride", "necklace", "coins",
+                "money", "bitcoin", "gold bar", "gold bars", "bullion", "christmas", "santa", "reindeer", "halloween",
+                "horror", "fireworks", "concert", "party", "tropical", "palm", "palms", "beach", "sea", "ocean", "boat",
+                "boats", "ship", "logo", "brand", "text", "laptop", "computer", "phone", "smartphone", "screen"},
+        any={"mountain", "mountains", "tian shan", "kazakhstan", "kyrgyzstan", "almaty", "altai", "peak", "snow", "glacier",
+             "ridge", "valley", "gorge", "canyon", "cliff", "cliffs", "rock", "rocks", "boulder", "boulders", "stone",
+             "stones", "lichen", "moss", "steppe", "grassland", "meadow", "pasture", "prairie", "hills", "hill", "river",
+             "mountain river", "stream", "lake", "desert", "deer", "red deer", "stag", "maral", "antlers", "ibex",
+             "goat", "goats", "mountain goat", "argali", "sheep", "horse", "horses", "herd", "eagle", "notebook", "book",
+             "books", "old book", "paper", "old paper", "map", "old map", "ink", "pen", "pencil", "quill", "candle",
+             "letter", "diary", "journal", "gold", "golden", "museum", "ancient", "archaeology", "history", "sky",
+             "clouds", "fog", "mist", "sunrise", "sunset", "night", "stars", "autumn", "landscape", "nature", "wind"},
+        note="Semyonov's lost rock art: Tian Shan and Kazakh mountains, steppe and pastures, boulders and lichen, mountain "
+             "rivers and lakes, deer/stags, ibex and wild goats, argali, free horses, eagles, old notebooks/maps/ink, gold "
+             "close-ups allowed; no people/faces/hands, riding/farms/zoos, hunting/dead animals, weapons, roads/cars/"
+             "buildings, ski resorts, religious buildings, toys/CGI/paintings/graffiti, jewelry shops/coins/bullion, "
+             "Christmas reindeer, sea; 16:9, no black bars"),
     "deep-sea": dict(   # 016 dragon mollusc: deep sea, dark water, seabed mud, bubbles, deep-sea animals, ROVs, microscopes (no people)
         allow=set(), vessels=True,
         forbid={"diver", "diving", "scuba", "snorkel", "snorkeling", "snorkelling", "swimmer", "swimming", "freediving",
