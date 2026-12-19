@@ -68,7 +68,10 @@
   "a",
   "sketch",
   "in",
-  "a",
+  "notebook",
+  "170",
+  "years",
+  "old",
   "who",
   "carved",
   "those",
@@ -258,14 +261,14 @@
   "settlements",
   "kopal",
   "and",
-  "verni",
+  "verney",
   "today",
   "kopal",
   "is",
   "a",
   "village",
   "and",
-  "verni",
+  "verney",
   "has",
   "grown",
   "into",
@@ -360,7 +363,7 @@
   "he",
   "reached",
   "lake",
-  "issac",
+  "issik",
   "kul",
   "a",
   "great",
@@ -421,7 +424,7 @@
   "ice",
   "peak",
   "called",
-  "kontingri",
+  "kontingry",
   "in",
   "humboldt",
   "s",
@@ -569,10 +572,10 @@
   "one",
   "famous",
   "site",
-  "tamgoli",
+  "tamgali",
   "also",
   "called",
-  "tamboli",
+  "tambali",
   "northwest",
   "of",
   "almaty",
@@ -615,7 +618,7 @@
   "like",
   "the",
   "sun",
-  "in",
+  "and",
   "just",
   "this",
   "december",
@@ -1027,7 +1030,8 @@
   "the",
   "3rd",
   "century",
-  "bc",
+  "b",
+  "c",
   "holds",
   "gold",
   "plaques",
@@ -1189,7 +1193,8 @@
   "a",
   "place",
   "called",
-  "tambalitaz",
+  "tamgalee",
+  "taz",
   "there",
   "on",
   "the",
@@ -1435,9 +1440,18 @@
    "minor": false
   },
   {
-   "t": 27.5,
+   "t": 27.3,
    "op": "delete",
-   "expected": "notebook one hundred and seventy years old",
+   "expected": "a",
+   "heard": "",
+   "line": "So how do you find one stone, using only a sketch in a notebook one hundred and seventy years old? Who carved those animals? And why does one deer look like the gold jewelry of ancient nomads?",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 27.6,
+   "op": "delete",
+   "expected": "one hundred and seventy",
    "heard": "",
    "line": "So how do you find one stone, using only a sketch in a notebook one hundred and seventy years old? Who carved those animals? And why does one deer look like the gold jewelry of ancient nomads?",
    "flags": [],
@@ -1532,7 +1546,7 @@
    "t": 108.7,
    "op": "replace",
    "expected": "Verny",
-   "heard": "verni",
+   "heard": "verney",
    "line": "He followed the postal road between two small settlements, Kopal and Verny. Today, Kopal is a village, and Verny has grown into the city of Almaty.",
    "flags": [
     "name"
@@ -1543,7 +1557,7 @@
    "t": 111.8,
    "op": "replace",
    "expected": "Verny",
-   "heard": "verni",
+   "heard": "verney",
    "line": "He followed the postal road between two small settlements, Kopal and Verny. Today, Kopal is a village, and Verny has grown into the city of Almaty.",
    "flags": [
     "name"
@@ -1574,7 +1588,7 @@
    "t": 148.2,
    "op": "replace",
    "expected": "Issyk-Kul",
-   "heard": "issac",
+   "heard": "issik",
    "line": "Further on, he reached Lake Issyk-Kul, a great mountain lake in what is now Kyrgyzstan.",
    "flags": [
     "name"
@@ -1582,7 +1596,7 @@
    "minor": false
   },
   {
-   "t": 166.2,
+   "t": 166.1,
    "op": "delete",
    "expected": "eighteen fifty-seven fifty-seven",
    "heard": "",
@@ -1594,7 +1608,7 @@
    "t": 172.4,
    "op": "replace",
    "expected": "Khan Tengri And",
-   "heard": "kontingri in",
+   "heard": "kontingry in",
    "line": "The next summer, in eighteen fifty-seven, he came back. He became the first European to see the great ice peak called Khan Tengri.",
    "flags": [
     "name"
@@ -1660,10 +1674,10 @@
    "minor": false
   },
   {
-   "t": 233.7,
+   "t": 233.6,
    "op": "replace",
    "expected": "Tamgaly",
-   "heard": "tamgoli",
+   "heard": "tamgali",
    "line": "At one famous site, Tamgaly, also called Tanbaly, northwest of Almaty, there are about five thousand petroglyphs. In two thousand four, it became a UNESCO World Heritage Site.",
    "flags": [
     "name"
@@ -1674,7 +1688,7 @@
    "t": 235.0,
    "op": "replace",
    "expected": "Tanbaly",
-   "heard": "tamboli",
+   "heard": "tambali",
    "line": "At one famous site, Tamgaly, also called Tanbaly, northwest of Almaty, there are about five thousand petroglyphs. In two thousand four, it became a UNESCO World Heritage Site.",
    "flags": [
     "name"
@@ -1705,15 +1719,6 @@
    "expected": "three thousand",
    "heard": "",
    "line": "The oldest are about three thousand years old, pecked into the rock blow after blow. Some show strange figures with heads like the sun.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 253.9,
-   "op": "replace",
-   "expected": "And",
-   "heard": "in",
-   "line": "And just this December, a news report on the rock art of Central Asia said that thousands of carvings there are still not documented at all.",
    "flags": [],
    "minor": false
   },
@@ -1947,17 +1952,6 @@
    "minor": false
   },
   {
-   "t": 421.1,
-   "op": "replace",
-   "expected": "B C",
-   "heard": "bc",
-   "line": "Around Almaty, a hoard called the Zhalauly treasure, from the fifth to the third century B C, holds gold plaques with deer and birds.",
-   "flags": [
-    "name"
-   ],
-   "minor": true
-  },
-  {
    "t": 425.8,
    "op": "replace",
    "expected": "Levanova",
@@ -1978,7 +1972,7 @@
    "minor": false
   },
   {
-   "t": 437.9,
+   "t": 437.8,
    "op": "replace",
    "expected": "Levanova",
    "heard": "levenova",
@@ -2011,7 +2005,7 @@
    "minor": false
   },
   {
-   "t": 475.9,
+   "t": 475.8,
    "op": "replace",
    "expected": "Manas",
    "heard": "manus",
@@ -2022,7 +2016,7 @@
    "minor": false
   },
   {
-   "t": 477.4,
+   "t": 477.5,
    "op": "replace",
    "expected": "Kazakh",
    "heard": "kazak",
@@ -2036,7 +2030,7 @@
    "t": 484.8,
    "op": "replace",
    "expected": "Tamgaly-Tas Tamgaly-Tas",
-   "heard": "tambalitaz",
+   "heard": "tamgalee taz",
    "line": "The expedition's route ended on the Ili River, at a place called Tamgaly-Tas.",
    "flags": [
     "name"
