@@ -1,4 +1,53 @@
-# HANDOFF — Film of Dream (state on 2026-12-18)
+# HANDOFF — Film of Dream (state on 2026-12-19)
+
+## Episode 026 «Semyonov's lost petroglyphs» — uploaded UNLISTED (scheduled run, 2026-12-19)
+**Кратко для Бориса (по-русски):**
+- **026 — «An Explorer Sketched a Carved Rock in 1856. It Took 170 Years to Find It Again»** — https://youtu.be/Du9AFM3EJzs
+  (unlisted, категория 24 — проверено yt-check; обложка стоит — лог загрузки «thumbnail set»; `containsSyntheticMedia: true` отправляет `yt_upload.py`). Длина **9:20**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2026-12-29, 14:00 UTC** — следующий свободный день (yt-check 2026-12-19: 022 12-25, 023 12-26, 024 12-27,
+  025 12-28 — все private + publishAt).
+- Тема: 26.08.1856 Пётр Семёнов (будущий Семёнов-Тян-Шанский) зарисовал в долине Коксу (Жетысу, Казахстан) камень с оленями и
+  горными козлами; где он, 170 лет не знали. В октябре 2026 казахстанско-российская экспедиция РГО (Е. Леванова, ИА РАН;
+  А. Рогожинский, музей-заповедник Тамгалы) прошла его маршрутом по дневникам и рисункам и 13.10.2026 нашла валун у пос. Рудничный.
+  Рисунки оказались моложе, чем думал Семёнов (ранний железный век и средневековье); крупный олень похож на сакские золотые
+  украшения (Аржан, Жалаулинский клад) — вероятно, культовый камень саков на летних пастбищах. Вокруг: путешествие 1856–1857
+  (Иссык-Куль, Чу, Хан-Тенгри, вулканы Гумбольдта), прибавка «Тян-Шанский» 1906, наскальное искусство Казахстана (Тамгалы, ЮНЕСКО
+  2004; 300–500 тыс. рисунков), золото саков, Чокан Валиханов, Тамгалы-Тас. Настроение: **удивительное / трогательное**.
+  Источник — **русский/казахстанский** (РГО, ИА РАН через zakon.kz, Наука Mail; по-английски — только The Times of Central Asia).
+- **YouTube проверен** (yt-search run 50535054713 + WebSearch по youtube.com): о находке **нет ни одного видео ни на одном языке**.
+  Это приоритет 2 (находка октябрьская, свежий повод — Euronews 16.12.2026 о незадокументированных петроглифах). Отброшенные темы
+  (семья ягуаров в Гуанахуато — десятки испанских роликов, в т. ч. 33 мин; белая панда; Гнёздово; «Таврида»; Пегтымель и др.) —
+  в `script.md`.
+- **Самого камня с Коксу в видео нет** (фото экспедиции не под свободной лицензией): вместо него — реконструкция (тетрадь с
+  зарисовкой на валуне, RECONSTRUCTION), фото Commons «Rock art in the Koksu area» (не подтверждено, что это тот же камень — так и
+  подписано), петроглифы Тамгалы с подписью места.
+- **Реконструкции Omni Flash: 3 клипа = $1.47** (повозка в степи 1856; тетрадь с зарисовкой на валуне; руки выбивают оленя на
+  камне — все с первого раза). **Декабрь: $19.60 из $30.**
+- Мелочи, на которые стоит глянуть: подпись RECONSTRUCTION (1:30, 5:26, 7:10) на листах кадров закрыта меткой
+  времени — в shots.json она есть, проверьте глазами; повозка в реконструкции 1:30 похожа скорее на американскую телегу (водитель —
+  крошечная фигура); 0:32 — фото Commons «Rock art in the Koksu area» (не обязательно тот самый камень, так и подписано); пейзажи стока —
+  Альпы, Алтай (Катунь), Монголия, Charyn-подобный каньон, без подписей; под «Berlin · 1850s» — тёмная старинная карта; 3:02–3:06 —
+  рука берёт книгу с полки (пальцы, без лица); на берегу Иссык-Куля 2:28 — курортные дома и прогулочный катер (реальное фото озера);
+  под «Scythian gold stag · Kostromskaya» — скифский олень (Кубань), это родственная традиция, не сакская (в подписи так и сказано);
+  счётчики «100+», «≈ 300», «300,000–500,000», «≈ 2,000» показывают промежуточные числа при анимации. Произношение (ASR, послушать):
+  Koksu → «kaksu», Issyk-Kul → «issac», Tamgaly → «tamgoli», Zhalauly → «zalali», Eleke Sazy → «alik sezi», Semyonov-Tyan-Shansky →
+  «tychanskiy», Shoqan Walikhanov → «shokin walikanov», Saka → «soka».
+
+**Details (Claude Code):**
+- Folder `episodes/026-semenov-petroglyphs` (`"language": "en"`, en-US-AndrewNeural, 1404 words). Subscribe #1: word «subscribe» at
+  ≈ 0:40, #2 at ≈ 9:09. Uploaded by `upload-built.yml` (run 50547260933) from the reviewed build run **50543813730**.
+- Pictures: 23 Commons photos (Semyonov PD photo by Quinet, Koksu river ×2 + rocks, Koksu-area petroglyphs, Khan Tengri ×4,
+  Tian Shan aerial, Issyk-Kul, Tamgaly ×5, Tamgaly-Tas ×3, Arzhan deer + pin, Berel deer, Kostromskaya stag, Altyn-Emel), 2 NASA
+  (Balkhash from STS-85, Issyk-Kul from the ISS), 62 Pixabay clips, 3 Omni clips, 2 code maps (Zhetysu; 2026 route — positions
+  approximate), English overlays.
+- New stock profile `steppe-rockart` (PR #284). realimg check refused 9 Commons files (false face hits on landscapes/petroglyphs, a
+  real person on an Issyk-Kul beach, portraits of Humboldt and Walikhanov too small) — replaced or stock; `faces_ok` only on the
+  Semyonov PD photo, Tamgaly/Tamgaly-Tas carvings and the Berel gold.
+- Builds: 1 (50539904412) review → #287 (person on the Issyk-Kul beach 2:34 → NASA ISS photo; map with «Oman» under the Berlin line →
+  plain antique map; Arzhan pin crop; clearer thumbnail). Build 2 reviewed: the 4 changed places checked on sheets 01/03/07 and the new thumbnail; the other
+  sheets have the same picks/pictures as build 1 (all 10 sheets of build 1 reviewed, every 2 s) — no people or faces (except the PD
+  Semyonov photo), no logos, no Cyrillic in frames/shots.json/description (4,479 chars), no hunting or weapons. Length 9:20.
+
 
 ## Episode 025 «The fish in prism goggles» — uploaded UNLISTED (scheduled run, 2026-12-18)
 **Кратко для Бориса (по-русски):**

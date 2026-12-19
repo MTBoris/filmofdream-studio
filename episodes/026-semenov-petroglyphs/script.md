@@ -98,3 +98,8 @@
 - **Елеке-Сазы**: «≈ 2000 золотых микробусин ≈ 1 мм» — Cambridge (возраст лучника не упоминаем).
 - «Some researchers think Kazakhstan may have the largest rock art heritage» — Юрий Дорохов в BES.media («вероятно, крупнейшее в мире»).
 - Произношение (Andrew, en-US): Semyonov, Tyan-Shansky, Zhetysu, Kopal/Kapal, Verny, Koksu, Issyk-Kul, Khan Tengri, Tamgaly/Tanbaly, Levanova, Rogozhinsky, Rudnichny, Saka, Eleke Sazy, Zhalauly, Arzhan, Shoqan Walikhanov, Manas, Tamgaly-Tas, Oirat — проверить по `asr-diff.md`.
+
+## Картинки в сборке (Claude Code, 2026-12-19)
+- Загружено unlisted: https://youtu.be/Du9AFM3EJzs (сборка 50543813730, 9:20). Подробности — `docs/HANDOFF.md`.
+- Реконструкции: повозка в степи 1856 (journey-02), тетрадь с зарисовкой на валуне (found-02), руки выбивают оленя (saka-09) — $1.47.
+- Фото Гумбольдта и Валиханова на Commons слишком маленькие (< 1000 px) — в этих местах сток с подписью-титром.
