@@ -1,0 +1,1503 @@
+{
+ "version": 2,
+ "stock_profile": "steppe-rockart",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 23.91,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "mountain valley kazakhstan",
+     "queries": [
+      "boulder lichen",
+      "old notebook",
+      "mountain river valley",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 5.98,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "On the twenty-sixth of August",
+      "data": {
+       "text": "26 August 1856",
+       "sub": "a sketch in a traveller's notebook"
+      }
+     }
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "boulder lichen",
+     "queries": [
+      "mountain valley kazakhstan",
+      "old notebook",
+      "mountain river valley",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 5.98
+    },
+    {
+     "id": "hook-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.98,
+     "asset_id": "commons-koksu-sunset",
+     "source": "commons:File:Закат на реке Коксу, 29.08.2021.jpg",
+     "caption": "Koksu River valley, Kazakhstan · today"
+    },
+    {
+     "id": "hook-04",
+     "type": "stock",
+     "query": "mountain river valley",
+     "queries": [
+      "mountain valley kazakhstan",
+      "boulder lichen",
+      "old notebook",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 24.68,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "steppe mountains",
+     "queries": [
+      "rock texture",
+      "deer",
+      "mountain landscape",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.17,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "So how do you find one stone",
+      "data": {
+       "text": "Found again: 13 October 2026",
+       "sub": "how?"
+      }
+     }
+    },
+    {
+     "id": "hook_question-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.17,
+     "asset_id": "commons-koksu-petroglyphs",
+     "source": "commons:File:Koksu Petroglyphs.JPG",
+     "focus_y": 0.45,
+     "caption": "Rock art in the Koksu area · Commons photo"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "deer",
+     "queries": [
+      "steppe mountains",
+      "rock texture",
+      "mountain landscape",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.17
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "mountain landscape",
+     "queries": [
+      "steppe mountains",
+      "rock texture",
+      "deer",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "semyonov",
+   "duration": 33.78,
+   "shots": [
+    {
+     "id": "semyonov-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.76,
+     "asset_id": "commons-semyonov-quinet",
+     "source": "commons:File:Semenoff, Pierre Petrovitch de, par Alexandre Quinet, BNF Gallica.jpg",
+     "faces_ok": "public-domain 19th-century photograph (Alexandre Quinet, BnF) of the geographer Pyotr Semyonov-Tyan-Shansky, died 1914",
+     "focus_y": 0.3,
+     "caption": "Pyotr Semyonov · photo by Alexandre Quinet · BnF",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The traveller was Pyotr Semyonov",
+      "data": {
+       "text": "Pyotr Semyonov · 1827–1914",
+       "sub": "later Semyonov-Tyan-Shansky"
+      }
+     }
+    },
+    {
+     "id": "semyonov-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.76,
+     "asset_id": "commons-humboldt-stieler",
+     "source": "commons:File:Stieler, Joseph Karl - Alexander von Humboldt - 1843.jpg",
+     "faces_ok": "public-domain 1843 painting by Joseph Karl Stieler of the naturalist Alexander von Humboldt, died 1859",
+     "focus_y": 0.3,
+     "caption": "Alexander von Humboldt · portrait by Joseph Stieler, 1843",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In the eighteen fifties",
+      "data": {
+       "text": "Berlin · 1850s",
+       "sub": "a student of Alexander von Humboldt"
+      }
+     }
+    },
+    {
+     "id": "semyonov-03",
+     "type": "stock",
+     "query": "mountains clouds",
+     "queries": [
+      "old book",
+      "old map",
+      "snowy peaks",
+      "candle book",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.76
+    },
+    {
+     "id": "semyonov-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.76,
+     "asset_id": "commons-tianshan-aerial",
+     "source": "commons:File:Mountain landscape in Khan Tengri Nature Park, Tien Shan - Aerial View.jpg",
+     "caption": "Tian Shan",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the Tian Shan",
+      "data": {
+       "text": "Tian Shan",
+       "sub": "the Celestial Mountains"
+      }
+     }
+    },
+    {
+     "id": "semyonov-05",
+     "type": "stock",
+     "query": "candle book",
+     "queries": [
+      "old book",
+      "old map",
+      "mountains clouds",
+      "snowy peaks",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "journey",
+   "duration": 32.61,
+   "shots": [
+    {
+     "id": "journey-01",
+     "type": "stock",
+     "query": "steppe",
+     "queries": [
+      "volga river",
+      "altai mountains",
+      "steppe horses",
+      "mountain road valley",
+      "mountain valley"
+     ],
+     "dur": 6.52,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "On the fifteenth of May",
+      "data": {
+       "text": "15 May 1856",
+       "sub": "one carriage · one servant"
+      }
+     }
+    },
+    {
+     "id": "journey-02",
+     "type": "video",
+     "source": "veo:carriage_steppe_1856",
+     "dur": 6.52,
+     "veo": {
+      "prompt": "A small old horse-drawn carriage on a dusty dirt road crossing a wide Central Asian steppe in the 1850s, snowy mountains on the horizon, seen from far away so the driver is a tiny distant figure, late afternoon light, slow pan, no faces, no text, no logos, documentary style",
+      "seconds": 7
+     }
+    },
+    {
+     "id": "journey-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.52,
+     "asset_id": "nasa-balkhash-sts085",
+     "source": "nasa:sts085-503-061",
+     "caption": "Lake Balkhash and the uplands of Kazakhstan · from the Space Shuttle, 1997"
+    },
+    {
+     "id": "journey-04",
+     "type": "stock",
+     "query": "steppe horses",
+     "queries": [
+      "steppe",
+      "volga river",
+      "altai mountains",
+      "mountain road valley",
+      "mountain valley"
+     ],
+     "dur": 6.52,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "He followed the postal road",
+      "data": {
+       "title": "Zhetysu · Seven Rivers",
+       "center": [
+        44.2,
+        77.8
+       ],
+       "span_km": 700,
+       "borders": true,
+       "lakes": true,
+       "points": [
+        {
+         "lat": 45.13,
+         "lon": 79.08,
+         "label": "Kapal (Kopal)"
+        },
+        {
+         "lat": 43.24,
+         "lon": 76.89,
+         "label": "Almaty (Verny)"
+        },
+        {
+         "lat": 44.65,
+         "lon": 78.6,
+         "label": "Koksu valley"
+        },
+        {
+         "lat": 42.45,
+         "lon": 77.25,
+         "label": "Lake Issyk-Kul"
+        }
+       ],
+       "areas": [
+        {
+         "lat": 46.6,
+         "lon": 75.2,
+         "label": "LAKE BALKHASH",
+         "size": 20
+        },
+        {
+         "lat": 45.6,
+         "lon": 76.0,
+         "label": "KAZAKHSTAN",
+         "size": 22
+        },
+        {
+         "lat": 41.9,
+         "lon": 75.6,
+         "label": "KYRGYZSTAN",
+         "size": 20
+        }
+       ],
+       "note": "positions approximate"
+      }
+     }
+    },
+    {
+     "id": "journey-05",
+     "type": "stock",
+     "query": "mountain road valley",
+     "queries": [
+      "steppe",
+      "volga river",
+      "altai mountains",
+      "steppe horses",
+      "mountain valley"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "diary",
+   "duration": 31.4,
+   "shots": [
+    {
+     "id": "diary-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.28,
+     "asset_id": "commons-koksu-gate",
+     "source": "commons:File:Koksu gate 2.jpg",
+     "caption": "Koksu River",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "in the valley of the Koksu River",
+      "data": {
+       "text": "Koksu valley",
+       "sub": "deer and wild goats"
+      }
+     }
+    },
+    {
+     "id": "diary-02",
+     "type": "stock",
+     "query": "ibex",
+     "queries": [
+      "mountain river gorge",
+      "red deer stag",
+      "old paper",
+      "ink pen",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.28
+    },
+    {
+     "id": "diary-03",
+     "type": "stock",
+     "query": "red deer stag",
+     "queries": [
+      "mountain river gorge",
+      "ibex",
+      "old paper",
+      "ink pen",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.28,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "He knew of similar pictures",
+      "data": {
+       "text": "Semyonov's guess",
+       "sub": "the Bronze Age"
+      }
+     }
+    },
+    {
+     "id": "diary-04",
+     "type": "stock",
+     "query": "old paper",
+     "queries": [
+      "mountain river gorge",
+      "ibex",
+      "red deer stag",
+      "ink pen",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.28
+    },
+    {
+     "id": "diary-05",
+     "type": "stock",
+     "query": "ink pen",
+     "queries": [
+      "mountain river gorge",
+      "ibex",
+      "red deer stag",
+      "old paper",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "tian_shan",
+   "duration": 33.37,
+   "shots": [
+    {
+     "id": "tian_shan-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.45,
+     "asset_id": "commons-issykkul-cc0",
+     "source": "commons:File:Lake Issyk-Kul, Kyrgyzstan.jpg",
+     "caption": "Lake Issyk-Kul",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Further on, he reached Lake Issyk-Kul",
+      "data": {
+       "text": "Lake Issyk-Kul",
+       "sub": "Kyrgyzstan"
+      }
+     }
+    },
+    {
+     "id": "tian_shan-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.45,
+     "asset_id": "commons-issykkul-1",
+     "source": "commons:File:Issyk kul Lake 1.jpg",
+     "caption": "Lake Issyk-Kul"
+    },
+    {
+     "id": "tian_shan-03",
+     "type": "stock",
+     "query": "glacier",
+     "queries": [
+      "mountain lake",
+      "snowy mountains",
+      "mountain gorge river",
+      "peak sunset",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 5.45
+    },
+    {
+     "id": "tian_shan-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.45,
+     "asset_id": "commons-khantengri-golden",
+     "source": "commons:File:Khan Tengri, Southern Inylchek Glacier, Tien Shan — Golden Hour.jpg",
+     "caption": "Khan Tengri",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The next summer",
+      "data": {
+       "text": "1857 · Khan Tengri",
+       "sub": "first seen by a European"
+      }
+     }
+    },
+    {
+     "id": "tian_shan-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.38,
+     "asset_id": "commons-khantengri-sunset",
+     "source": "commons:File:Khan Tengri Peak at sunset from South Engilchek Base Camp, Tengri-Tag ridge, Central Tian Shan, Kyrgyzstan.jpg",
+     "caption": "Khan Tengri at sunset"
+    },
+    {
+     "id": "tian_shan-06",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "commons-tianshan-glacier",
+     "source": "commons:File:Glacier valley in Khan Tengri Nature Park, Tien Shan.jpg",
+     "caption": "Tian Shan glacier",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And Humboldt's volcanoes?",
+      "data": {
+       "text": "Volcanoes?",
+       "sub": "none found"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "honor",
+   "duration": 29.71,
+   "shots": [
+    {
+     "id": "honor-01",
+     "type": "stock",
+     "query": "old books library",
+     "queries": [
+      "snowy peaks",
+      "alpine flowers",
+      "eagle mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.38
+    },
+    {
+     "id": "honor-02",
+     "type": "stock",
+     "query": "snowy peaks",
+     "queries": [
+      "old books library",
+      "alpine flowers",
+      "eagle mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.38,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "more than a hundred species",
+      "data": {
+       "value": "100+",
+       "label": "species named after him",
+       "unit": ""
+      }
+     }
+    },
+    {
+     "id": "honor-03",
+     "type": "stock",
+     "query": "alpine flowers",
+     "queries": [
+      "old books library",
+      "snowy peaks",
+      "eagle mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 5.65,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And in nineteen oh six",
+      "data": {
+       "text": "1906",
+       "sub": "Semyonov-Tyan-Shansky"
+      }
+     }
+    },
+    {
+     "id": "honor-04",
+     "type": "stock",
+     "query": "eagle mountains",
+     "queries": [
+      "old books library",
+      "snowy peaks",
+      "alpine flowers",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 5.65
+    },
+    {
+     "id": "honor-05",
+     "type": "stock",
+     "query": "old books library",
+     "queries": [
+      "snowy peaks",
+      "alpine flowers",
+      "eagle mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "needle",
+   "duration": 59.54,
+   "shots": [
+    {
+     "id": "needle-01",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 4.18,
+     "asset_id": "commons-tamgaly-main",
+     "source": "commons:File:Tamgaly main petroglyph.jpg",
+     "caption": "Tamgaly petroglyphs"
+    },
+    {
+     "id": "needle-02",
+     "type": "stock",
+     "query": "boulders desert",
+     "queries": [
+      "rocks canyon",
+      "rock texture",
+      "steppe hills",
+      "canyon kazakhstan",
+      "dry valley",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 4.18
+    },
+    {
+     "id": "needle-03",
+     "type": "stock",
+     "query": "rock texture",
+     "queries": [
+      "rocks canyon",
+      "boulders desert",
+      "steppe hills",
+      "canyon kazakhstan",
+      "dry valley",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.06,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "About three hundred large clusters",
+      "data": {
+       "value": "≈ 300",
+       "label": "registered clusters of carvings",
+       "unit": "",
+       "note": "the real number: at least ×5"
+      }
+     }
+    },
+    {
+     "id": "needle-04",
+     "type": "stock",
+     "query": "steppe hills",
+     "queries": [
+      "rocks canyon",
+      "boulders desert",
+      "rock texture",
+      "canyon kazakhstan",
+      "dry valley",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.06,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "The total may be",
+      "data": {
+       "value": "300,000–500,000",
+       "label": "carvings (estimate)",
+       "unit": ""
+      }
+     }
+    },
+    {
+     "id": "needle-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.58,
+     "asset_id": "commons-tamgaly-bull-humans",
+     "source": "commons:File:Tamgaly Petroglyphs Bull and Humans.jpg",
+     "caption": "Tamgaly",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "At one famous site, Tamgaly",
+      "data": {
+       "text": "Tamgaly (Tanbaly) · ≈ 5,000 petroglyphs",
+       "sub": "UNESCO World Heritage Site · 2004"
+      }
+     }
+    },
+    {
+     "id": "needle-06",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.58,
+     "asset_id": "commons-tamgaly-horses",
+     "source": "commons:File:Tamgaly Petroglyphs Horses and humans.jpg",
+     "caption": "Tamgaly · Bronze Age"
+    },
+    {
+     "id": "needle-07",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.58,
+     "asset_id": "commons-tamgaly-dancing",
+     "source": "commons:File:Tamgaly Petroglyphs Dancing People.jpg",
+     "faces_ok": "ancient rock art figures, no real faces",
+     "caption": "Tamgaly"
+    },
+    {
+     "id": "needle-08",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.58,
+     "asset_id": "commons-tamgaly-deer-bull",
+     "source": "commons:File:Tamgaly Petroglyphs Deer or Bull.jpg",
+     "caption": "Tamgaly"
+    },
+    {
+     "id": "needle-09",
+     "type": "stock",
+     "query": "rock texture",
+     "queries": [
+      "rocks canyon",
+      "boulders desert",
+      "steppe hills",
+      "canyon kazakhstan",
+      "dry valley",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 5.58,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And just this December",
+      "data": {
+       "text": "Thousands of carvings",
+       "sub": "still not documented"
+      }
+     }
+    },
+    {
+     "id": "needle-10",
+     "type": "stock",
+     "query": "steppe hills",
+     "queries": [
+      "rocks canyon",
+      "boulders desert",
+      "rock texture",
+      "canyon kazakhstan",
+      "dry valley",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 5.58
+    },
+    {
+     "id": "needle-11",
+     "type": "stock",
+     "query": "canyon kazakhstan",
+     "queries": [
+      "rocks canyon",
+      "boulders desert",
+      "rock texture",
+      "steppe hills",
+      "dry valley",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "search",
+   "duration": 49.33,
+   "shots": [
+    {
+     "id": "search-01",
+     "type": "stock",
+     "query": "mountain valley autumn",
+     "queries": [
+      "steppe road",
+      "old map",
+      "valley aerial",
+      "river valley autumn",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 4.81
+    },
+    {
+     "id": "search-02",
+     "type": "stock",
+     "query": "steppe road",
+     "queries": [
+      "mountain valley autumn",
+      "old map",
+      "valley aerial",
+      "river valley autumn",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 4.81
+    },
+    {
+     "id": "search-03",
+     "type": "stock",
+     "query": "old map",
+     "queries": [
+      "mountain valley autumn",
+      "steppe road",
+      "valley aerial",
+      "river valley autumn",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 5.79,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The archaeologists were led by Elena Levanova",
+      "data": {
+       "text": "Elena Levanova · Institute of Archaeology RAS",
+       "sub": "with Alexey Rogozhinsky · Tanbaly museum-reserve"
+      }
+     }
+    },
+    {
+     "id": "search-04",
+     "type": "stock",
+     "query": "valley aerial",
+     "queries": [
+      "mountain valley autumn",
+      "steppe road",
+      "old map",
+      "river valley autumn",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 5.79
+    },
+    {
+     "id": "search-05",
+     "type": "stock",
+     "query": "river valley autumn",
+     "queries": [
+      "mountain valley autumn",
+      "steppe road",
+      "old map",
+      "valley aerial",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 5.79
+    },
+    {
+     "id": "search-06",
+     "type": "stock",
+     "query": "mountain valley autumn",
+     "queries": [
+      "steppe road",
+      "old map",
+      "valley aerial",
+      "river valley autumn",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 7.45,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "They rebuilt his route",
+      "data": {
+       "title": "The 2026 route (approximate)",
+       "center": [
+        44.6,
+        78.2
+       ],
+       "span_km": 520,
+       "borders": true,
+       "lakes": true,
+       "points": [
+        {
+         "lat": 45.13,
+         "lon": 79.08,
+         "label": "Kapal"
+        },
+        {
+         "lat": 44.62,
+         "lon": 78.62,
+         "label": "Koksu · Rudnichny"
+        },
+        {
+         "lat": 43.85,
+         "lon": 77.95,
+         "label": "Tamgaly-Tas · Ili River"
+        },
+        {
+         "lat": 43.24,
+         "lon": 76.89,
+         "label": "Almaty"
+        }
+       ],
+       "note": "positions approximate"
+      }
+     }
+    },
+    {
+     "id": "search-07",
+     "type": "stock",
+     "query": "steppe road",
+     "queries": [
+      "mountain valley autumn",
+      "old map",
+      "valley aerial",
+      "river valley autumn",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 7.45
+    },
+    {
+     "id": "search-08",
+     "type": "stock",
+     "query": "old map",
+     "queries": [
+      "mountain valley autumn",
+      "steppe road",
+      "valley aerial",
+      "river valley autumn",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "found",
+   "duration": 27.76,
+   "shots": [
+    {
+     "id": "found-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.94,
+     "asset_id": "commons-koksu-gate-1",
+     "source": "commons:File:Koksu gate.jpg",
+     "caption": "Koksu River",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "On the thirteenth of October",
+      "data": {
+       "text": "13 October 2026",
+       "sub": "near Rudnichny · Almaty region"
+      }
+     }
+    },
+    {
+     "id": "found-02",
+     "type": "video",
+     "source": "veo:notebook_on_boulder",
+     "dur": 6.94,
+     "veo": {
+      "prompt": "An open 19th-century leather travel notebook lying on a lichen-covered boulder in a mountain valley of Central Asia, a pencil sketch of deer and wild goats with large horns on the page, a pencil beside it, wind gently moving the pages, golden late-summer light, snowy ridges far away, slow push-in, no people, no text, no logos, documentary style",
+      "seconds": 7
+     }
+    },
+    {
+     "id": "found-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.94,
+     "asset_id": "commons-koksu-wild-stone",
+     "source": "commons:File:Wild Stone.jpg",
+     "caption": "Rocks of the Koksu valley"
+    },
+    {
+     "id": "found-04",
+     "type": "stock",
+     "query": "stone texture",
+     "queries": [
+      "boulder",
+      "rock lichen",
+      "mountain valley autumn",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "deer",
+   "duration": 33.4,
+   "shots": [
+    {
+     "id": "deer-01",
+     "type": "stock",
+     "query": "red deer stag",
+     "queries": [
+      "deer antlers",
+      "maral",
+      "deer mountains",
+      "stag",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.68
+    },
+    {
+     "id": "deer-02",
+     "type": "stock",
+     "query": "deer antlers",
+     "queries": [
+      "red deer stag",
+      "maral",
+      "deer mountains",
+      "stag",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.68,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "archaeologists now date the figures",
+      "data": {
+       "text": "Early Iron Age · Middle Ages",
+       "sub": "not the Bronze Age"
+      }
+     }
+    },
+    {
+     "id": "deer-03",
+     "type": "stock",
+     "query": "maral",
+     "queries": [
+      "red deer stag",
+      "deer antlers",
+      "deer mountains",
+      "stag",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.68
+    },
+    {
+     "id": "deer-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.68,
+     "asset_id": "commons-kostromskaya-stag",
+     "source": "commons:File:Placa en forma de cérvol tombat, trobada al túmul de Kostromskoy a Kuban, segle VII aC.JPG",
+     "caption": "Scythian gold stag · Kostromskaya, 7th century BC"
+    },
+    {
+     "id": "deer-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "commons-berel-deer",
+     "source": "commons:File:1. Deer in Griffin's beak, burial mound Berel (IV-III. B.C.) Kazakstan (cropped).JPG",
+     "faces_ok": "ancient gold art, no real faces",
+     "caption": "Saka gold · deer in a griffin's beak · Berel, Kazakhstan"
+    }
+   ]
+  },
+  {
+   "scene": "saka",
+   "duration": 56.84,
+   "shots": [
+    {
+     "id": "saka-01",
+     "type": "stock",
+     "query": "steppe",
+     "queries": [
+      "gold texture",
+      "horses steppe",
+      "grassland hills",
+      "gold",
+      "mountain valley"
+     ],
+     "dur": 5.67,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The Saka were peoples of the great steppe",
+      "data": {
+       "text": "The Saka",
+       "sub": "≈ 900–200 BC · eastern Kazakhstan"
+      }
+     }
+    },
+    {
+     "id": "saka-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.67,
+     "asset_id": "commons-altyn-emel",
+     "source": "commons:File:Altyn Emel 2022 March 05.jpg",
+     "caption": "Zhetysu steppe · Altyn-Emel"
+    },
+    {
+     "id": "saka-03",
+     "type": "stock",
+     "query": "horses steppe",
+     "queries": [
+      "steppe",
+      "gold texture",
+      "grassland hills",
+      "gold",
+      "mountain valley"
+     ],
+     "dur": 5.67
+    },
+    {
+     "id": "saka-04",
+     "type": "stock",
+     "query": "grassland hills",
+     "queries": [
+      "steppe",
+      "gold texture",
+      "horses steppe",
+      "gold",
+      "mountain valley"
+     ],
+     "dur": 6.34,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "about two thousand tiny gold beads",
+      "data": {
+       "value": "≈ 2,000",
+       "label": "gold beads on one pair of shoes",
+       "unit": "",
+       "note": "Eleke Sazy"
+      }
+     }
+    },
+    {
+     "id": "saka-05",
+     "type": "stock",
+     "query": "gold",
+     "queries": [
+      "steppe",
+      "gold texture",
+      "horses steppe",
+      "grassland hills",
+      "mountain valley"
+     ],
+     "dur": 6.34
+    },
+    {
+     "id": "saka-06",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.34,
+     "asset_id": "commons-sarmatian-deer",
+     "source": "commons:File:Золото сарматских вождей. Gold of the Sarmatian - Golden deer pendant.jpg",
+     "focus_y": 0.4,
+     "caption": "Golden deer · Sarmatian gold (Filippovka)"
+    },
+    {
+     "id": "saka-07",
+     "type": "stock",
+     "query": "gold texture",
+     "queries": [
+      "steppe",
+      "horses steppe",
+      "grassland hills",
+      "gold",
+      "mountain valley"
+     ],
+     "dur": 6.94,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Around Almaty, a hoard",
+      "data": {
+       "text": "Zhalauly treasure",
+       "sub": "5th–3rd century BC"
+      }
+     }
+    },
+    {
+     "id": "saka-08",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.94,
+     "asset_id": "commons-arzhan-deer",
+     "source": "commons:File:Arzhan deer.jpg",
+     "focus_y": 0.3,
+     "caption": "Gold deer · Arzhan, Tuva"
+    },
+    {
+     "id": "saka-09",
+     "type": "video",
+     "source": "veo:saka_carving_deer",
+     "dur": "rest",
+     "veo": {
+      "prompt": "Close-up of weathered hands holding a hard stone and pecking the outline of a deer with tall branching antlers into a dark brown boulder, Iron Age summer pasture in the mountains, horses grazing far behind, soft daylight, no faces, no text, no logos, documentary style",
+      "seconds": 7
+     }
+    }
+   ]
+  },
+  {
+   "scene": "meaning",
+   "duration": 25.03,
+   "shots": [
+    {
+     "id": "meaning-01",
+     "type": "stock",
+     "query": "mountain pasture",
+     "queries": [
+      "horses grazing",
+      "alpine meadow",
+      "sunset mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.26,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Levanova thinks it was probably a sacred place",
+      "data": {
+       "text": "A cult stone?",
+       "sub": "Saka summer pastures"
+      }
+     }
+    },
+    {
+     "id": "meaning-02",
+     "type": "stock",
+     "query": "horses grazing",
+     "queries": [
+      "mountain pasture",
+      "alpine meadow",
+      "sunset mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.26
+    },
+    {
+     "id": "meaning-03",
+     "type": "stock",
+     "query": "alpine meadow",
+     "queries": [
+      "mountain pasture",
+      "horses grazing",
+      "sunset mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.26
+    },
+    {
+     "id": "meaning-04",
+     "type": "stock",
+     "query": "sunset mountains",
+     "queries": [
+      "mountain pasture",
+      "horses grazing",
+      "alpine meadow",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "friend",
+   "duration": 19.56,
+   "shots": [
+    {
+     "id": "friend-01",
+     "type": "stock",
+     "query": "steppe sunset",
+     "queries": [
+      "mountains clouds",
+      "old book",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.52
+    },
+    {
+     "id": "friend-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.52,
+     "asset_id": "commons-valikhanov-1859",
+     "source": "commons:File:Valikhanov 1859.jpg",
+     "faces_ok": "public-domain 1859 photograph of the Kazakh scholar Shoqan Walikhanov, died 1865",
+     "focus_y": 0.3,
+     "caption": "Shoqan Walikhanov · 1859",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "a young Kazakh scholar named Shoqan Walikhanov",
+      "data": {
+       "text": "Shoqan Walikhanov · 1835–1865",
+       "sub": "Kazakh scholar and explorer"
+      }
+     }
+    },
+    {
+     "id": "friend-03",
+     "type": "stock",
+     "query": "old book",
+     "queries": [
+      "steppe sunset",
+      "mountains clouds",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "tamgaly_tas",
+   "duration": 19.53,
+   "shots": [
+    {
+     "id": "tamgaly_tas-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.51,
+     "asset_id": "commons-tamgalytas-buddha",
+     "source": "commons:File:Tamgaly-Tas Petroglyphs.JPG",
+     "caption": "Tamgaly-Tas · Buddhist images on the rock",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "at a place called Tamgaly-Tas",
+      "data": {
+       "text": "Tamgaly-Tas · Ili River",
+       "sub": "17th–18th century"
+      }
+     }
+    },
+    {
+     "id": "tamgaly_tas-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.51,
+     "asset_id": "commons-tamgalytas-2",
+     "source": "commons:File:Tamgaly-Tas.JPG",
+     "caption": "Tamgaly-Tas"
+    },
+    {
+     "id": "tamgaly_tas-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "asset_id": "commons-tamgalytas-writings",
+     "source": "commons:File:Tamgaly-Tas Petroglyphs writings.JPG",
+     "caption": "Tamgaly-Tas · Tibetan inscriptions"
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "duration": 10.77,
+   "shots": [
+    {
+     "id": "next-01",
+     "type": "stock",
+     "query": "mountain valley",
+     "queries": [
+      "rock texture",
+      "steppe"
+     ],
+     "dur": 5.39
+    },
+    {
+     "id": "next-02",
+     "type": "stock",
+     "query": "rock texture",
+     "queries": [
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 48.54,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "mountain sunset",
+     "queries": [
+      "steppe sunset",
+      "deer",
+      "stars night mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.93,
+     "overlay": {
+      "template": "title-card",
+      "cue": "So, how do you find one single stone",
+      "data": {
+       "title": "Follow the notebook",
+       "subtitle": "170 years later"
+      }
+     }
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "steppe sunset",
+     "queries": [
+      "mountain sunset",
+      "deer",
+      "stars night mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.93
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "deer",
+     "queries": [
+      "mountain sunset",
+      "steppe sunset",
+      "stars night mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.93
+    },
+    {
+     "id": "finale-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.93,
+     "asset_id": "commons-khantengri-chapaev",
+     "source": "commons:File:Khan Tengri Peak and Chapaev Peak at sunset from South Engilchek Base Camp, Tengri-Tag ridge, Central Tian Shan, Kyrgyzstan.jpg",
+     "caption": "Tian Shan at sunset"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "mountain valley",
+     "queries": [
+      "mountain sunset",
+      "steppe sunset",
+      "deer",
+      "stars night mountains",
+      "steppe"
+     ],
+     "dur": 6.93
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "mountain sunset",
+     "queries": [
+      "steppe sunset",
+      "deer",
+      "stars night mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": 6.93
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "steppe sunset",
+     "queries": [
+      "mountain sunset",
+      "deer",
+      "stars night mountains",
+      "mountain valley",
+      "steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  }
+ ]
+}
