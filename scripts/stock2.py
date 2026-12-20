@@ -782,8 +782,16 @@ def preview_mp4(h, cache_dir):
     v = h["videos"].get("tiny") or h["videos"].get("small") or h["videos"].get("medium") or {}
     mp4 = os.path.join(cache_dir, f"{h['id']}.mp4")
     if not os.path.exists(mp4):
-        with urllib.request.urlopen(urllib.request.Request(v["url"], headers=UA), timeout=90) as r:
-            open(mp4, "wb").write(r.read())
+        for attempt in range(4):   # the CDN also answers 429 when many previews are fetched at once: wait and retry
+            try:
+                with urllib.request.urlopen(urllib.request.Request(v["url"], headers=UA), timeout=90) as r:
+                    open(mp4, "wb").write(r.read())
+                break
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or attempt == 3:
+                    raise
+                print("Pixabay preview 429 (rate limit), waiting 65 s", flush=True)
+                time.sleep(65)
     return mp4
 
 
