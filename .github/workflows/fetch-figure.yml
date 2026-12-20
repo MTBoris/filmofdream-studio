@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       episode: {description: "Episode folder, e.g. episodes/023-piebald-tapir", required: true}
-      url: {description: "Image URL (https, allowed hosts: minio.scielo.br, www.scielo.br)", required: true}
+      url: {description: "Image URL (https, allowed hosts: minio.scielo.br, www.scielo.br, www.degruyterbrill.com, www.degruyter.com)", required: true}
       name: {description: "File name without extension (letters, digits, - _)", required: true}
 permissions:
   contents: write
@@ -25,9 +25,9 @@ jobs:
           [ -d "$EP" ] || { echo "no folder $EP"; exit 1; }
           echo "$NAME" | grep -Eq '^[A-Za-z0-9_-]{1,60}$' || { echo "bad name"; exit 1; }
           host=$(python3 -c 'import os,urllib.parse as u; p=u.urlparse(os.environ["URL"]); print(p.hostname if p.scheme=="https" else "")')
-          case "$host" in minio.scielo.br|www.scielo.br) ;; *) echo "host not allowed: $host"; exit 1;; esac
+          case "$host" in minio.scielo.br|www.scielo.br|www.degruyterbrill.com|www.degruyter.com) ;; *) echo "host not allowed: $host"; exit 1;; esac
           mkdir -p "$EP/build/figures"
-          curl -fsSL --max-time 120 -o "$EP/build/figures/$NAME.jpg" "$URL"
+          curl -fsSL --max-time 120 -A "Mozilla/5.0 (filmofdream-studio fetch-figure)" -o "$EP/build/figures/$NAME.jpg" "$URL"
           file "$EP/build/figures/$NAME.jpg" | tee /dev/stderr | grep -q 'image data' || { echo "not an image"; exit 1; }
       - name: Commit
         env:
