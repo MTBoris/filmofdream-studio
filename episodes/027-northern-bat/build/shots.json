@@ -713,7 +713,7 @@
     "template": "ocean-map",
     "cue": "It lives across northern Eurasia",
     "data": {
-     "title": "Northern bat · where it lives (simplified)",
+     "title": "Where the northern bat lives",
      "center": [
       58.0,
       35.0
@@ -765,7 +765,7 @@
        "size": 18
       }
      ],
-     "note": "it reaches east to northern Japan",
+     "note": "simplified · it reaches east to northern Japan",
      "km_label": "km"
     },
     "start": 141.686,
@@ -1247,7 +1247,7 @@
     "template": "ocean-map",
     "cue": "And a tiny bat called Nathusius' pipistrelle",
     "data": {
-     "title": "Nathusius' pipistrelle · record flight",
+     "title": "Nathusius' pipistrelle · record",
      "center": [
       52.5,
       22.0
@@ -1288,7 +1288,7 @@
      "note": "straight line, positions approximate",
      "km_label": "km"
     },
-    "start": 251.015,
+    "start": 251.016,
     "end": 254.75
    },
    "pick": 235177,
@@ -1942,16 +1942,11 @@
   },
   {
    "id": "next-01",
-   "type": "stock",
-   "query": "microscope",
-   "queries": [
-    "laboratory dna",
-    "bat flying",
-    "pyrenees mountains",
-    "bats flying night",
-    "mountain forest"
-   ],
+   "type": "external-image",
+   "motion": "push-in",
    "dur": 5.87,
+   "source": "commons:File:Naturalis Biodiversity Center - RMNH.MAM.11001.a pal - Eptesicus nilssonii - skull.jpeg",
+   "focus_y": 0.5,
    "overlay": {
     "template": "lower-third",
     "cue": "The scientists are studying the bat's body and its genes",
@@ -1963,11 +1958,11 @@
     "start": 438.867,
     "end": 442.05
    },
-   "pick": 5456,
    "scene": "next",
    "n": 0,
    "start": 436.18,
-   "end": 442.05
+   "end": 442.05,
+   "asset_id": "commons-naturalis-biodiversity-center-rmnh-mam-11001-a-pal-eptesicus"
   },
   {
    "id": "next-02",
@@ -2041,8 +2036,8 @@
     "template": "title-card",
     "cue": "The honest answer is",
     "data": {
-     "title": "Traveller · hidden family · Ice Age survivor?",
-     "subtitle": "the answer is not known yet",
+     "title": "No answer yet",
+     "subtitle": "a traveller · a hidden family · an Ice Age survivor?",
      "km_label": "km"
     },
     "start": 457.748,

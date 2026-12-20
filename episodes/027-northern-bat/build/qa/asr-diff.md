@@ -9,8 +9,8 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | time | expected | heard | flags | sentence |
 |---|---|---|---|---|
 | 0:50 | Cad Moixer | cati moixero | name | The place is the Cadí-Moixeró Natural Park, in Catalonia, close to the border with Ando… |
-| 1:09 | Bergued | brigada | name | It was created in nineteen eighty-three. It covers about forty-one thousand hectares of… |
-| 1:10 | Cerdanya | sardana | name | It was created in nineteen eighty-three. It covers about forty-one thousand hectares of… |
+| 1:09 | Bergued | burgeida | name | It was created in nineteen eighty-three. It covers about forty-one thousand hectares of… |
+| 1:10 | Cerdanya | sardania | name | It was created in nineteen eighty-three. It covers about forty-one thousand hectares of… |
 | 1:13 | Vultur | volturo | name | Its highest peak, the Vulturó, rises to two thousand six hundred and forty-eight meters. |
 | 1:25 | BiBio | baibayo | name | The team came from the BiBio research group, part of the BETA Technology Centre and the… |
 | 1:28 | Centre | center | name | The team came from the BiBio research group, part of the BETA Technology Centre and the… |
@@ -34,7 +34,7 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 1:34 | twenty twenty-six twenty-six | — |  | On the night of the twentieth of July, twenty twenty-six, near the town of Bagà, they c… |
 | 1:38 | two hundred and thirty-one thirty-one | — |  | On the night of the twentieth of July, twenty twenty-six, near the town of Bagà, they c… |
 | 1:39 | twelve | — |  | On the night of the twentieth of July, twenty twenty-six, near the town of Bagà, they c… |
-| 1:56 | nilssonii | nulsonii |  | It was a northern bat. Its scientific name is Eptesicus nilssonii. |
+| 1:56 | nilssonii | nelsonii |  | It was a northern bat. Its scientific name is Eptesicus nilssonii. |
 | 2:00 | five | — |  | It is a small bat. Its body is about five to six centimeters long, and its wings span a… |
 | 2:00 | six | — |  | It is a small bat. Its body is about five to six centimeters long, and its wings span a… |
 | 2:06 | eight | — |  | It weighs only eight to sixteen grams, depending on the season. |
