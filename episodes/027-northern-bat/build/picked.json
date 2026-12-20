@@ -1,0 +1,1770 @@
+{
+ "version": 2,
+ "stock_profile": "bats-pyrenees",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 22.05,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "bats flying night",
+     "queries": [
+      "mountains night",
+      "bat flying",
+      "forest night moon",
+      "pyrenees mountains",
+      "mountain forest"
+     ],
+     "dur": 4.41,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "On a July night in the Pyrenees",
+      "data": {
+       "text": "Pyrenees · Catalonia, Spain",
+       "sub": "20 July 2026"
+      }
+     },
+     "pick": "pix:22555"
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "mountains night",
+     "queries": [
+      "bats flying night",
+      "bat flying",
+      "forest night moon",
+      "pyrenees mountains",
+      "mountain forest"
+     ],
+     "dur": 4.41,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "caught two hundred and thirty-one bats",
+      "data": {
+       "value": 231,
+       "label": "bats caught in one night",
+       "unit": ""
+      }
+     },
+     "pick": "pix:238727"
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "bat flying",
+     "queries": [
+      "bats flying night",
+      "mountains night",
+      "forest night moon",
+      "pyrenees mountains",
+      "mountain forest"
+     ],
+     "dur": 4.41,
+     "pick": "pix:35304"
+    },
+    {
+     "id": "hook-04",
+     "type": "stock",
+     "query": "forest night moon",
+     "queries": [
+      "bats flying night",
+      "mountains night",
+      "bat flying",
+      "pyrenees mountains",
+      "mountain forest"
+     ],
+     "dur": 4.41,
+     "pick": "pix:75968"
+    },
+    {
+     "id": "hook-05",
+     "type": "stock",
+     "query": "pyrenees mountains",
+     "queries": [
+      "bats flying night",
+      "mountains night",
+      "bat flying",
+      "forest night moon",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "pick": "pix:213425"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 27.43,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "bat flying dusk",
+     "queries": [
+      "mountains sunset",
+      "starry sky mountains",
+      "bat cave",
+      "night forest",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.86,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "No one had ever recorded this bat",
+      "data": {
+       "text": "First record in Spain and Portugal",
+       "sub": "a bat of the far north"
+      }
+     },
+     "pick": "pix:25477"
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "mountains sunset",
+     "queries": [
+      "bat flying dusk",
+      "starry sky mountains",
+      "bat cave",
+      "night forest",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.86,
+     "pick": "pix:203681"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.86,
+     "source": "commons:File:El Vulturó des dels Rasos de Peguera P1220423.jpg",
+     "caption": "Cadí-Moixeró · Pyrenees"
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "bat cave",
+     "queries": [
+      "bat flying dusk",
+      "mountains sunset",
+      "starry sky mountains",
+      "night forest",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "pick": "pix:382639"
+    }
+   ]
+  },
+  {
+   "scene": "park",
+   "duration": 29.57,
+   "shots": [
+    {
+     "id": "park-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 2.69,
+     "source": "commons:File:Camino i vista desde el Collado de Torn. En el Cadi-Moixero, tramo Baga-Gósol, 06-11-09.JPG",
+     "caption": "Cadí-Moixeró Natural Park"
+    },
+    {
+     "id": "park-02",
+     "type": "stock",
+     "query": "mountain forest pine",
+     "queries": [
+      "pyrenees mountains",
+      "cliffs mountains",
+      "alpine meadow",
+      "mountain ridge",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 2.69,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "close to the border with Andorra",
+      "data": {
+       "title": "Cadí-Moixeró Natural Park",
+       "center": [
+        42.15,
+        1.75
+       ],
+       "span_km": 260,
+       "borders": true,
+       "points": [
+        {
+         "lat": 42.29,
+         "lon": 1.68,
+         "label": "Cadí-Moixeró"
+        },
+        {
+         "lat": 41.39,
+         "lon": 2.17,
+         "label": "Barcelona"
+        }
+       ],
+       "areas": [
+        {
+         "lat": 42.55,
+         "lon": 1.55,
+         "label": "ANDORRA",
+         "size": 18
+        },
+        {
+         "lat": 42.75,
+         "lon": 2.3,
+         "label": "FRANCE",
+         "size": 20
+        },
+        {
+         "lat": 41.75,
+         "lon": 1.2,
+         "label": "CATALONIA · SPAIN",
+         "size": 20
+        }
+       ],
+       "note": "positions approximate"
+      }
+     },
+     "pick": "pix:335040"
+    },
+    {
+     "id": "park-03",
+     "type": "stock",
+     "query": "cliffs mountains",
+     "queries": [
+      "pyrenees mountains",
+      "mountain forest pine",
+      "alpine meadow",
+      "mountain ridge",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 2.69,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "It was created in nineteen eighty-three",
+      "data": {
+       "text": "Natural park since 1983",
+       "sub": "≈ 41,000 hectares"
+      }
+     },
+     "pick": "pix:230882"
+    },
+    {
+     "id": "park-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 2.69,
+     "source": "commons:File:Penyes Altes de Moixeró, north side.jpg",
+     "caption": "Penyes Altes de Moixeró"
+    },
+    {
+     "id": "park-05",
+     "type": "stock",
+     "query": "mountain ridge",
+     "queries": [
+      "pyrenees mountains",
+      "mountain forest pine",
+      "cliffs mountains",
+      "alpine meadow",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 2.69,
+     "pick": "pix:223244"
+    },
+    {
+     "id": "park-06",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 2.69,
+     "source": "commons:File:Vista pasado el Collado de Pendís. En el Cadi-Moixero, tramo Bellver-Bagà, 05-11-09.JPG",
+     "caption": "Cadí-Moixeró · near Bagà"
+    },
+    {
+     "id": "park-07",
+     "type": "stock",
+     "query": "mountain forest pine",
+     "queries": [
+      "pyrenees mountains",
+      "cliffs mountains",
+      "alpine meadow",
+      "mountain ridge",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 2.69,
+     "pick": "pix:86226"
+    },
+    {
+     "id": "park-08",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 2.69,
+     "source": "commons:File:PUIG DE LA CANAL BARIDANA - CADÍ - IB-573.JPG",
+     "caption": "Serra del Cadí"
+    },
+    {
+     "id": "park-09",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 2.69,
+     "source": "commons:File:El Vulturó des dels Rasos de Peguera P1220582.JPG",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Its highest peak",
+      "data": {
+       "text": "Vulturó · 2,648 m",
+       "sub": "the highest peak of the park"
+      }
+     }
+    },
+    {
+     "id": "park-10",
+     "type": "stock",
+     "query": "mountain ridge",
+     "queries": [
+      "pyrenees mountains",
+      "mountain forest pine",
+      "cliffs mountains",
+      "alpine meadow",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 2.69,
+     "pick": "pix:181178"
+    },
+    {
+     "id": "park-11",
+     "type": "stock",
+     "query": "pyrenees mountains",
+     "queries": [
+      "mountain forest pine",
+      "cliffs mountains",
+      "alpine meadow",
+      "mountain ridge",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "pick": "pix:344662"
+    }
+   ]
+  },
+  {
+   "scene": "survey",
+   "duration": 33.25,
+   "shots": [
+    {
+     "id": "survey-01",
+     "type": "stock",
+     "query": "bat flying night",
+     "queries": [
+      "forest night",
+      "night sky stars",
+      "bats",
+      "moon night",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 4.92,
+     "pick": "pix:37697"
+    },
+    {
+     "id": "survey-02",
+     "type": "stock",
+     "query": "forest night",
+     "queries": [
+      "bat flying night",
+      "night sky stars",
+      "bats",
+      "moon night",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.6,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The team came from the BiBio research group",
+      "data": {
+       "text": "BiBio research group",
+       "sub": "BETA Technology Centre · Granollers Museum of Natural Sciences"
+      }
+     },
+     "pick": "pix:199035"
+    },
+    {
+     "id": "survey-03",
+     "type": "stock",
+     "query": "night sky stars",
+     "queries": [
+      "bat flying night",
+      "forest night",
+      "bats",
+      "moon night",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.6,
+     "pick": "pix:375594"
+    },
+    {
+     "id": "survey-04",
+     "type": "stock",
+     "query": "bats",
+     "queries": [
+      "bat flying night",
+      "forest night",
+      "night sky stars",
+      "moon night",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.6,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "they caught two hundred and thirty-one bats",
+      "data": {
+       "value": "231 · 12",
+       "label": "bats · species",
+       "note": "in a single night"
+      }
+     },
+     "pick": "pix:7215"
+    },
+    {
+     "id": "survey-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.22,
+     "source": "commons:File:Bagà.JPG",
+     "caption": "Bagà and its valley"
+    },
+    {
+     "id": "survey-06",
+     "type": "stock",
+     "query": "bat flying night",
+     "queries": [
+      "forest night",
+      "night sky stars",
+      "bats",
+      "moon night",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "an adult male of a species",
+      "data": {
+       "text": "An adult male",
+       "sub": "never recorded in the Iberian Peninsula"
+      }
+     },
+     "pick": "pix:29238"
+    }
+   ]
+  },
+  {
+   "scene": "the_bat",
+   "duration": 26.44,
+   "shots": [
+    {
+     "id": "the_bat-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.56,
+     "source": "commons:File:Põhja-nahkhiir (Eptesicus nilssonii) 2022.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "It was a northern bat",
+      "data": {
+       "text": "Northern bat · Eptesicus nilssonii",
+       "sub": "photo of the species, not the Catalan bat"
+      }
+     }
+    },
+    {
+     "id": "the_bat-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.56,
+     "source": "commons:File:Eptesicus nilssonii 398981022.jpg",
+     "focus_y": 0.4,
+     "caption": "Northern bat · photo of the species"
+    },
+    {
+     "id": "the_bat-03",
+     "type": "stock",
+     "query": "bat wings",
+     "queries": [
+      "bat flying",
+      "bat close",
+      "bat hanging",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.56,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "It weighs only eight to sixteen grams",
+      "data": {
+       "value": "8–16",
+       "unit": "g",
+       "label": "weight",
+       "note": "wingspan ≈ 24–28 cm"
+      }
+     },
+     "pick": "pix:34608"
+    },
+    {
+     "id": "the_bat-04",
+     "type": "stock",
+     "query": "bat hanging",
+     "queries": [
+      "bat flying",
+      "bat close",
+      "bat wings",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 4.89,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The coordinator of the team, Carles Flaquer",
+      "data": {
+       "text": "Carles Flaquer · BiBio",
+       "sub": "“extends the known range very significantly”"
+      }
+     },
+     "pick": "pix:233745"
+    },
+    {
+     "id": "the_bat-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Eptesicus nilssonii (wing) - Finnish Museum of Natural History - DSC04581.JPG",
+     "focus_y": 0.5,
+     "caption": "Northern bat wing · museum specimen, Finnish Museum of Natural History"
+    }
+   ]
+  },
+  {
+   "scene": "arctic",
+   "duration": 21.62,
+   "shots": [
+    {
+     "id": "arctic-01",
+     "type": "stock",
+     "query": "scandinavia forest",
+     "queries": [
+      "lapland",
+      "arctic tundra",
+      "norway mountains",
+      "finland lake forest",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.95,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "It lives across northern Eurasia",
+      "data": {
+       "title": "Northern bat · where it lives (simplified)",
+       "center": [
+        58.0,
+        35.0
+       ],
+       "span_km": 5200,
+       "borders": true,
+       "lines": [
+        {
+         "points": [
+          [
+           66.56,
+           -5.0
+          ],
+          [
+           66.56,
+           75.0
+          ]
+         ],
+         "label": "Arctic Circle",
+         "label_at": [
+          67.6,
+          50.0
+         ]
+        }
+       ],
+       "areas": [
+        {
+         "lat": 64.5,
+         "lon": 16.0,
+         "label": "SCANDINAVIA",
+         "size": 20
+        },
+        {
+         "lat": 63.0,
+         "lon": 26.5,
+         "label": "FINLAND",
+         "size": 18
+        },
+        {
+         "lat": 59.0,
+         "lon": 55.0,
+         "label": "RUSSIA",
+         "size": 22
+        },
+        {
+         "lat": 46.3,
+         "lon": 9.5,
+         "label": "ALPS",
+         "size": 18
+        }
+       ],
+       "note": "it reaches east to northern Japan"
+      }
+     },
+     "pick": "pix:35260"
+    },
+    {
+     "id": "arctic-02",
+     "type": "stock",
+     "query": "lapland",
+     "queries": [
+      "scandinavia forest",
+      "arctic tundra",
+      "norway mountains",
+      "finland lake forest",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.22,
+     "pick": "pix:330607"
+    },
+    {
+     "id": "arctic-03",
+     "type": "stock",
+     "query": "arctic tundra",
+     "queries": [
+      "scandinavia forest",
+      "lapland",
+      "norway mountains",
+      "finland lake forest",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.22,
+     "pick": "pix:62017"
+    },
+    {
+     "id": "arctic-04",
+     "type": "stock",
+     "query": "norway mountains",
+     "queries": [
+      "scandinavia forest",
+      "lapland",
+      "arctic tundra",
+      "finland lake forest",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "it is the only bat that raises its young",
+      "data": {
+       "text": "Breeds above the Arctic Circle",
+       "sub": "the only bat known to do so"
+      }
+     },
+     "pick": "pix:14205"
+    }
+   ]
+  },
+  {
+   "scene": "midnight_sun",
+   "duration": 37.43,
+   "shots": [
+    {
+     "id": "midnight_sun-01",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.51,
+     "source": "commons:File:Oratunturi central summit from the west in midnight, Sodankylä, Lapland, Finland, 2019 June.jpg",
+     "caption": "Lapland, Finland · midnight in June"
+    },
+    {
+     "id": "midnight_sun-02",
+     "type": "stock",
+     "query": "lapland summer night",
+     "queries": [
+      "midnight sun",
+      "sunset lake forest",
+      "arctic summer",
+      "bat flying",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.51,
+     "pick": "pix:377109"
+    },
+    {
+     "id": "midnight_sun-03",
+     "type": "video",
+     "source": "veo:bat_midnight_sun",
+     "dur": 5.51,
+     "veo": {
+      "prompt": "A small dark bat flying low over a calm forest lake in northern Lapland in summer, the low golden midnight sun near the horizon, birch and pine trees on the shore, tiny insects over the water, slow tracking shot, no people, no text, no logos, documentary style",
+      "seconds": 6
+     }
+    },
+    {
+     "id": "midnight_sun-04",
+     "type": "stock",
+     "query": "arctic summer",
+     "queries": [
+      "midnight sun",
+      "lapland summer night",
+      "sunset lake forest",
+      "bat flying",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.51,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And to survive the cold, this bat can drop into torpor",
+      "data": {
+       "text": "Torpor",
+       "sub": "a slowed-down metabolism · less than 24 hours"
+      }
+     },
+     "pick": "pix:128105"
+    },
+    {
+     "id": "midnight_sun-05",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 5.13,
+     "source": "commons:File:Midnight clouds from Oratunturi in Sodankylä, Lapland, Finland, 2019 June.jpg",
+     "caption": "Lapland · a June night"
+    },
+    {
+     "id": "midnight_sun-06",
+     "type": "stock",
+     "query": "midnight sun",
+     "queries": [
+      "lapland summer night",
+      "sunset lake forest",
+      "arctic summer",
+      "bat flying",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.13,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In winter, it hibernates",
+      "data": {
+       "text": "Hibernation",
+       "sub": "November/December – April"
+      }
+     },
+     "pick": "pix:7419"
+    },
+    {
+     "id": "midnight_sun-07",
+     "type": "stock",
+     "query": "lapland summer night",
+     "queries": [
+      "midnight sun",
+      "sunset lake forest",
+      "arctic summer",
+      "bat flying",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "pick": "pix:324625"
+    }
+   ]
+  },
+  {
+   "scene": "hunting",
+   "duration": 17.84,
+   "shots": [
+    {
+     "id": "hunting-01",
+     "type": "stock",
+     "query": "moth night",
+     "queries": [
+      "moths light",
+      "bat flying night",
+      "insects night",
+      "bat hunting",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 4.46,
+     "pick": "pix:172452"
+    },
+    {
+     "id": "hunting-02",
+     "type": "stock",
+     "query": "moths light",
+     "queries": [
+      "moth night",
+      "bat flying night",
+      "insects night",
+      "bat hunting",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 4.46,
+     "pick": "pix:344618"
+    },
+    {
+     "id": "hunting-03",
+     "type": "stock",
+     "query": "bat flying night",
+     "queries": [
+      "moth night",
+      "moths light",
+      "insects night",
+      "bat hunting",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 4.46,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "It sends out ultrasonic calls",
+      "data": {
+       "text": "≈ 30–40 kHz",
+       "sub": "a call about every 0.2 seconds"
+      }
+     },
+     "pick": "pix:297954"
+    },
+    {
+     "id": "hunting-04",
+     "type": "stock",
+     "query": "insects night",
+     "queries": [
+      "moth night",
+      "moths light",
+      "bat flying night",
+      "bat hunting",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "pick": "pix:123610"
+    }
+   ]
+  },
+  {
+   "scene": "far_away",
+   "duration": 16.24,
+   "shots": [
+    {
+     "id": "far_away-01",
+     "type": "stock",
+     "query": "alps mountains",
+     "queries": [
+      "mountains clouds",
+      "pyrenees",
+      "mountain valley fog",
+      "night sky",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 4.99,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the nearest known northern bats",
+      "data": {
+       "text": "Nearest known population: the Alps",
+       "sub": "hundreds of kilometers away"
+      }
+     },
+     "pick": "pix:7127"
+    },
+    {
+     "id": "far_away-02",
+     "type": "stock",
+     "query": "mountains clouds",
+     "queries": [
+      "alps mountains",
+      "pyrenees",
+      "mountain valley fog",
+      "night sky",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 4.99,
+     "pick": "pix:207309"
+    },
+    {
+     "id": "far_away-03",
+     "type": "stock",
+     "query": "pyrenees",
+     "queries": [
+      "alps mountains",
+      "mountains clouds",
+      "mountain valley fog",
+      "night sky",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "title-card",
+      "cue": "The scientists have three possible answers",
+      "data": {
+       "title": "Three possible answers",
+       "subtitle": "none of them proven yet"
+      }
+     },
+     "pick": "pix:28115"
+    }
+   ]
+  },
+  {
+   "scene": "traveller",
+   "duration": 51.44,
+   "shots": [
+    {
+     "id": "traveller-01",
+     "type": "stock",
+     "query": "bat flying",
+     "queries": [
+      "bats flying dusk",
+      "mountains aerial",
+      "flying over forest",
+      "night sky",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.72,
+     "overlay": {
+      "template": "title-card",
+      "cue": "The first answer is the simplest",
+      "data": {
+       "title": "1 · A traveller",
+       "subtitle": "a lone male from the Alps?"
+      }
+     },
+     "pick": "pix:22512"
+    },
+    {
+     "id": "traveller-02",
+     "type": "stock",
+     "query": "bats flying dusk",
+     "queries": [
+      "bat flying",
+      "mountains aerial",
+      "flying over forest",
+      "night sky",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.72,
+     "pick": "pix:360527"
+    },
+    {
+     "id": "traveller-03",
+     "type": "stock",
+     "query": "mountains aerial",
+     "queries": [
+      "bat flying",
+      "bats flying dusk",
+      "flying over forest",
+      "night sky",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.72,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "has been recorded migrating",
+      "data": {
+       "value": "1,780",
+       "unit": "km",
+       "label": "parti-coloured bat · longest recorded migration"
+      }
+     },
+     "pick": "pix:204564"
+    },
+    {
+     "id": "traveller-04",
+     "type": "stock",
+     "query": "flying over forest",
+     "queries": [
+      "bat flying",
+      "bats flying dusk",
+      "mountains aerial",
+      "night sky",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.72,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "And a tiny bat called Nathusius' pipistrelle",
+      "data": {
+       "title": "Nathusius' pipistrelle · record flight",
+       "center": [
+        52.5,
+        22.0
+       ],
+       "span_km": 3000,
+       "borders": true,
+       "lines": [
+        {
+         "points": [
+          [
+           58.6,
+           37.6
+          ],
+          [
+           46.3,
+           6.4
+          ]
+         ],
+         "label": "≥ 2,486 km",
+         "label_at": [
+          53.5,
+          23.5
+         ]
+        }
+       ],
+       "points": [
+        {
+         "lat": 58.6,
+         "lon": 37.6,
+         "label": "ringed · Vologda region, 2009"
+        },
+        {
+         "lat": 46.3,
+         "lon": 6.4,
+         "label": "found · near the French Alps"
+        }
+       ],
+       "note": "straight line, positions approximate"
+      }
+     },
+     "pick": "pix:235177"
+    },
+    {
+     "id": "traveller-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.72,
+     "source": "commons:File:Nathusius's Pipistrelle (Pipistrellus nathusi), Baltasound - geograph.org.uk - 6674438.jpg",
+     "caption": "Nathusius' pipistrelle · Shetland"
+    },
+    {
+     "id": "traveller-06",
+     "type": "stock",
+     "query": "bat flying",
+     "queries": [
+      "bats flying dusk",
+      "mountains aerial",
+      "flying over forest",
+      "night sky",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.72,
+     "pick": "pix:127117"
+    },
+    {
+     "id": "traveller-07",
+     "type": "stock",
+     "query": "bats flying dusk",
+     "queries": [
+      "bat flying",
+      "mountains aerial",
+      "flying over forest",
+      "night sky",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.72,
+     "pick": "pix:33893"
+    },
+    {
+     "id": "traveller-08",
+     "type": "stock",
+     "query": "mountains aerial",
+     "queries": [
+      "bat flying",
+      "bats flying dusk",
+      "flying over forest",
+      "night sky",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.72,
+     "pick": "pix:239781"
+    },
+    {
+     "id": "traveller-09",
+     "type": "stock",
+     "query": "flying over forest",
+     "queries": [
+      "bat flying",
+      "bats flying dusk",
+      "mountains aerial",
+      "night sky",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Some have shifted as much as",
+      "data": {
+       "value": 450,
+       "unit": "km",
+       "label": "northern bat colonies have shifted",
+       "note": "over several years"
+      }
+     },
+     "pick": "pix:171240"
+    }
+   ]
+  },
+  {
+   "scene": "hidden",
+   "duration": 22.86,
+   "shots": [
+    {
+     "id": "hidden-01",
+     "type": "stock",
+     "query": "pyrenees forest",
+     "queries": [
+      "mountain forest",
+      "beech forest",
+      "pine forest mountains",
+      "forest valley",
+      "bats flying night"
+     ],
+     "dur": 5.71,
+     "overlay": {
+      "template": "title-card",
+      "cue": "The second answer is more exciting",
+      "data": {
+       "title": "2 · A hidden population",
+       "subtitle": "living unseen in the Pyrenees?"
+      }
+     },
+     "pick": "pix:168787"
+    },
+    {
+     "id": "hidden-02",
+     "type": "stock",
+     "query": "mountain forest",
+     "queries": [
+      "pyrenees forest",
+      "beech forest",
+      "pine forest mountains",
+      "forest valley",
+      "bats flying night"
+     ],
+     "dur": 5.72,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Northern bats like forested uplands",
+      "data": {
+       "text": "Forested uplands",
+       "sub": "≈ 200–2,000 m"
+      }
+     },
+     "pick": "pix:216712"
+    },
+    {
+     "id": "hidden-03",
+     "type": "stock",
+     "query": "beech forest",
+     "queries": [
+      "pyrenees forest",
+      "mountain forest",
+      "pine forest mountains",
+      "forest valley",
+      "bats flying night"
+     ],
+     "dur": 5.72,
+     "pick": "pix:141764"
+    },
+    {
+     "id": "hidden-04",
+     "type": "stock",
+     "query": "pine forest mountains",
+     "queries": [
+      "pyrenees forest",
+      "mountain forest",
+      "beech forest",
+      "forest valley",
+      "bats flying night"
+     ],
+     "dur": "rest",
+     "pick": "pix:152529"
+    }
+   ]
+  },
+  {
+   "scene": "ice_age",
+   "duration": 30.34,
+   "shots": [
+    {
+     "id": "ice_age-01",
+     "type": "stock",
+     "query": "glacier mountains",
+     "queries": [
+      "snow mountains",
+      "ice",
+      "frozen forest",
+      "winter mountains",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.07,
+     "overlay": {
+      "template": "title-card",
+      "cue": "And the third answer is the most mysterious",
+      "data": {
+       "title": "3 · An Ice Age survivor",
+       "subtitle": "a glacial relict?"
+      }
+     },
+     "pick": "pix:22582"
+    },
+    {
+     "id": "ice_age-02",
+     "type": "video",
+     "source": "veo:pyrenees_ice_age",
+     "dur": 6.07,
+     "veo": {
+      "prompt": "Slow aerial flight over a mountain valley in the Pyrenees during the last Ice Age, glaciers filling the upper valleys, snow on the ridges, sparse dark pine forest and tundra on the lower slopes, cold blue dusk light, a few small bats flying far away over the trees, no people, no text, no logos, documentary style",
+      "seconds": 7
+     }
+    },
+    {
+     "id": "ice_age-03",
+     "type": "stock",
+     "query": "ice",
+     "queries": [
+      "glacier mountains",
+      "snow mountains",
+      "frozen forest",
+      "winter mountains",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.07,
+     "pick": "pix:385077"
+    },
+    {
+     "id": "ice_age-04",
+     "type": "stock",
+     "query": "frozen forest",
+     "queries": [
+      "glacier mountains",
+      "snow mountains",
+      "ice",
+      "winter mountains",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.07,
+     "pick": "pix:142579"
+    },
+    {
+     "id": "ice_age-05",
+     "type": "stock",
+     "query": "winter mountains",
+     "queries": [
+      "glacier mountains",
+      "snow mountains",
+      "ice",
+      "frozen forest",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "pick": "pix:345020"
+    }
+   ]
+  },
+  {
+   "scene": "second_northerner",
+   "duration": 26.1,
+   "shots": [
+    {
+     "id": "second_northerner-01",
+     "type": "stock",
+     "query": "cliffs night",
+     "queries": [
+      "autumn forest mountains",
+      "mountains dusk",
+      "moon night",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.23,
+     "pick": "pix:311556"
+    },
+    {
+     "id": "second_northerner-02",
+     "type": "stock",
+     "query": "autumn forest mountains",
+     "queries": [
+      "cliffs night",
+      "mountains dusk",
+      "moon night",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.96,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The parti-coloured bat",
+      "data": {
+       "text": "Parti-coloured bat · Vespertilio murinus",
+       "sub": "also found in Cadí-Moixeró · no photo here"
+      }
+     },
+     "pick": "pix:103392"
+    },
+    {
+     "id": "second_northerner-03",
+     "type": "stock",
+     "query": "mountains dusk",
+     "queries": [
+      "cliffs night",
+      "autumn forest mountains",
+      "moon night",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.96,
+     "pick": "pix:108222"
+    },
+    {
+     "id": "second_northerner-04",
+     "type": "stock",
+     "query": "moon night",
+     "queries": [
+      "cliffs night",
+      "autumn forest mountains",
+      "mountains dusk",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "pick": "pix:2144"
+    }
+   ]
+  },
+  {
+   "scene": "warm_nights",
+   "duration": 30.49,
+   "shots": [
+    {
+     "id": "warm_nights-01",
+     "type": "stock",
+     "query": "warm night",
+     "queries": [
+      "summer night sky",
+      "forest night",
+      "mountains sunset",
+      "moon",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 3.62,
+     "pick": "pix:375040"
+    },
+    {
+     "id": "warm_nights-02",
+     "type": "stock",
+     "query": "summer night sky",
+     "queries": [
+      "warm night",
+      "forest night",
+      "mountains sunset",
+      "moon",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.72,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the same group caught an endangered Bechstein's bat",
+      "data": {
+       "text": "Bechstein's bat · 1,870 m",
+       "sub": "September 2025 · Cadí-Moixeró"
+      }
+     },
+     "pick": "pix:233283"
+    },
+    {
+     "id": "warm_nights-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.72,
+     "source": "commons:File:Myotis bechsteinii (2862366039).jpg",
+     "caption": "Bechstein's bat · photo of the species"
+    },
+    {
+     "id": "warm_nights-04",
+     "type": "stock",
+     "query": "mountains sunset",
+     "queries": [
+      "warm night",
+      "summer night sky",
+      "forest night",
+      "moon",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.72,
+     "pick": "pix:203406"
+    },
+    {
+     "id": "warm_nights-05",
+     "type": "stock",
+     "query": "moon",
+     "queries": [
+      "warm night",
+      "summer night sky",
+      "forest night",
+      "mountains sunset",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "around twenty degrees Celsius",
+      "data": {
+       "value": "≈ 20",
+       "unit": "°C",
+       "label": "September nights"
+      }
+     },
+     "pick": "pix:217516"
+    }
+   ]
+  },
+  {
+   "scene": "sweden",
+   "duration": 43.08,
+   "shots": [
+    {
+     "id": "sweden-01",
+     "type": "stock",
+     "query": "sweden forest",
+     "queries": [
+      "street lights night",
+      "road night lights",
+      "street lamp",
+      "moths lamp",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 4.42,
+     "pick": "pix:262408"
+    },
+    {
+     "id": "sweden-02",
+     "type": "stock",
+     "query": "street lights night",
+     "queries": [
+      "sweden forest",
+      "road night lights",
+      "street lamp",
+      "moths lamp",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.44,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In Sweden, scientists surveyed",
+      "data": {
+       "text": "Sweden · one 27 km road",
+       "sub": "1988–1990 and 2016–2017"
+      }
+     },
+     "pick": "pix:90453"
+    },
+    {
+     "id": "sweden-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.44,
+     "source": "commons:File:2015-02-13 17 39 16 Street light post with both sodium vapor and mercury vapor lights in the Roy's parking lot in Elko, Nevada.JPG",
+     "caption": "Sodium lamp (orange) and mercury lamp (white) · USA"
+    },
+    {
+     "id": "sweden-04",
+     "type": "stock",
+     "query": "street lamp",
+     "queries": [
+      "sweden forest",
+      "street lights night",
+      "road night lights",
+      "moths lamp",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.44,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Overall, the bats had dropped",
+      "data": {
+       "value": "−59 % · −85 %",
+       "label": "overall · along streetlights",
+       "note": "Rydell et al. 2020"
+      }
+     },
+     "pick": "pix:153978"
+    },
+    {
+     "id": "sweden-05",
+     "type": "stock",
+     "query": "moths lamp",
+     "queries": [
+      "sweden forest",
+      "street lights night",
+      "road night lights",
+      "street lamp",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.44,
+     "pick": "pix:155374"
+    },
+    {
+     "id": "sweden-06",
+     "type": "stock",
+     "query": "sweden forest",
+     "queries": [
+      "street lights night",
+      "road night lights",
+      "street lamp",
+      "moths lamp",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 6.44,
+     "pick": "pix:84573"
+    },
+    {
+     "id": "sweden-07",
+     "type": "stock",
+     "query": "street lights night",
+     "queries": [
+      "sweden forest",
+      "road night lights",
+      "street lamp",
+      "moths lamp",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "pick": "pix:199486"
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "duration": 17.62,
+   "shots": [
+    {
+     "id": "next-01",
+     "type": "stock",
+     "query": "microscope",
+     "queries": [
+      "laboratory dna",
+      "bat flying",
+      "pyrenees mountains",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.87,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The scientists are studying the bat's body and its genes",
+      "data": {
+       "text": "Morphology and DNA",
+       "sub": "a scientific paper is in preparation"
+      }
+     },
+     "pick": "pix:5456"
+    },
+    {
+     "id": "next-02",
+     "type": "stock",
+     "query": "laboratory dna",
+     "queries": [
+      "microscope",
+      "bat flying",
+      "pyrenees mountains",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 5.87,
+     "pick": "pix:191099"
+    },
+    {
+     "id": "next-03",
+     "type": "stock",
+     "query": "bat flying",
+     "queries": [
+      "microscope",
+      "laboratory dna",
+      "pyrenees mountains",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "pick": "pix:177904"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 45.48,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "bats flying dusk",
+     "queries": [
+      "mountains night",
+      "starry sky",
+      "moon night",
+      "pyrenees sunset",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 3.35,
+     "pick": "pix:201015"
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "mountains night",
+     "queries": [
+      "bats flying dusk",
+      "starry sky",
+      "moon night",
+      "pyrenees sunset",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 7.02,
+     "overlay": {
+      "template": "title-card",
+      "cue": "The honest answer is",
+      "data": {
+       "title": "Traveller · hidden family · Ice Age survivor?",
+       "subtitle": "the answer is not known yet"
+      }
+     },
+     "pick": "pix:35366"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "starry sky",
+     "queries": [
+      "bats flying dusk",
+      "mountains night",
+      "moon night",
+      "pyrenees sunset",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 7.02,
+     "pick": "pix:14955"
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "moon night",
+     "queries": [
+      "bats flying dusk",
+      "mountains night",
+      "starry sky",
+      "pyrenees sunset",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 7.02,
+     "pick": "pix:174891"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "pyrenees sunset",
+     "queries": [
+      "bats flying dusk",
+      "mountains night",
+      "starry sky",
+      "moon night",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 7.02,
+     "pick": "pix:1099"
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "bats flying dusk",
+     "queries": [
+      "mountains night",
+      "starry sky",
+      "moon night",
+      "pyrenees sunset",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": 7.02,
+     "pick": "pix:119213"
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "mountains night",
+     "queries": [
+      "bats flying dusk",
+      "starry sky",
+      "moon night",
+      "pyrenees sunset",
+      "bats flying night",
+      "mountain forest"
+     ],
+     "dur": "rest",
+     "pick": "pix:181972"
+    }
+   ]
+  }
+ ]
+}
