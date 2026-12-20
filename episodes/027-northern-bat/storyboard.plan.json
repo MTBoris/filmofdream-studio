@@ -212,7 +212,7 @@
      "template": "ocean-map",
      "cue": "It lives across northern Eurasia",
      "data": {
-      "title": "Northern bat · where it lives (simplified)",
+      "title": "Where the northern bat lives",
       "center": [
        58.0,
        35.0
@@ -264,7 +264,7 @@
         "size": 18
        }
       ],
-      "note": "it reaches east to northern Japan"
+      "note": "simplified · it reaches east to northern Japan"
      }
     },
     {
@@ -380,7 +380,7 @@
      "template": "ocean-map",
      "cue": "And a tiny bat called Nathusius' pipistrelle",
      "data": {
-      "title": "Nathusius' pipistrelle · record flight",
+      "title": "Nathusius' pipistrelle · record",
       "center": [
        52.5,
        22.0
@@ -584,8 +584,8 @@
      "template": "title-card",
      "cue": "The honest answer is",
      "data": {
-      "title": "Traveller · hidden family · Ice Age survivor?",
-      "subtitle": "the answer is not known yet"
+      "title": "No answer yet",
+      "subtitle": "a traveller · a hidden family · an Ice Age survivor?"
      }
     }
    ]
@@ -697,6 +697,12 @@
    "source": "commons:File:Midnight clouds from Oratunturi in Sodankylä, Lapland, Finland, 2019 June.jpg",
    "motion": "pan-left",
    "caption": "Lapland · a June night"
+  },
+  "next-01": {
+   "type": "external-image",
+   "source": "commons:File:Naturalis Biodiversity Center - RMNH.MAM.11001.a pal - Eptesicus nilssonii - skull.jpeg",
+   "motion": "push-in",
+   "focus_y": 0.5
   }
  },
  "picks": {
@@ -766,7 +772,6 @@
   "sweden-05": "pix:155374",
   "sweden-06": "pix:84573",
   "sweden-07": "pix:199486",
-  "next-01": "pix:5456",
   "next-02": "pix:191099",
   "next-03": "pix:177904",
   "finale-01": "pix:201015",
