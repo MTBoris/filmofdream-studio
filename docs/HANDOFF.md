@@ -1,4 +1,58 @@
-# HANDOFF — Film of Dream (state on 2026-12-19)
+# HANDOFF — Film of Dream (state on 2026-12-20)
+
+## Episode 027 «The northern bat of the Pyrenees» — uploaded UNLISTED (scheduled run, 2026-12-20)
+**Кратко для Бориса (по-русски):**
+- **027 — «Scientists Caught 231 Bats in Spain. One of Them Came From the Arctic»** — https://youtu.be/d0YA8KqR2r8
+  (unlisted, категория 24 — проверено yt-check; обложка стоит — лог загрузки «thumbnail set»; `containsSyntheticMedia: true` отправляет `yt_upload.py`). Длина **8:19**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2026-12-30, 14:00 UTC** — следующий свободный день (yt-check 2026-12-20: 022 12-25, 023 12-26, 024 12-27,
+  025 12-28, 026 12-29 — все private + publishAt).
+- Тема: 20.07.2026 в природном парке Кади-Моишеро (Пиренеи, Каталония, у Баги) группа BiBio (Технологический центр BETA + Музей
+  естественных наук Гранольерса) за одну ночь поймала 231 летучую мышь 12 видов; среди них — взрослый самец **северного кожанка**
+  (*Eptesicus nilssonii*): вид Скандинавии, Финляндии, России и Альп, единственная летучая мышь, размножающаяся за полярным кругом.
+  На Пиренейском полуострове его не находили никогда. Три гипотезы учёных (ни одна не доказана): одиночка из Альп; скрытая
+  популяция в горах; реликт последнего оледенения. Вокруг: охота днём в полярное лето, торпор и спячка, эхолокация, рекорды
+  перелётов (нетопырь Натузиуса ≥ 2486 км, двухцветный кожан 1780 км), двухцветный кожан в том же парке, ночница Бехштейна на
+  1870 м (тёплые ночи), падение численности северного кожанка в Швеции (−59 %, −85 % у фонарей; Rydell 2020).
+  Настроение: **загадочное**. Источник — **каталанский/испанский** (музей Гранольерса, EFE, elDiario.es, ECOticias, Segre).
+- **YouTube проверен** (yt-search runs 50676371945, 50677420362): о находке **нет ни одного видео ни на одном языке**
+  (EN/ES/CA). Это приоритет 2 (находка июльская, по-английски не писали).
+- **Отброшены в этом запуске (видео уже есть):** «птичья упряжка» из Дашево (Польша) — английские 9:21, 4:56, 4:23; текст был
+  написан, PR #290 закрыт без merge; крупнейшее поселение майкопской культуры под аэропортом «Архыз» — английское 18:38;
+  краб-крот впервые в Корее — десятки корейских роликов и 2 английских Shorts. Подробно — в `script.md`.
+- **Самой пойманной летучей мыши в видео нет** (фото музея не под свободной лицензией): под словами о ней — фото Commons того же вида
+  с подписью «photo of the species, not the Catalan bat»; на обложке — тоже фото вида (в `thumbnail.json` так и записано).
+- **Реконструкции Omni Flash: 2 клипа = $0.91** (Пиренеи в ледниковый период; летучая мышь над озером под полуночным солнцем —
+  обе с первого раза). **Декабрь: $20.51 из $30.**
+- Мелочи, на которые стоит глянуть: на Pixabay почти нет настоящих съёмок летучих мышей (почти всё — Хэллоуин/мультики/крыланы),
+  поэтому в видео много пейзажей (Пиренеи, Альпы, Лапландия, ночное небо), одна спящая летучая мышь (0:44), фото Commons
+  (северный кожанок ×3, крыло и череп музейных экземпляров, нетопырь Натузиуса, ночница Бехштейна); летучая мышь в реконструкции
+  2:52 немного «пластиковая» (подпись RECONSTRUCTION, на листах кадров её закрывает метка времени); 2:00 — у края фото видна
+  рука в перчатке (без лица); 1:06 — сосновый лес с домом вдали; моли в сцене охоты — дневные (бражник-языкан, пестрянка, медведица);
+  счётчики «231», «1,780», «−59 %» показывают промежуточные числа при анимации; в описании у одной фотографии автор указан
+  кириллицей (так в Commons). Произношение (ASR, послушать): Cadí-Moixeró → «cati moixero», Berguedà → «brigada»,
+  Cerdanya → «sardana», Granollers → «granola s», BiBio → «baibayo», Carles Flaquer → «karls flacker», Vologda → «volgdor»,
+  Bechstein → «bexteens», nilssonii → «nulsonii».
+
+**Details (Claude Code):**
+- Folder `episodes/027-northern-bat` (`"language": "en"`, en-US-AndrewNeural, 1341 words; the first version, 1285 words, gave
+  7:58 of voice → +56 sourced words). Subscribe #1: word «subscribe» at 0:41, #2 at 8:11. Uploaded by `upload-built.yml`
+  (run 50691762464) from the reviewed build run **50688389300**.
+- Pictures: 18 Commons photos (Cadí-Moixeró ×6, Bagà, northern bat ×2 + wing + skull, Lapland midnight ×2, Nathusius' pipistrelle,
+  Bechstein's bat, sodium/mercury street lamps), 75 Pixabay clips (new stock profile `bats-pyrenees`, PR #292), 2 Omni clips,
+  3 code maps (Catalonia; northern bat range — simplified; Nathusius' record flight — positions approximate), English overlays.
+- realimg check refused 3 Commons files (face detector on a hibernating bat, a museum specimen and a Moixeró landscape) — replaced;
+  `faces_ok` not used.
+- Builds: 1 (50684002296) stopped at `stock2 fetch`: pick pix:375040 tagged ai-generated → replaced (#297). Build 2 (50684838924)
+  reviewed (all 9 sheets, every 2 s) → #298: CGI microscope render at 7:18 → Commons CC0 skull; map title cut at the right edge
+  and a badly wrapped finale title → shorter; blocklist pix:5456, pix:375040. Build 3 reviewed: sheets 01, 02, 04, 06, 07, 09
+  pixel-identical to build 2, 03 and 05 differ only by the map titles (checked), 08 checked by eye — no people or faces (except
+  a gloved hand at the edge of one bat photo), no logos, no Cyrillic in frames, no Halloween/vampire/fruit-bat stock; length 8:19.
+- Pipeline fixes in this run: Pixabay preview downloads now retry on HTTP 429 (#295; the first candidates run died on it);
+  `sb2.STOCK_PROFILES` must list every new stock2 profile (CI test caught it).
+- GitHub Actions: two `workflow_dispatch` runs sat «queued» for 30+ min today; dispatching the same workflow again started them.
+- Leftover branches of this run: `claude/ep027-bird-chariot` (closed PR #290), `claude/fetch-figure-degruyter` (closed PR #289,
+  not needed) — harmless.
+
 
 ## Episode 026 «Semyonov's lost petroglyphs» — uploaded UNLISTED (scheduled run, 2026-12-19)
 **Кратко для Бориса (по-русски):**
