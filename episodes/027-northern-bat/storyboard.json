@@ -164,8 +164,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 2.69,
-     "source": "commons:File:Serra de Moixeró and Comabona.jpg",
-     "caption": "Serra de Moixeró"
+     "source": "commons:File:Camino i vista desde el Collado de Torn. En el Cadi-Moixero, tramo Baga-Gósol, 06-11-09.JPG",
+     "caption": "Cadí-Moixeró Natural Park"
     },
     {
      "id": "park-02",
@@ -277,7 +277,7 @@
      "motion": "push-in",
      "dur": 2.69,
      "source": "commons:File:Vista pasado el Collado de Pendís. En el Cadi-Moixero, tramo Bellver-Bagà, 05-11-09.JPG",
-     "caption": "Cadí-Moixeró Natural Park"
+     "caption": "Cadí-Moixeró · near Bagà"
     },
     {
      "id": "park-07",
@@ -485,11 +485,16 @@
     },
     {
      "id": "the_bat-03",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "bat wings",
+     "queries": [
+      "bat flying",
+      "bat close",
+      "bat hanging",
+      "bats flying night",
+      "mountain forest"
+     ],
      "dur": 5.56,
-     "source": "commons:File:Eptesicus nilssonii hibernating.JPG",
-     "focus_y": 0.4,
      "overlay": {
       "template": "ocean-fact",
       "cue": "It weighs only eight to sixteen grams",
@@ -527,9 +532,9 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": "rest",
-     "source": "commons:File:Eptesicus nilssonii - Finnish Museum of Natural History - DSC04580.JPG",
+     "source": "commons:File:Eptesicus nilssonii (wing) - Finnish Museum of Natural History - DSC04581.JPG",
      "focus_y": 0.5,
-     "caption": "Northern bat · museum specimen, Finnish Museum of Natural History"
+     "caption": "Northern bat wing · museum specimen, Finnish Museum of Natural History"
     }
    ]
   },
@@ -722,17 +727,11 @@
     },
     {
      "id": "midnight_sun-05",
-     "type": "stock",
-     "query": "bat flying",
-     "queries": [
-      "midnight sun",
-      "lapland summer night",
-      "sunset lake forest",
-      "arctic summer",
-      "bats flying night",
-      "mountain forest"
-     ],
-     "dur": 5.13
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 5.13,
+     "source": "commons:File:Midnight clouds from Oratunturi in Sodankylä, Lapland, Finland, 2019 June.jpg",
+     "caption": "Lapland · a June night"
     },
     {
      "id": "midnight_sun-06",
