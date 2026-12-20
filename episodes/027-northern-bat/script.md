@@ -91,3 +91,9 @@
 - **Швеция**: в тексте — данные Rydell et al. 2020 (дорожный трансект). Не путать с работой Rydell 2017 о церквях (ушан, −38 % колоний) — в текст не вошла.
 - **Нетопырь Натузиуса**: ≥ 2486 км по прямой (Phys.org; журнал *Mammalia*).
 - Произношение (Andrew, en-US): Cadí-Moixeró, Vulturó, Bagà, Granollers, Carles Flaquer, Eptesicus nilssonii, Nathusius, Vologda, Bechstein — проверить по `asr-diff.md`.
+
+## Картинки в сборке (Claude Code, 2026-12-20)
+- Загружено unlisted: https://youtu.be/d0YA8KqR2r8 (сборка 50688389300, 8:19). Подробности — `docs/HANDOFF.md`.
+- Реконструкции: Пиренеи в ледниковый период (ice_age-02), летучая мышь над озером под полуночным солнцем (midnight_sun-03) — $0.91.
+- Фото двухцветного кожана на Commons не нашлось — в сцене second_northerner пейзажи, в подписи «no photo here».
+- Настоящих съёмок летучих мышей на Pixabay почти нет (одна спящая, pix:382639); остальное — фото Commons и пейзажи.
