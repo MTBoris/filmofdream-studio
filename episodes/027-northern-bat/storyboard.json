@@ -580,7 +580,7 @@
       "template": "ocean-map",
       "cue": "It lives across northern Eurasia",
       "data": {
-       "title": "Northern bat · where it lives (simplified)",
+       "title": "Where the northern bat lives",
        "center": [
         58.0,
         35.0
@@ -632,7 +632,7 @@
          "size": 18
         }
        ],
-       "note": "it reaches east to northern Japan"
+       "note": "simplified · it reaches east to northern Japan"
       }
      },
      "pick": "pix:35260"
@@ -1024,7 +1024,7 @@
       "template": "ocean-map",
       "cue": "And a tiny bat called Nathusius' pipistrelle",
       "data": {
-       "title": "Nathusius' pipistrelle · record flight",
+       "title": "Nathusius' pipistrelle · record",
        "center": [
         52.5,
         22.0
@@ -1597,16 +1597,11 @@
    "shots": [
     {
      "id": "next-01",
-     "type": "stock",
-     "query": "microscope",
-     "queries": [
-      "laboratory dna",
-      "bat flying",
-      "pyrenees mountains",
-      "bats flying night",
-      "mountain forest"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.87,
+     "source": "commons:File:Naturalis Biodiversity Center - RMNH.MAM.11001.a pal - Eptesicus nilssonii - skull.jpeg",
+     "focus_y": 0.5,
      "overlay": {
       "template": "lower-third",
       "cue": "The scientists are studying the bat's body and its genes",
@@ -1614,8 +1609,7 @@
        "text": "Morphology and DNA",
        "sub": "a scientific paper is in preparation"
       }
-     },
-     "pick": "pix:5456"
+     }
     },
     {
      "id": "next-02",
@@ -1683,8 +1677,8 @@
       "template": "title-card",
       "cue": "The honest answer is",
       "data": {
-       "title": "Traveller · hidden family · Ice Age survivor?",
-       "subtitle": "the answer is not known yet"
+       "title": "No answer yet",
+       "subtitle": "a traveller · a hidden family · an Ice Age survivor?"
       }
      },
      "pick": "pix:35366"
