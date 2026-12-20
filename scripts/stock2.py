@@ -522,6 +522,29 @@ TOPIC_PROFILES = {
              "octopus, clams, mussels, snails, worms), ROVs and research ships (no crew close), microscopes and real "
              "microscopy, onions cut open allowed; no people/faces, divers, coral reefs/tropical fish/aquariums, sharks, "
              "fishing/seafood, oil rigs, wrecks, submarines, dragons/anime/CGI, medical/virus stock; 16:9, no black bars"),
+    "bats-pyrenees": dict(   # 027 northern bat: bats flying at dusk/night, moths, Pyrenees mountains/forests, caves, Lapland midnight sun, streetlights
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "people", "person", "face", "portrait",
+                "tourist", "tourists", "hiker", "hikers", "climber", "skier", "ski", "skiing", "lift", "hand", "hands",
+                "finger", "fingers", "holding", "pet", "zoo", "cage", "traffic", "car", "cars", "truck", "highway",
+                "hotel", "resort", "flag", "church", "temple", "castle", "dead", "death", "blood", "bite", "rabies",
+                "virus", "covid", "coronavirus", "disease", "vampire", "dracula", "halloween", "horror", "scary", "spooky",
+                "witch", "ghost", "pumpkin", "batman", "superhero", "christmas", "fireworks", "concert", "party", "toy",
+                "toys", "cartoon", "3d", "animation", "render", "cgi", "ai", "illustration", "painting", "drawing",
+                "statue", "fruit bat", "flying fox", "megabat", "tropical", "palm", "palms", "beach", "desert",
+                "baseball", "cricket", "tattoo", "jewelry", "food", "eating", "hunting", "hunter", "gun"},
+        any={"bat", "bats", "flying", "flight", "wings", "moth", "moths", "insect", "insects", "night", "dusk", "twilight",
+             "evening", "dark", "moon", "full moon", "stars", "starry", "milky way", "sky", "cave", "caves", "cavern",
+             "mountain", "mountains", "pyrenees", "alpine", "ridge", "peak", "cliff", "cliffs", "rock", "rocks", "valley",
+             "slope", "meadow", "forest", "pine", "pines", "fir", "spruce", "beech", "birch", "trees", "woods", "lake",
+             "river", "stream", "fog", "mist", "clouds", "snow", "winter", "frost", "ice", "glacier", "tundra", "arctic",
+             "lapland", "scandinavia", "norway", "sweden", "finland", "midnight sun", "sunset", "sunrise", "sun",
+             "streetlight", "street light", "street lamp", "lamp", "lantern", "light", "lights", "road", "nature",
+             "wildlife", "macro"},
+        note="Bats: bats flying at dusk/night, moths and night insects, moon/stars, Pyrenean mountains, pine/beech forests, "
+             "cliffs, caves (no people), lakes, snow and glaciers, Lapland/Scandinavian midnight sun, streetlights and an "
+             "empty road at night allowed; no people/faces/hands, vampires/Halloween/Batman, fruit bats/flying foxes, "
+             "disease/virus stock, dead animals, toys/CGI/paintings; 16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "
