@@ -64,7 +64,10 @@
   "finale-03": "pix:201489",
   "finale-05": "pix:204657",
   "finale-06": "pix:280486",
-  "finale-07": "pix:167817"
+  "finale-07": "pix:167817",
+  "video-04": "pix:233745",
+  "jeyran-03": "pix:80686",
+  "dauria-01": "pix:152740"
  },
  "scenes": {
   "hook": {
@@ -525,9 +528,9 @@
   },
   "tuva-03": {
    "type": "external-image",
-   "source": "commons:File:Uvs Lake, Landsat 7 2002.jpg",
+   "source": "commons:File:Uvs Nuur drainage basin.jpg",
    "motion": "push-in",
-   "caption": "Uvs Nuur from space · Landsat 7, 2002"
+   "caption": "Uvs Nuur basin · relief map, NASA"
   },
   "tuva-04": {
    "type": "external-image",
@@ -549,13 +552,6 @@
    "caption": "Mongun-Taiga landscape",
    "focus_y": 0.3
   },
-  "video-04": {
-   "type": "external-image",
-   "source": "commons:File:Скалы Эрзинского кожууна.jpg",
-   "motion": "push-in",
-   "caption": "Tuva · Erzin district",
-   "asset_id": "commons-erzin-rocks"
-  },
   "video-06": {
    "type": "external-image",
    "source": "commons:File:Young Gazella subgutturosa in Djeyran ecological centre 1.jpg",
@@ -567,12 +563,6 @@
    "source": "commons:File:Gazella subgutturosa subgutturosa - Karlsruhe Zoo 01.jpg",
    "motion": "push-in",
    "focus_y": 0.4
-  },
-  "jeyran-03": {
-   "type": "external-image",
-   "source": "commons:File:Gazella subgutturosa 2018.jpg",
-   "motion": "push-in",
-   "caption": "goitered gazelle · male"
   },
   "jeyran-04": {
    "type": "external-image",
@@ -607,9 +597,9 @@
   },
   "cousin-01": {
    "type": "external-image",
-   "source": "commons:File:Procapra gutturosa 357203968.jpg",
+   "source": "commons:File:Procapra gutturosa 381343709.jpg",
    "motion": "push-in",
-   "caption": "Mongolian gazelle (dzeren)"
+   "caption": "Mongolian gazelles (dzeren)"
   },
   "cousin-02": {
    "type": "external-image",
@@ -622,13 +612,6 @@
    "source": "commons:File:Procapra gutturosa 381342375.jpg",
    "motion": "push-in",
    "caption": "Mongolian gazelles running"
-  },
-  "dauria-01": {
-   "type": "external-image",
-   "source": "nasa:PIA03701",
-   "motion": "push-in",
-   "caption": "Torey Lakes, Dauria · NASA Terra satellite",
-   "focus_y": 0.5
   },
   "dauria-02": {
    "type": "external-image",
@@ -646,7 +629,7 @@
   },
   "return-01": {
    "type": "external-image",
-   "source": "commons:File:Procapra gutturosa 343076991.jpg",
+   "source": "commons:File:Procapra gutturosa 343076992.jpg",
    "motion": "push-in",
    "caption": "Mongolian gazelle in winter"
   },
