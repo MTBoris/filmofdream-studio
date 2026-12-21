@@ -1,0 +1,1523 @@
+{
+ "version": 2,
+ "stock_profile": "gazelles-steppe",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 27.33,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "mountains snow steppe",
+     "queries": [
+      "altai mountains",
+      "steppe winter",
+      "mongolia mountains",
+      "dry grass wind",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.83,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "wildlife officials in southern Siberia",
+      "data": {
+       "text": "Tuva · southern Siberia",
+       "sub": "December 2026"
+      }
+     }
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "altai mountains",
+     "queries": [
+      "mountains snow steppe",
+      "steppe winter",
+      "mongolia mountains",
+      "dry grass wind",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.83
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "steppe winter",
+     "queries": [
+      "mountains snow steppe",
+      "altai mountains",
+      "mongolia mountains",
+      "dry grass wind",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.83
+    },
+    {
+     "id": "hook-04",
+     "type": "stock",
+     "query": "mongolia mountains",
+     "queries": [
+      "mountains snow steppe",
+      "altai mountains",
+      "steppe winter",
+      "dry grass wind",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 24.73,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "gazelle",
+     "queries": [
+      "steppe",
+      "siberia winter",
+      "mountains snow",
+      "mongolia steppe"
+     ],
+     "dur": 6.18,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "They were gazelles",
+      "data": {
+       "text": "A herd of gazelles",
+       "sub": "never recorded in Tuva before"
+      }
+     }
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "steppe",
+     "queries": [
+      "gazelle",
+      "siberia winter",
+      "mountains snow",
+      "mongolia steppe"
+     ],
+     "dur": 6.18
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "siberia winter",
+     "queries": [
+      "gazelle",
+      "steppe",
+      "mountains snow",
+      "mongolia steppe"
+     ],
+     "dur": 6.18
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "mountains snow",
+     "queries": [
+      "gazelle",
+      "steppe",
+      "siberia winter",
+      "mongolia steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "tuva",
+   "duration": 36.75,
+   "shots": [
+    {
+     "id": "tuva-01",
+     "type": "stock",
+     "query": "mongolia steppe",
+     "queries": [
+      "altai mountains",
+      "sand dunes steppe",
+      "salt lake steppe",
+      "glacier mountains",
+      "snow leopard",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 4.39
+    },
+    {
+     "id": "tuva-02",
+     "type": "stock",
+     "query": "altai mountains",
+     "queries": [
+      "mongolia steppe",
+      "sand dunes steppe",
+      "salt lake steppe",
+      "glacier mountains",
+      "snow leopard",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 6.21,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "right on the border with Mongolia",
+      "data": {
+       "title": "Tuva",
+       "center": [
+        49.5,
+        98.0
+       ],
+       "span_km": 2200,
+       "borders": true,
+       "points": [
+        {
+         "lat": 51.72,
+         "lon": 94.45,
+         "label": "Kyzyl"
+        },
+        {
+         "lat": 50.33,
+         "lon": 92.75,
+         "label": "Uvs Nuur"
+        },
+        {
+         "lat": 47.92,
+         "lon": 106.92,
+         "label": "Ulaanbaatar"
+        }
+       ],
+       "areas": [
+        {
+         "lat": 52.4,
+         "lon": 93.5,
+         "label": "TUVA · RUSSIA",
+         "size": 20
+        },
+        {
+         "lat": 46.6,
+         "lon": 101.0,
+         "label": "MONGOLIA",
+         "size": 22
+        }
+       ],
+       "note": "positions approximate"
+      }
+     }
+    },
+    {
+     "id": "tuva-03",
+     "type": "stock",
+     "query": "sand dunes steppe",
+     "queries": [
+      "mongolia steppe",
+      "altai mountains",
+      "salt lake steppe",
+      "glacier mountains",
+      "snow leopard",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 6.21
+    },
+    {
+     "id": "tuva-04",
+     "type": "stock",
+     "query": "salt lake steppe",
+     "queries": [
+      "mongolia steppe",
+      "altai mountains",
+      "sand dunes steppe",
+      "glacier mountains",
+      "snow leopard",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 6.21
+    },
+    {
+     "id": "tuva-05",
+     "type": "stock",
+     "query": "glacier mountains",
+     "queries": [
+      "mongolia steppe",
+      "altai mountains",
+      "sand dunes steppe",
+      "salt lake steppe",
+      "snow leopard",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 6.87,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "it became a UNESCO World Heritage Site",
+      "data": {
+       "text": "Uvs Nuur Basin",
+       "sub": "UNESCO World Heritage Site · 2003"
+      }
+     }
+    },
+    {
+     "id": "tuva-06",
+     "type": "stock",
+     "query": "snow leopard",
+     "queries": [
+      "mongolia steppe",
+      "altai mountains",
+      "sand dunes steppe",
+      "salt lake steppe",
+      "glacier mountains",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "mountain",
+   "duration": 16.88,
+   "shots": [
+    {
+     "id": "mountain-01",
+     "type": "stock",
+     "query": "altai mountains snow",
+     "queries": [
+      "mountain peak snow",
+      "mountain glacier",
+      "mountains steppe",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.63
+    },
+    {
+     "id": "mountain-02",
+     "type": "stock",
+     "query": "mountain peak snow",
+     "queries": [
+      "altai mountains snow",
+      "mountain glacier",
+      "mountains steppe",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.63
+    },
+    {
+     "id": "mountain-03",
+     "type": "stock",
+     "query": "mountain glacier",
+     "queries": [
+      "altai mountains snow",
+      "mountain peak snow",
+      "mountains steppe",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Its highest point rises",
+      "data": {
+       "value": "3,970",
+       "unit": "m",
+       "label": "Mongun-Taiga",
+       "note": "“Silver Mountain” in Tuvan",
+       "group": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "video",
+   "duration": 40.73,
+   "shots": [
+    {
+     "id": "video-01",
+     "type": "stock",
+     "query": "steppe winter",
+     "queries": [
+      "mountains steppe",
+      "dry grass",
+      "mountain valley",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.79,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "On the twelfth of December",
+      "data": {
+       "text": "Published 12 December 2026",
+       "sub": "Tuva State Hunting Supervision Committee"
+      }
+     }
+    },
+    {
+     "id": "video-02",
+     "type": "stock",
+     "query": "mountains steppe",
+     "queries": [
+      "steppe winter",
+      "dry grass",
+      "mountain valley",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.79
+    },
+    {
+     "id": "video-03",
+     "type": "stock",
+     "query": "dry grass",
+     "queries": [
+      "steppe winter",
+      "mountains steppe",
+      "mountain valley",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.79,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Nothing like this, he said",
+      "data": {
+       "text": "“Nothing like this has ever happened in Tuva”",
+       "sub": "Artysh Salchak, head of the committee"
+      }
+     }
+    },
+    {
+     "id": "video-04",
+     "type": "stock",
+     "query": "mountain valley",
+     "queries": [
+      "steppe winter",
+      "mountains steppe",
+      "dry grass",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.79
+    },
+    {
+     "id": "video-05",
+     "type": "stock",
+     "query": "steppe winter",
+     "queries": [
+      "mountains steppe",
+      "dry grass",
+      "mountain valley",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.79
+    },
+    {
+     "id": "video-06",
+     "type": "stock",
+     "query": "mountains steppe",
+     "queries": [
+      "steppe winter",
+      "dry grass",
+      "mountain valley",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "jeyran",
+   "duration": 25.02,
+   "shots": [
+    {
+     "id": "jeyran-01",
+     "type": "stock",
+     "query": "gazelle",
+     "queries": [
+      "steppe",
+      "desert",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.25,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the jeyran is called the goitered gazelle",
+      "data": {
+       "text": "Goitered gazelle · Gazella subgutturosa",
+       "sub": "photo of the species, not the Tuva herd"
+      }
+     }
+    },
+    {
+     "id": "jeyran-02",
+     "type": "stock",
+     "query": "steppe",
+     "queries": [
+      "gazelle",
+      "desert",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.26
+    },
+    {
+     "id": "jeyran-03",
+     "type": "stock",
+     "query": "desert",
+     "queries": [
+      "gazelle",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.25
+    },
+    {
+     "id": "jeyran-04",
+     "type": "stock",
+     "query": "gazelle",
+     "queries": [
+      "steppe",
+      "desert",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "body",
+   "duration": 19.77,
+   "shots": [
+    {
+     "id": "body-01",
+     "type": "stock",
+     "query": "gazelle",
+     "queries": [
+      "desert",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.59,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "A grown male weighs",
+      "data": {
+       "value": "20–43",
+       "unit": "kg",
+       "label": "adult male",
+       "note": "horns: males only, as a rule"
+      }
+     }
+    },
+    {
+     "id": "body-02",
+     "type": "stock",
+     "query": "desert",
+     "queries": [
+      "gazelle",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.59
+    },
+    {
+     "id": "body-03",
+     "type": "stock",
+     "query": "steppe",
+     "queries": [
+      "gazelle",
+      "desert",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "desert",
+   "duration": 38.71,
+   "shots": [
+    {
+     "id": "desert-01",
+     "type": "stock",
+     "query": "desert",
+     "queries": [
+      "sand dunes",
+      "gravel desert",
+      "semi desert",
+      "gobi desert",
+      "dry plain",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.82
+    },
+    {
+     "id": "desert-02",
+     "type": "stock",
+     "query": "sand dunes",
+     "queries": [
+      "desert",
+      "gravel desert",
+      "semi desert",
+      "gobi desert",
+      "dry plain",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.58,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "from Turkey and the Caucasus",
+      "data": {
+       "text": "From Turkey to Mongolia",
+       "sub": "deserts and semi-deserts of Asia"
+      }
+     }
+    },
+    {
+     "id": "desert-03",
+     "type": "stock",
+     "query": "gravel desert",
+     "queries": [
+      "desert",
+      "sand dunes",
+      "semi desert",
+      "gobi desert",
+      "dry plain",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.58
+    },
+    {
+     "id": "desert-04",
+     "type": "stock",
+     "query": "semi desert",
+     "queries": [
+      "desert",
+      "sand dunes",
+      "gravel desert",
+      "gobi desert",
+      "dry plain",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.58
+    },
+    {
+     "id": "desert-05",
+     "type": "stock",
+     "query": "gobi desert",
+     "queries": [
+      "desert",
+      "sand dunes",
+      "gravel desert",
+      "semi desert",
+      "dry plain",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.58,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the jeyran is listed as Vulnerable",
+      "data": {
+       "text": "Vulnerable",
+       "sub": "IUCN Red List"
+      }
+     }
+    },
+    {
+     "id": "desert-06",
+     "type": "stock",
+     "query": "dry plain",
+     "queries": [
+      "desert",
+      "sand dunes",
+      "gravel desert",
+      "semi desert",
+      "gobi desert",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "mongolia",
+   "duration": 36.94,
+   "shots": [
+    {
+     "id": "mongolia-01",
+     "type": "stock",
+     "query": "gobi desert",
+     "queries": [
+      "mongolia steppe",
+      "railway steppe",
+      "steppe summer",
+      "desert mountains",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 5.28
+    },
+    {
+     "id": "mongolia-02",
+     "type": "stock",
+     "query": "mongolia steppe",
+     "queries": [
+      "gobi desert",
+      "railway steppe",
+      "steppe summer",
+      "desert mountains",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 5.28
+    },
+    {
+     "id": "mongolia-03",
+     "type": "stock",
+     "query": "railway steppe",
+     "queries": [
+      "gobi desert",
+      "mongolia steppe",
+      "steppe summer",
+      "desert mountains",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 5.28
+    },
+    {
+     "id": "mongolia-04",
+     "type": "stock",
+     "query": "steppe summer",
+     "queries": [
+      "gobi desert",
+      "mongolia steppe",
+      "railway steppe",
+      "desert mountains",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 5.28
+    },
+    {
+     "id": "mongolia-05",
+     "type": "stock",
+     "query": "desert mountains",
+     "queries": [
+      "gobi desert",
+      "mongolia steppe",
+      "railway steppe",
+      "steppe summer",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 5.28,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "about two hundred and thirty kilometers",
+      "data": {
+       "value": 230,
+       "unit": "km",
+       "label": "Altan's route · every year",
+       "note": "WCS Mongolia · GPS collar"
+      }
+     }
+    },
+    {
+     "id": "mongolia-06",
+     "type": "stock",
+     "query": "gobi desert",
+     "queries": [
+      "mongolia steppe",
+      "railway steppe",
+      "steppe summer",
+      "desert mountains",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 5.28
+    },
+    {
+     "id": "mongolia-07",
+     "type": "stock",
+     "query": "mongolia steppe",
+     "queries": [
+      "gobi desert",
+      "railway steppe",
+      "steppe summer",
+      "desert mountains",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "cousin",
+   "duration": 27.23,
+   "shots": [
+    {
+     "id": "cousin-01",
+     "type": "stock",
+     "query": "mongolia steppe",
+     "queries": [
+      "steppe grassland",
+      "antelope herd",
+      "steppe winter",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 6.81
+    },
+    {
+     "id": "cousin-02",
+     "type": "stock",
+     "query": "steppe grassland",
+     "queries": [
+      "mongolia steppe",
+      "antelope herd",
+      "steppe winter",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 6.81,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "There are about one and a half million",
+      "data": {
+       "value": "≈ 1.5",
+       "unit": "million",
+       "label": "Mongolian gazelles"
+      }
+     }
+    },
+    {
+     "id": "cousin-03",
+     "type": "stock",
+     "query": "antelope herd",
+     "queries": [
+      "mongolia steppe",
+      "steppe grassland",
+      "steppe winter",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": 6.81,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "a single herd of about",
+      "data": {
+       "value": "250,000",
+       "label": "one herd · Mongolia, 2007"
+      }
+     }
+    },
+    {
+     "id": "cousin-04",
+     "type": "stock",
+     "query": "steppe winter",
+     "queries": [
+      "mongolia steppe",
+      "steppe grassland",
+      "antelope herd",
+      "steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "dauria",
+   "duration": 22.46,
+   "shots": [
+    {
+     "id": "dauria-01",
+     "type": "stock",
+     "query": "steppe lake",
+     "queries": [
+      "steppe",
+      "barbed wire fence",
+      "fence steppe",
+      "winter steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.62
+    },
+    {
+     "id": "dauria-02",
+     "type": "stock",
+     "query": "steppe",
+     "queries": [
+      "steppe lake",
+      "barbed wire fence",
+      "fence steppe",
+      "winter steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.62,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the Daursky nature reserve was created",
+      "data": {
+       "text": "Daursky nature reserve · 1987",
+       "sub": "Zabaikalye, on the borders of Mongolia and China"
+      }
+     }
+    },
+    {
+     "id": "dauria-03",
+     "type": "stock",
+     "query": "barbed wire fence",
+     "queries": [
+      "steppe lake",
+      "steppe",
+      "fence steppe",
+      "winter steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.62
+    },
+    {
+     "id": "dauria-04",
+     "type": "stock",
+     "query": "fence steppe",
+     "queries": [
+      "steppe lake",
+      "steppe",
+      "barbed wire fence",
+      "winter steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "return",
+   "duration": 22.79,
+   "shots": [
+    {
+     "id": "return-01",
+     "type": "stock",
+     "query": "steppe",
+     "queries": [
+      "grassland",
+      "steppe winter",
+      "snow plain",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.7
+    },
+    {
+     "id": "return-02",
+     "type": "stock",
+     "query": "grassland",
+     "queries": [
+      "steppe",
+      "steppe winter",
+      "snow plain",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.7,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "By twenty twenty, their range",
+      "data": {
+       "value": "29,700",
+       "unit": "km²",
+       "label": "Mongolian gazelle range in Russia · 2020",
+       "note": "260 km² in 1998"
+      }
+     }
+    },
+    {
+     "id": "return-03",
+     "type": "stock",
+     "query": "steppe winter",
+     "queries": [
+      "steppe",
+      "grassland",
+      "snow plain",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.7
+    },
+    {
+     "id": "return-04",
+     "type": "stock",
+     "query": "snow plain",
+     "queries": [
+      "steppe",
+      "grassland",
+      "steppe winter",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "why",
+   "duration": 31.41,
+   "shots": [
+    {
+     "id": "why-01",
+     "type": "stock",
+     "query": "drought",
+     "queries": [
+      "dry cracked ground",
+      "dry steppe",
+      "dry grass",
+      "sheep herd steppe",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.28
+    },
+    {
+     "id": "why-02",
+     "type": "stock",
+     "query": "dry cracked ground",
+     "queries": [
+      "drought",
+      "dry steppe",
+      "dry grass",
+      "sheep herd steppe",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.28
+    },
+    {
+     "id": "why-03",
+     "type": "stock",
+     "query": "dry steppe",
+     "queries": [
+      "drought",
+      "dry cracked ground",
+      "dry grass",
+      "sheep herd steppe",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.28,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "The number of livestock rose",
+      "data": {
+       "value": "30 → 71",
+       "unit": "million",
+       "label": "livestock in Mongolia",
+       "note": "2000 → 2019 · Kirilyuk 2021"
+      }
+     }
+    },
+    {
+     "id": "why-04",
+     "type": "stock",
+     "query": "dry grass",
+     "queries": [
+      "drought",
+      "dry cracked ground",
+      "dry steppe",
+      "sheep herd steppe",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.28
+    },
+    {
+     "id": "why-05",
+     "type": "stock",
+     "query": "sheep herd steppe",
+     "queries": [
+      "drought",
+      "dry cracked ground",
+      "dry steppe",
+      "dry grass",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "first_guest",
+   "duration": 35.09,
+   "shots": [
+    {
+     "id": "first_guest-01",
+     "type": "stock",
+     "query": "railway steppe",
+     "queries": [
+      "steppe winter",
+      "snow steppe",
+      "frost grass",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.07
+    },
+    {
+     "id": "first_guest-02",
+     "type": "stock",
+     "query": "steppe winter",
+     "queries": [
+      "railway steppe",
+      "snow steppe",
+      "frost grass",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.58,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "near the small border station of Solovyevsk",
+      "data": {
+       "title": "The first jeyran · 2020",
+       "center": [
+        49.0,
+        108.0
+       ],
+       "span_km": 2400,
+       "borders": true,
+       "points": [
+        {
+         "lat": 49.93,
+         "lon": 112.87,
+         "label": "Solovyevsk"
+        },
+        {
+         "lat": 47.92,
+         "lon": 106.92,
+         "label": "Ulaanbaatar"
+        },
+        {
+         "lat": 50.27,
+         "lon": 90.12,
+         "label": "Mongun-Taiga"
+        }
+       ],
+       "areas": [
+        {
+         "lat": 46.5,
+         "lon": 103.0,
+         "label": "MONGOLIA",
+         "size": 22
+        },
+        {
+         "lat": 52.8,
+         "lon": 110.0,
+         "label": "RUSSIA",
+         "size": 20
+        }
+       ],
+       "note": "positions approximate"
+      }
+     }
+    },
+    {
+     "id": "first_guest-03",
+     "type": "stock",
+     "query": "snow steppe",
+     "queries": [
+      "railway steppe",
+      "steppe winter",
+      "frost grass",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 5.58
+    },
+    {
+     "id": "first_guest-04",
+     "type": "stock",
+     "query": "frost grass",
+     "queries": [
+      "railway steppe",
+      "steppe winter",
+      "snow steppe",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.29,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "It was about five hundred and forty kilometers",
+      "data": {
+       "value": "≈ 540",
+       "unit": "km",
+       "label": "from the edge of the species' range",
+       "note": "adult male · 11 January 2020"
+      }
+     }
+    },
+    {
+     "id": "first_guest-05",
+     "type": "stock",
+     "query": "railway steppe",
+     "queries": [
+      "steppe winter",
+      "snow steppe",
+      "frost grass",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.29
+    },
+    {
+     "id": "first_guest-06",
+     "type": "stock",
+     "query": "steppe winter",
+     "queries": [
+      "railway steppe",
+      "snow steppe",
+      "frost grass",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "now",
+   "duration": 21.73,
+   "shots": [
+    {
+     "id": "now-01",
+     "type": "stock",
+     "query": "steppe winter",
+     "queries": [
+      "mountains snow",
+      "steppe sunset",
+      "steppe",
+      "mongolia steppe"
+     ],
+     "dur": 5.43
+    },
+    {
+     "id": "now-02",
+     "type": "stock",
+     "query": "mountains snow",
+     "queries": [
+      "steppe winter",
+      "steppe sunset",
+      "steppe",
+      "mongolia steppe"
+     ],
+     "dur": 5.43,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Biologist Alexander Kuksin",
+      "data": {
+       "text": "Alexander Kuksin, biologist",
+       "sub": "“a whole herd is exceptional”"
+      }
+     }
+    },
+    {
+     "id": "now-03",
+     "type": "stock",
+     "query": "steppe sunset",
+     "queries": [
+      "steppe winter",
+      "mountains snow",
+      "steppe",
+      "mongolia steppe"
+     ],
+     "dur": 5.43
+    },
+    {
+     "id": "now-04",
+     "type": "stock",
+     "query": "steppe winter",
+     "queries": [
+      "mountains snow",
+      "steppe sunset",
+      "steppe",
+      "mongolia steppe"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "snow",
+   "duration": 29.69,
+   "shots": [
+    {
+     "id": "snow-01",
+     "type": "stock",
+     "query": "snow steppe wind",
+     "queries": [
+      "blizzard",
+      "wolf snow",
+      "snow drift wind",
+      "winter mountains",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 4.15
+    },
+    {
+     "id": "snow-02",
+     "type": "stock",
+     "query": "blizzard",
+     "queries": [
+      "snow steppe wind",
+      "wolf snow",
+      "snow drift wind",
+      "winter mountains",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.38,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Snow only ten to fifteen centimeters deep",
+      "data": {
+       "value": "10–15",
+       "unit": "cm",
+       "label": "of snow limits the jeyran's range"
+      }
+     }
+    },
+    {
+     "id": "snow-03",
+     "type": "stock",
+     "query": "wolf snow",
+     "queries": [
+      "snow steppe wind",
+      "blizzard",
+      "snow drift wind",
+      "winter mountains",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.38
+    },
+    {
+     "id": "snow-04",
+     "type": "stock",
+     "query": "snow drift wind",
+     "queries": [
+      "snow steppe wind",
+      "blizzard",
+      "wolf snow",
+      "winter mountains",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.38
+    },
+    {
+     "id": "snow-05",
+     "type": "stock",
+     "query": "winter mountains",
+     "queries": [
+      "snow steppe wind",
+      "blizzard",
+      "wolf snow",
+      "snow drift wind",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 48.9,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "steppe sunset",
+     "queries": [
+      "mountains sunrise",
+      "mongolia landscape",
+      "steppe winter sunset",
+      "snow mountains dusk",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.99,
+     "overlay": {
+      "template": "title-card",
+      "cue": "Most likely, they simply walked",
+      "data": {
+       "title": "They walked in",
+       "subtitle": "from Mongolia · will they stay?"
+      }
+     }
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "mountains sunrise",
+     "queries": [
+      "steppe sunset",
+      "mongolia landscape",
+      "steppe winter sunset",
+      "snow mountains dusk",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.99
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "mongolia landscape",
+     "queries": [
+      "steppe sunset",
+      "mountains sunrise",
+      "steppe winter sunset",
+      "snow mountains dusk",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.99
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "steppe winter sunset",
+     "queries": [
+      "steppe sunset",
+      "mountains sunrise",
+      "mongolia landscape",
+      "snow mountains dusk",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.99
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "snow mountains dusk",
+     "queries": [
+      "steppe sunset",
+      "mountains sunrise",
+      "mongolia landscape",
+      "steppe winter sunset",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.99
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "steppe sunset",
+     "queries": [
+      "mountains sunrise",
+      "mongolia landscape",
+      "steppe winter sunset",
+      "snow mountains dusk",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": 6.99
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "mountains sunrise",
+     "queries": [
+      "steppe sunset",
+      "mongolia landscape",
+      "steppe winter sunset",
+      "snow mountains dusk",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
+     "dur": "rest"
+    }
+   ]
+  }
+ ]
+}

@@ -131,7 +131,16 @@ def commons_check(it):
 def _commons_query(params):
     base = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
             "iiurlwidth": "2560", "iiextmetadatafilter": "License|LicenseShortName|Artist|Credit|Categories|ImageDescription"}
-    d = _json(COMMONS_API + "?" + urllib.parse.urlencode(dict(base, **params)))
+    url = COMMONS_API + "?" + urllib.parse.urlencode(dict(base, **params))
+    d = _json(url)
+    if "error" in d:   # e.g. a search backend hiccup: the answer has no "query" and looked like "0 candidates" (028)
+        print(f"   commons API error: {str(d['error'])[:300]} - retrying in 15 s", file=sys.stderr)
+        time.sleep(15)
+        d = _json(url)
+        if "error" in d:
+            print(f"   commons API error again: {str(d['error'])[:300]}", file=sys.stderr)
+    if d.get("warnings"):
+        print(f"   commons API warnings: {str(d['warnings'])[:300]}", file=sys.stderr)
     return list((d.get("query") or {}).get("pages", {}).values())
 
 
