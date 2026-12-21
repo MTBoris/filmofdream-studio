@@ -2,48 +2,674 @@
  "_comment": "Scene plan for sb_plan.py, episode 028 (goitered gazelles / jeyrans recorded in Tuva for the first time, Dec 2026). English overlays. The Tuva animals themselves are not shown (the resident's video is not free): only Commons photos of the species, labelled as such, and one reconstruction.",
  "stock_profile": "gazelles-steppe",
  "max_shot": 7.0,
- "fallback": ["steppe", "mongolia steppe", "mountains snow"],
- "picks": {},
- "scenes": {
-  "hook": {"queries": ["mountains snow steppe", "altai mountains", "steppe winter", "mongolia mountains", "dry grass wind"],
-   "overlays": [{"template": "lower-third", "cue": "wildlife officials in southern Siberia", "data": {"text": "Tuva · southern Siberia", "sub": "December 2026"}}]},
-  "hook_question": {"queries": ["gazelle", "steppe", "siberia winter", "mountains snow"],
-   "overlays": [{"template": "lower-third", "cue": "They were gazelles", "data": {"text": "A herd of gazelles", "sub": "never recorded in Tuva before"}}]},
-  "tuva": {"queries": ["mongolia steppe", "altai mountains", "sand dunes steppe", "salt lake steppe", "glacier mountains", "snow leopard"],
-   "overlays": [{"template": "ocean-map", "cue": "right on the border with Mongolia", "data": {"title": "Tuva", "center": [49.5, 98.0], "span_km": 2200, "borders": true, "points": [{"lat": 51.72, "lon": 94.45, "label": "Kyzyl"}, {"lat": 50.33, "lon": 92.75, "label": "Uvs Nuur"}, {"lat": 47.92, "lon": 106.92, "label": "Ulaanbaatar"}], "areas": [{"lat": 52.4, "lon": 93.5, "label": "TUVA · RUSSIA", "size": 20}, {"lat": 46.6, "lon": 101.0, "label": "MONGOLIA", "size": 22}], "note": "positions approximate"}},
-                {"template": "lower-third", "cue": "it became a UNESCO World Heritage Site", "data": {"text": "Uvs Nuur Basin", "sub": "UNESCO World Heritage Site · 2003"}}]},
-  "mountain": {"queries": ["altai mountains snow", "mountain peak snow", "mountain glacier", "mountains steppe"],
-   "overlays": [{"template": "ocean-fact", "cue": "Its highest point rises", "data": {"value": "3,970", "unit": "m", "label": "Mongun-Taiga", "note": "“Silver Mountain” in Tuvan", "group": false}}]},
-  "video": {"queries": ["steppe winter", "mountains steppe", "dry grass", "mountain valley"],
-   "overlays": [{"template": "lower-third", "cue": "On the twelfth of December", "data": {"text": "Published 12 December 2026", "sub": "Tuva State Hunting Supervision Committee"}},
-                {"template": "lower-third", "cue": "Nothing like this, he said", "data": {"text": "“Nothing like this has ever happened in Tuva”", "sub": "Artysh Salchak, head of the committee"}}]},
-  "jeyran": {"queries": ["gazelle", "steppe", "desert"],
-   "overlays": [{"template": "lower-third", "cue": "the jeyran is called the goitered gazelle", "data": {"text": "Goitered gazelle · Gazella subgutturosa", "sub": "photo of the species, not the Tuva herd"}}]},
-  "body": {"queries": ["gazelle", "desert", "steppe"],
-   "overlays": [{"template": "ocean-fact", "cue": "A grown male weighs", "data": {"value": "20–43", "unit": "kg", "label": "adult male", "note": "horns: males only, as a rule"}}]},
-  "desert": {"queries": ["desert", "sand dunes", "gravel desert", "semi desert", "gobi desert", "dry plain"],
-   "overlays": [{"template": "lower-third", "cue": "from Turkey and the Caucasus", "data": {"text": "From Turkey to Mongolia", "sub": "deserts and semi-deserts of Asia"}},
-                {"template": "lower-third", "cue": "the jeyran is listed as Vulnerable", "data": {"text": "Vulnerable", "sub": "IUCN Red List"}}]},
-  "mongolia": {"queries": ["gobi desert", "mongolia steppe", "railway steppe", "steppe summer", "desert mountains"],
-   "overlays": [{"template": "ocean-fact", "cue": "about two hundred and thirty kilometers", "data": {"value": 230, "unit": "km", "label": "Altan's route · every year", "note": "WCS Mongolia · GPS collar"}}]},
-  "cousin": {"queries": ["mongolia steppe", "steppe grassland", "antelope herd", "steppe winter"],
-   "overlays": [{"template": "ocean-fact", "cue": "There are about one and a half million", "data": {"value": "≈ 1.5", "unit": "million", "label": "Mongolian gazelles"}},
-                {"template": "ocean-fact", "cue": "a single herd of about", "data": {"value": "250,000", "label": "one herd · Mongolia, 2007"}}]},
-  "dauria": {"queries": ["steppe lake", "steppe", "barbed wire fence", "fence steppe", "winter steppe"],
-   "overlays": [{"template": "lower-third", "cue": "the Daursky nature reserve was created", "data": {"text": "Daursky nature reserve · 1987", "sub": "Zabaikalye, on the borders of Mongolia and China"}}]},
-  "return": {"queries": ["steppe", "grassland", "steppe winter", "snow plain"],
-   "overlays": [{"template": "ocean-fact", "cue": "By twenty twenty, their range", "data": {"value": "29,700", "unit": "km²", "label": "Mongolian gazelle range in Russia · 2020", "note": "260 km² in 1998"}}]},
-  "why": {"queries": ["drought", "dry cracked ground", "dry steppe", "dry grass", "sheep herd steppe"],
-   "overlays": [{"template": "ocean-fact", "cue": "The number of livestock rose", "data": {"value": "30 → 71", "unit": "million", "label": "livestock in Mongolia", "note": "2000 → 2019 · Kirilyuk 2021"}}]},
-  "first_guest": {"queries": ["railway steppe", "steppe winter", "snow steppe", "frost grass"],
-   "overlays": [{"template": "ocean-map", "cue": "near the small border station of Solovyevsk", "data": {"title": "The first jeyran · 2020", "center": [49.0, 108.0], "span_km": 2400, "borders": true, "points": [{"lat": 49.93, "lon": 112.87, "label": "Solovyevsk"}, {"lat": 47.92, "lon": 106.92, "label": "Ulaanbaatar"}, {"lat": 50.27, "lon": 90.12, "label": "Mongun-Taiga"}], "areas": [{"lat": 46.5, "lon": 103.0, "label": "MONGOLIA", "size": 22}, {"lat": 52.8, "lon": 110.0, "label": "RUSSIA", "size": 20}], "note": "positions approximate"}},
-                   {"template": "ocean-fact", "cue": "It was about five hundred and forty kilometers", "data": {"value": "≈ 540", "unit": "km", "label": "from the edge of the species' range", "note": "adult male · 11 January 2020"}}]},
-  "now": {"queries": ["steppe winter", "mountains snow", "steppe sunset"],
-   "overlays": [{"template": "lower-third", "cue": "Biologist Alexander Kuksin", "data": {"text": "Alexander Kuksin, biologist", "sub": "“a whole herd is exceptional”"}}]},
-  "snow": {"queries": ["snow steppe wind", "blizzard", "wolf snow", "snow drift wind", "winter mountains"],
-   "overlays": [{"template": "ocean-fact", "cue": "Snow only ten to fifteen centimeters deep", "data": {"value": "10–15", "unit": "cm", "label": "of snow limits the jeyran's range"}}]},
-  "finale": {"queries": ["steppe sunset", "mountains sunrise", "mongolia landscape", "steppe winter sunset", "snow mountains dusk"],
-   "overlays": [{"template": "title-card", "cue": "Most likely, they simply walked", "data": {"title": "They walked in", "subtitle": "from Mongolia · will they stay?"}}]}
+ "fallback": [
+  "steppe",
+  "mongolia steppe",
+  "mountains snow"
+ ],
+ "picks": {
+  "hook-01": "pix:92748",
+  "hook-02": "pix:201473",
+  "hook-03": "pix:53315",
+  "hook-04": "pix:142582",
+  "hook_question-02": "pix:60438",
+  "hook_question-03": "pix:43348",
+  "hook_question-04": "pix:22512",
+  "tuva-02": "pix:90581",
+  "tuva-05": "pix:230003",
+  "mountain-02": "pix:145447",
+  "mountain-03": "pix:207309",
+  "video-01": "pix:142584",
+  "video-02": "pix:136782",
+  "video-03": "pix:171879",
+  "video-05": "pix:135122",
+  "jeyran-02": "pix:70577",
+  "desert-01": "pix:70875",
+  "desert-02": "pix:176671",
+  "desert-03": "pix:134115",
+  "desert-05": "pix:70872",
+  "desert-06": "pix:89772",
+  "mongolia-01": "pix:70576",
+  "mongolia-02": "pix:219027",
+  "mongolia-03": "pix:71494",
+  "mongolia-04": "pix:176670",
+  "mongolia-05": "pix:21130",
+  "mongolia-06": "pix:381510",
+  "mongolia-07": "pix:88562",
+  "cousin-04": "pix:168787",
+  "dauria-03": "pix:218979",
+  "return-02": "pix:201424",
+  "return-04": "pix:355521",
+  "why-01": "pix:128924",
+  "why-02": "pix:89769",
+  "why-03": "pix:78884",
+  "why-04": "pix:89771",
+  "why-05": "pix:92544",
+  "first_guest-01": "pix:109145",
+  "first_guest-02": "pix:66305",
+  "first_guest-03": "pix:66302",
+  "first_guest-04": "pix:143105",
+  "first_guest-05": "pix:56745",
+  "first_guest-06": "pix:62288",
+  "now-02": "pix:140025",
+  "now-03": "pix:157137",
+  "now-04": "pix:144966",
+  "snow-01": "pix:63281",
+  "snow-02": "pix:2362",
+  "snow-03": "pix:32082",
+  "snow-04": "pix:108482",
+  "snow-05": "pix:103396",
+  "finale-01": "pix:289855",
+  "finale-02": "pix:93914",
+  "finale-03": "pix:201489",
+  "finale-05": "pix:204657",
+  "finale-06": "pix:280486",
+  "finale-07": "pix:167817"
  },
- "shots": {}
+ "scenes": {
+  "hook": {
+   "queries": [
+    "mountains snow steppe",
+    "altai mountains",
+    "steppe winter",
+    "mongolia mountains",
+    "dry grass wind"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "wildlife officials in southern Siberia",
+     "data": {
+      "text": "Tuva · southern Siberia",
+      "sub": "December 2026"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "gazelle",
+    "steppe",
+    "siberia winter",
+    "mountains snow"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "They were gazelles",
+     "data": {
+      "text": "Gazelles in Siberia?",
+      "sub": "goitered gazelle · photo of the species, not the Tuva herd"
+     }
+    }
+   ]
+  },
+  "tuva": {
+   "queries": [
+    "mongolia steppe",
+    "altai mountains",
+    "sand dunes steppe",
+    "salt lake steppe",
+    "glacier mountains",
+    "snow leopard"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "right on the border with Mongolia",
+     "data": {
+      "title": "Tuva",
+      "center": [
+       49.5,
+       98.0
+      ],
+      "span_km": 2200,
+      "borders": true,
+      "points": [
+       {
+        "lat": 51.72,
+        "lon": 94.45,
+        "label": "Kyzyl"
+       },
+       {
+        "lat": 50.33,
+        "lon": 92.75,
+        "label": "Uvs Nuur"
+       },
+       {
+        "lat": 47.92,
+        "lon": 106.92,
+        "label": "Ulaanbaatar"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 52.4,
+        "lon": 93.5,
+        "label": "TUVA · RUSSIA",
+        "size": 20
+       },
+       {
+        "lat": 46.6,
+        "lon": 101.0,
+        "label": "MONGOLIA",
+        "size": 22
+       }
+      ],
+      "note": "positions approximate"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "it became a UNESCO World Heritage Site",
+     "data": {
+      "text": "Uvs Nuur Basin",
+      "sub": "UNESCO World Heritage Site · 2003"
+     }
+    }
+   ]
+  },
+  "mountain": {
+   "queries": [
+    "altai mountains snow",
+    "mountain peak snow",
+    "mountain glacier",
+    "mountains steppe"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Its highest point rises",
+     "data": {
+      "value": "3,970",
+      "unit": "m",
+      "label": "Mongun-Taiga",
+      "note": "“Silver Mountain” in Tuvan",
+      "group": false
+     }
+    }
+   ]
+  },
+  "video": {
+   "queries": [
+    "steppe winter",
+    "mountains steppe",
+    "dry grass",
+    "mountain valley"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "On the twelfth of December",
+     "data": {
+      "text": "Published 12 December 2026",
+      "sub": "Tuva State Hunting Supervision Committee"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Nothing like this, he said",
+     "data": {
+      "text": "“Nothing like this has ever happened in Tuva”",
+      "sub": "Artysh Salchak, head of the committee"
+     }
+    }
+   ]
+  },
+  "jeyran": {
+   "queries": [
+    "gazelle",
+    "steppe",
+    "desert"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "the jeyran is called the goitered gazelle",
+     "data": {
+      "text": "Goitered gazelle · Gazella subgutturosa",
+      "sub": "photo of the species, not the Tuva herd"
+     }
+    }
+   ]
+  },
+  "body": {
+   "queries": [
+    "gazelle",
+    "desert",
+    "steppe"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "A grown male weighs",
+     "data": {
+      "value": "20–43",
+      "unit": "kg",
+      "label": "adult male",
+      "note": "horns: males only, as a rule"
+     }
+    }
+   ]
+  },
+  "desert": {
+   "queries": [
+    "desert",
+    "sand dunes",
+    "gravel desert",
+    "semi desert",
+    "gobi desert",
+    "dry plain"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "from Turkey and the Caucasus",
+     "data": {
+      "text": "From Turkey to Mongolia",
+      "sub": "deserts and semi-deserts of Asia"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "the jeyran is listed as Vulnerable",
+     "data": {
+      "text": "Vulnerable",
+      "sub": "IUCN Red List"
+     }
+    }
+   ]
+  },
+  "mongolia": {
+   "queries": [
+    "gobi desert",
+    "mongolia steppe",
+    "railway steppe",
+    "steppe summer",
+    "desert mountains"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "about two hundred and thirty kilometers",
+     "data": {
+      "value": 230,
+      "unit": "km",
+      "label": "Altan's route · every year",
+      "note": "WCS Mongolia · GPS collar"
+     }
+    }
+   ]
+  },
+  "cousin": {
+   "queries": [
+    "mongolia steppe",
+    "steppe grassland",
+    "antelope herd",
+    "steppe winter"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "There are about one and a half million",
+     "data": {
+      "value": "≈ 1.5",
+      "unit": "million",
+      "label": "Mongolian gazelles"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "a single herd of about",
+     "data": {
+      "value": "250,000",
+      "label": "one herd · Mongolia, 2007"
+     }
+    }
+   ]
+  },
+  "dauria": {
+   "queries": [
+    "steppe lake",
+    "steppe",
+    "barbed wire fence",
+    "fence steppe",
+    "winter steppe"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "the Daursky nature reserve was created",
+     "data": {
+      "text": "Daursky nature reserve · 1987",
+      "sub": "Zabaikalye, on the borders of Mongolia and China"
+     }
+    }
+   ]
+  },
+  "return": {
+   "queries": [
+    "steppe",
+    "grassland",
+    "steppe winter",
+    "snow plain"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "By twenty twenty, their range",
+     "data": {
+      "value": "29,700",
+      "unit": "km²",
+      "label": "Mongolian gazelle range in Russia · 2020",
+      "note": "260 km² in 1998"
+     }
+    }
+   ]
+  },
+  "why": {
+   "queries": [
+    "drought",
+    "dry cracked ground",
+    "dry steppe",
+    "dry grass",
+    "sheep herd steppe"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "The number of livestock rose",
+     "data": {
+      "value": "30 → 71",
+      "unit": "million",
+      "label": "livestock in Mongolia",
+      "note": "2000 → 2019 · Kirilyuk 2021"
+     }
+    }
+   ]
+  },
+  "first_guest": {
+   "queries": [
+    "railway steppe",
+    "steppe winter",
+    "snow steppe",
+    "frost grass"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "near the small border station of Solovyevsk",
+     "data": {
+      "title": "The first jeyran · 2020",
+      "center": [
+       49.0,
+       108.0
+      ],
+      "span_km": 2400,
+      "borders": true,
+      "points": [
+       {
+        "lat": 49.93,
+        "lon": 112.87,
+        "label": "Solovyevsk"
+       },
+       {
+        "lat": 47.92,
+        "lon": 106.92,
+        "label": "Ulaanbaatar"
+       },
+       {
+        "lat": 50.27,
+        "lon": 90.12,
+        "label": "Mongun-Taiga"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 46.5,
+        "lon": 103.0,
+        "label": "MONGOLIA",
+        "size": 22
+       },
+       {
+        "lat": 52.8,
+        "lon": 110.0,
+        "label": "RUSSIA",
+        "size": 20
+       }
+      ],
+      "note": "positions approximate"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "It was about five hundred and forty kilometers",
+     "data": {
+      "value": "≈ 540",
+      "unit": "km",
+      "label": "from the edge of the species' range",
+      "note": "adult male · 11 January 2020"
+     }
+    }
+   ]
+  },
+  "now": {
+   "queries": [
+    "steppe winter",
+    "mountains snow",
+    "steppe sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Biologist Alexander Kuksin",
+     "data": {
+      "text": "Alexander Kuksin, biologist",
+      "sub": "“a whole herd is exceptional”"
+     }
+    }
+   ]
+  },
+  "snow": {
+   "queries": [
+    "snow steppe wind",
+    "blizzard",
+    "wolf snow",
+    "snow drift wind",
+    "winter mountains"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Snow only ten to fifteen centimeters deep",
+     "data": {
+      "value": "10–15",
+      "unit": "cm",
+      "label": "of snow limits the jeyran's range"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "steppe sunset",
+    "mountains sunrise",
+    "mongolia landscape",
+    "steppe winter sunset",
+    "snow mountains dusk"
+   ],
+   "overlays": [
+    {
+     "template": "title-card",
+     "cue": "Most likely, they simply walked",
+     "data": {
+      "title": "They walked in",
+      "subtitle": "from Mongolia · will they stay?"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook_question-01": {
+   "type": "external-image",
+   "source": "commons:File:Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg",
+   "motion": "push-in"
+  },
+  "tuva-01": {
+   "type": "external-image",
+   "source": "commons:File:Тувинские просторы.jpg",
+   "motion": "pan-right",
+   "caption": "Tuva · steppe and mountains",
+   "asset_id": "commons-tuva-expanses"
+  },
+  "tuva-03": {
+   "type": "external-image",
+   "source": "commons:File:Uvs Lake, Landsat 7 2002.jpg",
+   "motion": "push-in",
+   "caption": "Uvs Nuur from space · Landsat 7, 2002"
+  },
+  "tuva-04": {
+   "type": "external-image",
+   "source": "commons:File:Uvs núr.JPG",
+   "motion": "push-in",
+   "caption": "Uvs Nuur"
+  },
+  "tuva-06": {
+   "type": "external-image",
+   "source": "commons:File:Камни и пески Тывы.jpg",
+   "motion": "pan-left",
+   "caption": "Tuva · rocks and sands",
+   "asset_id": "commons-tuva-stones-sands"
+  },
+  "mountain-01": {
+   "type": "external-image",
+   "source": "commons:File:Mongun-Taiga landscape from Uvs.jpg",
+   "motion": "push-in",
+   "caption": "Mongun-Taiga landscape",
+   "focus_y": 0.3
+  },
+  "video-04": {
+   "type": "external-image",
+   "source": "commons:File:Скалы Эрзинского кожууна.jpg",
+   "motion": "push-in",
+   "caption": "Tuva · Erzin district",
+   "asset_id": "commons-erzin-rocks"
+  },
+  "video-06": {
+   "type": "external-image",
+   "source": "commons:File:Young Gazella subgutturosa in Djeyran ecological centre 1.jpg",
+   "motion": "push-in",
+   "caption": "young goitered gazelle · breeding centre"
+  },
+  "jeyran-01": {
+   "type": "external-image",
+   "source": "commons:File:Gazella subgutturosa subgutturosa - Karlsruhe Zoo 01.jpg",
+   "motion": "push-in",
+   "focus_y": 0.4
+  },
+  "jeyran-03": {
+   "type": "external-image",
+   "source": "commons:File:Gazella subgutturosa 2018.jpg",
+   "motion": "push-in",
+   "caption": "goitered gazelle · male"
+  },
+  "jeyran-04": {
+   "type": "external-image",
+   "source": "commons:File:Young Gazella subgutturosa in Djeyran ecological centre.jpg",
+   "motion": "push-in",
+   "caption": "goitered gazelle · the dark tail"
+  },
+  "body-01": {
+   "type": "external-image",
+   "source": "commons:File:Kuhertajagaselli Korkeasaari.jpg",
+   "motion": "push-in",
+   "caption": "goitered gazelle · male · Helsinki Zoo"
+  },
+  "body-02": {
+   "type": "external-image",
+   "source": "commons:File:Джейран (Gazella subgutturosa).jpg",
+   "motion": "pan-left",
+   "caption": "goitered gazelles running",
+   "asset_id": "commons-jeyran-running"
+  },
+  "body-03": {
+   "type": "external-image",
+   "source": "commons:File:Young Gazella subgutturosa in Djeyran ecological centre 2.jpg",
+   "motion": "push-in",
+   "caption": "young goitered gazelle"
+  },
+  "desert-04": {
+   "type": "external-image",
+   "source": "commons:File:Desert kite5.jpg",
+   "motion": "push-in",
+   "caption": "stone walls of an ancient desert kite"
+  },
+  "cousin-01": {
+   "type": "external-image",
+   "source": "commons:File:Procapra gutturosa 357203968.jpg",
+   "motion": "push-in",
+   "caption": "Mongolian gazelle (dzeren)"
+  },
+  "cousin-02": {
+   "type": "external-image",
+   "source": "commons:File:Procapra gutturosa 351402039.jpg",
+   "motion": "push-in",
+   "caption": "Mongolian gazelles"
+  },
+  "cousin-03": {
+   "type": "external-image",
+   "source": "commons:File:Procapra gutturosa 381342375.jpg",
+   "motion": "push-in",
+   "caption": "Mongolian gazelles running"
+  },
+  "dauria-01": {
+   "type": "external-image",
+   "source": "nasa:PIA03701",
+   "motion": "push-in",
+   "caption": "Torey Lakes, Dauria · NASA Terra satellite",
+   "focus_y": 0.5
+  },
+  "dauria-02": {
+   "type": "external-image",
+   "source": "commons:File:Procapra gutturosa 282426875.jpg",
+   "motion": "push-in",
+   "caption": "Mongolian gazelles"
+  },
+  "dauria-04": {
+   "type": "video",
+   "source": "veo:dzeren_fence",
+   "veo": {
+    "prompt": "A large herd of Mongolian gazelles with pale fluffy winter coats and white rumps running across a flat snowy steppe and passing through a wide gap in a long barbed-wire fence, overcast winter day, wide aerial shot, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "return-01": {
+   "type": "external-image",
+   "source": "commons:File:Procapra gutturosa 343076991.jpg",
+   "motion": "push-in",
+   "caption": "Mongolian gazelle in winter"
+  },
+  "return-03": {
+   "type": "external-image",
+   "source": "commons:File:Procapra gutturosa - Анна Васильченко - 464472315.jpeg",
+   "motion": "push-in",
+   "caption": "Mongolian gazelles in winter",
+   "asset_id": "commons-dzeren-winter-males"
+  },
+  "now-01": {
+   "type": "video",
+   "source": "veo:jeyran_herd_tuva",
+   "veo": {
+    "prompt": "A small herd of goitered gazelles, slim sandy-brown antelopes with black tails and dark lyre-shaped horns on the males, walking slowly across a high, dry mountain steppe in early winter, thin patches of snow, bare brown hills and snowy peaks behind, cold clear light, wide shot from far away, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "finale-04": {
+   "type": "external-image",
+   "source": "commons:File:Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg",
+   "motion": "pull-out",
+   "caption": "goitered gazelle"
+  }
+ }
 }

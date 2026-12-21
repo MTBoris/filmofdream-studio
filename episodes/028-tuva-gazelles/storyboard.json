@@ -28,7 +28,8 @@
        "text": "Tuva · southern Siberia",
        "sub": "December 2026"
       }
-     }
+     },
+     "pick": "pix:92748"
     },
     {
      "id": "hook-02",
@@ -43,7 +44,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.83
+     "dur": 6.83,
+     "pick": "pix:201473"
     },
     {
      "id": "hook-03",
@@ -58,7 +60,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.83
+     "dur": 6.83,
+     "pick": "pix:53315"
     },
     {
      "id": "hook-04",
@@ -73,7 +76,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:142582"
     }
    ]
   },
@@ -83,21 +87,16 @@
    "shots": [
     {
      "id": "hook_question-01",
-     "type": "stock",
-     "query": "gazelle",
-     "queries": [
-      "steppe",
-      "siberia winter",
-      "mountains snow",
-      "mongolia steppe"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.18,
+     "source": "commons:File:Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "They were gazelles",
       "data": {
-       "text": "A herd of gazelles",
-       "sub": "never recorded in Tuva before"
+       "text": "Gazelles in Siberia?",
+       "sub": "goitered gazelle · photo of the species, not the Tuva herd"
       }
      }
     },
@@ -111,7 +110,8 @@
       "mountains snow",
       "mongolia steppe"
      ],
-     "dur": 6.18
+     "dur": 6.18,
+     "pick": "pix:60438"
     },
     {
      "id": "hook_question-03",
@@ -123,7 +123,8 @@
       "mountains snow",
       "mongolia steppe"
      ],
-     "dur": 6.18
+     "dur": 6.18,
+     "pick": "pix:43348"
     },
     {
      "id": "hook_question-04",
@@ -135,7 +136,8 @@
       "siberia winter",
       "mongolia steppe"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:22512"
     }
    ]
   },
@@ -145,18 +147,12 @@
    "shots": [
     {
      "id": "tuva-01",
-     "type": "stock",
-     "query": "mongolia steppe",
-     "queries": [
-      "altai mountains",
-      "sand dunes steppe",
-      "salt lake steppe",
-      "glacier mountains",
-      "snow leopard",
-      "steppe",
-      "mountains snow"
-     ],
-     "dur": 4.39
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 4.39,
+     "asset_id": "commons-tuva-expanses",
+     "source": "commons:File:Тувинские просторы.jpg",
+     "caption": "Tuva · steppe and mountains"
     },
     {
      "id": "tuva-02",
@@ -216,37 +212,24 @@
        ],
        "note": "positions approximate"
       }
-     }
+     },
+     "pick": "pix:90581"
     },
     {
      "id": "tuva-03",
-     "type": "stock",
-     "query": "sand dunes steppe",
-     "queries": [
-      "mongolia steppe",
-      "altai mountains",
-      "salt lake steppe",
-      "glacier mountains",
-      "snow leopard",
-      "steppe",
-      "mountains snow"
-     ],
-     "dur": 6.21
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.21,
+     "source": "commons:File:Uvs Lake, Landsat 7 2002.jpg",
+     "caption": "Uvs Nuur from space · Landsat 7, 2002"
     },
     {
      "id": "tuva-04",
-     "type": "stock",
-     "query": "salt lake steppe",
-     "queries": [
-      "mongolia steppe",
-      "altai mountains",
-      "sand dunes steppe",
-      "glacier mountains",
-      "snow leopard",
-      "steppe",
-      "mountains snow"
-     ],
-     "dur": 6.21
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.21,
+     "source": "commons:File:Uvs núr.JPG",
+     "caption": "Uvs Nuur"
     },
     {
      "id": "tuva-05",
@@ -269,22 +252,17 @@
        "text": "Uvs Nuur Basin",
        "sub": "UNESCO World Heritage Site · 2003"
       }
-     }
+     },
+     "pick": "pix:230003"
     },
     {
      "id": "tuva-06",
-     "type": "stock",
-     "query": "snow leopard",
-     "queries": [
-      "mongolia steppe",
-      "altai mountains",
-      "sand dunes steppe",
-      "salt lake steppe",
-      "glacier mountains",
-      "steppe",
-      "mountains snow"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "asset_id": "commons-tuva-stones-sands",
+     "source": "commons:File:Камни и пески Тывы.jpg",
+     "caption": "Tuva · rocks and sands"
     }
    ]
   },
@@ -294,17 +272,12 @@
    "shots": [
     {
      "id": "mountain-01",
-     "type": "stock",
-     "query": "altai mountains snow",
-     "queries": [
-      "mountain peak snow",
-      "mountain glacier",
-      "mountains steppe",
-      "steppe",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": 5.63
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.63,
+     "source": "commons:File:Mongun-Taiga landscape from Uvs.jpg",
+     "focus_y": 0.3,
+     "caption": "Mongun-Taiga landscape"
     },
     {
      "id": "mountain-02",
@@ -318,7 +291,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 5.63
+     "dur": 5.63,
+     "pick": "pix:145447"
     },
     {
      "id": "mountain-03",
@@ -343,7 +317,8 @@
        "note": "“Silver Mountain” in Tuvan",
        "group": false
       }
-     }
+     },
+     "pick": "pix:207309"
     }
    ]
   },
@@ -371,7 +346,8 @@
        "text": "Published 12 December 2026",
        "sub": "Tuva State Hunting Supervision Committee"
       }
-     }
+     },
+     "pick": "pix:142584"
     },
     {
      "id": "video-02",
@@ -385,7 +361,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.79
+     "dur": 6.79,
+     "pick": "pix:136782"
     },
     {
      "id": "video-03",
@@ -407,21 +384,17 @@
        "text": "“Nothing like this has ever happened in Tuva”",
        "sub": "Artysh Salchak, head of the committee"
       }
-     }
+     },
+     "pick": "pix:171879"
     },
     {
      "id": "video-04",
-     "type": "stock",
-     "query": "mountain valley",
-     "queries": [
-      "steppe winter",
-      "mountains steppe",
-      "dry grass",
-      "steppe",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": 6.79
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.79,
+     "asset_id": "commons-erzin-rocks",
+     "source": "commons:File:Скалы Эрзинского кожууна.jpg",
+     "caption": "Tuva · Erzin district"
     },
     {
      "id": "video-05",
@@ -435,21 +408,16 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.79
+     "dur": 6.79,
+     "pick": "pix:135122"
     },
     {
      "id": "video-06",
-     "type": "stock",
-     "query": "mountains steppe",
-     "queries": [
-      "steppe winter",
-      "dry grass",
-      "mountain valley",
-      "steppe",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Young Gazella subgutturosa in Djeyran ecological centre 1.jpg",
+     "caption": "young goitered gazelle · breeding centre"
     }
    ]
   },
@@ -459,15 +427,11 @@
    "shots": [
     {
      "id": "jeyran-01",
-     "type": "stock",
-     "query": "gazelle",
-     "queries": [
-      "steppe",
-      "desert",
-      "mongolia steppe",
-      "mountains snow"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.25,
+     "source": "commons:File:Gazella subgutturosa subgutturosa - Karlsruhe Zoo 01.jpg",
+     "focus_y": 0.4,
      "overlay": {
       "template": "lower-third",
       "cue": "the jeyran is called the goitered gazelle",
@@ -487,31 +451,24 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.26
+     "dur": 6.26,
+     "pick": "pix:70577"
     },
     {
      "id": "jeyran-03",
-     "type": "stock",
-     "query": "desert",
-     "queries": [
-      "gazelle",
-      "steppe",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": 6.25
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.25,
+     "source": "commons:File:Gazella subgutturosa 2018.jpg",
+     "caption": "goitered gazelle · male"
     },
     {
      "id": "jeyran-04",
-     "type": "stock",
-     "query": "gazelle",
-     "queries": [
-      "steppe",
-      "desert",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Young Gazella subgutturosa in Djeyran ecological centre.jpg",
+     "caption": "goitered gazelle · the dark tail"
     }
    ]
   },
@@ -521,15 +478,11 @@
    "shots": [
     {
      "id": "body-01",
-     "type": "stock",
-     "query": "gazelle",
-     "queries": [
-      "desert",
-      "steppe",
-      "mongolia steppe",
-      "mountains snow"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.59,
+     "source": "commons:File:Kuhertajagaselli Korkeasaari.jpg",
+     "caption": "goitered gazelle · male · Helsinki Zoo",
      "overlay": {
       "template": "ocean-fact",
       "cue": "A grown male weighs",
@@ -543,27 +496,20 @@
     },
     {
      "id": "body-02",
-     "type": "stock",
-     "query": "desert",
-     "queries": [
-      "gazelle",
-      "steppe",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": 6.59
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.59,
+     "asset_id": "commons-jeyran-running",
+     "source": "commons:File:Джейран (Gazella subgutturosa).jpg",
+     "caption": "goitered gazelles running"
     },
     {
      "id": "body-03",
-     "type": "stock",
-     "query": "steppe",
-     "queries": [
-      "gazelle",
-      "desert",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Young Gazella subgutturosa in Djeyran ecological centre 2.jpg",
+     "caption": "young goitered gazelle"
     }
    ]
   },
@@ -585,7 +531,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 5.82
+     "dur": 5.82,
+     "pick": "pix:70875"
     },
     {
      "id": "desert-02",
@@ -609,7 +556,8 @@
        "text": "From Turkey to Mongolia",
        "sub": "deserts and semi-deserts of Asia"
       }
-     }
+     },
+     "pick": "pix:176671"
     },
     {
      "id": "desert-03",
@@ -625,23 +573,16 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.58
+     "dur": 6.58,
+     "pick": "pix:134115"
     },
     {
      "id": "desert-04",
-     "type": "stock",
-     "query": "semi desert",
-     "queries": [
-      "desert",
-      "sand dunes",
-      "gravel desert",
-      "gobi desert",
-      "dry plain",
-      "steppe",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": 6.58
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.58,
+     "source": "commons:File:Desert kite5.jpg",
+     "caption": "stone walls of an ancient desert kite"
     },
     {
      "id": "desert-05",
@@ -665,7 +606,8 @@
        "text": "Vulnerable",
        "sub": "IUCN Red List"
       }
-     }
+     },
+     "pick": "pix:70872"
     },
     {
      "id": "desert-06",
@@ -681,7 +623,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:89772"
     }
    ]
   },
@@ -701,7 +644,8 @@
       "steppe",
       "mountains snow"
      ],
-     "dur": 5.28
+     "dur": 5.28,
+     "pick": "pix:70576"
     },
     {
      "id": "mongolia-02",
@@ -715,7 +659,8 @@
       "steppe",
       "mountains snow"
      ],
-     "dur": 5.28
+     "dur": 5.28,
+     "pick": "pix:219027"
     },
     {
      "id": "mongolia-03",
@@ -729,7 +674,8 @@
       "steppe",
       "mountains snow"
      ],
-     "dur": 5.28
+     "dur": 5.28,
+     "pick": "pix:71494"
     },
     {
      "id": "mongolia-04",
@@ -743,7 +689,8 @@
       "steppe",
       "mountains snow"
      ],
-     "dur": 5.28
+     "dur": 5.28,
+     "pick": "pix:176670"
     },
     {
      "id": "mongolia-05",
@@ -767,7 +714,8 @@
        "label": "Altan's route · every year",
        "note": "WCS Mongolia · GPS collar"
       }
-     }
+     },
+     "pick": "pix:21130"
     },
     {
      "id": "mongolia-06",
@@ -781,7 +729,8 @@
       "steppe",
       "mountains snow"
      ],
-     "dur": 5.28
+     "dur": 5.28,
+     "pick": "pix:381510"
     },
     {
      "id": "mongolia-07",
@@ -795,7 +744,8 @@
       "steppe",
       "mountains snow"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:88562"
     }
    ]
   },
@@ -805,29 +755,19 @@
    "shots": [
     {
      "id": "cousin-01",
-     "type": "stock",
-     "query": "mongolia steppe",
-     "queries": [
-      "steppe grassland",
-      "antelope herd",
-      "steppe winter",
-      "steppe",
-      "mountains snow"
-     ],
-     "dur": 6.81
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.81,
+     "source": "commons:File:Procapra gutturosa 357203968.jpg",
+     "caption": "Mongolian gazelle (dzeren)"
     },
     {
      "id": "cousin-02",
-     "type": "stock",
-     "query": "steppe grassland",
-     "queries": [
-      "mongolia steppe",
-      "antelope herd",
-      "steppe winter",
-      "steppe",
-      "mountains snow"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.81,
+     "source": "commons:File:Procapra gutturosa 351402039.jpg",
+     "caption": "Mongolian gazelles",
      "overlay": {
       "template": "ocean-fact",
       "cue": "There are about one and a half million",
@@ -840,16 +780,11 @@
     },
     {
      "id": "cousin-03",
-     "type": "stock",
-     "query": "antelope herd",
-     "queries": [
-      "mongolia steppe",
-      "steppe grassland",
-      "steppe winter",
-      "steppe",
-      "mountains snow"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.81,
+     "source": "commons:File:Procapra gutturosa 381342375.jpg",
+     "caption": "Mongolian gazelles running",
      "overlay": {
       "template": "ocean-fact",
       "cue": "a single herd of about",
@@ -870,7 +805,8 @@
       "steppe",
       "mountains snow"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:168787"
     }
    ]
   },
@@ -880,31 +816,20 @@
    "shots": [
     {
      "id": "dauria-01",
-     "type": "stock",
-     "query": "steppe lake",
-     "queries": [
-      "steppe",
-      "barbed wire fence",
-      "fence steppe",
-      "winter steppe",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": 5.62
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.62,
+     "source": "nasa:PIA03701",
+     "focus_y": 0.5,
+     "caption": "Torey Lakes, Dauria · NASA Terra satellite"
     },
     {
      "id": "dauria-02",
-     "type": "stock",
-     "query": "steppe",
-     "queries": [
-      "steppe lake",
-      "barbed wire fence",
-      "fence steppe",
-      "winter steppe",
-      "mongolia steppe",
-      "mountains snow"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.62,
+     "source": "commons:File:Procapra gutturosa 282426875.jpg",
+     "caption": "Mongolian gazelles",
      "overlay": {
       "template": "lower-third",
       "cue": "the Daursky nature reserve was created",
@@ -926,21 +851,18 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 5.62
+     "dur": 5.62,
+     "pick": "pix:218979"
     },
     {
      "id": "dauria-04",
-     "type": "stock",
-     "query": "fence steppe",
-     "queries": [
-      "steppe lake",
-      "steppe",
-      "barbed wire fence",
-      "winter steppe",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": "rest"
+     "type": "video",
+     "source": "veo:dzeren_fence",
+     "dur": "rest",
+     "veo": {
+      "prompt": "A large herd of Mongolian gazelles with pale fluffy winter coats and white rumps running across a flat snowy steppe and passing through a wide gap in a long barbed-wire fence, overcast winter day, wide aerial shot, no people, no text, no logos, documentary style",
+      "seconds": 7
+     }
     }
    ]
   },
@@ -950,16 +872,11 @@
    "shots": [
     {
      "id": "return-01",
-     "type": "stock",
-     "query": "steppe",
-     "queries": [
-      "grassland",
-      "steppe winter",
-      "snow plain",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": 5.7
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.7,
+     "source": "commons:File:Procapra gutturosa 343076991.jpg",
+     "caption": "Mongolian gazelle in winter"
     },
     {
      "id": "return-02",
@@ -982,20 +899,17 @@
        "label": "Mongolian gazelle range in Russia · 2020",
        "note": "260 km² in 1998"
       }
-     }
+     },
+     "pick": "pix:201424"
     },
     {
      "id": "return-03",
-     "type": "stock",
-     "query": "steppe winter",
-     "queries": [
-      "steppe",
-      "grassland",
-      "snow plain",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": 5.7
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.7,
+     "asset_id": "commons-dzeren-winter-males",
+     "source": "commons:File:Procapra gutturosa - Анна Васильченко - 464472315.jpeg",
+     "caption": "Mongolian gazelles in winter"
     },
     {
      "id": "return-04",
@@ -1008,7 +922,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:355521"
     }
    ]
   },
@@ -1029,7 +944,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.28
+     "dur": 6.28,
+     "pick": "pix:128924"
     },
     {
      "id": "why-02",
@@ -1044,7 +960,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.28
+     "dur": 6.28,
+     "pick": "pix:89769"
     },
     {
      "id": "why-03",
@@ -1069,7 +986,8 @@
        "label": "livestock in Mongolia",
        "note": "2000 → 2019 · Kirilyuk 2021"
       }
-     }
+     },
+     "pick": "pix:78884"
     },
     {
      "id": "why-04",
@@ -1084,7 +1002,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.28
+     "dur": 6.28,
+     "pick": "pix:89771"
     },
     {
      "id": "why-05",
@@ -1099,7 +1018,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:92544"
     }
    ]
   },
@@ -1119,7 +1039,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 5.07
+     "dur": 5.07,
+     "pick": "pix:109145"
     },
     {
      "id": "first_guest-02",
@@ -1178,7 +1099,8 @@
        ],
        "note": "positions approximate"
       }
-     }
+     },
+     "pick": "pix:66305"
     },
     {
      "id": "first_guest-03",
@@ -1192,7 +1114,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 5.58
+     "dur": 5.58,
+     "pick": "pix:66302"
     },
     {
      "id": "first_guest-04",
@@ -1216,7 +1139,8 @@
        "label": "from the edge of the species' range",
        "note": "adult male · 11 January 2020"
       }
-     }
+     },
+     "pick": "pix:143105"
     },
     {
      "id": "first_guest-05",
@@ -1230,7 +1154,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.29
+     "dur": 6.29,
+     "pick": "pix:56745"
     },
     {
      "id": "first_guest-06",
@@ -1244,7 +1169,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:62288"
     }
    ]
   },
@@ -1254,15 +1180,13 @@
    "shots": [
     {
      "id": "now-01",
-     "type": "stock",
-     "query": "steppe winter",
-     "queries": [
-      "mountains snow",
-      "steppe sunset",
-      "steppe",
-      "mongolia steppe"
-     ],
-     "dur": 5.43
+     "type": "video",
+     "source": "veo:jeyran_herd_tuva",
+     "dur": 5.43,
+     "veo": {
+      "prompt": "A small herd of goitered gazelles, slim sandy-brown antelopes with black tails and dark lyre-shaped horns on the males, walking slowly across a high, dry mountain steppe in early winter, thin patches of snow, bare brown hills and snowy peaks behind, cold clear light, wide shot from far away, no people, no text, no logos, documentary style",
+      "seconds": 7
+     }
     },
     {
      "id": "now-02",
@@ -1282,7 +1206,8 @@
        "text": "Alexander Kuksin, biologist",
        "sub": "“a whole herd is exceptional”"
       }
-     }
+     },
+     "pick": "pix:140025"
     },
     {
      "id": "now-03",
@@ -1294,7 +1219,8 @@
       "steppe",
       "mongolia steppe"
      ],
-     "dur": 5.43
+     "dur": 5.43,
+     "pick": "pix:157137"
     },
     {
      "id": "now-04",
@@ -1306,7 +1232,8 @@
       "steppe",
       "mongolia steppe"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:144966"
     }
    ]
   },
@@ -1327,7 +1254,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 4.15
+     "dur": 4.15,
+     "pick": "pix:63281"
     },
     {
      "id": "snow-02",
@@ -1351,7 +1279,8 @@
        "unit": "cm",
        "label": "of snow limits the jeyran's range"
       }
-     }
+     },
+     "pick": "pix:2362"
     },
     {
      "id": "snow-03",
@@ -1366,7 +1295,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.38
+     "dur": 6.38,
+     "pick": "pix:32082"
     },
     {
      "id": "snow-04",
@@ -1381,7 +1311,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.38
+     "dur": 6.38,
+     "pick": "pix:108482"
     },
     {
      "id": "snow-05",
@@ -1396,7 +1327,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:103396"
     }
    ]
   },
@@ -1425,7 +1357,8 @@
        "title": "They walked in",
        "subtitle": "from Mongolia · will they stay?"
       }
-     }
+     },
+     "pick": "pix:289855"
     },
     {
      "id": "finale-02",
@@ -1440,7 +1373,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.99
+     "dur": 6.99,
+     "pick": "pix:93914"
     },
     {
      "id": "finale-03",
@@ -1455,22 +1389,16 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.99
+     "dur": 6.99,
+     "pick": "pix:201489"
     },
     {
      "id": "finale-04",
-     "type": "stock",
-     "query": "steppe winter sunset",
-     "queries": [
-      "steppe sunset",
-      "mountains sunrise",
-      "mongolia landscape",
-      "snow mountains dusk",
-      "steppe",
-      "mongolia steppe",
-      "mountains snow"
-     ],
-     "dur": 6.99
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 6.99,
+     "source": "commons:File:Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg",
+     "caption": "goitered gazelle"
     },
     {
      "id": "finale-05",
@@ -1485,7 +1413,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.99
+     "dur": 6.99,
+     "pick": "pix:204657"
     },
     {
      "id": "finale-06",
@@ -1500,7 +1429,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": 6.99
+     "dur": 6.99,
+     "pick": "pix:280486"
     },
     {
      "id": "finale-07",
@@ -1515,7 +1445,8 @@
       "mongolia steppe",
       "mountains snow"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:167817"
     }
    ]
   }
