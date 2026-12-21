@@ -1,0 +1,19 @@
+name: YouTube - set thumbnail only
+on:
+  workflow_dispatch:
+    inputs:
+      video_id: {description: "YouTube video id", required: true}
+      episode: {description: "Episode folder (uses its thumbnail.jpg)", required: true}
+jobs:
+  thumb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/yt_thumbnail.py "$VID" "$EP/thumbnail.jpg"
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VID: ${{ inputs.video_id }}
+          EP: ${{ inputs.episode }}
