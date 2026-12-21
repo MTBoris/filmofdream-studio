@@ -748,7 +748,7 @@
     "start": 219.692,
     "end": 223.35
    },
-   "pick": 70872,
+   "pick": 128663,
    "scene": "desert",
    "n": 4,
    "start": 216.77,
@@ -950,7 +950,7 @@
      "label": "Mongolian gazelles",
      "km_label": "km"
     },
-    "start": 278.651,
+    "start": 277.975,
     "end": 280.48
    },
    "scene": "cousin",
@@ -974,7 +974,7 @@
      "label": "one herd · Mongolia, 2007",
      "km_label": "km"
     },
-    "start": 282.532,
+    "start": 282.131,
     "end": 287.29
    },
    "scene": "cousin",
@@ -1211,10 +1211,10 @@
     "template": "ocean-fact",
     "cue": "The number of livestock rose",
     "data": {
-     "value": "30 → 71",
+     "value": 71,
      "unit": "million",
-     "label": "livestock in Mongolia",
-     "note": "2000 → 2019 · Kirilyuk 2021",
+     "label": "livestock in Mongolia · 2019",
+     "note": "≈ 30 million in 2000 · Kirilyuk 2021",
      "km_label": "km"
     },
     "start": 353.589,
@@ -1435,7 +1435,7 @@
     "mountains snow"
    ],
    "dur": 6.28,
-   "pick": 62288,
+   "pick": 65031,
    "scene": "first_guest",
    "n": 5,
    "start": 399.56,
@@ -1564,7 +1564,7 @@
     "start": 432.324,
     "end": 438.1
    },
-   "pick": 2362,
+   "pick": 32082,
    "scene": "snow",
    "n": 1,
    "start": 431.72,
@@ -1584,7 +1584,7 @@
     "mountains snow"
    ],
    "dur": 6.38,
-   "pick": 32082,
+   "pick": 2362,
    "scene": "snow",
    "n": 2,
    "start": 438.1,
@@ -1707,6 +1707,7 @@
    "motion": "pull-out",
    "dur": 6.99,
    "source": "commons:File:Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg",
+   "focus_y": 0.2,
    "caption": "goitered gazelle",
    "scene": "finale",
    "n": 3,

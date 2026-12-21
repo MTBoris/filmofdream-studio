@@ -618,7 +618,7 @@
        "sub": "IUCN Red List"
       }
      },
-     "pick": "pix:70872"
+     "pick": "pix:128663"
     },
     {
      "id": "desert-06",
@@ -998,10 +998,10 @@
       "template": "ocean-fact",
       "cue": "The number of livestock rose",
       "data": {
-       "value": "30 → 71",
+       "value": 71,
        "unit": "million",
-       "label": "livestock in Mongolia",
-       "note": "2000 → 2019 · Kirilyuk 2021"
+       "label": "livestock in Mongolia · 2019",
+       "note": "≈ 30 million in 2000 · Kirilyuk 2021"
       }
      },
      "pick": "pix:78884"
@@ -1187,7 +1187,7 @@
       "mountains snow"
      ],
      "dur": "rest",
-     "pick": "pix:62288"
+     "pick": "pix:65031"
     }
    ]
   },
@@ -1297,7 +1297,7 @@
        "label": "of snow limits the jeyran's range"
       }
      },
-     "pick": "pix:2362"
+     "pick": "pix:32082"
     },
     {
      "id": "snow-03",
@@ -1313,7 +1313,7 @@
       "mountains snow"
      ],
      "dur": 6.38,
-     "pick": "pix:32082"
+     "pick": "pix:2362"
     },
     {
      "id": "snow-04",
@@ -1415,6 +1415,7 @@
      "motion": "pull-out",
      "dur": 6.99,
      "source": "commons:File:Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg",
+     "focus_y": 0.2,
      "caption": "goitered gazelle"
     },
     {

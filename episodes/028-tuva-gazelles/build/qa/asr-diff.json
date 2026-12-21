@@ -216,7 +216,7 @@
   "and",
   "the",
   "round",
-  "face",
+  "faced",
   "palace",
   "s",
   "cat",
@@ -226,7 +226,8 @@
   "seen",
   "in",
   "the",
-  "mungantiga",
+  "mungan",
+  "taiga",
   "district",
   "which",
   "borders",
@@ -241,7 +242,8 @@
   "massif",
   "in",
   "tuvan",
-  "mungantiga",
+  "mungan",
+  "taiga",
   "means",
   "the",
   "silver",
@@ -835,7 +837,7 @@
   "kirilyuk",
   "from",
   "the",
-  "dorsky",
+  "dorski",
   "reserve",
   "studied",
   "this",
@@ -899,7 +901,7 @@
   "when",
   "the",
   "first",
-  "jaren",
+  "gerund",
   "appeared",
   "in",
   "the",
@@ -916,7 +918,7 @@
   "of",
   "solovievsk",
   "in",
-  "zabikolaj",
+  "zabikoli",
   "two",
   "j",
   "rans",
@@ -945,7 +947,7 @@
   "the",
   "species",
   "range",
-  "kiriuk",
+  "kiroiuk",
   "wrote",
   "online",
   "we",
@@ -1265,10 +1267,10 @@
    "minor": false
   },
   {
-   "t": 86.6,
+   "t": 86.9,
    "op": "replace",
-   "expected": "round-faced Pallas",
-   "heard": "face palace",
+   "expected": "Pallas",
+   "heard": "palace",
    "line": "Snow leopards live in these mountains, and argali sheep, Siberian ibex, and the round-faced Pallas's cat.",
    "flags": [
     "name"
@@ -1278,8 +1280,8 @@
   {
    "t": 90.4,
    "op": "replace",
-   "expected": "Mongun-Taiga Mongun-Taiga",
-   "heard": "mungantiga",
+   "expected": "Mongun-Taiga",
+   "heard": "mungan",
    "line": "The gazelles were seen in the Mongun-Taiga district, which borders Mongolia. It is named after a great mountain massif.",
    "flags": [
     "name"
@@ -1289,8 +1291,8 @@
   {
    "t": 98.0,
    "op": "replace",
-   "expected": "Mongun-Taiga Mongun-Taiga",
-   "heard": "mungantiga",
+   "expected": "Mongun-Taiga",
+   "heard": "mungan",
    "line": "In Tuvan, Mongun-Taiga means the Silver Mountain. Its highest point rises to three thousand nine hundred and seventy meters.",
    "flags": [
     "name"
@@ -1327,7 +1329,7 @@
    "minor": false
   },
   {
-   "t": 110.0,
+   "t": 110.1,
    "op": "delete",
    "expected": "twenty twenty-six twenty-six",
    "heard": "",
@@ -1663,7 +1665,7 @@
    "minor": false
   },
   {
-   "t": 333.1,
+   "t": 333.0,
    "op": "delete",
    "expected": "twenty nineteen",
    "heard": "",
@@ -1675,7 +1677,7 @@
    "t": 343.1,
    "op": "replace",
    "expected": "Daursky",
-   "heard": "dorsky",
+   "heard": "dorski",
    "line": "Why did they come? Biologist Vadim Kirilyuk, from the Daursky reserve, studied this.",
    "flags": [
     "name"
@@ -1749,7 +1751,7 @@
    "t": 371.9,
    "op": "replace",
    "expected": "jeyran",
-   "heard": "jaren",
+   "heard": "gerund",
    "line": "And that is when the first jeyran appeared.",
    "flags": [],
    "minor": false
@@ -1787,7 +1789,7 @@
    "t": 379.1,
    "op": "replace",
    "expected": "Zabaikalye",
-   "heard": "zabikolaj",
+   "heard": "zabikoli",
    "line": "In the winter of twenty nineteen to twenty twenty, near the small border station of Solovyevsk in Zabaikalye, two jeyrans were seen. On the eleventh of January, twenty twenty, an adult male was photographed.",
    "flags": [
     "name"
@@ -1795,7 +1797,7 @@
    "minor": false
   },
   {
-   "t": 380.5,
+   "t": 380.6,
    "op": "replace",
    "expected": "jeyrans",
    "heard": "j rans",
@@ -1834,7 +1836,7 @@
    "t": 392.4,
    "op": "replace",
    "expected": "Kirilyuk",
-   "heard": "kiriuk",
+   "heard": "kiroiuk",
    "line": "It was about five hundred and forty kilometers from the edge of the species' range. Kirilyuk wrote online: we have an unexpected guest. A jeyran.",
    "flags": [
     "name"

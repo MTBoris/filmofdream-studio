@@ -9,9 +9,9 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | time | expected | heard | flags | sentence |
 |---|---|---|---|---|
 | 1:03 | Uvs Nuur | avzhanur | name | Tuva is a land of extremes. Here, in the Uvs Nuur basin, cold deserts, steppes, forests… |
-| 1:26 | round-faced Pallas | face palace | name | Snow leopards live in these mountains, and argali sheep, Siberian ibex, and the round-f… |
-| 1:30 | Mongun-Taiga Mongun-Taiga | mungantiga | name | The gazelles were seen in the Mongun-Taiga district, which borders Mongolia. It is name… |
-| 1:38 | Mongun-Taiga Mongun-Taiga | mungantiga | name | In Tuvan, Mongun-Taiga means the Silver Mountain. Its highest point rises to three thou… |
+| 1:26 | Pallas | palace | name | Snow leopards live in these mountains, and argali sheep, Siberian ibex, and the round-f… |
+| 1:30 | Mongun-Taiga | mungan | name | The gazelles were seen in the Mongun-Taiga district, which borders Mongolia. It is name… |
+| 1:38 | Mongun-Taiga | mungan | name | In Tuvan, Mongun-Taiga means the Silver Mountain. Its highest point rises to three thou… |
 | 1:48 | Chadan | chodan | name | The video was shot by a resident of the town of Chadan. On the twelfth of December, twe… |
 | 1:57 | Artysh | artis | name | The head of the committee, Artysh Salchak, called it a real sensation. Nothing like thi… |
 | 2:12 | Zabaikalye | zabikolai | name | But first, the animals had to be identified. Specialists and scientists studied the foo… |
@@ -19,10 +19,10 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 4:05 | Altan | alton | name | Researchers from the Wildlife Conservation Society put GPS collars on more than thirty … |
 | 4:55 | Zabaikalye | zabikoli | name | Far to the east, in Zabaikalye, the dzerens had a happier story. |
 | 5:00 | Daursky | dorski | name | In nineteen eighty-seven, the Daursky nature reserve was created to protect them. Durin… |
-| 5:43 | Daursky | dorsky | name | Why did they come? Biologist Vadim Kirilyuk, from the Daursky reserve, studied this. |
+| 5:43 | Daursky | dorski | name | Why did they come? Biologist Vadim Kirilyuk, from the Daursky reserve, studied this. |
 | 6:18 | Solovyevsk | solovievsk | name | In the winter of twenty nineteen to twenty twenty, near the small border station of Sol… |
-| 6:19 | Zabaikalye | zabikolaj | name | In the winter of twenty nineteen to twenty twenty, near the small border station of Sol… |
-| 6:32 | Kirilyuk | kiriuk | name | It was about five hundred and forty kilometers from the edge of the species' range. Kir… |
+| 6:19 | Zabaikalye | zabikoli | name | In the winter of twenty nineteen to twenty twenty, near the small border station of Sol… |
+| 6:32 | Kirilyuk | kiroiuk | name | It was about five hundred and forty kilometers from the edge of the species' range. Kir… |
 | 6:53 | Kuksin | cuxin | name | Biologist Alexander Kuksin says that is exceptional, because jeyrans are much rarer tha… |
 
 ## Other differences
@@ -69,7 +69,7 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 5:56 | seventy-one seventy-one | — |  | He pointed to Mongolia. From two thousand to twenty nineteen, it suffered droughts, and… |
 | 5:58 | twenty twenty | — |  | In twenty twenty, local specialists said a long, severe drought, too many grazing anima… |
 | 6:07 | steppe | step |  | In twenty twenty, local specialists said a long, severe drought, too many grazing anima… |
-| 6:11 | jeyran | jaren |  | And that is when the first jeyran appeared. |
+| 6:11 | jeyran | gerund |  | And that is when the first jeyran appeared. |
 | 6:14 | twenty nineteen | — |  | In the winter of twenty nineteen to twenty twenty, near the small border station of Sol… |
 | 6:15 | twenty twenty | — |  | In the winter of twenty nineteen to twenty twenty, near the small border station of Sol… |
 | 6:20 | jeyrans | j rans |  | In the winter of twenty nineteen to twenty twenty, near the small border station of Sol… |
