@@ -64,7 +64,8 @@
 |---|---|---|---|
 | now | A small herd of goitered gazelles, slim sandy-brown antelopes with black tails and dark lyre-shaped horns on the males, walking slowly across a high, dry mountain steppe in early winter, thin patches of snow, bare brown hills and snowy peaks behind, cold clear light, wide shot from far away, no people, no text, no logos, documentary style | 7 | стадо в Туве — свободных съёмок нет |
 | dauria | A large herd of Mongolian gazelles with pale fluffy winter coats and white rumps running across a flat snowy steppe and passing through a wide gap in a long barbed-wire fence, overcast winter day, wide aerial shot, no people, no text, no logos, documentary style | 7 | прошлое событие (пограничники открыли забор) |
-| desert | Aerial view of an ancient desert kite in a stony desert about six thousand years ago: two long low stone walls converging into a stone enclosure, a herd of gazelles running between the walls far below, dust, warm evening light, no people, no text, no logos, documentary style | 6 | прошлое (≈ 6000 лет назад) |
+
+Третья реконструкция (desert kite) не нужна: есть настоящее фото Commons «Desert kite5.jpg».
 
 ## Сцены, факты и источники
 | Сцена | Наложения (только эти факты) | Источник |
