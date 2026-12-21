@@ -220,8 +220,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.21,
-     "source": "commons:File:Uvs Lake, Landsat 7 2002.jpg",
-     "caption": "Uvs Nuur from space · Landsat 7, 2002"
+     "source": "commons:File:Uvs Nuur drainage basin.jpg",
+     "caption": "Uvs Nuur basin · relief map, NASA"
     },
     {
      "id": "tuva-04",
@@ -389,12 +389,18 @@
     },
     {
      "id": "video-04",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "mountain valley",
+     "queries": [
+      "steppe winter",
+      "mountains steppe",
+      "dry grass",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
      "dur": 6.79,
-     "asset_id": "commons-erzin-rocks",
-     "source": "commons:File:Скалы Эрзинского кожууна.jpg",
-     "caption": "Tuva · Erzin district"
+     "pick": "pix:233745"
     },
     {
      "id": "video-05",
@@ -456,11 +462,16 @@
     },
     {
      "id": "jeyran-03",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "desert",
+     "queries": [
+      "gazelle",
+      "steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
      "dur": 6.25,
-     "source": "commons:File:Gazella subgutturosa 2018.jpg",
-     "caption": "goitered gazelle · male"
+     "pick": "pix:80686"
     },
     {
      "id": "jeyran-04",
@@ -758,8 +769,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.81,
-     "source": "commons:File:Procapra gutturosa 357203968.jpg",
-     "caption": "Mongolian gazelle (dzeren)"
+     "source": "commons:File:Procapra gutturosa 381343709.jpg",
+     "caption": "Mongolian gazelles (dzeren)"
     },
     {
      "id": "cousin-02",
@@ -816,12 +827,18 @@
    "shots": [
     {
      "id": "dauria-01",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "steppe lake",
+     "queries": [
+      "steppe",
+      "barbed wire fence",
+      "fence steppe",
+      "winter steppe",
+      "mongolia steppe",
+      "mountains snow"
+     ],
      "dur": 5.62,
-     "source": "nasa:PIA03701",
-     "focus_y": 0.5,
-     "caption": "Torey Lakes, Dauria · NASA Terra satellite"
+     "pick": "pix:152740"
     },
     {
      "id": "dauria-02",
@@ -875,7 +892,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.7,
-     "source": "commons:File:Procapra gutturosa 343076991.jpg",
+     "source": "commons:File:Procapra gutturosa 343076992.jpg",
      "caption": "Mongolian gazelle in winter"
     },
     {
