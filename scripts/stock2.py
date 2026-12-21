@@ -545,6 +545,34 @@ TOPIC_PROFILES = {
              "cliffs, caves (no people), lakes, snow and glaciers, Lapland/Scandinavian midnight sun, streetlights and an "
              "empty road at night allowed; no people/faces/hands, vampires/Halloween/Batman, fruit bats/flying foxes, "
              "disease/virus stock, dead animals, toys/CGI/paintings; 16:9, no black bars"),
+    "gazelles-steppe": dict(   # 028 goitered gazelles in Tuva: Central Asian steppe/desert, Altai/Mongolian mountains, snow, gazelles, wolves, fences
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face", "portrait",
+                "hand", "hands", "tourist", "tourists", "hiker", "hikers", "climber", "camper", "camping", "tent", "yurt",
+                "selfie", "rider", "riding", "horseback", "saddle", "race", "racing", "rodeo", "cowboy", "farm", "ranch",
+                "zoo", "enclosure", "cage", "hunt", "hunting", "hunter", "kill", "prey", "attack", "dead", "death", "skull",
+                "skeleton", "bones", "blood", "carcass", "meat", "weapon", "gun", "rifle", "war", "soldier", "military",
+                "army", "border guard", "police", "fire", "wildfire", "city", "traffic", "car", "cars", "truck", "jeep",
+                "motorbike", "bicycle", "building", "skyscraper", "hotel", "resort", "ski", "skiing", "snowboard", "lift",
+                "flag", "church", "mosque", "temple", "monastery", "statue", "sculpture", "toy", "toys", "cartoon", "3d",
+                "animation", "render", "cgi", "ai", "illustration", "painting", "drawing", "christmas", "santa", "reindeer",
+                "halloween", "fireworks", "concert", "party", "tropical", "palm", "palms", "beach", "sea", "ocean", "boat",
+                "boats", "ship", "logo", "brand", "text", "phone", "screen", "africa", "african", "safari", "kenya", "tanzania",
+                "serengeti", "masai", "mara", "botswana", "namibia", "savanna", "savannah", "lion", "lions", "cheetah",
+                "leopard", "hyena", "zebra", "giraffe", "elephant", "rhino", "hippo", "impala", "springbok", "thomson",
+                "wildebeest", "kudu", "oryx", "dorcas", "arabia", "dubai", "camel", "camels", "deer", "red deer", "roe deer",
+                "fawn", "elk", "moose", "reindeer", "caribou", "kangaroo", "pronghorn"},
+        any={"steppe", "grassland", "prairie", "pasture", "meadow", "desert", "semi-desert", "gobi", "sand", "sand dunes",
+             "dunes", "gravel", "dry", "drought", "dry grass", "cracked", "arid", "plain", "plains", "mongolia", "altai",
+             "tuva", "siberia", "kazakhstan", "mountain", "mountains", "peak", "ridge", "valley", "hills", "hill", "slope",
+             "snow", "snowy", "winter", "frost", "ice", "glacier", "blizzard", "wind", "gazelle", "gazelles", "antelope",
+             "antelopes", "saiga", "herd", "wolf", "wolves", "eagle", "argali", "ibex", "fence", "barbed wire", "wire",
+             "railway", "railroad", "rails", "lake", "salt lake", "river", "sky", "clouds", "sunrise", "sunset", "dusk",
+             "dawn", "landscape", "nature", "wildlife", "aerial", "drone", "stones", "rocks", "rock"},
+        note="Gazelles/steppe: Central Asian steppe and desert, Altai/Mongolian mountains, snow, dry grass, wolves, gazelles/"
+             "antelopes far away (never African ones), fences/railways in the steppe without people; no people/faces, "
+             "soldiers/border guards, hunting/dead animals, Africa/savanna/safari animals, deer, camels, towns/cars, "
+             "toys/CGI/paintings; 16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "
