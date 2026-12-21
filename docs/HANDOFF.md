@@ -1,4 +1,53 @@
-# HANDOFF — Film of Dream (state on 2026-12-20)
+# HANDOFF — Film of Dream (state on 2026-12-21)
+
+## Episode 028 «Goitered gazelles in Tuva» — uploaded UNLISTED (scheduled run, 2026-12-21)
+**Кратко для Бориса (по-русски):**
+- **028 — «A Herd of Desert Gazelles Walked Into Siberia. Nothing Like This Had Ever Happened»** — https://youtu.be/Exel0dvZRms
+  (unlisted, категория 24 — проверено yt-check; обложка стоит — со второй попытки, см. ниже; `containsSyntheticMedia: true` отправляет `yt_upload.py`). Длина **8:26**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2026-12-31, 14:00 UTC** — следующий свободный день (yt-check 2026-12-21: 022 12-25, 023 12-26, 024 12-27,
+  025 12-28, 026 12-29, 027 12-30 — все private + publishAt).
+- Тема: 12.12.2026 Госкомохотнадзор Тувы опубликовал видео жителя Чадана: в Монгун-Тайгинском районе (граница с Монголией) —
+  стадо **джейранов** (*Gazella subgutturosa*), которых в Туве никогда не регистрировали и которые не входят в фауну России
+  (Салчак: «Такого в Туве никогда не было»). Вокруг: Убсунурская котловина (ЮНЕСКО 2003), Монгун-Тайга 3970 м, биология джейрана,
+  ловушки desert kites, миграция самки Altan (WCS, 230 км), дзерен (1,5 млн; стадо 250 000 в 2007), Даурский заповедник 1987 и
+  пограничники, резавшие проволоку, рост ареала дзерена в России 260 → 29 700 км² (Кирилюк 2021), засуха и скот Монголии
+  30 → 71 млн, первый джейран в Забайкалье (январь 2020, ≈ 540 км от ареала), снег 10–15 см как предел. Настроение: **удивительное**.
+  Источник — **русский** (ТАСС, РГ, Newslab, GIPORT, НИА «Экология», «Люди Байкала») + статья Kirilyuk (Russian J. Theriology 2021).
+- **YouTube проверен** (yt-search runs 50887525585, 50890300824): о находке **нет ни одного видео ни на одном языке** — приоритет 1.
+- **Отброшены в этом запуске:** королевские грифы с ДНК кашалота (*Biology Letters*, 21.12) — английский источник, уже 2 англ.
+  Shorts и англ. дайджест; шахты Ороньско-2 (Польша) — англ. Shorts, ролик 8:14, польские 10–20 мин; рыбы различают дайверов —
+  англ. источник, рыбы были в 025. Подробно — в `script.md`.
+- **Самих животных из Тувы в видео нет** (видео жителя не под свободной лицензией): фото Commons джейранов с подписью «photo of the
+  species, not the Tuva herd», плюс реконструкция стада.
+- **Реконструкции Omni Flash: 2 клипа = $0.98** (стадо джейранов на зимней горной степи; дзерены проходят через разрыв в
+  заборе — оба с первого раза). **Декабрь: $21.49 из $30.**
+- **Обложка:** при загрузке YouTube ответил 403 на установку обложки; новым workflow **YouTube - set thumbnail only** (PR #305)
+  обложка поставлена со второй попытки («thumbnail set», run 50913255487). Глазами в YouTube Studio не проверял.
+- Мелочи, на которые стоит глянуть: настоящих съёмок джейранов на Pixabay нет — в видео фото Commons (часть из зоопарков Карлсруэ и
+  Хельсинки и питомника, так и подписано) и пейзажи; пейзажный сток — Алтай/Катунь, Баскунчак, Альпы, пустыни (Израиль, США),
+  без подписей мест; 1:04 — рельефная карта NASA бассейна Убсу-Нур очень яркая (голубая); у 3:32 стена desert kite (фото Commons,
+  вдали крошечная фигура); подпись RECONSTRUCTION (5:12, 6:47) на листах кадров закрыта меткой времени — в shots.json есть;
+  счётчики «10–43», «≈ 1.4 million», «245,160», «27,825», «≈ 195» — промежуточные числа анимации; в описании авторы четырёх фото
+  кириллицей (так в Commons). Произношение (ASR, послушать): Uvs Nuur → «avzhanur», Mongun-Taiga → «mungantiga», Chadan → «chodan»,
+  Artysh → «artis», Zabaikalye → «zabikolai», Daursky → «dorsky», Kirilyuk → «kiriuk», Kuksin → «cuxin».
+
+**Details (Claude Code):**
+- Folder `episodes/028-tuva-gazelles` (`"language": "en"`, en-US-AndrewNeural, 1314 words, voice 8:26). Uploaded by
+  `upload-built.yml` (run 50912124389) from the reviewed build run **50906449709**.
+- Pictures: 19 Commons/NASA pictures (goitered gazelle ×8, Mongolian gazelle ×6, Tuva ×2, Uvs Nuur ×2, Mongun-Taiga, desert kite),
+  60 Pixabay clips (new stock profile `gazelles-steppe`, PR #301), 2 Omni clips, 2 code maps (Tuva/Mongolia; the first jeyran 2020 —
+  positions approximate), English overlays.
+- **Commons search was failing silently**: the API answered `cirrussearch-too-busy-error` and realimg printed «0 candidates, 0 refused».
+  PR #301 prints the error and retries once after 15 s; it still fails often — run one or two queries per search and repeat.
+- realimg check refused 6 pictures (false face hits on 2 Mongolian gazelles, a goitered gazelle, Erzin rocks, a Landsat image; NASA
+  PIA03701 1152 px) → replaced (#303); `faces_ok` not used.
+- Builds: 1 (50899589142) reviewed, all 9 sheets every 2 s → #304: two near-identical clip pairs with different Pixabay ids
+  (pix:70875/70872 desert, pix:143105/62288 snowdrift — QA does not catch them), a hard-to-read label on white snow, a missing-glyph
+  box for «→» in the livestock overlay (avoid «→» in `ocean-fact` values), finale photo crop. Build 2 reviewed: sheets 04, 06–09 (the
+  changed places) checked by eye, 01–03 and 05 have the same picks as build 1 — no people or faces, no logos, no Cyrillic in frames,
+  no African animals under the jeyran's name, no hunting/dead animals; length 8:26.
+- Azure TTS answered 429 several times during build 1 (retried by the script, narration complete).
+
 
 ## Episode 027 «The northern bat of the Pyrenees» — uploaded UNLISTED (scheduled run, 2026-12-20)
 **Кратко для Бориса (по-русски):**
