@@ -27,7 +27,7 @@
   "desert-01": "pix:70875",
   "desert-02": "pix:176671",
   "desert-03": "pix:134115",
-  "desert-05": "pix:70872",
+  "desert-05": "pix:128663",
   "desert-06": "pix:89772",
   "mongolia-01": "pix:70576",
   "mongolia-02": "pix:219027",
@@ -50,13 +50,13 @@
   "first_guest-03": "pix:66302",
   "first_guest-04": "pix:143105",
   "first_guest-05": "pix:56745",
-  "first_guest-06": "pix:62288",
+  "first_guest-06": "pix:65031",
   "now-02": "pix:140025",
   "now-03": "pix:157137",
   "now-04": "pix:144966",
   "snow-01": "pix:63281",
-  "snow-02": "pix:2362",
-  "snow-03": "pix:32082",
+  "snow-02": "pix:32082",
+  "snow-03": "pix:2362",
   "snow-04": "pix:108482",
   "snow-05": "pix:103396",
   "finale-01": "pix:289855",
@@ -383,10 +383,10 @@
      "template": "ocean-fact",
      "cue": "The number of livestock rose",
      "data": {
-      "value": "30 → 71",
+      "value": 71,
       "unit": "million",
-      "label": "livestock in Mongolia",
-      "note": "2000 → 2019 · Kirilyuk 2021"
+      "label": "livestock in Mongolia · 2019",
+      "note": "≈ 30 million in 2000 · Kirilyuk 2021"
      }
     }
    ]
@@ -652,7 +652,8 @@
    "type": "external-image",
    "source": "commons:File:Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg",
    "motion": "pull-out",
-   "caption": "goitered gazelle"
+   "caption": "goitered gazelle",
+   "focus_y": 0.2
   }
  }
 }
