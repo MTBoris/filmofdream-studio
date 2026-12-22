@@ -15,7 +15,6 @@
   "hook_question-05": "pix:214622",
   "town_monkeys-03": "pix:73634",
   "town_monkeys-04": "pix:158123",
-  "howl-01": "pix:34641",
   "howl-02": "pix:90953",
   "howl-03": "pix:216057",
   "lazy-02": "pix:234735",
@@ -42,7 +41,8 @@
   "neighbors-02": "pix:8884",
   "neighbors-03": "pix:15868",
   "city-02": "pix:159904",
-  "city-03": "pix:205625"
+  "city-03": "pix:205625",
+  "again-02": "pix:34641"
  },
  "scenes": {
   "hook": {
@@ -571,13 +571,14 @@
    "type": "external-image",
    "source": "commons:File:Black Howler Monkey (Alouatta caraya) female (31432010691).jpg",
    "motion": "push-in",
-   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
+   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+   "focus_y": 0.12
   },
   "hook-03": {
    "type": "external-image",
-   "source": "commons:File:Flickr - Dario Sanches - JOÃO-DE-BARRO (Furnarius rufus) (15).jpg",
+   "source": "commons:File:Hornero nest.jpg",
    "motion": "push-in",
-   "caption": "an empty hornero nest"
+   "caption": "a hornero nest on a window"
   },
   "hook_question-01": {
    "type": "external-image",
@@ -625,7 +626,8 @@
    "type": "external-image",
    "source": "commons:File:Female and male Alouatta caraya.JPG",
    "motion": "push-in",
-   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
+   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+   "focus_y": 0.6
   },
   "howlers-02": {
    "type": "external-image",
@@ -792,11 +794,6 @@
    "motion": "pan-left",
    "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
   },
-  "again-02": {
-   "type": "external-image",
-   "source": "commons:File:Pajaro hornero al quinto dia de tranbajo - panoramio.jpg",
-   "motion": "push-in"
-  },
   "first_case-03": {
    "type": "external-image",
    "source": "commons:File:Furnarius rufus -Iguacu National Park, Parana State, Brazil -nest-8.jpg",
@@ -884,13 +881,15 @@
    "source": "commons:File:Black Howler Monkey (Alouatta caraya) female (31432010691).jpg",
    "motion": "pull-out",
    "caption": "black-and-gold howler · photo of the species",
-   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
+   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+   "focus_y": 0.12
   },
   "city-04": {
    "type": "external-image",
-   "source": "commons:File:Rufous hornero (Furnarius rufus) at nest Colonia.jpg",
-   "motion": "push-in",
-   "caption": "a hornero nest, high up"
+   "source": "commons:File:Rufous hornero (Red ovenbird)(Furnarius rufus) and nest (2).JPG",
+   "motion": "pull-out",
+   "caption": "a hornero nest in a tree",
+   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
   },
   "finale-02": {
    "type": "external-image",
@@ -913,8 +912,17 @@
   },
   "city-01": {
    "type": "external-image",
-   "source": "commons:File:Costanera de Pilar - panoramio (1).jpg",
-   "motion": "pan-left"
+   "source": "commons:File:Nido hornero en Tigre.jpg",
+   "motion": "push-in",
+   "caption": "a hornero nest on a power pole"
+  },
+  "howl-01": {
+   "type": "external-image",
+   "source": "commons:File:27776- howling howler monkey.jpg",
+   "motion": "push-in",
+   "caption": "a howler calling · Costa Rica",
+   "focus_y": 0.3,
+   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
   }
  }
 }
