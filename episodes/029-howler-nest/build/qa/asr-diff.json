@@ -317,10 +317,10 @@
   "grown",
   "male",
   "weighs",
-  "six",
+  "6",
   "to",
   "almost",
-  "eight",
+  "8",
   "kilograms",
   "males",
   "are",
@@ -362,7 +362,7 @@
   "heard",
   "up",
   "to",
-  "2",
+  "two",
   "kilometers",
   "away",
   "scientists",
@@ -412,6 +412,9 @@
   "70",
   "percent",
   "of",
+  "the",
+  "day",
+  "resting",
   "or",
   "sleeping",
   "their",
@@ -474,7 +477,6 @@
   "builds",
   "its",
   "home",
-  "out",
   "of",
   "mud",
   "and",
@@ -487,7 +489,8 @@
   "clay",
   "oven",
   "a",
-  "hornero",
+  "horn",
+  "arrow",
   "pair",
   "builds",
   "together",
@@ -510,7 +513,7 @@
   "on",
   "average",
   "about",
-  "5",
+  "five",
   "kilograms",
   "that",
   "is",
@@ -634,9 +637,8 @@
   "report",
   "from",
   "the",
-  "para",
-  "la",
-  "tierra",
+  "parra",
+  "latierra",
   "foundation",
   "in",
   "pilar",
@@ -646,7 +648,7 @@
   "by",
   "wendy",
   "yael",
-  "kobrinsky",
+  "kubrinsky",
   "had",
   "been",
   "following",
@@ -966,7 +968,7 @@
   "to",
   "eat",
   "clay",
-  "tombopida",
+  "tombopada",
   "has",
   "the",
   "highest",
@@ -1033,8 +1035,7 @@
   "answer",
   "soil",
   "can",
-  "give",
-  "an",
+  "given",
   "animal",
   "minerals",
   "that",
@@ -1156,7 +1157,6 @@
   "about",
   "dangers",
   "to",
-  "the",
   "monkeys",
   "about",
   "a",
@@ -1165,8 +1165,7 @@
   "dogs",
   "many",
   "named",
-  "power",
-  "lines",
+  "powerlines",
   "for",
   "a",
   "monkey",
@@ -1234,7 +1233,6 @@
   "clay",
   "high",
   "in",
-  "the",
   "trees",
   "with",
   "no",
@@ -1311,7 +1309,6 @@
   "scientists",
   "subscribe",
   "to",
-  "film",
   "of",
   "dream",
   "next",
@@ -1366,7 +1363,7 @@
    "minor": false
   },
   {
-   "t": 59.1,
+   "t": 59.0,
    "op": "delete",
    "expected": "two",
    "heard": "",
@@ -1402,11 +1399,20 @@
    "minor": false
   },
   {
-   "t": 139.9,
+   "t": 124.3,
    "op": "delete",
-   "expected": "two",
+   "expected": "six",
    "heard": "",
-   "line": "Howlers have an enlarged bone in the throat that helps them make their calls. The howl of this species can be heard up to two kilometers away.",
+   "line": "A grown male weighs six to almost eight kilograms. Males are about half as heavy again as the females.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 125.2,
+   "op": "delete",
+   "expected": "eight",
+   "heard": "",
+   "line": "A grown male weighs six to almost eight kilograms. Males are about half as heavy again as the females.",
    "flags": [],
    "minor": false
   },
@@ -1423,15 +1429,6 @@
    "t": 157.7,
    "op": "delete",
    "expected": "seventy",
-   "heard": "",
-   "line": "They live mostly on leaves. And they take life slowly. Black-and-gold howlers spend up to sixty or seventy percent of the day resting or sleeping.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 158.9,
-   "op": "delete",
-   "expected": "the day resting",
    "heard": "",
    "line": "They live mostly on leaves. And they take life slowly. Black-and-gold howlers spend up to sixty or seventy percent of the day resting or sleeping.",
    "flags": [],
@@ -1456,11 +1453,20 @@
    "minor": false
   },
   {
-   "t": 197.9,
+   "t": 183.0,
    "op": "delete",
-   "expected": "five",
+   "expected": "out",
    "heard": "",
-   "line": "A finished nest weighs, on average, about five kilograms. That is about a hundred times more than the bird.",
+   "line": "Hornero comes from the Spanish word for oven. Because this bird builds its home out of mud, and the home looks like an old clay oven.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 187.5,
+   "op": "replace",
+   "expected": "hornero",
+   "heard": "horn arrow",
+   "line": "A hornero pair builds together. They use mud mixed with plant fibers, hair, dung, and small stones.",
    "flags": [],
    "minor": false
   },
@@ -1492,7 +1498,29 @@
    "minor": false
   },
   {
-   "t": 282.3,
+   "t": 247.2,
+   "op": "replace",
+   "expected": "Para La Tierra",
+   "heard": "parra latierra",
+   "line": "In December twenty twenty-six, the journal Primates published a short report from the Para La Tierra foundation in Pilar.",
+   "flags": [
+    "name"
+   ],
+   "minor": true
+  },
+  {
+   "t": 252.5,
+   "op": "replace",
+   "expected": "Kobrinsky",
+   "heard": "kubrinsky",
+   "line": "Its team, led by Wendy Yael Kobrinsky, had been following one urban group of howlers for more than a year.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
+   "t": 282.4,
    "op": "delete",
    "expected": "eleven",
    "heard": "",
@@ -1537,7 +1565,7 @@
    "minor": false
   },
   {
-   "t": 326.9,
+   "t": 326.8,
    "op": "delete",
    "expected": "nineteen ninety-four ninety-four",
    "heard": "",
@@ -1575,14 +1603,23 @@
    "minor": true
   },
   {
-   "t": 382.3,
+   "t": 382.7,
    "op": "replace",
    "expected": "Tambopata",
-   "heard": "tombopida",
+   "heard": "tombopada",
    "line": "In the Tambopata reserve, hundreds of macaws and parrots gather on river banks to eat clay. Tambopata has the highest concentration of such bird clay licks in the world.",
    "flags": [
     "name"
    ],
+   "minor": false
+  },
+  {
+   "t": 407.3,
+   "op": "replace",
+   "expected": "give an",
+   "heard": "given",
+   "line": "The scientists do not give a final answer. Soil can give an animal minerals that are missing from its food. It may help against parasites. Or it may neutralize toxins from leaves.",
+   "flags": [],
    "minor": false
   },
   {
@@ -1591,6 +1628,24 @@
    "expected": "researchers",
    "heard": "researcher s",
    "line": "One more thing caught the researchers' attention. The baby started doing it soon after the older female.",
+   "flags": [],
+   "minor": true
+  },
+  {
+   "t": 451.0,
+   "op": "delete",
+   "expected": "the",
+   "heard": "",
+   "line": "In Pilar, the ground can be a risky place for a monkey. When people were asked about dangers to the monkeys, about a third named dogs. Many named power lines.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 454.6,
+   "op": "replace",
+   "expected": "power lines",
+   "heard": "powerlines",
+   "line": "In Pilar, the ground can be a risky place for a monkey. When people were asked about dangers to the monkeys, about a third named dogs. Many named power lines.",
    "flags": [],
    "minor": true
   },
@@ -1604,12 +1659,32 @@
    "minor": false
   },
   {
+   "t": 479.2,
+   "op": "delete",
+   "expected": "the",
+   "heard": "",
+   "line": "But whatever the reason, the nest gave her clay high in the trees, with no need to climb down. Just like the young female in Brazil, decades earlier.",
+   "flags": [],
+   "minor": false
+  },
+  {
    "t": 506.6,
    "op": "replace",
    "expected": "animals",
    "heard": "animal",
    "line": "And if you want more true stories about animals surprising scientists, subscribe to Film of Dream. Next time, we will follow another discovery, all the way to the end.",
    "flags": [],
+   "minor": false
+  },
+  {
+   "t": 509.1,
+   "op": "delete",
+   "expected": "Film",
+   "heard": "",
+   "line": "And if you want more true stories about animals surprising scientists, subscribe to Film of Dream. Next time, we will follow another discovery, all the way to the end.",
+   "flags": [
+    "name"
+   ],
    "minor": false
   }
  ]

@@ -7,6 +7,7 @@
    "dur": 4.96,
    "source": "commons:File:Black Howler Monkey (Alouatta caraya) female (31432010691).jpg",
    "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+   "focus_y": 0.12,
    "overlay": {
     "template": "lower-third",
     "cue": "In a small town in Paraguay",
@@ -47,13 +48,13 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 4.97,
-   "source": "commons:File:Flickr - Dario Sanches - JOÃO-DE-BARRO (Furnarius rufus) (15).jpg",
-   "caption": "an empty hornero nest",
+   "source": "commons:File:Hornero nest.jpg",
+   "caption": "a hornero nest on a window",
    "scene": "hook",
    "n": 2,
    "start": 9.92,
    "end": 14.89,
-   "asset_id": "commons-flickr-dario-sanches-jo-o-de-barro-furnarius-rufus-15"
+   "asset_id": "commons-hornero-nest"
   },
   {
    "id": "hook_question-01",
@@ -443,6 +444,7 @@
    "dur": 5.25,
    "source": "commons:File:Female and male Alouatta caraya.JPG",
    "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+   "focus_y": 0.6,
    "overlay": {
     "template": "lower-third",
     "cue": "These monkeys are black-and-gold howlers",
@@ -529,22 +531,18 @@
   },
   {
    "id": "howl-01",
-   "type": "stock",
-   "query": "howler monkey",
-   "queries": [
-    "monkey howling",
-    "rainforest canopy",
-    "jungle morning mist",
-    "monkey tree",
-    "rainforest",
-    "bird nest"
-   ],
+   "type": "external-image",
+   "motion": "push-in",
    "dur": 5.67,
-   "pick": 34641,
+   "source": "commons:File:27776- howling howler monkey.jpg",
+   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+   "focus_y": 0.3,
+   "caption": "a howler calling · Costa Rica",
    "scene": "howl",
    "n": 0,
    "start": 131.06,
-   "end": 136.73
+   "end": 136.73,
+   "asset_id": "commons-27776-howling-howler-monkey"
   },
   {
    "id": "howl-02",
@@ -1056,15 +1054,20 @@
   },
   {
    "id": "again-02",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "monkey tree",
+   "queries": [
+    "howler monkey",
+    "bird nest mud",
+    "rainforest",
+    "bird nest"
+   ],
    "dur": 5.45,
-   "source": "commons:File:Pajaro hornero al quinto dia de tranbajo - panoramio.jpg",
+   "pick": 34641,
    "scene": "again",
    "n": 1,
    "start": 295.91,
-   "end": 301.36,
-   "asset_id": "commons-pajaro-hornero-al-quinto-dia-de-tranbajo-panoramio"
+   "end": 301.36
   },
   {
    "id": "first_case-01",
@@ -1535,6 +1538,7 @@
    "dur": 4.85,
    "source": "commons:File:Black Howler Monkey (Alouatta caraya) female (31432010691).jpg",
    "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+   "focus_y": 0.12,
    "caption": "black-and-gold howler · photo of the species",
    "scene": "learning",
    "n": 2,
@@ -1545,14 +1549,15 @@
   {
    "id": "city-01",
    "type": "external-image",
-   "motion": "pan-left",
+   "motion": "push-in",
    "dur": 4.59,
-   "source": "commons:File:Costanera de Pilar - panoramio (1).jpg",
+   "source": "commons:File:Nido hornero en Tigre.jpg",
+   "caption": "a hornero nest on a power pole",
    "scene": "city",
    "n": 0,
    "start": 442.23,
    "end": 446.82,
-   "asset_id": "commons-costanera-de-pilar-panoramio-1"
+   "asset_id": "commons-nido-hornero-en-tigre"
   },
   {
    "id": "city-02",
@@ -1594,7 +1599,7 @@
      "sub": "dangers named by Pilar residents",
      "km_label": "km"
     },
-    "start": 452.005,
+    "start": 452.004,
     "end": 458.08
    },
    "pick": 205625,
@@ -1606,15 +1611,16 @@
   {
    "id": "city-04",
    "type": "external-image",
-   "motion": "push-in",
+   "motion": "pull-out",
    "dur": 6.66,
-   "source": "commons:File:Rufous hornero (Furnarius rufus) at nest Colonia.jpg",
-   "caption": "a hornero nest, high up",
+   "source": "commons:File:Rufous hornero (Red ovenbird)(Furnarius rufus) and nest (2).JPG",
+   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+   "caption": "a hornero nest in a tree",
    "scene": "city",
    "n": 3,
    "start": 458.08,
    "end": 464.74,
-   "asset_id": "commons-rufous-hornero-furnarius-rufus-at-nest-colonia"
+   "asset_id": "commons-rufous-hornero-red-ovenbird-furnarius-rufus-and-nest-2"
   },
   {
    "id": "finale-01",
@@ -1636,7 +1642,7 @@
      "subtitle": "minerals, medicine, or eggs? · nobody knows yet",
      "km_label": "km"
     },
-    "start": 468.128,
+    "start": 468.127,
     "end": 471.3
    },
    "pick": 224535,
