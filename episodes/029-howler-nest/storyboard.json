@@ -127,11 +127,16 @@
     {
      "id": "pilar-01",
      "type": "stock",
-     "query": "wetland aerial",
+     "query": "paraguay river",
      "queries": [
-      "pantanal",
-      "marsh aerial",
-      "river wetland"
+      "wetlands",
+      "small town roofs",
+      "river sunset",
+      "marsh",
+      "howler monkey",
+      "monkey tree",
+      "rainforest",
+      "bird nest"
      ],
      "dur": 4.73,
      "overlay": {
@@ -179,7 +184,8 @@
        ],
        "note": "positions approximate"
       }
-     }
+     },
+     "pick": "pix:203678"
     },
     {
      "id": "pilar-02",
@@ -292,22 +298,29 @@
     {
      "id": "neighbors-01",
      "type": "stock",
-     "query": "tiled roof",
+     "query": "roof tiles",
      "queries": [
-      "roof tiles",
-      "red roof",
-      "terracotta roof"
+      "small town roofs",
+      "monkey roof",
+      "monkey tree",
+      "howler monkey",
+      "rainforest",
+      "bird nest"
      ],
-     "dur": 4.31
+     "dur": 4.31,
+     "pick": "pix:200512"
     },
     {
      "id": "neighbors-02",
      "type": "stock",
-     "query": "village aerial",
+     "query": "small town roofs",
      "queries": [
-      "small town drone",
-      "rooftops",
-      "village rooftops"
+      "roof tiles",
+      "monkey roof",
+      "monkey tree",
+      "howler monkey",
+      "rainforest",
+      "bird nest"
      ],
      "dur": 5.58,
      "overlay": {
@@ -319,16 +332,20 @@
        "label": "called meetings with the monkeys peaceful",
        "note": "survey of Pilar residents · Alesci et al. 2022"
       }
-     }
+     },
+     "pick": "pix:8884"
     },
     {
      "id": "neighbors-03",
      "type": "stock",
-     "query": "rooftops",
+     "query": "monkey roof",
      "queries": [
-      "old roof",
       "roof tiles",
-      "tin roof"
+      "small town roofs",
+      "monkey tree",
+      "howler monkey",
+      "rainforest",
+      "bird nest"
      ],
      "dur": "rest",
      "overlay": {
@@ -338,7 +355,8 @@
        "text": "Main complaint: damaged roofs",
        "sub": "survey of Pilar residents"
       }
-     }
+     },
+     "pick": "pix:15868"
     }
    ]
   },
@@ -1212,34 +1230,37 @@
    "shots": [
     {
      "id": "city-01",
-     "type": "stock",
-     "query": "power lines",
-     "queries": [
-      "power line",
-      "utility pole",
-      "wires sky"
-     ],
-     "dur": 4.59
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 4.59,
+     "source": "commons:File:Costanera de Pilar - panoramio (1).jpg"
     },
     {
      "id": "city-02",
      "type": "stock",
-     "query": "village street",
+     "query": "small town roofs",
      "queries": [
-      "quiet street",
-      "rooftops",
-      "small town"
+      "power lines",
+      "dog street",
+      "monkey tree",
+      "bird nest",
+      "howler monkey",
+      "rainforest"
      ],
-     "dur": 4.59
+     "dur": 4.59,
+     "pick": "pix:159904"
     },
     {
      "id": "city-03",
      "type": "stock",
-     "query": "dog sleeping",
+     "query": "dog street",
      "queries": [
-      "dog resting",
-      "dog lying",
-      "stray dog"
+      "power lines",
+      "small town roofs",
+      "monkey tree",
+      "bird nest",
+      "howler monkey",
+      "rainforest"
      ],
      "dur": 6.67,
      "overlay": {
@@ -1249,7 +1270,8 @@
        "text": "Dogs · power lines",
        "sub": "dangers named by Pilar residents"
       }
-     }
+     },
+     "pick": "pix:205625"
     },
     {
      "id": "city-04",
