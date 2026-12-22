@@ -36,7 +36,13 @@
   "finale-03": "pix:361058",
   "finale-05": "pix:215374",
   "finale-07": "pix:179807",
-  "finale-08": "pix:257240"
+  "finale-08": "pix:257240",
+  "pilar-01": "pix:203678",
+  "neighbors-01": "pix:200512",
+  "neighbors-02": "pix:8884",
+  "neighbors-03": "pix:15868",
+  "city-02": "pix:159904",
+  "city-03": "pix:205625"
  },
  "scenes": {
   "hook": {
@@ -905,61 +911,10 @@
    "motion": "pan-left",
    "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
   },
-  "neighbors-01": {
-   "query": "tiled roof",
-   "queries": [
-    "roof tiles",
-    "red roof",
-    "terracotta roof"
-   ]
-  },
-  "neighbors-02": {
-   "query": "village aerial",
-   "queries": [
-    "small town drone",
-    "rooftops",
-    "village rooftops"
-   ]
-  },
-  "neighbors-03": {
-   "query": "rooftops",
-   "queries": [
-    "old roof",
-    "roof tiles",
-    "tin roof"
-   ]
-  },
   "city-01": {
-   "query": "power lines",
-   "queries": [
-    "power line",
-    "utility pole",
-    "wires sky"
-   ]
-  },
-  "city-02": {
-   "query": "village street",
-   "queries": [
-    "quiet street",
-    "rooftops",
-    "small town"
-   ]
-  },
-  "city-03": {
-   "query": "dog sleeping",
-   "queries": [
-    "dog resting",
-    "dog lying",
-    "stray dog"
-   ]
-  },
-  "pilar-01": {
-   "query": "wetland aerial",
-   "queries": [
-    "pantanal",
-    "marsh aerial",
-    "river wetland"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Costanera de Pilar - panoramio (1).jpg",
+   "motion": "pan-left"
   }
  }
 }
