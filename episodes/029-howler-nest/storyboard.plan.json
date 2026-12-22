@@ -564,7 +564,8 @@
   "hook-01": {
    "type": "external-image",
    "source": "commons:File:Black Howler Monkey (Alouatta caraya) female (31432010691).jpg",
-   "motion": "push-in"
+   "motion": "push-in",
+   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
   },
   "hook-03": {
    "type": "external-image",
@@ -734,15 +735,16 @@
   },
   "discovery-01": {
    "type": "external-image",
-   "source": "commons:File:Ñeembucú Department, Paraguay - panoramio.jpg",
-   "motion": "push-in",
-   "caption": "Ñeembucú, Paraguay"
+   "source": "commons:File:Cows foraging in Arroyo Ñeembucú in Pilar.jpg",
+   "motion": "pan-right",
+   "caption": "wetlands near Pilar"
   },
   "discovery-02": {
    "type": "external-image",
    "source": "commons:File:Black Howler (Alouatta caraya).jpg",
    "motion": "push-in",
-   "caption": "black-and-gold howler"
+   "caption": "black-and-gold howler",
+   "faces_ok": "false face hit on branches at dusk (a howler in silhouette), no people: checked by eye on the contact sheet"
   },
   "nest_meal-01": {
    "type": "external-image",
@@ -754,7 +756,8 @@
    "type": "external-image",
    "source": "commons:File:Furnarius rufus PR 1.jpg",
    "motion": "push-in",
-   "focus_y": 0.35
+   "focus_y": 0.35,
+   "faces_ok": "false face hit on a bird nest / street lamp, no people: checked by eye on the contact sheet"
   },
   "nest_meal-03": {
    "type": "video",
@@ -767,7 +770,8 @@
   "nest_meal-04": {
    "type": "external-image",
    "source": "commons:File:Flickr - Dario Sanches - JOÃO-DE-BARRO (Furnarius rufus) (6).jpg",
-   "motion": "push-in"
+   "motion": "push-in",
+   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
   },
   "copy-01": {
    "type": "external-image",
@@ -831,7 +835,8 @@
    "type": "external-image",
    "source": "commons:File:Alouatta belzebul 340251353.jpg",
    "motion": "push-in",
-   "caption": "red-handed howler"
+   "caption": "red-handed howler",
+   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
   },
   "clay_licks-01": {
    "type": "external-image",
@@ -872,7 +877,8 @@
    "type": "external-image",
    "source": "commons:File:Black Howler Monkey (Alouatta caraya) female (31432010691).jpg",
    "motion": "pull-out",
-   "caption": "black-and-gold howler · photo of the species"
+   "caption": "black-and-gold howler · photo of the species",
+   "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
   },
   "city-04": {
    "type": "external-image",
@@ -884,7 +890,8 @@
    "type": "external-image",
    "source": "commons:File:Black Howler (Alouatta caraya).jpg",
    "motion": "pull-out",
-   "caption": "black-and-gold howler at dusk"
+   "caption": "black-and-gold howler at dusk",
+   "faces_ok": "false face hit on branches at dusk (a howler in silhouette), no people: checked by eye on the contact sheet"
   },
   "finale-04": {
    "type": "external-image",
