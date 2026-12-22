@@ -9,16 +9,11 @@
    "shots": [
     {
      "id": "hook-01",
-     "type": "stock",
-     "query": "howler monkey",
-     "queries": [
-      "monkey tree",
-      "bird nest mud",
-      "monkey branch",
-      "rainforest",
-      "bird nest"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 4.96,
+     "source": "commons:File:Black Howler Monkey (Alouatta caraya) female (31432010691).jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "overlay": {
       "template": "lower-third",
       "cue": "In a small town in Paraguay",
@@ -39,15 +34,15 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": 4.96
+     "dur": 4.96,
+     "pick": "pix:13663"
     },
     {
      "id": "hook-03",
      "type": "external-image",
      "motion": "push-in",
      "dur": "rest",
-     "source": "commons:File:Nido de un Hornero común fotografiado en la provincia de Buenos Aires, Argentina.jpg",
-     "focus_y": 0.4,
+     "source": "commons:File:Flickr - Dario Sanches - JOÃO-DE-BARRO (Furnarius rufus) (15).jpg",
      "caption": "an empty hornero nest"
     }
    ]
@@ -62,7 +57,8 @@
      "motion": "push-in",
      "dur": 4.62,
      "source": "commons:File:Female and infant Alouatta caraya.JPG",
-     "caption": "black-and-gold howlers · photo of the species"
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+     "caption": "black-and-gold howler · photo of the species"
     },
     {
      "id": "hook_question-02",
@@ -75,7 +71,8 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": 4.62
+     "dur": 4.62,
+     "pick": "pix:265333"
     },
     {
      "id": "hook_question-03",
@@ -96,20 +93,16 @@
        "text": "Seen only twice",
        "sub": "soil eating in black-and-gold howlers"
       }
-     }
+     },
+     "pick": "pix:148042"
     },
     {
      "id": "hook_question-04",
-     "type": "stock",
-     "query": "monkey tree",
-     "queries": [
-      "howler monkey",
-      "baby monkey",
-      "monkey eating",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": 6.57
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.57,
+     "source": "commons:File:Hembra de Carayá.jpg",
+     "caption": "black-and-gold howler · female"
     },
     {
      "id": "hook_question-05",
@@ -122,7 +115,8 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:214622"
     }
    ]
   },
@@ -133,16 +127,11 @@
     {
      "id": "pilar-01",
      "type": "stock",
-     "query": "paraguay river",
+     "query": "wetland aerial",
      "queries": [
-      "wetlands",
-      "small town roofs",
-      "river sunset",
-      "marsh",
-      "howler monkey",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
+      "pantanal",
+      "marsh aerial",
+      "river wetland"
      ],
      "dur": 4.73,
      "overlay": {
@@ -220,9 +209,9 @@
     {
      "id": "pilar-04",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pan-left",
      "dur": "rest",
-     "source": "commons:File:Catedral de Pilar Reflejada en el Agua.jpg",
+     "source": "commons:File:Costanera de Pilar - panoramio.jpg",
      "caption": "Pilar, Paraguay"
     }
    ]
@@ -237,6 +226,7 @@
      "motion": "push-in",
      "dur": 5.9,
      "source": "commons:File:Alouatta caraya - Luan Mazzeo - 434419847.jpeg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "overlay": {
       "template": "ocean-fact",
       "cue": "Scientists counted about fifteen groups",
@@ -249,17 +239,11 @@
     },
     {
      "id": "town_monkeys-02",
-     "type": "stock",
-     "query": "monkey tree",
-     "queries": [
-      "howler monkey",
-      "mango tree",
-      "avocado tree",
-      "monkey roof",
-      "rainforest",
-      "bird nest"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.9,
+     "source": "commons:File:Black Howler Monkey (Alouatta caraya) female (31432114641).jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "overlay": {
       "template": "lower-third",
       "cue": "The groups even have names",
@@ -281,7 +265,8 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": 5.9
+     "dur": 5.9,
+     "pick": "pix:73634"
     },
     {
      "id": "town_monkeys-04",
@@ -295,7 +280,8 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:158123"
     }
    ]
   },
@@ -306,28 +292,22 @@
     {
      "id": "neighbors-01",
      "type": "stock",
-     "query": "roof tiles",
+     "query": "tiled roof",
      "queries": [
-      "small town roofs",
-      "monkey roof",
-      "monkey tree",
-      "howler monkey",
-      "rainforest",
-      "bird nest"
+      "roof tiles",
+      "red roof",
+      "terracotta roof"
      ],
      "dur": 4.31
     },
     {
      "id": "neighbors-02",
      "type": "stock",
-     "query": "small town roofs",
+     "query": "village aerial",
      "queries": [
-      "roof tiles",
-      "monkey roof",
-      "monkey tree",
-      "howler monkey",
-      "rainforest",
-      "bird nest"
+      "small town drone",
+      "rooftops",
+      "village rooftops"
      ],
      "dur": 5.58,
      "overlay": {
@@ -344,14 +324,11 @@
     {
      "id": "neighbors-03",
      "type": "stock",
-     "query": "monkey roof",
+     "query": "rooftops",
      "queries": [
+      "old roof",
       "roof tiles",
-      "small town roofs",
-      "monkey tree",
-      "howler monkey",
-      "rainforest",
-      "bird nest"
+      "tin roof"
      ],
      "dur": "rest",
      "overlay": {
@@ -375,6 +352,7 @@
      "motion": "push-in",
      "dur": 5.25,
      "source": "commons:File:Female and male Alouatta caraya.JPG",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "overlay": {
       "template": "lower-third",
       "cue": "These monkeys are black-and-gold howlers",
@@ -390,6 +368,7 @@
      "motion": "push-in",
      "dur": 5.25,
      "source": "commons:File:Alouatta caraya male.JPG",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "caption": "male · black"
     },
     {
@@ -398,6 +377,7 @@
      "motion": "push-in",
      "dur": 5.25,
      "source": "commons:File:Alouatta caraya lactant female.JPG",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "caption": "female · golden"
     },
     {
@@ -406,6 +386,7 @@
      "motion": "push-in",
      "dur": 5.25,
      "source": "commons:File:Alouatta caraya 339565014.jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "overlay": {
       "template": "ocean-fact",
       "cue": "A grown male weighs",
@@ -419,17 +400,11 @@
     },
     {
      "id": "howlers-05",
-     "type": "stock",
-     "query": "howler monkey",
-     "queries": [
-      "black howler monkey",
-      "monkey family tree",
-      "monkey baby",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Female Black Howler Monkey.jpg",
+     "caption": "black-and-gold howler · female"
     }
    ]
   },
@@ -449,7 +424,8 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": 5.67
+     "dur": 5.67,
+     "pick": "pix:34641"
     },
     {
      "id": "howl-02",
@@ -472,7 +448,8 @@
        "unit": "km",
        "label": "a howl can carry up to"
       }
-     }
+     },
+     "pick": "pix:90953"
     },
     {
      "id": "howl-03",
@@ -486,7 +463,8 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:216057"
     }
    ]
   },
@@ -496,18 +474,11 @@
    "shots": [
     {
      "id": "lazy-01",
-     "type": "stock",
-     "query": "howler monkey sleeping",
-     "queries": [
-      "monkey resting",
-      "monkey tail branch",
-      "monkey eating leaves",
-      "howler monkey",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": 6.9
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.9,
+     "source": "commons:File:Alouatta guariba red handed howler Paraiba Brazil.jpg",
+     "caption": "a howler eating leaves · red-handed howler"
     },
     {
      "id": "lazy-02",
@@ -531,7 +502,8 @@
        "unit": "%",
        "label": "of the day resting or sleeping"
       }
-     }
+     },
+     "pick": "pix:234735"
     },
     {
      "id": "lazy-03",
@@ -590,6 +562,7 @@
      "motion": "push-in",
      "dur": 5.8,
      "source": "commons:File:Hornero (Furnarius rufus), comienzo de nido, Uruguay, 2018.jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "caption": "a new nest, just started"
     },
     {
@@ -615,6 +588,7 @@
      "motion": "push-in",
      "dur": 5.8,
      "source": "commons:File:Rufous hornero (Red ovenbird)(Furnarius rufus) and nest (2).JPG",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "caption": "hornero nest on a branch"
     },
     {
@@ -623,6 +597,7 @@
      "motion": "push-in",
      "dur": 5.8,
      "source": "commons:File:Hornero (Furnarius rufus), interior del nido, Uruguay, 2018.jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "caption": "inside a hornero nest"
     },
     {
@@ -645,6 +620,7 @@
      "motion": "push-in",
      "dur": 6.53,
      "source": "commons:File:051 Rufous hornero in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "overlay": {
       "template": "lower-third",
       "cue": "it has been the national bird of Argentina",
@@ -668,6 +644,7 @@
      "motion": "push-in",
      "dur": 6.53,
      "source": "commons:File:Rufous hornero (Furnarius rufus) at nest Colonia 3.jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "caption": "rufous hornero at its nest"
     },
     {
@@ -686,15 +663,11 @@
    "shots": [
     {
      "id": "discovery-01",
-     "type": "stock",
-     "query": "howler monkey",
-     "queries": [
-      "monkey tree",
-      "paraguay river",
-      "rainforest",
-      "bird nest"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 5.23,
+     "source": "commons:File:Cows foraging in Arroyo Ñeembucú in Pilar.jpg",
+     "caption": "wetlands near Pilar",
      "overlay": {
       "template": "lower-third",
       "cue": "the journal Primates published",
@@ -706,15 +679,12 @@
     },
     {
      "id": "discovery-02",
-     "type": "stock",
-     "query": "monkey tree",
-     "queries": [
-      "howler monkey",
-      "paraguay river",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": 5.23
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.23,
+     "source": "commons:File:Black Howler (Alouatta caraya).jpg",
+     "faces_ok": "false face hit on branches at dusk (a howler in silhouette), no people: checked by eye on the contact sheet",
+     "caption": "black-and-gold howler"
     },
     {
      "id": "discovery-03",
@@ -726,7 +696,8 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:175828"
     }
    ]
   },
@@ -736,23 +707,20 @@
    "shots": [
     {
      "id": "nest_meal-01",
-     "type": "stock",
-     "query": "howler monkey",
-     "queries": [
-      "monkey eating",
-      "bird nest mud",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": 3.81
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 3.81,
+     "source": "commons:File:Hembra de Carayá.jpg",
+     "caption": "black-and-gold howler · photo of the species"
     },
     {
      "id": "nest_meal-02",
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.1,
-     "source": "commons:File:Flickr - Dario Sanches - JOÃO-DE-BARRO (Furnarius rufus) (15).jpg",
+     "source": "commons:File:Furnarius rufus PR 1.jpg",
+     "faces_ok": "false face hit on a bird nest / street lamp, no people: checked by eye on the contact sheet",
+     "focus_y": 0.35,
      "overlay": {
       "template": "lower-third",
       "cue": "went up to an abandoned hornero nest",
@@ -774,16 +742,11 @@
     },
     {
      "id": "nest_meal-04",
-     "type": "stock",
-     "query": "howler monkey",
-     "queries": [
-      "monkey eating",
-      "bird nest mud",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Flickr - Dario Sanches - JOÃO-DE-BARRO (Furnarius rufus) (6).jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
     }
    ]
   },
@@ -793,31 +756,20 @@
    "shots": [
     {
      "id": "copy-01",
-     "type": "stock",
-     "query": "baby monkey",
-     "queries": [
-      "monkey mother baby",
-      "howler monkey baby",
-      "howler monkey",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": 3.13
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 3.13,
+     "source": "commons:File:Female and infant Alouatta caraya.JPG",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+     "caption": "black-and-gold howler · photo of the species"
     },
     {
      "id": "copy-02",
-     "type": "stock",
-     "query": "monkey mother baby",
-     "queries": [
-      "baby monkey",
-      "howler monkey baby",
-      "howler monkey",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 5.1,
+     "source": "commons:File:Alouatta caraya lactant female.JPG",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "overlay": {
       "template": "ocean-fact",
       "cue": "A baby female, around eleven months old",
@@ -840,7 +792,8 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:136435"
     }
    ]
   },
@@ -866,19 +819,15 @@
        "text": "Two days later",
        "sub": "she came back to the nest"
       }
-     }
+     },
+     "pick": "pix:253423"
     },
     {
      "id": "again-02",
-     "type": "stock",
-     "query": "monkey tree",
-     "queries": [
-      "howler monkey",
-      "bird nest mud",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Pajaro hornero al quinto dia de tranbajo - panoramio.jpg"
     }
    ]
   },
@@ -898,7 +847,8 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": 5.23
+     "dur": 5.23,
+     "pick": "pix:234124"
     },
     {
      "id": "first_case-02",
@@ -920,7 +870,8 @@
        "text": "9 September 1989",
        "sub": "southern Brazil · the first known case"
       }
-     }
+     },
+     "pick": "pix:163778"
     },
     {
      "id": "first_case-03",
@@ -951,7 +902,8 @@
        "unit": "m",
        "label": "above the ground"
       }
-     }
+     },
+     "pick": "pix:114514"
     }
    ]
   },
@@ -978,7 +930,8 @@
        "text": "Bicca-Marques & Calegaro-Marques",
        "sub": "Neotropical Primates · 1994"
       }
-     }
+     },
+     "pick": "pix:124828"
     },
     {
      "id": "first_paper-02",
@@ -1018,23 +971,16 @@
        "text": "Geophagy",
        "sub": "eating soil or clay"
       }
-     }
+     },
+     "pick": "pix:246463"
     },
     {
      "id": "geophagy-02",
-     "type": "stock",
-     "query": "red soil",
-     "queries": [
-      "clay",
-      "chimpanzee",
-      "gorilla",
-      "butterflies mud",
-      "howler monkey",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
+     "type": "external-image",
+     "motion": "pull-out",
      "dur": 5.89,
+     "source": "commons:File:Alouatta caraya 339565014.jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "overlay": {
       "template": "ocean-fact",
       "cue": "one hundred and thirty-six species of primates",
@@ -1050,6 +996,7 @@
      "motion": "push-in",
      "dur": 5.89,
      "source": "commons:File:Common chimpanzee (Pan troglodytes schweinfurthii) feeding.jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "caption": "chimpanzee · Kibale, Uganda"
     },
     {
@@ -1058,31 +1005,25 @@
      "motion": "push-in",
      "dur": 5.89,
      "source": "commons:File:Mountain gorilla (Gorilla beringei beringei) eating.jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "caption": "mountain gorilla"
     },
     {
      "id": "geophagy-05",
-     "type": "stock",
-     "query": "butterflies mud",
-     "queries": [
-      "clay",
-      "red soil",
-      "chimpanzee",
-      "gorilla",
-      "howler monkey",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": 5.89
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.89,
+     "source": "commons:File:Red-handed howler monkey (Alouatta belzebul).jpg",
+     "caption": "red-handed howler · Brazil"
     },
     {
      "id": "geophagy-06",
      "type": "external-image",
      "motion": "push-in",
      "dur": "rest",
-     "source": "commons:File:Alouatta guariba red handed howler Paraiba Brazil.jpg",
-     "caption": "red-handed howler · Brazil"
+     "source": "commons:File:Alouatta belzebul 340251353.jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+     "caption": "red-handed howler"
     }
    ]
   },
@@ -1096,6 +1037,7 @@
      "motion": "push-in",
      "dur": 6.81,
      "source": "commons:File:Parrots at a clay lick -Tambopata National Reserve, Peru-8b.jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
      "overlay": {
       "template": "lower-third",
       "cue": "In the Tambopata reserve",
@@ -1123,10 +1065,19 @@
     },
     {
      "id": "clay_licks-04",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "riverbank",
+     "queries": [
+      "macaws",
+      "scarlet macaw",
+      "parrots",
+      "amazon river",
+      "howler monkey",
+      "monkey tree",
+      "rainforest",
+      "bird nest"
+     ],
      "dur": "rest",
-     "source": "commons:File:The Mackaw Clay Lick Tambopata River (258135891).jpeg",
      "overlay": {
       "template": "lower-third",
       "cue": "the main reason is salt",
@@ -1134,7 +1085,8 @@
        "text": "Sodium?",
        "sub": "their food there is poor in salt"
       }
-     }
+     },
+     "pick": "pix:112873"
     }
    ]
   },
@@ -1144,16 +1096,11 @@
    "shots": [
     {
      "id": "ideas-01",
-     "type": "stock",
-     "query": "howler monkey",
-     "queries": [
-      "monkey eating leaves",
-      "bird eggs nest",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": 5.46
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.46,
+     "source": "commons:File:Female and male Alouatta caraya.JPG",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
     },
     {
      "id": "ideas-02",
@@ -1174,7 +1121,8 @@
        "text": "Minerals? Parasites? Toxins?",
        "sub": "ideas, not proof"
       }
-     }
+     },
+     "pick": "pix:163460"
     },
     {
      "id": "ideas-03",
@@ -1187,7 +1135,8 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": 5.46
+     "dur": 5.46,
+     "pick": "pix:104921"
     },
     {
      "id": "ideas-04",
@@ -1208,20 +1157,16 @@
        "text": "Or eggs?",
        "sub": "when plant food is scarce"
       }
-     }
+     },
+     "pick": "pix:90433"
     },
     {
      "id": "ideas-05",
-     "type": "stock",
-     "query": "howler monkey",
-     "queries": [
-      "monkey eating leaves",
-      "bird eggs nest",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Rufous hornero (Furnarius rufus) at nest Colonia 2.jpg",
+     "caption": "rufous hornero"
     }
    ]
   },
@@ -1231,16 +1176,10 @@
    "shots": [
     {
      "id": "learning-01",
-     "type": "stock",
-     "query": "baby monkey",
-     "queries": [
-      "monkey mother baby",
-      "howler monkey",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": 4.86
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 4.86,
+     "source": "commons:File:Alouatta caraya - Luan Mazzeo - 434419895.jpeg"
     },
     {
      "id": "learning-02",
@@ -1253,20 +1192,17 @@
       "rainforest",
       "bird nest"
      ],
-     "dur": 4.86
+     "dur": 4.86,
+     "pick": "pix:163459"
     },
     {
      "id": "learning-03",
-     "type": "stock",
-     "query": "howler monkey",
-     "queries": [
-      "baby monkey",
-      "monkey mother baby",
-      "monkey tree",
-      "rainforest",
-      "bird nest"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": "rest",
+     "source": "commons:File:Black Howler Monkey (Alouatta caraya) female (31432010691).jpg",
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet",
+     "caption": "black-and-gold howler · photo of the species"
     }
    ]
   },
@@ -1279,40 +1215,31 @@
      "type": "stock",
      "query": "power lines",
      "queries": [
-      "small town roofs",
-      "dog street",
-      "monkey tree",
-      "bird nest",
-      "howler monkey",
-      "rainforest"
+      "power line",
+      "utility pole",
+      "wires sky"
      ],
      "dur": 4.59
     },
     {
      "id": "city-02",
      "type": "stock",
-     "query": "small town roofs",
+     "query": "village street",
      "queries": [
-      "power lines",
-      "dog street",
-      "monkey tree",
-      "bird nest",
-      "howler monkey",
-      "rainforest"
+      "quiet street",
+      "rooftops",
+      "small town"
      ],
      "dur": 4.59
     },
     {
      "id": "city-03",
      "type": "stock",
-     "query": "dog street",
+     "query": "dog sleeping",
      "queries": [
-      "power lines",
-      "small town roofs",
-      "monkey tree",
-      "bird nest",
-      "howler monkey",
-      "rainforest"
+      "dog resting",
+      "dog lying",
+      "stray dog"
      ],
      "dur": 6.67,
      "overlay": {
@@ -1326,17 +1253,11 @@
     },
     {
      "id": "city-04",
-     "type": "stock",
-     "query": "monkey tree",
-     "queries": [
-      "power lines",
-      "small town roofs",
-      "dog street",
-      "bird nest",
-      "howler monkey",
-      "rainforest"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Rufous hornero (Furnarius rufus) at nest Colonia.jpg",
+     "caption": "a hornero nest, high up"
     }
    ]
   },
@@ -1363,20 +1284,17 @@
        "title": "Clay in the treetops",
        "subtitle": "minerals, medicine, or eggs? · nobody knows yet"
       }
-     }
+     },
+     "pick": "pix:224535"
     },
     {
      "id": "finale-02",
-     "type": "stock",
-     "query": "sunset trees",
-     "queries": [
-      "howler monkey",
-      "rainforest sunset",
-      "bird nest",
-      "monkey tree",
-      "rainforest"
-     ],
-     "dur": 6.56
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 6.56,
+     "source": "commons:File:Black Howler (Alouatta caraya).jpg",
+     "faces_ok": "false face hit on branches at dusk (a howler in silhouette), no people: checked by eye on the contact sheet",
+     "caption": "black-and-gold howler at dusk"
     },
     {
      "id": "finale-03",
@@ -1389,14 +1307,15 @@
       "monkey tree",
       "rainforest"
      ],
-     "dur": 6.56
+     "dur": 6.56,
+     "pick": "pix:361058"
     },
     {
      "id": "finale-04",
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.56,
-     "source": "commons:File:Rufous hornero (Furnarius rufus) at nest Colonia 2.jpg",
+     "source": "commons:File:Rufous hornero (Furnarius rufus rufus) Costanera Norte.jpg",
      "caption": "rufous hornero"
     },
     {
@@ -1410,15 +1329,16 @@
       "bird nest",
       "rainforest"
      ],
-     "dur": 6.56
+     "dur": 6.56,
+     "pick": "pix:215374"
     },
     {
      "id": "finale-06",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pan-left",
      "dur": 6.56,
      "source": "commons:File:Black Howler Monkey (Alouatta caraya) female (31432114641).jpg",
-     "caption": "black-and-gold howler"
+     "faces_ok": "false face hit on a wild animal (monkey/bird), no people: checked by eye on the contact sheet"
     },
     {
      "id": "finale-07",
@@ -1431,7 +1351,8 @@
       "monkey tree",
       "rainforest"
      ],
-     "dur": 6.56
+     "dur": 6.56,
+     "pick": "pix:179807"
     },
     {
      "id": "finale-08",
@@ -1444,7 +1365,8 @@
       "monkey tree",
       "rainforest"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:257240"
     }
    ]
   }
