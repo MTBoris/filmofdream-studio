@@ -1,4 +1,52 @@
-# HANDOFF — Film of Dream (state on 2026-12-21)
+# HANDOFF — Film of Dream (state on 2026-12-22)
+
+## Episode 029 «Howler monkeys eat a hornero nest» — uploaded UNLISTED (scheduled run, 2026-12-22)
+**Кратко для Бориса (по-русски):**
+- **029 — «Monkeys Were Caught Eating a Bird's House. Scientists Had Seen This Only Once Before»** — https://youtu.be/QHU6Xu5YR-k
+  (unlisted, категория 24 — проверено yt-check; обложка стоит — лог загрузки «thumbnail set»; `containsSyntheticMedia: true` отправляет `yt_upload.py`). Длина **8:37**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2027-01-01, 14:00 UTC** — следующий свободный день (yt-check 2026-12-22: 022 12-25, 023 12-26, 024 12-27,
+  025 12-28, 026 12-29, 027 12-30, 028 12-31 — все private + publishAt).
+- Тема: в городе Пилар (Парагвай, ≈ 30 000 жителей, ≈ 15 групп чёрно-золотых ревунов в городе) молодая самка ревуна залезла к
+  брошенному глиняному гнезду рыжего печника (hornero, «печь», гнездо ≈ 5 кг) и стала его лизать и грызть; через 3 минуты к ней
+  присоединился детёныш ≈ 11 месяцев, через 2 дня она вернулась. У этого вида геофагию видели лишь однажды — 09.09.1989 на юге
+  Бразилии, тоже из гнезда печника. Статья: *Primates*, онлайн 08.12.2026 (Kobrinsky et al., фонд Para La Tierra); новость — N+1
+  21.12.2026. Вокруг: ревуны (окраска, вой до 2 км, 60–70 % дня отдых), печник (национальная птица Аргентины с 1928), геофагия
+  (136 видов приматов, шимпанзе Кибале, гориллы, глиняные солонцы ар в Тамбопате — натрий), версии (минералы, паразиты, токсины,
+  яйца), город (собаки, провода по опросу жителей). Ответ: точно не знают; гнездо — глина наверху, спускаться не надо.
+  Настроение: **смешное**. Источник новости — **русский** (N+1); по-английски новостей о находке не нашёл.
+- **YouTube проверен** (yt-search run 51156569123 + WebSearch по youtube.com, EN/ES/RU): о находке **нет ни одного видео** — приоритет 1.
+- **Отброшены в этом запуске:** мебель и стульчак в гробнице Тити-Нефер (уже есть англ. видео), пещера Сурка на Алтае
+  (предварительные данные, денисовцы широко освещены), пчела-кукушка *Dioxys cinctus* в Кракове (мало материала — запасная тема),
+  синица в Приморье, сверчки Хабаровского края, снежный барс «Алтай». Подробно — в `script.md`.
+- **Самих обезьян из Пилара и того гнезда в видео нет** (фото статьи не под свободной лицензией): фото Commons того же вида с подписью
+  «photo of the species» + 2 реконструкции.
+- **Реконструкции Omni Flash: 2 клипа = $0.91** (молодая ревунья лижет глиняное гнездо; ревун у недостроенного гнезда в развилке,
+  1989 — обе с первого раза). **Декабрь: $22.40 из $30.**
+- Мелочи, на которые стоит глянуть: на Pixabay почти нет ревунов → в видео в основном фото Commons (чёрно-золотые ревуны Бразилии и
+  Аргентины, один снимок из зоопарка без решётки 2:08; рыжерукие ревуны в сценах о листьях и геофагии и кричащий ревун Коста-Рики —
+  подписаны); сток: красные ревуны Колумбии (0:06, 4:58), леса, манго/авокадо, крыша с пустельгой (1:42 — североамериканская птица),
+  пёс, опора ЛЭП, закаты (в т. ч. европейские леса в финале); 4:08 и 7:52 — ревун силуэтом на закате, почти не виден; подпись
+  RECONSTRUCTION (4:28, 5:32) на листах кадров закрыта меткой времени — в shots.json есть; счётчики «68–100», «73 %», «3–7.7», «59–70 %»,
+  «≈ 3 kg», «≈ 10 months», «125», «≈ 9 m» — промежуточные числа анимации. Произношение (ASR, послушать): hornero → «horn arrow»
+  (3:07, 7:39), horneros → «jorneros» (3:33), Tambopata → «tombopada», Kobrinsky → «kubrinsky»; в финале (8:29) распознаватель не
+  услышал «Film» в «Film of Dream» (в первой сборке совпало — скорее ошибка распознавания, послушать).
+
+**Details (Claude Code):**
+- Folder `episodes/029-howler-nest` (`"language": "en"`, en-US-AndrewNeural, 1392 words, voice 8:37). Subscribe #1: word «subscribe»
+  at 0:35, #2 at 8:28. Uploaded by `upload-built.yml` (run 51186952920) from the reviewed build run **51179088090**.
+- Pictures: 44 Commons photos (howlers, horneros and nests, Pilar, clay licks, chimpanzee, gorilla), 34 Pixabay clips (new stock
+  profile `howler-hornero`, PR #308), 2 Omni clips, 1 code map (Pilar/Paraguay — positions approximate), English overlays.
+- realimg face check fired on animal/nest photos; `faces_ok` (29 shots) set only where the contact sheet shows an animal or a nest and no
+  people (same practice as 026 for carvings). Not used on any photo with people.
+- Builds: 1 (51167861543) rendered and passed QA but **stopped at fill_meta: description 5521 > 5000 chars** (≈ 35 Commons credits)
+  → shorter intro/sources (#311). Review of build 1 (all 9 sheets, every 2 s) → #311: two howler photos cropped to fur (focus_y),
+  nests with a bird inside under «empty/abandoned» → empty nests (window ledge, power pole), fence-post nest under «high in the
+  branches» → nest in a tree, red-howler clip under «the howl» → photo of a calling howler. Build 2 reviewed: sheets 01, 02, 03, 05, 08
+  (all changed places) checked by eye; 04, 06, 07, 09 have the same picks as build 1 — no people or faces, no logos, no Cyrillic in
+  frames, no caged/pet monkeys, no predators or dead animals; length 8:37.
+- Tip for next episodes: with many CC BY-SA photos keep the base description ≲ 2,000 chars, or fill_meta stops at 5000.
+- Azure TTS answered 429 several times in both builds (retried by the script; word times «mixed»).
+
 
 ## Episode 028 «Goitered gazelles in Tuva» — uploaded UNLISTED (scheduled run, 2026-12-21)
 **Кратко для Бориса (по-русски):**
