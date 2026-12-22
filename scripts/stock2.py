@@ -573,6 +573,34 @@ TOPIC_PROFILES = {
              "antelopes far away (never African ones), fences/railways in the steppe without people; no people/faces, "
              "soldiers/border guards, hunting/dead animals, Africa/savanna/safari animals, deer, camels, towns/cars, "
              "toys/CGI/paintings; 16:9, no black bars"),
+    "howler-hornero": dict(   # 029 howler monkeys eat a hornero nest: New World monkeys in trees, mud nests, birds, macaws at clay banks, a small town
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face", "portrait",
+                "tourist", "tourists", "hiker", "selfie", "hand", "hands", "holding", "feeding", "pet", "cage", "enclosure",
+                "zoo", "captive", "leash", "circus", "costume", "dress", "macaque", "macaques", "baboon", "baboons", "langur",
+                "gibbon", "orangutan", "lemur", "mandrill", "snub-nosed", "proboscis", "japanese macaque", "snow monkey",
+                "india", "indian", "bali", "thailand", "nepal", "sri lanka", "monkey temple", "temple", "monkey forest",
+                "africa", "african", "safari", "kenya", "tanzania", "lion", "elephant", "giraffe", "zebra", "dead", "death",
+                "carcass", "skull", "skeleton", "bones", "blood", "kill", "prey", "hunt", "hunting", "attack", "fight",
+                "fighting", "aggressive", "snake", "eagle", "hawk", "harpy", "jaguar", "weapon", "gun", "war", "fire",
+                "burning", "smoke", "electric", "electrocution", "traffic", "highway", "car", "cars", "truck", "motorbike",
+                "police", "flag", "church", "statue", "sculpture", "toy", "toys", "cartoon", "3d", "animation", "render",
+                "cgi", "ai", "illustration", "painting", "drawing", "halloween", "horror", "christmas", "fireworks",
+                "concert", "party", "beach", "resort", "pool", "snow", "winter", "ski", "logo", "brand", "text", "phone",
+                "screen", "pottery", "potter", "ceramic", "brick", "bricks", "kiln", "pizza", "bread", "bakery", "chef",
+                "cooking", "kitchen", "food", "restaurant", "plate"},
+        any={"monkey", "monkeys", "howler", "howler monkey", "primate", "primates", "brazil", "paraguay", "argentina",
+             "pantanal", "costa rica", "amazon", "rainforest", "jungle", "forest", "tree", "trees", "branch", "branches",
+             "canopy", "leaves", "leaf", "fruit", "mango", "avocado", "palm", "palms", "bird", "birds", "nest", "mud",
+             "clay", "soil", "earth", "dirt", "hornero", "ovenbird", "parrot", "parrots", "macaw", "macaws", "scarlet macaw",
+             "riverbank", "river", "wetland", "wetlands", "swamp", "marsh", "lake", "water", "roof", "roofs", "town",
+             "village", "wires", "power lines", "pole", "fence", "post", "dog", "chimpanzee", "gorilla", "sky", "clouds",
+             "sunset", "sunrise", "dawn", "dusk", "rain", "nature", "wildlife", "aerial", "drone"},
+        note="Howlers and the hornero: New World monkeys (howlers best) in trees, tails on branches, leaves/mango/avocado, "
+             "rufous hornero and mud nests, other birds, macaws and parrots at clay banks, rivers/wetlands of Paraguay, "
+             "roofs/power lines of a small town without people, calm dogs; no people/faces/hands, zoo/cage/pet monkeys, "
+             "Old World monkeys (macaques, baboons, temples of India/Bali), predators/attacks/dead animals, electricity, "
+             "pottery/ovens/bakeries, toys/CGI/paintings; 16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "
