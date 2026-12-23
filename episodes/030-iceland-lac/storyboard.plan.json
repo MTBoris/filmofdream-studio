@@ -29,13 +29,11 @@
   "study-02": "pix:216230",
   "study-03": "pix:76396",
   "light-01": "pix:74255",
-  "light-02": "pix:6173",
-  "palette-03": "pix:14791",
   "puzzle-01": "pix:42154",
   "puzzle-02": "pix:64640",
-  "sample-01": "pix:7955",
+  "sample-01": "pix:38965",
   "sample-02": "pix:64644",
-  "sample-03": "pix:22910",
+  "sample-03": "pix:33779",
   "sample-04": "pix:67353",
   "result-02": "pix:396245",
   "lac_insect-02": "pix:28970",
@@ -627,10 +625,10 @@
   },
   "stjorn-04": {
    "type": "external-image",
-   "source": "commons:File:Abraham's sacrifice from a manuscript from the 14th century.jpg",
+   "source": "commons:File:GKS 1005 fol., 0005v - 15.jpg",
    "motion": "push-in",
-   "caption": "Icelandic manuscript · 14th century",
-   "focus_y": 0.45,
+   "caption": "Icelandic manuscript · Flateyjarbók · not Stjórn",
+   "focus_y": 0.85,
    "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet"
   },
   "the_book-01": {
@@ -702,7 +700,7 @@
    "source": "commons:File:Natural products on exhibit at the Indian Museum, Kolkata 10.jpg",
    "motion": "push-in",
    "caption": "crude lac · Indian Museum, Kolkata",
-   "focus_y": 0.5,
+   "focus_y": 0.15,
    "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet"
   },
   "lakh-01": {
@@ -895,6 +893,21 @@
    "motion": "pull-out",
    "caption": "Flateyjarbók",
    "focus_y": 0.4
+  },
+  "light-02": {
+   "type": "external-image",
+   "source": "commons:File:AM 45 fol.-27-0010v.jpg",
+   "motion": "push-in",
+   "caption": "a manuscript photographed with a colour chart · AM 45 fol.",
+   "focus_y": 0.4,
+   "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet"
+  },
+  "palette-03": {
+   "type": "external-image",
+   "source": "commons:File:Stjórn page.jpg",
+   "motion": "pull-out",
+   "caption": "Stjórn · AM 227 fol.",
+   "focus_y": 0.12
   }
  }
 }
