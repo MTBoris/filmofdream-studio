@@ -8,7 +8,53 @@
   "parchment",
   "north atlantic ocean"
  ],
- "picks": {},
+ "picks": {
+  "hook-02": "pix:272756",
+  "hook-03": "pix:61988",
+  "hook-04": "pix:33237",
+  "hook_question-01": "pix:33194",
+  "hook_question-02": "pix:319843",
+  "hook_question-04": "pix:138668",
+  "iceland-01": "pix:33193",
+  "iceland-02": "pix:62028",
+  "iceland-03": "pix:47616",
+  "iceland-04": "pix:61989",
+  "thingeyrar-03": "pix:61990",
+  "thingeyrar-04": "pix:113483",
+  "vellum-01": "pix:9090",
+  "vellum-03": "pix:174105",
+  "stjorn-03": "pix:107240",
+  "journey-01": "pix:349452",
+  "study-01": "pix:76395",
+  "study-02": "pix:216230",
+  "study-03": "pix:76396",
+  "light-01": "pix:74255",
+  "light-02": "pix:6173",
+  "palette-03": "pix:14791",
+  "puzzle-01": "pix:42154",
+  "puzzle-02": "pix:64640",
+  "sample-01": "pix:7955",
+  "sample-02": "pix:64644",
+  "sample-03": "pix:22910",
+  "sample-04": "pix:67353",
+  "result-02": "pix:396245",
+  "lac_insect-02": "pix:28970",
+  "lac_insect-05": "pix:135336",
+  "lakh-02": "pix:85285",
+  "route-02": "pix:59914",
+  "far_colors-03": "pix:14507",
+  "meaning-03": "pix:47614",
+  "homecoming-02": "pix:353828",
+  "homecoming-05": "pix:33737",
+  "homecoming-07": "pix:2352",
+  "finale-01": "pix:130866",
+  "finale-02": "pix:347987",
+  "finale-03": "pix:32232",
+  "finale-04": "pix:47620",
+  "finale-05": "pix:277824",
+  "finale-06": "pix:223270",
+  "finale-08": "pix:350592"
+ },
  "scenes": {
   "hook": {
    "queries": [
@@ -561,12 +607,6 @@
   },
   "thingeyrar-02": {
    "type": "external-image",
-   "source": "commons:File:Þingeyrar (6802503947).jpg",
-   "motion": "pan-left",
-   "caption": "Thingeyrar today"
-  },
-  "thingeyrar-03": {
-   "type": "external-image",
    "source": "commons:File:Thingeyrar Kirche 01.jpg",
    "motion": "push-in",
    "caption": "Thingeyrar · the church today"
@@ -635,27 +675,12 @@
    "motion": "push-in",
    "caption": "orpiment"
   },
-  "palette-03": {
-   "query": "gold leaf",
-   "queries": [
-    "gold leaf",
-    "gold powder",
-    "gold"
-   ]
-  },
   "puzzle-03": {
    "type": "external-image",
    "source": "commons:File:Stjórn page.jpg",
    "motion": "pull-out",
    "caption": "Stjórn · AM 227 fol.",
    "focus_y": 0.4
-  },
-  "result-02": {
-   "type": "external-image",
-   "source": "commons:File:02-Indian-Insect-Life - Harold Maxwell-Lefroy - Kerria-Lacca.jpg",
-   "motion": "push-in",
-   "caption": "lac insect · old illustration",
-   "focus_y": 0.3
   },
   "lac_insect-01": {
    "type": "external-image",
@@ -739,9 +764,10 @@
   },
   "meaning-02": {
    "type": "external-image",
-   "source": "commons:File:Dividing a whale, from a manuscript from the 16th century.jpg",
+   "source": "commons:File:Heimdallr edda oblongata.png",
    "motion": "push-in",
-   "caption": "Icelandic manuscript · 16th century",
+   "caption": "Icelandic manuscript · 17th century",
+   "focus_y": 0.3,
    "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet"
   },
   "homecoming-01": {
@@ -770,6 +796,93 @@
    "motion": "pull-out",
    "caption": "Stjórn · AM 227 fol.",
    "focus_y": 0.2
+  },
+  "thingeyrar-01": {
+   "type": "external-image",
+   "source": "commons:File:Þingeyrar (6802503947).jpg",
+   "motion": "pan-left",
+   "caption": "Thingeyrar today"
+  },
+  "vellum-04": {
+   "type": "external-image",
+   "source": "commons:File:Lbs fragm 82, 0001v - 1.jpg",
+   "motion": "pan-left",
+   "caption": "Icelandic vellum leaf · c. 1260 · not Stjórn",
+   "focus_y": 0.5
+  },
+  "stjorn-01": {
+   "type": "external-image",
+   "source": "commons:File:Skarðsbók Jónsbókar.jpg",
+   "motion": "push-in",
+   "caption": "Icelandic manuscript · Skarðsbók · not Stjórn",
+   "focus_y": 0.35
+  },
+  "the_book-02": {
+   "type": "external-image",
+   "source": "commons:File:The life of Saint Andrew Skarosbok.jpg",
+   "motion": "push-in",
+   "caption": "miniature · Skarðsbók · not Stjórn",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet"
+  },
+  "journey-04": {
+   "type": "external-image",
+   "source": "commons:File:Am156folp1.jpg",
+   "motion": "push-in",
+   "caption": "a manuscript from Árni Magnússon's collection",
+   "focus_y": 0.3
+  },
+  "result-01": {
+   "type": "external-image",
+   "source": "commons:File:02-Indian-Insect-Life - Harold Maxwell-Lefroy - Kerria-Lacca.jpg",
+   "motion": "push-in",
+   "caption": "lac insect · old illustration",
+   "focus_y": 0.3
+  },
+  "result-03": {
+   "type": "external-image",
+   "source": "commons:File:Kermes echinatus Balachowsky gravid females - ZooKeys-246-011-g003.jpeg",
+   "motion": "push-in",
+   "caption": "kermes scale insects on a tree",
+   "focus_y": 0.5
+  },
+  "price_list-01": {
+   "type": "external-image",
+   "source": "commons:File:Stockfish Lofoten 2009.JPG",
+   "motion": "push-in",
+   "caption": "stockfish · Norway"
+  },
+  "price_list-02": {
+   "type": "external-image",
+   "source": "commons:File:GKS 1005 fol., 0076r - 156.jpg",
+   "motion": "push-in",
+   "caption": "Icelandic manuscript · Flateyjarbók",
+   "focus_y": 0.3
+  },
+  "price_list-03": {
+   "type": "external-image",
+   "source": "commons:File:Stockfish in Norway June 1993.jpg",
+   "motion": "pan-right",
+   "caption": "stockfish drying · northern Norway"
+  },
+  "bergen-01": {
+   "type": "external-image",
+   "source": "commons:File:Bryggen panorama.JPG",
+   "motion": "pan-right",
+   "caption": "Bryggen · Bergen today"
+  },
+  "meaning-01": {
+   "type": "external-image",
+   "source": "commons:File:Dividing a whale, from a manuscript from the 16th century.jpg",
+   "motion": "push-in",
+   "caption": "Icelandic manuscript · 16th century",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet"
+  },
+  "homecoming-06": {
+   "type": "external-image",
+   "source": "commons:File:Flateyjarbók fol. 0122r (cropped).jpg",
+   "motion": "pull-out",
+   "caption": "Flateyjarbók",
+   "focus_y": 0.4
   }
  }
 }
