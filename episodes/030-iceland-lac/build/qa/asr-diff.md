@@ -1,6 +1,6 @@
 # ASR check: what the recogniser heard vs narration.txt
 
-Audio `out/narration.wav`, faster-whisper `medium`, en. 1353 words compared (numbers and punctuation ignored); **46 differences** to listen to, 13 of them in names / stress-marked words / homographs.
+Audio `out/narration.wav`, faster-whisper `medium`, en. 1353 words compared (numbers and punctuation ignored); **44 differences** to listen to, 12 of them in names / stress-marked words / homographs.
 
 Recognition shows wrong words and mangled names, **not stress**: рóга / рогá look the same in text. A difference is a place to LISTEN to, not always an error (Whisper also mishears).
 
@@ -12,7 +12,6 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 1:24 | Thingeyrar | ingirar | name | Many of the old Icelandic sagas were probably written or copied here. Thingeyrar is one… |
 | 1:56 | Thingeyrar | ingarar | name | Around thirteen fifty, at Thingeyrar, a very special book was made. Its name is Stjórn. |
 | 1:59 | Stj rn | sjorn | name | Around thirteen fifty, at Thingeyrar, a very special book was made. Its name is Stjórn. |
-| 2:11 | Hakon | hakken | name | According to its preface, the king of Norway, Hakon Magnusson, ordered the translation … |
 | 2:30 | Thingeyrar | thingarar | name | Two scribes wrote it. Three artists painted it. The main artist was the leading illumin… |
 | 2:43 | rni Magn sson | arne magnusson | name | In sixteen ninety-nine, a bishop gave it to a man named Árni Magnússon, an Icelander wh… |
 | 3:19 | Stj rn | storn | name | They wanted to know one thing. What were the colors of Stjórn made of? |
@@ -35,7 +34,7 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 1:54 | thirteen fifty | — |  | Around thirteen fifty, at Thingeyrar, a very special book was made. Its name is Stjórn. |
 | 2:20 | thirty-five thirty-five centimeters | cm |  | The book is big, about thirty-five centimeters tall. It has one hundred and twenty-eigh… |
 | 2:22 | one hundred and twenty-eight twenty-eight | — |  | The book is big, about thirty-five centimeters tall. It has one hundred and twenty-eigh… |
-| 2:39 | sixteen ninety-nine ninety-nine | — |  | In sixteen ninety-nine, a bishop gave it to a man named Árni Magnússon, an Icelander wh… |
+| 2:38 | sixteen ninety-nine ninety-nine | — |  | In sixteen ninety-nine, a bishop gave it to a man named Árni Magnússon, an Icelander wh… |
 | 2:53 | seventeen twenty-eight twenty-eight | — |  | In seventeen twenty-eight, a great fire reached his house. Friends helped him carry mos… |
 | 3:02 | seven hundred | — |  | Now, almost seven hundred years after it was made, the book met a team of Italian and I… |
 | 3:10 | twenty-second twenty-second twenty twenty-six twenty-six | — |  | Their study came out on December twenty-second, twenty twenty-six, in the journal N P J… |
@@ -50,13 +49,12 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 5:56 | harbour | harbor |  | Bergen was the most important market harbour of medieval Norway, and a great trading ce… |
 | 6:06 | there | their |  | Its old wharf, Bryggen, is now a World Heritage Site. Warehouses there held dried fish … |
 | 6:15 | fourteen hundreds | — |  | And there is one more clue. Another Icelandic manuscript, from the fourteen hundreds, l… |
-| 6:26 | Lac had | lakhat |  | Lac had reached Norway before. It was found in a few Norwegian church paintings from th… |
 | 6:31 | twelve hundreds | — |  | Lac had reached Norway before. It was found in a few Norwegian church paintings from th… |
 | 7:13 | nineteen sixty-five sixty-five | — |  | In nineteen sixty-five, the Danish parliament decided to send Iceland's manuscripts back. |
 | 7:20 | twenty-first twenty-first nineteen seventy-one seventy-one | — |  | On April twenty-first, nineteen seventy-one, a Danish navy ship sailed into Reykjavik w… |
 | 7:28 | fifteen thousand | — |  | On April twenty-first, nineteen seventy-one, a Danish navy ship sailed into Reykjavik w… |
 | 7:30 | harbour | harbor |  | On April twenty-first, nineteen seventy-one, a Danish navy ship sailed into Reykjavik w… |
-| 7:39 | nineteen ninety-seven ninety-seven one thousand six hundred and sixty-six sixty-six | — |  | By nineteen ninety-seven, one thousand six hundred and sixty-six manuscripts had gone h… |
+| 7:38 | nineteen ninety-seven ninety-seven one thousand six hundred and sixty-six sixty-six | — |  | By nineteen ninety-seven, one thousand six hundred and sixty-six manuscripts had gone h… |
 | 7:57 | lac | lack |  | Most likely, step by step. From the lac trees of Asia, along the trade routes into Euro… |
 | 8:14 | seven hundred | — |  | Almost seven hundred years later, two specks of paint, almost too small to see, told us… |
 

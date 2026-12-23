@@ -338,7 +338,7 @@
   "king",
   "of",
   "norway",
-  "hakken",
+  "hakon",
   "magnusson",
   "ordered",
   "the",
@@ -978,7 +978,8 @@
   "to",
   "find",
   "them",
-  "lakhat",
+  "lac",
+  "had",
   "reached",
   "norway",
   "before",
@@ -1114,7 +1115,7 @@
   "back",
   "on",
   "april",
-  "21",
+  "21st",
   "1971",
   "a",
   "danish",
@@ -1331,7 +1332,7 @@
    "minor": false
   },
   {
-   "t": 31.8,
+   "t": 31.4,
    "op": "delete",
    "expected": "seven hundred",
    "heard": "",
@@ -1420,17 +1421,6 @@
    "minor": false
   },
   {
-   "t": 131.9,
-   "op": "replace",
-   "expected": "Hakon",
-   "heard": "hakken",
-   "line": "According to its preface, the king of Norway, Hakon Magnusson, ordered the translation for people at his court who could not read Latin.",
-   "flags": [
-    "name"
-   ],
-   "minor": false
-  },
-  {
    "t": 140.5,
    "op": "replace",
    "expected": "thirty-five thirty-five centimeters",
@@ -1460,7 +1450,7 @@
    "minor": false
   },
   {
-   "t": 159.7,
+   "t": 158.8,
    "op": "delete",
    "expected": "sixteen ninety-nine ninety-nine",
    "heard": "",
@@ -1661,15 +1651,6 @@
    "minor": false
   },
   {
-   "t": 386.5,
-   "op": "replace",
-   "expected": "Lac had",
-   "heard": "lakhat",
-   "line": "Lac had reached Norway before. It was found in a few Norwegian church paintings from the twelve hundreds.",
-   "flags": [],
-   "minor": false
-  },
-  {
    "t": 391.2,
    "op": "delete",
    "expected": "twelve hundreds",
@@ -1726,7 +1707,7 @@
    "minor": false
   },
   {
-   "t": 459.0,
+   "t": 458.9,
    "op": "delete",
    "expected": "nineteen ninety-seven ninety-seven one thousand six hundred and sixty-six sixty-six",
    "heard": "",

@@ -507,15 +507,15 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.54,
-   "source": "commons:File:Abraham's sacrifice from a manuscript from the 14th century.jpg",
+   "source": "commons:File:GKS 1005 fol., 0005v - 15.jpg",
    "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
-   "focus_y": 0.45,
-   "caption": "Icelandic manuscript · 14th century",
+   "focus_y": 0.85,
+   "caption": "Icelandic manuscript · Flateyjarbók · not Stjórn",
    "scene": "stjorn",
    "n": 3,
    "start": 131.46,
    "end": 138.0,
-   "asset_id": "commons-abraham-s-sacrifice-from-a-manuscript-from-the-14th-century"
+   "asset_id": "commons-gks-1005-fol-0005v-15"
   },
   {
    "id": "the_book-01",
@@ -734,17 +734,13 @@
   },
   {
    "id": "light-02",
-   "type": "stock",
-   "query": "spectrum light",
-   "queries": [
-    "laboratory light",
-    "microscope",
-    "old book",
-    "iceland landscape",
-    "parchment",
-    "north atlantic ocean"
-   ],
+   "type": "external-image",
+   "motion": "push-in",
    "dur": 5.87,
+   "source": "commons:File:AM 45 fol.-27-0010v.jpg",
+   "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
+   "focus_y": 0.4,
+   "caption": "a manuscript photographed with a colour chart · AM 45 fol.",
    "overlay": {
     "template": "lower-third",
     "cue": "used light and X-rays",
@@ -756,11 +752,11 @@
     "start": 205.739,
     "end": 211.01
    },
-   "pick": 6173,
    "scene": "light",
    "n": 1,
    "start": 205.14,
-   "end": 211.01
+   "end": 211.01,
+   "asset_id": "commons-am-45-fol-27-0010v"
   },
   {
    "id": "palette-01",
@@ -802,18 +798,12 @@
   },
   {
    "id": "palette-03",
-   "type": "stock",
-   "query": "paint pigments",
-   "queries": [
-    "pigment powder",
-    "minerals",
-    "gold leaf",
-    "old book",
-    "iceland landscape",
-    "parchment",
-    "north atlantic ocean"
-   ],
+   "type": "external-image",
+   "motion": "pull-out",
    "dur": 6.67,
+   "source": "commons:File:Stjórn page.jpg",
+   "focus_y": 0.12,
+   "caption": "Stjórn · AM 227 fol.",
    "overlay": {
     "template": "lower-third",
     "cue": "There was also gold",
@@ -825,11 +815,11 @@
     "start": 224.369,
     "end": 231.02
    },
-   "pick": 14791,
    "scene": "palette",
    "n": 2,
    "start": 224.35,
-   "end": 231.02
+   "end": 231.02,
+   "asset_id": "commons-stj-rn-page"
   },
   {
    "id": "puzzle-01",
@@ -909,7 +899,7 @@
     "north atlantic ocean"
    ],
    "dur": 5.72,
-   "pick": 7955,
+   "pick": 38965,
    "scene": "sample",
    "n": 0,
    "start": 250.17,
@@ -960,7 +950,7 @@
     "start": 262.567,
     "end": 267.32
    },
-   "pick": 22910,
+   "pick": 33779,
    "scene": "sample",
    "n": 2,
    "start": 261.6,
@@ -1111,7 +1101,7 @@
    "dur": 5.8,
    "source": "commons:File:Natural products on exhibit at the Indian Museum, Kolkata 10.jpg",
    "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
-   "focus_y": 0.5,
+   "focus_y": 0.15,
    "caption": "crude lac · Indian Museum, Kolkata",
    "scene": "lac_insect",
    "n": 3,
@@ -1633,7 +1623,7 @@
      "note": "Reykjavik · 21 April 1971",
      "km_label": "km"
     },
-    "start": 448.088,
+    "start": 448.086,
     "end": 453.14
    },
    "scene": "homecoming",
@@ -1681,7 +1671,7 @@
      "note": "by 1997",
      "km_label": "km"
     },
-    "start": 460.531,
+    "start": 460.53,
     "end": 464.46
    },
    "scene": "homecoming",
@@ -1703,13 +1693,13 @@
     "parchment",
     "north atlantic ocean"
    ],
-   "dur": 5.65,
+   "dur": 5.64,
    "vessels": true,
    "pick": 2352,
    "scene": "homecoming",
    "n": 6,
    "start": 464.46,
-   "end": 470.11
+   "end": 470.1
   },
   {
    "id": "finale-01",
@@ -1728,8 +1718,8 @@
    "pick": 130866,
    "scene": "finale",
    "n": 0,
-   "start": 470.11,
-   "end": 476.6
+   "start": 470.1,
+   "end": 476.59
   },
   {
    "id": "finale-02",
@@ -1748,8 +1738,8 @@
    "pick": 347987,
    "scene": "finale",
    "n": 1,
-   "start": 476.6,
-   "end": 483.09
+   "start": 476.59,
+   "end": 483.08
   },
   {
    "id": "finale-03",
@@ -1768,8 +1758,8 @@
    "pick": 32232,
    "scene": "finale",
    "n": 2,
-   "start": 483.09,
-   "end": 489.58
+   "start": 483.08,
+   "end": 489.57
   },
   {
    "id": "finale-04",
@@ -1788,8 +1778,8 @@
    "pick": 47620,
    "scene": "finale",
    "n": 3,
-   "start": 489.58,
-   "end": 496.07
+   "start": 489.57,
+   "end": 496.06
   },
   {
    "id": "finale-05",
@@ -1808,8 +1798,8 @@
    "pick": 277824,
    "scene": "finale",
    "n": 4,
-   "start": 496.07,
-   "end": 502.56
+   "start": 496.06,
+   "end": 502.55
   },
   {
    "id": "finale-06",
@@ -1828,8 +1818,8 @@
    "pick": 223270,
    "scene": "finale",
    "n": 5,
-   "start": 502.56,
-   "end": 509.05
+   "start": 502.55,
+   "end": 509.04
   },
   {
    "id": "finale-07",
@@ -1842,8 +1832,8 @@
    "vessels": true,
    "scene": "finale",
    "n": 6,
-   "start": 509.05,
-   "end": 515.54,
+   "start": 509.04,
+   "end": 515.53,
    "asset_id": "commons-stj-rn-page"
   },
   {
@@ -1858,12 +1848,12 @@
     "parchment",
     "north atlantic ocean"
    ],
-   "dur": 6.5,
+   "dur": 6.51,
    "vessels": true,
    "pick": 350592,
    "scene": "finale",
    "n": 7,
-   "start": 515.54,
+   "start": 515.53,
    "end": 522.04
   }
  ],
