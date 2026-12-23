@@ -426,10 +426,10 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": "rest",
-     "source": "commons:File:Abraham's sacrifice from a manuscript from the 14th century.jpg",
+     "source": "commons:File:GKS 1005 fol., 0005v - 15.jpg",
      "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
-     "focus_y": 0.45,
-     "caption": "Icelandic manuscript · 14th century"
+     "focus_y": 0.85,
+     "caption": "Icelandic manuscript · Flateyjarbók · not Stjórn"
     }
    ]
   },
@@ -613,17 +613,13 @@
     },
     {
      "id": "light-02",
-     "type": "stock",
-     "query": "spectrum light",
-     "queries": [
-      "laboratory light",
-      "microscope",
-      "old book",
-      "iceland landscape",
-      "parchment",
-      "north atlantic ocean"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": "rest",
+     "source": "commons:File:AM 45 fol.-27-0010v.jpg",
+     "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
+     "focus_y": 0.4,
+     "caption": "a manuscript photographed with a colour chart · AM 45 fol.",
      "overlay": {
       "template": "lower-third",
       "cue": "used light and X-rays",
@@ -631,8 +627,7 @@
        "text": "Light + X-rays",
        "sub": "no sample needed"
       }
-     },
-     "pick": "pix:6173"
+     }
     }
    ]
   },
@@ -667,18 +662,12 @@
     },
     {
      "id": "palette-03",
-     "type": "stock",
-     "query": "paint pigments",
-     "queries": [
-      "pigment powder",
-      "minerals",
-      "gold leaf",
-      "old book",
-      "iceland landscape",
-      "parchment",
-      "north atlantic ocean"
-     ],
+     "type": "external-image",
+     "motion": "pull-out",
      "dur": "rest",
+     "source": "commons:File:Stjórn page.jpg",
+     "focus_y": 0.12,
+     "caption": "Stjórn · AM 227 fol.",
      "overlay": {
       "template": "lower-third",
       "cue": "There was also gold",
@@ -686,8 +675,7 @@
        "text": "Gold",
        "sub": "added later"
       }
-     },
-     "pick": "pix:14791"
+     }
     }
    ]
   },
@@ -763,7 +751,7 @@
       "north atlantic ocean"
      ],
      "dur": 5.72,
-     "pick": "pix:7955"
+     "pick": "pix:38965"
     },
     {
      "id": "sample-02",
@@ -803,7 +791,7 @@
        "note": "each less than 0.1 mm across"
       }
      },
-     "pick": "pix:22910"
+     "pick": "pix:33779"
     },
     {
      "id": "sample-04",
@@ -924,7 +912,7 @@
      "dur": 5.8,
      "source": "commons:File:Natural products on exhibit at the Indian Museum, Kolkata 10.jpg",
      "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
-     "focus_y": 0.5,
+     "focus_y": 0.15,
      "caption": "crude lac · Indian Museum, Kolkata"
     },
     {
