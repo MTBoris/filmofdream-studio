@@ -601,6 +601,36 @@ TOPIC_PROFILES = {
              "roofs/power lines of a small town without people, calm dogs; no people/faces/hands, zoo/cage/pet monkeys, "
              "Old World monkeys (macaques, baboons, temples of India/Bali), predators/attacks/dead animals, electricity, "
              "pottery/ovens/bakeries, toys/CGI/paintings; 16:9, no black bars"),
+    "iceland-manuscript": dict(   # 030 lac dye from India in the Icelandic manuscript Stjórn: old books/vellum, pigments, Iceland, insects on branches, ships, Bergen
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face", "portrait",
+                "tourist", "tourists", "crowd", "selfie", "hiker", "hand", "hands", "finger", "fingers", "viking", "vikings",
+                "costume", "cosplay", "warrior", "knight", "sword", "helmet", "battle", "war", "soldier", "weapon", "gun",
+                "fantasy", "dragon", "magic", "wizard", "witch", "spell", "potion", "fairy", "game", "film", "movie", "cinema",
+                "fire", "burning", "flames", "flame", "smoke", "explosion", "disaster", "dead", "death", "skull", "skeleton",
+                "blood", "grave", "cemetery", "halloween", "horror", "christmas", "santa", "gift", "wedding", "valentine",
+                "laptop", "computer", "keyboard", "phone", "smartphone", "tablet", "office", "notebook", "notepad", "typing",
+                "student", "school", "classroom", "exam", "newspaper", "magazine", "text", "logo", "brand", "bible study",
+                "quran", "koran", "arabic", "islam", "mosque", "torah", "hebrew", "chinese", "japanese", "hindu", "buddha",
+                "buddhist", "temple", "holi", "festival", "nail", "nails", "manicure", "makeup", "cosmetics", "lipstick",
+                "tattoo", "cochineal", "cactus", "ladybug", "ladybird", "beetle", "spider", "cockroach", "mosquito",
+                "cruise", "liner", "yacht", "speedboat", "motorboat", "ferry", "container", "tanker", "plane", "airplane",
+                "aircraft", "car", "cars", "traffic", "road", "highway", "truck", "bus", "neon", "toy", "toys", "cartoon",
+                "3d", "animation", "render", "cgi", "ai", "illustration", "tropical", "palm", "palms", "beach", "resort", "pool"},
+        any={"book", "books", "old book", "manuscript", "parchment", "vellum", "page", "pages", "paper", "ancient", "medieval",
+             "monastery", "abbey", "library", "candle", "candles", "feather", "quill", "ink", "pen", "calligraphy",
+             "pigment", "pigments", "paint", "paints", "powder", "brush", "color", "colors", "colour", "pink", "red",
+             "purple", "violet", "mineral", "minerals", "crystal", "stone", "gold", "insect", "insects", "branch", "branches",
+             "tree", "trees", "forest", "resin", "sap", "india", "iceland", "icelandic", "fjord", "coast", "sea", "ocean",
+             "waves", "north atlantic", "cows", "cattle", "calf", "sheep", "horse", "horses", "farm", "turf", "grass",
+             "mountains", "landscape", "ship", "sailing", "sail", "norway", "bergen", "bryggen", "harbour", "harbor",
+             "wharf", "wooden", "warehouse", "fish", "dried fish", "microscope", "laboratory", "science", "light",
+             "window", "sky", "clouds", "aurora", "reykjavik", "nature", "aerial", "drone"},
+        note="Old books, vellum, quills/ink, pigments and minerals, Iceland (north coast, farms, cattle, sheep, sea), "
+             "insects/resin on branches, Indian forests, sailing ships far away, Bergen/Bryggen; no people/faces/hands, "
+             "Vikings/costumes/fantasy, fire, religion of other faiths/scripts (Arabic, Hebrew, Chinese), modern offices/phones, "
+             "nail polish/makeup, cochineal/cactus, other insects (beetles, ladybugs), modern ships/planes/cars, "
+             "toys/CGI/paintings; 16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "

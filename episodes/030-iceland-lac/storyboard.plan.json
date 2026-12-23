@@ -1,0 +1,775 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 030 (lac dye from India in the Icelandic manuscript Stjórn, AM 227 fol., c. 1350; npj Heritage Science, Dec 2026). English overlays. Stjórn shown only from Commons (AM 227 fol, leaf 38r); other Icelandic manuscripts labelled as such.",
+ "stock_profile": "iceland-manuscript",
+ "max_shot": 7.0,
+ "fallback": [
+  "old book",
+  "iceland landscape",
+  "parchment",
+  "north atlantic ocean"
+ ],
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "old book pages",
+    "medieval manuscript",
+    "iceland coast",
+    "parchment"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "In Iceland, there is a book",
+     "data": {
+      "text": "Iceland · c. 1350",
+      "sub": "a manuscript almost 700 years old"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "iceland coast",
+    "india forest",
+    "tree branch",
+    "north atlantic ocean",
+    "old book"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "So how did a color from India",
+     "data": {
+      "title": "From India to Iceland",
+      "center": [
+       48.0,
+       32.0
+      ],
+      "span_km": 9000,
+      "points": [
+       {
+        "lat": 23.35,
+        "lon": 85.33,
+        "label": "India"
+       },
+       {
+        "lat": 65.54,
+        "lon": -20.62,
+        "label": "Thingeyrar"
+       }
+      ],
+      "lines": [
+       {
+        "points": [
+         [
+          23.35,
+          85.33
+         ],
+         [
+          65.54,
+          -20.62
+         ]
+        ],
+        "label": "> 8,000 km",
+        "label_at": [
+         47.0,
+         40.0
+        ]
+       }
+      ],
+      "note": "straight-line distance"
+     }
+    }
+   ]
+  },
+  "iceland": {
+   "queries": [
+    "iceland coast",
+    "icelandic sheep",
+    "iceland cows",
+    "iceland landscape",
+    "stormy sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Since the twelve sixties",
+     "data": {
+      "text": "Under the Norwegian crown",
+      "sub": "from 1262–1264"
+     }
+    }
+   ]
+  },
+  "thingeyrar": {
+   "queries": [
+    "iceland north coast",
+    "iceland church",
+    "iceland landscape",
+    "old library books"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "stands a monastery called Thingeyrar",
+     "data": {
+      "text": "Thingeyrar · north Iceland",
+      "sub": "the first monastery in Iceland · first abbot 1133"
+     }
+    }
+   ]
+  },
+  "vellum": {
+   "queries": [
+    "parchment",
+    "old book pages",
+    "calf",
+    "leather"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "book pages were usually made of calfskin",
+     "data": {
+      "text": "Calfskin → vellum",
+      "sub": "cleaned, stretched, scraped and dried"
+     }
+    }
+   ]
+  },
+  "stjorn": {
+   "queries": [
+    "old book",
+    "medieval manuscript",
+    "old book pages",
+    "candle book"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Its name is Stjórn",
+     "data": {
+      "text": "Stjórn · AM 227 fol.",
+      "sub": "Old Testament in Old Norse · c. 1350"
+     }
+    }
+   ]
+  },
+  "the_book": {
+   "queries": [
+    "old book pages",
+    "medieval manuscript",
+    "quill ink"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "It has one hundred and twenty-eight",
+     "data": {
+      "value": "128",
+      "label": "leaves today",
+      "note": "about 35 cm tall · 2 scribes · 3 artists"
+     }
+    }
+   ]
+  },
+  "journey": {
+   "queries": [
+    "old books library",
+    "old book shelf",
+    "old book"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "in sixteen ninety-nine",
+     "data": {
+      "text": "1699 → Árni Magnússon",
+      "sub": "collector of Icelandic manuscripts · Copenhagen"
+     }
+    }
+   ]
+  },
+  "study": {
+   "queries": [
+    "laboratory",
+    "microscope",
+    "science laboratory"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Their study came out",
+     "data": {
+      "text": "npj Heritage Science",
+      "sub": "22 December 2026 · Italian and Icelandic scientists"
+     }
+    }
+   ]
+  },
+  "light": {
+   "queries": [
+    "laboratory light",
+    "spectrum light",
+    "microscope"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "used light and X-rays",
+     "data": {
+      "text": "Light + X-rays",
+      "sub": "no sample needed"
+     }
+    }
+   ]
+  },
+  "palette": {
+   "queries": [
+    "pigment powder",
+    "minerals",
+    "paint pigments",
+    "gold leaf"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The blue was azurite",
+     "data": {
+      "text": "Azurite · cinnabar · red lead · orpiment · verdigris",
+      "sub": "the palette of Stjórn"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "There was also gold",
+     "data": {
+      "text": "Gold",
+      "sub": "added later"
+     }
+    }
+   ]
+  },
+  "puzzle": {
+   "queries": [
+    "pink paint",
+    "purple ink",
+    "old book pages",
+    "paint brush"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "But the pattern was unusual",
+     "data": {
+      "text": "Pink · purple · violet",
+      "sub": "an insect colour — but which one?"
+     }
+    }
+   ]
+  },
+  "sample": {
+   "queries": [
+    "microscope",
+    "laboratory",
+    "dust particles"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Together, they weighed",
+     "data": {
+      "value": "0.2",
+      "label": "two specks of paint",
+      "unit": "µg",
+      "note": "each less than 0.1 mm across"
+     }
+    }
+   ]
+  },
+  "result": {
+   "queries": [
+    "laboratory",
+    "insect branch",
+    "tree resin"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Laccaic acids",
+     "data": {
+      "text": "Laccaic acids → lac dye",
+      "sub": "no trace of kermes"
+     }
+    }
+   ]
+  },
+  "lac_insect": {
+   "queries": [
+    "insect branch",
+    "tree resin",
+    "tree sap",
+    "india forest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "So who is the lac insect",
+     "data": {
+      "text": "Lac insect · Kerria lacca",
+      "sub": "a tiny scale insect"
+     }
+    }
+   ]
+  },
+  "lakh": {
+   "queries": [
+    "shellac",
+    "violin",
+    "varnish wood",
+    "india forest"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "which means one hundred thousand",
+     "data": {
+      "value": "100,000",
+      "label": "lākshā, in Sanskrit"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "at least half of the world's lac",
+     "data": {
+      "text": "India",
+      "sub": "at least half of the world's lac"
+     }
+    }
+   ]
+  },
+  "route": {
+   "queries": [
+    "sailing ship",
+    "north atlantic ocean",
+    "stormy sea",
+    "waves"
+   ],
+   "vessels": true,
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "the answer is very likely Bergen",
+     "data": {
+      "title": "The most likely road",
+      "center": [
+       50.0,
+       32.0
+      ],
+      "span_km": 9000,
+      "points": [
+       {
+        "lat": 23.35,
+        "lon": 85.33,
+        "label": "India"
+       },
+       {
+        "lat": 60.39,
+        "lon": 5.32,
+        "label": "Bergen"
+       },
+       {
+        "lat": 65.54,
+        "lon": -20.62,
+        "label": "Thingeyrar"
+       }
+      ],
+      "lines": [
+       {
+        "points": [
+         [
+          23.35,
+          85.33
+         ],
+         [
+          60.39,
+          5.32
+         ]
+        ]
+       },
+       {
+        "points": [
+         [
+          60.39,
+          5.32
+         ],
+         [
+          65.54,
+          -20.62
+         ]
+        ]
+       }
+      ],
+      "note": "simplified · the exact route is unknown"
+     }
+    }
+   ]
+  },
+  "bergen": {
+   "queries": [
+    "bergen norway",
+    "norway fjord",
+    "wooden wharf",
+    "dried fish"
+   ],
+   "vessels": true,
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Its old wharf, Bryggen",
+     "data": {
+      "text": "Bryggen · Bergen",
+      "sub": "UNESCO World Heritage Site"
+     }
+    }
+   ]
+  },
+  "price_list": {
+   "queries": [
+    "old book",
+    "old coins",
+    "dried fish",
+    "old book pages"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "lists foreign painting materials",
+     "data": {
+      "text": "A 15th-century Icelandic price list",
+      "sub": "painting materials · prices in Bergen"
+     }
+    }
+   ]
+  },
+  "norway": {
+   "queries": [
+    "norway fjord",
+    "norway landscape",
+    "old church wood"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Norwegian church paintings",
+     "data": {
+      "text": "Lac in Norway",
+      "sub": "13th-century church paintings"
+     }
+    }
+   ]
+  },
+  "far_colors": {
+   "queries": [
+    "lapis lazuli",
+    "blue stone",
+    "blue pigment"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Blue lapis lazuli",
+     "data": {
+      "text": "Lapis lazuli · Afghanistan",
+      "sub": "worth more than its weight in gold"
+     }
+    }
+   ]
+  },
+  "meaning": {
+   "queries": [
+    "old book pages",
+    "medieval manuscript",
+    "iceland landscape"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "the first insect dye",
+     "data": {
+      "text": "The first insect dye",
+      "sub": "ever found in old Icelandic art"
+     }
+    }
+   ]
+  },
+  "homecoming": {
+   "queries": [
+    "reykjavik harbour",
+    "iceland harbour",
+    "ship harbour",
+    "iceland"
+   ],
+   "vessels": true,
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "About fifteen thousand people",
+     "data": {
+      "value": "15,000",
+      "label": "people at the harbour",
+      "note": "Reykjavik · 21 April 1971"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "one thousand six hundred and sixty-six",
+     "data": {
+      "value": "1,666",
+      "label": "manuscripts back in Iceland",
+      "note": "by 1997"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "iceland coast sunset",
+    "old book",
+    "sailing ship",
+    "aurora iceland",
+    "iceland landscape"
+   ],
+   "vessels": true,
+   "overlays": []
+  }
+ },
+ "shots": {
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Stjórn page.jpg",
+   "motion": "push-in",
+   "caption": "Stjórn · AM 227 fol., leaf 38r",
+   "focus_y": 0.3
+  },
+  "hook_question-03": {
+   "type": "external-image",
+   "source": "commons:File:Kerria-lacca.jpg",
+   "motion": "pan-right",
+   "caption": "lac on a branch"
+  },
+  "thingeyrar-02": {
+   "type": "external-image",
+   "source": "commons:File:Þingeyrar (6802503947).jpg",
+   "motion": "pan-left",
+   "caption": "Thingeyrar today"
+  },
+  "thingeyrar-03": {
+   "type": "external-image",
+   "source": "commons:File:Thingeyrar Kirche 01.jpg",
+   "motion": "push-in",
+   "caption": "Thingeyrar · the church today"
+  },
+  "vellum-02": {
+   "type": "external-image",
+   "source": "commons:File:Lbs fragm 82, 0001r - 0.jpg",
+   "motion": "push-in",
+   "caption": "Icelandic vellum leaf · c. 1260 · not Stjórn",
+   "focus_y": 0.4
+  },
+  "stjorn-02": {
+   "type": "external-image",
+   "source": "commons:File:Stjórn page.jpg",
+   "motion": "pan-right",
+   "caption": "Stjórn · AM 227 fol.",
+   "focus_y": 0.7
+  },
+  "stjorn-04": {
+   "type": "external-image",
+   "source": "commons:File:Abraham's sacrifice from a manuscript from the 14th century.jpg",
+   "motion": "push-in",
+   "caption": "Icelandic manuscript · 14th century",
+   "focus_y": 0.45,
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet"
+  },
+  "the_book-01": {
+   "type": "external-image",
+   "source": "commons:File:AM 45 fol.-27-0010v (cropped).jpg",
+   "motion": "push-in",
+   "caption": "Icelandic manuscript · AM 45 fol. · not Stjórn",
+   "focus_y": 0.3
+  },
+  "the_book-03": {
+   "type": "video",
+   "source": "veo:scriptorium",
+   "veo": {
+    "prompt": "Close view from behind the shoulder of a medieval monk in a dark wool habit, his face not visible, painting a large decorated initial letter in pink and purple on a big open vellum book with a fine brush, small clay pots of pigment on a wooden desk, soft light from a small window in a stone and turf room, 14th century Iceland, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "journey-02": {
+   "type": "external-image",
+   "source": "commons:File:Arni Magnusson drawing.jpg",
+   "motion": "push-in",
+   "caption": "Árni Magnússon (1663–1730)",
+   "focus_y": 0.3,
+   "faces_ok": "public-domain portrait of the historical scholar Árni Magnússon (1663–1730)"
+  },
+  "journey-03": {
+   "type": "external-image",
+   "source": "commons:File:JF Clemens, Håndskriftsamleren Arni Magnusson, , KKSgb5851, Statens Museum for Kunst.jpg",
+   "motion": "push-in",
+   "caption": "Árni Magnússon · engraving by J. F. Clemens",
+   "faces_ok": "public-domain engraving of the historical scholar Árni Magnússon (1663–1730)"
+  },
+  "palette-01": {
+   "type": "external-image",
+   "source": "commons:File:Azurite sur quartz 1(Maroc).jpg",
+   "motion": "push-in",
+   "caption": "azurite"
+  },
+  "palette-02": {
+   "type": "external-image",
+   "source": "commons:File:Orpiment (GeoDIL number - 1226).jpg",
+   "motion": "push-in",
+   "caption": "orpiment"
+  },
+  "palette-03": {
+   "query": "gold leaf",
+   "queries": [
+    "gold leaf",
+    "gold powder",
+    "gold"
+   ]
+  },
+  "puzzle-03": {
+   "type": "external-image",
+   "source": "commons:File:Stjórn page.jpg",
+   "motion": "pull-out",
+   "caption": "Stjórn · AM 227 fol.",
+   "focus_y": 0.4
+  },
+  "result-02": {
+   "type": "external-image",
+   "source": "commons:File:02-Indian-Insect-Life - Harold Maxwell-Lefroy - Kerria-Lacca.jpg",
+   "motion": "push-in",
+   "caption": "lac insect · old illustration",
+   "focus_y": 0.3
+  },
+  "lac_insect-01": {
+   "type": "external-image",
+   "source": "commons:File:Lac insect.jpg",
+   "motion": "push-in",
+   "caption": "lac on a branch · India",
+   "focus_y": 0.5
+  },
+  "lac_insect-03": {
+   "type": "external-image",
+   "source": "commons:File:Kerria-lacca.jpg",
+   "motion": "pan-left",
+   "caption": "lac resin on a branch"
+  },
+  "lac_insect-04": {
+   "type": "external-image",
+   "source": "commons:File:Natural products on exhibit at the Indian Museum, Kolkata 10.jpg",
+   "motion": "push-in",
+   "caption": "crude lac · Indian Museum, Kolkata",
+   "focus_y": 0.5
+  },
+  "lakh-01": {
+   "type": "external-image",
+   "source": "commons:File:Shellac three colours.jpeg",
+   "motion": "push-in",
+   "caption": "shellac"
+  },
+  "lakh-03": {
+   "type": "external-image",
+   "source": "commons:File:Shellac varities.png",
+   "motion": "pan-right",
+   "caption": "shellac flakes"
+  },
+  "route-01": {
+   "type": "video",
+   "source": "veo:ship",
+   "veo": {
+    "prompt": "A medieval wooden cargo ship with one square sail crossing a cold grey North Atlantic sea, low clouds, a distant dark coast with snow on the mountains, wide shot from far away, 14th century, no people visible, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "bergen-02": {
+   "type": "external-image",
+   "source": "commons:File:Bryggen-Bergen-April-2011 01.jpg",
+   "motion": "push-in",
+   "caption": "Bryggen · Bergen today"
+  },
+  "bergen-03": {
+   "type": "video",
+   "source": "veo:bergen",
+   "veo": {
+    "prompt": "A medieval harbour with a row of tall wooden warehouses along a fjord, wooden cargo ships with single masts moored at the wooden wharf, barrels and stacks of dried fish on the quay, overcast northern light, wide shot from the water, tiny distant figures only, 14th century, no text, no logos, documentary style",
+    "seconds": 6
+   }
+  },
+  "norway-01": {
+   "type": "external-image",
+   "source": "commons:File:Front piece from altar from 14th century, Nes kyrkje, Luster.jpg",
+   "motion": "push-in",
+   "caption": "altar frontal · Nes church, Norway · c. 1300",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet"
+  },
+  "norway-02": {
+   "type": "external-image",
+   "source": "commons:File:Frontal de san Olav. Museo de la Catedral de Nidaros en Trondheim.jpg",
+   "motion": "push-in",
+   "caption": "altar frontal · Trondheim · 1320s",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet"
+  },
+  "far_colors-01": {
+   "type": "external-image",
+   "source": "commons:File:Lapis-lazuli hg.jpg",
+   "motion": "push-in",
+   "caption": "lapis lazuli · Afghanistan"
+  },
+  "far_colors-02": {
+   "type": "external-image",
+   "source": "commons:File:Lapis lazuli (lazuritic metamorphite) (Sar-e-Sang Deposit, Sakhi Formation, Precambrian, 2.4-2.7 Ga (?); Sar-e-Sang Mining District, Hindu-Kush Mountains, Afghanistan) 15.jpg",
+   "motion": "push-in",
+   "caption": "lapis lazuli · Afghanistan"
+  },
+  "meaning-02": {
+   "type": "external-image",
+   "source": "commons:File:Dividing a whale, from a manuscript from the 16th century.jpg",
+   "motion": "push-in",
+   "caption": "Icelandic manuscript · 16th century",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet"
+  },
+  "homecoming-01": {
+   "type": "external-image",
+   "source": "commons:File:Old Harbour of Reykjavik (5897420133).jpg",
+   "motion": "pan-right",
+   "caption": "Reykjavik harbour today"
+  },
+  "homecoming-03": {
+   "type": "external-image",
+   "source": "commons:File:(Baumg1889) Ein Blatt aus der älteren EDDA.jpg",
+   "motion": "push-in",
+   "caption": "Codex Regius · a leaf (1889 print)",
+   "focus_y": 0.4
+  },
+  "homecoming-04": {
+   "type": "external-image",
+   "source": "commons:File:GKS 1005 fol., 0005v - 15 (cropped).jpg",
+   "motion": "push-in",
+   "caption": "Flateyjarbók",
+   "focus_y": 0.55
+  },
+  "finale-07": {
+   "type": "external-image",
+   "source": "commons:File:Stjórn page.jpg",
+   "motion": "pull-out",
+   "caption": "Stjórn · AM 227 fol.",
+   "focus_y": 0.2
+  }
+ }
+}
