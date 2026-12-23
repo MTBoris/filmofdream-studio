@@ -434,6 +434,7 @@
    "motion": "pan-left",
    "dur": 6.74,
    "source": "commons:File:Lbs fragm 82, 0001v - 1.jpg",
+   "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
    "focus_y": 0.5,
    "caption": "Icelandic vellum leaf · c. 1260 · not Stjórn",
    "scene": "vellum",
@@ -448,6 +449,7 @@
    "motion": "push-in",
    "dur": 4.15,
    "source": "commons:File:Skarðsbók Jónsbókar.jpg",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
    "focus_y": 0.35,
    "caption": "Icelandic manuscript · Skarðsbók · not Stjórn",
    "scene": "stjorn",
@@ -634,6 +636,7 @@
    "motion": "push-in",
    "dur": 7.4,
    "source": "commons:File:Am156folp1.jpg",
+   "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
    "focus_y": 0.3,
    "caption": "a manuscript from Árni Magnússon's collection",
    "scene": "journey",
@@ -765,6 +768,7 @@
    "motion": "push-in",
    "dur": 6.67,
    "source": "commons:File:Azurite sur quartz 1(Maroc).jpg",
+   "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
    "caption": "azurite",
    "overlay": {
     "template": "lower-third",
@@ -840,12 +844,12 @@
     "parchment",
     "north atlantic ocean"
    ],
-   "dur": 5.99,
+   "dur": 6.05,
    "pick": 42154,
    "scene": "puzzle",
    "n": 0,
    "start": 231.02,
-   "end": 237.01
+   "end": 237.07
   },
   {
    "id": "puzzle-02",
@@ -860,18 +864,18 @@
     "parchment",
     "north atlantic ocean"
    ],
-   "dur": 5.99,
+   "dur": 6.05,
    "pick": 64640,
    "scene": "puzzle",
    "n": 1,
-   "start": 237.01,
-   "end": 243.0
+   "start": 237.07,
+   "end": 243.12
   },
   {
    "id": "puzzle-03",
    "type": "external-image",
    "motion": "pull-out",
-   "dur": 7.17,
+   "dur": 7.05,
    "source": "commons:File:Stjórn page.jpg",
    "focus_y": 0.4,
    "caption": "Stjórn · AM 227 fol.",
@@ -888,7 +892,7 @@
    },
    "scene": "puzzle",
    "n": 2,
-   "start": 243.0,
+   "start": 243.12,
    "end": 250.17,
    "asset_id": "commons-stj-rn-page"
   },
@@ -987,6 +991,7 @@
    "motion": "push-in",
    "dur": 6.9,
    "source": "commons:File:02-Indian-Insect-Life - Harold Maxwell-Lefroy - Kerria-Lacca.jpg",
+   "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
    "focus_y": 0.3,
    "caption": "lac insect · old illustration",
    "overlay": {
@@ -1031,6 +1036,7 @@
    "motion": "push-in",
    "dur": 6.9,
    "source": "commons:File:Kermes echinatus Balachowsky gravid females - ZooKeys-246-011-g003.jpeg",
+   "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
    "focus_y": 0.5,
    "caption": "kermes scale insects on a tree",
    "scene": "result",
@@ -1045,6 +1051,7 @@
    "motion": "push-in",
    "dur": 5.8,
    "source": "commons:File:Lac insect.jpg",
+   "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
    "focus_y": 0.5,
    "caption": "lac on a branch · India",
    "overlay": {
@@ -1103,6 +1110,7 @@
    "motion": "push-in",
    "dur": 5.8,
    "source": "commons:File:Natural products on exhibit at the Indian Museum, Kolkata 10.jpg",
+   "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
    "focus_y": 0.5,
    "caption": "crude lac · Indian Museum, Kolkata",
    "scene": "lac_insect",
@@ -1314,6 +1322,7 @@
    "motion": "push-in",
    "dur": 5.79,
    "source": "commons:File:Bryggen-Bergen-April-2011 01.jpg",
+   "faces_ok": "false face hit on wooden house fronts, no people: checked by eye on the contact sheet",
    "caption": "Bryggen · Bergen today",
    "vessels": true,
    "overlay": {
@@ -1354,13 +1363,14 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 4.92,
-   "source": "commons:File:Stockfish Lofoten 2009.JPG",
-   "caption": "stockfish · Norway",
+   "source": "commons:File:Stockfish LC0149.jpg",
+   "faces_ok": "false face hit on dried fish, no people: checked by eye on the contact sheet",
+   "caption": "stockfish drying · Norway",
    "scene": "price_list",
    "n": 0,
    "start": 371.63,
    "end": 376.55,
-   "asset_id": "commons-stockfish-lofoten-2009"
+   "asset_id": "commons-stockfish-lc0149"
   },
   {
    "id": "price_list-02",
@@ -1368,6 +1378,7 @@
    "motion": "push-in",
    "dur": 4.92,
    "source": "commons:File:GKS 1005 fol., 0076r - 156.jpg",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
    "focus_y": 0.3,
    "caption": "Icelandic manuscript · Flateyjarbók",
    "overlay": {
@@ -1594,6 +1605,7 @@
    "motion": "push-in",
    "dur": 5.66,
    "source": "commons:File:(Baumg1889) Ein Blatt aus der älteren EDDA.jpg",
+   "faces_ok": "false face hit on a manuscript page / mineral / insect / object, no people: checked by eye on the contact sheet",
    "focus_y": 0.4,
    "caption": "Codex Regius · a leaf (1889 print)",
    "vessels": true,
