@@ -1,0 +1,1859 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.43,
+   "source": "commons:File:Stjórn page.jpg",
+   "focus_y": 0.3,
+   "caption": "Stjórn · AM 227 fol., leaf 38r",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "In Iceland, there is a book",
+    "data": {
+     "text": "Iceland · c. 1350",
+     "sub": "a manuscript almost 700 years old",
+     "km_label": "km"
+    },
+    "start": 0.637,
+    "end": 5.43
+   },
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 5.43,
+   "asset_id": "commons-stj-rn-page"
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "medieval manuscript",
+   "queries": [
+    "old book pages",
+    "iceland coast",
+    "parchment",
+    "old book",
+    "iceland landscape",
+    "north atlantic ocean"
+   ],
+   "dur": 5.43,
+   "pick": 272756,
+   "scene": "hook",
+   "n": 1,
+   "start": 5.43,
+   "end": 10.86
+  },
+  {
+   "id": "hook-03",
+   "type": "stock",
+   "query": "iceland coast",
+   "queries": [
+    "old book pages",
+    "medieval manuscript",
+    "parchment",
+    "old book",
+    "iceland landscape",
+    "north atlantic ocean"
+   ],
+   "dur": 5.43,
+   "pick": 61988,
+   "scene": "hook",
+   "n": 2,
+   "start": 10.86,
+   "end": 16.29
+  },
+  {
+   "id": "hook-04",
+   "type": "stock",
+   "query": "parchment",
+   "queries": [
+    "old book pages",
+    "medieval manuscript",
+    "iceland coast",
+    "old book",
+    "iceland landscape",
+    "north atlantic ocean"
+   ],
+   "dur": 5.42,
+   "pick": 33237,
+   "scene": "hook",
+   "n": 3,
+   "start": 16.29,
+   "end": 21.71
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "iceland coast",
+   "queries": [
+    "india forest",
+    "tree branch",
+    "north atlantic ocean",
+    "old book",
+    "iceland landscape",
+    "parchment"
+   ],
+   "dur": 5.19,
+   "pick": 33194,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 21.71,
+   "end": 26.9
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "india forest",
+   "queries": [
+    "iceland coast",
+    "tree branch",
+    "north atlantic ocean",
+    "old book",
+    "iceland landscape",
+    "parchment"
+   ],
+   "dur": 7.09,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "So how did a color from India",
+    "data": {
+     "title": "From India to Iceland",
+     "center": [
+      48.0,
+      32.0
+     ],
+     "span_km": 9000,
+     "points": [
+      {
+       "lat": 23.35,
+       "lon": 85.33,
+       "label": "India"
+      },
+      {
+       "lat": 65.54,
+       "lon": -20.62,
+       "label": "Thingeyrar"
+      }
+     ],
+     "lines": [
+      {
+       "points": [
+        [
+         23.35,
+         85.33
+        ],
+        [
+         65.54,
+         -20.62
+        ]
+       ],
+       "label": "> 8,000 km",
+       "label_at": [
+        47.0,
+        40.0
+       ]
+      }
+     ],
+     "note": "straight-line distance",
+     "km_label": "km"
+    },
+    "start": 27.505,
+    "end": 33.99
+   },
+   "pick": 319843,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 26.9,
+   "end": 33.99
+  },
+  {
+   "id": "hook_question-03",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 7.09,
+   "source": "commons:File:Kerria-lacca.jpg",
+   "caption": "lac on a branch",
+   "scene": "hook_question",
+   "n": 2,
+   "start": 33.99,
+   "end": 41.08,
+   "asset_id": "commons-kerria-lacca"
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "north atlantic ocean",
+   "queries": [
+    "iceland coast",
+    "india forest",
+    "tree branch",
+    "old book",
+    "iceland landscape",
+    "parchment"
+   ],
+   "dur": 7.1,
+   "pick": 138668,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 41.08,
+   "end": 48.18
+  },
+  {
+   "id": "iceland-01",
+   "type": "stock",
+   "query": "iceland coast",
+   "queries": [
+    "icelandic sheep",
+    "iceland cows",
+    "iceland landscape",
+    "stormy sea",
+    "old book",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 3.61,
+   "pick": 33193,
+   "scene": "iceland",
+   "n": 0,
+   "start": 48.18,
+   "end": 51.79
+  },
+  {
+   "id": "iceland-02",
+   "type": "stock",
+   "query": "icelandic sheep",
+   "queries": [
+    "iceland coast",
+    "iceland cows",
+    "iceland landscape",
+    "stormy sea",
+    "old book",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.27,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Since the twelve sixties",
+    "data": {
+     "text": "Under the Norwegian crown",
+     "sub": "from 1262–1264",
+     "km_label": "km"
+    },
+    "start": 52.392,
+    "end": 57.06
+   },
+   "pick": 62028,
+   "scene": "iceland",
+   "n": 1,
+   "start": 51.79,
+   "end": 57.06
+  },
+  {
+   "id": "iceland-03",
+   "type": "stock",
+   "query": "iceland cows",
+   "queries": [
+    "iceland coast",
+    "icelandic sheep",
+    "iceland landscape",
+    "stormy sea",
+    "old book",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.27,
+   "pick": 47616,
+   "scene": "iceland",
+   "n": 2,
+   "start": 57.06,
+   "end": 62.33
+  },
+  {
+   "id": "iceland-04",
+   "type": "stock",
+   "query": "iceland landscape",
+   "queries": [
+    "iceland coast",
+    "icelandic sheep",
+    "iceland cows",
+    "stormy sea",
+    "old book",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.28,
+   "pick": 61989,
+   "scene": "iceland",
+   "n": 3,
+   "start": 62.33,
+   "end": 67.61
+  },
+  {
+   "id": "thingeyrar-01",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.64,
+   "source": "commons:File:Þingeyrar (6802503947).jpg",
+   "caption": "Thingeyrar today",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "stands a monastery called Thingeyrar",
+    "data": {
+     "text": "Thingeyrar · north Iceland",
+     "sub": "the first monastery in Iceland · first abbot 1133",
+     "km_label": "km"
+    },
+    "start": 70.134,
+    "end": 73.25
+   },
+   "scene": "thingeyrar",
+   "n": 0,
+   "start": 67.61,
+   "end": 73.25,
+   "asset_id": "commons-ingeyrar-6802503947"
+  },
+  {
+   "id": "thingeyrar-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.63,
+   "source": "commons:File:Thingeyrar Kirche 01.jpg",
+   "caption": "Thingeyrar · the church today",
+   "scene": "thingeyrar",
+   "n": 1,
+   "start": 73.25,
+   "end": 78.88,
+   "asset_id": "commons-thingeyrar-kirche-01"
+  },
+  {
+   "id": "thingeyrar-03",
+   "type": "stock",
+   "query": "iceland landscape",
+   "queries": [
+    "iceland north coast",
+    "iceland church",
+    "old library books",
+    "old book",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.64,
+   "pick": 61990,
+   "scene": "thingeyrar",
+   "n": 2,
+   "start": 78.88,
+   "end": 84.52
+  },
+  {
+   "id": "thingeyrar-04",
+   "type": "stock",
+   "query": "old library books",
+   "queries": [
+    "iceland north coast",
+    "iceland church",
+    "iceland landscape",
+    "old book",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.63,
+   "pick": 113483,
+   "scene": "thingeyrar",
+   "n": 3,
+   "start": 84.52,
+   "end": 90.15
+  },
+  {
+   "id": "vellum-01",
+   "type": "stock",
+   "query": "parchment",
+   "queries": [
+    "old book pages",
+    "calf",
+    "leather",
+    "old book",
+    "iceland landscape",
+    "north atlantic ocean"
+   ],
+   "dur": 3.84,
+   "pick": 9090,
+   "scene": "vellum",
+   "n": 0,
+   "start": 90.15,
+   "end": 93.99
+  },
+  {
+   "id": "vellum-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.75,
+   "source": "commons:File:Lbs fragm 82, 0001r - 0.jpg",
+   "focus_y": 0.4,
+   "caption": "Icelandic vellum leaf · c. 1260 · not Stjórn",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "book pages were usually made of calfskin",
+    "data": {
+     "text": "Calfskin → vellum",
+     "sub": "cleaned, stretched, scraped and dried",
+     "km_label": "km"
+    },
+    "start": 94.593,
+    "end": 100.74
+   },
+   "scene": "vellum",
+   "n": 1,
+   "start": 93.99,
+   "end": 100.74,
+   "asset_id": "commons-lbs-fragm-82-0001r-0"
+  },
+  {
+   "id": "vellum-03",
+   "type": "stock",
+   "query": "calf",
+   "queries": [
+    "parchment",
+    "old book pages",
+    "leather",
+    "old book",
+    "iceland landscape",
+    "north atlantic ocean"
+   ],
+   "dur": 6.75,
+   "pick": 174105,
+   "scene": "vellum",
+   "n": 2,
+   "start": 100.74,
+   "end": 107.49
+  },
+  {
+   "id": "vellum-04",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.74,
+   "source": "commons:File:Lbs fragm 82, 0001v - 1.jpg",
+   "focus_y": 0.5,
+   "caption": "Icelandic vellum leaf · c. 1260 · not Stjórn",
+   "scene": "vellum",
+   "n": 3,
+   "start": 107.49,
+   "end": 114.23,
+   "asset_id": "commons-lbs-fragm-82-0001v-1"
+  },
+  {
+   "id": "stjorn-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.15,
+   "source": "commons:File:Skarðsbók Jónsbókar.jpg",
+   "focus_y": 0.35,
+   "caption": "Icelandic manuscript · Skarðsbók · not Stjórn",
+   "scene": "stjorn",
+   "n": 0,
+   "start": 114.23,
+   "end": 118.38,
+   "asset_id": "commons-skar-sb-k-j-nsb-kar"
+  },
+  {
+   "id": "stjorn-02",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.54,
+   "source": "commons:File:Stjórn page.jpg",
+   "focus_y": 0.7,
+   "caption": "Stjórn · AM 227 fol.",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Its name is Stjórn",
+    "data": {
+     "text": "Stjórn · AM 227 fol.",
+     "sub": "Old Testament in Old Norse · c. 1350",
+     "km_label": "km"
+    },
+    "start": 118.98,
+    "end": 124.92
+   },
+   "scene": "stjorn",
+   "n": 1,
+   "start": 118.38,
+   "end": 124.92,
+   "asset_id": "commons-stj-rn-page"
+  },
+  {
+   "id": "stjorn-03",
+   "type": "stock",
+   "query": "old book pages",
+   "queries": [
+    "old book",
+    "medieval manuscript",
+    "candle book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.54,
+   "pick": 107240,
+   "scene": "stjorn",
+   "n": 2,
+   "start": 124.92,
+   "end": 131.46
+  },
+  {
+   "id": "stjorn-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.54,
+   "source": "commons:File:Abraham's sacrifice from a manuscript from the 14th century.jpg",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
+   "focus_y": 0.45,
+   "caption": "Icelandic manuscript · 14th century",
+   "scene": "stjorn",
+   "n": 3,
+   "start": 131.46,
+   "end": 138.0,
+   "asset_id": "commons-abraham-s-sacrifice-from-a-manuscript-from-the-14th-century"
+  },
+  {
+   "id": "the_book-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.26,
+   "source": "commons:File:AM 45 fol.-27-0010v (cropped).jpg",
+   "focus_y": 0.3,
+   "caption": "Icelandic manuscript · AM 45 fol. · not Stjórn",
+   "scene": "the_book",
+   "n": 0,
+   "start": 138.0,
+   "end": 141.26,
+   "asset_id": "commons-am-45-fol-27-0010v-cropped"
+  },
+  {
+   "id": "the_book-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.87,
+   "source": "commons:File:The life of Saint Andrew Skarosbok.jpg",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
+   "caption": "miniature · Skarðsbók · not Stjórn",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "It has one hundred and twenty-eight",
+    "data": {
+     "value": "128",
+     "label": "leaves today",
+     "note": "about 35 cm tall · 2 scribes · 3 artists",
+     "km_label": "km"
+    },
+    "start": 141.856,
+    "end": 148.13
+   },
+   "scene": "the_book",
+   "n": 1,
+   "start": 141.26,
+   "end": 148.13,
+   "asset_id": "commons-the-life-of-saint-andrew-skarosbok"
+  },
+  {
+   "id": "the_book-03",
+   "type": "video",
+   "source": "veo:scriptorium",
+   "dur": 6.87,
+   "veo": {
+    "prompt": "Close view from behind the shoulder of a medieval monk in a dark wool habit, his face not visible, painting a large decorated initial letter in pink and purple on a big open vellum book with a fine brush, small clay pots of pigment on a wooden desk, soft light from a small window in a stone and turf room, 14th century Iceland, no text, no logos, documentary style",
+    "seconds": 7
+   },
+   "scene": "the_book",
+   "n": 2,
+   "start": 148.13,
+   "end": 155.0,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "journey-01",
+   "type": "stock",
+   "query": "old books library",
+   "queries": [
+    "old book shelf",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 4.15,
+   "pick": 349452,
+   "scene": "journey",
+   "n": 0,
+   "start": 155.0,
+   "end": 159.15
+  },
+  {
+   "id": "journey-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.4,
+   "source": "commons:File:Arni Magnusson drawing.jpg",
+   "faces_ok": "public-domain portrait of the historical scholar Árni Magnússon (1663–1730)",
+   "focus_y": 0.3,
+   "caption": "Árni Magnússon (1663–1730)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "in sixteen ninety-nine",
+    "data": {
+     "text": "1699 → Árni Magnússon",
+     "sub": "collector of Icelandic manuscripts · Copenhagen",
+     "km_label": "km"
+    },
+    "start": 159.753,
+    "end": 166.55
+   },
+   "scene": "journey",
+   "n": 1,
+   "start": 159.15,
+   "end": 166.55,
+   "asset_id": "commons-arni-magnusson-drawing"
+  },
+  {
+   "id": "journey-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.4,
+   "source": "commons:File:JF Clemens, Håndskriftsamleren Arni Magnusson, , KKSgb5851, Statens Museum for Kunst.jpg",
+   "faces_ok": "public-domain engraving of the historical scholar Árni Magnússon (1663–1730)",
+   "caption": "Árni Magnússon · engraving by J. F. Clemens",
+   "scene": "journey",
+   "n": 2,
+   "start": 166.55,
+   "end": 173.95,
+   "asset_id": "commons-jf-clemens-h-ndskriftsamleren-arni-magnusson-kksgb5851-state"
+  },
+  {
+   "id": "journey-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.4,
+   "source": "commons:File:Am156folp1.jpg",
+   "focus_y": 0.3,
+   "caption": "a manuscript from Árni Magnússon's collection",
+   "scene": "journey",
+   "n": 3,
+   "start": 173.95,
+   "end": 181.35,
+   "asset_id": "commons-am156folp1"
+  },
+  {
+   "id": "study-01",
+   "type": "stock",
+   "query": "laboratory",
+   "queries": [
+    "microscope",
+    "science laboratory",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.68,
+   "pick": 76395,
+   "scene": "study",
+   "n": 0,
+   "start": 181.35,
+   "end": 188.03
+  },
+  {
+   "id": "study-02",
+   "type": "stock",
+   "query": "microscope",
+   "queries": [
+    "laboratory",
+    "science laboratory",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.68,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Their study came out",
+    "data": {
+     "text": "npj Heritage Science",
+     "sub": "22 December 2026 · Italian and Icelandic scientists",
+     "km_label": "km"
+    },
+    "start": 189.13,
+    "end": 194.71
+   },
+   "pick": 216230,
+   "scene": "study",
+   "n": 1,
+   "start": 188.03,
+   "end": 194.71
+  },
+  {
+   "id": "study-03",
+   "type": "stock",
+   "query": "science laboratory",
+   "queries": [
+    "laboratory",
+    "microscope",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.67,
+   "pick": 76396,
+   "scene": "study",
+   "n": 2,
+   "start": 194.71,
+   "end": 201.38
+  },
+  {
+   "id": "light-01",
+   "type": "stock",
+   "query": "laboratory light",
+   "queries": [
+    "spectrum light",
+    "microscope",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 3.76,
+   "pick": 74255,
+   "scene": "light",
+   "n": 0,
+   "start": 201.38,
+   "end": 205.14
+  },
+  {
+   "id": "light-02",
+   "type": "stock",
+   "query": "spectrum light",
+   "queries": [
+    "laboratory light",
+    "microscope",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.87,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "used light and X-rays",
+    "data": {
+     "text": "Light + X-rays",
+     "sub": "no sample needed",
+     "km_label": "km"
+    },
+    "start": 205.739,
+    "end": 211.01
+   },
+   "pick": 6173,
+   "scene": "light",
+   "n": 1,
+   "start": 205.14,
+   "end": 211.01
+  },
+  {
+   "id": "palette-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.67,
+   "source": "commons:File:Azurite sur quartz 1(Maroc).jpg",
+   "caption": "azurite",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The blue was azurite",
+    "data": {
+     "text": "Azurite · cinnabar · red lead · orpiment · verdigris",
+     "sub": "the palette of Stjórn",
+     "km_label": "km"
+    },
+    "start": 211.048,
+    "end": 217.68
+   },
+   "scene": "palette",
+   "n": 0,
+   "start": 211.01,
+   "end": 217.68,
+   "asset_id": "commons-azurite-sur-quartz-1-maroc"
+  },
+  {
+   "id": "palette-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.67,
+   "source": "commons:File:Orpiment (GeoDIL number - 1226).jpg",
+   "caption": "orpiment",
+   "scene": "palette",
+   "n": 1,
+   "start": 217.68,
+   "end": 224.35,
+   "asset_id": "commons-orpiment-geodil-number-1226"
+  },
+  {
+   "id": "palette-03",
+   "type": "stock",
+   "query": "paint pigments",
+   "queries": [
+    "pigment powder",
+    "minerals",
+    "gold leaf",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.67,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "There was also gold",
+    "data": {
+     "text": "Gold",
+     "sub": "added later",
+     "km_label": "km"
+    },
+    "start": 224.369,
+    "end": 231.02
+   },
+   "pick": 14791,
+   "scene": "palette",
+   "n": 2,
+   "start": 224.35,
+   "end": 231.02
+  },
+  {
+   "id": "puzzle-01",
+   "type": "stock",
+   "query": "pink paint",
+   "queries": [
+    "purple ink",
+    "old book pages",
+    "paint brush",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.99,
+   "pick": 42154,
+   "scene": "puzzle",
+   "n": 0,
+   "start": 231.02,
+   "end": 237.01
+  },
+  {
+   "id": "puzzle-02",
+   "type": "stock",
+   "query": "purple ink",
+   "queries": [
+    "pink paint",
+    "old book pages",
+    "paint brush",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.99,
+   "pick": 64640,
+   "scene": "puzzle",
+   "n": 1,
+   "start": 237.01,
+   "end": 243.0
+  },
+  {
+   "id": "puzzle-03",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 7.17,
+   "source": "commons:File:Stjórn page.jpg",
+   "focus_y": 0.4,
+   "caption": "Stjórn · AM 227 fol.",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "But the pattern was unusual",
+    "data": {
+     "text": "Pink · purple · violet",
+     "sub": "an insect colour — but which one?",
+     "km_label": "km"
+    },
+    "start": 243.729,
+    "end": 250.17
+   },
+   "scene": "puzzle",
+   "n": 2,
+   "start": 243.0,
+   "end": 250.17,
+   "asset_id": "commons-stj-rn-page"
+  },
+  {
+   "id": "sample-01",
+   "type": "stock",
+   "query": "microscope",
+   "queries": [
+    "laboratory",
+    "dust particles",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.72,
+   "pick": 7955,
+   "scene": "sample",
+   "n": 0,
+   "start": 250.17,
+   "end": 255.89
+  },
+  {
+   "id": "sample-02",
+   "type": "stock",
+   "query": "laboratory",
+   "queries": [
+    "microscope",
+    "dust particles",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.71,
+   "pick": 64644,
+   "scene": "sample",
+   "n": 1,
+   "start": 255.89,
+   "end": 261.6
+  },
+  {
+   "id": "sample-03",
+   "type": "stock",
+   "query": "dust particles",
+   "queries": [
+    "microscope",
+    "laboratory",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.72,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Together, they weighed",
+    "data": {
+     "value": "0.2",
+     "label": "two specks of paint",
+     "unit": "µg",
+     "note": "each less than 0.1 mm across",
+     "km_label": "km"
+    },
+    "start": 262.567,
+    "end": 267.32
+   },
+   "pick": 22910,
+   "scene": "sample",
+   "n": 2,
+   "start": 261.6,
+   "end": 267.32
+  },
+  {
+   "id": "sample-04",
+   "type": "stock",
+   "query": "microscope",
+   "queries": [
+    "laboratory",
+    "dust particles",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.71,
+   "pick": 67353,
+   "scene": "sample",
+   "n": 3,
+   "start": 267.32,
+   "end": 273.03
+  },
+  {
+   "id": "result-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.9,
+   "source": "commons:File:02-Indian-Insect-Life - Harold Maxwell-Lefroy - Kerria-Lacca.jpg",
+   "focus_y": 0.3,
+   "caption": "lac insect · old illustration",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Laccaic acids",
+    "data": {
+     "text": "Laccaic acids → lac dye",
+     "sub": "no trace of kermes",
+     "km_label": "km"
+    },
+    "start": 274.634,
+    "end": 279.93
+   },
+   "scene": "result",
+   "n": 0,
+   "start": 273.03,
+   "end": 279.93,
+   "asset_id": "commons-02-indian-insect-life-harold-maxwell-lefroy-kerria-lacca"
+  },
+  {
+   "id": "result-02",
+   "type": "stock",
+   "query": "insect branch",
+   "queries": [
+    "laboratory",
+    "tree resin",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.9,
+   "pick": 396245,
+   "scene": "result",
+   "n": 1,
+   "start": 279.93,
+   "end": 286.83
+  },
+  {
+   "id": "result-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.9,
+   "source": "commons:File:Kermes echinatus Balachowsky gravid females - ZooKeys-246-011-g003.jpeg",
+   "focus_y": 0.5,
+   "caption": "kermes scale insects on a tree",
+   "scene": "result",
+   "n": 2,
+   "start": 286.83,
+   "end": 293.73,
+   "asset_id": "commons-kermes-echinatus-balachowsky-gravid-females-zookeys-246-011-"
+  },
+  {
+   "id": "lac_insect-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.8,
+   "source": "commons:File:Lac insect.jpg",
+   "focus_y": 0.5,
+   "caption": "lac on a branch · India",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "So who is the lac insect",
+    "data": {
+     "text": "Lac insect · Kerria lacca",
+     "sub": "a tiny scale insect",
+     "km_label": "km"
+    },
+    "start": 293.768,
+    "end": 299.53
+   },
+   "scene": "lac_insect",
+   "n": 0,
+   "start": 293.73,
+   "end": 299.53,
+   "asset_id": "commons-lac-insect"
+  },
+  {
+   "id": "lac_insect-02",
+   "type": "stock",
+   "query": "tree resin",
+   "queries": [
+    "insect branch",
+    "tree sap",
+    "india forest",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.8,
+   "pick": 28970,
+   "scene": "lac_insect",
+   "n": 1,
+   "start": 299.53,
+   "end": 305.33
+  },
+  {
+   "id": "lac_insect-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 5.8,
+   "source": "commons:File:Kerria-lacca.jpg",
+   "caption": "lac resin on a branch",
+   "scene": "lac_insect",
+   "n": 2,
+   "start": 305.33,
+   "end": 311.13,
+   "asset_id": "commons-kerria-lacca"
+  },
+  {
+   "id": "lac_insect-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.8,
+   "source": "commons:File:Natural products on exhibit at the Indian Museum, Kolkata 10.jpg",
+   "focus_y": 0.5,
+   "caption": "crude lac · Indian Museum, Kolkata",
+   "scene": "lac_insect",
+   "n": 3,
+   "start": 311.13,
+   "end": 316.93,
+   "asset_id": "commons-natural-products-on-exhibit-at-the-indian-museum-kolkata-10"
+  },
+  {
+   "id": "lac_insect-05",
+   "type": "stock",
+   "query": "insect branch",
+   "queries": [
+    "tree resin",
+    "tree sap",
+    "india forest",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.81,
+   "pick": 135336,
+   "scene": "lac_insect",
+   "n": 4,
+   "start": 316.93,
+   "end": 322.74
+  },
+  {
+   "id": "lakh-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.25,
+   "source": "commons:File:Shellac three colours.jpeg",
+   "caption": "shellac",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "which means one hundred thousand",
+    "data": {
+     "value": "100,000",
+     "label": "lākshā, in Sanskrit",
+     "km_label": "km"
+    },
+    "start": 325.174,
+    "end": 328.99
+   },
+   "scene": "lakh",
+   "n": 0,
+   "start": 322.74,
+   "end": 328.99,
+   "asset_id": "commons-shellac-three-colours"
+  },
+  {
+   "id": "lakh-02",
+   "type": "stock",
+   "query": "violin",
+   "queries": [
+    "shellac",
+    "varnish wood",
+    "india forest",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.25,
+   "pick": 85285,
+   "scene": "lakh",
+   "n": 1,
+   "start": 328.99,
+   "end": 335.24
+  },
+  {
+   "id": "lakh-03",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.26,
+   "source": "commons:File:Shellac varities.png",
+   "caption": "shellac flakes",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "at least half of the world's lac",
+    "data": {
+     "text": "India",
+     "sub": "at least half of the world's lac",
+     "km_label": "km"
+    },
+    "start": 337.295,
+    "end": 341.5
+   },
+   "scene": "lakh",
+   "n": 2,
+   "start": 335.24,
+   "end": 341.5,
+   "asset_id": "commons-shellac-varities"
+  },
+  {
+   "id": "route-01",
+   "type": "video",
+   "source": "veo:ship",
+   "dur": 6.38,
+   "veo": {
+    "prompt": "A medieval wooden cargo ship with one square sail crossing a cold grey North Atlantic sea, low clouds, a distant dark coast with snow on the mountains, wide shot from far away, 14th century, no people visible, no text, no logos, documentary style",
+    "seconds": 7
+   },
+   "vessels": true,
+   "scene": "route",
+   "n": 0,
+   "start": 341.5,
+   "end": 347.88,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "route-02",
+   "type": "stock",
+   "query": "north atlantic ocean",
+   "queries": [
+    "sailing ship",
+    "stormy sea",
+    "waves",
+    "old book",
+    "iceland landscape",
+    "parchment"
+   ],
+   "dur": 6.38,
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "the answer is very likely Bergen",
+    "data": {
+     "title": "The most likely road",
+     "center": [
+      50.0,
+      32.0
+     ],
+     "span_km": 9000,
+     "points": [
+      {
+       "lat": 23.35,
+       "lon": 85.33,
+       "label": "India"
+      },
+      {
+       "lat": 60.39,
+       "lon": 5.32,
+       "label": "Bergen"
+      },
+      {
+       "lat": 65.54,
+       "lon": -20.62,
+       "label": "Thingeyrar"
+      }
+     ],
+     "lines": [
+      {
+       "points": [
+        [
+         23.35,
+         85.33
+        ],
+        [
+         60.39,
+         5.32
+        ]
+       ]
+      },
+      {
+       "points": [
+        [
+         60.39,
+         5.32
+        ],
+        [
+         65.54,
+         -20.62
+        ]
+       ]
+      }
+     ],
+     "note": "simplified · the exact route is unknown",
+     "km_label": "km"
+    },
+    "start": 350.381,
+    "end": 354.26
+   },
+   "pick": 59914,
+   "scene": "route",
+   "n": 1,
+   "start": 347.88,
+   "end": 354.26
+  },
+  {
+   "id": "bergen-01",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.79,
+   "source": "commons:File:Bryggen panorama.JPG",
+   "caption": "Bryggen · Bergen today",
+   "vessels": true,
+   "scene": "bergen",
+   "n": 0,
+   "start": 354.26,
+   "end": 360.05,
+   "asset_id": "commons-bryggen-panorama"
+  },
+  {
+   "id": "bergen-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.79,
+   "source": "commons:File:Bryggen-Bergen-April-2011 01.jpg",
+   "caption": "Bryggen · Bergen today",
+   "vessels": true,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Its old wharf, Bryggen",
+    "data": {
+     "text": "Bryggen · Bergen",
+     "sub": "UNESCO World Heritage Site",
+     "km_label": "km"
+    },
+    "start": 361.701,
+    "end": 365.84
+   },
+   "scene": "bergen",
+   "n": 1,
+   "start": 360.05,
+   "end": 365.84,
+   "asset_id": "commons-bryggen-bergen-april-2011-01"
+  },
+  {
+   "id": "bergen-03",
+   "type": "video",
+   "source": "veo:bergen",
+   "dur": 5.79,
+   "veo": {
+    "prompt": "A medieval harbour with a row of tall wooden warehouses along a fjord, wooden cargo ships with single masts moored at the wooden wharf, barrels and stacks of dried fish on the quay, overcast northern light, wide shot from the water, tiny distant figures only, 14th century, no text, no logos, documentary style",
+    "seconds": 6
+   },
+   "vessels": true,
+   "scene": "bergen",
+   "n": 2,
+   "start": 365.84,
+   "end": 371.63,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "price_list-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.92,
+   "source": "commons:File:Stockfish Lofoten 2009.JPG",
+   "caption": "stockfish · Norway",
+   "scene": "price_list",
+   "n": 0,
+   "start": 371.63,
+   "end": 376.55,
+   "asset_id": "commons-stockfish-lofoten-2009"
+  },
+  {
+   "id": "price_list-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.92,
+   "source": "commons:File:GKS 1005 fol., 0076r - 156.jpg",
+   "focus_y": 0.3,
+   "caption": "Icelandic manuscript · Flateyjarbók",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "lists foreign painting materials",
+    "data": {
+     "text": "A 15th-century Icelandic price list",
+     "sub": "painting materials · prices in Bergen",
+     "km_label": "km"
+    },
+    "start": 376.899,
+    "end": 381.47
+   },
+   "scene": "price_list",
+   "n": 1,
+   "start": 376.55,
+   "end": 381.47,
+   "asset_id": "commons-gks-1005-fol-0076r-156"
+  },
+  {
+   "id": "price_list-03",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 4.93,
+   "source": "commons:File:Stockfish in Norway June 1993.jpg",
+   "caption": "stockfish drying · northern Norway",
+   "scene": "price_list",
+   "n": 2,
+   "start": 381.47,
+   "end": 386.4,
+   "asset_id": "commons-stockfish-in-norway-june-1993"
+  },
+  {
+   "id": "norway-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.11,
+   "source": "commons:File:Front piece from altar from 14th century, Nes kyrkje, Luster.jpg",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
+   "caption": "altar frontal · Nes church, Norway · c. 1300",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Norwegian church paintings",
+    "data": {
+     "text": "Lac in Norway",
+     "sub": "13th-century church paintings",
+     "km_label": "km"
+    },
+    "start": 389.483,
+    "end": 392.51
+   },
+   "scene": "norway",
+   "n": 0,
+   "start": 386.4,
+   "end": 392.51,
+   "asset_id": "commons-front-piece-from-altar-from-14th-century-nes-kyrkje-luster"
+  },
+  {
+   "id": "norway-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.1,
+   "source": "commons:File:Frontal de san Olav. Museo de la Catedral de Nidaros en Trondheim.jpg",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
+   "caption": "altar frontal · Trondheim · 1320s",
+   "scene": "norway",
+   "n": 1,
+   "start": 392.51,
+   "end": 398.61,
+   "asset_id": "commons-frontal-de-san-olav-museo-de-la-catedral-de-nidaros-en-trond"
+  },
+  {
+   "id": "far_colors-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 2.6,
+   "source": "commons:File:Lapis-lazuli hg.jpg",
+   "caption": "lapis lazuli · Afghanistan",
+   "scene": "far_colors",
+   "n": 0,
+   "start": 398.61,
+   "end": 401.21,
+   "asset_id": "commons-lapis-lazuli-hg"
+  },
+  {
+   "id": "far_colors-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.86,
+   "source": "commons:File:Lapis lazuli (lazuritic metamorphite) (Sar-e-Sang Deposit, Sakhi Formation, Precambrian, 2.4-2.7 Ga (?); Sar-e-Sang Mining District, Hindu-Kush Mountains, Afghanistan) 15.jpg",
+   "caption": "lapis lazuli · Afghanistan",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Blue lapis lazuli",
+    "data": {
+     "text": "Lapis lazuli · Afghanistan",
+     "sub": "worth more than its weight in gold",
+     "km_label": "km"
+    },
+    "start": 401.814,
+    "end": 406.07
+   },
+   "scene": "far_colors",
+   "n": 1,
+   "start": 401.21,
+   "end": 406.07,
+   "asset_id": "commons-lapis-lazuli-lazuritic-metamorphite-sar-e-sang-deposit-sakhi"
+  },
+  {
+   "id": "far_colors-03",
+   "type": "stock",
+   "query": "blue pigment",
+   "queries": [
+    "lapis lazuli",
+    "blue stone",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 4.87,
+   "pick": 14507,
+   "scene": "far_colors",
+   "n": 2,
+   "start": 406.07,
+   "end": 410.94
+  },
+  {
+   "id": "meaning-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.52,
+   "source": "commons:File:Dividing a whale, from a manuscript from the 16th century.jpg",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
+   "caption": "Icelandic manuscript · 16th century",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "the first insect dye",
+    "data": {
+     "text": "The first insect dye",
+     "sub": "ever found in old Icelandic art",
+     "km_label": "km"
+    },
+    "start": 412.062,
+    "end": 417.46
+   },
+   "scene": "meaning",
+   "n": 0,
+   "start": 410.94,
+   "end": 417.46,
+   "asset_id": "commons-dividing-a-whale-from-a-manuscript-from-the-16th-century"
+  },
+  {
+   "id": "meaning-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.52,
+   "source": "commons:File:Heimdallr edda oblongata.png",
+   "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
+   "focus_y": 0.3,
+   "caption": "Icelandic manuscript · 17th century",
+   "scene": "meaning",
+   "n": 1,
+   "start": 417.46,
+   "end": 423.98,
+   "asset_id": "commons-heimdallr-edda-oblongata"
+  },
+  {
+   "id": "meaning-03",
+   "type": "stock",
+   "query": "iceland landscape",
+   "queries": [
+    "old book pages",
+    "medieval manuscript",
+    "old book",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.52,
+   "pick": 47614,
+   "scene": "meaning",
+   "n": 2,
+   "start": 423.98,
+   "end": 430.5
+  },
+  {
+   "id": "homecoming-01",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.66,
+   "source": "commons:File:Old Harbour of Reykjavik (5897420133).jpg",
+   "caption": "Reykjavik harbour today",
+   "vessels": true,
+   "scene": "homecoming",
+   "n": 0,
+   "start": 430.5,
+   "end": 436.16,
+   "asset_id": "commons-old-harbour-of-reykjavik-5897420133"
+  },
+  {
+   "id": "homecoming-02",
+   "type": "stock",
+   "query": "iceland harbour",
+   "queries": [
+    "reykjavik harbour",
+    "ship harbour",
+    "iceland",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.66,
+   "vessels": true,
+   "pick": 353828,
+   "scene": "homecoming",
+   "n": 1,
+   "start": 436.16,
+   "end": 441.82
+  },
+  {
+   "id": "homecoming-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.66,
+   "source": "commons:File:(Baumg1889) Ein Blatt aus der älteren EDDA.jpg",
+   "focus_y": 0.4,
+   "caption": "Codex Regius · a leaf (1889 print)",
+   "vessels": true,
+   "scene": "homecoming",
+   "n": 2,
+   "start": 441.82,
+   "end": 447.48,
+   "asset_id": "commons-baumg1889-ein-blatt-aus-der-lteren-edda"
+  },
+  {
+   "id": "homecoming-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.66,
+   "source": "commons:File:GKS 1005 fol., 0005v - 15 (cropped).jpg",
+   "focus_y": 0.55,
+   "caption": "Flateyjarbók",
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "About fifteen thousand people",
+    "data": {
+     "value": "15,000",
+     "label": "people at the harbour",
+     "note": "Reykjavik · 21 April 1971",
+     "km_label": "km"
+    },
+    "start": 448.088,
+    "end": 453.14
+   },
+   "scene": "homecoming",
+   "n": 3,
+   "start": 447.48,
+   "end": 453.14,
+   "asset_id": "commons-gks-1005-fol-0005v-15-cropped"
+  },
+  {
+   "id": "homecoming-05",
+   "type": "stock",
+   "query": "reykjavik harbour",
+   "queries": [
+    "iceland harbour",
+    "ship harbour",
+    "iceland",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.66,
+   "vessels": true,
+   "pick": 33737,
+   "scene": "homecoming",
+   "n": 4,
+   "start": 453.14,
+   "end": 458.8
+  },
+  {
+   "id": "homecoming-06",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 5.66,
+   "source": "commons:File:Flateyjarbók fol. 0122r (cropped).jpg",
+   "focus_y": 0.4,
+   "caption": "Flateyjarbók",
+   "vessels": true,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "one thousand six hundred and sixty-six",
+    "data": {
+     "value": "1,666",
+     "label": "manuscripts back in Iceland",
+     "note": "by 1997",
+     "km_label": "km"
+    },
+    "start": 460.531,
+    "end": 464.46
+   },
+   "scene": "homecoming",
+   "n": 5,
+   "start": 458.8,
+   "end": 464.46,
+   "asset_id": "commons-flateyjarb-k-fol-0122r-cropped"
+  },
+  {
+   "id": "homecoming-07",
+   "type": "stock",
+   "query": "ship harbour",
+   "queries": [
+    "reykjavik harbour",
+    "iceland harbour",
+    "iceland",
+    "old book",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 5.65,
+   "vessels": true,
+   "pick": 2352,
+   "scene": "homecoming",
+   "n": 6,
+   "start": 464.46,
+   "end": 470.11
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "iceland coast sunset",
+   "queries": [
+    "old book",
+    "sailing ship",
+    "aurora iceland",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.49,
+   "vessels": true,
+   "pick": 130866,
+   "scene": "finale",
+   "n": 0,
+   "start": 470.11,
+   "end": 476.6
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "old book",
+   "queries": [
+    "iceland coast sunset",
+    "sailing ship",
+    "aurora iceland",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.49,
+   "vessels": true,
+   "pick": 347987,
+   "scene": "finale",
+   "n": 1,
+   "start": 476.6,
+   "end": 483.09
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "sailing ship",
+   "queries": [
+    "iceland coast sunset",
+    "old book",
+    "aurora iceland",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.49,
+   "vessels": true,
+   "pick": 32232,
+   "scene": "finale",
+   "n": 2,
+   "start": 483.09,
+   "end": 489.58
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "aurora iceland",
+   "queries": [
+    "iceland coast sunset",
+    "old book",
+    "sailing ship",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.49,
+   "vessels": true,
+   "pick": 47620,
+   "scene": "finale",
+   "n": 3,
+   "start": 489.58,
+   "end": 496.07
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "iceland landscape",
+   "queries": [
+    "iceland coast sunset",
+    "old book",
+    "sailing ship",
+    "aurora iceland",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.49,
+   "vessels": true,
+   "pick": 277824,
+   "scene": "finale",
+   "n": 4,
+   "start": 496.07,
+   "end": 502.56
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "iceland coast sunset",
+   "queries": [
+    "old book",
+    "sailing ship",
+    "aurora iceland",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.49,
+   "vessels": true,
+   "pick": 223270,
+   "scene": "finale",
+   "n": 5,
+   "start": 502.56,
+   "end": 509.05
+  },
+  {
+   "id": "finale-07",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 6.49,
+   "source": "commons:File:Stjórn page.jpg",
+   "focus_y": 0.2,
+   "caption": "Stjórn · AM 227 fol.",
+   "vessels": true,
+   "scene": "finale",
+   "n": 6,
+   "start": 509.05,
+   "end": 515.54,
+   "asset_id": "commons-stj-rn-page"
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "sailing ship",
+   "queries": [
+    "iceland coast sunset",
+    "old book",
+    "aurora iceland",
+    "iceland landscape",
+    "parchment",
+    "north atlantic ocean"
+   ],
+   "dur": 6.5,
+   "vessels": true,
+   "pick": 350592,
+   "scene": "finale",
+   "n": 7,
+   "start": 515.54,
+   "end": 522.04
+  }
+ ],
+ "assets": {}
+}
