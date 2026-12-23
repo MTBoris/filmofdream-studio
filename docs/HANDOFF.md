@@ -1,4 +1,52 @@
-# HANDOFF — Film of Dream (state on 2026-12-22)
+# HANDOFF — Film of Dream (state on 2026-12-23)
+
+## Episode 030 «Lac dye from India in the Icelandic manuscript Stjórn» — uploaded UNLISTED (scheduled run, 2026-12-23)
+**Кратко для Бориса (по-русски):**
+- **030 — «Scientists Found Paint Made From Indian Insects in a Medieval Book From Iceland»** — https://youtu.be/mBL5kJp3wCI
+  (unlisted, категория 24 — проверено yt-check; обложка стоит — лог загрузки «thumbnail set»; `containsSyntheticMedia: true` отправляет `yt_upload.py`). Длина **8:42**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2027-01-02, 14:00 UTC** — следующий свободный день (yt-check 2026-12-23: 021 12-24, 022 12-25, 023 12-26,
+  024 12-27, 025 12-28, 026 12-29, 027 12-30, 028 12-31, 029 2027-01-01 — все private + publishAt).
+- Тема: в исландской рукописи **Stjórn (AM 227 fol.)**, ≈ 1350, монастырь Тингейрар — древнескандинавский перевод части Ветхого
+  Завета — итальянские и исландские учёные (Calà, Gosetti, Agostino et al., руководитель Maurizio Aceto) нашли в розовой краске
+  **лак** — краситель из лакового червеца *Kerria lacca* из Индии (две крупинки 60 и 90 мкм, ≈ 0,2 мкг, лист 23v; лакциновые
+  кислоты, кермеса нет). Первый краситель из насекомых в старом исландском искусстве; путь — вероятно, через Берген.
+  Статья *npj Heritage Science*, **22.12.2026**; новость — N+1 23.12.2026 (русский), Arkeonews 22.12.2026. Вокруг: Тингейрар
+  (первый монастырь, аббат с 1133), пергамент из телячьей кожи, Арни Магнуссон (1699, пожар 1728 — одной фразой), палитра
+  (азурит, киноварь, сурик, аурипигмент, медянка, золото), лаковый червец и шеллак (lākshā = 100 000), Берген и Брюгген,
+  норвежские антепендиумы XIII в., лазурит дороже золота, возвращение рукописей 21.04.1971 (≈ 15 000 человек в гавани, «две книги!»,
+  к 1997 — 1 666 рукописей). Настроение: **трогательное / удивительное**. Источник новости — **русский** (N+1) + статья на английском.
+- **YouTube проверен** (yt-search run 51426102413 + WebSearch по youtube.com, EN/RU/IS): длинных видео о находке **нет ни на одном
+  языке**; есть только два Shorts — тамильский (1:00) и русский (0:31); английских нет — приоритет 1.
+- **Отброшены в этом запуске:** персидский леопард в Устюртском заповеднике (англ. новости и видео были, сюжет как 028/021),
+  водяной олень в Приморье (вид известен с 2019, много англ. видео), горал (2025), метательные палки из Дании (мало материала),
+  панда-альбинос (широко по-английски), лемур и лягушка (смешное было в 029). Подробно — в `script.md`.
+- **Сама Stjórn в видео есть**: фото Commons «Stjórn page» — AM 227 fol., лист 38r (PD), несколько кадрировок; это не лист 23v,
+  где брали пробу (на обложке — тоже 38r, в `thumbnail.json` так и записано). Другие исландские рукописи подписаны «not Stjórn».
+- **Реконструкции Omni Flash: 3 клипа = $1.40** (монах со спины пишет розовый инициал; средневековый парусник в Северной Атлантике;
+  средневековая гавань со складами — все с первого раза). **Декабрь: $23.80 из $30.**
+- Мелочи, на которые стоит глянуть: 1:14 — у церкви Тингейрар слева машины и крошечные фигуры людей вдали (лиц не видно);
+  1:30 — в кадре со старыми книгами палец берёт книгу; лаборатория 3:02–3:24 — только руки в перчатках (современная лаборатория,
+  не та, где работали авторы); 2:06 — перо над бумагой (стоковый «писатель», не средневековье); 6:58 — рисунок XVII в. (Хеймдалль)
+  под словами о значении находки; телята и коровы — не исландские (без подписи); кермес — фото родственного вида *Kermes echinatus*;
+  сток Норвегии — Лофотены; подпись RECONSTRUCTION (2:30, 5:42, 6:08) на листах кадров закрыта меткой времени — в shots.json есть;
+  счётчики «73,922», «1,640» — промежуточные числа анимации. Произношение (ASR, послушать): Thingeyrar → «ingrar/thingarar»,
+  Stjórn → «sjorn/storn», Hakon → «hakken», Kerria → «carry a», orpiment → «opament».
+
+**Details (Claude Code):**
+- Folder `episodes/030-iceland-lac` (`"language": "en"`, en-US-AndrewNeural, 1393 words, voice 8:42). Subscribe #1: word «subscribe»
+  at 0:40, #2 at 8:33. Uploaded by `upload-built.yml` (run 51449667689) from the reviewed build run **51443748197**.
+- Pictures: 45 Commons pictures (Stjórn AM 227 fol. 38r, Skarðsbók, Kringla leaf, AM 45 fol., AM 156 fol., AM 738 4to, AM 345 fol.,
+  Flateyjarbók, Codex Regius 1889 print, Þingeyrar, Árni Magnússon PD portraits, lac, shellac, kermes, azurite, orpiment, Norwegian
+  altar frontals, Bryggen, stockfish, lapis lazuli, Reykjavík harbour), 43 Pixabay clips (new stock profile `iceland-manuscript`,
+  PR #314), 3 Omni clips, 2 code maps (India → Iceland; India → Bergen → Thingeyrar — simplified, «the exact route is unknown»), English overlays.
+- Commons search answered `cirrussearch-too-busy-error` often again: single-query runs work best (6 of 13 extra queries returned 0).
+- Build 1 (51435373017) stopped at realimg: the face detector fired on 12 pictures with no people (manuscript pages, azurite, lac,
+  kermes, Bryggen fronts, stockfish) → `faces_ok` with reasons (#316). Build 2 (51437203479) reviewed, all 9 sheets every 2 s → #317:
+  a 14th-century miniature of Abraham's sacrifice (raised knife) replaced; near-black clips (cloud chamber, dark paint, dust) and a
+  white clip under the 0.2 µg counter replaced. Build 3 (51443748197) reviewed: sheets 03–06 (all changed places) checked by eye;
+  01, 02, 07–09 have the same picks as build 2 — no faces of private people, no logos, no Cyrillic in frames, no fire, no Vikings/fantasy; length 8:42.
+- Stock for books/manuscripts on Pixabay is thin (modern books, labs with people): this episode leans on Commons manuscript scans.
+
 
 ## Episode 029 «Howler monkeys eat a hornero nest» — uploaded UNLISTED (scheduled run, 2026-12-22)
 **Кратко для Бориса (по-русски):**
