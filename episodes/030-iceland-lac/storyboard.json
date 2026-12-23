@@ -36,7 +36,8 @@
       "iceland landscape",
       "north atlantic ocean"
      ],
-     "dur": 5.43
+     "dur": 5.43,
+     "pick": "pix:272756"
     },
     {
      "id": "hook-03",
@@ -50,7 +51,8 @@
       "iceland landscape",
       "north atlantic ocean"
      ],
-     "dur": 5.43
+     "dur": 5.43,
+     "pick": "pix:61988"
     },
     {
      "id": "hook-04",
@@ -64,7 +66,8 @@
       "iceland landscape",
       "north atlantic ocean"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:33237"
     }
    ]
   },
@@ -84,7 +87,8 @@
       "iceland landscape",
       "parchment"
      ],
-     "dur": 5.19
+     "dur": 5.19,
+     "pick": "pix:33194"
     },
     {
      "id": "hook_question-02",
@@ -142,7 +146,8 @@
        ],
        "note": "straight-line distance"
       }
-     }
+     },
+     "pick": "pix:319843"
     },
     {
      "id": "hook_question-03",
@@ -164,7 +169,8 @@
       "iceland landscape",
       "parchment"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:138668"
     }
    ]
   },
@@ -185,7 +191,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 3.61
+     "dur": 3.61,
+     "pick": "pix:33193"
     },
     {
      "id": "iceland-02",
@@ -208,7 +215,8 @@
        "text": "Under the Norwegian crown",
        "sub": "from 1262–1264"
       }
-     }
+     },
+     "pick": "pix:62028"
     },
     {
      "id": "iceland-03",
@@ -223,7 +231,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 5.27
+     "dur": 5.27,
+     "pick": "pix:47616"
     },
     {
      "id": "iceland-04",
@@ -238,7 +247,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:61989"
     }
    ]
   },
@@ -248,17 +258,11 @@
    "shots": [
     {
      "id": "thingeyrar-01",
-     "type": "stock",
-     "query": "iceland north coast",
-     "queries": [
-      "iceland church",
-      "iceland landscape",
-      "old library books",
-      "old book",
-      "parchment",
-      "north atlantic ocean"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 5.64,
+     "source": "commons:File:Þingeyrar (6802503947).jpg",
+     "caption": "Thingeyrar today",
      "overlay": {
       "template": "lower-third",
       "cue": "stands a monastery called Thingeyrar",
@@ -271,18 +275,25 @@
     {
      "id": "thingeyrar-02",
      "type": "external-image",
-     "motion": "pan-left",
+     "motion": "push-in",
      "dur": 5.63,
-     "source": "commons:File:Þingeyrar (6802503947).jpg",
-     "caption": "Thingeyrar today"
+     "source": "commons:File:Thingeyrar Kirche 01.jpg",
+     "caption": "Thingeyrar · the church today"
     },
     {
      "id": "thingeyrar-03",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "iceland landscape",
+     "queries": [
+      "iceland north coast",
+      "iceland church",
+      "old library books",
+      "old book",
+      "parchment",
+      "north atlantic ocean"
+     ],
      "dur": 5.64,
-     "source": "commons:File:Thingeyrar Kirche 01.jpg",
-     "caption": "Thingeyrar · the church today"
+     "pick": "pix:61990"
     },
     {
      "id": "thingeyrar-04",
@@ -296,7 +307,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:113483"
     }
    ]
   },
@@ -316,7 +328,8 @@
       "iceland landscape",
       "north atlantic ocean"
      ],
-     "dur": 3.84
+     "dur": 3.84,
+     "pick": "pix:9090"
     },
     {
      "id": "vellum-02",
@@ -347,21 +360,17 @@
       "iceland landscape",
       "north atlantic ocean"
      ],
-     "dur": 6.75
+     "dur": 6.75,
+     "pick": "pix:174105"
     },
     {
      "id": "vellum-04",
-     "type": "stock",
-     "query": "leather",
-     "queries": [
-      "parchment",
-      "old book pages",
-      "calf",
-      "old book",
-      "iceland landscape",
-      "north atlantic ocean"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Lbs fragm 82, 0001v - 1.jpg",
+     "focus_y": 0.5,
+     "caption": "Icelandic vellum leaf · c. 1260 · not Stjórn"
     }
    ]
   },
@@ -371,17 +380,12 @@
    "shots": [
     {
      "id": "stjorn-01",
-     "type": "stock",
-     "query": "old book",
-     "queries": [
-      "medieval manuscript",
-      "old book pages",
-      "candle book",
-      "iceland landscape",
-      "parchment",
-      "north atlantic ocean"
-     ],
-     "dur": 4.15
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.15,
+     "source": "commons:File:Skarðsbók Jónsbókar.jpg",
+     "focus_y": 0.35,
+     "caption": "Icelandic manuscript · Skarðsbók · not Stjórn"
     },
     {
      "id": "stjorn-02",
@@ -412,7 +416,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 6.54
+     "dur": 6.54,
+     "pick": "pix:107240"
     },
     {
      "id": "stjorn-04",
@@ -441,17 +446,12 @@
     },
     {
      "id": "the_book-02",
-     "type": "stock",
-     "query": "medieval manuscript",
-     "queries": [
-      "old book pages",
-      "quill ink",
-      "old book",
-      "iceland landscape",
-      "parchment",
-      "north atlantic ocean"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.87,
+     "source": "commons:File:The life of Saint Andrew Skarosbok.jpg",
+     "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
+     "caption": "miniature · Skarðsbók · not Stjórn",
      "overlay": {
       "template": "ocean-fact",
       "cue": "It has one hundred and twenty-eight",
@@ -489,7 +489,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 4.15
+     "dur": 4.15,
+     "pick": "pix:349452"
     },
     {
      "id": "journey-02",
@@ -520,16 +521,12 @@
     },
     {
      "id": "journey-04",
-     "type": "stock",
-     "query": "old books library",
-     "queries": [
-      "old book shelf",
-      "old book",
-      "iceland landscape",
-      "parchment",
-      "north atlantic ocean"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Am156folp1.jpg",
+     "focus_y": 0.3,
+     "caption": "a manuscript from Árni Magnússon's collection"
     }
    ]
   },
@@ -549,7 +546,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 6.68
+     "dur": 6.68,
+     "pick": "pix:76395"
     },
     {
      "id": "study-02",
@@ -571,7 +569,8 @@
        "text": "npj Heritage Science",
        "sub": "22 December 2026 · Italian and Icelandic scientists"
       }
-     }
+     },
+     "pick": "pix:216230"
     },
     {
      "id": "study-03",
@@ -585,7 +584,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:76396"
     }
    ]
   },
@@ -605,7 +605,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 3.76
+     "dur": 3.76,
+     "pick": "pix:74255"
     },
     {
      "id": "light-02",
@@ -627,7 +628,8 @@
        "text": "Light + X-rays",
        "sub": "no sample needed"
       }
-     }
+     },
+     "pick": "pix:6173"
     }
    ]
   },
@@ -662,10 +664,15 @@
     {
      "id": "palette-03",
      "type": "stock",
-     "query": "gold leaf",
+     "query": "paint pigments",
      "queries": [
-      "gold powder",
-      "gold"
+      "pigment powder",
+      "minerals",
+      "gold leaf",
+      "old book",
+      "iceland landscape",
+      "parchment",
+      "north atlantic ocean"
      ],
      "dur": "rest",
      "overlay": {
@@ -675,7 +682,8 @@
        "text": "Gold",
        "sub": "added later"
       }
-     }
+     },
+     "pick": "pix:14791"
     }
    ]
   },
@@ -696,7 +704,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 5.99
+     "dur": 5.99,
+     "pick": "pix:42154"
     },
     {
      "id": "puzzle-02",
@@ -711,7 +720,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 5.99
+     "dur": 5.99,
+     "pick": "pix:64640"
     },
     {
      "id": "puzzle-03",
@@ -748,7 +758,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 5.72
+     "dur": 5.72,
+     "pick": "pix:7955"
     },
     {
      "id": "sample-02",
@@ -762,7 +773,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 5.71
+     "dur": 5.71,
+     "pick": "pix:64644"
     },
     {
      "id": "sample-03",
@@ -786,7 +798,8 @@
        "unit": "µg",
        "note": "each less than 0.1 mm across"
       }
-     }
+     },
+     "pick": "pix:22910"
     },
     {
      "id": "sample-04",
@@ -800,7 +813,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:67353"
     }
    ]
   },
@@ -810,17 +824,12 @@
    "shots": [
     {
      "id": "result-01",
-     "type": "stock",
-     "query": "laboratory",
-     "queries": [
-      "insect branch",
-      "tree resin",
-      "old book",
-      "iceland landscape",
-      "parchment",
-      "north atlantic ocean"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.9,
+     "source": "commons:File:02-Indian-Insect-Life - Harold Maxwell-Lefroy - Kerria-Lacca.jpg",
+     "focus_y": 0.3,
+     "caption": "lac insect · old illustration",
      "overlay": {
       "template": "lower-third",
       "cue": "Laccaic acids",
@@ -832,26 +841,27 @@
     },
     {
      "id": "result-02",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 6.9,
-     "source": "commons:File:02-Indian-Insect-Life - Harold Maxwell-Lefroy - Kerria-Lacca.jpg",
-     "focus_y": 0.3,
-     "caption": "lac insect · old illustration"
-    },
-    {
-     "id": "result-03",
      "type": "stock",
-     "query": "tree resin",
+     "query": "insect branch",
      "queries": [
       "laboratory",
-      "insect branch",
+      "tree resin",
       "old book",
       "iceland landscape",
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": "rest"
+     "dur": 6.9,
+     "pick": "pix:396245"
+    },
+    {
+     "id": "result-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Kermes echinatus Balachowsky gravid females - ZooKeys-246-011-g003.jpeg",
+     "focus_y": 0.5,
+     "caption": "kermes scale insects on a tree"
     }
    ]
   },
@@ -889,7 +899,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 5.8
+     "dur": 5.8,
+     "pick": "pix:28970"
     },
     {
      "id": "lac_insect-03",
@@ -921,7 +932,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:135336"
     }
    ]
   },
@@ -958,7 +970,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": 6.25
+     "dur": 6.25,
+     "pick": "pix:85285"
     },
     {
      "id": "lakh-03",
@@ -1062,7 +1075,8 @@
        ],
        "note": "simplified · the exact route is unknown"
       }
-     }
+     },
+     "pick": "pix:59914"
     }
    ]
   },
@@ -1072,18 +1086,11 @@
    "shots": [
     {
      "id": "bergen-01",
-     "type": "stock",
-     "query": "bergen norway",
-     "queries": [
-      "norway fjord",
-      "wooden wharf",
-      "dried fish",
-      "old book",
-      "iceland landscape",
-      "parchment",
-      "north atlantic ocean"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 5.79,
+     "source": "commons:File:Bryggen panorama.JPG",
+     "caption": "Bryggen · Bergen today",
      "vessels": true
     },
     {
@@ -1122,31 +1129,20 @@
    "shots": [
     {
      "id": "price_list-01",
-     "type": "stock",
-     "query": "old book",
-     "queries": [
-      "old coins",
-      "dried fish",
-      "old book pages",
-      "iceland landscape",
-      "parchment",
-      "north atlantic ocean"
-     ],
-     "dur": 4.92
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.92,
+     "source": "commons:File:Stockfish Lofoten 2009.JPG",
+     "caption": "stockfish · Norway"
     },
     {
      "id": "price_list-02",
-     "type": "stock",
-     "query": "old coins",
-     "queries": [
-      "old book",
-      "dried fish",
-      "old book pages",
-      "iceland landscape",
-      "parchment",
-      "north atlantic ocean"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 4.92,
+     "source": "commons:File:GKS 1005 fol., 0076r - 156.jpg",
+     "focus_y": 0.3,
+     "caption": "Icelandic manuscript · Flateyjarbók",
      "overlay": {
       "template": "lower-third",
       "cue": "lists foreign painting materials",
@@ -1158,17 +1154,11 @@
     },
     {
      "id": "price_list-03",
-     "type": "stock",
-     "query": "dried fish",
-     "queries": [
-      "old book",
-      "old coins",
-      "old book pages",
-      "iceland landscape",
-      "parchment",
-      "north atlantic ocean"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": "rest",
+     "source": "commons:File:Stockfish in Norway June 1993.jpg",
+     "caption": "stockfish drying · northern Norway"
     }
    ]
   },
@@ -1244,7 +1234,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:14507"
     }
    ]
   },
@@ -1254,16 +1245,12 @@
    "shots": [
     {
      "id": "meaning-01",
-     "type": "stock",
-     "query": "old book pages",
-     "queries": [
-      "medieval manuscript",
-      "iceland landscape",
-      "old book",
-      "parchment",
-      "north atlantic ocean"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.52,
+     "source": "commons:File:Dividing a whale, from a manuscript from the 16th century.jpg",
+     "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
+     "caption": "Icelandic manuscript · 16th century",
      "overlay": {
       "template": "lower-third",
       "cue": "the first insect dye",
@@ -1278,9 +1265,10 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.52,
-     "source": "commons:File:Dividing a whale, from a manuscript from the 16th century.jpg",
+     "source": "commons:File:Heimdallr edda oblongata.png",
      "faces_ok": "painted medieval figures in an artwork, no real person: checked by eye on the contact sheet",
-     "caption": "Icelandic manuscript · 16th century"
+     "focus_y": 0.3,
+     "caption": "Icelandic manuscript · 17th century"
     },
     {
      "id": "meaning-03",
@@ -1293,7 +1281,8 @@
       "parchment",
       "north atlantic ocean"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:47614"
     }
    ]
   },
@@ -1324,7 +1313,8 @@
       "north atlantic ocean"
      ],
      "dur": 5.66,
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:353828"
     },
     {
      "id": "homecoming-03",
@@ -1369,22 +1359,17 @@
       "north atlantic ocean"
      ],
      "dur": 5.66,
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:33737"
     },
     {
      "id": "homecoming-06",
-     "type": "stock",
-     "query": "iceland harbour",
-     "queries": [
-      "reykjavik harbour",
-      "ship harbour",
-      "iceland",
-      "old book",
-      "iceland landscape",
-      "parchment",
-      "north atlantic ocean"
-     ],
+     "type": "external-image",
+     "motion": "pull-out",
      "dur": 5.66,
+     "source": "commons:File:Flateyjarbók fol. 0122r (cropped).jpg",
+     "focus_y": 0.4,
+     "caption": "Flateyjarbók",
      "vessels": true,
      "overlay": {
       "template": "ocean-fact",
@@ -1410,7 +1395,8 @@
       "north atlantic ocean"
      ],
      "dur": "rest",
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:2352"
     }
    ]
   },
@@ -1431,7 +1417,8 @@
       "north atlantic ocean"
      ],
      "dur": 6.49,
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:130866"
     },
     {
      "id": "finale-02",
@@ -1446,7 +1433,8 @@
       "north atlantic ocean"
      ],
      "dur": 6.49,
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:347987"
     },
     {
      "id": "finale-03",
@@ -1461,7 +1449,8 @@
       "north atlantic ocean"
      ],
      "dur": 6.49,
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:32232"
     },
     {
      "id": "finale-04",
@@ -1476,7 +1465,8 @@
       "north atlantic ocean"
      ],
      "dur": 6.49,
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:47620"
     },
     {
      "id": "finale-05",
@@ -1491,7 +1481,8 @@
       "north atlantic ocean"
      ],
      "dur": 6.49,
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:277824"
     },
     {
      "id": "finale-06",
@@ -1506,7 +1497,8 @@
       "north atlantic ocean"
      ],
      "dur": 6.49,
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:223270"
     },
     {
      "id": "finale-07",
@@ -1531,7 +1523,8 @@
       "north atlantic ocean"
      ],
      "dur": "rest",
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:350592"
     }
    ]
   }
