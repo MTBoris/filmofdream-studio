@@ -631,6 +631,66 @@ TOPIC_PROFILES = {
              "Vikings/costumes/fantasy, fire, religion of other faiths/scripts (Arabic, Hebrew, Chinese), modern offices/phones, "
              "nail polish/makeup, cochineal/cactus, other insects (beetles, ladybugs), modern ships/planes/cars, "
              "toys/CGI/paintings; 16:9, no black bars"),
+    "penguin-ice": dict(   # 031 emperor penguin bone from Antwerp: Antarctic ice/sea/penguins (wild), polar night, ice floes
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face", "portrait",
+                "hand", "hands", "tourist", "tourists", "crowd", "selfie", "diver", "divers", "scuba", "snorkel", "hunt",
+                "hunting", "hunter", "kill", "prey", "attack", "dead", "death", "skull", "blood", "carcass", "meat", "injured",
+                "seal attack", "orca attack", "weapon", "gun", "war", "soldier", "military", "fire", "burning", "flames",
+                "explosion", "christmas", "santa", "xmas", "gift", "hat", "scarf", "costume", "plush", "toy", "toys", "cartoon",
+                "3d", "animation", "render", "cgi", "ai", "illustration", "drawing", "painting", "figurine", "statue",
+                "sculpture", "logo", "brand", "text", "phone", "screen", "tropical", "palm", "palms", "resort", "pool",
+                "cruise", "liner", "yacht", "speedboat", "jet ski", "kayak", "surfing", "surfer", "skiing", "ski", "snowboard",
+                "halloween", "fireworks", "concert", "party", "zoo", "aquarium", "enclosure", "cage", "captivity", "glass", "city", "harbor", "harbour", "port",
+                "dock", "crane", "cranes", "container", "tanker", "car", "cars", "road", "building", "africa", "african penguin",
+                "jackass", "boulders beach", "south africa", "cape town", "galapagos", "humboldt", "magellanic", "little penguin",
+                "fairy penguin", "penguin parade", "puffin", "puffins", "auk", "flamingo", "polar bear", "arctic fox",
+                "walrus", "husky", "sled dog", "reindeer"},
+        any={"penguin", "penguins", "emperor", "antarctica", "antarctic", "ice", "iceberg", "icebergs", "sea ice", "ice floe",
+             "pack ice", "glacier", "snow", "snowy", "blizzard", "storm", "wind", "frozen", "cold", "winter", "polar",
+             "south pole", "southern ocean", "sea", "ocean", "waves", "water", "underwater", "night", "dark", "moon",
+             "stars", "aurora", "sky", "clouds", "sunset", "dusk", "colony", "chick", "egg", "seal", "seals", "whale",
+             "ship", "sailing", "sail", "expedition", "nature", "wildlife", "aerial", "drone"},
+        note="Antarctic ice and sea, wild penguins (no zoo/aquarium, no African/Galapagos/little penguins, no puffins), "
+             "snow, polar night, seals at a distance; no people/faces/divers, hunting/dead animals/meat, Christmas/toys/CGI, "
+             "harbours/cities/cars, Arctic animals (polar bears, reindeer); 16:9, no black bars"),
+    "antwerp-port": dict(   # 031: port of Antwerp, the Scheldt, docks, dredgers, sand, fossils, old ships, Norwegian islands
+        allow={"city", "town", "house", "houses", "skyline", "cityscape"}, vessels=True,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face", "portrait",
+                "hand", "hands", "tourist", "tourists", "crowd", "selfie", "diver", "divers", "scuba", "snorkel", "hunt",
+                "hunting", "hunter", "kill", "prey", "attack", "dead", "death", "skull", "blood", "carcass", "meat", "injured",
+                "seal attack", "orca attack", "weapon", "gun", "war", "soldier", "military", "fire", "burning", "flames",
+                "explosion", "christmas", "santa", "xmas", "gift", "hat", "scarf", "costume", "plush", "toy", "toys", "cartoon",
+                "3d", "animation", "render", "cgi", "ai", "illustration", "drawing", "painting", "figurine", "statue",
+                "sculpture", "logo", "brand", "text", "phone", "screen", "tropical", "palm", "palms", "resort", "pool",
+                "cruise", "liner", "yacht", "speedboat", "jet ski", "kayak", "surfing", "surfer", "skiing", "ski", "snowboard",
+                "halloween", "fireworks", "concert", "party", "zoo", "aquarium", "cage", "night club", "bar", "pub", "beer", "restaurant", "shop", "market",
+                "traffic", "car", "cars", "bus", "taxi", "tram", "truck", "highway", "neon", "advertising", "billboard",
+                "skyscraper", "skyscrapers", "police", "ambulance", "accident", "crash", "flood", "storm damage",
+                "london", "paris", "amsterdam", "rotterdam", "hamburg", "new york", "venice", "dubai", "singapore",
+                "shanghai", "hong kong", "tokyo", "istanbul", "lisbon", "barcelona", "rome", "prague"},
+        any={"antwerp", "belgium", "scheldt", "port", "harbor", "harbour", "dock", "docks", "quay", "pier", "crane", "cranes",
+             "dredger", "dredging", "ship", "ships", "boat", "sailing", "sail", "sailboat", "tall ship", "river", "water",
+             "sand", "dune", "dunes", "mud", "beach", "shell", "shells", "fossil", "fossils", "tooth", "teeth", "shark",
+             "bone", "bones", "sieve", "museum", "old", "history", "historic", "warehouse", "brick", "industry",
+             "industrial", "sunset", "sunrise", "fog", "mist", "clouds", "sky", "norway", "lofoten", "finnmark", "island",
+             "islands", "fjord", "coast", "rocks", "sea", "ocean", "waves", "mountains", "aerial", "drone"},
+        note="Port of Antwerp and the Scheldt (docks, cranes, dredgers, ships, warehouses), sand and fossils (shells, shark "
+             "teeth, bones), old sailing ships, Norwegian islands and coasts; no people/faces/hands, other famous cities, "
+             "traffic/cars/advertising, bars/shops, accidents, CGI/toys; 16:9, no black bars"),
+    "penguin-zoo": dict(   # 031 suspect_zoo only: penguins in captivity (zoo/aquarium) without people
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face", "portrait",
+                "hand", "hands", "tourist", "tourists", "crowd", "selfie", "diver", "divers", "scuba", "snorkel", "hunt",
+                "hunting", "hunter", "kill", "prey", "attack", "dead", "death", "skull", "blood", "carcass", "meat", "injured",
+                "seal attack", "orca attack", "weapon", "gun", "war", "soldier", "military", "fire", "burning", "flames",
+                "explosion", "christmas", "santa", "xmas", "gift", "hat", "scarf", "costume", "plush", "toy", "toys", "cartoon",
+                "3d", "animation", "render", "cgi", "ai", "illustration", "drawing", "painting", "figurine", "statue",
+                "sculpture", "logo", "brand", "text", "phone", "screen", "tropical", "palm", "palms", "resort",
+                "cruise", "liner", "yacht", "speedboat", "jet ski", "kayak", "surfing", "surfer", "skiing", "ski", "snowboard",
+                "halloween", "fireworks", "concert", "party", "puffin", "puffins"},
+        any={"penguin", "penguins", "zoo", "aquarium", "enclosure", "captivity", "pool", "water", "swimming", "bird", "birds"},
+        note="Penguins in a zoo or aquarium, without visitors or keepers in the frame; no faces/hands, toys/CGI; 16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "

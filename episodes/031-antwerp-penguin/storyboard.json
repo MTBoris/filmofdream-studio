@@ -1,0 +1,1664 @@
+{
+ "version": 2,
+ "stock_profile": "penguin-ice",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 23.38,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "antwerp port",
+     "queries": [
+      "dredger ship",
+      "harbor cranes",
+      "river mud",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.84,
+     "vessels": true,
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In two thousand eight, in the port of Antwerp",
+      "data": {
+       "text": "Port of Antwerp · 2008",
+       "sub": "Belgium"
+      }
+     }
+    },
+    {
+     "id": "hook-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.84,
+     "source": "nasa:iss065e096050",
+     "caption": "Port of Antwerp from space · NASA",
+     "vessels": true
+    },
+    {
+     "id": "hook-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.85,
+     "source": "commons:File:Penguin skeleton.jpg",
+     "focus_y": 0.45,
+     "caption": "penguin skeleton · museum · not the Antwerp bone",
+     "vessels": true
+    },
+    {
+     "id": "hook-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "nasa:GSFC_20171208_Archive_e001476",
+     "focus_y": 0.6,
+     "caption": "emperor penguin · Antarctica",
+     "vessels": true
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 21.18,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "emperor penguin",
+     "queries": [
+      "antarctica ice",
+      "penguins snow",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.3,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "So how did an emperor penguin end up",
+      "data": {
+       "title": "From Antarctica to Antwerp?",
+       "center": [
+        -5.0,
+        -30.0
+       ],
+       "span_km": 16000,
+       "points": [
+        {
+         "lat": 51.22,
+         "lon": 4.4,
+         "label": "Antwerp"
+        },
+        {
+         "lat": -70.0,
+         "lon": -85.0,
+         "label": "Antarctica"
+        }
+       ],
+       "lines": [
+        {
+         "points": [
+          [
+           -70.0,
+           -85.0
+          ],
+          [
+           51.22,
+           4.4
+          ]
+         ],
+         "label": "?",
+         "label_at": [
+          -10.0,
+          -40.0
+         ]
+        }
+       ],
+       "note": "emperor penguins live wild only in Antarctica"
+      }
+     }
+    },
+    {
+     "id": "hook_question-02",
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 5.29,
+     "source": "commons:File:Penguin in Antarctica jumping out of the water.jpg",
+     "caption": "emperor penguins · Antarctica"
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "penguins snow",
+     "queries": [
+      "emperor penguin",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.3
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "emperor penguin",
+     "queries": [
+      "antarctica ice",
+      "penguins snow",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "the_port",
+   "duration": 40.38,
+   "shots": [
+    {
+     "id": "the_port-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.73,
+     "source": "commons:File:Antwerpen-haven, het gebouw the Port of Antwerp IMG 0263 2019-06-24 15.33.jpg",
+     "caption": "Port of Antwerp",
+     "vessels": true
+    },
+    {
+     "id": "the_port-02",
+     "type": "stock",
+     "query": "harbor cranes",
+     "queries": [
+      "antwerp port",
+      "dredging",
+      "sand dunes",
+      "shells beach",
+      "fossil",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.73,
+     "vessels": true,
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "When new docks were dug here",
+      "data": {
+       "text": "Sand from the docks",
+       "sub": "pumped into artificial dunes"
+      }
+     }
+    },
+    {
+     "id": "the_port-03",
+     "type": "stock",
+     "query": "dredging",
+     "queries": [
+      "antwerp port",
+      "harbor cranes",
+      "sand dunes",
+      "shells beach",
+      "fossil",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.73,
+     "vessels": true,
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "layers laid down in the Miocene",
+      "data": {
+       "text": "Miocene · Pliocene sands",
+       "sub": "millions of years old"
+      }
+     }
+    },
+    {
+     "id": "the_port-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.73,
+     "source": "commons:File:Whale fossils in matrix, Wadi Al-Hitan.jpg",
+     "caption": "fossil whale bones · Egypt · not from Antwerp",
+     "vessels": true
+    },
+    {
+     "id": "the_port-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.73,
+     "source": "commons:File:Megalodon tooth with great white sharks teeth-3-2.jpg",
+     "caption": "megalodon tooth · not from Antwerp",
+     "vessels": true,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "Someone even found a megalodon tooth",
+      "data": {
+       "value": "10",
+       "label": "megalodon tooth",
+       "note": "found in the Antwerp harbour sands",
+       "unit": "cm"
+      }
+     }
+    },
+    {
+     "id": "the_port-06",
+     "type": "stock",
+     "query": "fossil",
+     "queries": [
+      "antwerp port",
+      "harbor cranes",
+      "dredging",
+      "sand dunes",
+      "shells beach",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest",
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    }
+   ]
+  },
+  {
+   "scene": "the_bone",
+   "duration": 25.74,
+   "shots": [
+    {
+     "id": "the_bone-01",
+     "type": "stock",
+     "query": "sand sieve",
+     "queries": [
+      "river mud",
+      "antwerp port",
+      "bones",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.44,
+     "vessels": true,
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In the spring of two thousand eight",
+      "data": {
+       "text": "Spring 2008",
+       "sub": "a neck vertebra of a large bird"
+      }
+     }
+    },
+    {
+     "id": "the_bone-02",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.44,
+     "source": "commons:File:Eudyptula minor (AM LB146) 601572.jpg",
+     "caption": "penguin neck bones · little penguin · not the Antwerp bone",
+     "vessels": true
+    },
+    {
+     "id": "the_bone-03",
+     "type": "stock",
+     "query": "antwerp port",
+     "queries": [
+      "sand sieve",
+      "river mud",
+      "bones",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.44,
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    },
+    {
+     "id": "the_bone-04",
+     "type": "stock",
+     "query": "bones",
+     "queries": [
+      "sand sieve",
+      "river mud",
+      "antwerp port",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest",
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    }
+   ]
+  },
+  {
+   "scene": "the_experts",
+   "duration": 37.78,
+   "shots": [
+    {
+     "id": "the_experts-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.98,
+     "source": "commons:File:Aufnahmen aus dem Senckenberg-Naturmuseum 05.jpg",
+     "caption": "Senckenberg Natural History Museum · Frankfurt",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Gerald Mayr, from the Senckenberg",
+      "data": {
+       "text": "Gerald Mayr",
+       "sub": "Senckenberg Research Institute, Frankfurt"
+      }
+     }
+    },
+    {
+     "id": "the_experts-02",
+     "type": "stock",
+     "query": "bird skeleton",
+     "queries": [
+      "museum",
+      "microscope",
+      "penguin",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 4.98,
+     "stock_profile": "antwerp-port"
+    },
+    {
+     "id": "the_experts-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.55,
+     "source": "commons:File:Natuurhistorisch Museum Rotterdam - Dijkzigt - Rotterdam - Exterior view from the north.jpg",
+     "caption": "Natural History Museum Rotterdam",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And Martijn van der Meer",
+      "data": {
+       "text": "Martijn van der Meer",
+       "sub": "Natural History Museum Rotterdam"
+      }
+     }
+    },
+    {
+     "id": "the_experts-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.55,
+     "source": "commons:File:Skeletons Animals Unveiled Penguin Display.jpg",
+     "caption": "penguin skeletons · museum display"
+    },
+    {
+     "id": "the_experts-05",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.36,
+     "source": "commons:File:Emperor Penguin.jpg",
+     "caption": "emperor penguin · Aptenodytes forsteri",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "This was the fifth neck vertebra",
+      "data": {
+       "text": "5th neck vertebra",
+       "sub": "emperor penguin · Aptenodytes forsteri"
+      }
+     }
+    },
+    {
+     "id": "the_experts-06",
+     "type": "stock",
+     "query": "bird skeleton",
+     "queries": [
+      "museum",
+      "microscope",
+      "penguin",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest",
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "it was only a little more than a hundred years old",
+      "data": {
+       "value": "100+",
+       "label": "years old",
+       "note": "not a fossil",
+       "prefix": "≈ "
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "emperor",
+   "duration": 32.59,
+   "shots": [
+    {
+     "id": "emperor-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.16,
+     "source": "commons:File:Emperor Penguins, Gould Bay, Antarctica (16437100992).jpg",
+     "caption": "emperor penguins · Gould Bay, Antarctica"
+    },
+    {
+     "id": "emperor-02",
+     "type": "stock",
+     "query": "penguins antarctica",
+     "queries": [
+      "emperor penguin",
+      "penguin swimming underwater",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 4.16
+    },
+    {
+     "id": "emperor-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.16,
+     "source": "commons:File:Emperor penguins (2).jpg",
+     "caption": "emperor penguins",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "It stands about one hundred and twenty",
+      "data": {
+       "value": "120",
+       "label": "centimeters tall",
+       "note": "≈ 40 kg · the largest of 18 penguin species",
+       "prefix": "≈ "
+      }
+     }
+    },
+    {
+     "id": "emperor-04",
+     "type": "stock",
+     "query": "antarctica ice",
+     "queries": [
+      "emperor penguin",
+      "penguins antarctica",
+      "penguin swimming underwater",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 4.16
+    },
+    {
+     "id": "emperor-05",
+     "type": "stock",
+     "query": "emperor penguin",
+     "queries": [
+      "penguins antarctica",
+      "penguin swimming underwater",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.47,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "The deepest dive ever recorded",
+      "data": {
+       "value": "564",
+       "label": "meters",
+       "note": "deepest dive ever recorded for a bird",
+       "unit": "m"
+      }
+     }
+    },
+    {
+     "id": "emperor-06",
+     "type": "stock",
+     "query": "penguins antarctica",
+     "queries": [
+      "emperor penguin",
+      "penguin swimming underwater",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.47,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And wild emperor penguins live only in Antarctica",
+      "data": {
+       "text": "Wild only in Antarctica",
+       "sub": "rare strays have reached New Zealand"
+      }
+     }
+    },
+    {
+     "id": "emperor-07",
+     "type": "stock",
+     "query": "penguin swimming underwater",
+     "queries": [
+      "emperor penguin",
+      "penguins antarctica",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "emperor_winter",
+   "duration": 38.78,
+   "shots": [
+    {
+     "id": "emperor_winter-01",
+     "type": "stock",
+     "query": "penguin colony snow",
+     "queries": [
+      "blizzard antarctica",
+      "penguins huddle",
+      "penguin chick",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.46
+    },
+    {
+     "id": "emperor_winter-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.46,
+     "source": "commons:File:Emperor Penguins (15885611526).jpg",
+     "focus_y": 0.45,
+     "caption": "emperor penguins with a chick",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "The male keeps the egg on his feet",
+      "data": {
+       "value": "65–75",
+       "label": "days",
+       "note": "the egg on the father's feet"
+      }
+     }
+    },
+    {
+     "id": "emperor_winter-03",
+     "type": "stock",
+     "query": "penguins huddle",
+     "queries": [
+      "penguin colony snow",
+      "blizzard antarctica",
+      "penguin chick",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.46,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "The temperature can fall to minus fifty",
+      "data": {
+       "value": "−50",
+       "label": "°C",
+       "note": "winds up to 200 km/h"
+      }
+     }
+    },
+    {
+     "id": "emperor_winter-04",
+     "type": "stock",
+     "query": "penguin chick",
+     "queries": [
+      "penguin colony snow",
+      "blizzard antarctica",
+      "penguins huddle",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.46
+    },
+    {
+     "id": "emperor_winter-05",
+     "type": "stock",
+     "query": "penguin colony snow",
+     "queries": [
+      "blizzard antarctica",
+      "penguins huddle",
+      "penguin chick",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.46,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "a male can go without food",
+      "data": {
+       "value": "4",
+       "label": "months without food",
+       "note": "up to · loses almost half his weight",
+       "prefix": "up to "
+      }
+     }
+    },
+    {
+     "id": "emperor_winter-06",
+     "type": "stock",
+     "query": "blizzard antarctica",
+     "queries": [
+      "penguin colony snow",
+      "penguins huddle",
+      "penguin chick",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "suspects",
+   "duration": 5.75,
+   "shots": [
+    {
+     "id": "suspects-01",
+     "type": "stock",
+     "query": "antarctica ice",
+     "queries": [
+      "penguin",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "title-card",
+      "cue": "The scientists had three suspects",
+      "data": {
+       "title": "Three suspects",
+       "subtitle": "Norway · a zoo · the Belgica"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "suspect_norway",
+   "duration": 43.78,
+   "shots": [
+    {
+     "id": "suspect_norway-01",
+     "type": "stock",
+     "query": "lofoten islands",
+     "queries": [
+      "norway coast",
+      "norway islands",
+      "king penguin",
+      "rocky coast sea",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 4.54,
+     "vessels": true,
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The first suspect is a strange story from Norway",
+      "data": {
+       "text": "Suspect 1 · Norway, 1936"
+      }
+     }
+    },
+    {
+     "id": "suspect_norway-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.54,
+     "source": "commons:File:King penguin Aptenodytes patagonicus-4932.jpg",
+     "caption": "king penguin",
+     "vessels": true
+    },
+    {
+     "id": "suspect_norway-03",
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.94,
+     "source": "commons:File:Røst Islands, Hernyken, Trenyken, Storfjellet.jpg",
+     "caption": "Røst · Lofoten Islands, Norway",
+     "vessels": true,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "They were released on islands",
+      "data": {
+       "title": "Penguins in Norway",
+       "center": [
+        69.3,
+        18.0
+       ],
+       "span_km": 900,
+       "points": [
+        {
+         "lat": 67.52,
+         "lon": 12.1,
+         "label": "Røst"
+        },
+        {
+         "lat": 71.1,
+         "lon": 25.37,
+         "label": "Gjesvær"
+        }
+       ],
+       "note": "9 king penguins · 1936"
+      }
+     }
+    },
+    {
+     "id": "suspect_norway-04",
+     "type": "video",
+     "source": "veo:norway_kings",
+     "dur": 6.94,
+     "veo": {
+      "prompt": "A few king penguins standing on a rocky shore of a small grassy northern island, cold grey sea, steep dark mountains in the distance, overcast Arctic light, 1930s, wide shot, no people, no text, no logos, documentary style",
+      "seconds": 7
+     },
+     "vessels": true
+    },
+    {
+     "id": "suspect_norway-05",
+     "type": "stock",
+     "query": "rocky coast sea",
+     "queries": [
+      "lofoten islands",
+      "norway coast",
+      "norway islands",
+      "king penguin",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.94,
+     "vessels": true,
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "The last one was seen in",
+      "data": {
+       "value": "1949",
+       "label": "last penguin seen",
+       "note": "on the Norwegian coast",
+       "group": false
+      }
+     }
+    },
+    {
+     "id": "suspect_norway-06",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.94,
+     "source": "commons:File:Vagues et manchots à l'assaut de la plage.jpg",
+     "caption": "king penguins",
+     "vessels": true
+    },
+    {
+     "id": "suspect_norway-07",
+     "type": "stock",
+     "query": "norway coast",
+     "queries": [
+      "lofoten islands",
+      "norway islands",
+      "king penguin",
+      "rocky coast sea",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest",
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    }
+   ]
+  },
+  {
+   "scene": "suspect_zoo",
+   "duration": 15.66,
+   "shots": [
+    {
+     "id": "suspect_zoo-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.22,
+     "source": "commons:File:Three Aptenodytes patagonicus at Edinburgh Zoo 2.jpg",
+     "focus_y": 0.5,
+     "caption": "king penguins in a zoo",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The second suspect is a zoo",
+      "data": {
+       "text": "Suspect 2 · a zoo"
+      }
+     }
+    },
+    {
+     "id": "suspect_zoo-02",
+     "type": "stock",
+     "query": "aquarium penguins",
+     "queries": [
+      "penguins zoo",
+      "penguin pool",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.22,
+     "stock_profile": "penguin-zoo"
+    },
+    {
+     "id": "suspect_zoo-03",
+     "type": "stock",
+     "query": "penguin pool",
+     "queries": [
+      "penguins zoo",
+      "aquarium penguins",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest",
+     "stock_profile": "penguin-zoo"
+    }
+   ]
+  },
+  {
+   "scene": "suspect_belgica",
+   "duration": 20.18,
+   "shots": [
+    {
+     "id": "suspect_belgica-01",
+     "type": "stock",
+     "query": "old sailing ship",
+     "queries": [
+      "tall ship",
+      "antwerp port",
+      "river scheldt",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.05,
+     "vessels": true,
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Because there is a third suspect",
+      "data": {
+       "text": "Suspect 3 · a ship"
+      }
+     }
+    },
+    {
+     "id": "suspect_belgica-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.05,
+     "source": "commons:File:Belgica1web.jpg",
+     "caption": "the Belgica · Antarctica, 1898",
+     "vessels": true,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "On the sixteenth of August",
+      "data": {
+       "text": "16 August 1897",
+       "sub": "the Belgica leaves Antwerp"
+      }
+     }
+    },
+    {
+     "id": "suspect_belgica-03",
+     "type": "stock",
+     "query": "antwerp port",
+     "queries": [
+      "old sailing ship",
+      "tall ship",
+      "river scheldt",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.04,
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    },
+    {
+     "id": "suspect_belgica-04",
+     "type": "stock",
+     "query": "river scheldt",
+     "queries": [
+      "old sailing ship",
+      "tall ship",
+      "antwerp port",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest",
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    }
+   ]
+  },
+  {
+   "scene": "belgica_ship",
+   "duration": 31.02,
+   "shots": [
+    {
+     "id": "belgica_ship-01",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.2,
+     "source": "commons:File:Belgica Ship's log.jpg",
+     "caption": "the Belgica's log book · 1897–1899",
+     "vessels": true,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The Belgica had been built in Norway",
+      "data": {
+       "text": "Patria → Belgica",
+       "sub": "Norwegian whaler · bought in 1896"
+      }
+     }
+    },
+    {
+     "id": "belgica_ship-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.2,
+     "source": "commons:File:De Gerlache - Le premier hivernage dans les glaces antarctiques, 1902, illust - 0001.png",
+     "faces_ok": "public-domain portrait of the historical polar explorer Adrien de Gerlache (1866-1934) (Belgian Antarctic Expedition 1897-1899)",
+     "focus_y": 0.3,
+     "caption": "Adrien de Gerlache",
+     "vessels": true
+    },
+    {
+     "id": "belgica_ship-03",
+     "type": "stock",
+     "query": "sailing ship ocean",
+     "queries": [
+      "old sailing ship",
+      "tall ship sea",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.2,
+     "vessels": true,
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The first mate was a young Norwegian",
+      "data": {
+       "text": "Roald Amundsen",
+       "sub": "first mate · 25 years old"
+      }
+     }
+    },
+    {
+     "id": "belgica_ship-04",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.2,
+     "source": "commons:File:Dr. Frederick Cook, full-length portrait, standing, facing left, dressed in fur garments and wearing snowshoes) - photograph by Wm. Hohenstein, Brooklyn, N.Y LCCN98502700.jpg",
+     "faces_ok": "public-domain portrait of the historical polar explorer Frederick Cook (1865-1940) (Belgian Antarctic Expedition 1897-1899)",
+     "focus_y": 0.25,
+     "caption": "Dr Frederick Cook",
+     "vessels": true
+    },
+    {
+     "id": "belgica_ship-05",
+     "type": "stock",
+     "query": "tall ship sea",
+     "queries": [
+      "old sailing ship",
+      "sailing ship ocean",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest",
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    }
+   ]
+  },
+  {
+   "scene": "trapped",
+   "duration": 29.52,
+   "shots": [
+    {
+     "id": "trapped-01",
+     "type": "stock",
+     "query": "antarctica pack ice",
+     "queries": [
+      "iceberg",
+      "sea ice",
+      "polar night",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": 4.73,
+     "vessels": true,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "The Belgica sailed south",
+      "data": {
+       "title": "The Belgica's route (simplified)",
+       "center": [
+        -10.0,
+        -40.0
+       ],
+       "span_km": 15000,
+       "points": [
+        {
+         "lat": 51.22,
+         "lon": 4.4,
+         "label": "Antwerp"
+        },
+        {
+         "lat": 32.75,
+         "lon": -16.95,
+         "label": "Madeira"
+        },
+        {
+         "lat": -22.9,
+         "lon": -43.2,
+         "label": "Rio de Janeiro"
+        },
+        {
+         "lat": -34.9,
+         "lon": -56.2,
+         "label": "Montevideo"
+        },
+        {
+         "lat": -53.5,
+         "lon": -70.9,
+         "label": "Strait of Magellan"
+        },
+        {
+         "lat": -68.85,
+         "lon": -90.6,
+         "label": "Peter I Island"
+        }
+       ],
+       "lines": [
+        {
+         "points": [
+          [
+           51.22,
+           4.4
+          ],
+          [
+           32.75,
+           -16.95
+          ],
+          [
+           -22.9,
+           -43.2
+          ],
+          [
+           -34.9,
+           -56.2
+          ],
+          [
+           -53.5,
+           -70.9
+          ],
+          [
+           -68.85,
+           -90.6
+          ]
+         ]
+        }
+       ],
+       "note": "positions approximate"
+      }
+     }
+    },
+    {
+     "id": "trapped-02",
+     "type": "stock",
+     "query": "iceberg",
+     "queries": [
+      "antarctica pack ice",
+      "sea ice",
+      "polar night",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": 4.73,
+     "vessels": true
+    },
+    {
+     "id": "trapped-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.69,
+     "source": "commons:File:La Belgica 1898 (cropped).jpg",
+     "caption": "the Belgica in the ice · 1898 · photo: Frederick Cook",
+     "vessels": true,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "on the fourth of March",
+      "data": {
+       "text": "4 March 1898",
+       "sub": "trapped in the ice · Bellingshausen Sea"
+      }
+     }
+    },
+    {
+     "id": "trapped-04",
+     "type": "stock",
+     "query": "polar night",
+     "queries": [
+      "antarctica pack ice",
+      "iceberg",
+      "sea ice",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": 6.69,
+     "vessels": true
+    },
+    {
+     "id": "trapped-05",
+     "type": "stock",
+     "query": "antarctica pack ice",
+     "queries": [
+      "iceberg",
+      "sea ice",
+      "polar night",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": "rest",
+     "vessels": true
+    }
+   ]
+  },
+  {
+   "scene": "penguin_meat",
+   "duration": 30.02,
+   "shots": [
+    {
+     "id": "penguin_meat-01",
+     "type": "stock",
+     "query": "penguins antarctica",
+     "queries": [
+      "seal ice",
+      "penguins snow",
+      "sea ice",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": 5.58
+    },
+    {
+     "id": "penguin_meat-02",
+     "type": "stock",
+     "query": "seal ice",
+     "queries": [
+      "penguins antarctica",
+      "penguins snow",
+      "sea ice",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": 5.58
+    },
+    {
+     "id": "penguin_meat-03",
+     "type": "stock",
+     "query": "penguins snow",
+     "queries": [
+      "penguins antarctica",
+      "seal ice",
+      "sea ice",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": 6.28,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "He insisted that the men eat",
+      "data": {
+       "text": "Raw penguin and seal meat",
+       "sub": "every day · Dr Frederick Cook"
+      }
+     }
+    },
+    {
+     "id": "penguin_meat-04",
+     "type": "stock",
+     "query": "sea ice",
+     "queries": [
+      "penguins antarctica",
+      "seal ice",
+      "penguins snow",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": 6.28
+    },
+    {
+     "id": "penguin_meat-05",
+     "type": "stock",
+     "query": "penguins antarctica",
+     "queries": [
+      "seal ice",
+      "penguins snow",
+      "sea ice",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "escape",
+   "duration": 29.56,
+   "shots": [
+    {
+     "id": "escape-01",
+     "type": "stock",
+     "query": "sea ice",
+     "queries": [
+      "ice floes",
+      "pack ice",
+      "icebreaker ice",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": 5.55,
+     "vessels": true,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "the ice around the ship was about two meters",
+      "data": {
+       "value": "2",
+       "label": "meters of ice",
+       "note": "January 1899",
+       "prefix": "≈ ",
+       "unit": "m"
+      }
+     }
+    },
+    {
+     "id": "escape-02",
+     "type": "stock",
+     "query": "ice floes",
+     "queries": [
+      "sea ice",
+      "pack ice",
+      "icebreaker ice",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": 5.55,
+     "vessels": true
+    },
+    {
+     "id": "escape-03",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.55,
+     "source": "commons:File:Iles Wiencke, Bob et Terre de Danco (Antarctique) (Ifremer 00816-92751).jpg",
+     "focus_y": 0.7,
+     "caption": "Belgian Antarctic Expedition · photographs, 1898",
+     "vessels": true
+    },
+    {
+     "id": "escape-04",
+     "type": "stock",
+     "query": "icebreaker ice",
+     "queries": [
+      "sea ice",
+      "ice floes",
+      "pack ice",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": 6.46,
+     "vessels": true,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "It took almost a month to cover",
+      "data": {
+       "value": "11",
+       "label": "kilometers",
+       "note": "in almost a month",
+       "prefix": "≈ ",
+       "unit": "km"
+      }
+     }
+    },
+    {
+     "id": "escape-05",
+     "type": "stock",
+     "query": "sea ice",
+     "queries": [
+      "ice floes",
+      "pack ice",
+      "icebreaker ice",
+      "antarctica ice",
+      "penguins"
+     ],
+     "dur": "rest",
+     "vessels": true,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the Belgica was finally free",
+      "data": {
+       "text": "Free · 14 March 1899",
+       "sub": "after more than a year in the ice"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "homecoming",
+   "duration": 19.5,
+   "shots": [
+    {
+     "id": "homecoming-01",
+     "type": "stock",
+     "query": "antwerp port",
+     "queries": [
+      "river scheldt",
+      "tall ship",
+      "old sailing ship",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 3.13,
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    },
+    {
+     "id": "homecoming-02",
+     "type": "stock",
+     "query": "river scheldt",
+     "queries": [
+      "antwerp port",
+      "tall ship",
+      "old sailing ship",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.46,
+     "vessels": true,
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "ocean-timeline",
+      "cue": "returned to Antwerp",
+      "data": {
+       "events": [
+        {
+         "date": "1897",
+         "label": "leaves Antwerp"
+        },
+        {
+         "date": "1898",
+         "label": "trapped in the ice"
+        },
+        {
+         "date": "1899",
+         "label": "back in Antwerp",
+         "cue": "returned to Antwerp"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "homecoming-03",
+     "type": "video",
+     "source": "veo:homecoming",
+     "dur": 5.46,
+     "veo": {
+      "prompt": "A three-masted wooden steam barque with a tall thin funnel slowly sailing up a wide grey river toward a 19th-century port with brick warehouses and cranes, overcast November light, wide shot from the water, tiny distant figures on the quay, 1899, no text, no logos, documentary style",
+      "seconds": 6
+     },
+     "vessels": true
+    },
+    {
+     "id": "homecoming-04",
+     "type": "stock",
+     "query": "old sailing ship",
+     "queries": [
+      "antwerp port",
+      "river scheldt",
+      "tall ship",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest",
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    }
+   ]
+  },
+  {
+   "scene": "verdict",
+   "duration": 35.87,
+   "shots": [
+    {
+     "id": "verdict-01",
+     "type": "stock",
+     "query": "river mud",
+     "queries": [
+      "antwerp port",
+      "penguins antarctica",
+      "ice",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.98,
+     "vessels": true,
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "That is the explanation the scientists find most plausible",
+      "data": {
+       "text": "Most plausible: the Belgica",
+       "sub": "not proof"
+      }
+     }
+    },
+    {
+     "id": "verdict-02",
+     "type": "video",
+     "source": "veo:bone_sinks",
+     "dur": 5.98,
+     "veo": {
+      "prompt": "Underwater in murky brown harbour water, a single pale bird vertebra slowly sinking and settling onto soft grey mud on the bottom, floating particles, dim green light, close view, no text, no logos, documentary style",
+      "seconds": 6
+     },
+     "vessels": true
+    },
+    {
+     "id": "verdict-03",
+     "type": "stock",
+     "query": "penguins antarctica",
+     "queries": [
+      "river mud",
+      "antwerp port",
+      "ice",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.98,
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    },
+    {
+     "id": "verdict-04",
+     "type": "stock",
+     "query": "ice",
+     "queries": [
+      "river mud",
+      "antwerp port",
+      "penguins antarctica",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.98,
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    },
+    {
+     "id": "verdict-05",
+     "type": "stock",
+     "query": "river mud",
+     "queries": [
+      "antwerp port",
+      "penguins antarctica",
+      "ice",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 5.98,
+     "vessels": true,
+     "stock_profile": "antwerp-port",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "And they add a warning",
+      "data": {
+       "text": "Unusual bones from the North Sea",
+       "sub": "be careful with their age"
+      }
+     }
+    },
+    {
+     "id": "verdict-06",
+     "type": "stock",
+     "query": "antwerp port",
+     "queries": [
+      "river mud",
+      "penguins antarctica",
+      "ice",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest",
+     "vessels": true,
+     "stock_profile": "antwerp-port"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 45.38,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "emperor penguin",
+     "queries": [
+      "antarctica ice",
+      "antarctica sunset",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "finale-02",
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.48,
+     "source": "commons:File:La Belgica 1898.jpg",
+     "focus_y": 0.45,
+     "caption": "the Belgica in the ice · 1898 · photo: Frederick Cook"
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "antarctica sunset",
+     "queries": [
+      "emperor penguin",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "finale-04",
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 6.48,
+     "source": "nasa:iss065e096050",
+     "caption": "Port of Antwerp from space · NASA"
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "emperor penguin",
+     "queries": [
+      "antarctica ice",
+      "antarctica sunset",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "antarctica ice",
+     "queries": [
+      "emperor penguin",
+      "antarctica sunset",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "antarctica sunset",
+     "queries": [
+      "emperor penguin",
+      "antarctica ice",
+      "penguins",
+      "sea ice"
+     ],
+     "dur": "rest"
+    }
+   ]
+  }
+ ]
+}

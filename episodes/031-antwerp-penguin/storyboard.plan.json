@@ -1,0 +1,830 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 031 (emperor penguin vertebra from the port of Antwerp; Mayr & van der Meer, Int J Osteoarchaeol, Dec 2026). English overlays. The bone itself is not shown (no free photo). Emperor penguins only under 'emperor'; king penguins only in the Norway scene.",
+ "stock_profile": "penguin-ice",
+ "max_shot": 7.0,
+ "fallback": [
+  "antarctica ice",
+  "penguins",
+  "sea ice"
+ ],
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "antwerp port",
+    "dredger ship",
+    "harbor cranes",
+    "river mud"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "In two thousand eight, in the port of Antwerp",
+     "data": {
+      "text": "Port of Antwerp · 2008",
+      "sub": "Belgium"
+     }
+    }
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "hook_question": {
+   "queries": [
+    "emperor penguin",
+    "antarctica ice",
+    "penguins snow"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "So how did an emperor penguin end up",
+     "data": {
+      "title": "From Antarctica to Antwerp?",
+      "center": [
+       -5.0,
+       -30.0
+      ],
+      "span_km": 16000,
+      "points": [
+       {
+        "lat": 51.22,
+        "lon": 4.4,
+        "label": "Antwerp"
+       },
+       {
+        "lat": -70.0,
+        "lon": -85.0,
+        "label": "Antarctica"
+       }
+      ],
+      "lines": [
+       {
+        "points": [
+         [
+          -70.0,
+          -85.0
+         ],
+         [
+          51.22,
+          4.4
+         ]
+        ],
+        "label": "?",
+        "label_at": [
+         -10.0,
+         -40.0
+        ]
+       }
+      ],
+      "note": "emperor penguins live wild only in Antarctica"
+     }
+    }
+   ]
+  },
+  "the_port": {
+   "queries": [
+    "antwerp port",
+    "harbor cranes",
+    "dredging",
+    "sand dunes",
+    "shells beach",
+    "fossil"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "When new docks were dug here",
+     "data": {
+      "text": "Sand from the docks",
+      "sub": "pumped into artificial dunes"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "layers laid down in the Miocene",
+     "data": {
+      "text": "Miocene · Pliocene sands",
+      "sub": "millions of years old"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "Someone even found a megalodon tooth",
+     "data": {
+      "value": "10",
+      "label": "megalodon tooth",
+      "note": "found in the Antwerp harbour sands",
+      "unit": "cm"
+     }
+    }
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "the_bone": {
+   "queries": [
+    "sand sieve",
+    "river mud",
+    "antwerp port",
+    "bones"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "In the spring of two thousand eight",
+     "data": {
+      "text": "Spring 2008",
+      "sub": "a neck vertebra of a large bird"
+     }
+    }
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "the_experts": {
+   "queries": [
+    "museum",
+    "bird skeleton",
+    "microscope",
+    "penguin"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Gerald Mayr, from the Senckenberg",
+     "data": {
+      "text": "Gerald Mayr",
+      "sub": "Senckenberg Research Institute, Frankfurt"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "And Martijn van der Meer",
+     "data": {
+      "text": "Martijn van der Meer",
+      "sub": "Natural History Museum Rotterdam"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "This was the fifth neck vertebra",
+     "data": {
+      "text": "5th neck vertebra",
+      "sub": "emperor penguin · Aptenodytes forsteri"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "it was only a little more than a hundred years old",
+     "data": {
+      "value": "100+",
+      "label": "years old",
+      "note": "not a fossil",
+      "prefix": "≈ "
+     }
+    }
+   ],
+   "stock_profile": "antwerp-port"
+  },
+  "emperor": {
+   "queries": [
+    "emperor penguin",
+    "penguins antarctica",
+    "penguin swimming underwater",
+    "antarctica ice"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "It stands about one hundred and twenty",
+     "data": {
+      "value": "120",
+      "label": "centimeters tall",
+      "note": "≈ 40 kg · the largest of 18 penguin species",
+      "prefix": "≈ "
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "The deepest dive ever recorded",
+     "data": {
+      "value": "564",
+      "label": "meters",
+      "note": "deepest dive ever recorded for a bird",
+      "unit": "m"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "And wild emperor penguins live only in Antarctica",
+     "data": {
+      "text": "Wild only in Antarctica",
+      "sub": "rare strays have reached New Zealand"
+     }
+    }
+   ]
+  },
+  "emperor_winter": {
+   "queries": [
+    "penguin colony snow",
+    "blizzard antarctica",
+    "penguins huddle",
+    "penguin chick"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "The male keeps the egg on his feet",
+     "data": {
+      "value": "65–75",
+      "label": "days",
+      "note": "the egg on the father's feet"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "The temperature can fall to minus fifty",
+     "data": {
+      "value": "−50",
+      "label": "°C",
+      "note": "winds up to 200 km/h"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "a male can go without food",
+     "data": {
+      "value": "4",
+      "label": "months without food",
+      "note": "up to · loses almost half his weight",
+      "prefix": "up to "
+     }
+    }
+   ]
+  },
+  "suspects": {
+   "queries": [
+    "antarctica ice",
+    "penguin"
+   ],
+   "overlays": [
+    {
+     "template": "title-card",
+     "cue": "The scientists had three suspects",
+     "data": {
+      "title": "Three suspects",
+      "subtitle": "Norway · a zoo · the Belgica"
+     }
+    }
+   ]
+  },
+  "suspect_norway": {
+   "queries": [
+    "lofoten islands",
+    "norway coast",
+    "norway islands",
+    "king penguin",
+    "rocky coast sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The first suspect is a strange story from Norway",
+     "data": {
+      "text": "Suspect 1 · Norway, 1936"
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "They were released on islands",
+     "data": {
+      "title": "Penguins in Norway",
+      "center": [
+       69.3,
+       18.0
+      ],
+      "span_km": 900,
+      "points": [
+       {
+        "lat": 67.52,
+        "lon": 12.1,
+        "label": "Røst"
+       },
+       {
+        "lat": 71.1,
+        "lon": 25.37,
+        "label": "Gjesvær"
+       }
+      ],
+      "note": "9 king penguins · 1936"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "The last one was seen in",
+     "data": {
+      "value": "1949",
+      "label": "last penguin seen",
+      "note": "on the Norwegian coast",
+      "group": false
+     }
+    }
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "suspect_zoo": {
+   "queries": [
+    "penguins zoo",
+    "aquarium penguins",
+    "penguin pool"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The second suspect is a zoo",
+     "data": {
+      "text": "Suspect 2 · a zoo"
+     }
+    }
+   ],
+   "stock_profile": "penguin-zoo"
+  },
+  "suspect_belgica": {
+   "queries": [
+    "old sailing ship",
+    "tall ship",
+    "antwerp port",
+    "river scheldt"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Because there is a third suspect",
+     "data": {
+      "text": "Suspect 3 · a ship"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "On the sixteenth of August",
+     "data": {
+      "text": "16 August 1897",
+      "sub": "the Belgica leaves Antwerp"
+     }
+    }
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "belgica_ship": {
+   "queries": [
+    "old sailing ship",
+    "tall ship sea",
+    "sailing ship ocean"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The Belgica had been built in Norway",
+     "data": {
+      "text": "Patria → Belgica",
+      "sub": "Norwegian whaler · bought in 1896"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The first mate was a young Norwegian",
+     "data": {
+      "text": "Roald Amundsen",
+      "sub": "first mate · 25 years old"
+     }
+    }
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "trapped": {
+   "queries": [
+    "antarctica pack ice",
+    "iceberg",
+    "sea ice",
+    "polar night"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "The Belgica sailed south",
+     "data": {
+      "title": "The Belgica's route (simplified)",
+      "center": [
+       -10.0,
+       -40.0
+      ],
+      "span_km": 15000,
+      "points": [
+       {
+        "lat": 51.22,
+        "lon": 4.4,
+        "label": "Antwerp"
+       },
+       {
+        "lat": 32.75,
+        "lon": -16.95,
+        "label": "Madeira"
+       },
+       {
+        "lat": -22.9,
+        "lon": -43.2,
+        "label": "Rio de Janeiro"
+       },
+       {
+        "lat": -34.9,
+        "lon": -56.2,
+        "label": "Montevideo"
+       },
+       {
+        "lat": -53.5,
+        "lon": -70.9,
+        "label": "Strait of Magellan"
+       },
+       {
+        "lat": -68.85,
+        "lon": -90.6,
+        "label": "Peter I Island"
+       }
+      ],
+      "lines": [
+       {
+        "points": [
+         [
+          51.22,
+          4.4
+         ],
+         [
+          32.75,
+          -16.95
+         ],
+         [
+          -22.9,
+          -43.2
+         ],
+         [
+          -34.9,
+          -56.2
+         ],
+         [
+          -53.5,
+          -70.9
+         ],
+         [
+          -68.85,
+          -90.6
+         ]
+        ]
+       }
+      ],
+      "note": "positions approximate"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "on the fourth of March",
+     "data": {
+      "text": "4 March 1898",
+      "sub": "trapped in the ice · Bellingshausen Sea"
+     }
+    }
+   ],
+   "vessels": true
+  },
+  "penguin_meat": {
+   "queries": [
+    "penguins antarctica",
+    "seal ice",
+    "penguins snow",
+    "sea ice"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "He insisted that the men eat",
+     "data": {
+      "text": "Raw penguin and seal meat",
+      "sub": "every day · Dr Frederick Cook"
+     }
+    }
+   ]
+  },
+  "escape": {
+   "queries": [
+    "sea ice",
+    "ice floes",
+    "pack ice",
+    "icebreaker ice"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "the ice around the ship was about two meters",
+     "data": {
+      "value": "2",
+      "label": "meters of ice",
+      "note": "January 1899",
+      "prefix": "≈ ",
+      "unit": "m"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "It took almost a month to cover",
+     "data": {
+      "value": "11",
+      "label": "kilometers",
+      "note": "in almost a month",
+      "prefix": "≈ ",
+      "unit": "km"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "the Belgica was finally free",
+     "data": {
+      "text": "Free · 14 March 1899",
+      "sub": "after more than a year in the ice"
+     }
+    }
+   ],
+   "vessels": true
+  },
+  "homecoming": {
+   "queries": [
+    "antwerp port",
+    "river scheldt",
+    "tall ship",
+    "old sailing ship"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-timeline",
+     "cue": "returned to Antwerp",
+     "data": {
+      "events": [
+       {
+        "date": "1897",
+        "label": "leaves Antwerp"
+       },
+       {
+        "date": "1898",
+        "label": "trapped in the ice"
+       },
+       {
+        "date": "1899",
+        "label": "back in Antwerp",
+        "cue": "returned to Antwerp"
+       }
+      ]
+     }
+    }
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "verdict": {
+   "queries": [
+    "river mud",
+    "antwerp port",
+    "penguins antarctica",
+    "ice"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "That is the explanation the scientists find most plausible",
+     "data": {
+      "text": "Most plausible: the Belgica",
+      "sub": "not proof"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "And they add a warning",
+     "data": {
+      "text": "Unusual bones from the North Sea",
+      "sub": "be careful with their age"
+     }
+    }
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "finale": {
+   "queries": [
+    "emperor penguin",
+    "antarctica ice",
+    "antarctica sunset",
+    "penguins"
+   ],
+   "overlays": []
+  }
+ },
+ "shots": {
+  "hook-02": {
+   "type": "external-image",
+   "source": "nasa:iss065e096050",
+   "motion": "push-in",
+   "caption": "Port of Antwerp from space · NASA"
+  },
+  "hook-03": {
+   "type": "external-image",
+   "source": "commons:File:Penguin skeleton.jpg",
+   "motion": "push-in",
+   "caption": "penguin skeleton · museum · not the Antwerp bone",
+   "focus_y": 0.45
+  },
+  "hook-04": {
+   "type": "external-image",
+   "source": "nasa:GSFC_20171208_Archive_e001476",
+   "motion": "push-in",
+   "caption": "emperor penguin · Antarctica",
+   "focus_y": 0.6
+  },
+  "hook_question-02": {
+   "type": "external-image",
+   "source": "commons:File:Penguin in Antarctica jumping out of the water.jpg",
+   "motion": "pan-left",
+   "caption": "emperor penguins · Antarctica"
+  },
+  "the_port-01": {
+   "type": "external-image",
+   "source": "commons:File:Antwerpen-haven, het gebouw the Port of Antwerp IMG 0263 2019-06-24 15.33.jpg",
+   "motion": "push-in",
+   "caption": "Port of Antwerp"
+  },
+  "the_port-04": {
+   "type": "external-image",
+   "source": "commons:File:Whale fossils in matrix, Wadi Al-Hitan.jpg",
+   "motion": "push-in",
+   "caption": "fossil whale bones · Egypt · not from Antwerp"
+  },
+  "the_port-05": {
+   "type": "external-image",
+   "source": "commons:File:Megalodon tooth with great white sharks teeth-3-2.jpg",
+   "motion": "push-in",
+   "caption": "megalodon tooth · not from Antwerp"
+  },
+  "the_bone-02": {
+   "type": "external-image",
+   "source": "commons:File:Eudyptula minor (AM LB146) 601572.jpg",
+   "motion": "pan-right",
+   "caption": "penguin neck bones · little penguin · not the Antwerp bone"
+  },
+  "the_experts-01": {
+   "type": "external-image",
+   "source": "commons:File:Aufnahmen aus dem Senckenberg-Naturmuseum 05.jpg",
+   "motion": "push-in",
+   "caption": "Senckenberg Natural History Museum · Frankfurt"
+  },
+  "the_experts-03": {
+   "type": "external-image",
+   "source": "commons:File:Natuurhistorisch Museum Rotterdam - Dijkzigt - Rotterdam - Exterior view from the north.jpg",
+   "motion": "push-in",
+   "caption": "Natural History Museum Rotterdam"
+  },
+  "the_experts-04": {
+   "type": "external-image",
+   "source": "commons:File:Skeletons Animals Unveiled Penguin Display.jpg",
+   "motion": "push-in",
+   "caption": "penguin skeletons · museum display"
+  },
+  "the_experts-05": {
+   "type": "external-image",
+   "source": "commons:File:Emperor Penguin.jpg",
+   "motion": "push-in",
+   "caption": "emperor penguin · Aptenodytes forsteri"
+  },
+  "emperor-01": {
+   "type": "external-image",
+   "source": "commons:File:Emperor Penguins, Gould Bay, Antarctica (16437100992).jpg",
+   "motion": "push-in",
+   "caption": "emperor penguins · Gould Bay, Antarctica"
+  },
+  "emperor-03": {
+   "type": "external-image",
+   "source": "commons:File:Emperor penguins (2).jpg",
+   "motion": "push-in",
+   "caption": "emperor penguins"
+  },
+  "emperor_winter-02": {
+   "type": "external-image",
+   "source": "commons:File:Emperor Penguins (15885611526).jpg",
+   "motion": "push-in",
+   "caption": "emperor penguins with a chick",
+   "focus_y": 0.45
+  },
+  "suspect_norway-02": {
+   "type": "external-image",
+   "source": "commons:File:King penguin Aptenodytes patagonicus-4932.jpg",
+   "motion": "push-in",
+   "caption": "king penguin"
+  },
+  "suspect_norway-03": {
+   "type": "external-image",
+   "source": "commons:File:Røst Islands, Hernyken, Trenyken, Storfjellet.jpg",
+   "motion": "pan-right",
+   "caption": "Røst · Lofoten Islands, Norway"
+  },
+  "suspect_norway-04": {
+   "type": "video",
+   "source": "veo:norway_kings",
+   "veo": {
+    "prompt": "A few king penguins standing on a rocky shore of a small grassy northern island, cold grey sea, steep dark mountains in the distance, overcast Arctic light, 1930s, wide shot, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "suspect_norway-06": {
+   "type": "external-image",
+   "source": "commons:File:Vagues et manchots à l'assaut de la plage.jpg",
+   "motion": "push-in",
+   "caption": "king penguins"
+  },
+  "suspect_zoo-01": {
+   "type": "external-image",
+   "source": "commons:File:Three Aptenodytes patagonicus at Edinburgh Zoo 2.jpg",
+   "motion": "push-in",
+   "caption": "king penguins in a zoo",
+   "focus_y": 0.5
+  },
+  "suspect_belgica-02": {
+   "type": "external-image",
+   "source": "commons:File:Belgica1web.jpg",
+   "motion": "push-in",
+   "caption": "the Belgica · Antarctica, 1898"
+  },
+  "belgica_ship-01": {
+   "type": "external-image",
+   "source": "commons:File:Belgica Ship's log.jpg",
+   "motion": "push-in",
+   "caption": "the Belgica's log book · 1897–1899"
+  },
+  "belgica_ship-02": {
+   "type": "external-image",
+   "source": "commons:File:De Gerlache - Le premier hivernage dans les glaces antarctiques, 1902, illust - 0001.png",
+   "motion": "push-in",
+   "caption": "Adrien de Gerlache",
+   "faces_ok": "public-domain portrait of the historical polar explorer Adrien de Gerlache (1866-1934) (Belgian Antarctic Expedition 1897-1899)",
+   "focus_y": 0.3
+  },
+  "belgica_ship-04": {
+   "type": "external-image",
+   "source": "commons:File:Dr. Frederick Cook, full-length portrait, standing, facing left, dressed in fur garments and wearing snowshoes) - photograph by Wm. Hohenstein, Brooklyn, N.Y LCCN98502700.jpg",
+   "motion": "push-in",
+   "caption": "Dr Frederick Cook",
+   "faces_ok": "public-domain portrait of the historical polar explorer Frederick Cook (1865-1940) (Belgian Antarctic Expedition 1897-1899)",
+   "focus_y": 0.25
+  },
+  "trapped-03": {
+   "type": "external-image",
+   "source": "commons:File:La Belgica 1898 (cropped).jpg",
+   "motion": "push-in",
+   "caption": "the Belgica in the ice · 1898 · photo: Frederick Cook"
+  },
+  "escape-03": {
+   "type": "external-image",
+   "source": "commons:File:Iles Wiencke, Bob et Terre de Danco (Antarctique) (Ifremer 00816-92751).jpg",
+   "motion": "push-in",
+   "caption": "Belgian Antarctic Expedition · photographs, 1898",
+   "focus_y": 0.7
+  },
+  "homecoming-03": {
+   "type": "video",
+   "source": "veo:homecoming",
+   "veo": {
+    "prompt": "A three-masted wooden steam barque with a tall thin funnel slowly sailing up a wide grey river toward a 19th-century port with brick warehouses and cranes, overcast November light, wide shot from the water, tiny distant figures on the quay, 1899, no text, no logos, documentary style",
+    "seconds": 6
+   }
+  },
+  "verdict-02": {
+   "type": "video",
+   "source": "veo:bone_sinks",
+   "veo": {
+    "prompt": "Underwater in murky brown harbour water, a single pale bird vertebra slowly sinking and settling onto soft grey mud on the bottom, floating particles, dim green light, close view, no text, no logos, documentary style",
+    "seconds": 6
+   }
+  },
+  "finale-02": {
+   "type": "external-image",
+   "source": "commons:File:La Belgica 1898.jpg",
+   "motion": "push-in",
+   "caption": "the Belgica in the ice · 1898 · photo: Frederick Cook",
+   "focus_y": 0.45
+  },
+  "finale-04": {
+   "type": "external-image",
+   "source": "nasa:iss065e096050",
+   "motion": "pull-out",
+   "caption": "Port of Antwerp from space · NASA"
+  }
+ }
+}

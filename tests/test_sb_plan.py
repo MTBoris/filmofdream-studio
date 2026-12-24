@@ -148,3 +148,20 @@ def test_focus_y_zero_is_kept(tmp_path):
     t.write_text(json.dumps(timeline(), ensure_ascii=False))
     sb_plan.main(str(p), str(t), str(o))
     assert json.loads(o.read_text())["scenes"][0]["shots"][0]["focus_y"] == 0.0
+
+
+def test_stock_profile_from_scene_and_shot_override(tmp_path):
+    import json
+    tl = timeline()
+    plan = {"stock_profile": "penguin-ice", "max_shot": 7.5, "fallback": ["ice"],
+            "shots": {"b-01": {"query": "penguins zoo", "queries": ["aquarium penguins"], "stock_profile": "penguin-zoo"}},
+            "scenes": {"a": {"queries": ["antwerp port"], "stock_profile": "antwerp-port"}, "b": {"queries": ["sea ice"]}}}
+    p, t, o = tmp_path / "plan.json", tmp_path / "tl.json", tmp_path / "sb.json"
+    p.write_text(json.dumps(plan, ensure_ascii=False))
+    t.write_text(json.dumps(tl, ensure_ascii=False))
+    sb_plan.main(str(p), str(t), str(o))
+    sb = json.loads(o.read_text())
+    a, b = sb["scenes"][0]["shots"], sb["scenes"][1]["shots"]
+    assert all(s.get("stock_profile") == "antwerp-port" for s in a)
+    assert b[0].get("stock_profile") == "penguin-zoo"
+    assert errs_ok(sb, tl)
