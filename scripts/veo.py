@@ -1,7 +1,7 @@
 """AI video reconstructions with Google Gemini Omni Flash (Gemini API, Interactions API) - PILOT with a hard spending cap.
 
 Google switched Veo off in the Gemini Developer API (November 2026); Boris moved the pilot to Gemini Omni Flash
-(2026-12-06, same $30/month cap). The file keeps its old name so the storyboard syntax ("veo:NAME"), the
+(2026-12-06, same monthly cap; $40 since 2026-12-23). The file keeps its old name so the storyboard syntax ("veo:NAME"), the
 «Reconstructions» table in script.md, the workflow and the ledger keep working unchanged.
 
     python scripts/veo.py plan     STORYBOARD.json EPISODE_DIR [--reserve]   # cost, cap check; --reserve writes the ledger
@@ -15,7 +15,7 @@ Rules (CLAUDE.md, Boris 2026-12-05/06):
   (MAX_PER_EPISODE); the renderer stamps РЕКОНСТРУКЦИЯ on every one; uploads always say containsSyntheticMedia: true.
 * Storyboard shot: {"type": "video", "source": "veo:NAME", "veo": {"prompt": "...", "seconds": 5..8}, "dur": ...}.
   Model: config/veo.json default_model ("omni" = Gemini Omni Flash), 16:9, 720p.
-* HARD CAP (config/veo.json cap_usd_per_month, $30 in the pilot): the ledger data/veo_spend.json holds every request
+* HARD CAP (config/veo.json cap_usd_per_month, $40 since 2026-12-23): the ledger data/veo_spend.json holds every request
   (date, month, episode, shot, seconds, model, resolution, price by the price list). Before a request: if this month's
   total + the new request > cap -> refused with a clear error, nothing is sent. Reserved entries count even if the
   generation later fails (conservative: the cap can only be under-used, never exceeded).

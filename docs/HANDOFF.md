@@ -1,5 +1,10 @@
 # HANDOFF — Film of Dream (state on 2026-12-23)
 
+## Reconstructions cap: $40/month (Boris's «да», 2026-12-23)
+- `config/veo.json` cap_usd_per_month 30 → **40**. Reason: ≈ $1.20 per daily episode (December: $23.80 for 20 episodes) ≈ $37/month, $30 ran out around the 25th.
+- The Google prepaid balance is separate: Boris tops it up (or switches to monthly billing). Failed requests (empty balance) still count in the ledger.
+- The prompts of the scheduled tasks still say «$30» — not changed (Boris decides).
+
 ## Episode 030 «Lac dye from India in the Icelandic manuscript Stjórn» — uploaded UNLISTED (scheduled run, 2026-12-23)
 **Кратко для Бориса (по-русски):**
 - **030 — «Scientists Found Paint Made From Indian Insects in a Medieval Book From Iceland»** — https://youtu.be/mBL5kJp3wCI

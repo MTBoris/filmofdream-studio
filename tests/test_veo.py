@@ -22,9 +22,9 @@ def vshot(i, name, prompt="green plain, 8000 BC", **v):
     return {"id": i, "type": "video", "source": f"veo:{name}", "veo": dict({"prompt": prompt, "seconds": 8}, **v), "dur": 5}
 
 
-def test_config_file_is_omni_with_30_dollar_cap():
+def test_config_file_is_omni_with_40_dollar_cap():
     cfg = json.load(open("config/veo.json", encoding="utf-8"))
-    assert cfg["cap_usd_per_month"] == 30 and cfg["default_model"] == "omni"
+    assert cfg["cap_usd_per_month"] == 40 and cfg["default_model"] == "omni"
     m = cfg["models"]["omni"]
     assert m["id"].startswith("gemini-omni") and m["usd_per_second"]["720p"] >= 0.0695   # never below the price list
     assert m["usd_per_1m_video_tokens"] * m["video_tokens_per_second"]["720p"] / 1e6 <= m["usd_per_second"]["720p"]
