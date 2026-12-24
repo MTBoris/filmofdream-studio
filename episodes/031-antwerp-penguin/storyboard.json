@@ -288,7 +288,8 @@
        "text": "Spring 2008",
        "sub": "a neck vertebra of a large bird"
       }
-     }
+     },
+     "pick": "pix:140118"
     },
     {
      "id": "the_bone-02",
@@ -326,7 +327,8 @@
      ],
      "dur": "rest",
      "vessels": true,
-     "stock_profile": "antwerp-port"
+     "stock_profile": "antwerp-port",
+     "pick": "pix:201392"
     }
    ]
   },
@@ -495,7 +497,8 @@
        "note": "deepest dive ever recorded for a bird",
        "unit": "m"
       }
-     }
+     },
+     "pick": "pix:150945"
     },
     {
      "id": "emperor-06",
@@ -527,7 +530,8 @@
       "antarctic landscape",
       "antarctica aerial"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:53906"
     }
    ]
   },
@@ -585,27 +589,24 @@
        "label": "°C",
        "note": "winds up to 200 km/h"
       }
-     }
+     },
+     "pick": "pix:345020"
     },
     {
      "id": "emperor_winter-04",
-     "type": "stock",
-     "query": "penguins walking",
-     "queries": [
-      "penguin walking snow",
-      "penguins walk"
-     ],
-     "dur": 6.46
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.46,
+     "source": "commons:File:Aptenodytes forsteri -Antarctica -blizzard-8b.jpg",
+     "caption": "emperor penguins in a blizzard"
     },
     {
      "id": "emperor_winter-05",
-     "type": "stock",
-     "query": "snow wind",
-     "queries": [
-      "blowing snow",
-      "snow drift"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.46,
+     "source": "commons:File:Emperor-kol9 hg.jpg",
+     "caption": "emperor penguin colony · Antarctica",
      "overlay": {
       "template": "ocean-fact",
       "cue": "a male can go without food",
@@ -625,7 +626,8 @@
       "penguins group",
       "penguins standing"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:269913"
     }
    ]
   },
@@ -649,7 +651,8 @@
        "title": "Three suspects",
        "subtitle": "Norway · a zoo · the Belgica"
       }
-     }
+     },
+     "pick": "pix:154325"
     }
    ]
   },
@@ -915,7 +918,7 @@
      "dur": "rest",
      "vessels": true,
      "stock_profile": "antwerp-port",
-     "pick": "pix:3344"
+     "pick": "pix:238346"
     }
    ]
   },
@@ -953,15 +956,12 @@
     },
     {
      "id": "belgica_ship-03",
-     "type": "stock",
-     "query": "sailing ship",
-     "queries": [
-      "tall ship",
-      "schooner"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.2,
+     "source": "commons:File:Fichier-La belgica FVD oilpainting.jpg",
+     "caption": "the Belgica in the ice · modern painting",
      "vessels": true,
-     "stock_profile": "antwerp-port",
      "overlay": {
       "template": "lower-third",
       "cue": "The first mate was a young Norwegian",
@@ -993,7 +993,8 @@
      ],
      "dur": "rest",
      "vessels": true,
-     "stock_profile": "antwerp-port"
+     "stock_profile": "antwerp-port",
+     "pick": "pix:3588"
     }
    ]
   },
@@ -1136,7 +1137,8 @@
       "dark ice"
      ],
      "dur": "rest",
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:90875"
     }
    ]
   },
@@ -1160,7 +1162,8 @@
       "penguin snow",
       "penguin ice"
      ],
-     "dur": 5.58
+     "dur": 5.58,
+     "pick": "pix:147555"
     },
     {
      "id": "penguin_meat-03",
@@ -1179,17 +1182,16 @@
        "text": "Raw penguin and seal meat",
        "sub": "every day · Dr Frederick Cook"
       }
-     }
+     },
+     "pick": "pix:3344"
     },
     {
      "id": "penguin_meat-04",
-     "type": "stock",
-     "query": "penguins ice",
-     "queries": [
-      "penguin colony antarctica",
-      "penguins swimming"
-     ],
-     "dur": 6.28
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.28,
+     "source": "commons:File:Weddellsea-ant-iv3-13 hg.jpg",
+     "caption": "emperor penguins · Weddell Sea, Antarctica"
     },
     {
      "id": "penguin_meat-05",
@@ -1199,7 +1201,8 @@
       "iceberg sea",
       "iceberg ocean"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:238347"
     }
    ]
   },
@@ -1227,7 +1230,8 @@
        "prefix": "≈ ",
        "unit": "m"
       }
-     }
+     },
+     "pick": "pix:15274"
     },
     {
      "id": "escape-02",
@@ -1238,7 +1242,8 @@
       "frozen ice"
      ],
      "dur": 5.55,
-     "vessels": true
+     "vessels": true,
+     "pick": "pix:8594"
     },
     {
      "id": "escape-03",
@@ -1270,7 +1275,8 @@
        "prefix": "≈ ",
        "unit": "km"
       }
-     }
+     },
+     "pick": "pix:385077"
     },
     {
      "id": "escape-05",
@@ -1289,7 +1295,8 @@
        "text": "Free · 14 March 1899",
        "sub": "after more than a year in the ice"
       }
-     }
+     },
+     "pick": "pix:337630"
     }
    ]
   },
@@ -1338,7 +1345,8 @@
         }
        ]
       }
-     }
+     },
+     "pick": "pix:15037"
     },
     {
      "id": "homecoming-03",
@@ -1368,15 +1376,12 @@
    "shots": [
     {
      "id": "verdict-01",
-     "type": "stock",
-     "query": "harbour water",
-     "queries": [
-      "harbor water",
-      "river water"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 5.98,
+     "source": "commons:File:River Scheldt in Antwerp at sunset.jpg",
+     "caption": "the Scheldt in Antwerp",
      "vessels": true,
-     "stock_profile": "antwerp-port",
      "overlay": {
       "template": "lower-third",
       "cue": "That is the explanation the scientists find most plausible",
@@ -1442,7 +1447,8 @@
        "text": "Unusual bones from the North Sea",
        "sub": "be careful with their age"
       }
-     }
+     },
+     "pick": "pix:144262"
     },
     {
      "id": "verdict-06",
@@ -1454,7 +1460,8 @@
      ],
      "dur": "rest",
      "vessels": true,
-     "stock_profile": "antwerp-port"
+     "stock_profile": "antwerp-port",
+     "pick": "pix:213113"
     }
    ]
   },
@@ -1464,13 +1471,11 @@
    "shots": [
     {
      "id": "finale-01",
-     "type": "stock",
-     "query": "emperor penguins",
-     "queries": [
-      "penguins antarctica",
-      "emperor"
-     ],
-     "dur": 6.48
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.48,
+     "source": "commons:File:Emperor late hg.jpg",
+     "caption": "emperor penguin · Antarctica"
     },
     {
      "id": "finale-02",
@@ -1489,7 +1494,8 @@
       "ice sunset",
       "iceberg sunset"
      ],
-     "dur": 6.48
+     "dur": 6.48,
+     "pick": "pix:15273"
     },
     {
      "id": "finale-04",
@@ -1501,13 +1507,11 @@
     },
     {
      "id": "finale-05",
-     "type": "stock",
-     "query": "penguin family",
-     "queries": [
-      "penguin chick",
-      "penguin chicks"
-     ],
-     "dur": 6.48
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.48,
+     "source": "commons:File:Emperor(Aptenodytes forsteri) chick with parent edit.jpg",
+     "caption": "emperor penguin with its chick"
     },
     {
      "id": "finale-06",
@@ -1517,7 +1521,8 @@
       "south pole",
       "antarctic ocean"
      ],
-     "dur": 6.48
+     "dur": 6.48,
+     "pick": "pix:329286"
     },
     {
      "id": "finale-07",
@@ -1527,7 +1532,8 @@
       "winter sunset",
       "sunset sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:325636"
     }
    ]
   }
