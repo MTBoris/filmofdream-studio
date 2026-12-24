@@ -1,4 +1,47 @@
-# HANDOFF — Film of Dream (state on 2026-12-23)
+# HANDOFF — Film of Dream (state on 2026-12-24)
+
+## Episode 031 «An emperor penguin bone from the port of Antwerp» — uploaded UNLISTED (scheduled run, 2026-12-24)
+**Кратко для Бориса (по-русски):**
+- **031 — «Scientists Found an Emperor Penguin Bone in a Belgian Port. How Did It Get There?»** — https://youtu.be/QL0-1RJ43z4
+  (unlisted, категория 24 — проверено yt-check run 51681335435; обложка стоит — лог загрузки «thumbnail set»; `containsSyntheticMedia: true` отправляет `yt_upload.py`). Длина **8:46**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2027-01-03, 14:00 UTC** — если 030 ставите на 2027-01-02 (yt-check 2026-12-24: 022 12-25 … 029 2027-01-01 — private + publishAt; 030 пока unlisted без даты).
+- Тема: в 2008 г. при дноуглублении в порту Антверпена коллекционер-любитель Klaus Weiss получил шейный позвонок крупной птицы; Gerald Mayr
+  (Senckenberg) и Martijn van der Meer (Natural History Museum Rotterdam) определили: **5-й шейный позвонок императорского пингвина**, которому
+  чуть больше 100 лет. Три версии: королевские пингвины, выпущенные в Норвегии в 1936 (маловероятно), зоопарк (менее вероятно) и
+  **«Бельжика»** — экспедиция Жерлаша 1897–1899 из Антверпена, первая зимовка в Антарктике, ели мясо пингвинов (самая правдоподобная, но не доказательство).
+  Статья *International Journal of Osteoarchaeology*, онлайн **10.12.2026** (DOI 10.1002/oa.70197); новость — **N+1 14.12.2026 (русский)**;
+  по-английски новостей не нашёл. Настроение: **загадочное** (детектив «три подозреваемых»). Трагедии экспедиции (2 погибших) не упоминаются.
+- **YouTube проверен** (yt-search run 51661320472 + WebSearch по youtube.com, EN/NL/DE/RU): о находке **одно** видео — японское (VTuber, 10:59, 18.12);
+  **английских нет** — приоритет 2. Про саму «Бельжику» английских видео много — поэтому она у нас только «третий подозреваемый».
+- **Отброшены в этом запуске:** **жемчуг наутилуса** (*Current Biology* 21.12; текст был почти готов, но yt-search нашёл английское видео 15:40 от 24.12 и ~20 Shorts),
+  каналы эпохи Юань в Синьцзяне (политически чувствительный регион), «марози» — пятнистый лев (легенду разбирают англ. видео), погребение женщины-мапуче
+  с клюшкой (англ. Short, нет публикации). Подробно — в `script.md`.
+- **Самой кости в видео нет** (свободного фото нет): скелеты пингвинов из музеев с подписью «not the Antwerp bone».
+- **Реконструкции Omni Flash: 3 клипа = $1.33** (королевские пингвины на северном острове; пароходный барк входит в порт XIX в.; позвонок оседает на дно —
+  все с первого раза). **Декабрь: $25.13** (потолок в коде $40; $30 из задания тоже не превышен).
+- Мелочи, на которые стоит глянуть: портрета Амундсена нет (поиск Commons отвечал «too busy») — под его именем современная картина «Бельжики» (подписана);
+  5:32 — современная яхта (сток) под словами «Amundsen and Cook would become famous»; полярное сияние (северное, без подписи) в сцене зимовки; часть льда и
+  айсбергов — Исландия/Гренландия, пингвины без подписи в 2–3 местах — других антарктических видов; на фото «Бельжики» 1898 г. — крошечные фигуры экипажа вдали;
+  подписи RECONSTRUCTION на листах кадров закрыты меткой времени — в shots.json есть; счётчики «−48», «≈ 9 km», «40+» — промежуточные числа анимации;
+  в описании ссылки AAD, WWF, WHOI, Guinness, Deposits, Flows даны названиями без URL (лимит 5000 знаков из-за ~45 подписей фото; полные ссылки — в `script.md`);
+  обложка: текст «IN BELGIUM?» чуть заходит на голову пингвина. Произношение (ASR, послушать): Scheldt → «skelte», Gjesvær → «jesfjord», Senckenberg → «sinkenberg»,
+  Gerlache → «guerlache»; 7:36 «remains» услышано как «veins».
+
+**Details (Claude Code):**
+- Folder `episodes/031-antwerp-penguin` (`"language": "en"`, en-US-AndrewNeural, 1373 words, voice 8:46). Subscribe #1: word «subscribe» at 0:36, #2 at 8:37.
+  Uploaded by `upload-built.yml` (run 51680810400) from the reviewed build run **51677385956**.
+- Pictures: 47 picture shots (Commons/NASA: Belgica 1898 photos by Cook, Belgica1web, log book, 1902 zoology plate, Gerlache and Cook PD portraits, emperor
+  penguins incl. AWI/Hannes Grobe, king penguins, Røst, Peter I Island, Port of Antwerp from the ISS, Port House, Antwerp photochroms, old harbour print, Senckenberg,
+  Rotterdam museum, penguin skeletons, megalodon/shark teeth, whale fossil), 42 Pixabay clips (new stock profiles `penguin-ice`, `antwerp-port`, `penguin-zoo`),
+  3 Omni clips, 3 code maps (Antarctica→Antwerp, Norway, Belgica route — simplified), English overlays.
+- New: `sb_plan.py` copies a scene/shot `"stock_profile"` to its stock shots (one episode can mix filter profiles; test added).
+- Candidates round 1 had 26 short shots (same queries repeated late in the episode use the pool up) → distinct queries per shot fixed it (3 short in round 2).
+- Builds: 1 (51671167283) stopped at realimg — face detector on 15 pictures with no people → `faces_ok` with reasons (#324). Build 2 (51672667457) rendered and
+  passed QA, reviewed (all 9 sheets every 2 s), but **stopped at fill_meta: description 5848 > 5000** → shorter description/chapters + review fixes (#325): both maps
+  cut off Antarctica / Peter I Island (fixed, checked with a local render), doubled units in 3 number cards. Build 3 reviewed: changed places (maps, number cards)
+  checked by eye, all picks the same as build 2 — no faces of private people, no logos, no Cyrillic in frames, no dead/hunted animals; length 8:46.
+- Azure TTS answered 429 several times in every build (retried by the script).
+
 
 ## Reconstructions cap: $40/month (Boris's «да», 2026-12-23)
 - `config/veo.json` cap_usd_per_month 30 → **40**. Reason: ≈ $1.20 per daily episode (December: $23.80 for 20 episodes) ≈ $37/month, $30 ran out around the 25th.
