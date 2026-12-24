@@ -85,10 +85,10 @@
       "data": {
        "title": "From Antarctica to Antwerp?",
        "center": [
-        -5.0,
-        -30.0
+        -19.4,
+        -40.0
        ],
-       "span_km": 16000,
+       "span_km": 21000,
        "points": [
         {
          "lat": 51.22,
@@ -116,7 +116,7 @@
          "label": "?",
          "label_at": [
           -10.0,
-          -40.0
+          -48.0
          ]
         }
        ],
@@ -252,7 +252,7 @@
       "data": {
        "value": "10",
        "label": "megalodon tooth",
-       "note": "found in the Antwerp harbour sands",
+       "note": "a tooth this size was found in the Antwerp sands",
        "unit": "cm"
       }
      }
@@ -499,9 +499,9 @@
       "cue": "The deepest dive ever recorded",
       "data": {
        "value": "564",
-       "label": "meters",
-       "note": "deepest dive ever recorded for a bird",
-       "unit": "m"
+       "unit": "m",
+       "label": "deepest dive by a bird",
+       "note": "an emperor penguin"
       }
      },
      "pick": "pix:150945"
@@ -618,9 +618,9 @@
       "cue": "a male can go without food",
       "data": {
        "value": "4",
+       "prefix": "up to ",
        "label": "months without food",
-       "note": "up to · loses almost half his weight",
-       "prefix": "up to "
+       "note": "a male can lose almost half his weight"
       }
      }
     },
@@ -1028,10 +1028,10 @@
       "data": {
        "title": "The Belgica's route (simplified)",
        "center": [
-        -10.0,
-        -40.0
+        -19.0,
+        -45.0
        ],
-       "span_km": 15000,
+       "span_km": 21500,
        "points": [
         {
          "lat": 51.22,
@@ -1235,10 +1235,10 @@
       "cue": "the ice around the ship was about two meters",
       "data": {
        "value": "2",
-       "label": "meters of ice",
-       "note": "January 1899",
+       "unit": "m",
        "prefix": "≈ ",
-       "unit": "m"
+       "label": "thick ice",
+       "note": "January 1899"
       }
      },
      "pick": "pix:15274"
@@ -1281,10 +1281,10 @@
       "cue": "It took almost a month to cover",
       "data": {
        "value": "11",
-       "label": "kilometers",
-       "note": "in almost a month",
+       "unit": "km",
        "prefix": "≈ ",
-       "unit": "km"
+       "label": "in almost a month",
+       "note": "15 February – 14 March 1899"
       }
      },
      "pick": "pix:385077"
