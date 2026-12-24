@@ -25,9 +25,31 @@
   "suspect_zoo-02": "pix:4105",
   "suspect_zoo-03": "pix:81463",
   "suspect_belgica-01": "pix:32232",
-  "suspect_belgica-04": "pix:3344",
   "trapped-01": "pix:47615",
-  "verdict-04": "pix:234081"
+  "verdict-04": "pix:234081",
+  "the_bone-01": "pix:140118",
+  "the_bone-04": "pix:201392",
+  "emperor-05": "pix:150945",
+  "emperor-07": "pix:53906",
+  "emperor_winter-03": "pix:345020",
+  "emperor_winter-06": "pix:269913",
+  "suspects-01": "pix:154325",
+  "belgica_ship-05": "pix:3588",
+  "trapped-05": "pix:90875",
+  "penguin_meat-02": "pix:147555",
+  "penguin_meat-03": "pix:3344",
+  "suspect_belgica-04": "pix:238346",
+  "penguin_meat-05": "pix:238347",
+  "escape-01": "pix:15274",
+  "escape-02": "pix:8594",
+  "escape-04": "pix:385077",
+  "escape-05": "pix:337630",
+  "homecoming-02": "pix:15037",
+  "verdict-05": "pix:144262",
+  "verdict-06": "pix:213113",
+  "finale-03": "pix:15273",
+  "finale-06": "pix:329286",
+  "finale-07": "pix:325636"
  },
  "scenes": {
   "hook": {
@@ -948,18 +970,16 @@
    ]
   },
   "emperor_winter-04": {
-   "query": "penguins walking",
-   "queries": [
-    "penguin walking snow",
-    "penguins walk"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Aptenodytes forsteri -Antarctica -blizzard-8b.jpg",
+   "motion": "push-in",
+   "caption": "emperor penguins in a blizzard"
   },
   "emperor_winter-05": {
-   "query": "snow wind",
-   "queries": [
-    "blowing snow",
-    "snow drift"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Emperor-kol9 hg.jpg",
+   "motion": "push-in",
+   "caption": "emperor penguin colony · Antarctica"
   },
   "emperor_winter-06": {
    "query": "penguin colony",
@@ -976,13 +996,10 @@
    ]
   },
   "belgica_ship-03": {
-   "query": "sailing ship",
-   "queries": [
-    "tall ship",
-    "schooner"
-   ],
-   "stock_profile": "antwerp-port",
-   "vessels": true
+   "type": "external-image",
+   "source": "commons:File:Fichier-La belgica FVD oilpainting.jpg",
+   "motion": "push-in",
+   "caption": "the Belgica in the ice · modern painting"
   },
   "belgica_ship-05": {
    "query": "ship sails",
@@ -1018,11 +1035,10 @@
    ]
   },
   "penguin_meat-04": {
-   "query": "penguins ice",
-   "queries": [
-    "penguin colony antarctica",
-    "penguins swimming"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Weddellsea-ant-iv3-13 hg.jpg",
+   "motion": "push-in",
+   "caption": "emperor penguins · Weddell Sea, Antarctica"
   },
   "penguin_meat-05": {
    "query": "icebergs",
@@ -1070,13 +1086,10 @@
    "vessels": true
   },
   "verdict-01": {
-   "query": "harbour water",
-   "queries": [
-    "harbor water",
-    "river water"
-   ],
-   "stock_profile": "antwerp-port",
-   "vessels": true
+   "type": "external-image",
+   "source": "commons:File:River Scheldt in Antwerp at sunset.jpg",
+   "motion": "pan-right",
+   "caption": "the Scheldt in Antwerp"
   },
   "verdict-05": {
    "query": "north sea",
@@ -1097,11 +1110,10 @@
    "vessels": true
   },
   "finale-01": {
-   "query": "emperor penguins",
-   "queries": [
-    "penguins antarctica",
-    "emperor"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Emperor late hg.jpg",
+   "motion": "push-in",
+   "caption": "emperor penguin · Antarctica"
   },
   "finale-03": {
    "query": "antarctica sunset",
@@ -1111,11 +1123,10 @@
    ]
   },
   "finale-05": {
-   "query": "penguin family",
-   "queries": [
-    "penguin chick",
-    "penguin chicks"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Emperor(Aptenodytes forsteri) chick with parent edit.jpg",
+   "motion": "push-in",
+   "caption": "emperor penguin with its chick"
   },
   "finale-06": {
    "query": "antarctic",
