@@ -7,7 +7,28 @@
   "penguins",
   "sea ice"
  ],
- "picks": {},
+ "picks": {
+  "hook-01": "pix:181885",
+  "hook_question-01": "pix:185273",
+  "hook_question-03": "pix:328181",
+  "hook_question-04": "pix:213351",
+  "the_port-02": "pix:59268",
+  "the_port-03": "pix:12972",
+  "the_bone-03": "pix:168843",
+  "emperor-02": "pix:388008",
+  "emperor-04": "pix:147533",
+  "emperor-06": "pix:213424",
+  "emperor_winter-01": "pix:197500",
+  "suspect_norway-01": "pix:102352",
+  "suspect_norway-05": "pix:19368",
+  "suspect_norway-07": "pix:295647",
+  "suspect_zoo-02": "pix:4105",
+  "suspect_zoo-03": "pix:81463",
+  "suspect_belgica-01": "pix:32232",
+  "suspect_belgica-04": "pix:3344",
+  "trapped-01": "pix:47615",
+  "verdict-04": "pix:234081"
+ },
  "scenes": {
   "hook": {
    "queries": [
@@ -825,6 +846,290 @@
    "source": "nasa:iss065e096050",
    "motion": "pull-out",
    "caption": "Port of Antwerp from space · NASA"
+  },
+  "trapped-02": {
+   "type": "external-image",
+   "source": "commons:File:Peter I Island - March 2017.jpg",
+   "motion": "push-in",
+   "caption": "Peter I Island · Bellingshausen Sea"
+  },
+  "trapped-04": {
+   "type": "external-image",
+   "source": "commons:File:Küste der Peter-I.-Insel in der Bellingshausensee 1994.jpg",
+   "motion": "pan-left",
+   "caption": "coast of Peter I Island"
+  },
+  "penguin_meat-01": {
+   "type": "external-image",
+   "source": "commons:File:Zwart-witfoto van de 'Belgica', maart 1898, asset k1Q7HWPLYPGChvoICWMzehlm.tif",
+   "motion": "push-in",
+   "caption": "the Belgica · March 1898"
+  },
+  "homecoming-01": {
+   "type": "external-image",
+   "source": "commons:File:Antwerp across the Scheldt, photochrom.png",
+   "motion": "push-in",
+   "caption": "Antwerp across the Scheldt · old photochrom print"
+  },
+  "homecoming-04": {
+   "type": "external-image",
+   "source": "commons:File:Antwerp and the river Scheldt, photochrom.png",
+   "motion": "pull-out",
+   "caption": "Antwerp and the Scheldt · old photochrom print"
+  },
+  "suspect_belgica-03": {
+   "type": "external-image",
+   "source": "commons:File:De haven van Antwerpen.jpg",
+   "motion": "push-in",
+   "caption": "port of Antwerp · old print",
+   "focus_y": 0.5
+  },
+  "the_port-06": {
+   "type": "external-image",
+   "source": "commons:File:Fossil Shark Tooth Lamniformes.jpg",
+   "motion": "push-in",
+   "caption": "fossil shark tooth among shells · not from Antwerp"
+  },
+  "verdict-03": {
+   "type": "external-image",
+   "source": "commons:File:Résultats du voyage du S.Y. Belgica en 1897-1898-1899. Zoologie - Échinides et ophiures (1902) planche 4.jpg",
+   "motion": "push-in",
+   "caption": "Belgica expedition · scientific results, 1902",
+   "focus_y": 0.4
+  },
+  "the_experts-02": {
+   "type": "external-image",
+   "source": "commons:File:Aufnahmen aus dem Senckenberg-Naturmuseum 21.jpg",
+   "motion": "push-in",
+   "caption": "bird collection · Senckenberg Museum, Frankfurt"
+  },
+  "the_experts-06": {
+   "type": "external-image",
+   "source": "commons:File:Spheniscus demersus - skeleton.jpg",
+   "motion": "push-in",
+   "caption": "penguin skeleton · museum · not the Antwerp bone",
+   "focus_y": 0.4
+  },
+  "the_bone-01": {
+   "query": "wet sand",
+   "queries": [
+    "sand texture",
+    "sand closeup"
+   ],
+   "stock_profile": "antwerp-port"
+  },
+  "the_bone-04": {
+   "query": "seashells sand",
+   "queries": [
+    "shells closeup",
+    "sea shells"
+   ],
+   "stock_profile": "antwerp-port"
+  },
+  "emperor-05": {
+   "query": "underwater ice",
+   "queries": [
+    "under ice",
+    "ice underwater"
+   ]
+  },
+  "emperor-07": {
+   "query": "antarctica",
+   "queries": [
+    "antarctic landscape",
+    "antarctica aerial"
+   ]
+  },
+  "emperor_winter-03": {
+   "query": "snowstorm",
+   "queries": [
+    "snow storm",
+    "blizzard"
+   ]
+  },
+  "emperor_winter-04": {
+   "query": "penguins walking",
+   "queries": [
+    "penguin walking snow",
+    "penguins walk"
+   ]
+  },
+  "emperor_winter-05": {
+   "query": "snow wind",
+   "queries": [
+    "blowing snow",
+    "snow drift"
+   ]
+  },
+  "emperor_winter-06": {
+   "query": "penguin colony",
+   "queries": [
+    "penguins group",
+    "penguins standing"
+   ]
+  },
+  "suspects-01": {
+   "query": "frozen sea",
+   "queries": [
+    "ice sea",
+    "frozen ocean"
+   ]
+  },
+  "belgica_ship-03": {
+   "query": "sailing ship",
+   "queries": [
+    "tall ship",
+    "schooner"
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "belgica_ship-05": {
+   "query": "ship sails",
+   "queries": [
+    "sailing vessel",
+    "old ship",
+    "sail ship"
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "trapped-05": {
+   "query": "polar night",
+   "queries": [
+    "night snow",
+    "moon snow",
+    "dark ice"
+   ]
+  },
+  "penguin_meat-02": {
+   "query": "penguins",
+   "queries": [
+    "penguin snow",
+    "penguin ice"
+   ]
+  },
+  "penguin_meat-03": {
+   "query": "seal",
+   "queries": [
+    "seals ice",
+    "seal resting",
+    "seal snow"
+   ]
+  },
+  "penguin_meat-04": {
+   "query": "penguins ice",
+   "queries": [
+    "penguin colony antarctica",
+    "penguins swimming"
+   ]
+  },
+  "penguin_meat-05": {
+   "query": "icebergs",
+   "queries": [
+    "iceberg sea",
+    "iceberg ocean"
+   ]
+  },
+  "escape-01": {
+   "query": "ice floe",
+   "queries": [
+    "floating ice",
+    "drift ice"
+   ]
+  },
+  "escape-02": {
+   "query": "ice crack",
+   "queries": [
+    "cracked ice",
+    "frozen ice"
+   ]
+  },
+  "escape-04": {
+   "query": "ice breaking",
+   "queries": [
+    "broken ice",
+    "melting ice"
+   ]
+  },
+  "escape-05": {
+   "query": "arctic ocean",
+   "queries": [
+    "ocean waves cold",
+    "cold sea"
+   ]
+  },
+  "homecoming-02": {
+   "query": "river ship",
+   "queries": [
+    "river barge",
+    "antwerp",
+    "cargo ship river"
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "verdict-01": {
+   "query": "harbour water",
+   "queries": [
+    "harbor water",
+    "river water"
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "verdict-05": {
+   "query": "north sea",
+   "queries": [
+    "sea waves",
+    "grey sea"
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "verdict-06": {
+   "query": "muddy water",
+   "queries": [
+    "mud water",
+    "river bank"
+   ],
+   "stock_profile": "antwerp-port",
+   "vessels": true
+  },
+  "finale-01": {
+   "query": "emperor penguins",
+   "queries": [
+    "penguins antarctica",
+    "emperor"
+   ]
+  },
+  "finale-03": {
+   "query": "antarctica sunset",
+   "queries": [
+    "ice sunset",
+    "iceberg sunset"
+   ]
+  },
+  "finale-05": {
+   "query": "penguin family",
+   "queries": [
+    "penguin chick",
+    "penguin chicks"
+   ]
+  },
+  "finale-06": {
+   "query": "antarctic",
+   "queries": [
+    "south pole",
+    "antarctic ocean"
+   ]
+  },
+  "finale-07": {
+   "query": "snow sunset",
+   "queries": [
+    "winter sunset",
+    "sunset sea"
+   ]
   }
  }
 }
