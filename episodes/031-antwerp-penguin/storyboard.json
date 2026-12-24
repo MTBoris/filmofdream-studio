@@ -29,7 +29,8 @@
        "text": "Port of Antwerp · 2008",
        "sub": "Belgium"
       }
-     }
+     },
+     "pick": "pix:181885"
     },
     {
      "id": "hook-02",
@@ -120,7 +121,8 @@
        ],
        "note": "emperor penguins live wild only in Antarctica"
       }
-     }
+     },
+     "pick": "pix:185273"
     },
     {
      "id": "hook_question-02",
@@ -140,7 +142,8 @@
       "penguins",
       "sea ice"
      ],
-     "dur": 5.3
+     "dur": 5.3,
+     "pick": "pix:328181"
     },
     {
      "id": "hook_question-04",
@@ -152,7 +155,8 @@
       "penguins",
       "sea ice"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:213351"
     }
    ]
   },
@@ -193,7 +197,8 @@
        "text": "Sand from the docks",
        "sub": "pumped into artificial dunes"
       }
-     }
+     },
+     "pick": "pix:59268"
     },
     {
      "id": "the_port-03",
@@ -219,7 +224,8 @@
        "text": "Miocene · Pliocene sands",
        "sub": "millions of years old"
       }
-     }
+     },
+     "pick": "pix:12972"
     },
     {
      "id": "the_port-04",
@@ -251,21 +257,12 @@
     },
     {
      "id": "the_port-06",
-     "type": "stock",
-     "query": "fossil",
-     "queries": [
-      "antwerp port",
-      "harbor cranes",
-      "dredging",
-      "sand dunes",
-      "shells beach",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": "rest",
-     "vessels": true,
-     "stock_profile": "antwerp-port"
+     "source": "commons:File:Fossil Shark Tooth Lamniformes.jpg",
+     "caption": "fossil shark tooth among shells · not from Antwerp",
+     "vessels": true
     }
    ]
   },
@@ -276,14 +273,10 @@
     {
      "id": "the_bone-01",
      "type": "stock",
-     "query": "sand sieve",
+     "query": "wet sand",
      "queries": [
-      "river mud",
-      "antwerp port",
-      "bones",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "sand texture",
+      "sand closeup"
      ],
      "dur": 6.44,
      "vessels": true,
@@ -320,19 +313,16 @@
      ],
      "dur": 6.44,
      "vessels": true,
-     "stock_profile": "antwerp-port"
+     "stock_profile": "antwerp-port",
+     "pick": "pix:168843"
     },
     {
      "id": "the_bone-04",
      "type": "stock",
-     "query": "bones",
+     "query": "seashells sand",
      "queries": [
-      "sand sieve",
-      "river mud",
-      "antwerp port",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "shells closeup",
+      "sea shells"
      ],
      "dur": "rest",
      "vessels": true,
@@ -362,18 +352,11 @@
     },
     {
      "id": "the_experts-02",
-     "type": "stock",
-     "query": "bird skeleton",
-     "queries": [
-      "museum",
-      "microscope",
-      "penguin",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 4.98,
-     "stock_profile": "antwerp-port"
+     "source": "commons:File:Aufnahmen aus dem Senckenberg-Naturmuseum 21.jpg",
+     "caption": "bird collection · Senckenberg Museum, Frankfurt"
     },
     {
      "id": "the_experts-03",
@@ -417,18 +400,12 @@
     },
     {
      "id": "the_experts-06",
-     "type": "stock",
-     "query": "bird skeleton",
-     "queries": [
-      "museum",
-      "microscope",
-      "penguin",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": "rest",
-     "stock_profile": "antwerp-port",
+     "source": "commons:File:Spheniscus demersus - skeleton.jpg",
+     "focus_y": 0.4,
+     "caption": "penguin skeleton · museum · not the Antwerp bone",
      "overlay": {
       "template": "ocean-fact",
       "cue": "it was only a little more than a hundred years old",
@@ -465,7 +442,8 @@
       "penguins",
       "sea ice"
      ],
-     "dur": 4.16
+     "dur": 4.16,
+     "pick": "pix:388008"
     },
     {
      "id": "emperor-03",
@@ -496,18 +474,16 @@
       "penguins",
       "sea ice"
      ],
-     "dur": 4.16
+     "dur": 4.16,
+     "pick": "pix:147533"
     },
     {
      "id": "emperor-05",
      "type": "stock",
-     "query": "emperor penguin",
+     "query": "underwater ice",
      "queries": [
-      "penguins antarctica",
-      "penguin swimming underwater",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "under ice",
+      "ice underwater"
      ],
      "dur": 5.47,
      "overlay": {
@@ -540,18 +516,16 @@
        "text": "Wild only in Antarctica",
        "sub": "rare strays have reached New Zealand"
       }
-     }
+     },
+     "pick": "pix:213424"
     },
     {
      "id": "emperor-07",
      "type": "stock",
-     "query": "penguin swimming underwater",
+     "query": "antarctica",
      "queries": [
-      "emperor penguin",
-      "penguins antarctica",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "antarctic landscape",
+      "antarctica aerial"
      ],
      "dur": "rest"
     }
@@ -573,7 +547,8 @@
       "penguins",
       "sea ice"
      ],
-     "dur": 6.46
+     "dur": 6.46,
+     "pick": "pix:197500"
     },
     {
      "id": "emperor_winter-02",
@@ -596,14 +571,10 @@
     {
      "id": "emperor_winter-03",
      "type": "stock",
-     "query": "penguins huddle",
+     "query": "snowstorm",
      "queries": [
-      "penguin colony snow",
-      "blizzard antarctica",
-      "penguin chick",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "snow storm",
+      "blizzard"
      ],
      "dur": 6.46,
      "overlay": {
@@ -619,28 +590,20 @@
     {
      "id": "emperor_winter-04",
      "type": "stock",
-     "query": "penguin chick",
+     "query": "penguins walking",
      "queries": [
-      "penguin colony snow",
-      "blizzard antarctica",
-      "penguins huddle",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "penguin walking snow",
+      "penguins walk"
      ],
      "dur": 6.46
     },
     {
      "id": "emperor_winter-05",
      "type": "stock",
-     "query": "penguin colony snow",
+     "query": "snow wind",
      "queries": [
-      "blizzard antarctica",
-      "penguins huddle",
-      "penguin chick",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "blowing snow",
+      "snow drift"
      ],
      "dur": 6.46,
      "overlay": {
@@ -657,14 +620,10 @@
     {
      "id": "emperor_winter-06",
      "type": "stock",
-     "query": "blizzard antarctica",
+     "query": "penguin colony",
      "queries": [
-      "penguin colony snow",
-      "penguins huddle",
-      "penguin chick",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "penguins group",
+      "penguins standing"
      ],
      "dur": "rest"
     }
@@ -677,11 +636,10 @@
     {
      "id": "suspects-01",
      "type": "stock",
-     "query": "antarctica ice",
+     "query": "frozen sea",
      "queries": [
-      "penguin",
-      "penguins",
-      "sea ice"
+      "ice sea",
+      "frozen ocean"
      ],
      "dur": "rest",
      "overlay": {
@@ -721,7 +679,8 @@
       "data": {
        "text": "Suspect 1 · Norway, 1936"
       }
-     }
+     },
+     "pick": "pix:102352"
     },
     {
      "id": "suspect_norway-02",
@@ -802,7 +761,8 @@
        "note": "on the Norwegian coast",
        "group": false
       }
-     }
+     },
+     "pick": "pix:19368"
     },
     {
      "id": "suspect_norway-06",
@@ -828,7 +788,8 @@
      ],
      "dur": "rest",
      "vessels": true,
-     "stock_profile": "antwerp-port"
+     "stock_profile": "antwerp-port",
+     "pick": "pix:295647"
     }
    ]
   },
@@ -864,7 +825,8 @@
       "sea ice"
      ],
      "dur": 5.22,
-     "stock_profile": "penguin-zoo"
+     "stock_profile": "penguin-zoo",
+     "pick": "pix:4105"
     },
     {
      "id": "suspect_zoo-03",
@@ -878,7 +840,8 @@
       "sea ice"
      ],
      "dur": "rest",
-     "stock_profile": "penguin-zoo"
+     "stock_profile": "penguin-zoo",
+     "pick": "pix:81463"
     }
    ]
   },
@@ -907,7 +870,8 @@
       "data": {
        "text": "Suspect 3 · a ship"
       }
-     }
+     },
+     "pick": "pix:32232"
     },
     {
      "id": "suspect_belgica-02",
@@ -928,19 +892,13 @@
     },
     {
      "id": "suspect_belgica-03",
-     "type": "stock",
-     "query": "antwerp port",
-     "queries": [
-      "old sailing ship",
-      "tall ship",
-      "river scheldt",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.04,
-     "vessels": true,
-     "stock_profile": "antwerp-port"
+     "source": "commons:File:De haven van Antwerpen.jpg",
+     "focus_y": 0.5,
+     "caption": "port of Antwerp · old print",
+     "vessels": true
     },
     {
      "id": "suspect_belgica-04",
@@ -956,7 +914,8 @@
      ],
      "dur": "rest",
      "vessels": true,
-     "stock_profile": "antwerp-port"
+     "stock_profile": "antwerp-port",
+     "pick": "pix:3344"
     }
    ]
   },
@@ -995,13 +954,10 @@
     {
      "id": "belgica_ship-03",
      "type": "stock",
-     "query": "sailing ship ocean",
+     "query": "sailing ship",
      "queries": [
-      "old sailing ship",
-      "tall ship sea",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "tall ship",
+      "schooner"
      ],
      "dur": 6.2,
      "vessels": true,
@@ -1029,13 +985,11 @@
     {
      "id": "belgica_ship-05",
      "type": "stock",
-     "query": "tall ship sea",
+     "query": "ship sails",
      "queries": [
-      "old sailing ship",
-      "sailing ship ocean",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "sailing vessel",
+      "old ship",
+      "sail ship"
      ],
      "dur": "rest",
      "vessels": true,
@@ -1134,20 +1088,16 @@
        ],
        "note": "positions approximate"
       }
-     }
+     },
+     "pick": "pix:47615"
     },
     {
      "id": "trapped-02",
-     "type": "stock",
-     "query": "iceberg",
-     "queries": [
-      "antarctica pack ice",
-      "sea ice",
-      "polar night",
-      "antarctica ice",
-      "penguins"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 4.73,
+     "source": "commons:File:Peter I Island - March 2017.jpg",
+     "caption": "Peter I Island · Bellingshausen Sea",
      "vessels": true
     },
     {
@@ -1169,28 +1119,21 @@
     },
     {
      "id": "trapped-04",
-     "type": "stock",
-     "query": "polar night",
-     "queries": [
-      "antarctica pack ice",
-      "iceberg",
-      "sea ice",
-      "antarctica ice",
-      "penguins"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 6.69,
+     "source": "commons:File:Küste der Peter-I.-Insel in der Bellingshausensee 1994.jpg",
+     "caption": "coast of Peter I Island",
      "vessels": true
     },
     {
      "id": "trapped-05",
      "type": "stock",
-     "query": "antarctica pack ice",
+     "query": "polar night",
      "queries": [
-      "iceberg",
-      "sea ice",
-      "polar night",
-      "antarctica ice",
-      "penguins"
+      "night snow",
+      "moon snow",
+      "dark ice"
      ],
      "dur": "rest",
      "vessels": true
@@ -1203,40 +1146,30 @@
    "shots": [
     {
      "id": "penguin_meat-01",
-     "type": "stock",
-     "query": "penguins antarctica",
-     "queries": [
-      "seal ice",
-      "penguins snow",
-      "sea ice",
-      "antarctica ice",
-      "penguins"
-     ],
-     "dur": 5.58
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.58,
+     "source": "commons:File:Zwart-witfoto van de 'Belgica', maart 1898, asset k1Q7HWPLYPGChvoICWMzehlm.tif",
+     "caption": "the Belgica · March 1898"
     },
     {
      "id": "penguin_meat-02",
      "type": "stock",
-     "query": "seal ice",
+     "query": "penguins",
      "queries": [
-      "penguins antarctica",
-      "penguins snow",
-      "sea ice",
-      "antarctica ice",
-      "penguins"
+      "penguin snow",
+      "penguin ice"
      ],
      "dur": 5.58
     },
     {
      "id": "penguin_meat-03",
      "type": "stock",
-     "query": "penguins snow",
+     "query": "seal",
      "queries": [
-      "penguins antarctica",
-      "seal ice",
-      "sea ice",
-      "antarctica ice",
-      "penguins"
+      "seals ice",
+      "seal resting",
+      "seal snow"
      ],
      "dur": 6.28,
      "overlay": {
@@ -1251,26 +1184,20 @@
     {
      "id": "penguin_meat-04",
      "type": "stock",
-     "query": "sea ice",
+     "query": "penguins ice",
      "queries": [
-      "penguins antarctica",
-      "seal ice",
-      "penguins snow",
-      "antarctica ice",
-      "penguins"
+      "penguin colony antarctica",
+      "penguins swimming"
      ],
      "dur": 6.28
     },
     {
      "id": "penguin_meat-05",
      "type": "stock",
-     "query": "penguins antarctica",
+     "query": "icebergs",
      "queries": [
-      "seal ice",
-      "penguins snow",
-      "sea ice",
-      "antarctica ice",
-      "penguins"
+      "iceberg sea",
+      "iceberg ocean"
      ],
      "dur": "rest"
     }
@@ -1283,13 +1210,10 @@
     {
      "id": "escape-01",
      "type": "stock",
-     "query": "sea ice",
+     "query": "ice floe",
      "queries": [
-      "ice floes",
-      "pack ice",
-      "icebreaker ice",
-      "antarctica ice",
-      "penguins"
+      "floating ice",
+      "drift ice"
      ],
      "dur": 5.55,
      "vessels": true,
@@ -1308,13 +1232,10 @@
     {
      "id": "escape-02",
      "type": "stock",
-     "query": "ice floes",
+     "query": "ice crack",
      "queries": [
-      "sea ice",
-      "pack ice",
-      "icebreaker ice",
-      "antarctica ice",
-      "penguins"
+      "cracked ice",
+      "frozen ice"
      ],
      "dur": 5.55,
      "vessels": true
@@ -1332,13 +1253,10 @@
     {
      "id": "escape-04",
      "type": "stock",
-     "query": "icebreaker ice",
+     "query": "ice breaking",
      "queries": [
-      "sea ice",
-      "ice floes",
-      "pack ice",
-      "antarctica ice",
-      "penguins"
+      "broken ice",
+      "melting ice"
      ],
      "dur": 6.46,
      "vessels": true,
@@ -1357,13 +1275,10 @@
     {
      "id": "escape-05",
      "type": "stock",
-     "query": "sea ice",
+     "query": "arctic ocean",
      "queries": [
-      "ice floes",
-      "pack ice",
-      "icebreaker ice",
-      "antarctica ice",
-      "penguins"
+      "ocean waves cold",
+      "cold sea"
      ],
      "dur": "rest",
      "vessels": true,
@@ -1384,31 +1299,21 @@
    "shots": [
     {
      "id": "homecoming-01",
-     "type": "stock",
-     "query": "antwerp port",
-     "queries": [
-      "river scheldt",
-      "tall ship",
-      "old sailing ship",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 3.13,
-     "vessels": true,
-     "stock_profile": "antwerp-port"
+     "source": "commons:File:Antwerp across the Scheldt, photochrom.png",
+     "caption": "Antwerp across the Scheldt · old photochrom print",
+     "vessels": true
     },
     {
      "id": "homecoming-02",
      "type": "stock",
-     "query": "river scheldt",
+     "query": "river ship",
      "queries": [
-      "antwerp port",
-      "tall ship",
-      "old sailing ship",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "river barge",
+      "antwerp",
+      "cargo ship river"
      ],
      "dur": 5.46,
      "vessels": true,
@@ -1448,19 +1353,12 @@
     },
     {
      "id": "homecoming-04",
-     "type": "stock",
-     "query": "old sailing ship",
-     "queries": [
-      "antwerp port",
-      "river scheldt",
-      "tall ship",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
-     ],
+     "type": "external-image",
+     "motion": "pull-out",
      "dur": "rest",
-     "vessels": true,
-     "stock_profile": "antwerp-port"
+     "source": "commons:File:Antwerp and the river Scheldt, photochrom.png",
+     "caption": "Antwerp and the Scheldt · old photochrom print",
+     "vessels": true
     }
    ]
   },
@@ -1471,14 +1369,10 @@
     {
      "id": "verdict-01",
      "type": "stock",
-     "query": "river mud",
+     "query": "harbour water",
      "queries": [
-      "antwerp port",
-      "penguins antarctica",
-      "ice",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "harbor water",
+      "river water"
      ],
      "dur": 5.98,
      "vessels": true,
@@ -1505,19 +1399,13 @@
     },
     {
      "id": "verdict-03",
-     "type": "stock",
-     "query": "penguins antarctica",
-     "queries": [
-      "river mud",
-      "antwerp port",
-      "ice",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.98,
-     "vessels": true,
-     "stock_profile": "antwerp-port"
+     "source": "commons:File:Résultats du voyage du S.Y. Belgica en 1897-1898-1899. Zoologie - Échinides et ophiures (1902) planche 4.jpg",
+     "focus_y": 0.4,
+     "caption": "Belgica expedition · scientific results, 1902",
+     "vessels": true
     },
     {
      "id": "verdict-04",
@@ -1533,19 +1421,16 @@
      ],
      "dur": 5.98,
      "vessels": true,
-     "stock_profile": "antwerp-port"
+     "stock_profile": "antwerp-port",
+     "pick": "pix:234081"
     },
     {
      "id": "verdict-05",
      "type": "stock",
-     "query": "river mud",
+     "query": "north sea",
      "queries": [
-      "antwerp port",
-      "penguins antarctica",
-      "ice",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "sea waves",
+      "grey sea"
      ],
      "dur": 5.98,
      "vessels": true,
@@ -1562,14 +1447,10 @@
     {
      "id": "verdict-06",
      "type": "stock",
-     "query": "antwerp port",
+     "query": "muddy water",
      "queries": [
-      "river mud",
-      "penguins antarctica",
-      "ice",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "mud water",
+      "river bank"
      ],
      "dur": "rest",
      "vessels": true,
@@ -1584,12 +1465,10 @@
     {
      "id": "finale-01",
      "type": "stock",
-     "query": "emperor penguin",
+     "query": "emperor penguins",
      "queries": [
-      "antarctica ice",
-      "antarctica sunset",
-      "penguins",
-      "sea ice"
+      "penguins antarctica",
+      "emperor"
      ],
      "dur": 6.48
     },
@@ -1607,10 +1486,8 @@
      "type": "stock",
      "query": "antarctica sunset",
      "queries": [
-      "emperor penguin",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "ice sunset",
+      "iceberg sunset"
      ],
      "dur": 6.48
     },
@@ -1625,36 +1502,30 @@
     {
      "id": "finale-05",
      "type": "stock",
-     "query": "emperor penguin",
+     "query": "penguin family",
      "queries": [
-      "antarctica ice",
-      "antarctica sunset",
-      "penguins",
-      "sea ice"
+      "penguin chick",
+      "penguin chicks"
      ],
      "dur": 6.48
     },
     {
      "id": "finale-06",
      "type": "stock",
-     "query": "antarctica ice",
+     "query": "antarctic",
      "queries": [
-      "emperor penguin",
-      "antarctica sunset",
-      "penguins",
-      "sea ice"
+      "south pole",
+      "antarctic ocean"
      ],
      "dur": 6.48
     },
     {
      "id": "finale-07",
      "type": "stock",
-     "query": "antarctica sunset",
+     "query": "snow sunset",
      "queries": [
-      "emperor penguin",
-      "antarctica ice",
-      "penguins",
-      "sea ice"
+      "winter sunset",
+      "sunset sea"
      ],
      "dur": "rest"
     }
