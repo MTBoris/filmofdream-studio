@@ -1,0 +1,751 @@
+{
+ "rule": "Port of Antwerp and the Scheldt (docks, cranes, dredgers, ships, warehouses), sand and fossils (shells, shark teeth, bones), old sailing ships, Norwegian islands and coasts; no people/faces/hands, other famous cities, traffic/cars/advertising, bars/shops, accidents, CGI/toys; 16:9, no black bars | Antarctic ice and sea, wild penguins (no zoo/aquarium, no African/Galapagos/little penguins, no puffins), snow, polar night, seals at a distance; no people/faces/divers, hunting/dead animals/meat, Christmas/toys/CGI, harbours/cities/cars, Arctic animals (polar bears, reindeer); 16:9, no black bars | Penguins in a zoo or aquarium, without visitors or keepers in the frame; no faces/hands, toys/CGI; 16:9, no black bars",
+ "profile": [
+  "antwerp-port",
+  "penguin-ice",
+  "penguin-zoo"
+ ],
+ "candidates": {
+  "hook-01": [
+   {
+    "pick": "pix:181885",
+    "page": "https://pixabay.com/videos/id-181885/",
+    "duration": 18,
+    "tags": "wind turbine, cargo barge, waterway, harbor, Antwerp, Belgium, renewable energy, wind power, shipping, transport, river, industrial port, wake, cloudy sky, waterfront, Europe, infrastructure, sustainability, wide shot, movement"
+   },
+   {
+    "pick": "pix:3589",
+    "page": "https://pixabay.com/videos/id-3589/",
+    "duration": 61,
+    "tags": "ship, dredger, motorboat, boat, wake, ocean, sea, water, fog, mist, horizon, overcast, seascape, maritime, vessel, gray, calm, distant, movement, pan"
+   },
+   {
+    "pick": "pix:23759",
+    "page": "https://pixabay.com/videos/id-23759/",
+    "duration": 19,
+    "tags": "cargo port, container, container ship, harbor, crane, dock, shipping, freight, logistics, maritime, trade, export, industry, transport, water, night, aerial view, illumination, reflection, cityscape, waterfront"
+   }
+  ],
+  "hook_question-01": [
+   {
+    "pick": "pix:185273",
+    "page": "https://pixabay.com/videos/id-185273/",
+    "duration": 9,
+    "tags": "penguin, emperor penguin, penguin chick, bird, seabird, colony, Antarctica, glacier, iceberg, ice, snow, ice sheet, polar, wildlife, nature, cold, wilderness, standing, habitat, blue"
+   },
+   {
+    "pick": "pix:388008",
+    "page": "https://pixabay.com/videos/id-388008/",
+    "duration": 7,
+    "tags": "emperor, penguins, antarctica, snow, ice, blizzard, winter, wildlife, nature, cold, animal, birds, antarctic, wilderness, polar, colony, marching, natural, habitat"
+   },
+   {
+    "pick": "pix:115178",
+    "page": "https://pixabay.com/videos/id-115178/",
+    "duration": 24,
+    "tags": "penguin, emperor penguin, bird, wildlife, animal, colony, flock, Antarctic, Antarctica, seabird, nature, polar, cold, standing, calling, beak, black, white, orange, close-up"
+   }
+  ],
+  "hook_question-03": [
+   {
+    "pick": "pix:327101",
+    "page": "https://pixabay.com/videos/id-327101/",
+    "duration": 13,
+    "tags": "penguin, nature, animal, wildlife, antarctica, kawaii, fauna, winter, birds, snow, cold, outdoors, ice, landscape, natural, wild, polar, rock, adorable"
+   },
+   {
+    "pick": "pix:269913",
+    "page": "https://pixabay.com/videos/id-269913/",
+    "duration": 30,
+    "tags": "chinstrap penguin, penguin, colony, chick, seabird, wildlife, Antarctica, Antarctic, rookery, nesting, rocky shore, coastline, mountain, snow, cold, polar, group, standing, walking, natural habitat"
+   },
+   {
+    "pick": "pix:328181",
+    "page": "https://pixabay.com/videos/id-328181/",
+    "duration": 13,
+    "tags": "penguin, wildlife, bird, seabird, Antarctica, polar, snow, ice, glacier, sea-ice, coastline, colony, group, walking, waddling, nature, wilderness, winter, cold, landscape"
+   }
+  ],
+  "hook_question-04": [
+   {
+    "pick": "pix:213351",
+    "page": "https://pixabay.com/videos/id-213351/",
+    "duration": 11,
+    "tags": "iceberg, glacier, sea, ice, Antarctica, polar landscape, ice floe, meltwater, water reflection, seascape, frozen, cold, wilderness, remote, nature, blue ice, floating ice, coastline, calm water, ice landscape"
+   },
+   {
+    "pick": "pix:53906",
+    "page": "https://pixabay.com/videos/id-53906/",
+    "duration": 63,
+    "tags": "icebergs, antarctica, ice, arctic, cold, glacier, sea, winter, frozen, landscape, ocean, water, travel, antarctic, icebreaker, berg"
+   },
+   {
+    "pick": "pix:386879",
+    "page": "https://pixabay.com/videos/id-386879/",
+    "duration": 5,
+    "tags": "mcmurdo, buildings, science, exploration, habitat, research, antarctica, ice, snow, winter, arctic, glacier, frozen, climate, study, station, remote, cold, expedition, polar"
+   }
+  ],
+  "the_port-02": [
+   {
+    "pick": "pix:23008",
+    "page": "https://pixabay.com/videos/id-23008/",
+    "duration": 20,
+    "tags": "container, port, cargo, crane, container ship, harbor, shipping, logistics, freight, seaport, maritime, export, import, transport, trade, industry, dock, aerial view, container terminal, global commerce"
+   },
+   {
+    "pick": "pix:141044",
+    "page": "https://pixabay.com/videos/id-141044/",
+    "duration": 20,
+    "tags": "shipping container, container port, cargo ship, port crane, gantry crane, harbor, freight, logistics, maritime, shipping, trade, drone, aerial view, container terminal, cargo, industrial, waterfront, city skyline, transport, stacked container"
+   },
+   {
+    "pick": "pix:59268",
+    "page": "https://pixabay.com/videos/id-59268/",
+    "duration": 9,
+    "tags": "harbor, port, cargo ship, crane, waterway, aerial view, fog, industrial, shipping, dock, warehouse, maritime, logistics, river, cityscape, shipyard, mist, waterfront, industrial port, freight"
+   }
+  ],
+  "the_port-03": [
+   {
+    "pick": "pix:12972",
+    "page": "https://pixabay.com/videos/id-12972/",
+    "duration": 13,
+    "tags": "dredging, beach nourishment, sand, sediment, pipeline, jet, coast, shoreline, sea, beach, coastal restoration, erosion control, hydraulic dredging, construction, engineering, pumping, discharge, worksite, outdoor, blue sky, sand slurry"
+   },
+   {
+    "pick": "pix:82362",
+    "page": "https://pixabay.com/videos/id-82362/",
+    "duration": 9,
+    "tags": "sunset, sea, water, horizon, cloud, reflection, twilight, coastline, mountain, silhouette, harbor, barge, crane, breakwater, shoreline, panorama, landscape, dusk, red, orange"
+   },
+   {
+    "pick": "pix:174459",
+    "page": "https://pixabay.com/videos/id-174459/",
+    "duration": 30,
+    "tags": "seaport, harbor, container terminal, container, crane, cargo ship, shipping, bay, sea, mountain, coastline, peninsula, boat, aerial view, drone, aerial footage, Vietnam, Da Nang, Tien Sa Port, maritime transport, logistics"
+   }
+  ],
+  "the_port-06": [
+   {
+    "pick": "pix:59267",
+    "page": "https://pixabay.com/videos/id-59267/",
+    "duration": 17,
+    "tags": "port, harbor, cargo ship, crane, dock, aerial view, industrial port, shipping, maritime trade, logistics, warehouse, waterfront, port terminal, waterway, cityscape, coastal, freight, red ship, haze, industry"
+   },
+   {
+    "pick": "pix:129250",
+    "page": "https://pixabay.com/videos/id-129250/",
+    "duration": 59,
+    "tags": "container, cargo ship, gantry crane, shipping port, container terminal, freight, maritime transport, logistics, harbor, dock, international trade, industrial, silhouette, sunset, twilight, evening, sea, shipping container, global commerce, pink sky, cargo transport"
+   },
+   {
+    "pick": "pix:40984",
+    "page": "https://pixabay.com/videos/id-40984/",
+    "duration": 13,
+    "tags": "port, container, cargo, harbor, shipping, crane, dock, vessel, sea, aerial, drone, coast, terminal, freight, maritime, logistics, waterfront, industrial, quay, city"
+   }
+  ],
+  "the_bone-01": [
+   {
+    "pick": "pix:89769",
+    "page": "https://pixabay.com/videos/id-89769/",
+    "duration": 16,
+    "tags": "drought, dried-riverbed, cracked-earth, mud, dry-soil, river, erosion, arid-landscape, aerial-view, drone, climate-change, water-scarcity, sediment, texture, barren-land, nature, geology, beige, creek, dry-riverbed"
+   },
+   {
+    "pick": "pix:223667",
+    "page": "https://pixabay.com/videos/id-223667/",
+    "duration": 38,
+    "tags": "horse, herd, equine, animal, water, drinking, river, wading, mane, gray, wildlife, nature, outdoors, splash, walking, standing, mud, group, livestock, sunlight"
+   },
+   {
+    "pick": "pix:214432",
+    "page": "https://pixabay.com/videos/id-214432/",
+    "duration": 7,
+    "tags": "crocodile, reptile, wildlife, predator, riverbank, mud, aerial, overhead, drone, basking, sunning, tail, scale, water, river, nature, wilderness, brown, camouflage, top-down"
+   }
+  ],
+  "the_bone-03": [
+   {
+    "pick": "pix:337753",
+    "page": "https://pixabay.com/videos/id-337753/",
+    "duration": 14,
+    "tags": "river, water, rapid, current, whitewater, foam, turbulence, muddy-water, wave, splash, flow, nature, close-up, fast-flowing, brown, froth, stream, choppy, freshwater, water-surface"
+   },
+   {
+    "pick": "pix:338047",
+    "page": "https://pixabay.com/videos/id-338047/",
+    "duration": 26,
+    "tags": "river, water, rapid, whitewater, current, turbulence, foam, muddy-water, sediment, runoff, wave, splash, freshwater, nature, brown, close-up, flow, rough-water, river-rapid, motion"
+   },
+   {
+    "pick": "pix:168843",
+    "page": "https://pixabay.com/videos/id-168843/",
+    "duration": 39,
+    "tags": "river, stream, riverbank, bank, mud, water, current, flowing-water, ripple, branch, tree, twig, foliage, shallow-water, sediment, woodland, nature, outdoor, green, reflection, calm"
+   }
+  ],
+  "the_bone-04": [
+   {
+    "pick": "pix:338046",
+    "page": "https://pixabay.com/videos/id-338046/",
+    "duration": 16,
+    "tags": "river, stream, rapid, turbulent, flowing water, muddy water, current, whitewater, rock, riverbed, nature, landscape, freshwater, foam, splash, brown, riverbank, rocky channel, top-down, outdoors"
+   },
+   {
+    "pick": "pix:337762",
+    "page": "https://pixabay.com/videos/id-337762/",
+    "duration": 14,
+    "tags": "stream, river, water, muddy-water, floodwater, current, rapids, footbridge, bridge, rock, stone, riverbank, park, greenery, bamboo, nature, landscape, flowing-water, turbulence, creek"
+   },
+   {
+    "pick": "pix:133586",
+    "page": "https://pixabay.com/videos/id-133586/",
+    "duration": 13,
+    "tags": "hippopotamus, hippo, resting, sleeping, wildlife, mammal, animal, group, herd, Africa, close-up, sand, mud, riverbank, daylight, safari, nature, calm, skin, sunbathing"
+   }
+  ],
+  "the_experts-02": [
+   {
+    "pick": "pix:118497",
+    "page": "https://pixabay.com/videos/id-118497/",
+    "duration": 15,
+    "tags": "ethnographic museum, Budapest, Hungary, green roof, grass, lawn, modern architecture, museum, public space, plaza, visitor, walking, ramp, urban park, landmark, tourism, paving, tree, blue sky, sloping roof, cityscape"
+   },
+   {
+    "pick": "pix:213797",
+    "page": "https://pixabay.com/videos/id-213797/",
+    "duration": 10,
+    "tags": "Niterói, Brazil, aerial-view, drone, cityscape, waterfront, beach, bay, coastline, high-rise, building, architecture, contemporary-art-museum, museum, Guanabara-Bay, Boa-Viagem, urban, shoreline, hill, travel-destination"
+   },
+   {
+    "pick": "pix:228783",
+    "page": "https://pixabay.com/videos/id-228783/",
+    "duration": 14,
+    "tags": "Biosphere, Montreal, Canada, Quebec, museum, environment-museum, architecture, geodesic-dome, sphere, building, drone, aerial-view, aerial, river, bridge, park, autumn, green-space, landmark, steel-structure, geometry"
+   }
+  ],
+  "the_experts-06": [
+   {
+    "pick": "pix:228781",
+    "page": "https://pixabay.com/videos/id-228781/",
+    "duration": 14,
+    "tags": "building, Biosphere, museum, Montreal, Canada, Quebec, architecture, geodesic-dome, sphere, landmark, environment, science-museum, steel-structure, geometric, outdoor, autumn, foliage, park, drone, aerial-view, camera-movement"
+   },
+   {
+    "pick": "pix:28887",
+    "page": "https://pixabay.com/videos/id-28887/",
+    "duration": 32,
+    "tags": "museum, liverpool, mersey, england, city, northwest, merseyside, famous, building, architecture, uk, landmark, history, sea, nautical, maritime"
+   },
+   {
+    "pick": "pix:46106",
+    "page": "https://pixabay.com/videos/id-46106/",
+    "duration": 32,
+    "tags": "Liverpool, England, waterfront, promenade, pedestrian, walking, animal, tourism, dog, bench, museum, architecture, cityscape, skyline, historic-building, pet, River-Mersey, dock, streetlamp, paving-stone, summer, daylight"
+   }
+  ],
+  "emperor-02": [
+   {
+    "pick": "pix:114415",
+    "page": "https://pixabay.com/videos/id-114415/",
+    "duration": 17,
+    "tags": "penguins, birds, animal, nature, wildlife, colony, marching, Antarctica, king penguins, sea, black, white, orange, cold, group, closeup, outdoors, ecosystem, conversation"
+   },
+   {
+    "pick": "pix:147555",
+    "page": "https://pixabay.com/videos/id-147555/",
+    "duration": 20,
+    "tags": "penguin, penguin colony, sliding, belly slide, snow, ice, Antarctica, glacier, mountain, winter, wildlife, seabird, snowfield, wilderness, rocky coast, polar landscape, movement, blue sky, natural habitat, sloping terrain"
+   },
+   {
+    "pick": "pix:115176",
+    "page": "https://pixabay.com/videos/id-115176/",
+    "duration": 10,
+    "tags": "penguin, king penguin, bird, wildlife, animal, colony, flock, seabird, juvenile penguin, standing, walking, waddling, natural habitat, subantarctic, grassland, orange marking, black and white, group, outdoors, nature"
+   }
+  ],
+  "emperor-04": [
+   {
+    "pick": "pix:147533",
+    "page": "https://pixabay.com/videos/id-147533/",
+    "duration": 29,
+    "tags": "sea ice, ice floe, pack ice, Antarctica, polar, ocean, frozen sea, snow, ice crack, broken ice, aerial view, aerial, blue water, white, winter, wilderness, landscape, nature, drifting ice, mountain"
+   },
+   {
+    "pick": "pix:147547",
+    "page": "https://pixabay.com/videos/id-147547/",
+    "duration": 12,
+    "tags": "penguins, freedom, savage, snow, cold, ride, antarctic"
+   },
+   {
+    "pick": "pix:115177",
+    "page": "https://pixabay.com/videos/id-115177/",
+    "duration": 10,
+    "tags": "penguin, king penguin, penguin chick, juvenile, bird, wildlife, animal, colony, flock, seabird, nature, standing, looking up, brown, black, white, orange, foreground, habitat, breeding"
+   }
+  ],
+  "emperor-05": [
+   {
+    "pick": "pix:127477",
+    "page": "https://pixabay.com/videos/id-127477/",
+    "duration": 12,
+    "tags": "penguin, bird, animal"
+   },
+   {
+    "pick": "pix:114413",
+    "page": "https://pixabay.com/videos/id-114413/",
+    "duration": 15,
+    "tags": "penguins, birds, dancing, wildlife, nature, seaside, Madagascar, playful, group, feathers, black-and-white, ocean, fun, walking, cold, coastal, cute, island, horizon, gathering"
+   },
+   {
+    "pick": "pix:243738",
+    "page": "https://pixabay.com/videos/id-243738/",
+    "duration": 11,
+    "tags": "penguin, bird, wildlife, animal, seabird, beach, ocean, shoreline, sand, wave, walking, waddling, nature, marine, coast, black-and-white, habitat, fauna, solitary, rock"
+   }
+  ],
+  "emperor-06": [
+   {
+    "pick": "pix:213424",
+    "page": "https://pixabay.com/videos/id-213424/",
+    "duration": 9,
+    "tags": "iceberg, ice, ocean, sea, polar region, glacier, snow, floating, water, reflection, overcast sky, seascape, landscape, nature, cold, sea ice, ice floe, calm water, gray, wide shot"
+   },
+   {
+    "pick": "pix:198464",
+    "page": "https://pixabay.com/videos/id-198464/",
+    "duration": 43,
+    "tags": "sea, ice, waves, beach, storm, winter storm, water, sea beach"
+   },
+   {
+    "pick": "pix:198462",
+    "page": "https://pixabay.com/videos/id-198462/",
+    "duration": 60,
+    "tags": "sea, waves, beach, ice, storm, winter, water"
+   }
+  ],
+  "emperor-07": [
+   {
+    "pick": "pix:154325",
+    "page": "https://pixabay.com/videos/id-154325/",
+    "duration": 60,
+    "tags": "sea, wave, winter, ice, shoreline, storm, rough sea, frozen shore, surf, water, overcast, cloud, cold, seascape, coast, sea foam, nature, weather, gray, horizon"
+   },
+   {
+    "pick": "pix:276050",
+    "page": "https://pixabay.com/videos/id-276050/",
+    "duration": 15,
+    "tags": "fjord, Iceland, nature, water, snow, ice, spring, cape, beach, sand, sea, coast, valley, landscape, wilderness, clouds, remote, isolated, serene, tranquil"
+   },
+   {
+    "pick": "pix:153624",
+    "page": "https://pixabay.com/videos/id-153624/",
+    "duration": 32,
+    "tags": "coastline, sea, cliff, snow, winter, aerial, drone, lighthouse, headland, rock, ice, shoreline, landscape, nature, blue, cold, ocean, coastal, flight, wilderness"
+   }
+  ],
+  "emperor_winter-01": [
+   {
+    "pick": "pix:238346",
+    "page": "https://pixabay.com/videos/id-238346/",
+    "duration": 15,
+    "tags": "Greenland, glacier, iceberg, fjord, sea, Arctic, ice, mountain, landscape, bird, seabird, water, coastline, polar, cold, cloudy, wilderness, floating ice, blue, white"
+   },
+   {
+    "pick": "pix:197500",
+    "page": "https://pixabay.com/videos/id-197500/",
+    "duration": 6,
+    "tags": "iceberg, ice, snow, ocean, sea, water, floating, frozen, polar region, cold, seascape, landscape, cloudy sky, horizon, wilderness, seabird, twilight, blue, nature, ice formation"
+   },
+   {
+    "pick": "pix:238347",
+    "page": "https://pixabay.com/videos/id-238347/",
+    "duration": 9,
+    "tags": "iceberg, ice, sea, arctic, fjord, mountains, polar, winter, glacier, cold, greenland, nature, landscape"
+   }
+  ],
+  "emperor_winter-03": [
+   {
+    "pick": "pix:238350",
+    "page": "https://pixabay.com/videos/id-238350/",
+    "duration": 9,
+    "tags": "iceberg, Greenland, fjord, glacier, ice, Arctic, mountain, snow, sea, water, seascape, landscape, nature, polar, winter, cold, sunlight, golden-hour, calm-water, wilderness"
+   }
+  ],
+  "emperor_winter-04": [],
+  "emperor_winter-05": [],
+  "emperor_winter-06": [],
+  "suspects-01": [],
+  "suspect_norway-01": [
+   {
+    "pick": "pix:277824",
+    "page": "https://pixabay.com/videos/id-277824/",
+    "duration": 7,
+    "tags": "Norway, Lofoten, mountain, fjord, landscape, aerial view, drone, panorama, nature, travel, water, snow, rock, island, Scandinavia, wilderness, sunset, greenery, coastline, plateau, valley"
+   },
+   {
+    "pick": "pix:102481",
+    "page": "https://pixabay.com/videos/id-102481/",
+    "duration": 44,
+    "tags": "Norway, Lofoten, aerial, drone, winter, snow, mountain, fjord, coastline, island, sea, shoreline, landscape, wilderness, Arctic, water, rocky, scenic, travel, bird's-eye-view, aerial-view"
+   },
+   {
+    "pick": "pix:102352",
+    "page": "https://pixabay.com/videos/id-102352/",
+    "duration": 25,
+    "tags": "Norway, Lofoten, aerial, drone, landscape, fjord, island, archipelago, mountain, snow, winter, sea, coastline, turquoise-water, scenic, nature, travel, cloud, rocky-islet, bird's-eye-view"
+   }
+  ],
+  "suspect_norway-05": [
+   {
+    "pick": "pix:361729",
+    "page": "https://pixabay.com/videos/id-361729/",
+    "duration": 37,
+    "tags": "cliffs, nature, sea, ocean, beach, coast, bay, water, England, landscape, shoreline, waves, aerial, drone, blue, green, rocky, scenic, travel, tourism"
+   },
+   {
+    "pick": "pix:19368",
+    "page": "https://pixabay.com/videos/id-19368/",
+    "duration": 46,
+    "tags": "wave, lighthouse, ocean, coast, blue, landscape, aerial, sea, rocky, shore, turbulent, water, white, foam, nature, scenic, view, cliff, top, aqua"
+   },
+   {
+    "pick": "pix:1917",
+    "page": "https://pixabay.com/videos/id-1917/",
+    "duration": 22,
+    "tags": "lighthouse, ocean, coast, cliff, rocky-shore, island, aerial-view, drone-shot, sunset, cloud, sunbeam, reflection, horizon, headland, seascape, coastal-landscape, beacon, lighthouse-building, golden-hour, sunlight"
+   }
+  ],
+  "suspect_norway-07": [
+   {
+    "pick": "pix:36084",
+    "page": "https://pixabay.com/videos/id-36084/",
+    "duration": 30,
+    "tags": "Tromso, Norway, Winter, Snow, Mountain, Fjord, City, Arctic, Twilight, Aerial view, Panorama, Coast, Water, City lights, Bridge, Harbor, Landscape, Winter landscape, Scandinavia, Europe, Travel, Twilight light"
+   },
+   {
+    "pick": "pix:36085",
+    "page": "https://pixabay.com/videos/id-36085/",
+    "duration": 35,
+    "tags": "Tromsø, Norway, aerial, drone, city, fjord, mountain, snow, winter, landscape, Arctic, coast, harbor, evening, blue-hour, dusk, illumination, summit, panorama, Scandinavia"
+   },
+   {
+    "pick": "pix:295647",
+    "page": "https://pixabay.com/videos/id-295647/",
+    "duration": 79,
+    "tags": "North Cape, Norway, sea, cliff, cape, coastline, aerial view, drone, rocky coast, arctic, Scandinavia, landscape, coastal landscape, plateau, treeless tundra, snow patch, cloudy, travel, nature, visitor center"
+   }
+  ],
+  "suspect_zoo-02": [
+   {
+    "pick": "pix:30474",
+    "page": "https://pixabay.com/videos/id-30474/",
+    "duration": 30,
+    "tags": "penguin, zoo, aquarium, exhibit, enclosure, habitat, pool, water, rock, rocky-shore, bird, wildlife, animal, visitor, silhouette, audience, smartphone, filming, watching, colony"
+   },
+   {
+    "pick": "pix:379722",
+    "page": "https://pixabay.com/videos/id-379722/",
+    "duration": 5,
+    "tags": "penguin, Cape penguin, zoo, animal, wildlife, bird, nature, seabird, endangered, aquatic, Mulhouse, Africa, exhibit, flightless, birdwatching, conservation, habitat, cute, waddle, IUCN"
+   },
+   {
+    "pick": "pix:4105",
+    "page": "https://pixabay.com/videos/id-4105/",
+    "duration": 31,
+    "tags": "penguin, Humboldt penguin, zoo, captive, bird, seabird, aquatic bird, waddle, walking, flipper, shallow water, pool, rock, enclosure, wildlife, animal, group, black, white, water"
+   }
+  ],
+  "suspect_zoo-03": [
+   {
+    "pick": "pix:178335",
+    "page": "https://pixabay.com/videos/id-178335/",
+    "duration": 19,
+    "tags": "penguin, African penguin, bird, wildlife, beach, sandy beach, coastline, ocean, sea, wave, boulder, granite rock, shoreline, walking, reflection, coastal vegetation, nature, landscape, golden hour, golden light, coastal landscape"
+   },
+   {
+    "pick": "pix:180676",
+    "page": "https://pixabay.com/videos/id-180676/",
+    "duration": 13,
+    "tags": "penguin, African penguin, beach, shoreline, sand, ocean, wildlife, nature, seabird, bird, group, waddle, walking, sunset, golden hour, sunlight, shadow, coastal, wild animal, warm light"
+   },
+   {
+    "pick": "pix:81463",
+    "page": "https://pixabay.com/videos/id-81463/",
+    "duration": 8,
+    "tags": "penguin, African penguin, bird, wildlife, animal, colony, rock, rocky shore, coast, seabird, nature, wilderness, black-and-white, standing, resting, habitat, marine, fauna, shoreline, group"
+   }
+  ],
+  "suspect_belgica-01": [
+   {
+    "pick": "pix:32232",
+    "page": "https://pixabay.com/videos/id-32232/",
+    "duration": 53,
+    "tags": "ocean, waves, ship, travel, water, sea, foam, boat, speed, nature, sailing, journey"
+   },
+   {
+    "pick": "pix:116105",
+    "page": "https://pixabay.com/videos/id-116105/",
+    "duration": 26,
+    "tags": "cargo ship, ship, harbor, seaport, water, sunset, evening, sailing, wake, maritime, freight, transport, horizon, cloud, sky, reflection, bow, deck, industrial, golden hour"
+   },
+   {
+    "pick": "pix:32941",
+    "page": "https://pixabay.com/videos/id-32941/",
+    "duration": 20,
+    "tags": "boats, docks, water, pier, sailing, nautical, jetty, sea, nature, harbor, landscape, calm, maritime, ocean, ship, sky, industry, cargo, shipping"
+   }
+  ],
+  "suspect_belgica-03": [
+   {
+    "pick": "pix:221548",
+    "page": "https://pixabay.com/videos/id-221548/",
+    "duration": 20,
+    "tags": "American flag, United States, flag, waving in the wind, wind, harbor, sailboat, sailing ship, mast, rigging, pier, dock piling, coast, coastal water, water surface, blue sky, horizon, coastal landscape, sunny, daylight"
+   },
+   {
+    "pick": "pix:43469",
+    "page": "https://pixabay.com/videos/id-43469/",
+    "duration": 5,
+    "tags": "river, cloudy-sky, sunset, reflection, cityscape, skyline, waterfront, harbor, industrial, urban, dusk, overcast, cloudscape, water, navigation-marker, silhouette, Antwerp, Belgium, Scheldt, travel, riverside, no-people"
+   },
+   {
+    "pick": "pix:137574",
+    "page": "https://pixabay.com/videos/id-137574/",
+    "duration": 9,
+    "tags": "South Africa, Cape Town, Boulders Beach, African penguin, penguin, colony, beach, coastline, ocean, sea, wave, rock, sand, wildlife, nature, landscape, travel, tourism, sunny, panorama"
+   }
+  ],
+  "suspect_belgica-04": [
+   {
+    "pick": "pix:3344",
+    "page": "https://pixabay.com/videos/id-3344/",
+    "duration": 22,
+    "tags": "seal, ice floe, sea ice, Arctic, marine mammal, wildlife, ocean, water, floating, resting, swimming, group, cold, polar, nature, animal, habitat, blue ice, gray water, reflection"
+   },
+   {
+    "pick": "pix:335742",
+    "page": "https://pixabay.com/videos/id-335742/",
+    "duration": 14,
+    "tags": "Tallinn, Estonia, winter, snow, aerial, drone, cityscape, architecture, apartment, building, residential, neighborhood, coastline, sea, ice, frozen, road, cloud, urban, house"
+   }
+  ],
+  "belgica_ship-03": [
+   {
+    "pick": "pix:58397",
+    "page": "https://pixabay.com/videos/id-58397/",
+    "duration": 16,
+    "tags": "boat, ship, marine, nautical, boating, water, sailing, ocean, sailboat, sea, sky, california, travel"
+   }
+  ],
+  "belgica_ship-05": [],
+  "trapped-01": [
+   {
+    "pick": "pix:47614",
+    "page": "https://pixabay.com/videos/id-47614/",
+    "duration": 23,
+    "tags": "glacier, lagoon, Iceland, iceberg, Jökulsárlón, Vatnajökull, aerial, drone, mountain, snow, ice, water, turquoise, landscape, nature, cold, frozen, lake, floating, travel, wilderness"
+   },
+   {
+    "pick": "pix:47615",
+    "page": "https://pixabay.com/videos/id-47615/",
+    "duration": 17,
+    "tags": "glacier lagoon, iceberg, glacier, Iceland, Jokulsarlon, Vatnajokull, landscape, ice, water, mountain, lake, aerial, drone, cold, frozen, blue, cloudy, reflection, nature, wilderness"
+   },
+   {
+    "pick": "pix:329286",
+    "page": "https://pixabay.com/videos/id-329286/",
+    "duration": 14,
+    "tags": "glacier, ice, landscape, mountains, reflection, cold, arctic, nature, iceberg, frozen, lake, wilderness, blue, snow, outdoors, environment, winter, majestic, tranquil, remote"
+   }
+  ],
+  "trapped-02": [
+   {
+    "pick": "pix:90875",
+    "page": "https://pixabay.com/videos/id-90875/",
+    "duration": 30,
+    "tags": "aurora borealis, northern lights, sky, night sky, star, cloud, green, turquoise, glow, celestial, atmosphere, nature, polar, Arctic, geomagnetic storm, light display, horizon, night, time-lapse, dancing light"
+   },
+   {
+    "pick": "pix:213423",
+    "page": "https://pixabay.com/videos/id-213423/",
+    "duration": 9,
+    "tags": "aurora borealis, northern lights, night sky, star, green, cloud, Arctic, polar, nature, landscape, celestial, atmosphere, geomagnetic storm, winter, night, sky, light, glow, motion, natural phenomenon, aurora curtain"
+   },
+   {
+    "pick": "pix:92858",
+    "page": "https://pixabay.com/videos/id-92858/",
+    "duration": 18,
+    "tags": "aurora borealis, northern lights, mountain, lake, reflection, snow, winter, night, landscape, sky, green, wilderness, nature, snow-covered, mountain range, water, scenic, polar, glow, tranquil"
+   }
+  ],
+  "trapped-04": [
+   {
+    "pick": "pix:166292",
+    "page": "https://pixabay.com/videos/id-166292/",
+    "duration": 31,
+    "tags": "aurora borealis, northern lights, polar light, night sky, star, mountain, mountain range, silhouette, green, sky, nature, landscape, glow, celestial, astronomy, wilderness, horizon, darkness, nightscape, light display, natural phenomenon"
+   },
+   {
+    "pick": "pix:292842",
+    "page": "https://pixabay.com/videos/id-292842/",
+    "duration": 32,
+    "tags": "aurora borealis, northern lights, aurora, night sky, star, starlight, green, blue, light curtain, sky glow, celestial, atmosphere, nature, tree silhouette, bare tree, forest, polar, time-lapse, natural phenomenon, nightscape"
+   },
+   {
+    "pick": "pix:390738",
+    "page": "https://pixabay.com/videos/id-390738/",
+    "duration": 10,
+    "tags": "aurora, northern lights, sky, nature, night, green, purple, phenomenon, landscape, trees, stars, dusk, atmosphere, polar, outdoor, snow, glow, colorful, scenic, celestial"
+   }
+  ],
+  "trapped-05": [],
+  "penguin_meat-01": [],
+  "penguin_meat-02": [],
+  "penguin_meat-03": [],
+  "penguin_meat-04": [],
+  "penguin_meat-05": [],
+  "escape-01": [],
+  "escape-02": [],
+  "escape-04": [],
+  "escape-05": [],
+  "homecoming-01": [],
+  "homecoming-02": [],
+  "homecoming-04": [],
+  "verdict-01": [
+   {
+    "pick": "pix:81698",
+    "page": "https://pixabay.com/videos/id-81698/",
+    "duration": 12,
+    "tags": "bear cub, brown bear, wildlife, mammal, animal, riverbank, water, grass, mud, sniffing, foraging, walking, nature, habitat, wilderness, outdoor, young animal, fur, close-up, conservation"
+   },
+   {
+    "pick": "pix:7141",
+    "page": "https://pixabay.com/videos/id-7141/",
+    "duration": 40,
+    "tags": "soap bubble, frozen bubble, freezing, ice crystal, winter, cold, frost, evergreen, conifer twig, macro, close-up, iridescent, translucent, nature, delicate, still life, ice, branch, pastel, outdoor"
+   },
+   {
+    "pick": "pix:385077",
+    "page": "https://pixabay.com/videos/id-385077/",
+    "duration": 12,
+    "tags": "glacier, landscape, ice, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icy, cloudy, overcast, wilderness, environment, cold, remote"
+   }
+  ],
+  "verdict-03": [
+   {
+    "pick": "pix:345020",
+    "page": "https://pixabay.com/videos/id-345020/",
+    "duration": 8,
+    "tags": "winter, snow, nature, ice, landscape, mountain, blizzard, cold, wilderness, rural, wind, snowstorm, outdoors, white, freezing, overcast, chill, weather, storm, serene"
+   },
+   {
+    "pick": "pix:199958",
+    "page": "https://pixabay.com/videos/id-199958/",
+    "duration": 23,
+    "tags": "mountain, Himalayas, snow, cliff, landscape, winter, frozen, ice, travel, scenic, nature, remote, rugged, sky, outdoor, wilderness, majestic, natural, rock, adventure"
+   },
+   {
+    "pick": "pix:15245",
+    "page": "https://pixabay.com/videos/id-15245/",
+    "duration": 23,
+    "tags": "winter, waterfall, ice, nature, water, river, snow, cold, landscape, natural, white, frost, blue, outdoor, freeze, cascade, quebec, bridge, forest, aerial"
+   }
+  ],
+  "verdict-04": [
+   {
+    "pick": "pix:7105",
+    "page": "https://pixabay.com/videos/id-7105/",
+    "duration": 16,
+    "tags": "frozen, bubble, ice, formation, winter, crystal, pattern, cold, sphere, double-bubble, backlight, outdoors, nature, frost, chilly, magic, enchanting, sparkling, transparent, snowflake"
+   },
+   {
+    "pick": "pix:234081",
+    "page": "https://pixabay.com/videos/id-234081/",
+    "duration": 18,
+    "tags": "glacier, crevasse, ice, blue-ice, aerial, drone, flyover, Iceland, mountain, valley, landscape, glacial-ridge, ice-field, meltwater, wilderness, geology, nature, rugged-terrain, summer, cloudy-sky"
+   },
+   {
+    "pick": "pix:348057",
+    "page": "https://pixabay.com/videos/id-348057/",
+    "duration": 22,
+    "tags": "geothermal, iceland, nature, steam, landscape, mountain, waterfall, snow, winter, cold, frozen, ice, cliffs, blue sky, river, mist, scenic, outdoors, tranquil, natural beauty"
+   }
+  ],
+  "verdict-05": [
+   {
+    "pick": "pix:154726",
+    "page": "https://pixabay.com/videos/id-154726/",
+    "duration": 8,
+    "tags": "waterfall, ice, water, melting, cold, spring, landscape, nature, snow, rock, freeze, cascade, flow, outdoors, white, temperature, cliff, scenic, natural, formation"
+   },
+   {
+    "pick": "pix:255498",
+    "page": "https://pixabay.com/videos/id-255498/",
+    "duration": 40,
+    "tags": "stream, ice formation, icicle, frost, winter, water, river, water current, rapids, flowing water, ice crystal, nature, cold, snow, rock, riverbank, close-up, motion, wilderness, silver"
+   },
+   {
+    "pick": "pix:328167",
+    "page": "https://pixabay.com/videos/id-328167/",
+    "duration": 12,
+    "tags": "moose, wildlife, nature, forest, snow, animals, outdoors, antlers, winter, cold, wilderness, natural, ice, woodland, fauna, forest, quiet, peaceful, serene, majestic"
+   }
+  ],
+  "verdict-06": [
+   {
+    "pick": "pix:7558",
+    "page": "https://pixabay.com/videos/id-7558/",
+    "duration": 32,
+    "tags": "soap bubble, freezing, frost, ice, cold, bubble film, sphere, translucent, macro, close-up, black background, darkness, rupture, burst, collapse, liquid, surface, experiment, studio lighting, studio video, droplet"
+   },
+   {
+    "pick": "pix:250738",
+    "page": "https://pixabay.com/videos/id-250738/",
+    "duration": 40,
+    "tags": "river, stream, water, ice, icicle, branch, winter, cold, current, rapid, flow, freshwater, nature, outdoors, close-up, sunlight, splash, thaw, frozen, turbulence"
+   },
+   {
+    "pick": "pix:255499",
+    "page": "https://pixabay.com/videos/id-255499/",
+    "duration": 41,
+    "tags": "frost, ice crystal, frozen branch, twig, water droplet, stream, flowing water, winter, cold, nature, close-up, macro, rippling water, reflection, frost-covered, ice, outdoors, brown, white, stillness, shallow depth of field"
+   }
+  ],
+  "finale-01": [],
+  "finale-03": [],
+  "finale-05": [],
+  "finale-06": [],
+  "finale-07": []
+ },
+ "shortage": [
+  "emperor_winter-03 ('penguins huddle'): only 1 unique clip(s) instead of 3",
+  "emperor_winter-04 ('penguin chick'): only 0 unique clip(s) instead of 3",
+  "emperor_winter-05 ('penguin colony snow'): only 0 unique clip(s) instead of 3",
+  "emperor_winter-06 ('blizzard antarctica'): only 0 unique clip(s) instead of 3",
+  "suspects-01 ('antarctica ice'): only 0 unique clip(s) instead of 3",
+  "suspect_belgica-04 ('river scheldt'): only 2 unique clip(s) instead of 3",
+  "belgica_ship-03 ('sailing ship ocean'): only 1 unique clip(s) instead of 3",
+  "belgica_ship-05 ('tall ship sea'): only 0 unique clip(s) instead of 3",
+  "trapped-05 ('antarctica pack ice'): only 0 unique clip(s) instead of 3",
+  "penguin_meat-01 ('penguins antarctica'): only 0 unique clip(s) instead of 3",
+  "penguin_meat-02 ('seal ice'): only 0 unique clip(s) instead of 3",
+  "penguin_meat-03 ('penguins snow'): only 0 unique clip(s) instead of 3",
+  "penguin_meat-04 ('sea ice'): only 0 unique clip(s) instead of 3",
+  "penguin_meat-05 ('penguins antarctica'): only 0 unique clip(s) instead of 3",
+  "escape-01 ('sea ice'): only 0 unique clip(s) instead of 3",
+  "escape-02 ('ice floes'): only 0 unique clip(s) instead of 3",
+  "escape-04 ('icebreaker ice'): only 0 unique clip(s) instead of 3",
+  "escape-05 ('sea ice'): only 0 unique clip(s) instead of 3",
+  "homecoming-01 ('antwerp port'): only 0 unique clip(s) instead of 3",
+  "homecoming-02 ('river scheldt'): only 0 unique clip(s) instead of 3",
+  "homecoming-04 ('old sailing ship'): only 0 unique clip(s) instead of 3",
+  "finale-01 ('emperor penguin'): only 0 unique clip(s) instead of 3",
+  "finale-03 ('antarctica sunset'): only 0 unique clip(s) instead of 3",
+  "finale-05 ('emperor penguin'): only 0 unique clip(s) instead of 3",
+  "finale-06 ('antarctica ice'): only 0 unique clip(s) instead of 3",
+  "finale-07 ('antarctica sunset'): only 0 unique clip(s) instead of 3"
+ ]
+}
