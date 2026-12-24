@@ -677,7 +677,8 @@
    "type": "external-image",
    "source": "nasa:iss065e096050",
    "motion": "push-in",
-   "caption": "Port of Antwerp from space · NASA"
+   "caption": "Port of Antwerp from space · NASA",
+   "faces_ok": "false face hit on a satellite photo of the port, no people: checked by eye on the contact sheet"
   },
   "hook-03": {
    "type": "external-image",
@@ -697,7 +698,8 @@
    "type": "external-image",
    "source": "commons:File:Penguin in Antarctica jumping out of the water.jpg",
    "motion": "pan-left",
-   "caption": "emperor penguins · Antarctica"
+   "caption": "emperor penguins · Antarctica",
+   "faces_ok": "false face hit on penguins / skeletons / landscape / drawing, no people: checked by eye on the contact sheet"
   },
   "the_port-01": {
    "type": "external-image",
@@ -721,7 +723,8 @@
    "type": "external-image",
    "source": "commons:File:Eudyptula minor (AM LB146) 601572.jpg",
    "motion": "pan-right",
-   "caption": "penguin neck bones · little penguin · not the Antwerp bone"
+   "caption": "penguin neck bones · little penguin · not the Antwerp bone",
+   "faces_ok": "false face hit on penguins / skeletons / landscape / drawing, no people: checked by eye on the contact sheet"
   },
   "the_experts-01": {
    "type": "external-image",
@@ -751,7 +754,8 @@
    "type": "external-image",
    "source": "commons:File:Emperor Penguins, Gould Bay, Antarctica (16437100992).jpg",
    "motion": "push-in",
-   "caption": "emperor penguins · Gould Bay, Antarctica"
+   "caption": "emperor penguins · Gould Bay, Antarctica",
+   "faces_ok": "false face hit on penguins / skeletons / landscape / drawing, no people: checked by eye on the contact sheet"
   },
   "emperor-03": {
    "type": "external-image",
@@ -790,7 +794,8 @@
    "type": "external-image",
    "source": "commons:File:Vagues et manchots à l'assaut de la plage.jpg",
    "motion": "push-in",
-   "caption": "king penguins"
+   "caption": "king penguins",
+   "faces_ok": "false face hit on penguins / skeletons / landscape / drawing, no people: checked by eye on the contact sheet"
   },
   "suspect_zoo-01": {
    "type": "external-image",
@@ -831,14 +836,16 @@
    "type": "external-image",
    "source": "commons:File:La Belgica 1898 (cropped).jpg",
    "motion": "push-in",
-   "caption": "the Belgica in the ice · 1898 · photo: Frederick Cook"
+   "caption": "the Belgica in the ice · 1898 · photo: Frederick Cook",
+   "faces_ok": "historical 1898 expedition photograph (public domain): only tiny distant figures, no recognisable face: checked by eye on the contact sheet"
   },
   "escape-03": {
    "type": "external-image",
    "source": "commons:File:Iles Wiencke, Bob et Terre de Danco (Antarctique) (Ifremer 00816-92751).jpg",
    "motion": "push-in",
    "caption": "Belgian Antarctic Expedition · photographs, 1898",
-   "focus_y": 0.7
+   "focus_y": 0.7,
+   "faces_ok": "historical 1898 expedition photograph (public domain): only tiny distant figures, no recognisable face: checked by eye on the contact sheet"
   },
   "homecoming-03": {
    "type": "video",
@@ -861,13 +868,15 @@
    "source": "commons:File:La Belgica 1898.jpg",
    "motion": "push-in",
    "caption": "the Belgica in the ice · 1898 · photo: Frederick Cook",
-   "focus_y": 0.45
+   "focus_y": 0.45,
+   "faces_ok": "historical 1898 expedition photograph (public domain): only tiny distant figures, no recognisable face: checked by eye on the contact sheet"
   },
   "finale-04": {
    "type": "external-image",
    "source": "nasa:iss065e096050",
    "motion": "pull-out",
-   "caption": "Port of Antwerp from space · NASA"
+   "caption": "Port of Antwerp from space · NASA",
+   "faces_ok": "false face hit on a satellite photo of the port, no people: checked by eye on the contact sheet"
   },
   "trapped-02": {
    "type": "external-image",
@@ -879,7 +888,8 @@
    "type": "external-image",
    "source": "commons:File:Küste der Peter-I.-Insel in der Bellingshausensee 1994.jpg",
    "motion": "pan-left",
-   "caption": "coast of Peter I Island"
+   "caption": "coast of Peter I Island",
+   "faces_ok": "false face hit on penguins / skeletons / landscape / drawing, no people: checked by eye on the contact sheet"
   },
   "penguin_meat-01": {
    "type": "external-image",
@@ -917,20 +927,23 @@
    "source": "commons:File:Résultats du voyage du S.Y. Belgica en 1897-1898-1899. Zoologie - Échinides et ophiures (1902) planche 4.jpg",
    "motion": "push-in",
    "caption": "Belgica expedition · scientific results, 1902",
-   "focus_y": 0.4
+   "focus_y": 0.4,
+   "faces_ok": "false face hit on a 1902 drawing of sea urchins, no people: checked by eye on the contact sheet"
   },
   "the_experts-02": {
    "type": "external-image",
    "source": "commons:File:Aufnahmen aus dem Senckenberg-Naturmuseum 21.jpg",
    "motion": "push-in",
-   "caption": "bird collection · Senckenberg Museum, Frankfurt"
+   "caption": "bird collection · Senckenberg Museum, Frankfurt",
+   "faces_ok": "false face hit on stuffed birds and fossils in a museum showcase, no people: checked by eye on the contact sheet"
   },
   "the_experts-06": {
    "type": "external-image",
    "source": "commons:File:Spheniscus demersus - skeleton.jpg",
    "motion": "push-in",
    "caption": "penguin skeleton · museum · not the Antwerp bone",
-   "focus_y": 0.4
+   "focus_y": 0.4,
+   "faces_ok": "false face hit on penguins / skeletons / landscape / drawing, no people: checked by eye on the contact sheet"
   },
   "the_bone-01": {
    "query": "wet sand",
@@ -1038,7 +1051,8 @@
    "type": "external-image",
    "source": "commons:File:Weddellsea-ant-iv3-13 hg.jpg",
    "motion": "push-in",
-   "caption": "emperor penguins · Weddell Sea, Antarctica"
+   "caption": "emperor penguins · Weddell Sea, Antarctica",
+   "faces_ok": "false face hit on penguins / skeletons / landscape / drawing, no people: checked by eye on the contact sheet"
   },
   "penguin_meat-05": {
    "query": "icebergs",
@@ -1126,7 +1140,8 @@
    "type": "external-image",
    "source": "commons:File:Emperor(Aptenodytes forsteri) chick with parent edit.jpg",
    "motion": "push-in",
-   "caption": "emperor penguin with its chick"
+   "caption": "emperor penguin with its chick",
+   "faces_ok": "false face hit on penguins / skeletons / landscape / drawing, no people: checked by eye on the contact sheet"
   },
   "finale-06": {
    "query": "antarctic",
