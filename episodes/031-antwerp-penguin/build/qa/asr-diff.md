@@ -1,6 +1,6 @@
 # ASR check: what the recogniser heard vs narration.txt
 
-Audio `out/narration.wav`, faster-whisper `medium`, en. 1390 words compared (numbers and punctuation ignored); **38 differences** to listen to, 8 of them in names / stress-marked words / homographs.
+Audio `out/narration.wav`, faster-whisper `medium`, en. 1390 words compared (numbers and punctuation ignored); **38 differences** to listen to, 9 of them in names / stress-marked words / homographs.
 
 Recognition shows wrong words and mangled names, **not stress**: рóга / рогá look the same in text. A difference is a place to LISTEN to, not always an error (Whisper also mishears).
 
@@ -9,10 +9,11 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | time | expected | heard | flags | sentence |
 |---|---|---|---|---|
 | 0:47 | Scheldt | skelte | name | Antwerp is a big port city on the river Scheldt. And for fossil hunters, its harbor is … |
+| 1:29 | Klaus | claus | name | In the spring of two thousand eight, a German amateur collector, Klaus Weiss, got hold … |
 | 1:55 | Mayr | mayer | name | Gerald Mayr, from the Senckenberg Research Institute and Natural History Museum in Fran… |
 | 1:56 | Senckenberg | sinkenberg | name | Gerald Mayr, from the Senckenberg Research Institute and Natural History Museum in Fran… |
 | 3:58 | R st | rost | name | In nineteen thirty-six, nine king penguins arrived in Norway on a ship from the far sou… |
-| 4:00 | Gjesv r | jesfjord | name | In nineteen thirty-six, nine king penguins arrived in Norway on a ship from the far sou… |
+| 4:00 | at Gjesv r | jesphere | name | In nineteen thirty-six, nine king penguins arrived in Norway on a ship from the far sou… |
 | 5:12 | Adrien | adrian | name | The Belgica had been built in Norway as a whaling ship, called Patria. In eighteen nine… |
 | 5:13 | Gerlache | guerlache | name | The Belgica had been built in Norway as a whaling ship, called Patria. In eighteen nine… |
 | 5:36 | Belgica | belgicas | name | The Belgica sailed south, past Madeira, Rio de Janeiro and Montevideo, through the Stra… |
@@ -24,12 +25,11 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 0:00 | two thousand eight | — |  | In two thousand eight, in the port of Antwerp, in Belgium, machines were pulling mud an… |
 | 1:15 | ten | — |  | Shells. Bones of ancient whales. Teeth of extinct sharks. Someone even found a megalodo… |
 | 1:25 | two thousand eight | — |  | In the spring of two thousand eight, a German amateur collector, Klaus Weiss, got hold … |
+| 1:43 | sand | — |  | At first, people assumed it was very old, like so many other things that come out of th… |
 | 2:15 | vertebra | vertebrae |  | Then they found the match. This was the fifth neck vertebra of an emperor penguin. |
-| 2:35 | eighteen | — |  | The emperor penguin is the largest of all eighteen living penguin species. It stands ab… |
 | 2:38 | one hundred and twenty | — |  | The emperor penguin is the largest of all eighteen living penguin species. It stands ab… |
 | 2:41 | forty | — |  | The emperor penguin is the largest of all eighteen living penguin species. It stands ab… |
 | 2:48 | five hundred and sixty-four sixty-four | — |  | It is an incredible diver. The deepest dive ever recorded for any bird is five hundred … |
-| 3:08 | sea | — |  | The female lays a single egg, and goes to the sea to feed. The male keeps the egg on hi… |
 | 3:11 | sixty-five sixty-five | — |  | The female lays a single egg, and goes to the sea to feed. The male keeps the egg on hi… |
 | 3:12 | seventy-five seventy-five | — |  | The female lays a single egg, and goes to the sea to feed. The male keeps the egg on hi… |
 | 3:18 | fifty | — |  | The temperature can fall to minus fifty degrees, and the wind can reach two hundred kil… |

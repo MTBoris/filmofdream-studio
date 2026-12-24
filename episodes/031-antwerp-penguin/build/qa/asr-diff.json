@@ -228,7 +228,7 @@
   "german",
   "amateur",
   "collector",
-  "klaus",
+  "claus",
   "weiss",
   "got",
   "hold",
@@ -274,7 +274,6 @@
   "out",
   "of",
   "the",
-  "sand",
   "of",
   "antwerp",
   "maybe",
@@ -417,7 +416,7 @@
   "largest",
   "of",
   "all",
-  "18",
+  "eighteen",
   "living",
   "penguin",
   "species",
@@ -499,6 +498,7 @@
   "goes",
   "to",
   "the",
+  "sea",
   "to",
   "feed",
   "the",
@@ -635,8 +635,7 @@
   "lofoten",
   "islands",
   "and",
-  "at",
-  "jesfjord",
+  "jesphere",
   "in",
   "finnmark",
   "the",
@@ -1397,7 +1396,27 @@
    "minor": false
   },
   {
-   "t": 115.8,
+   "t": 89.0,
+   "op": "replace",
+   "expected": "Klaus",
+   "heard": "claus",
+   "line": "In the spring of two thousand eight, a German amateur collector, Klaus Weiss, got hold of a bone that came out of the harbor during dredging.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
+   "t": 103.2,
+   "op": "delete",
+   "expected": "sand",
+   "heard": "",
+   "line": "At first, people assumed it was very old, like so many other things that come out of the sand of Antwerp. Maybe a fossil.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 115.9,
    "op": "replace",
    "expected": "Mayr",
    "heard": "mayer",
@@ -1428,15 +1447,6 @@
    "minor": false
   },
   {
-   "t": 155.1,
-   "op": "delete",
-   "expected": "eighteen",
-   "heard": "",
-   "line": "The emperor penguin is the largest of all eighteen living penguin species. It stands about one hundred and twenty centimeters tall, and it can weigh around forty kilograms.",
-   "flags": [],
-   "minor": false
-  },
-  {
    "t": 158.2,
    "op": "delete",
    "expected": "one hundred and twenty",
@@ -1460,15 +1470,6 @@
    "expected": "five hundred and sixty-four sixty-four",
    "heard": "",
    "line": "It is an incredible diver. The deepest dive ever recorded for any bird is five hundred and sixty-four meters, by an emperor penguin.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 188.9,
-   "op": "delete",
-   "expected": "sea",
-   "heard": "",
-   "line": "The female lays a single egg, and goes to the sea to feed. The male keeps the egg on his feet for sixty-five to seventy-five days, until it hatches.",
    "flags": [],
    "minor": false
   },
@@ -1509,7 +1510,7 @@
    "minor": false
   },
   {
-   "t": 229.4,
+   "t": 229.5,
    "op": "delete",
    "expected": "nineteen thirty-six thirty-six",
    "heard": "",
@@ -1529,10 +1530,10 @@
    "minor": false
   },
   {
-   "t": 240.7,
+   "t": 240.5,
    "op": "replace",
-   "expected": "Gjesv r",
-   "heard": "jesfjord",
+   "expected": "at Gjesv r",
+   "heard": "jesphere",
    "line": "In nineteen thirty-six, nine king penguins arrived in Norway on a ship from the far south. They were released on islands in the north of the country, at Røst in the Lofoten Islands, and at Gjesvær in Finnmark.",
    "flags": [
     "name"
@@ -1576,7 +1577,7 @@
    "minor": false
   },
   {
-   "t": 312.8,
+   "t": 312.7,
    "op": "replace",
    "expected": "Adrien",
    "heard": "adrian",
