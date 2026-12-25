@@ -234,13 +234,12 @@
   },
   {
    "id": "the_fight-01",
-   "type": "stock",
-   "query": "hooded crow",
-   "queries": [
-    "hooded crow pair",
-    "crow snow"
-   ],
+   "type": "external-image",
+   "motion": "push-in",
    "dur": 5.81,
+   "source": "commons:File:Hooded crow (Corvus cornix) at Gulf of Trieste.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "hooded crow · Corvus cornix",
    "overlay": {
     "template": "lower-third",
     "cue": "The first crow pointed its bill down",
@@ -252,11 +251,11 @@
     "start": 69.91,
     "end": 75.68
    },
-   "pick": 208239,
    "scene": "the_fight",
    "n": 0,
    "start": 69.87,
-   "end": 75.68
+   "end": 75.68,
+   "asset_id": "commons-hooded-crow-corvus-cornix-at-gulf-of-trieste"
   },
   {
    "id": "the_fight-02",
@@ -416,18 +415,17 @@
   },
   {
    "id": "the_study-02",
-   "type": "stock",
-   "query": "flock of birds",
-   "queries": [
-    "birds flock sky",
-    "starlings"
-   ],
+   "type": "external-image",
+   "motion": "push-in",
    "dur": 6.34,
-   "pick": 8623,
+   "source": "commons:File:Representatives of 32 Neoaves families - journal.pone.0054848.g001.png",
+   "faces_ok": "false face hit on bird drawings, no people: checked by eye on the contact sheet",
+   "caption": "birds from 32 families · McCormack et al., PLoS ONE 2013",
    "scene": "the_study",
    "n": 1,
    "start": 132.91,
-   "end": 139.25
+   "end": 139.25,
+   "asset_id": "commons-representatives-of-32-neoaves-families-journal-pone-0054848-"
   },
   {
    "id": "the_study-03",
@@ -575,6 +573,7 @@
    "motion": "push-in",
    "dur": 5.98,
    "source": "commons:File:Ciconia ciconia nest in Rust, Burgenland, Austria, 20220424 1631 4798.jpg",
+   "focus_y": 0.2,
    "caption": "white storks on the nest · Rust, Austria",
    "scene": "stork",
    "n": 0,
@@ -628,14 +627,14 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 5.98,
-   "source": "commons:File:Zentbechhofen Störche Nest-20200319-RM-151747.jpg",
+   "source": "commons:File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1725 5407.jpg",
    "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
-   "caption": "white storks on the nest · spring",
+   "caption": "white storks on the nest · Rust, Austria",
    "scene": "stork",
    "n": 3,
    "start": 192.8,
    "end": 198.78,
-   "asset_id": "commons-zentbechhofen-st-rche-nest-20200319-rm-151747"
+   "asset_id": "commons-ciconia-ciconia-nest-rust-burgenland-austria-20220425-1725-5"
   },
   {
    "id": "stork-05",
@@ -693,6 +692,7 @@
    "motion": "push-in",
    "dur": 5.99,
    "source": "commons:File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1722 5396.jpg",
+   "focus_y": 0.2,
    "caption": "white stork · Rust, Austria",
    "scene": "stork",
    "n": 7,
@@ -787,12 +787,12 @@
     "owls",
     "owl bird"
    ],
-   "dur": 6.35,
+   "dur": 5.43,
    "pick": 204010,
    "scene": "owls",
    "n": 0,
    "start": 248.46,
-   "end": 254.81
+   "end": 253.89
   },
   {
    "id": "owls-02",
@@ -802,56 +802,56 @@
     "owl closeup",
     "owl face"
    ],
-   "dur": 6.35,
-   "overlay": {
-    "template": "lower-third",
-    "cue": "A great horned owl that feels threatened",
-    "data": {
-     "text": "great horned owl",
-     "sub": "Bubo virginianus",
-     "km_label": "km"
-    },
-    "start": 257.944,
-    "end": 261.16
-   },
+   "dur": 5.43,
    "pick": 381036,
    "scene": "owls",
    "n": 1,
-   "start": 254.81,
-   "end": 261.16
+   "start": 253.89,
+   "end": 259.32
   },
   {
    "id": "owls-03",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 6.35,
+   "dur": 7.26,
    "source": "commons:File:Great Horned Owl with sleeping owlets (51999289905).jpg",
    "caption": "great horned owl · Bubo virginianus",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "snaps its beak, with a sharp clacking sound",
+    "data": {
+     "text": "great horned owl",
+     "sub": "Bubo virginianus",
+     "km_label": "km"
+    },
+    "start": 259.918,
+    "end": 266.58
+   },
    "scene": "owls",
    "n": 2,
-   "start": 261.16,
-   "end": 267.51,
+   "start": 259.32,
+   "end": 266.58,
    "asset_id": "commons-great-horned-owl-with-sleeping-owlets-51999289905"
   },
   {
    "id": "owls-04",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 6.35,
+   "dur": 7.26,
    "source": "commons:File:Great Horned Owlets (41437064424).jpg",
    "caption": "great horned owlets with a parent · USFWS",
    "scene": "owls",
    "n": 3,
-   "start": 267.51,
-   "end": 273.86,
+   "start": 266.58,
+   "end": 273.84,
    "asset_id": "commons-great-horned-owlets-41437064424"
   },
   {
    "id": "owls-05",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 7.25,
-   "source": "commons:File:Tawny frogmouth owl (Podargus strigoides) 01.jpg",
+   "dur": 7.26,
+   "source": "commons:File:A Tawny frogmouth, Podargus strigoides.jpg",
    "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
    "caption": "tawny frogmouth · Podargus strigoides",
    "overlay": {
@@ -863,13 +863,13 @@
      "km_label": "km"
     },
     "start": 274.441,
-    "end": 281.11
+    "end": 281.1
    },
    "scene": "owls",
    "n": 4,
-   "start": 273.86,
-   "end": 281.11,
-   "asset_id": "commons-tawny-frogmouth-owl-podargus-strigoides-01"
+   "start": 273.84,
+   "end": 281.1,
+   "asset_id": "commons-a-tawny-frogmouth-podargus-strigoides"
   },
   {
    "id": "owls-06",
@@ -879,11 +879,11 @@
     "frogmouth",
     "frogmouth bird"
    ],
-   "dur": 7.24,
+   "dur": 7.25,
    "pick": 52003,
    "scene": "owls",
    "n": 5,
-   "start": 281.11,
+   "start": 281.1,
    "end": 288.35
   },
   {
@@ -1004,13 +1004,14 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.76,
-   "source": "commons:File:USFWS Wisdom on 25Dec15 (23418300434).jpg",
-   "caption": "Wisdom (front) · Midway Atoll · USFWS",
+   "source": "commons:File:PMNM - Wisdom And New 2017 Chick (33181525601).jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "Wisdom with her chick · 2017 · NOAA",
    "scene": "albatross",
    "n": 6,
    "start": 327.73,
    "end": 334.49,
-   "asset_id": "commons-usfws-wisdom-on-25dec15-23418300434"
+   "asset_id": "commons-pmnm-wisdom-and-new-2017-chick-33181525601"
   },
   {
    "id": "sparrow-01",
@@ -1018,6 +1019,7 @@
    "motion": "push-in",
    "dur": 6.31,
    "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7822-topaz-denoiseraw.jpg",
+   "focus_y": 0.25,
    "caption": "Java sparrow · Lonchura oryzivora",
    "overlay": {
     "template": "lower-third",
@@ -1043,6 +1045,7 @@
    "dur": 6.31,
    "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7835-topaz-denoiseraw.jpg",
    "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.25,
    "caption": "Java sparrow",
    "scene": "sparrow",
    "n": 1,
@@ -1052,13 +1055,13 @@
   },
   {
    "id": "sparrow-03",
-   "type": "stock",
-   "query": "finch singing",
-   "queries": [
-    "songbird singing",
-    "bird singing"
-   ],
+   "type": "external-image",
+   "motion": "push-in",
    "dur": 7.41,
+   "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7782-topaz-denoiseraw.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.25,
+   "caption": "Java sparrow",
    "overlay": {
     "template": "ocean-fact",
     "cue": "More than half of all their songs",
@@ -1072,11 +1075,11 @@
     "start": 347.711,
     "end": 354.52
    },
-   "pick": 29362,
    "scene": "sparrow",
    "n": 2,
    "start": 347.11,
-   "end": 354.52
+   "end": 354.52,
+   "asset_id": "commons-java-sparrow-condo-in-kihei-7-10-24-dsc-7782-topaz-denoisera"
   },
   {
    "id": "sparrow-04",
@@ -1097,6 +1100,7 @@
    "motion": "push-in",
    "dur": 7.42,
    "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7841-topaz-denoiseraw.jpg",
+   "focus_y": 0.25,
    "caption": "Java sparrow",
    "scene": "sparrow",
    "n": 4,
@@ -1412,7 +1416,7 @@
     "flock birds"
    ],
    "dur": 5.66,
-   "pick": 184151,
+   "pick": 12793,
    "scene": "evolution",
    "n": 2,
    "start": 448.4,
@@ -1483,6 +1487,7 @@
    "dur": 6.83,
    "source": "commons:File:Balaeniceps rex - Weltvogelpark Walsrode 2010-09-18.jpg",
    "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.15,
    "caption": "shoebill",
    "scene": "finale",
    "n": 1,
@@ -1495,13 +1500,14 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.84,
-   "source": "commons:File:A Tawny frogmouth, Podargus strigoides.jpg",
+   "source": "commons:File:Tawny Frogmouth 1.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
    "caption": "tawny frogmouth",
    "scene": "finale",
    "n": 2,
    "start": 479.04,
    "end": 485.88,
-   "asset_id": "commons-a-tawny-frogmouth-podargus-strigoides"
+   "asset_id": "commons-tawny-frogmouth-1"
   },
   {
    "id": "finale-04",
@@ -1539,6 +1545,7 @@
    "dur": 6.84,
    "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7839-topaz-denoiseraw.jpg",
    "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.25,
    "caption": "Java sparrow",
    "scene": "finale",
    "n": 5,
@@ -1566,13 +1573,14 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.85,
-   "source": "commons:File:Ciconia ciconia - Heidelberg.jpg",
-   "caption": "white stork",
+   "source": "commons:File:White stork (Ciconia ciconia) in flight with transmitter.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "white stork in flight",
    "scene": "finale",
    "n": 7,
    "start": 513.21,
    "end": 520.06,
-   "asset_id": "commons-ciconia-ciconia-heidelberg"
+   "asset_id": "commons-white-stork-ciconia-ciconia-in-flight-with-transmitter"
   }
  ],
  "assets": {}
