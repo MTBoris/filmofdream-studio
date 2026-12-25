@@ -433,13 +433,11 @@
    "shots": [
     {
      "id": "stork-01",
-     "type": "stock",
-     "query": "stork chick nest",
-     "queries": [
-      "storks chicks",
-      "stork nest chicks"
-     ],
-     "dur": 5.98
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.98,
+     "source": "commons:File:Ciconia ciconia nest in Rust, Burgenland, Austria, 20220424 1631 4798.jpg",
+     "caption": "white storks on the nest · Rust, Austria"
     },
     {
      "id": "stork-02",
@@ -462,22 +460,20 @@
     {
      "id": "stork-03",
      "type": "stock",
-     "query": "stork clapping",
+     "query": "stork",
      "queries": [
-      "stork clattering beak",
-      "stork beak open"
+      "white stork",
+      "storks"
      ],
      "dur": 5.98
     },
     {
      "id": "stork-04",
-     "type": "stock",
-     "query": "storks nest spring",
-     "queries": [
-      "stork pair",
-      "storks couple"
-     ],
-     "dur": 5.98
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.98,
+     "source": "commons:File:Zentbechhofen Störche Nest-20200319-RM-151747.jpg",
+     "caption": "white storks on the nest · spring"
     },
     {
      "id": "stork-05",
@@ -498,10 +494,10 @@
     {
      "id": "stork-06",
      "type": "stock",
-     "query": "stork wings",
+     "query": "stork nest",
      "queries": [
-      "stork landing nest",
-      "stork landing"
+      "white stork nest",
+      "nest stork"
      ],
      "dur": 5.98
     },
@@ -515,13 +511,11 @@
     },
     {
      "id": "stork-08",
-     "type": "stock",
-     "query": "stork colony",
-     "queries": [
-      "many storks",
-      "storks group"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1722 5396.jpg",
+     "caption": "white stork · Rust, Austria"
     }
    ]
   },
@@ -576,13 +570,11 @@
     },
     {
      "id": "shoebill-04",
-     "type": "stock",
-     "query": "shoebill",
-     "queries": [
-      "shoebill stork",
-      "papyrus swamp"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Schuhschnabel Weltvogelpark Walsrode 2014.jpg",
+     "caption": "shoebill"
     }
    ]
   },
@@ -593,10 +585,10 @@
     {
      "id": "owls-01",
      "type": "stock",
-     "query": "great horned owl",
+     "query": "owl",
      "queries": [
-      "horned owl",
-      "eagle owl"
+      "owls",
+      "owl bird"
      ],
      "dur": 6.35
     },
@@ -629,10 +621,10 @@
     {
      "id": "owls-04",
      "type": "stock",
-     "query": "owl night",
+     "query": "owl wildlife",
      "queries": [
-      "owl dark",
-      "owl moon"
+      "owl perch",
+      "owl animal"
      ],
      "dur": 6.35
     },
@@ -933,10 +925,10 @@
     {
      "id": "why_reasons-02",
      "type": "stock",
-     "query": "crows",
+     "query": "crow bird",
      "queries": [
-      "crows flock",
-      "rooks"
+      "corvid",
+      "crow flying"
      ],
      "dur": 5.19,
      "overlay": {
@@ -952,10 +944,10 @@
     {
      "id": "why_reasons-03",
      "type": "stock",
-     "query": "stork feeding chicks",
+     "query": "bird nest chicks",
      "queries": [
-      "stork chicks",
-      "storks nest chicks"
+      "nest chicks",
+      "chicks nest"
      ],
      "dur": 5.19,
      "overlay": {
@@ -998,10 +990,10 @@
     {
      "id": "why_reasons-06",
      "type": "stock",
-     "query": "eagle owl",
+     "query": "owl nature",
      "queries": [
-      "owl wings",
-      "owl flying"
+      "owl feathers",
+      "owl eyes closeup"
      ],
      "dur": "rest"
     }
@@ -1142,10 +1134,10 @@
     {
      "id": "finale-07",
      "type": "stock",
-     "query": "storks nest sunset",
+     "query": "sunset birds",
      "queries": [
-      "stork sunset",
-      "stork evening"
+      "birds sunset sky",
+      "bird silhouette sunset"
      ],
      "dur": 6.83
     },
