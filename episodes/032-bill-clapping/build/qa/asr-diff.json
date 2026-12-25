@@ -489,7 +489,7 @@
   "box",
   "called",
   "the",
-  "searings",
+  "syrinx",
   "but",
   "during",
   "evolution",
@@ -628,9 +628,8 @@
   "span",
   "up",
   "to",
-  "two",
-  "point",
-  "six",
+  "2",
+  "6",
   "meters",
   "it",
   "can",
@@ -785,13 +784,14 @@
   "be",
   "part",
   "of",
+  "love",
   "on",
   "the",
   "islands",
   "of",
   "the",
   "pacific",
-  "lyson",
+  "lysan",
   "albatrosses",
   "snap",
   "their",
@@ -806,7 +806,7 @@
   "dance",
   "at",
   "around",
-  "3",
+  "three",
   "years",
   "old",
   "its",
@@ -846,9 +846,9 @@
   "the",
   "birds",
   "are",
-  "8",
+  "eight",
   "or",
-  "9",
+  "nine",
   "years",
   "old",
   "in",
@@ -1100,7 +1100,7 @@
   "7",
   "families",
   "birds",
-  "clap",
+  "clapped",
   "to",
   "defend",
   "their",
@@ -1112,14 +1112,13 @@
   "in",
   "18",
   "they",
-  "clap",
+  "clapped",
   "to",
   "attract",
   "a",
   "mate",
   "to",
   "talk",
-  "with",
   "a",
   "partner",
   "or",
@@ -1186,7 +1185,6 @@
   "ancient",
   "ancestor",
   "of",
-  "all",
   "birds",
   "it",
   "seems",
@@ -1312,7 +1310,6 @@
   "slam",
   "it",
   "shut",
-  "and",
   "loud",
   "enough",
   "to",
@@ -1398,7 +1395,7 @@
    "minor": false
   },
   {
-   "t": 52.9,
+   "t": 52.8,
    "op": "replace",
    "expected": "Tana",
    "heard": "tanna",
@@ -1476,20 +1473,20 @@
    "minor": false
   },
   {
-   "t": 185.1,
-   "op": "replace",
-   "expected": "syrinx",
-   "heard": "searings",
-   "line": "White storks do have a voice box, called the syrinx. But during evolution they lost the muscles that make it sing.",
-   "flags": [],
-   "minor": false
-  },
-  {
    "t": 224.7,
    "op": "replace",
    "expected": "shoebill",
    "heard": "shubil",
    "line": "Now meet a bird that is often called the shoebill stork.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 234.1,
+   "op": "delete",
+   "expected": "two point six",
+   "heard": "",
+   "line": "It lives only in Africa, in big wetlands. It can stand up to one and a half meters tall, and its wings can span up to two point six meters.",
    "flags": [],
    "minor": false
   },
@@ -1503,50 +1500,14 @@
    "minor": true
   },
   {
-   "t": 289.9,
-   "op": "delete",
-   "expected": "love",
-   "heard": "",
-   "line": "Bill clapping can also be part of love.",
-   "flags": [],
-   "minor": false
-  },
-  {
    "t": 293.4,
    "op": "replace",
    "expected": "Laysan",
-   "heard": "lyson",
+   "heard": "lysan",
    "line": "On the islands of the Pacific, Laysan albatrosses snap their bills during courtship.",
    "flags": [
     "name"
    ],
-   "minor": false
-  },
-  {
-   "t": 299.7,
-   "op": "delete",
-   "expected": "three",
-   "heard": "",
-   "line": "Young birds start practicing the dance at around three years old. Its moves have names, like the sky snap, the bob strut, and the rapid bill clapper.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 313.5,
-   "op": "delete",
-   "expected": "eight",
-   "heard": "",
-   "line": "Each pair combines them into its own routine. And a pair's first egg usually comes only when the birds are eight or nine years old.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 314.1,
-   "op": "delete",
-   "expected": "nine",
-   "heard": "",
-   "line": "Each pair combines them into its own routine. And a pair's first egg usually comes only when the birds are eight or nine years old.",
-   "flags": [],
    "minor": false
   },
   {
@@ -1606,7 +1567,7 @@
    "minor": false
   },
   {
-   "t": 393.9,
+   "t": 393.8,
    "op": "replace",
    "expected": "shoebill",
    "heard": "shoe bill",
@@ -1633,9 +1594,36 @@
    "minor": false
   },
   {
-   "t": 415.5,
+   "t": 411.2,
+   "op": "replace",
+   "expected": "clap",
+   "heard": "clapped",
+   "line": "In seven families, birds clap to defend their territory against their own kind.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 415.4,
    "op": "delete",
    "expected": "eighteen",
+   "heard": "",
+   "line": "In eighteen, they clap to attract a mate, to talk with a partner, or between parents and chicks.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 416.8,
+   "op": "replace",
+   "expected": "clap",
+   "heard": "clapped",
+   "line": "In eighteen, they clap to attract a mate, to talk with a partner, or between parents and chicks.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 418.5,
+   "op": "delete",
+   "expected": "with",
    "heard": "",
    "line": "In eighteen, they clap to attract a mate, to talk with a partner, or between parents and chicks.",
    "flags": [],
@@ -1647,6 +1635,24 @@
    "expected": "twenty-eight twenty-eight",
    "heard": "",
    "line": "But the most common reason, in twenty-eight families, is a warning. A signal aimed at predators. Get away from me.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 442.8,
+   "op": "delete",
+   "expected": "all",
+   "heard": "",
+   "line": "There's one more surprise. Bill clapping didn't appear just once, in some ancient ancestor of all birds.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 492.3,
+   "op": "delete",
+   "expected": "and",
+   "heard": "",
+   "line": "The best clappers are big birds with long bills. Strong enough to slam it shut, and loud enough to be heard.",
    "flags": [],
    "minor": false
   }
