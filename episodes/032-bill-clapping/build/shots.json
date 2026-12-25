@@ -1,0 +1,1587 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "stock",
+   "query": "white stork nest",
+   "queries": [
+    "stork nest",
+    "white stork"
+   ],
+   "dur": 5.38,
+   "pick": 135786,
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 5.38
+  },
+  {
+   "id": "hook-02",
+   "type": "stock",
+   "query": "stork pair nest",
+   "queries": [
+    "storks nest",
+    "white storks"
+   ],
+   "dur": 5.38,
+   "pick": 119298,
+   "scene": "hook",
+   "n": 1,
+   "start": 5.38,
+   "end": 10.76
+  },
+  {
+   "id": "hook-03",
+   "type": "stock",
+   "query": "stork chimney",
+   "queries": [
+    "stork roof nest",
+    "stork nest roof"
+   ],
+   "dur": 5.38,
+   "pick": 125369,
+   "scene": "hook",
+   "n": 2,
+   "start": 10.76,
+   "end": 16.14
+  },
+  {
+   "id": "hook-04",
+   "type": "stock",
+   "query": "white stork clattering",
+   "queries": [
+    "stork beak",
+    "stork head"
+   ],
+   "dur": 5.36,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "It throws its head back",
+    "data": {
+     "text": "white stork",
+     "sub": "Ciconia ciconia",
+     "km_label": "km"
+    },
+    "start": 17.75,
+    "end": 21.5
+   },
+   "pick": 238617,
+   "scene": "hook",
+   "n": 3,
+   "start": 16.14,
+   "end": 21.5
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "storks nest tree",
+   "queries": [
+    "stork nest tree",
+    "stork"
+   ],
+   "dur": 5.66,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "But a new study shows",
+    "data": {
+     "text": "A new study",
+     "sub": "journal Ibis",
+     "km_label": "km"
+    },
+    "start": 23.681,
+    "end": 27.16
+   },
+   "pick": 39998,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 21.5,
+   "end": 27.16
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "white stork meadow",
+   "queries": [
+    "stork walking",
+    "stork field"
+   ],
+   "dur": 5.66,
+   "pick": 45810,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 27.16,
+   "end": 32.82
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "stork flying",
+   "queries": [
+    "stork flight",
+    "storks flying"
+   ],
+   "dur": 5.66,
+   "pick": 85715,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 32.82,
+   "end": 38.48
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "storks flying sky",
+   "queries": [
+    "flock storks",
+    "stork migration"
+   ],
+   "dur": 5.68,
+   "pick": 174310,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 38.48,
+   "end": 44.16
+  },
+  {
+   "id": "the_crow-01",
+   "type": "stock",
+   "query": "lapland snow",
+   "queries": [
+    "snowy tundra",
+    "norway winter landscape"
+   ],
+   "dur": 5.55,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Our story starts in the far north of Norway",
+    "data": {
+     "title": "Finnmark, Norway",
+     "center": [
+      69.6,
+      24.0
+     ],
+     "span_km": 900,
+     "points": [
+      {
+       "lat": 70.2,
+       "lon": 28.2,
+       "label": "Tana"
+      }
+     ],
+     "note": "9 May 2021 · position approximate",
+     "km_label": "km"
+    },
+    "start": 44.199,
+    "end": 49.71
+   },
+   "pick": 321568,
+   "scene": "the_crow",
+   "n": 0,
+   "start": 44.16,
+   "end": 49.71
+  },
+  {
+   "id": "the_crow-02",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 5.55,
+   "source": "commons:File:Geaidnonjoaski valley in Tana, Troms og Finnmark, Norway, 2022 August.jpg",
+   "caption": "Tana, Finnmark, Norway · summer photo",
+   "scene": "the_crow",
+   "n": 1,
+   "start": 49.71,
+   "end": 55.26,
+   "asset_id": "commons-geaidnonjoaski-valley-in-tana-troms-og-finnmark-norway-2022-"
+  },
+  {
+   "id": "the_crow-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.31,
+   "asset_id": "commons-mountain-hare-lepus-timidus",
+   "source": "commons:File:Заяц-беляк.jpg",
+   "caption": "mountain hare · Lepus timidus",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "And someone had set up a wildlife camera",
+    "data": {
+     "text": "Wildlife camera",
+     "sub": "bait: carrots for mountain hares",
+     "km_label": "km"
+    },
+    "start": 55.855,
+    "end": 62.57
+   },
+   "scene": "the_crow",
+   "n": 2,
+   "start": 55.26,
+   "end": 62.57
+  },
+  {
+   "id": "the_crow-04",
+   "type": "video",
+   "source": "veo:crow_camera",
+   "dur": 7.3,
+   "veo": {
+    "prompt": "Trail camera view at dawn in a snowy northern birch landscape in May, patches of brown ground, a few orange carrots lying on the snow as bait, two hooded crows (grey body, black head and wings) landing near the carrots, static wide shot from a camera fixed on a tree, no people, no text, no timestamp, no logos, documentary style",
+    "seconds": 7
+   },
+   "scene": "the_crow",
+   "n": 3,
+   "start": 62.57,
+   "end": 69.87,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "the_fight-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.81,
+   "source": "commons:File:Hooded crow (Corvus cornix) at Gulf of Trieste.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "hooded crow · Corvus cornix",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The first crow pointed its bill down",
+    "data": {
+     "text": "hooded crow",
+     "sub": "Corvus cornix",
+     "km_label": "km"
+    },
+    "start": 69.91,
+    "end": 75.68
+   },
+   "scene": "the_fight",
+   "n": 0,
+   "start": 69.87,
+   "end": 75.68,
+   "asset_id": "commons-hooded-crow-corvus-cornix-at-gulf-of-trieste"
+  },
+  {
+   "id": "the_fight-02",
+   "type": "video",
+   "source": "veo:crow_clap",
+   "dur": 5.81,
+   "veo": {
+    "prompt": "Close view on snow, two hooded crows (grey body, black head and wings) facing each other near orange carrots, one crow points its bill down, raises the feathers of its head and neck and rapidly opens and closes its bill, then pushes the other crow with its body, overcast northern light, static camera, no people, no text, no logos, documentary style",
+    "seconds": 6
+   },
+   "scene": "the_fight",
+   "n": 1,
+   "start": 75.68,
+   "end": 81.49,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "the_fight-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.81,
+   "source": "commons:File:Corvus cornix (6879966633).jpg",
+   "caption": "hooded crow · Corvus cornix",
+   "scene": "the_fight",
+   "n": 2,
+   "start": 81.49,
+   "end": 87.3,
+   "asset_id": "commons-corvus-cornix-6879966633"
+  },
+  {
+   "id": "the_fight-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.82,
+   "source": "commons:File:Playing in snow (52581239624).jpg",
+   "caption": "hooded crow in the snow",
+   "scene": "the_fight",
+   "n": 3,
+   "start": 87.3,
+   "end": 93.12,
+   "asset_id": "commons-playing-in-snow-52581239624"
+  },
+  {
+   "id": "the_professor-01",
+   "type": "stock",
+   "query": "norway landscape",
+   "queries": [
+    "norway mountains lake",
+    "norway fjord"
+   ],
+   "dur": 6.69,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "This little scene became a scientific note",
+    "data": {
+     "text": "Magne Husby",
+     "sub": "Nord University, Norway",
+     "km_label": "km"
+    },
+    "start": 93.152,
+    "end": 99.81
+   },
+   "pick": 14205,
+   "scene": "the_professor",
+   "n": 0,
+   "start": 93.12,
+   "end": 99.81
+  },
+  {
+   "id": "the_professor-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.69,
+   "source": "commons:File:Corvus corax (Common Raven), Yosemite NP, CA, US - Diliff.jpg",
+   "caption": "common raven · Corvus corax",
+   "scene": "the_professor",
+   "n": 1,
+   "start": 99.81,
+   "end": 106.5,
+   "asset_id": "commons-corvus-corax-common-raven-yosemite-np-ca-us-diliff"
+  },
+  {
+   "id": "the_professor-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.69,
+   "source": "commons:File:Garrulus glandarius 1 Luc Viatour.jpg",
+   "caption": "Eurasian jay · Garrulus glandarius",
+   "scene": "the_professor",
+   "n": 2,
+   "start": 106.5,
+   "end": 113.19,
+   "asset_id": "commons-garrulus-glandarius-1-luc-viatour"
+  },
+  {
+   "id": "the_professor-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.69,
+   "source": "commons:File:Corvus cornix - Hooded Crow, Giresun 01-4.jpg",
+   "caption": "hooded crow · Corvus cornix",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "In two thousand twenty-four, his note became",
+    "data": {
+     "text": "Ornis Norvegica · 2024",
+     "sub": "first record for the hooded crow",
+     "km_label": "km"
+    },
+    "start": 115.764,
+    "end": 119.88
+   },
+   "scene": "the_professor",
+   "n": 3,
+   "start": 113.19,
+   "end": 119.88,
+   "asset_id": "commons-corvus-cornix-hooded-crow-giresun-01-4"
+  },
+  {
+   "id": "the_professor-05",
+   "type": "stock",
+   "query": "raven flying",
+   "queries": [
+    "crows flying",
+    "raven"
+   ],
+   "dur": 6.69,
+   "pick": 182946,
+   "scene": "the_professor",
+   "n": 4,
+   "start": 119.88,
+   "end": 126.57
+  },
+  {
+   "id": "the_study-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.34,
+   "source": "commons:File:Uppsala University 2023.jpg",
+   "caption": "Uppsala University · Sweden",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Now, Magne Husby and Arild Husby",
+    "data": {
+     "text": "Magne Husby · Arild Husby",
+     "sub": "Nord University · Uppsala University · journal Ibis",
+     "km_label": "km"
+    },
+    "start": 126.599,
+    "end": 132.91
+   },
+   "scene": "the_study",
+   "n": 0,
+   "start": 126.57,
+   "end": 132.91,
+   "asset_id": "commons-uppsala-university-2023"
+  },
+  {
+   "id": "the_study-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.34,
+   "source": "commons:File:Representatives of 32 Neoaves families - journal.pone.0054848.g001.png",
+   "faces_ok": "false face hit on bird drawings, no people: checked by eye on the contact sheet",
+   "caption": "birds from 32 families · McCormack et al., PLoS ONE 2013",
+   "scene": "the_study",
+   "n": 1,
+   "start": 132.91,
+   "end": 139.25,
+   "asset_id": "commons-representatives-of-32-neoaves-families-journal-pone-0054848-"
+  },
+  {
+   "id": "the_study-03",
+   "type": "stock",
+   "query": "bird perched branch",
+   "queries": [
+    "songbird branch",
+    "bird tree"
+   ],
+   "dur": 6.34,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Then they went through all two hundred and three",
+    "data": {
+     "value": "203",
+     "label": "living bird families",
+     "note": "checked one by one",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 142.587,
+    "end": 145.59
+   },
+   "pick": 357054,
+   "scene": "the_study",
+   "n": 2,
+   "start": 139.25,
+   "end": 145.59
+  },
+  {
+   "id": "the_study-04",
+   "type": "stock",
+   "query": "stork wading",
+   "queries": [
+    "stork pond",
+    "stork water"
+   ],
+   "dur": 7.25,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "In forty-seven of those families",
+    "data": {
+     "value": "47",
+     "label": "families with bill clapping",
+     "note": "out of 203",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 149.835,
+    "end": 152.84
+   },
+   "pick": 124724,
+   "scene": "the_study",
+   "n": 3,
+   "start": 145.59,
+   "end": 152.84
+  },
+  {
+   "id": "the_study-05",
+   "type": "stock",
+   "query": "owl tree",
+   "queries": [
+    "owl branch",
+    "owl forest"
+   ],
+   "dur": 5.51,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "That's almost a quarter",
+    "data": {
+     "value": "23",
+     "label": "of all bird families",
+     "note": "almost a quarter",
+     "prefix": "≈ ",
+     "suffix": " %",
+     "km_label": "km"
+    },
+    "start": 155.115,
+    "end": 158.35
+   },
+   "pick": 134476,
+   "scene": "the_study",
+   "n": 4,
+   "start": 152.84,
+   "end": 158.35
+  },
+  {
+   "id": "the_study-06",
+   "type": "stock",
+   "query": "seabirds cliff",
+   "queries": [
+    "seabird colony",
+    "gannets"
+   ],
+   "dur": 5.51,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Twenty-three of them are songbirds",
+    "data": {
+     "text": "23 songbird families + 24 others",
+     "km_label": "km"
+    },
+    "start": 158.988,
+    "end": 163.86
+   },
+   "pick": 134186,
+   "scene": "the_study",
+   "n": 5,
+   "start": 158.35,
+   "end": 163.86
+  },
+  {
+   "id": "the_study-07",
+   "type": "stock",
+   "query": "sparrow",
+   "queries": [
+    "house sparrow",
+    "tree sparrow"
+   ],
+   "dur": 5.51,
+   "pick": 71212,
+   "scene": "the_study",
+   "n": 6,
+   "start": 163.86,
+   "end": 169.37
+  },
+  {
+   "id": "the_study-08",
+   "type": "stock",
+   "query": "crow",
+   "queries": [
+    "crow perched",
+    "raven perched"
+   ],
+   "dur": 5.49,
+   "pick": 285973,
+   "scene": "the_study",
+   "n": 7,
+   "start": 169.37,
+   "end": 174.86
+  },
+  {
+   "id": "stork-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.98,
+   "source": "commons:File:Ciconia ciconia nest in Rust, Burgenland, Austria, 20220424 1631 4798.jpg",
+   "focus_y": 0.2,
+   "caption": "white storks on the nest · Rust, Austria",
+   "scene": "stork",
+   "n": 0,
+   "start": 174.86,
+   "end": 180.84,
+   "asset_id": "commons-ciconia-ciconia-nest-in-rust-burgenland-austria-20220424-163"
+  },
+  {
+   "id": "stork-02",
+   "type": "stock",
+   "query": "stork nest building",
+   "queries": [
+    "stork nest twigs",
+    "storks nest"
+   ],
+   "dur": 5.98,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "White storks do have a voice box",
+    "data": {
+     "text": "syrinx: no singing muscles",
+     "sub": "the white stork's voice box",
+     "km_label": "km"
+    },
+    "start": 182.682,
+    "end": 186.82
+   },
+   "pick": 274591,
+   "scene": "stork",
+   "n": 1,
+   "start": 180.84,
+   "end": 186.82
+  },
+  {
+   "id": "stork-03",
+   "type": "stock",
+   "query": "stork",
+   "queries": [
+    "white stork",
+    "storks"
+   ],
+   "dur": 5.98,
+   "pick": 109728,
+   "scene": "stork",
+   "n": 2,
+   "start": 186.82,
+   "end": 192.8
+  },
+  {
+   "id": "stork-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.98,
+   "source": "commons:File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1725 5407.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "white storks on the nest · Rust, Austria",
+   "scene": "stork",
+   "n": 3,
+   "start": 192.8,
+   "end": 198.78,
+   "asset_id": "commons-ciconia-ciconia-nest-rust-burgenland-austria-20220425-1725-5"
+  },
+  {
+   "id": "stork-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.98,
+   "source": "commons:File:Ciconia ciconia, pair on nest, Morocco (16760467789).jpg",
+   "caption": "white storks greeting on the nest",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Males clap to hold their nest",
+    "data": {
+     "text": "Clapping:",
+     "sub": "territory · greeting · warning",
+     "km_label": "km"
+    },
+    "start": 200.438,
+    "end": 204.76
+   },
+   "scene": "stork",
+   "n": 4,
+   "start": 198.78,
+   "end": 204.76,
+   "asset_id": "commons-ciconia-ciconia-pair-on-nest-morocco-16760467789"
+  },
+  {
+   "id": "stork-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.98,
+   "source": "commons:File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1329 5068.jpg",
+   "caption": "white stork on its nest",
+   "scene": "stork",
+   "n": 5,
+   "start": 204.76,
+   "end": 210.74,
+   "asset_id": "commons-ciconia-ciconia-nest-rust-burgenland-austria-20220425-1329-5"
+  },
+  {
+   "id": "stork-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.98,
+   "source": "commons:File:Milvus milvus (portrait).jpg",
+   "caption": "red kite · Milvus milvus",
+   "scene": "stork",
+   "n": 6,
+   "start": 210.74,
+   "end": 216.72,
+   "asset_id": "commons-milvus-milvus-portrait"
+  },
+  {
+   "id": "stork-08",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.99,
+   "source": "commons:File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1722 5396.jpg",
+   "focus_y": 0.2,
+   "caption": "white stork · Rust, Austria",
+   "scene": "stork",
+   "n": 7,
+   "start": 216.72,
+   "end": 222.71,
+   "asset_id": "commons-ciconia-ciconia-nest-rust-burgenland-austria-20220425-1722-5"
+  },
+  {
+   "id": "shoebill-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.44,
+   "asset_id": "commons-shoebill-walsrode-2010-10",
+   "source": "commons:File:Balaeniceps rex (Schuhschnabel - Shoebill) - Weltvogelpark Walsrode 2010-10.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "shoebill · Balaeniceps rex",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Now meet a bird that is often called",
+    "data": {
+     "text": "shoebill",
+     "sub": "Balaeniceps rex · Africa",
+     "km_label": "km"
+    },
+    "start": 222.738,
+    "end": 229.15
+   },
+   "scene": "shoebill",
+   "n": 0,
+   "start": 222.71,
+   "end": 229.15
+  },
+  {
+   "id": "shoebill-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.44,
+   "source": "commons:File:Balaeniceps rex -East Africa-8.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "shoebill · East Africa",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "It can stand up to one and a half",
+    "data": {
+     "value": "1.5",
+     "label": "meters tall",
+     "note": "wingspan up to 2.6 m",
+     "prefix": "up to ",
+     "decimals": 1,
+     "km_label": "km"
+    },
+    "start": 230.013,
+    "end": 235.59
+   },
+   "scene": "shoebill",
+   "n": 1,
+   "start": 229.15,
+   "end": 235.59,
+   "asset_id": "commons-balaeniceps-rex-east-africa-8"
+  },
+  {
+   "id": "shoebill-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.44,
+   "asset_id": "commons-shoebill-walsrode-2011",
+   "source": "commons:File:Balaeniceps rex (Schuhschnabel - Shoebill) - Weltvogelpark Walsrode 2011.jpg",
+   "caption": "shoebill",
+   "scene": "shoebill",
+   "n": 2,
+   "start": 235.59,
+   "end": 242.03
+  },
+  {
+   "id": "shoebill-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.43,
+   "source": "commons:File:Schuhschnabel Weltvogelpark Walsrode 2014.jpg",
+   "caption": "shoebill",
+   "scene": "shoebill",
+   "n": 3,
+   "start": 242.03,
+   "end": 248.46,
+   "asset_id": "commons-schuhschnabel-weltvogelpark-walsrode-2014"
+  },
+  {
+   "id": "owls-01",
+   "type": "stock",
+   "query": "owl",
+   "queries": [
+    "owls",
+    "owl bird"
+   ],
+   "dur": 5.43,
+   "pick": 204010,
+   "scene": "owls",
+   "n": 0,
+   "start": 248.46,
+   "end": 253.89
+  },
+  {
+   "id": "owls-02",
+   "type": "stock",
+   "query": "owl eyes",
+   "queries": [
+    "owl closeup",
+    "owl face"
+   ],
+   "dur": 5.43,
+   "pick": 381036,
+   "scene": "owls",
+   "n": 1,
+   "start": 253.89,
+   "end": 259.32
+  },
+  {
+   "id": "owls-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.26,
+   "source": "commons:File:Great Horned Owl with sleeping owlets (51999289905).jpg",
+   "caption": "great horned owl · Bubo virginianus",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "snaps its beak, with a sharp clacking sound",
+    "data": {
+     "text": "great horned owl",
+     "sub": "Bubo virginianus",
+     "km_label": "km"
+    },
+    "start": 259.918,
+    "end": 266.58
+   },
+   "scene": "owls",
+   "n": 2,
+   "start": 259.32,
+   "end": 266.58,
+   "asset_id": "commons-great-horned-owl-with-sleeping-owlets-51999289905"
+  },
+  {
+   "id": "owls-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.26,
+   "source": "commons:File:Great Horned Owlets (41437064424).jpg",
+   "caption": "great horned owlets with a parent · USFWS",
+   "scene": "owls",
+   "n": 3,
+   "start": 266.58,
+   "end": 273.84,
+   "asset_id": "commons-great-horned-owlets-41437064424"
+  },
+  {
+   "id": "owls-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.26,
+   "source": "commons:File:A Tawny frogmouth, Podargus strigoides.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "tawny frogmouth · Podargus strigoides",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "the tawny frogmouth",
+    "data": {
+     "text": "tawny frogmouth",
+     "sub": "closer to the nightjars than to owls",
+     "km_label": "km"
+    },
+    "start": 274.441,
+    "end": 281.1
+   },
+   "scene": "owls",
+   "n": 4,
+   "start": 273.84,
+   "end": 281.1,
+   "asset_id": "commons-a-tawny-frogmouth-podargus-strigoides"
+  },
+  {
+   "id": "owls-06",
+   "type": "stock",
+   "query": "tawny frogmouth",
+   "queries": [
+    "frogmouth",
+    "frogmouth bird"
+   ],
+   "dur": 7.25,
+   "pick": 52003,
+   "scene": "owls",
+   "n": 5,
+   "start": 281.1,
+   "end": 288.35
+  },
+  {
+   "id": "albatross-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.17,
+   "source": "commons:File:Albatross courtship dance at Midway Atoll NWR (55078275671).jpg",
+   "caption": "Laysan albatross courtship · Midway Atoll · USFWS",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Laysan albatrosses snap their bills",
+    "data": {
+     "text": "Laysan albatross",
+     "sub": "Phoebastria immutabilis",
+     "km_label": "km"
+    },
+    "start": 293.169,
+    "end": 294.52
+   },
+   "scene": "albatross",
+   "n": 0,
+   "start": 288.35,
+   "end": 294.52,
+   "asset_id": "commons-albatross-courtship-dance-at-midway-atoll-nwr-55078275671"
+  },
+  {
+   "id": "albatross-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.17,
+   "source": "commons:File:Laysan albatross courtship dance (6977068314).jpg",
+   "caption": "Laysan albatross courtship dance · USFWS",
+   "scene": "albatross",
+   "n": 1,
+   "start": 294.52,
+   "end": 300.69,
+   "asset_id": "commons-laysan-albatross-courtship-dance-6977068314"
+  },
+  {
+   "id": "albatross-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.76,
+   "source": "commons:File:Laysan Albatross Sand Island Midway Atoll 2019-01-20 14-54-13 (32386423897).jpg",
+   "caption": "Laysan albatross pair · Midway Atoll",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Its moves have names",
+    "data": {
+     "text": "sky snap · bob strut",
+     "sub": "rapid bill clapper",
+     "km_label": "km"
+    },
+    "start": 301.29,
+    "end": 307.45
+   },
+   "scene": "albatross",
+   "n": 2,
+   "start": 300.69,
+   "end": 307.45,
+   "asset_id": "commons-laysan-albatross-sand-island-midway-atoll-2019-01-20-14-54-1"
+  },
+  {
+   "id": "albatross-04",
+   "type": "stock",
+   "query": "pacific ocean waves",
+   "queries": [
+    "ocean waves",
+    "open ocean"
+   ],
+   "dur": 6.76,
+   "pick": 251404,
+   "scene": "albatross",
+   "n": 3,
+   "start": 307.45,
+   "end": 314.21
+  },
+  {
+   "id": "albatross-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.76,
+   "source": "commons:File:Laysan Albatross colony on Midway Atoll NWR.jpg",
+   "caption": "Laysan albatross colony · Midway Atoll",
+   "scene": "albatross",
+   "n": 4,
+   "start": 314.21,
+   "end": 320.97,
+   "asset_id": "commons-laysan-albatross-colony-on-midway-atoll-nwr"
+  },
+  {
+   "id": "albatross-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.76,
+   "source": "commons:File:PMNM - Wisdom With Egg 2016 (31861644346).jpg",
+   "caption": "Wisdom · Laysan albatross · 2016 · NOAA",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Her name is Wisdom",
+    "data": {
+     "text": "Wisdom · banded 1956",
+     "sub": "at least 75 years old · Midway Atoll",
+     "km_label": "km"
+    },
+    "start": 322.764,
+    "end": 327.73
+   },
+   "scene": "albatross",
+   "n": 5,
+   "start": 320.97,
+   "end": 327.73,
+   "asset_id": "commons-pmnm-wisdom-with-egg-2016-31861644346"
+  },
+  {
+   "id": "albatross-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.76,
+   "source": "commons:File:PMNM - Wisdom And New 2017 Chick (33181525601).jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "Wisdom with her chick · 2017 · NOAA",
+   "scene": "albatross",
+   "n": 6,
+   "start": 327.73,
+   "end": 334.49,
+   "asset_id": "commons-pmnm-wisdom-and-new-2017-chick-33181525601"
+  },
+  {
+   "id": "sparrow-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.31,
+   "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7822-topaz-denoiseraw.jpg",
+   "focus_y": 0.25,
+   "caption": "Java sparrow · Lonchura oryzivora",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Java sparrows are small songbirds",
+    "data": {
+     "text": "Java sparrow",
+     "sub": "Lonchura oryzivora",
+     "km_label": "km"
+    },
+    "start": 336.577,
+    "end": 340.8
+   },
+   "scene": "sparrow",
+   "n": 0,
+   "start": 334.49,
+   "end": 340.8,
+   "asset_id": "commons-java-sparrow-condo-in-kihei-7-10-24-dsc-7822-topaz-denoisera"
+  },
+  {
+   "id": "sparrow-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.31,
+   "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7835-topaz-denoiseraw.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.25,
+   "caption": "Java sparrow",
+   "scene": "sparrow",
+   "n": 1,
+   "start": 340.8,
+   "end": 347.11,
+   "asset_id": "commons-java-sparrow-condo-in-kihei-7-10-24-dsc-7835-topaz-denoisera"
+  },
+  {
+   "id": "sparrow-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.41,
+   "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7782-topaz-denoiseraw.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.25,
+   "caption": "Java sparrow",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "More than half of all their songs",
+    "data": {
+     "value": "59",
+     "label": "of songs had bill clicks",
+     "note": "30 males · Soma & Mori, PLoS ONE 2015",
+     "suffix": " %",
+     "km_label": "km"
+    },
+    "start": 347.711,
+    "end": 354.52
+   },
+   "scene": "sparrow",
+   "n": 2,
+   "start": 347.11,
+   "end": 354.52,
+   "asset_id": "commons-java-sparrow-condo-in-kihei-7-10-24-dsc-7782-topaz-denoisera"
+  },
+  {
+   "id": "sparrow-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.41,
+   "source": "commons:File:Java sparrow Paikō Lagoon Wildlife Sanctuary 7.11.24 DSC 9532-topaz-denoiseraw.jpg",
+   "caption": "Java sparrows",
+   "scene": "sparrow",
+   "n": 3,
+   "start": 354.52,
+   "end": 361.93,
+   "asset_id": "commons-java-sparrow-paik-lagoon-wildlife-sanctuary-7-11-24-dsc-9532"
+  },
+  {
+   "id": "sparrow-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 7.42,
+   "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7841-topaz-denoiseraw.jpg",
+   "focus_y": 0.25,
+   "caption": "Java sparrow",
+   "scene": "sparrow",
+   "n": 4,
+   "start": 361.93,
+   "end": 369.35,
+   "asset_id": "commons-java-sparrow-condo-in-kihei-7-10-24-dsc-7841-topaz-denoisera"
+  },
+  {
+   "id": "why_big-01",
+   "type": "stock",
+   "query": "stork flying sky",
+   "queries": [
+    "stork soaring",
+    "stork flight"
+   ],
+   "dur": 3.58,
+   "pick": 42088,
+   "scene": "why_big",
+   "n": 0,
+   "start": 369.35,
+   "end": 372.93
+  },
+  {
+   "id": "why_big-02",
+   "type": "stock",
+   "query": "pelican",
+   "queries": [
+    "white pelican",
+    "pelican beak"
+   ],
+   "dur": 5.08,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The bigger the bird",
+    "data": {
+     "text": "bigger body + longer bill",
+     "sub": "= more clapping",
+     "km_label": "km"
+    },
+    "start": 373.533,
+    "end": 378.01
+   },
+   "pick": 145199,
+   "scene": "why_big",
+   "n": 1,
+   "start": 372.93,
+   "end": 378.01
+  },
+  {
+   "id": "why_big-03",
+   "type": "stock",
+   "query": "heron",
+   "queries": [
+    "grey heron",
+    "heron fishing"
+   ],
+   "dur": 5.08,
+   "pick": 28493,
+   "scene": "why_big",
+   "n": 2,
+   "start": 378.01,
+   "end": 383.09
+  },
+  {
+   "id": "why_big-04",
+   "type": "stock",
+   "query": "bird beak closeup",
+   "queries": [
+    "beak",
+    "stork head"
+   ],
+   "dur": 5.08,
+   "pick": 44411,
+   "scene": "why_big",
+   "n": 3,
+   "start": 383.09,
+   "end": 388.17
+  },
+  {
+   "id": "why_big-05",
+   "type": "stock",
+   "query": "black stork",
+   "queries": [
+    "stork red beak",
+    "white stork wading"
+   ],
+   "dur": 5.08,
+   "pick": 249152,
+   "scene": "why_big",
+   "n": 4,
+   "start": 388.17,
+   "end": 393.25
+  },
+  {
+   "id": "why_big-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.08,
+   "source": "commons:File:Balaeniceps rex 1.jpg",
+   "caption": "shoebill",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "What didn't matter",
+    "data": {
+     "text": "No link:",
+     "sub": "bill curve · diet · habitat · singing",
+     "km_label": "km"
+    },
+    "start": 395.315,
+    "end": 398.33
+   },
+   "scene": "why_big",
+   "n": 5,
+   "start": 393.25,
+   "end": 398.33,
+   "asset_id": "commons-balaeniceps-rex-1"
+  },
+  {
+   "id": "why_big-07",
+   "type": "stock",
+   "query": "pelican flying",
+   "queries": [
+    "pelicans",
+    "dalmatian pelican"
+   ],
+   "dur": 4.54,
+   "pick": 369739,
+   "scene": "why_big",
+   "n": 6,
+   "start": 398.33,
+   "end": 402.87
+  },
+  {
+   "id": "why_reasons-01",
+   "type": "stock",
+   "query": "crow branch",
+   "queries": [
+    "crow perched",
+    "crow"
+   ],
+   "dur": 5.19,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "For thirty-eight families",
+    "data": {
+     "text": "38 families",
+     "sub": "with known reasons",
+     "km_label": "km"
+    },
+    "start": 404.194,
+    "end": 408.06
+   },
+   "pick": 149575,
+   "scene": "why_reasons",
+   "n": 0,
+   "start": 402.87,
+   "end": 408.06
+  },
+  {
+   "id": "why_reasons-02",
+   "type": "stock",
+   "query": "crow bird",
+   "queries": [
+    "corvid",
+    "crow flying"
+   ],
+   "dur": 5.19,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "In seven families",
+    "data": {
+     "value": "7",
+     "label": "families · territory",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 409.307,
+    "end": 413.25
+   },
+   "pick": 393,
+   "scene": "why_reasons",
+   "n": 1,
+   "start": 408.06,
+   "end": 413.25
+  },
+  {
+   "id": "why_reasons-03",
+   "type": "stock",
+   "query": "bird nest chicks",
+   "queries": [
+    "nest chicks",
+    "chicks nest"
+   ],
+   "dur": 5.19,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "In eighteen, they clap",
+    "data": {
+     "value": "18",
+     "label": "families · mates, partners, chicks",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 415.449,
+    "end": 418.44
+   },
+   "pick": 186645,
+   "scene": "why_reasons",
+   "n": 2,
+   "start": 413.25,
+   "end": 418.44
+  },
+  {
+   "id": "why_reasons-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.9,
+   "source": "commons:File:Laysan Albatross Sand Island Midway Atoll 2019-01-20 18-54-55 (32386407317).jpg",
+   "caption": "Laysan albatross pair · Midway Atoll",
+   "scene": "why_reasons",
+   "n": 3,
+   "start": 418.44,
+   "end": 423.34,
+   "asset_id": "commons-laysan-albatross-sand-island-midway-atoll-2019-01-20-18-54-5"
+  },
+  {
+   "id": "why_reasons-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.86,
+   "source": "commons:File:Great horned owl family (53772047296).jpg",
+   "caption": "great horned owlets · BLM",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "in twenty-eight families, is a warning",
+    "data": {
+     "value": "28",
+     "label": "families · warning to predators",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 423.951,
+    "end": 430.2
+   },
+   "scene": "why_reasons",
+   "n": 4,
+   "start": 423.34,
+   "end": 430.2,
+   "asset_id": "commons-great-horned-owl-family-53772047296"
+  },
+  {
+   "id": "why_reasons-06",
+   "type": "stock",
+   "query": "owl nature",
+   "queries": [
+    "owl feathers",
+    "owl eyes closeup"
+   ],
+   "dur": 6.88,
+   "pick": 179723,
+   "scene": "why_reasons",
+   "n": 5,
+   "start": 430.2,
+   "end": 437.08
+  },
+  {
+   "id": "evolution-01",
+   "type": "stock",
+   "query": "birds flying sunset",
+   "queries": [
+    "birds sunset",
+    "flock sunset"
+   ],
+   "dur": 5.66,
+   "pick": 140111,
+   "scene": "evolution",
+   "n": 0,
+   "start": 437.08,
+   "end": 442.74
+  },
+  {
+   "id": "evolution-02",
+   "type": "stock",
+   "query": "forest sunlight",
+   "queries": [
+    "forest trees",
+    "woodland"
+   ],
+   "dur": 5.66,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "It seems to have evolved again and again",
+    "data": {
+     "text": "evolved again and again",
+     "sub": "independently, in different branches",
+     "km_label": "km"
+    },
+    "start": 444.715,
+    "end": 448.4
+   },
+   "pick": 382582,
+   "scene": "evolution",
+   "n": 1,
+   "start": 442.74,
+   "end": 448.4
+  },
+  {
+   "id": "evolution-03",
+   "type": "stock",
+   "query": "starlings flock",
+   "queries": [
+    "murmuration",
+    "flock birds"
+   ],
+   "dur": 5.66,
+   "pick": 12793,
+   "scene": "evolution",
+   "n": 2,
+   "start": 448.4,
+   "end": 454.06
+  },
+  {
+   "id": "evolution-04",
+   "type": "stock",
+   "query": "tree branches sky",
+   "queries": [
+    "tree branches",
+    "old tree"
+   ],
+   "dur": 5.66,
+   "pick": 185947,
+   "scene": "evolution",
+   "n": 3,
+   "start": 454.06,
+   "end": 459.72
+  },
+  {
+   "id": "evolution-05",
+   "type": "stock",
+   "query": "birds flying",
+   "queries": [
+    "bird flight",
+    "birds sky"
+   ],
+   "dur": 5.66,
+   "pick": 49671,
+   "scene": "evolution",
+   "n": 4,
+   "start": 459.72,
+   "end": 465.38
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "white stork",
+   "queries": [
+    "stork portrait",
+    "stork close"
+   ],
+   "dur": 6.83,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Almost a quarter of all bird families",
+    "data": {
+     "value": "47",
+     "label": "of 203 bird families",
+     "note": "clap their bills",
+     "group": false,
+     "km_label": "km"
+    },
+    "start": 468.783,
+    "end": 472.21
+   },
+   "pick": 190263,
+   "scene": "finale",
+   "n": 0,
+   "start": 465.38,
+   "end": 472.21
+  },
+  {
+   "id": "finale-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.83,
+   "source": "commons:File:Balaeniceps rex - Weltvogelpark Walsrode 2010-09-18.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.15,
+   "caption": "shoebill",
+   "scene": "finale",
+   "n": 1,
+   "start": 472.21,
+   "end": 479.04,
+   "asset_id": "commons-balaeniceps-rex-weltvogelpark-walsrode-2010-09-18"
+  },
+  {
+   "id": "finale-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.84,
+   "source": "commons:File:Tawny Frogmouth 1.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "tawny frogmouth",
+   "scene": "finale",
+   "n": 2,
+   "start": 479.04,
+   "end": 485.88,
+   "asset_id": "commons-tawny-frogmouth-1"
+  },
+  {
+   "id": "finale-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.83,
+   "source": "commons:File:Laysan Albatross Sand Island Midway Atoll 2019-01-20 18-54-49 (46413416275).jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "Laysan albatrosses",
+   "scene": "finale",
+   "n": 3,
+   "start": 485.88,
+   "end": 492.71,
+   "asset_id": "commons-laysan-albatross-sand-island-midway-atoll-2019-01-20-18-54-4"
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "hooded crow perched",
+   "queries": [
+    "crow walking",
+    "crow grass"
+   ],
+   "dur": 6.83,
+   "pick": 289129,
+   "scene": "finale",
+   "n": 4,
+   "start": 492.71,
+   "end": 499.54
+  },
+  {
+   "id": "finale-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.84,
+   "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7839-topaz-denoiseraw.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.25,
+   "caption": "Java sparrow",
+   "scene": "finale",
+   "n": 5,
+   "start": 499.54,
+   "end": 506.38,
+   "asset_id": "commons-java-sparrow-condo-in-kihei-7-10-24-dsc-7839-topaz-denoisera"
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "sunset birds",
+   "queries": [
+    "birds sunset sky",
+    "bird silhouette sunset"
+   ],
+   "dur": 6.83,
+   "pick": 217519,
+   "scene": "finale",
+   "n": 6,
+   "start": 506.38,
+   "end": 513.21
+  },
+  {
+   "id": "finale-08",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.85,
+   "source": "commons:File:White stork (Ciconia ciconia) in flight with transmitter.jpg",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "caption": "white stork in flight",
+   "scene": "finale",
+   "n": 7,
+   "start": 513.21,
+   "end": 520.06,
+   "asset_id": "commons-white-stork-ciconia-ciconia-in-flight-with-transmitter"
+  }
+ ],
+ "assets": {}
+}

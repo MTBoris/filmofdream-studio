@@ -1,4 +1,27 @@
-# HANDOFF — Film of Dream (state on 2026-12-24)
+# HANDOFF — Film of Dream (state on 2026-12-25)
+
+## Episode 032 «Birds that clap their bills (47 of 203 families)» — uploaded UNLISTED (scheduled run, 2026-12-25)
+**Кратко для Бориса (по-русски):**
+- **032 — «Some Birds Can't Sing, So They Clap. Scientists Found 47 Families That Do It»** — https://youtu.be/w9IJY3ekcBo
+  (unlisted, категория 24 — проверено yt-check run 51864553836; обложка стоит — лог загрузки «thumbnail set»; `containsSyntheticMedia: true` отправляет `yt_upload.py`). Длина **8:40**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2027-01-04, 14:00 UTC** — если 030 ставите на 2027-01-02 и 031 на 2027-01-03 (yt-check 2026-12-25: 023 12-26 … 029 2027-01-01 — private + publishAt; 030 и 031 — unlisted без даты).
+- Тема: у белого аиста почти нет голоса (сиринкс без поющих мышц) — он «говорит» хлопаньем клюва. Новое исследование **Magne Husby (Nord University) и Arild Husby (Uppsala University), журнал *Ibis***: перебрали все 203 современных семейства птиц — хлопанье клювом есть в **47 (≈ 23 %)**; чаще у крупных птиц с длинным клювом; чаще всего — предупреждение хищникам (28 из 38 семейств), также территория (7) и пара/птенцы (18); возникало независимо несколько раз.
+  Предыстория: заметка Husby 2024 — первая запись хлопанья у серой вороны (фотоловушка для зайцев, морковь, Тана, Финнмарк, 9.05.2021). Примеры: аист, китоглав, виргинский филин, белоногий лягушкорот, темноспинные альбатросы (и Wisdom, вернувшаяся на Мидуэй в декабре 2026), рисовки (Soma & Mori 2015).
+  Новость — **N+1 25.12.2026 (русский)**; по-английски новостей об исследовании не нашёл. Настроение: **удивительное / смешное**.
+- **YouTube проверен** (yt-search run 51842881527 + WebSearch по youtube.com, EN/RU/NO): **об исследовании нет ни одного видео** — приоритет 1. Есть только Shorts про аиста и китоглава и старые ролики про китоглава (Animalogic 5:33, 2018).
+- **Отброшены в этом запуске:** протез ноги на Тамани (медицинская тема), слизень и моллюск из порта Сиракуз (широко по-английски), рысь с мячом (подлинность под вопросом), кольцо из Гераклеи Синтики, паук *Paratheuma wido*, рацион грифов, крепость Гнёздова. Подробно — в `script.md`.
+- **Реконструкции Omni Flash: 2 клипа = $0.91** (фотоловушка: две серые вороны у моркови на снегу; ворона хлопает клювом и толкает другую — обе с первого раза). **Декабрь: $26.04** (потолок в коде $40; $30 из задания не превышен).
+- Мелочи, на которые стоит глянуть: самих ворон из Таны и записей авторов в видео нет (не под свободной лицензией) — 2 реконструкции + фото серых ворон Commons; Тана — летнее фото (подписано); китоглавы — фото из птичьего парка Вальсроде (клеток в кадре нет) и East Africa; под общими словами — другие птицы без подписи (сипуха, ушастая сова, совка, моевки, пеликаны, цапля, страус, ворон, птенцы дрозда); 7:30 — клип со скворцами над руинами пирса (Брайтон, без подписи); 4:16 — совка в траве (без подписи) перед виргинским филином; обложка: текст «NO VOICE? CLAP!» чуть заходит на левого аиста; подписи RECONSTRUCTION (1:04, 1:16) на листах кадров закрыты меткой времени — в shots.json есть; счётчики «≈ 18 %», «11 %» — промежуточные числа анимации. Произношение (ASR, послушать): Magne → «magna», Arild → «arreald», Laysan → «lysan», Masayo → «maseo», syrinx → «searings».
+
+**Details (Claude Code):**
+- Folder `episodes/032-bill-clapping` (`"language": "en"`, en-US-AndrewNeural, 1379 words, voice 8:40). Subscribe: word «subscribe» at 0:36 and 8:31 (narration timeline).
+  Uploaded by `upload-built.yml` (run 51864123170; the first try 51862319148 hung in checkout for 18 min and was cancelled before any upload) from the reviewed build run **51858587423**.
+- New stock profile `bill-birds` (storks, shoebill, owls, albatrosses, crows, sparrows; drops people, babies/«stork brings the baby», Christmas, pets/cages/parrots, prey, weapons, kite-flying, penguins).
+- Pictures: 44 picture shots (Commons/USFWS/NOAA/BLM: hooded crows, raven, jay, mountain hare, Tana, Uppsala University, white storks (Rust, Morocco, in flight), red kite, shoebills, great horned owls, tawny frogmouths, Laysan albatrosses and Wisdom, Java sparrows, «Representatives of 32 Neoaves families» figure), 41 Pixabay clips, 2 Omni clips, 1 code map (Finnmark, Tana — approximate), English overlays.
+- Pixabay stock for single species is thin (storks ≈ 30 clips, owls ≈ 15, no shoebill/albatross/Java sparrow): candidates round 1 had off-topic fallbacks (kites, waterfalls, tornado) → per-shot queries + Commons photos (rounds 2–3).
+- Builds: 1 (51848179751) stopped at realimg — face detector on 8 bird photos → `faces_ok` with reasons. Build 2 (51848978166) reviewed (all 9 sheets every 2 s) → fixes: mating storks replaced, a black crow under «hooded crow» replaced, portrait photos cropped heads off (focus_y), unclear «Wisdom (front)» photo replaced, near-empty sky clips replaced, owl caption moved onto the great horned owl. Build 3 (51854077632) reviewed, all sheets OK, but **stopped at fill_meta: description 5139 > 5000** → shorter description. Build 4 (51858587423, new thumbnail from the stork-pair photo) — same picks as build 3, sheets checked again; length 8:40; no faces of people, no logos, no Cyrillic in frames, no prey/dead animals.
+- Azure TTS answered 429 in builds (word times «mixed»).
+
 
 ## Episode 031 «An emperor penguin bone from the port of Antwerp» — uploaded UNLISTED (scheduled run, 2026-12-24)
 **Кратко для Бориса (по-русски):**

@@ -7,7 +7,49 @@
   "bird flying",
   "nature"
  ],
- "picks": {},
+ "picks": {
+  "hook-01": "pix:135786",
+  "hook-02": "pix:119298",
+  "hook-03": "pix:125369",
+  "hook-04": "pix:238617",
+  "hook_question-01": "pix:39998",
+  "hook_question-02": "pix:45810",
+  "hook_question-03": "pix:85715",
+  "hook_question-04": "pix:174310",
+  "the_crow-01": "pix:321568",
+  "the_professor-01": "pix:14205",
+  "the_professor-05": "pix:182946",
+  "the_study-03": "pix:357054",
+  "the_study-04": "pix:124724",
+  "the_study-05": "pix:134476",
+  "the_study-06": "pix:134186",
+  "the_study-07": "pix:71212",
+  "the_study-08": "pix:285973",
+  "stork-02": "pix:274591",
+  "stork-03": "pix:109728",
+  "owls-01": "pix:204010",
+  "owls-02": "pix:381036",
+  "owls-06": "pix:52003",
+  "albatross-04": "pix:251404",
+  "why_big-01": "pix:42088",
+  "why_big-02": "pix:145199",
+  "why_big-03": "pix:28493",
+  "why_big-04": "pix:44411",
+  "why_big-05": "pix:249152",
+  "why_big-07": "pix:369739",
+  "why_reasons-01": "pix:149575",
+  "why_reasons-02": "pix:393",
+  "why_reasons-03": "pix:186645",
+  "why_reasons-06": "pix:179723",
+  "evolution-01": "pix:140111",
+  "evolution-02": "pix:382582",
+  "evolution-03": "pix:12793",
+  "evolution-04": "pix:185947",
+  "evolution-05": "pix:49671",
+  "finale-01": "pix:190263",
+  "finale-05": "pix:289129",
+  "finale-07": "pix:217519"
+ },
  "scenes": {
   "hook": {
    "queries": [
@@ -254,7 +296,7 @@
    "overlays": [
     {
      "template": "lower-third",
-     "cue": "A great horned owl that feels threatened",
+     "cue": "snaps its beak, with a sharp clacking sound",
      "data": {
       "text": "great horned owl",
       "sub": "Bubo virginianus"
@@ -537,14 +579,15 @@
    "type": "external-image",
    "source": "commons:File:Заяц-беляк.jpg",
    "motion": "push-in",
-   "caption": "mountain hare · Lepus timidus"
+   "caption": "mountain hare · Lepus timidus",
+   "asset_id": "commons-mountain-hare-lepus-timidus"
   },
   "the_fight-01": {
-   "query": "hooded crow",
-   "queries": [
-    "hooded crow pair",
-    "crow snow"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Hooded crow (Corvus cornix) at Gulf of Trieste.jpg",
+   "motion": "push-in",
+   "caption": "hooded crow · Corvus cornix",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet"
   },
   "the_fight-03": {
    "type": "external-image",
@@ -597,11 +640,11 @@
    "caption": "Uppsala University · Sweden"
   },
   "the_study-02": {
-   "query": "flock of birds",
-   "queries": [
-    "birds flock sky",
-    "starlings"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Representatives of 32 Neoaves families - journal.pone.0054848.g001.png",
+   "motion": "push-in",
+   "caption": "birds from 32 families · McCormack et al., PLoS ONE 2013",
+   "faces_ok": "false face hit on bird drawings, no people: checked by eye on the contact sheet"
   },
   "the_study-03": {
    "query": "bird perched branch",
@@ -646,11 +689,11 @@
    ]
   },
   "stork-01": {
-   "query": "stork chick nest",
-   "queries": [
-    "storks chicks",
-    "stork nest chicks"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Ciconia ciconia nest in Rust, Burgenland, Austria, 20220424 1631 4798.jpg",
+   "motion": "push-in",
+   "caption": "white storks on the nest · Rust, Austria",
+   "focus_y": 0.2
   },
   "stork-02": {
    "query": "stork nest building",
@@ -660,18 +703,18 @@
    ]
   },
   "stork-03": {
-   "query": "stork clapping",
+   "query": "stork",
    "queries": [
-    "stork clattering beak",
-    "stork beak open"
+    "white stork",
+    "storks"
    ]
   },
   "stork-04": {
-   "query": "storks nest spring",
-   "queries": [
-    "stork pair",
-    "storks couple"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1725 5407.jpg",
+   "motion": "push-in",
+   "caption": "white storks on the nest · Rust, Austria",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet"
   },
   "stork-05": {
    "type": "external-image",
@@ -680,11 +723,10 @@
    "caption": "white storks greeting on the nest"
   },
   "stork-06": {
-   "query": "stork wings",
-   "queries": [
-    "stork landing nest",
-    "stork landing"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1329 5068.jpg",
+   "motion": "push-in",
+   "caption": "white stork on its nest"
   },
   "stork-07": {
    "type": "external-image",
@@ -693,24 +735,26 @@
    "caption": "red kite · Milvus milvus"
   },
   "stork-08": {
-   "query": "stork colony",
-   "queries": [
-    "many storks",
-    "storks group"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1722 5396.jpg",
+   "motion": "push-in",
+   "caption": "white stork · Rust, Austria",
+   "focus_y": 0.2
   },
   "shoebill-01": {
    "type": "external-image",
    "source": "commons:File:Balaeniceps rex (Schuhschnabel - Shoebill) - Weltvogelpark Walsrode 2010-10.jpg",
    "motion": "push-in",
    "caption": "shoebill · Balaeniceps rex",
-   "asset_id": "commons-shoebill-walsrode-2010-10"
+   "asset_id": "commons-shoebill-walsrode-2010-10",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet"
   },
   "shoebill-02": {
    "type": "external-image",
    "source": "commons:File:Balaeniceps rex -East Africa-8.jpg",
    "motion": "push-in",
-   "caption": "shoebill · East Africa"
+   "caption": "shoebill · East Africa",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet"
   },
   "shoebill-03": {
    "type": "external-image",
@@ -720,17 +764,16 @@
    "asset_id": "commons-shoebill-walsrode-2011"
   },
   "shoebill-04": {
-   "query": "shoebill",
-   "queries": [
-    "shoebill stork",
-    "papyrus swamp"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Schuhschnabel Weltvogelpark Walsrode 2014.jpg",
+   "motion": "push-in",
+   "caption": "shoebill"
   },
   "owls-01": {
-   "query": "great horned owl",
+   "query": "owl",
    "queries": [
-    "horned owl",
-    "eagle owl"
+    "owls",
+    "owl bird"
    ]
   },
   "owls-02": {
@@ -742,22 +785,22 @@
   },
   "owls-03": {
    "type": "external-image",
-   "source": "commons:File:Great Horned Owlets (41437064424).jpg",
+   "source": "commons:File:Great Horned Owl with sleeping owlets (51999289905).jpg",
    "motion": "push-in",
-   "caption": "great horned owl with owlets · USFWS"
+   "caption": "great horned owl · Bubo virginianus"
   },
   "owls-04": {
-   "query": "owl night",
-   "queries": [
-    "owl dark",
-    "owl moon"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Great Horned Owlets (41437064424).jpg",
+   "motion": "push-in",
+   "caption": "great horned owlets with a parent · USFWS"
   },
   "owls-05": {
    "type": "external-image",
-   "source": "commons:File:Tawny frogmouth owl (Podargus strigoides) 01.jpg",
+   "source": "commons:File:A Tawny frogmouth, Podargus strigoides.jpg",
    "motion": "push-in",
-   "caption": "tawny frogmouth · Podargus strigoides"
+   "caption": "tawny frogmouth · Podargus strigoides",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet"
   },
   "owls-06": {
    "query": "tawny frogmouth",
@@ -805,28 +848,33 @@
   },
   "albatross-07": {
    "type": "external-image",
-   "source": "commons:File:USFWS Wisdom on 25Dec15 (23418300434).jpg",
+   "source": "commons:File:PMNM - Wisdom And New 2017 Chick (33181525601).jpg",
    "motion": "push-in",
-   "caption": "Wisdom (front) · Midway Atoll · USFWS"
+   "caption": "Wisdom with her chick · 2017 · NOAA",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet"
   },
   "sparrow-01": {
    "type": "external-image",
    "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7822-topaz-denoiseraw.jpg",
    "motion": "push-in",
-   "caption": "Java sparrow · Lonchura oryzivora"
+   "caption": "Java sparrow · Lonchura oryzivora",
+   "focus_y": 0.25
   },
   "sparrow-02": {
    "type": "external-image",
    "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7835-topaz-denoiseraw.jpg",
    "motion": "push-in",
-   "caption": "Java sparrow"
+   "caption": "Java sparrow",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.25
   },
   "sparrow-03": {
-   "query": "finch singing",
-   "queries": [
-    "songbird singing",
-    "bird singing"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7782-topaz-denoiseraw.jpg",
+   "motion": "push-in",
+   "caption": "Java sparrow",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.25
   },
   "sparrow-04": {
    "type": "external-image",
@@ -838,7 +886,8 @@
    "type": "external-image",
    "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7841-topaz-denoiseraw.jpg",
    "motion": "push-in",
-   "caption": "Java sparrow"
+   "caption": "Java sparrow",
+   "focus_y": 0.25
   },
   "why_big-01": {
    "query": "stork flying sky",
@@ -896,17 +945,17 @@
    ]
   },
   "why_reasons-02": {
-   "query": "crows",
+   "query": "crow bird",
    "queries": [
-    "crows flock",
-    "rooks"
+    "corvid",
+    "crow flying"
    ]
   },
   "why_reasons-03": {
-   "query": "stork feeding chicks",
+   "query": "bird nest chicks",
    "queries": [
-    "stork chicks",
-    "storks nest chicks"
+    "nest chicks",
+    "chicks nest"
    ]
   },
   "why_reasons-04": {
@@ -916,17 +965,16 @@
    "caption": "Laysan albatross pair · Midway Atoll"
   },
   "why_reasons-05": {
-   "query": "barn owl",
-   "queries": [
-    "little owl",
-    "owl"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Great horned owl family (53772047296).jpg",
+   "motion": "push-in",
+   "caption": "great horned owlets · BLM"
   },
   "why_reasons-06": {
-   "query": "eagle owl",
+   "query": "owl nature",
    "queries": [
-    "owl wings",
-    "owl flying"
+    "owl feathers",
+    "owl eyes closeup"
    ]
   },
   "evolution-01": {
@@ -975,20 +1023,23 @@
    "type": "external-image",
    "source": "commons:File:Balaeniceps rex - Weltvogelpark Walsrode 2010-09-18.jpg",
    "motion": "push-in",
-   "caption": "shoebill"
+   "caption": "shoebill",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.15
   },
   "finale-03": {
-   "query": "owl perched",
-   "queries": [
-    "owl looking",
-    "owl"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Tawny Frogmouth 1.jpg",
+   "motion": "push-in",
+   "caption": "tawny frogmouth",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet"
   },
   "finale-04": {
    "type": "external-image",
    "source": "commons:File:Laysan Albatross Sand Island Midway Atoll 2019-01-20 18-54-49 (46413416275).jpg",
    "motion": "push-in",
-   "caption": "Laysan albatrosses"
+   "caption": "Laysan albatrosses",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet"
   },
   "finale-05": {
    "query": "hooded crow perched",
@@ -1001,21 +1052,23 @@
    "type": "external-image",
    "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7839-topaz-denoiseraw.jpg",
    "motion": "push-in",
-   "caption": "Java sparrow"
+   "caption": "Java sparrow",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet",
+   "focus_y": 0.25
   },
   "finale-07": {
-   "query": "storks nest sunset",
+   "query": "sunset birds",
    "queries": [
-    "stork sunset",
-    "stork evening"
+    "birds sunset sky",
+    "bird silhouette sunset"
    ]
   },
   "finale-08": {
-   "query": "storks flying sunset",
-   "queries": [
-    "birds flying sunset sky",
-    "sunset sky birds"
-   ]
+   "type": "external-image",
+   "source": "commons:File:White stork (Ciconia ciconia) in flight with transmitter.jpg",
+   "motion": "push-in",
+   "caption": "white stork in flight",
+   "faces_ok": "false face hit on a bird photo, no people: checked by eye on the contact sheet"
   }
  }
 }
