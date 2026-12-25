@@ -691,6 +691,31 @@ TOPIC_PROFILES = {
                 "halloween", "fireworks", "concert", "party", "puffin", "puffins"},
         any={"penguin", "penguins", "zoo", "aquarium", "enclosure", "captivity", "pool", "water", "swimming", "bird", "birds"},
         note="Penguins in a zoo or aquarium, without visitors or keepers in the frame; no faces/hands, toys/CGI; 16:9, no black bars"),
+    "bill-birds": dict(   # 032 birds that clap their bills: storks, shoebill, owls, frogmouths, albatrosses, crows, sparrows, wetlands, snow
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face", "portrait",
+                "hand", "hands", "finger", "holding", "tourist", "tourists", "crowd", "selfie", "hiker", "photographer",
+                "baby", "babies", "newborn", "pregnant", "pregnancy", "diaper", "birth", "christmas", "santa", "xmas", "gift",
+                "pet", "pets", "cage", "caged", "parrot", "parrots", "budgie", "budgerigar", "cockatiel", "pet shop", "feeding",
+                "hunt", "hunting", "hunter", "kill", "killing", "prey", "attack", "attacking", "catch", "catching", "eating",
+                "dead", "death", "skull", "skeleton", "blood", "carcass", "meat", "injured", "wounded", "mouse", "rat",
+                "weapon", "gun", "machine gun", "rifle", "war", "soldier", "military", "fire", "burning", "flames", "explosion",
+                "smoke", "plush", "toy", "toys", "cartoon", "3d", "animation", "render", "cgi", "ai", "illustration",
+                "drawing", "painting", "figurine", "statue", "sculpture", "logo", "brand", "text", "phone", "screen",
+                "halloween", "horror", "scary", "spooky", "fireworks", "concert", "party", "car", "cars", "traffic", "highway",
+                "falconry", "falconer", "glove", "leash", "circus", "costume", "tropical resort", "pool", "beach umbrella"},
+        any={"bird", "birds", "stork", "storks", "white stork", "nest", "nests", "shoebill", "owl", "owls", "owlet", "owlets",
+             "frogmouth", "albatross", "albatrosses", "seabird", "seabirds", "crow", "crows", "hooded crow", "raven", "jay",
+             "sparrow", "sparrows", "finch", "kite", "red kite", "wings", "flight", "flying", "feathers", "beak", "bill",
+             "wetland", "wetlands", "swamp", "marsh", "lake", "river", "papyrus", "reeds", "savanna", "africa", "uganda",
+             "snow", "winter", "spring", "birch", "forest", "tree", "trees", "branch", "branches", "tundra", "norway",
+             "finnmark", "lapland", "mountains", "hare", "rabbit", "roof", "roofs", "chimney", "village", "meadow", "field",
+             "ocean", "sea", "island", "atoll", "waves", "sky", "clouds", "sunset", "sunrise", "dawn", "dusk", "night",
+             "moon", "nature", "wildlife", "aerial", "drone"},
+        note="Birds that clap their bills: white storks on nests, shoebills in wetlands, owls and frogmouths on branches, "
+             "albatrosses and seabirds on islands, crows and jays, sparrows/finches in the wild, Arctic Norway in spring snow, "
+             "hares; no people/faces/hands, babies or 'stork brings the baby', Christmas, pets/cages/parrots, hunting/prey/dead "
+             "animals, weapons, toys/CGI/paintings; 16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "
