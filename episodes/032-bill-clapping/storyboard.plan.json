@@ -1,0 +1,468 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 032 (birds that clap their bills; Husby & Husby, Ibis, via N+1 25.12.2026). English overlays. Species named in the narration are shown only as that species (stock tags or Commons photos with captions).",
+ "stock_profile": "bill-birds",
+ "max_shot": 7.0,
+ "fallback": [
+  "birds",
+  "bird flying",
+  "nature"
+ ],
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "white stork",
+    "stork nest",
+    "storks nest roof",
+    "stork clapping"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "It throws its head back",
+     "data": {
+      "text": "white stork",
+      "sub": "Ciconia ciconia"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "storks nest",
+    "white storks",
+    "stork flying",
+    "birds flying"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "But a new study shows",
+     "data": {
+      "text": "A new study",
+      "sub": "journal Ibis"
+     }
+    }
+   ]
+  },
+  "the_crow": {
+   "queries": [
+    "norway snow spring",
+    "lapland snow",
+    "birch forest snow",
+    "mountain hare",
+    "snowy tundra"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Our story starts in the far north of Norway",
+     "data": {
+      "title": "Finnmark, Norway",
+      "center": [
+       69.6,
+       24.0
+      ],
+      "span_km": 900,
+      "points": [
+       {
+        "lat": 70.2,
+        "lon": 28.2,
+        "label": "Tana"
+       }
+      ],
+      "note": "9 May 2021 · position approximate"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "And someone had set up a wildlife camera",
+     "data": {
+      "text": "Wildlife camera",
+      "sub": "bait: carrots for mountain hares"
+     }
+    }
+   ]
+  },
+  "the_fight": {
+   "queries": [
+    "hooded crow",
+    "crow snow",
+    "crows",
+    "crow"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The first crow pointed its bill down",
+     "data": {
+      "text": "hooded crow",
+      "sub": "Corvus cornix"
+     }
+    }
+   ]
+  },
+  "the_professor": {
+   "queries": [
+    "raven",
+    "jay bird",
+    "crow",
+    "norway landscape"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "This little scene became a scientific note",
+     "data": {
+      "text": "Magne Husby",
+      "sub": "Nord University, Norway"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "In two thousand twenty-four, his note became",
+     "data": {
+      "text": "Ornis Norvegica · 2024",
+      "sub": "first record for the hooded crow"
+     }
+    }
+   ]
+  },
+  "the_study": {
+   "queries": [
+    "birds flock",
+    "birds flying sky",
+    "sparrow",
+    "stork",
+    "owl",
+    "seabirds"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Now, Magne Husby and Arild Husby",
+     "data": {
+      "text": "Magne Husby · Arild Husby",
+      "sub": "Nord University · Uppsala University · journal Ibis"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "Then they went through all two hundred and three",
+     "data": {
+      "value": "203",
+      "label": "living bird families",
+      "note": "checked one by one",
+      "group": false
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "In forty-seven of those families",
+     "data": {
+      "value": "47",
+      "label": "families with bill clapping",
+      "note": "out of 203",
+      "group": false
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "That's almost a quarter",
+     "data": {
+      "value": "23",
+      "label": "of all bird families",
+      "note": "almost a quarter",
+      "prefix": "≈ ",
+      "suffix": " %"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Twenty-three of them are songbirds",
+     "data": {
+      "text": "23 songbird families + 24 others"
+     }
+    }
+   ]
+  },
+  "stork": {
+   "queries": [
+    "white stork nest",
+    "storks nest",
+    "stork flying",
+    "storks chicks nest",
+    "red kite"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "White storks do have a voice box",
+     "data": {
+      "text": "syrinx: no singing muscles",
+      "sub": "the white stork's voice box"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Males clap to hold their nest",
+     "data": {
+      "text": "Clapping:",
+      "sub": "territory · greeting · warning"
+     }
+    }
+   ]
+  },
+  "shoebill": {
+   "queries": [
+    "shoebill",
+    "shoebill stork",
+    "swamp africa",
+    "papyrus swamp",
+    "wetland africa"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Now meet a bird that is often called",
+     "data": {
+      "text": "shoebill",
+      "sub": "Balaeniceps rex · Africa"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "It can stand up to one and a half",
+     "data": {
+      "value": "1.5",
+      "label": "meters tall",
+      "note": "wingspan up to 2.6 m",
+      "prefix": "up to ",
+      "decimals": 1
+     }
+    }
+   ]
+  },
+  "owls": {
+   "queries": [
+    "great horned owl",
+    "owl",
+    "owl night",
+    "owlets",
+    "tawny frogmouth"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "A great horned owl that feels threatened",
+     "data": {
+      "text": "great horned owl",
+      "sub": "Bubo virginianus"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "the tawny frogmouth",
+     "data": {
+      "text": "tawny frogmouth",
+      "sub": "closer to the nightjars than to owls"
+     }
+    }
+   ]
+  },
+  "albatross": {
+   "queries": [
+    "albatross",
+    "laysan albatross",
+    "albatross dance",
+    "seabird island",
+    "ocean waves"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Laysan albatrosses snap their bills",
+     "data": {
+      "text": "Laysan albatross",
+      "sub": "Phoebastria immutabilis"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Its moves have names",
+     "data": {
+      "text": "sky snap · bob strut",
+      "sub": "rapid bill clapper"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Her name is Wisdom",
+     "data": {
+      "text": "Wisdom · banded 1956",
+      "sub": "at least 75 years old · Midway Atoll"
+     }
+    }
+   ]
+  },
+  "sparrow": {
+   "queries": [
+    "java sparrow",
+    "sparrow singing",
+    "finch",
+    "small bird branch",
+    "sparrow"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Java sparrows are small songbirds",
+     "data": {
+      "text": "Java sparrow",
+      "sub": "Lonchura oryzivora"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "More than half of all their songs",
+     "data": {
+      "value": "59",
+      "label": "of songs had bill clicks",
+      "note": "30 males · Soma & Mori, PLoS ONE 2015",
+      "suffix": " %"
+     }
+    }
+   ]
+  },
+  "why_big": {
+   "queries": [
+    "stork flying",
+    "pelican",
+    "heron",
+    "bird beak closeup",
+    "stork"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The bigger the bird",
+     "data": {
+      "text": "bigger body + longer bill",
+      "sub": "= more clapping"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "What didn't matter",
+     "data": {
+      "text": "No link:",
+      "sub": "bill curve · diet · habitat · singing"
+     }
+    }
+   ]
+  },
+  "why_reasons": {
+   "queries": [
+    "birds",
+    "owl",
+    "stork nest",
+    "crow",
+    "birds nest chicks"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "For thirty-eight families",
+     "data": {
+      "text": "38 families",
+      "sub": "with known reasons"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "In seven families",
+     "data": {
+      "value": "7",
+      "label": "families · territory",
+      "group": false
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "In eighteen, they clap",
+     "data": {
+      "value": "18",
+      "label": "families · mates, partners, chicks",
+      "group": false
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "in twenty-eight families, is a warning",
+     "data": {
+      "value": "28",
+      "label": "families · warning to predators",
+      "group": false
+     }
+    }
+   ]
+  },
+  "evolution": {
+   "queries": [
+    "tree branches",
+    "birds flying sunset",
+    "forest",
+    "birds flock sky"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "It seems to have evolved again and again",
+     "data": {
+      "text": "evolved again and again",
+      "sub": "independently, in different branches"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "white stork",
+    "storks sunset",
+    "owl",
+    "albatross",
+    "birds sunset"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Almost a quarter of all bird families",
+     "data": {
+      "value": "47",
+      "label": "of 203 bird families",
+      "note": "clap their bills",
+      "group": false
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "the_crow-04": {
+   "type": "video",
+   "source": "veo:crow_camera",
+   "veo": {
+    "prompt": "Trail camera view at dawn in a snowy northern birch landscape in May, patches of brown ground, a few orange carrots lying on the snow as bait, two hooded crows (grey body, black head and wings) landing near the carrots, static wide shot from a camera fixed on a tree, no people, no text, no timestamp, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "the_fight-02": {
+   "type": "video",
+   "source": "veo:crow_clap",
+   "veo": {
+    "prompt": "Close view on snow, two hooded crows (grey body, black head and wings) facing each other near orange carrots, one crow points its bill down, raises the feathers of its head and neck and rapidly opens and closes its bill, then pushes the other crow with its body, overcast northern light, static camera, no people, no text, no logos, documentary style",
+    "seconds": 6
+   }
+  }
+ }
+}
