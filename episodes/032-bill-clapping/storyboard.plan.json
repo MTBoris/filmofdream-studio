@@ -7,7 +7,52 @@
   "bird flying",
   "nature"
  ],
- "picks": {},
+ "picks": {
+  "hook-01": "pix:135786",
+  "hook-02": "pix:119298",
+  "hook-03": "pix:125369",
+  "hook-04": "pix:238617",
+  "hook_question-01": "pix:39998",
+  "hook_question-02": "pix:45810",
+  "hook_question-03": "pix:85715",
+  "hook_question-04": "pix:174310",
+  "the_crow-01": "pix:321568",
+  "the_fight-01": "pix:208239",
+  "the_professor-01": "pix:14205",
+  "the_professor-05": "pix:182946",
+  "the_study-02": "pix:8623",
+  "the_study-03": "pix:357054",
+  "the_study-04": "pix:124724",
+  "the_study-05": "pix:134476",
+  "the_study-06": "pix:134186",
+  "the_study-07": "pix:71212",
+  "the_study-08": "pix:285973",
+  "stork-02": "pix:274591",
+  "stork-03": "pix:109728",
+  "owls-01": "pix:204010",
+  "owls-02": "pix:381036",
+  "owls-06": "pix:52003",
+  "albatross-04": "pix:251404",
+  "sparrow-03": "pix:29362",
+  "why_big-01": "pix:42088",
+  "why_big-02": "pix:145199",
+  "why_big-03": "pix:28493",
+  "why_big-04": "pix:44411",
+  "why_big-05": "pix:249152",
+  "why_big-07": "pix:369739",
+  "why_reasons-01": "pix:149575",
+  "why_reasons-02": "pix:393",
+  "why_reasons-03": "pix:186645",
+  "why_reasons-06": "pix:179723",
+  "evolution-01": "pix:140111",
+  "evolution-02": "pix:382582",
+  "evolution-03": "pix:184151",
+  "evolution-04": "pix:185947",
+  "evolution-05": "pix:49671",
+  "finale-01": "pix:190263",
+  "finale-05": "pix:289129",
+  "finale-07": "pix:217519"
+ },
  "scenes": {
   "hook": {
    "queries": [
@@ -678,11 +723,10 @@
    "caption": "white storks greeting on the nest"
   },
   "stork-06": {
-   "query": "stork nest",
-   "queries": [
-    "white stork nest",
-    "nest stork"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1329 5068.jpg",
+   "motion": "push-in",
+   "caption": "white stork on its nest"
   },
   "stork-07": {
    "type": "external-image",
@@ -738,16 +782,15 @@
   },
   "owls-03": {
    "type": "external-image",
-   "source": "commons:File:Great Horned Owlets (41437064424).jpg",
+   "source": "commons:File:Great Horned Owl with sleeping owlets (51999289905).jpg",
    "motion": "push-in",
-   "caption": "great horned owl with owlets · USFWS"
+   "caption": "great horned owl · Bubo virginianus"
   },
   "owls-04": {
-   "query": "owl wildlife",
-   "queries": [
-    "owl perch",
-    "owl animal"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Great Horned Owlets (41437064424).jpg",
+   "motion": "push-in",
+   "caption": "great horned owlets with a parent · USFWS"
   },
   "owls-05": {
    "type": "external-image",
@@ -912,11 +955,10 @@
    "caption": "Laysan albatross pair · Midway Atoll"
   },
   "why_reasons-05": {
-   "query": "barn owl",
-   "queries": [
-    "little owl",
-    "owl"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Great horned owl family (53772047296).jpg",
+   "motion": "push-in",
+   "caption": "great horned owlets · BLM"
   },
   "why_reasons-06": {
    "query": "owl nature",
@@ -974,11 +1016,10 @@
    "caption": "shoebill"
   },
   "finale-03": {
-   "query": "owl perched",
-   "queries": [
-    "owl looking",
-    "owl"
-   ]
+   "type": "external-image",
+   "source": "commons:File:A Tawny frogmouth, Podargus strigoides.jpg",
+   "motion": "push-in",
+   "caption": "tawny frogmouth"
   },
   "finale-04": {
    "type": "external-image",
@@ -1007,11 +1048,10 @@
    ]
   },
   "finale-08": {
-   "query": "storks flying sunset",
-   "queries": [
-    "birds flying sunset sky",
-    "sunset sky birds"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Ciconia ciconia - Heidelberg.jpg",
+   "motion": "push-in",
+   "caption": "white stork"
   }
  }
 }
