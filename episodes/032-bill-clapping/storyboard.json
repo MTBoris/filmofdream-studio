@@ -10,56 +10,40 @@
     {
      "id": "hook-01",
      "type": "stock",
-     "query": "white stork",
+     "query": "white stork nest",
      "queries": [
       "stork nest",
-      "storks nest roof",
-      "stork clapping",
-      "birds",
-      "bird flying",
-      "nature"
+      "white stork"
      ],
      "dur": 5.38
     },
     {
      "id": "hook-02",
      "type": "stock",
-     "query": "stork nest",
+     "query": "stork pair nest",
      "queries": [
-      "white stork",
-      "storks nest roof",
-      "stork clapping",
-      "birds",
-      "bird flying",
-      "nature"
+      "storks nest",
+      "white storks"
      ],
      "dur": 5.38
     },
     {
      "id": "hook-03",
      "type": "stock",
-     "query": "storks nest roof",
+     "query": "stork chimney",
      "queries": [
-      "white stork",
-      "stork nest",
-      "stork clapping",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork roof nest",
+      "stork nest roof"
      ],
      "dur": 5.38
     },
     {
      "id": "hook-04",
      "type": "stock",
-     "query": "stork clapping",
+     "query": "white stork clattering",
      "queries": [
-      "white stork",
-      "stork nest",
-      "storks nest roof",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork beak",
+      "stork head"
      ],
      "dur": "rest",
      "overlay": {
@@ -80,14 +64,10 @@
     {
      "id": "hook_question-01",
      "type": "stock",
-     "query": "storks nest",
+     "query": "storks nest tree",
      "queries": [
-      "white storks",
-      "stork flying",
-      "birds flying",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork nest tree",
+      "stork"
      ],
      "dur": 5.66,
      "overlay": {
@@ -102,14 +82,10 @@
     {
      "id": "hook_question-02",
      "type": "stock",
-     "query": "white storks",
+     "query": "white stork meadow",
      "queries": [
-      "storks nest",
-      "stork flying",
-      "birds flying",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork walking",
+      "stork field"
      ],
      "dur": 5.66
     },
@@ -118,26 +94,18 @@
      "type": "stock",
      "query": "stork flying",
      "queries": [
-      "storks nest",
-      "white storks",
-      "birds flying",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork flight",
+      "storks flying"
      ],
      "dur": 5.66
     },
     {
      "id": "hook_question-04",
      "type": "stock",
-     "query": "birds flying",
+     "query": "storks flying sky",
      "queries": [
-      "storks nest",
-      "white storks",
-      "stork flying",
-      "birds",
-      "bird flying",
-      "nature"
+      "flock storks",
+      "stork migration"
      ],
      "dur": "rest"
     }
@@ -150,15 +118,10 @@
     {
      "id": "the_crow-01",
      "type": "stock",
-     "query": "norway snow spring",
+     "query": "lapland snow",
      "queries": [
-      "lapland snow",
-      "birch forest snow",
-      "mountain hare",
       "snowy tundra",
-      "birds",
-      "bird flying",
-      "nature"
+      "norway winter landscape"
      ],
      "dur": 5.55,
      "overlay": {
@@ -184,33 +147,19 @@
     },
     {
      "id": "the_crow-02",
-     "type": "stock",
-     "query": "lapland snow",
-     "queries": [
-      "norway snow spring",
-      "birch forest snow",
-      "mountain hare",
-      "snowy tundra",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 5.55
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.55,
+     "source": "commons:File:Geaidnonjoaski valley in Tana, Troms og Finnmark, Norway, 2022 August.jpg",
+     "caption": "Tana, Finnmark, Norway · summer photo"
     },
     {
      "id": "the_crow-03",
-     "type": "stock",
-     "query": "birch forest snow",
-     "queries": [
-      "norway snow spring",
-      "lapland snow",
-      "mountain hare",
-      "snowy tundra",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 7.31,
+     "source": "commons:File:Заяц-беляк.jpg",
+     "caption": "mountain hare · Lepus timidus",
      "overlay": {
       "template": "lower-third",
       "cue": "And someone had set up a wildlife camera",
@@ -241,12 +190,8 @@
      "type": "stock",
      "query": "hooded crow",
      "queries": [
-      "crow snow",
-      "crows",
-      "crow",
-      "birds",
-      "bird flying",
-      "nature"
+      "hooded crow pair",
+      "crow snow"
      ],
      "dur": 5.81,
      "overlay": {
@@ -270,31 +215,19 @@
     },
     {
      "id": "the_fight-03",
-     "type": "stock",
-     "query": "crows",
-     "queries": [
-      "hooded crow",
-      "crow snow",
-      "crow",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 5.81
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.81,
+     "source": "commons:File:Corvus cornix (6879966633).jpg",
+     "caption": "hooded crow · Corvus cornix"
     },
     {
      "id": "the_fight-04",
-     "type": "stock",
-     "query": "crow",
-     "queries": [
-      "hooded crow",
-      "crow snow",
-      "crows",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Playing in snow (52581239624).jpg",
+     "caption": "hooded crow in the snow"
     }
    ]
   },
@@ -305,14 +238,10 @@
     {
      "id": "the_professor-01",
      "type": "stock",
-     "query": "raven",
+     "query": "norway landscape",
      "queries": [
-      "jay bird",
-      "crow",
-      "norway landscape",
-      "birds",
-      "bird flying",
-      "nature"
+      "norway mountains lake",
+      "norway fjord"
      ],
      "dur": 6.69,
      "overlay": {
@@ -326,45 +255,27 @@
     },
     {
      "id": "the_professor-02",
-     "type": "stock",
-     "query": "jay bird",
-     "queries": [
-      "raven",
-      "crow",
-      "norway landscape",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 6.69
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.69,
+     "source": "commons:File:Corvus corax (Common Raven), Yosemite NP, CA, US - Diliff.jpg",
+     "caption": "common raven · Corvus corax"
     },
     {
      "id": "the_professor-03",
-     "type": "stock",
-     "query": "crow",
-     "queries": [
-      "raven",
-      "jay bird",
-      "norway landscape",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 6.69
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.69,
+     "source": "commons:File:Garrulus glandarius 1 Luc Viatour.jpg",
+     "caption": "Eurasian jay · Garrulus glandarius"
     },
     {
      "id": "the_professor-04",
-     "type": "stock",
-     "query": "norway landscape",
-     "queries": [
-      "raven",
-      "jay bird",
-      "crow",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.69,
+     "source": "commons:File:Corvus cornix - Hooded Crow, Giresun 01-4.jpg",
+     "caption": "hooded crow · Corvus cornix",
      "overlay": {
       "template": "lower-third",
       "cue": "In two thousand twenty-four, his note became",
@@ -377,14 +288,10 @@
     {
      "id": "the_professor-05",
      "type": "stock",
-     "query": "raven",
+     "query": "raven flying",
      "queries": [
-      "jay bird",
-      "crow",
-      "norway landscape",
-      "birds",
-      "bird flying",
-      "nature"
+      "crows flying",
+      "raven"
      ],
      "dur": "rest"
     }
@@ -396,19 +303,11 @@
    "shots": [
     {
      "id": "the_study-01",
-     "type": "stock",
-     "query": "birds flock",
-     "queries": [
-      "birds flying sky",
-      "sparrow",
-      "stork",
-      "owl",
-      "seabirds",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.34,
+     "source": "commons:File:Uppsala University 2023.jpg",
+     "caption": "Uppsala University · Sweden",
      "overlay": {
       "template": "lower-third",
       "cue": "Now, Magne Husby and Arild Husby",
@@ -421,32 +320,20 @@
     {
      "id": "the_study-02",
      "type": "stock",
-     "query": "birds flying sky",
+     "query": "flock of birds",
      "queries": [
-      "birds flock",
-      "sparrow",
-      "stork",
-      "owl",
-      "seabirds",
-      "birds",
-      "bird flying",
-      "nature"
+      "birds flock sky",
+      "starlings"
      ],
      "dur": 6.34
     },
     {
      "id": "the_study-03",
      "type": "stock",
-     "query": "sparrow",
+     "query": "bird perched branch",
      "queries": [
-      "birds flock",
-      "birds flying sky",
-      "stork",
-      "owl",
-      "seabirds",
-      "birds",
-      "bird flying",
-      "nature"
+      "songbird branch",
+      "bird tree"
      ],
      "dur": 6.34,
      "overlay": {
@@ -463,16 +350,10 @@
     {
      "id": "the_study-04",
      "type": "stock",
-     "query": "stork",
+     "query": "stork wading",
      "queries": [
-      "birds flock",
-      "birds flying sky",
-      "sparrow",
-      "owl",
-      "seabirds",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork pond",
+      "stork water"
      ],
      "dur": 7.25,
      "overlay": {
@@ -489,16 +370,10 @@
     {
      "id": "the_study-05",
      "type": "stock",
-     "query": "owl",
+     "query": "owl tree",
      "queries": [
-      "birds flock",
-      "birds flying sky",
-      "sparrow",
-      "stork",
-      "seabirds",
-      "birds",
-      "bird flying",
-      "nature"
+      "owl branch",
+      "owl forest"
      ],
      "dur": 5.51,
      "overlay": {
@@ -516,16 +391,10 @@
     {
      "id": "the_study-06",
      "type": "stock",
-     "query": "seabirds",
+     "query": "seabirds cliff",
      "queries": [
-      "birds flock",
-      "birds flying sky",
-      "sparrow",
-      "stork",
-      "owl",
-      "birds",
-      "bird flying",
-      "nature"
+      "seabird colony",
+      "gannets"
      ],
      "dur": 5.51,
      "overlay": {
@@ -539,32 +408,20 @@
     {
      "id": "the_study-07",
      "type": "stock",
-     "query": "birds flock",
+     "query": "sparrow",
      "queries": [
-      "birds flying sky",
-      "sparrow",
-      "stork",
-      "owl",
-      "seabirds",
-      "birds",
-      "bird flying",
-      "nature"
+      "house sparrow",
+      "tree sparrow"
      ],
      "dur": 5.51
     },
     {
      "id": "the_study-08",
      "type": "stock",
-     "query": "birds flying sky",
+     "query": "crow",
      "queries": [
-      "birds flock",
-      "sparrow",
-      "stork",
-      "owl",
-      "seabirds",
-      "birds",
-      "bird flying",
-      "nature"
+      "crow perched",
+      "raven perched"
      ],
      "dur": "rest"
     }
@@ -577,30 +434,20 @@
     {
      "id": "stork-01",
      "type": "stock",
-     "query": "white stork nest",
+     "query": "stork chick nest",
      "queries": [
-      "storks nest",
-      "stork flying",
-      "storks chicks nest",
-      "red kite",
-      "birds",
-      "bird flying",
-      "nature"
+      "storks chicks",
+      "stork nest chicks"
      ],
      "dur": 5.98
     },
     {
      "id": "stork-02",
      "type": "stock",
-     "query": "storks nest",
+     "query": "stork nest building",
      "queries": [
-      "white stork nest",
-      "stork flying",
-      "storks chicks nest",
-      "red kite",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork nest twigs",
+      "storks nest"
      ],
      "dur": 5.98,
      "overlay": {
@@ -615,47 +462,30 @@
     {
      "id": "stork-03",
      "type": "stock",
-     "query": "stork flying",
+     "query": "stork clapping",
      "queries": [
-      "white stork nest",
-      "storks nest",
-      "storks chicks nest",
-      "red kite",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork clattering beak",
+      "stork beak open"
      ],
      "dur": 5.98
     },
     {
      "id": "stork-04",
      "type": "stock",
-     "query": "storks chicks nest",
+     "query": "storks nest spring",
      "queries": [
-      "white stork nest",
-      "storks nest",
-      "stork flying",
-      "red kite",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork pair",
+      "storks couple"
      ],
      "dur": 5.98
     },
     {
      "id": "stork-05",
-     "type": "stock",
-     "query": "red kite",
-     "queries": [
-      "white stork nest",
-      "storks nest",
-      "stork flying",
-      "storks chicks nest",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.98,
+     "source": "commons:File:Ciconia ciconia, pair on nest, Morocco (16760467789).jpg",
+     "caption": "white storks greeting on the nest",
      "overlay": {
       "template": "lower-third",
       "cue": "Males clap to hold their nest",
@@ -668,45 +498,28 @@
     {
      "id": "stork-06",
      "type": "stock",
-     "query": "white stork nest",
+     "query": "stork wings",
      "queries": [
-      "storks nest",
-      "stork flying",
-      "storks chicks nest",
-      "red kite",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork landing nest",
+      "stork landing"
      ],
      "dur": 5.98
     },
     {
      "id": "stork-07",
-     "type": "stock",
-     "query": "storks nest",
-     "queries": [
-      "white stork nest",
-      "stork flying",
-      "storks chicks nest",
-      "red kite",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 5.98
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.98,
+     "source": "commons:File:Milvus milvus (portrait).jpg",
+     "caption": "red kite · Milvus milvus"
     },
     {
      "id": "stork-08",
      "type": "stock",
-     "query": "stork flying",
+     "query": "stork colony",
      "queries": [
-      "white stork nest",
-      "storks nest",
-      "storks chicks nest",
-      "red kite",
-      "birds",
-      "bird flying",
-      "nature"
+      "many storks",
+      "storks group"
      ],
      "dur": "rest"
     }
@@ -718,18 +531,12 @@
    "shots": [
     {
      "id": "shoebill-01",
-     "type": "stock",
-     "query": "shoebill",
-     "queries": [
-      "shoebill stork",
-      "swamp africa",
-      "papyrus swamp",
-      "wetland africa",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.44,
+     "asset_id": "commons-shoebill-walsrode-2010-10",
+     "source": "commons:File:Balaeniceps rex (Schuhschnabel - Shoebill) - Weltvogelpark Walsrode 2010-10.jpg",
+     "caption": "shoebill · Balaeniceps rex",
      "overlay": {
       "template": "lower-third",
       "cue": "Now meet a bird that is often called",
@@ -741,18 +548,11 @@
     },
     {
      "id": "shoebill-02",
-     "type": "stock",
-     "query": "shoebill stork",
-     "queries": [
-      "shoebill",
-      "swamp africa",
-      "papyrus swamp",
-      "wetland africa",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.44,
+     "source": "commons:File:Balaeniceps rex -East Africa-8.jpg",
+     "caption": "shoebill · East Africa",
      "overlay": {
       "template": "ocean-fact",
       "cue": "It can stand up to one and a half",
@@ -767,31 +567,20 @@
     },
     {
      "id": "shoebill-03",
-     "type": "stock",
-     "query": "swamp africa",
-     "queries": [
-      "shoebill",
-      "shoebill stork",
-      "papyrus swamp",
-      "wetland africa",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 6.44
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.44,
+     "asset_id": "commons-shoebill-walsrode-2011",
+     "source": "commons:File:Balaeniceps rex (Schuhschnabel - Shoebill) - Weltvogelpark Walsrode 2011.jpg",
+     "caption": "shoebill"
     },
     {
      "id": "shoebill-04",
      "type": "stock",
-     "query": "papyrus swamp",
+     "query": "shoebill",
      "queries": [
-      "shoebill",
       "shoebill stork",
-      "swamp africa",
-      "wetland africa",
-      "birds",
-      "bird flying",
-      "nature"
+      "papyrus swamp"
      ],
      "dur": "rest"
     }
@@ -806,28 +595,18 @@
      "type": "stock",
      "query": "great horned owl",
      "queries": [
-      "owl",
-      "owl night",
-      "owlets",
-      "tawny frogmouth",
-      "birds",
-      "bird flying",
-      "nature"
+      "horned owl",
+      "eagle owl"
      ],
      "dur": 6.35
     },
     {
      "id": "owls-02",
      "type": "stock",
-     "query": "owl",
+     "query": "owl eyes",
      "queries": [
-      "great horned owl",
-      "owl night",
-      "owlets",
-      "tawny frogmouth",
-      "birds",
-      "bird flying",
-      "nature"
+      "owl closeup",
+      "owl face"
      ],
      "dur": 6.35,
      "overlay": {
@@ -841,48 +620,29 @@
     },
     {
      "id": "owls-03",
-     "type": "stock",
-     "query": "owl night",
-     "queries": [
-      "great horned owl",
-      "owl",
-      "owlets",
-      "tawny frogmouth",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 6.35
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.35,
+     "source": "commons:File:Great Horned Owlets (41437064424).jpg",
+     "caption": "great horned owl with owlets · USFWS"
     },
     {
      "id": "owls-04",
      "type": "stock",
-     "query": "owlets",
+     "query": "owl night",
      "queries": [
-      "great horned owl",
-      "owl",
-      "owl night",
-      "tawny frogmouth",
-      "birds",
-      "bird flying",
-      "nature"
+      "owl dark",
+      "owl moon"
      ],
      "dur": 6.35
     },
     {
      "id": "owls-05",
-     "type": "stock",
-     "query": "tawny frogmouth",
-     "queries": [
-      "great horned owl",
-      "owl",
-      "owl night",
-      "owlets",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 7.25,
+     "source": "commons:File:Tawny frogmouth owl (Podargus strigoides) 01.jpg",
+     "caption": "tawny frogmouth · Podargus strigoides",
      "overlay": {
       "template": "lower-third",
       "cue": "the tawny frogmouth",
@@ -895,15 +655,10 @@
     {
      "id": "owls-06",
      "type": "stock",
-     "query": "great horned owl",
+     "query": "tawny frogmouth",
      "queries": [
-      "owl",
-      "owl night",
-      "owlets",
-      "tawny frogmouth",
-      "birds",
-      "bird flying",
-      "nature"
+      "frogmouth",
+      "frogmouth bird"
      ],
      "dur": "rest"
     }
@@ -915,18 +670,11 @@
    "shots": [
     {
      "id": "albatross-01",
-     "type": "stock",
-     "query": "albatross",
-     "queries": [
-      "laysan albatross",
-      "albatross dance",
-      "seabird island",
-      "ocean waves",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.17,
+     "source": "commons:File:Albatross courtship dance at Midway Atoll NWR (55078275671).jpg",
+     "caption": "Laysan albatross courtship · Midway Atoll · USFWS",
      "overlay": {
       "template": "lower-third",
       "cue": "Laysan albatrosses snap their bills",
@@ -938,33 +686,19 @@
     },
     {
      "id": "albatross-02",
-     "type": "stock",
-     "query": "laysan albatross",
-     "queries": [
-      "albatross",
-      "albatross dance",
-      "seabird island",
-      "ocean waves",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 6.17
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.17,
+     "source": "commons:File:Laysan albatross courtship dance (6977068314).jpg",
+     "caption": "Laysan albatross courtship dance · USFWS"
     },
     {
      "id": "albatross-03",
-     "type": "stock",
-     "query": "albatross dance",
-     "queries": [
-      "albatross",
-      "laysan albatross",
-      "seabird island",
-      "ocean waves",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.76,
+     "source": "commons:File:Laysan Albatross Sand Island Midway Atoll 2019-01-20 14-54-13 (32386423897).jpg",
+     "caption": "Laysan albatross pair · Midway Atoll",
      "overlay": {
       "template": "lower-third",
       "cue": "Its moves have names",
@@ -977,47 +711,28 @@
     {
      "id": "albatross-04",
      "type": "stock",
-     "query": "seabird island",
+     "query": "pacific ocean waves",
      "queries": [
-      "albatross",
-      "laysan albatross",
-      "albatross dance",
       "ocean waves",
-      "birds",
-      "bird flying",
-      "nature"
+      "open ocean"
      ],
      "dur": 6.76
     },
     {
      "id": "albatross-05",
-     "type": "stock",
-     "query": "ocean waves",
-     "queries": [
-      "albatross",
-      "laysan albatross",
-      "albatross dance",
-      "seabird island",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 6.76
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.76,
+     "source": "commons:File:Laysan Albatross colony on Midway Atoll NWR.jpg",
+     "caption": "Laysan albatross colony · Midway Atoll"
     },
     {
      "id": "albatross-06",
-     "type": "stock",
-     "query": "albatross",
-     "queries": [
-      "laysan albatross",
-      "albatross dance",
-      "seabird island",
-      "ocean waves",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.76,
+     "source": "commons:File:PMNM - Wisdom With Egg 2016 (31861644346).jpg",
+     "caption": "Wisdom · Laysan albatross · 2016 · NOAA",
      "overlay": {
       "template": "lower-third",
       "cue": "Her name is Wisdom",
@@ -1029,18 +744,11 @@
     },
     {
      "id": "albatross-07",
-     "type": "stock",
-     "query": "laysan albatross",
-     "queries": [
-      "albatross",
-      "albatross dance",
-      "seabird island",
-      "ocean waves",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:USFWS Wisdom on 25Dec15 (23418300434).jpg",
+     "caption": "Wisdom (front) · Midway Atoll · USFWS"
     }
    ]
   },
@@ -1050,18 +758,11 @@
    "shots": [
     {
      "id": "sparrow-01",
-     "type": "stock",
-     "query": "java sparrow",
-     "queries": [
-      "sparrow singing",
-      "finch",
-      "small bird branch",
-      "sparrow",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.31,
+     "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7822-topaz-denoiseraw.jpg",
+     "caption": "Java sparrow · Lonchura oryzivora",
      "overlay": {
       "template": "lower-third",
       "cue": "Java sparrows are small songbirds",
@@ -1073,31 +774,19 @@
     },
     {
      "id": "sparrow-02",
-     "type": "stock",
-     "query": "sparrow singing",
-     "queries": [
-      "java sparrow",
-      "finch",
-      "small bird branch",
-      "sparrow",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 6.31
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.31,
+     "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7835-topaz-denoiseraw.jpg",
+     "caption": "Java sparrow"
     },
     {
      "id": "sparrow-03",
      "type": "stock",
-     "query": "finch",
+     "query": "finch singing",
      "queries": [
-      "java sparrow",
-      "sparrow singing",
-      "small bird branch",
-      "sparrow",
-      "birds",
-      "bird flying",
-      "nature"
+      "songbird singing",
+      "bird singing"
      ],
      "dur": 7.41,
      "overlay": {
@@ -1113,33 +802,19 @@
     },
     {
      "id": "sparrow-04",
-     "type": "stock",
-     "query": "small bird branch",
-     "queries": [
-      "java sparrow",
-      "sparrow singing",
-      "finch",
-      "sparrow",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 7.41
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.41,
+     "source": "commons:File:Java sparrow Paikō Lagoon Wildlife Sanctuary 7.11.24 DSC 9532-topaz-denoiseraw.jpg",
+     "caption": "Java sparrows"
     },
     {
      "id": "sparrow-05",
-     "type": "stock",
-     "query": "sparrow",
-     "queries": [
-      "java sparrow",
-      "sparrow singing",
-      "finch",
-      "small bird branch",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7841-topaz-denoiseraw.jpg",
+     "caption": "Java sparrow"
     }
    ]
   },
@@ -1150,15 +825,10 @@
     {
      "id": "why_big-01",
      "type": "stock",
-     "query": "stork flying",
+     "query": "stork flying sky",
      "queries": [
-      "pelican",
-      "heron",
-      "bird beak closeup",
-      "stork",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork soaring",
+      "stork flight"
      ],
      "dur": 3.58
     },
@@ -1167,13 +837,8 @@
      "type": "stock",
      "query": "pelican",
      "queries": [
-      "stork flying",
-      "heron",
-      "bird beak closeup",
-      "stork",
-      "birds",
-      "bird flying",
-      "nature"
+      "white pelican",
+      "pelican beak"
      ],
      "dur": 5.08,
      "overlay": {
@@ -1190,13 +855,8 @@
      "type": "stock",
      "query": "heron",
      "queries": [
-      "stork flying",
-      "pelican",
-      "bird beak closeup",
-      "stork",
-      "birds",
-      "bird flying",
-      "nature"
+      "grey heron",
+      "heron fishing"
      ],
      "dur": 5.08
     },
@@ -1205,45 +865,28 @@
      "type": "stock",
      "query": "bird beak closeup",
      "queries": [
-      "stork flying",
-      "pelican",
-      "heron",
-      "stork",
-      "birds",
-      "bird flying",
-      "nature"
+      "beak",
+      "stork head"
      ],
      "dur": 5.08
     },
     {
      "id": "why_big-05",
      "type": "stock",
-     "query": "stork",
+     "query": "black stork",
      "queries": [
-      "stork flying",
-      "pelican",
-      "heron",
-      "bird beak closeup",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork red beak",
+      "white stork wading"
      ],
      "dur": 5.08
     },
     {
      "id": "why_big-06",
-     "type": "stock",
-     "query": "stork flying",
-     "queries": [
-      "pelican",
-      "heron",
-      "bird beak closeup",
-      "stork",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.08,
+     "source": "commons:File:Balaeniceps rex 1.jpg",
+     "caption": "shoebill",
      "overlay": {
       "template": "lower-third",
       "cue": "What didn't matter",
@@ -1256,15 +899,10 @@
     {
      "id": "why_big-07",
      "type": "stock",
-     "query": "pelican",
+     "query": "pelican flying",
      "queries": [
-      "stork flying",
-      "heron",
-      "bird beak closeup",
-      "stork",
-      "birds",
-      "bird flying",
-      "nature"
+      "pelicans",
+      "dalmatian pelican"
      ],
      "dur": "rest"
     }
@@ -1277,14 +915,10 @@
     {
      "id": "why_reasons-01",
      "type": "stock",
-     "query": "birds",
+     "query": "crow branch",
      "queries": [
-      "owl",
-      "stork nest",
-      "crow",
-      "birds nest chicks",
-      "bird flying",
-      "nature"
+      "crow perched",
+      "crow"
      ],
      "dur": 5.19,
      "overlay": {
@@ -1299,14 +933,10 @@
     {
      "id": "why_reasons-02",
      "type": "stock",
-     "query": "owl",
+     "query": "crows",
      "queries": [
-      "birds",
-      "stork nest",
-      "crow",
-      "birds nest chicks",
-      "bird flying",
-      "nature"
+      "crows flock",
+      "rooks"
      ],
      "dur": 5.19,
      "overlay": {
@@ -1322,14 +952,10 @@
     {
      "id": "why_reasons-03",
      "type": "stock",
-     "query": "stork nest",
+     "query": "stork feeding chicks",
      "queries": [
-      "birds",
-      "owl",
-      "crow",
-      "birds nest chicks",
-      "bird flying",
-      "nature"
+      "stork chicks",
+      "storks nest chicks"
      ],
      "dur": 5.19,
      "overlay": {
@@ -1344,29 +970,19 @@
     },
     {
      "id": "why_reasons-04",
-     "type": "stock",
-     "query": "crow",
-     "queries": [
-      "birds",
-      "owl",
-      "stork nest",
-      "birds nest chicks",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 4.9
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.9,
+     "source": "commons:File:Laysan Albatross Sand Island Midway Atoll 2019-01-20 18-54-55 (32386407317).jpg",
+     "caption": "Laysan albatross pair · Midway Atoll"
     },
     {
      "id": "why_reasons-05",
      "type": "stock",
-     "query": "birds nest chicks",
+     "query": "barn owl",
      "queries": [
-      "birds",
-      "owl",
-      "stork nest",
-      "crow",
-      "bird flying",
-      "nature"
+      "little owl",
+      "owl"
      ],
      "dur": 6.86,
      "overlay": {
@@ -1382,14 +998,10 @@
     {
      "id": "why_reasons-06",
      "type": "stock",
-     "query": "birds",
+     "query": "eagle owl",
      "queries": [
-      "owl",
-      "stork nest",
-      "crow",
-      "birds nest chicks",
-      "bird flying",
-      "nature"
+      "owl wings",
+      "owl flying"
      ],
      "dur": "rest"
     }
@@ -1402,28 +1014,20 @@
     {
      "id": "evolution-01",
      "type": "stock",
-     "query": "tree branches",
+     "query": "birds flying sunset",
      "queries": [
-      "birds flying sunset",
-      "forest",
-      "birds flock sky",
-      "birds",
-      "bird flying",
-      "nature"
+      "birds sunset",
+      "flock sunset"
      ],
      "dur": 5.66
     },
     {
      "id": "evolution-02",
      "type": "stock",
-     "query": "birds flying sunset",
+     "query": "forest sunlight",
      "queries": [
-      "tree branches",
-      "forest",
-      "birds flock sky",
-      "birds",
-      "bird flying",
-      "nature"
+      "forest trees",
+      "woodland"
      ],
      "dur": 5.66,
      "overlay": {
@@ -1438,42 +1042,30 @@
     {
      "id": "evolution-03",
      "type": "stock",
-     "query": "forest",
+     "query": "starlings flock",
      "queries": [
-      "tree branches",
-      "birds flying sunset",
-      "birds flock sky",
-      "birds",
-      "bird flying",
-      "nature"
+      "murmuration",
+      "flock birds"
      ],
      "dur": 5.66
     },
     {
      "id": "evolution-04",
      "type": "stock",
-     "query": "birds flock sky",
+     "query": "tree branches sky",
      "queries": [
       "tree branches",
-      "birds flying sunset",
-      "forest",
-      "birds",
-      "bird flying",
-      "nature"
+      "old tree"
      ],
      "dur": 5.66
     },
     {
      "id": "evolution-05",
      "type": "stock",
-     "query": "tree branches",
+     "query": "birds flying",
      "queries": [
-      "birds flying sunset",
-      "forest",
-      "birds flock sky",
-      "birds",
-      "bird flying",
-      "nature"
+      "bird flight",
+      "birds sky"
      ],
      "dur": "rest"
     }
@@ -1488,13 +1080,8 @@
      "type": "stock",
      "query": "white stork",
      "queries": [
-      "storks sunset",
-      "owl",
-      "albatross",
-      "birds sunset",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork portrait",
+      "stork close"
      ],
      "dur": 6.83,
      "overlay": {
@@ -1510,106 +1097,65 @@
     },
     {
      "id": "finale-02",
-     "type": "stock",
-     "query": "storks sunset",
-     "queries": [
-      "white stork",
-      "owl",
-      "albatross",
-      "birds sunset",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 6.83
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.83,
+     "source": "commons:File:Balaeniceps rex - Weltvogelpark Walsrode 2010-09-18.jpg",
+     "caption": "shoebill"
     },
     {
      "id": "finale-03",
      "type": "stock",
-     "query": "owl",
+     "query": "owl perched",
      "queries": [
-      "white stork",
-      "storks sunset",
-      "albatross",
-      "birds sunset",
-      "birds",
-      "bird flying",
-      "nature"
+      "owl looking",
+      "owl"
      ],
      "dur": 6.84
     },
     {
      "id": "finale-04",
-     "type": "stock",
-     "query": "albatross",
-     "queries": [
-      "white stork",
-      "storks sunset",
-      "owl",
-      "birds sunset",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 6.83
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.83,
+     "source": "commons:File:Laysan Albatross Sand Island Midway Atoll 2019-01-20 18-54-49 (46413416275).jpg",
+     "caption": "Laysan albatrosses"
     },
     {
      "id": "finale-05",
      "type": "stock",
-     "query": "birds sunset",
+     "query": "hooded crow perched",
      "queries": [
-      "white stork",
-      "storks sunset",
-      "owl",
-      "albatross",
-      "birds",
-      "bird flying",
-      "nature"
+      "crow walking",
+      "crow grass"
      ],
      "dur": 6.83
     },
     {
      "id": "finale-06",
-     "type": "stock",
-     "query": "white stork",
-     "queries": [
-      "storks sunset",
-      "owl",
-      "albatross",
-      "birds sunset",
-      "birds",
-      "bird flying",
-      "nature"
-     ],
-     "dur": 6.84
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.84,
+     "source": "commons:File:Java sparrow condo in kihei 7.10.24 DSC 7839-topaz-denoiseraw.jpg",
+     "caption": "Java sparrow"
     },
     {
      "id": "finale-07",
      "type": "stock",
-     "query": "storks sunset",
+     "query": "storks nest sunset",
      "queries": [
-      "white stork",
-      "owl",
-      "albatross",
-      "birds sunset",
-      "birds",
-      "bird flying",
-      "nature"
+      "stork sunset",
+      "stork evening"
      ],
      "dur": 6.83
     },
     {
      "id": "finale-08",
      "type": "stock",
-     "query": "owl",
+     "query": "storks flying sunset",
      "queries": [
-      "white stork",
-      "storks sunset",
-      "albatross",
-      "birds sunset",
-      "birds",
-      "bird flying",
-      "nature"
+      "birds flying sunset sky",
+      "sunset sky birds"
      ],
      "dur": "rest"
     }
