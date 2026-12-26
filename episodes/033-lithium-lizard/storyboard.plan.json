@@ -17,7 +17,9 @@
   "the_test-03": "pix:89785",
   "two_lizards-02": "pix:92544",
   "two_lizards-04": "pix:134115",
-  "the_name-02": "pix:88308"
+  "the_name-02": "pix:88308",
+  "two_lizards-01": "pix:219027",
+  "finale-06": "pix:41683"
  },
  "scenes": {
   "hook": {
@@ -533,9 +535,10 @@
   },
   "the_lizard-01": {
    "type": "external-image",
-   "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
-   "motion": "pan-left",
-   "caption": "salt flat lizard · Salar de Atacama"
+   "source": "commons:File:Liolaemus fabiani a.JPG",
+   "motion": "pan-right",
+   "caption": "salt flat lizard · Salar de Atacama",
+   "focus_y": 0.5
   },
   "the_lizard-02": {
    "type": "external-image",
@@ -614,8 +617,9 @@
   },
   "two_lizards-07": {
    "type": "external-image",
-   "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
-   "motion": "push-in"
+   "source": "commons:File:Liolaemus fabiani; Yáñez & Núñez, 1983.jpg",
+   "motion": "push-in",
+   "faces_ok": "false face hit on a lizard photo, no people: checked by eye on the contact sheet"
   },
   "two_lizards-08": {
    "type": "external-image",
@@ -660,9 +664,9 @@
   },
   "liolaemus-01": {
    "type": "external-image",
-   "source": "commons:File:Liolaemus silvai.jpg",
+   "source": "commons:File:Liolaemus zullyae - Cesar Ormazabal - 460488623.jpeg",
    "motion": "push-in",
-   "caption": "Liolaemus silvai",
+   "caption": "Liolaemus zullyae",
    "faces_ok": "false face hit on a lizard photo, no people: checked by eye on the contact sheet"
   },
   "liolaemus-02": {
@@ -804,11 +808,6 @@
    "source": "commons:File:Laguna Cejar (70809657).jpeg",
    "motion": "pan-left"
   },
-  "two_lizards-01": {
-   "type": "external-image",
-   "source": "commons:File:Toconao Seen From Above.jpg",
-   "motion": "push-in"
-  },
   "two_lizards-03": {
    "type": "external-image",
    "source": "commons:File:On the road to San Pedro de Atacama (road to san pedro).jpg",
@@ -834,9 +833,8 @@
   },
   "live_birth-01": {
    "type": "external-image",
-   "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
-   "motion": "push-in",
-   "focus_y": 0.5
+   "source": "commons:File:Rey lagarto.jpg",
+   "motion": "pan-left"
   },
   "live_birth-03": {
    "type": "external-image",
@@ -846,9 +844,10 @@
   },
   "liolaemus-07": {
    "type": "external-image",
-   "source": "commons:File:Liolaemus zullyae - Cesar Ormazabal - 460488623.jpeg",
+   "source": "commons:File:Liolaemus silvai.jpg",
    "motion": "push-in",
-   "caption": "Liolaemus zullyae",
+   "caption": "Liolaemus silvai",
+   "focus_y": 0.0,
    "faces_ok": "false face hit on a lizard photo, no people: checked by eye on the contact sheet"
   },
   "protect-01": {
@@ -858,9 +857,8 @@
   },
   "protect-02": {
    "type": "external-image",
-   "source": "commons:File:Laguna Chaxa, Desierto de Atacama, Chile, 2016-02-06, DD 37.JPG",
-   "motion": "pan-left",
-   "asset_id": "commons-laguna-chaxa-dd37"
+   "source": "commons:File:Laguna Cejar - Atacama - Chile - panoramio (1).jpg",
+   "motion": "pan-left"
   },
   "protect-03": {
    "type": "external-image",
@@ -901,11 +899,6 @@
    "source": "commons:File:Lagartija de fabian (Liolaemus fabiani).jpg",
    "motion": "push-in"
   },
-  "finale-06": {
-   "type": "external-image",
-   "source": "commons:File:Licancabur and Jurique (alma-hh-12).jpg",
-   "motion": "pull-out"
-  },
   "finale-07": {
    "type": "external-image",
    "source": "commons:File:Piedras Rojas, salar de Aguas Calientes, Chile, 2016-02-08, DD 69.JPG",
@@ -913,7 +906,7 @@
   },
   "finale-08": {
    "type": "external-image",
-   "source": "commons:File:VOLCAN LICANCABUR.jpg",
+   "source": "commons:File:James Flamingos MC.jpg",
    "motion": "pan-left"
   },
   "finale-09": {

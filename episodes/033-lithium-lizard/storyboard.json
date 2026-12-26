@@ -289,9 +289,10 @@
     {
      "id": "the_lizard-01",
      "type": "external-image",
-     "motion": "pan-left",
+     "motion": "pan-right",
      "dur": 7.07,
-     "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
+     "source": "commons:File:Liolaemus fabiani a.JPG",
+     "focus_y": 0.5,
      "caption": "salt flat lizard · Salar de Atacama"
     },
     {
@@ -634,10 +635,16 @@
    "shots": [
     {
      "id": "two_lizards-01",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "desert scrub",
+     "queries": [
+      "rocks desert",
+      "salt flat",
+      "salt crust",
+      "atacama desert",
+      "andes"
+     ],
      "dur": 5.47,
-     "source": "commons:File:Toconao Seen From Above.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "The real Fabian's lizard is grey",
@@ -645,7 +652,8 @@
        "text": "Fabian's lizard",
        "sub": "grey · black side band · red spots"
       }
-     }
+     },
+     "pick": "pix:219027"
     },
     {
      "id": "two_lizards-02",
@@ -723,7 +731,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.36,
-     "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg"
+     "source": "commons:File:Liolaemus fabiani; Yáñez & Núñez, 1983.jpg",
+     "faces_ok": "false face hit on a lizard photo, no people: checked by eye on the contact sheet"
     },
     {
      "id": "two_lizards-08",
@@ -752,7 +761,7 @@
   },
   {
    "scene": "the_name",
-   "duration": 42.61,
+   "duration": 42.6,
    "shots": [
     {
      "id": "the_name-01",
@@ -845,15 +854,14 @@
   },
   {
    "scene": "live_birth",
-   "duration": 19.72,
+   "duration": 19.73,
    "shots": [
     {
      "id": "live_birth-01",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pan-left",
      "dur": 3.53,
-     "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
-     "focus_y": 0.5
+     "source": "commons:File:Rey lagarto.jpg"
     },
     {
      "id": "live_birth-02",
@@ -899,9 +907,9 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.98,
-     "source": "commons:File:Liolaemus silvai.jpg",
+     "source": "commons:File:Liolaemus zullyae - Cesar Ormazabal - 460488623.jpeg",
      "faces_ok": "false face hit on a lizard photo, no people: checked by eye on the contact sheet",
-     "caption": "Liolaemus silvai",
+     "caption": "Liolaemus zullyae",
      "overlay": {
       "template": "ocean-fact",
       "cue": "more than two hundred",
@@ -976,15 +984,16 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": "rest",
-     "source": "commons:File:Liolaemus zullyae - Cesar Ormazabal - 460488623.jpeg",
+     "source": "commons:File:Liolaemus silvai.jpg",
      "faces_ok": "false face hit on a lizard photo, no people: checked by eye on the contact sheet",
-     "caption": "Liolaemus zullyae"
+     "focus_y": 0.0,
+     "caption": "Liolaemus silvai"
     }
    ]
   },
   {
    "scene": "protect",
-   "duration": 50.57,
+   "duration": 50.56,
    "shots": [
     {
      "id": "protect-01",
@@ -998,8 +1007,7 @@
      "type": "external-image",
      "motion": "pan-left",
      "dur": 4.21,
-     "asset_id": "commons-laguna-chaxa-dd37",
-     "source": "commons:File:Laguna Chaxa, Desierto de Atacama, Chile, 2016-02-06, DD 37.JPG"
+     "source": "commons:File:Laguna Cejar - Atacama - Chile - panoramio (1).jpg"
     },
     {
      "id": "protect-03",
@@ -1120,10 +1128,19 @@
     },
     {
      "id": "finale-06",
-     "type": "external-image",
-     "motion": "pull-out",
+     "type": "stock",
+     "query": "atacama sunset",
+     "queries": [
+      "flamingos sunset",
+      "salt flat sunset",
+      "licancabur sunset",
+      "milky way atacama",
+      "atacama desert",
+      "salt flat",
+      "andes"
+     ],
      "dur": 6.59,
-     "source": "commons:File:Licancabur and Jurique (alma-hh-12).jpg"
+     "pick": "pix:41683"
     },
     {
      "id": "finale-07",
@@ -1137,7 +1154,7 @@
      "type": "external-image",
      "motion": "pan-left",
      "dur": 6.59,
-     "source": "commons:File:VOLCAN LICANCABUR.jpg"
+     "source": "commons:File:James Flamingos MC.jpg"
     },
     {
      "id": "finale-09",
