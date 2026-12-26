@@ -718,6 +718,34 @@ TOPIC_PROFILES = {
              "albatrosses and seabirds on islands, crows and jays, sparrows/finches in the wild, Arctic Norway in spring snow, "
              "hares; no people/faces/hands, babies or 'stork brings the baby', Christmas, pets/cages/parrots, hunting/prey/dead "
              "animals, weapons, toys/CGI/paintings; 16:9, no black bars"),
+    "atacama-lizard": dict(   # 033 Liolaemus lithium: Atacama salt flat, Laguna Chaxa, flamingos, volcanoes, desert scrub (no other lizards)
+        allow=set(), vessels=False,
+        forbid={"palm", "palms", "palm tree", "coconut", "tropical", "maldives", "caribbean", "hawaii", "thailand", "bali",
+                "lizard", "lizards", "gecko", "iguana", "chameleon", "komodo", "monitor", "bearded dragon", "dragon", "agama",
+                "skink", "snake", "snakes", "crocodile", "alligator", "turtle", "tortoise", "frog",
+                "child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face",
+                "portrait", "hand", "hands", "finger", "fingers", "holding", "tourist", "tourists", "crowd", "selfie", "hiker",
+                "photographer", "couple", "yoga", "swimming", "swimmer", "floating", "bikini",
+                "pet", "pets", "pet shop", "terrarium", "zoo", "cage", "aquarium", "toy", "toys", "cartoon", "3d", "animation",
+                "render", "cgi", "ai", "illustration", "drawing", "painting", "logo", "brand", "text", "phone", "screen",
+                "dead", "death", "kill", "killed", "killing", "prey", "blood", "skull", "skeleton", "hunt", "hunting",
+                "halloween", "horror", "scary", "monster", "christmas", "fireworks", "concert", "party",
+                "city", "traffic", "car", "cars", "road", "highway", "truck", "jeep", "4x4", "motorbike", "bicycle", "bus",
+                "hotel", "resort", "pool", "spa", "factory", "excavator", "protest", "flag", "military", "war",
+                "arizona", "utah", "nevada", "california", "texas", "mexico", "saguaro", "joshua tree", "monument valley",
+                "death valley", "bonneville", "sahara", "egypt", "dubai", "morocco", "namibia", "camel", "camels", "australia",
+                "uluru", "india", "kenya", "tanzania", "florida", "flamingo zoo", "lawn flamingo", "plastic", "inflatable",
+                "eruption", "lava", "explosion", "ufo", "alien", "spaceship"},
+        any={"atacama", "chile", "chilean", "bolivia", "uyuni", "salar", "salt", "salt flat", "salt flats", "salt lake",
+             "salt crust", "crystals", "altiplano", "andes", "volcano", "volcanoes", "licancabur", "flamingo", "flamingos",
+             "lagoon", "lagoons", "lake", "wetland", "water", "reflection", "vicuna", "vicunas", "llama", "desert", "dry",
+             "sand", "dune", "dunes", "rock", "rocks", "stones", "mountain", "mountains", "valley", "canyon", "shrub",
+             "shrubs", "bush", "bushes", "scrub", "grass", "fly", "flies", "insect", "insects", "sky", "clouds", "sun",
+             "sunrise", "sunset", "dawn", "dusk", "stars", "milky way", "night", "aerial", "drone", "nature", "wildlife"},
+        note="Atacama salt flat: Salar de Atacama, Laguna Chaxa and other Andean lagoons, salt crust, flamingos (wild), "
+             "vicunas, volcanoes, desert scrub, aerial views allowed; no lizards/reptiles of other species (our lizard only "
+             "from Commons photos and labelled reconstructions), no people/faces/hands/tourists, pets/terrariums/zoos, "
+             "CGI/toys, US/Sahara/Australian deserts, cars/roads/trucks, factories, eruptions; 16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "
