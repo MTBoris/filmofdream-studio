@@ -4,5 +4,5 @@
 
 - ✅ every stock clip is unique (picks, downloaded ids, file hashes)
 
-Info: duration_s=540.9, duration=9:00, shots=89, stock_shots=10, image_shots=79, overlays=29, frames_every_s=2.0, word_times=azure
+Info: duration_s=540.9, duration=9:00, shots=89, stock_shots=12, image_shots=77, overlays=29, frames_every_s=2.0, word_times=azure
 Frame sheets: 10 (a frame every 2 s)

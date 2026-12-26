@@ -248,7 +248,7 @@
   "places",
   "is",
   "laguna",
-  "chaxa",
+  "chaixa",
   "inside",
   "the",
   "los",
@@ -558,8 +558,7 @@
   "argentina",
   "was",
   "doing",
-  "field",
-  "work",
+  "fieldwork",
   "at",
   "laguna",
   "chaixa",
@@ -702,6 +701,7 @@
   "scales",
   "around",
   "the",
+  "middle",
   "of",
   "the",
   "body",
@@ -848,7 +848,7 @@
   "reach",
   "about",
   "8",
-  "cm",
+  "centimeters",
   "from",
   "snout",
   "to",
@@ -870,7 +870,7 @@
   "the",
   "scientists",
   "chose",
-  "lyalamus",
+  "lylemus",
   "lithium",
   "lithium",
   "is",
@@ -897,7 +897,7 @@
   "and",
   "the",
   "salida",
-  "atacama",
+  "adacama",
   "is",
   "one",
   "of",
@@ -1026,7 +1026,7 @@
   "huge",
   "the",
   "genus",
-  "lilaemus",
+  "lialemus",
   "has",
   "more",
   "than",
@@ -1124,7 +1124,7 @@
   "whole",
   "range",
   "of",
-  "lilimus",
+  "lialamus",
   "lithium",
   "covers",
   "about",
@@ -1250,7 +1250,7 @@
   "all",
   "it",
   "s",
-  "lylemus",
+  "lilimus",
   "lithium",
   "a",
   "species",
@@ -1479,6 +1479,17 @@
    "minor": true
   },
   {
+   "t": 94.7,
+   "op": "replace",
+   "expected": "Chaxa",
+   "heard": "chaixa",
+   "line": "One of these places is Laguna Chaxa, inside the Los Flamencos National Reserve.",
+   "flags": [
+    "name"
+   ],
+   "minor": false
+  },
+  {
    "t": 96.7,
    "op": "replace",
    "expected": "Flamencos",
@@ -1608,15 +1619,6 @@
    "minor": false
   },
   {
-   "t": 215.6,
-   "op": "replace",
-   "expected": "fieldwork",
-   "heard": "field work",
-   "line": "Cristian Abdala, from the National University of Tucumán in Argentina, was doing fieldwork at Laguna Chaxa. And the lizards there looked different to him.",
-   "flags": [],
-   "minor": true
-  },
-  {
    "t": 216.9,
    "op": "replace",
    "expected": "Chaxa",
@@ -1660,15 +1662,6 @@
    "expected": "thirteen percent",
    "heard": "",
    "line": "The answer was thirteen percent. Between species in this group of lizards, they found differences from about six to thirteen percent. So this was at the very top.",
-   "flags": [],
-   "minor": false
-  },
-  {
-   "t": 270.9,
-   "op": "delete",
-   "expected": "middle",
-   "heard": "",
-   "line": "They also counted scales. Around the middle of the body, the lizards from the hills have between sixty-five and seventy-seven scales.",
    "flags": [],
    "minor": false
   },
@@ -1718,7 +1711,7 @@
    "minor": false
   },
   {
-   "t": 298.9,
+   "t": 298.8,
    "op": "delete",
    "expected": "two thousand three hundred and fifty",
    "heard": "",
@@ -1727,7 +1720,7 @@
    "minor": false
   },
   {
-   "t": 300.9,
+   "t": 301.0,
    "op": "delete",
    "expected": "two thousand five hundred and thirty",
    "heard": "",
@@ -1745,10 +1738,10 @@
    "minor": false
   },
   {
-   "t": 330.8,
-   "op": "replace",
-   "expected": "eight centimeters",
-   "heard": "cm",
+   "t": 330.2,
+   "op": "delete",
+   "expected": "eight",
+   "heard": "",
    "line": "It's also a little bigger. It can reach about eight centimeters from snout to vent, not counting the tail.",
    "flags": [],
    "minor": false
@@ -1757,7 +1750,7 @@
    "t": 339.1,
    "op": "replace",
    "expected": "Liolaemus",
-   "heard": "lyalamus",
+   "heard": "lylemus",
    "line": "So the salt flat lizard needed a new name. And the scientists chose Liolaemus lithium.",
    "flags": [
     "name"
@@ -1767,8 +1760,8 @@
   {
    "t": 350.6,
    "op": "replace",
-   "expected": "Salar de",
-   "heard": "salida",
+   "expected": "Salar de Atacama",
+   "heard": "salida adacama",
    "line": "And the Salar de Atacama is one of the richest sources of it on Earth.",
    "flags": [
     "name"
@@ -1785,7 +1778,7 @@
    "minor": false
   },
   {
-   "t": 363.8,
+   "t": 363.9,
    "op": "delete",
    "expected": "eighteen",
    "heard": "",
@@ -1806,7 +1799,7 @@
    "t": 399.4,
    "op": "replace",
    "expected": "Liolaemus",
-   "heard": "lilaemus",
+   "heard": "lialemus",
    "line": "And that group is huge. The genus Liolaemus has more than two hundred and twenty-five described species. Some scientists think the real number may be about twice that.",
    "flags": [
     "name"
@@ -1843,7 +1836,7 @@
    "minor": false
   },
   {
-   "t": 424.5,
+   "t": 425.4,
    "op": "delete",
    "expected": "two thousand twenty-six twenty-six",
    "heard": "",
@@ -1855,7 +1848,7 @@
    "t": 440.8,
    "op": "replace",
    "expected": "Liolaemus",
-   "heard": "lilimus",
+   "heard": "lialamus",
    "line": "The scientists estimate that the whole range of Liolaemus lithium covers about four hundred square kilometers. The area it actually lives in may be only about twenty-four.",
    "flags": [
     "name"
@@ -1884,7 +1877,7 @@
    "t": 489.1,
    "op": "replace",
    "expected": "Liolaemus",
-   "heard": "lylemus",
+   "heard": "lilimus",
    "line": "It's not Fabian's lizard at all. It's Liolaemus lithium, a species of its own, found only on the salt flats of the Atacama.",
    "flags": [
     "name"
