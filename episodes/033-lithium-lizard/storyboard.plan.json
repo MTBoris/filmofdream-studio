@@ -7,7 +7,18 @@
   "salt flat",
   "andes"
  ],
- "picks": {},
+ "picks": {
+  "hook_question-02": "pix:128114",
+  "hook_question-04": "pix:32311",
+  "salar-01": "pix:128689",
+  "fabian_1983-03": "pix:79896",
+  "fabian_1983-04": "pix:16722",
+  "the_test-02": "pix:128192",
+  "the_test-03": "pix:89785",
+  "two_lizards-02": "pix:92544",
+  "two_lizards-04": "pix:134115",
+  "the_name-02": "pix:88308"
+ },
  "scenes": {
   "hook": {
    "queries": [
@@ -451,7 +462,8 @@
   "hook-02": {
    "type": "external-image",
    "source": "commons:File:Laguna Chaxa, Desierto de Atacama, Chile, 2016-02-06, DD 34.JPG",
-   "motion": "pan-right"
+   "motion": "pan-right",
+   "asset_id": "commons-laguna-chaxa-dd34"
   },
   "hook-03": {
    "type": "video",
@@ -498,7 +510,8 @@
   "chaxa-01": {
    "type": "external-image",
    "source": "commons:File:Laguna Chaxa, Desierto de Atacama, Chile, 2016-02-06, DD 37.JPG",
-   "motion": "pan-right"
+   "motion": "pan-right",
+   "asset_id": "commons-laguna-chaxa-dd37"
   },
   "chaxa-02": {
    "type": "external-image",
@@ -507,8 +520,9 @@
   },
   "chaxa-03": {
    "type": "external-image",
-   "source": "commons:File:FLAMINGOS LAGUNA CHAXA SAN PEDRO DE ATACAMA 7.jpg",
-   "motion": "pan-left"
+   "source": "commons:File:Phoenicoparrus andinus at Salar de Atacama 4.JPG",
+   "motion": "push-in",
+   "caption": "Andean flamingo · Salar de Atacama"
   },
   "chaxa-04": {
    "type": "external-image",
@@ -678,10 +692,8 @@
   },
   "protect-05": {
    "type": "external-image",
-   "source": "nasa:iss022e012224",
-   "motion": "push-in",
-   "caption": "lithium ponds, Salar de Atacama · ISS, NASA",
-   "focus_y": 0.4
+   "source": "nasa:PIA23420",
+   "motion": "pan-left"
   },
   "finale-01": {
    "type": "external-image",
@@ -694,6 +706,205 @@
    "source": "commons:File:Lézard à la Laguna Chaxa.jpg",
    "motion": "push-in",
    "focus_y": 0.5
+  },
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Laguna in the morning light.jpg",
+   "motion": "pan-right"
+  },
+  "hook_question-03": {
+   "type": "external-image",
+   "source": "commons:File:Salar d'Atacama hé.jpg",
+   "motion": "pan-left",
+   "caption": "Salar de Atacama"
+  },
+  "salar-02": {
+   "type": "external-image",
+   "source": "commons:File:Salar de Atacama (le sel).jpg",
+   "motion": "push-in"
+  },
+  "salar-05": {
+   "type": "external-image",
+   "source": "commons:File:Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 171.JPG",
+   "motion": "pan-right",
+   "caption": "Atacama Desert near San Pedro",
+   "asset_id": "commons-valle-luna-dd171"
+  },
+  "the_lizard-03": {
+   "type": "external-image",
+   "source": "commons:File:Laguna Cejar 9704 (32849932128).jpg",
+   "motion": "push-in"
+  },
+  "fabian_1983-01": {
+   "type": "external-image",
+   "source": "commons:File:Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 154.JPG",
+   "motion": "pan-left",
+   "asset_id": "commons-valle-luna-dd154"
+  },
+  "fabian_1983-02": {
+   "type": "external-image",
+   "source": "commons:File:Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 149.JPG",
+   "motion": "push-in",
+   "asset_id": "commons-valle-luna-dd149"
+  },
+  "fabian_1983-06": {
+   "type": "external-image",
+   "source": "commons:File:Atacama. Txile 2019 iraila. Flamenkoa aintziran.jpg",
+   "motion": "pan-right",
+   "caption": "Salar de Atacama"
+  },
+  "the_doubt-04": {
+   "type": "external-image",
+   "source": "commons:File:Volcano Licancabur and Juriques, Chile.jpg",
+   "motion": "pan-left"
+  },
+  "the_doubt-05": {
+   "type": "external-image",
+   "source": "commons:File:Rey lagarto.jpg",
+   "motion": "pull-out"
+  },
+  "the_test-01": {
+   "type": "external-image",
+   "source": "commons:File:Miscanti Lagoon near San Pedro de Atacama Chile Luca Galuzzi 2006.jpg",
+   "motion": "push-in"
+  },
+  "the_test-04": {
+   "type": "external-image",
+   "source": "commons:File:Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 170.JPG",
+   "motion": "push-in",
+   "asset_id": "commons-valle-luna-dd170"
+  },
+  "the_test-05": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani 362552654.jpg",
+   "motion": "push-in",
+   "focus_y": 0.45
+  },
+  "the_test-06": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani - Lagarto - panoramio.jpg",
+   "motion": "pan-right"
+  },
+  "the_test-07": {
+   "type": "external-image",
+   "source": "commons:File:Laguna Cejar (70809657).jpeg",
+   "motion": "pan-left"
+  },
+  "two_lizards-01": {
+   "type": "external-image",
+   "source": "commons:File:Toconao Seen From Above.jpg",
+   "motion": "push-in"
+  },
+  "two_lizards-03": {
+   "type": "external-image",
+   "source": "commons:File:On the road to San Pedro de Atacama (road to san pedro).jpg",
+   "motion": "push-in",
+   "focus_y": 0.7
+  },
+  "the_name-03": {
+   "type": "external-image",
+   "source": "commons:File:Salar de Tara, Chile, 2016-02-07, DD 64-67 PAN.jpg",
+   "motion": "pan-right"
+  },
+  "the_name-04": {
+   "type": "external-image",
+   "source": "commons:File:Laguna Cejar - 2 (13341617065).jpg",
+   "motion": "push-in"
+  },
+  "the_name-05": {
+   "type": "external-image",
+   "source": "nasa:iss022e012224",
+   "motion": "push-in",
+   "caption": "lithium ponds, Salar de Atacama · ISS, NASA",
+   "focus_y": 0.35
+  },
+  "live_birth-01": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
+   "motion": "push-in",
+   "focus_y": 0.5
+  },
+  "live_birth-03": {
+   "type": "external-image",
+   "source": "commons:File:Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 150.JPG",
+   "motion": "pan-left",
+   "asset_id": "commons-valle-luna-dd150"
+  },
+  "liolaemus-07": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus zullyae - Cesar Ormazabal - 460488623.jpeg",
+   "motion": "push-in",
+   "caption": "Liolaemus zullyae"
+  },
+  "protect-01": {
+   "type": "external-image",
+   "source": "commons:File:Salar de Atacama.jpg",
+   "motion": "push-in"
+  },
+  "protect-02": {
+   "type": "external-image",
+   "source": "commons:File:Laguna Chaxa, Desierto de Atacama, Chile, 2016-02-06, DD 37.JPG",
+   "motion": "pan-left",
+   "asset_id": "commons-laguna-chaxa-dd37"
+  },
+  "protect-03": {
+   "type": "external-image",
+   "source": "commons:File:ChileAtacamaLagunas025.jpg",
+   "motion": "pan-right"
+  },
+  "protect-06": {
+   "type": "external-image",
+   "source": "commons:File:Atacama (4717112747).jpg",
+   "motion": "push-in",
+   "focus_y": 0.6
+  },
+  "protect-07": {
+   "type": "external-image",
+   "source": "commons:File:Andean Flamingos Laguna Colorada Bolivia Luca Galuzzi 2006.jpg",
+   "motion": "pan-right",
+   "caption": "Andean flamingos"
+  },
+  "protect-08": {
+   "type": "external-image",
+   "source": "commons:File:Los Flamencos National Reserve.jpg",
+   "motion": "push-in",
+   "caption": "Los Flamencos National Reserve"
+  },
+  "finale-03": {
+   "type": "external-image",
+   "source": "commons:File:FLAMINGOS LAGUNA CHAXA SAN PEDRO DE ATACAMA 7.jpg",
+   "motion": "pull-out"
+  },
+  "finale-04": {
+   "type": "external-image",
+   "source": "commons:File:Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 153.JPG",
+   "motion": "pan-right",
+   "asset_id": "commons-valle-luna-dd153"
+  },
+  "finale-05": {
+   "type": "external-image",
+   "source": "commons:File:Lagartija de fabian (Liolaemus fabiani).jpg",
+   "motion": "push-in"
+  },
+  "finale-06": {
+   "type": "external-image",
+   "source": "commons:File:Licancabur and Jurique (alma-hh-12).jpg",
+   "motion": "pull-out"
+  },
+  "finale-07": {
+   "type": "external-image",
+   "source": "commons:File:Lamas in the sunset San Pedro de Atacama Chile Luca Galuzzi 2006.jpg",
+   "motion": "push-in"
+  },
+  "finale-08": {
+   "type": "external-image",
+   "source": "commons:File:VOLCAN LICANCABUR.jpg",
+   "motion": "pan-left"
+  },
+  "finale-09": {
+   "type": "external-image",
+   "source": "commons:File:Puesta de sol, Atacama, Chile, 2016-01-31, DD 09.JPG",
+   "motion": "push-in"
   }
  }
 }

@@ -9,23 +9,17 @@
    "shots": [
     {
      "id": "hook-01",
-     "type": "stock",
-     "query": "flamingos lagoon andes",
-     "queries": [
-      "atacama flamingo",
-      "salt flat lagoon",
-      "flamingos chile",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 2.65
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 2.65,
+     "source": "commons:File:Laguna in the morning light.jpg"
     },
     {
      "id": "hook-02",
      "type": "external-image",
      "motion": "pan-right",
      "dur": 6.64,
+     "asset_id": "commons-laguna-chaxa-dd34",
      "source": "commons:File:Laguna Chaxa, Desierto de Atacama, Chile, 2016-02-06, DD 34.JPG",
      "overlay": {
       "template": "lower-third",
@@ -94,21 +88,16 @@
       "salt flat",
       "andes"
      ],
-     "dur": 5.78
+     "dur": 5.78,
+     "pick": "pix:128114"
     },
     {
      "id": "hook_question-03",
-     "type": "stock",
-     "query": "flamingos lake mountains",
-     "queries": [
-      "atacama salt flat",
-      "salar de atacama",
-      "andes lagoon",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 5.77
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 5.77,
+     "source": "commons:File:Salar d'Atacama hé.jpg",
+     "caption": "Salar de Atacama"
     },
     {
      "id": "hook_question-04",
@@ -122,7 +111,8 @@
       "salt flat",
       "andes"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:32311"
     }
    ]
   },
@@ -172,21 +162,15 @@
        ],
        "note": "positions approximate"
       }
-     }
+     },
+     "pick": "pix:128689"
     },
     {
      "id": "salar-02",
-     "type": "stock",
-     "query": "atacama desert aerial",
-     "queries": [
-      "salar de atacama",
-      "salt flat",
-      "licancabur volcano",
-      "salt crust",
-      "atacama desert",
-      "andes"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.77,
+     "source": "commons:File:Salar de Atacama (le sel).jpg",
      "overlay": {
       "template": "ocean-fact",
       "cue": "It covers about three thousand",
@@ -217,17 +201,12 @@
     },
     {
      "id": "salar-05",
-     "type": "stock",
-     "query": "salt crust",
-     "queries": [
-      "salar de atacama",
-      "atacama desert aerial",
-      "salt flat",
-      "licancabur volcano",
-      "atacama desert",
-      "andes"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 5.77,
+     "asset_id": "commons-valle-luna-dd171",
+     "source": "commons:File:Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 171.JPG",
+     "caption": "Atacama Desert near San Pedro",
      "overlay": {
       "template": "ocean-fact",
       "cue": "less than thirty millimeters",
@@ -258,6 +237,7 @@
      "type": "external-image",
      "motion": "pan-right",
      "dur": 6.97,
+     "asset_id": "commons-laguna-chaxa-dd37",
      "source": "commons:File:Laguna Chaxa, Desierto de Atacama, Chile, 2016-02-06, DD 37.JPG"
     },
     {
@@ -278,9 +258,10 @@
     {
      "id": "chaxa-03",
      "type": "external-image",
-     "motion": "pan-left",
+     "motion": "push-in",
      "dur": 6.97,
-     "source": "commons:File:FLAMINGOS LAGUNA CHAXA SAN PEDRO DE ATACAMA 7.jpg",
+     "source": "commons:File:Phoenicoparrus andinus at Salar de Atacama 4.JPG",
+     "caption": "Andean flamingo · Salar de Atacama",
      "overlay": {
       "template": "lower-third",
       "cue": "Three kinds of flamingos",
@@ -329,17 +310,10 @@
     },
     {
      "id": "the_lizard-03",
-     "type": "stock",
-     "query": "lagoon shore salt",
-     "queries": [
-      "salt flat lagoon",
-      "salt crust water",
-      "atacama lagoon",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 3.02
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 3.02,
+     "source": "commons:File:Laguna Cejar 9704 (32849932128).jpg"
     },
     {
      "id": "the_lizard-04",
@@ -398,18 +372,11 @@
    "shots": [
     {
      "id": "fabian_1983-01",
-     "type": "stock",
-     "query": "san pedro de atacama",
-     "queries": [
-      "atacama desert road",
-      "licancabur",
-      "desert shrubs",
-      "atacama mountains",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 6.58,
+     "asset_id": "commons-valle-luna-dd154",
+     "source": "commons:File:Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 154.JPG",
      "overlay": {
       "template": "lower-third",
       "cue": "this lizard had a name",
@@ -421,18 +388,11 @@
     },
     {
      "id": "fabian_1983-02",
-     "type": "stock",
-     "query": "atacama desert road",
-     "queries": [
-      "san pedro de atacama",
-      "licancabur",
-      "desert shrubs",
-      "atacama mountains",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.58
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.58,
+     "asset_id": "commons-valle-luna-dd149",
+     "source": "commons:File:Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 149.JPG"
     },
     {
      "id": "fabian_1983-03",
@@ -447,7 +407,8 @@
       "salt flat",
       "andes"
      ],
-     "dur": 6.58
+     "dur": 6.58,
+     "pick": "pix:79896"
     },
     {
      "id": "fabian_1983-04",
@@ -492,7 +453,8 @@
        ],
        "note": "positions approximate"
       }
-     }
+     },
+     "pick": "pix:16722"
     },
     {
      "id": "fabian_1983-05",
@@ -504,18 +466,11 @@
     },
     {
      "id": "fabian_1983-06",
-     "type": "stock",
-     "query": "san pedro de atacama",
-     "queries": [
-      "atacama desert road",
-      "licancabur",
-      "desert shrubs",
-      "atacama mountains",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.58
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.58,
+     "source": "commons:File:Atacama. Txile 2019 iraila. Flamenkoa aintziran.jpg",
+     "caption": "Salar de Atacama"
     },
     {
      "id": "fabian_1983-07",
@@ -564,31 +519,17 @@
     },
     {
      "id": "the_doubt-04",
-     "type": "stock",
-     "query": "desert rocks",
-     "queries": [
-      "desert shrubs hills",
-      "atacama desert bushes",
-      "dry hills andes",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.65
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.65,
+     "source": "commons:File:Volcano Licancabur and Juriques, Chile.jpg"
     },
     {
      "id": "the_doubt-05",
-     "type": "stock",
-     "query": "desert shrubs hills",
-     "queries": [
-      "atacama desert bushes",
-      "dry hills andes",
-      "desert rocks",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": "rest",
+     "source": "commons:File:Rey lagarto.jpg"
     }
    ]
   },
@@ -598,16 +539,10 @@
    "shots": [
     {
      "id": "the_test-01",
-     "type": "stock",
-     "query": "atacama desert",
-     "queries": [
-      "salt flat sunset",
-      "desert rocks",
-      "andes mountains",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 5.67
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.67,
+     "source": "commons:File:Miscanti Lagoon near San Pedro de Atacama Chile Luca Galuzzi 2006.jpg"
     },
     {
      "id": "the_test-02",
@@ -620,7 +555,8 @@
       "salt flat",
       "andes"
      ],
-     "dur": 5.67
+     "dur": 5.67,
+     "pick": "pix:128192"
     },
     {
      "id": "the_test-03",
@@ -633,20 +569,16 @@
       "salt flat",
       "andes"
      ],
-     "dur": 5.67
+     "dur": 5.67,
+     "pick": "pix:89785"
     },
     {
      "id": "the_test-04",
-     "type": "stock",
-     "query": "andes mountains",
-     "queries": [
-      "atacama desert",
-      "salt flat sunset",
-      "desert rocks",
-      "salt flat",
-      "andes"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 7.23,
+     "asset_id": "commons-valle-luna-dd170",
+     "source": "commons:File:Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 170.JPG",
      "overlay": {
       "template": "ocean-fact",
       "cue": "The answer was thirteen percent",
@@ -660,29 +592,18 @@
     },
     {
      "id": "the_test-05",
-     "type": "stock",
-     "query": "atacama desert",
-     "queries": [
-      "salt flat sunset",
-      "desert rocks",
-      "andes mountains",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 7.23
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.23,
+     "source": "commons:File:Liolaemus fabiani 362552654.jpg",
+     "focus_y": 0.45
     },
     {
      "id": "the_test-06",
-     "type": "stock",
-     "query": "salt flat sunset",
-     "queries": [
-      "atacama desert",
-      "desert rocks",
-      "andes mountains",
-      "salt flat",
-      "andes"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 7.23,
+     "source": "commons:File:Liolaemus fabiani - Lagarto - panoramio.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "the lizards from the hills have",
@@ -694,16 +615,10 @@
     },
     {
      "id": "the_test-07",
-     "type": "stock",
-     "query": "desert rocks",
-     "queries": [
-      "atacama desert",
-      "salt flat sunset",
-      "andes mountains",
-      "salt flat",
-      "andes"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Laguna Cejar (70809657).jpeg"
     }
    ]
   },
@@ -713,16 +628,10 @@
    "shots": [
     {
      "id": "two_lizards-01",
-     "type": "stock",
-     "query": "desert scrub",
-     "queries": [
-      "rocks desert",
-      "salt flat",
-      "salt crust",
-      "atacama desert",
-      "andes"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.47,
+     "source": "commons:File:Toconao Seen From Above.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "The real Fabian's lizard is grey",
@@ -743,20 +652,16 @@
       "atacama desert",
       "andes"
      ],
-     "dur": 3.44
+     "dur": 3.44,
+     "pick": "pix:92544"
     },
     {
      "id": "two_lizards-03",
-     "type": "stock",
-     "query": "salt flat",
-     "queries": [
-      "desert scrub",
-      "rocks desert",
-      "salt crust",
-      "atacama desert",
-      "andes"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 5.36,
+     "source": "commons:File:On the road to San Pedro de Atacama (road to san pedro).jpg",
+     "focus_y": 0.7,
      "overlay": {
       "template": "lower-third",
       "cue": "It lives among dry bushes",
@@ -777,7 +682,8 @@
       "atacama desert",
       "andes"
      ],
-     "dur": 5.36
+     "dur": 5.36,
+     "pick": "pix:134115"
     },
     {
      "id": "two_lizards-05",
@@ -868,21 +774,15 @@
       "salt flat",
       "andes"
      ],
-     "dur": 4.46
+     "dur": 4.46,
+     "pick": "pix:88308"
     },
     {
      "id": "the_name-03",
-     "type": "stock",
-     "query": "salt flat aerial",
-     "queries": [
-      "salar de atacama",
-      "salt evaporation ponds",
-      "salt crystals",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 6.45,
+     "source": "commons:File:Salar de Tara, Chile, 2016-02-07, DD 64-67 PAN.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "The word comes from",
@@ -894,31 +794,19 @@
     },
     {
      "id": "the_name-04",
-     "type": "stock",
-     "query": "salt crystals",
-     "queries": [
-      "salar de atacama",
-      "salt evaporation ponds",
-      "salt flat aerial",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.45
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.45,
+     "source": "commons:File:Laguna Cejar - 2 (13341617065).jpg"
     },
     {
      "id": "the_name-05",
-     "type": "stock",
-     "query": "salar de atacama",
-     "queries": [
-      "salt evaporation ponds",
-      "salt flat aerial",
-      "salt crystals",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.45,
+     "source": "nasa:iss022e012224",
+     "focus_y": 0.35,
+     "caption": "lithium ponds, Salar de Atacama · ISS, NASA",
      "overlay": {
       "template": "ocean-fact",
       "cue": "It's pumped into huge ponds",
@@ -953,15 +841,11 @@
    "shots": [
     {
      "id": "live_birth-01",
-     "type": "stock",
-     "query": "salt flat",
-     "queries": [
-      "atacama sunrise",
-      "lagoon reflection",
-      "atacama desert",
-      "andes"
-     ],
-     "dur": 3.53
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 3.53,
+     "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
+     "focus_y": 0.5
     },
     {
      "id": "live_birth-02",
@@ -980,15 +864,11 @@
     },
     {
      "id": "live_birth-03",
-     "type": "stock",
-     "query": "lagoon reflection",
-     "queries": [
-      "salt flat",
-      "atacama sunrise",
-      "atacama desert",
-      "andes"
-     ],
-     "dur": 5.4
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 5.4,
+     "asset_id": "commons-valle-luna-dd150",
+     "source": "commons:File:Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 150.JPG"
     },
     {
      "id": "live_birth-04",
@@ -1081,17 +961,11 @@
     },
     {
      "id": "liolaemus-07",
-     "type": "stock",
-     "query": "volcano snow andes",
-     "queries": [
-      "andes mountains",
-      "altiplano",
-      "patagonia mountains",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Liolaemus zullyae - Cesar Ormazabal - 460488623.jpeg",
+     "caption": "Liolaemus zullyae"
     }
    ]
   },
@@ -1101,42 +975,25 @@
    "shots": [
     {
      "id": "protect-01",
-     "type": "stock",
-     "query": "salar de atacama",
-     "queries": [
-      "salt flat aerial",
-      "atacama desert",
-      "flamingos lagoon",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 4.21
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.21,
+     "source": "commons:File:Salar de Atacama.jpg"
     },
     {
      "id": "protect-02",
-     "type": "stock",
-     "query": "salt flat aerial",
-     "queries": [
-      "salar de atacama",
-      "atacama desert",
-      "flamingos lagoon",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 4.21
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 4.21,
+     "asset_id": "commons-laguna-chaxa-dd37",
+     "source": "commons:File:Laguna Chaxa, Desierto de Atacama, Chile, 2016-02-06, DD 37.JPG"
     },
     {
      "id": "protect-03",
-     "type": "stock",
-     "query": "atacama desert",
-     "queries": [
-      "salar de atacama",
-      "salt flat aerial",
-      "flamingos lagoon",
-      "salt flat",
-      "andes"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 7.34,
+     "source": "commons:File:ChileAtacamaLagunas025.jpg",
      "overlay": {
       "template": "ocean-fact",
       "cue": "covers about four hundred",
@@ -1166,50 +1023,33 @@
     {
      "id": "protect-05",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pan-left",
      "dur": 6.96,
-     "source": "nasa:iss022e012224",
-     "focus_y": 0.4,
-     "caption": "lithium ponds, Salar de Atacama · ISS, NASA"
+     "source": "nasa:PIA23420"
     },
     {
      "id": "protect-06",
-     "type": "stock",
-     "query": "salt flat aerial",
-     "queries": [
-      "salar de atacama",
-      "atacama desert",
-      "flamingos lagoon",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.96
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.96,
+     "source": "commons:File:Atacama (4717112747).jpg",
+     "focus_y": 0.6
     },
     {
      "id": "protect-07",
-     "type": "stock",
-     "query": "atacama desert",
-     "queries": [
-      "salar de atacama",
-      "salt flat aerial",
-      "flamingos lagoon",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.96
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.96,
+     "source": "commons:File:Andean Flamingos Laguna Colorada Bolivia Luca Galuzzi 2006.jpg",
+     "caption": "Andean flamingos"
     },
     {
      "id": "protect-08",
-     "type": "stock",
-     "query": "flamingos lagoon",
-     "queries": [
-      "salar de atacama",
-      "salt flat aerial",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Los Flamencos National Reserve.jpg",
+     "caption": "Los Flamencos National Reserve"
     }
    ]
   },
@@ -1243,108 +1083,53 @@
     },
     {
      "id": "finale-03",
-     "type": "stock",
-     "query": "salt flat sunset",
-     "queries": [
-      "atacama sunset",
-      "flamingos sunset",
-      "licancabur sunset",
-      "milky way atacama",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.59
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 6.59,
+     "source": "commons:File:FLAMINGOS LAGUNA CHAXA SAN PEDRO DE ATACAMA 7.jpg"
     },
     {
      "id": "finale-04",
-     "type": "stock",
-     "query": "licancabur sunset",
-     "queries": [
-      "atacama sunset",
-      "flamingos sunset",
-      "salt flat sunset",
-      "milky way atacama",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.59
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.59,
+     "asset_id": "commons-valle-luna-dd153",
+     "source": "commons:File:Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 153.JPG"
     },
     {
      "id": "finale-05",
-     "type": "stock",
-     "query": "milky way atacama",
-     "queries": [
-      "atacama sunset",
-      "flamingos sunset",
-      "salt flat sunset",
-      "licancabur sunset",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.59
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.59,
+     "source": "commons:File:Lagartija de fabian (Liolaemus fabiani).jpg"
     },
     {
      "id": "finale-06",
-     "type": "stock",
-     "query": "atacama sunset",
-     "queries": [
-      "flamingos sunset",
-      "salt flat sunset",
-      "licancabur sunset",
-      "milky way atacama",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.59
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 6.59,
+     "source": "commons:File:Licancabur and Jurique (alma-hh-12).jpg"
     },
     {
      "id": "finale-07",
-     "type": "stock",
-     "query": "flamingos sunset",
-     "queries": [
-      "atacama sunset",
-      "salt flat sunset",
-      "licancabur sunset",
-      "milky way atacama",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.59
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.59,
+     "source": "commons:File:Lamas in the sunset San Pedro de Atacama Chile Luca Galuzzi 2006.jpg"
     },
     {
      "id": "finale-08",
-     "type": "stock",
-     "query": "salt flat sunset",
-     "queries": [
-      "atacama sunset",
-      "flamingos sunset",
-      "licancabur sunset",
-      "milky way atacama",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": 6.59
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.59,
+     "source": "commons:File:VOLCAN LICANCABUR.jpg"
     },
     {
      "id": "finale-09",
-     "type": "stock",
-     "query": "licancabur sunset",
-     "queries": [
-      "atacama sunset",
-      "flamingos sunset",
-      "salt flat sunset",
-      "milky way atacama",
-      "atacama desert",
-      "salt flat",
-      "andes"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": "rest",
+     "source": "commons:File:Puesta de sol, Atacama, Chile, 2016-01-31, DD 09.JPG"
     }
    ]
   }
