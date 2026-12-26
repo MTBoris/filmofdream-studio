@@ -368,15 +368,16 @@
   {
    "id": "the_lizard-01",
    "type": "external-image",
-   "motion": "pan-left",
+   "motion": "pan-right",
    "dur": 7.07,
-   "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
+   "source": "commons:File:Liolaemus fabiani a.JPG",
+   "focus_y": 0.5,
    "caption": "salt flat lizard · Salar de Atacama",
    "scene": "the_lizard",
    "n": 0,
    "start": 114.79,
    "end": 121.86,
-   "asset_id": "commons-liolaemus-fabiani-64819216-cropped"
+   "asset_id": "commons-liolaemus-fabiani-a"
   },
   {
    "id": "the_lizard-02",
@@ -836,10 +837,16 @@
   },
   {
    "id": "two_lizards-01",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "desert scrub",
+   "queries": [
+    "rocks desert",
+    "salt flat",
+    "salt crust",
+    "atacama desert",
+    "andes"
+   ],
    "dur": 5.47,
-   "source": "commons:File:Toconao Seen From Above.jpg",
    "overlay": {
     "template": "lower-third",
     "cue": "The real Fabian's lizard is grey",
@@ -851,11 +858,11 @@
     "start": 288.966,
     "end": 291.97
    },
+   "pick": 219027,
    "scene": "two_lizards",
    "n": 0,
    "start": 286.5,
-   "end": 291.97,
-   "asset_id": "commons-toconao-seen-from-above"
+   "end": 291.97
   },
   {
    "id": "two_lizards-02",
@@ -962,12 +969,13 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 5.36,
-   "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
+   "source": "commons:File:Liolaemus fabiani; Yáñez & Núñez, 1983.jpg",
+   "faces_ok": "false face hit on a lizard photo, no people: checked by eye on the contact sheet",
    "scene": "two_lizards",
    "n": 6,
    "start": 316.85,
    "end": 322.21,
-   "asset_id": "commons-liolaemus-fabiani-64819216-cropped"
+   "asset_id": "commons-liolaemus-fabiani-y-ez-n-ez-1983"
   },
   {
    "id": "two_lizards-08",
@@ -1138,15 +1146,14 @@
   {
    "id": "live_birth-01",
    "type": "external-image",
-   "motion": "push-in",
+   "motion": "pan-left",
    "dur": 3.53,
-   "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
-   "focus_y": 0.5,
+   "source": "commons:File:Rey lagarto.jpg",
    "scene": "live_birth",
    "n": 0,
    "start": 377.48,
    "end": 381.01,
-   "asset_id": "commons-liolaemus-fabiani-64819216-cropped"
+   "asset_id": "commons-rey-lagarto"
   },
   {
    "id": "live_birth-02",
@@ -1203,9 +1210,9 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 5.98,
-   "source": "commons:File:Liolaemus silvai.jpg",
+   "source": "commons:File:Liolaemus zullyae - Cesar Ormazabal - 460488623.jpeg",
    "faces_ok": "false face hit on a lizard photo, no people: checked by eye on the contact sheet",
-   "caption": "Liolaemus silvai",
+   "caption": "Liolaemus zullyae",
    "overlay": {
     "template": "ocean-fact",
     "cue": "more than two hundred",
@@ -1223,7 +1230,7 @@
    "n": 0,
    "start": 397.21,
    "end": 403.19,
-   "asset_id": "commons-liolaemus-silvai"
+   "asset_id": "commons-liolaemus-zullyae-cesar-ormazabal-460488623"
   },
   {
    "id": "liolaemus-02",
@@ -1319,14 +1326,15 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 4.37,
-   "source": "commons:File:Liolaemus zullyae - Cesar Ormazabal - 460488623.jpeg",
+   "source": "commons:File:Liolaemus silvai.jpg",
    "faces_ok": "false face hit on a lizard photo, no people: checked by eye on the contact sheet",
-   "caption": "Liolaemus zullyae",
+   "focus_y": 0.0,
+   "caption": "Liolaemus silvai",
    "scene": "liolaemus",
    "n": 6,
    "start": 428.4,
    "end": 432.77,
-   "asset_id": "commons-liolaemus-zullyae-cesar-ormazabal-460488623"
+   "asset_id": "commons-liolaemus-silvai"
   },
   {
    "id": "protect-01",
@@ -1345,12 +1353,12 @@
    "type": "external-image",
    "motion": "pan-left",
    "dur": 4.21,
-   "asset_id": "commons-laguna-chaxa-dd37",
-   "source": "commons:File:Laguna Chaxa, Desierto de Atacama, Chile, 2016-02-06, DD 37.JPG",
+   "source": "commons:File:Laguna Cejar - Atacama - Chile - panoramio (1).jpg",
    "scene": "protect",
    "n": 1,
    "start": 436.98,
-   "end": 441.19
+   "end": 441.19,
+   "asset_id": "commons-laguna-cejar-atacama-chile-panoramio-1"
   },
   {
    "id": "protect-03",
@@ -1481,7 +1489,7 @@
      "sub": "only on the salt flats of the Atacama",
      "km_label": "km"
     },
-    "start": 488.774,
+    "start": 488.772,
     "end": 494.76
    },
    "scene": "finale",
@@ -1528,15 +1536,23 @@
   },
   {
    "id": "finale-06",
-   "type": "external-image",
-   "motion": "pull-out",
+   "type": "stock",
+   "query": "atacama sunset",
+   "queries": [
+    "flamingos sunset",
+    "salt flat sunset",
+    "licancabur sunset",
+    "milky way atacama",
+    "atacama desert",
+    "salt flat",
+    "andes"
+   ],
    "dur": 6.59,
-   "source": "commons:File:Licancabur and Jurique (alma-hh-12).jpg",
+   "pick": 41683,
    "scene": "finale",
    "n": 5,
    "start": 514.53,
-   "end": 521.12,
-   "asset_id": "commons-licancabur-and-jurique-alma-hh-12"
+   "end": 521.12
   },
   {
    "id": "finale-07",
@@ -1555,23 +1571,23 @@
    "type": "external-image",
    "motion": "pan-left",
    "dur": 6.59,
-   "source": "commons:File:VOLCAN LICANCABUR.jpg",
+   "source": "commons:File:James Flamingos MC.jpg",
    "scene": "finale",
    "n": 7,
    "start": 527.71,
    "end": 534.3,
-   "asset_id": "commons-volcan-licancabur"
+   "asset_id": "commons-james-flamingos-mc"
   },
   {
    "id": "finale-09",
    "type": "external-image",
    "motion": "push-in",
-   "dur": 6.63,
+   "dur": 6.61,
    "source": "commons:File:Puesta de sol, Atacama, Chile, 2016-01-31, DD 09.JPG",
    "scene": "finale",
    "n": 8,
    "start": 534.3,
-   "end": 540.93,
+   "end": 540.91,
    "asset_id": "commons-puesta-de-sol-atacama-chile-2016-01-31-dd-09"
   }
  ],
