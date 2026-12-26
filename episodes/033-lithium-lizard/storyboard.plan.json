@@ -1,0 +1,699 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 033 (Liolaemus lithium, Abdala et al. 2026, Animals; found via El Mostrador 23.12.2026). English overlays. Our lizard only from Commons photos of salt-flat Liolaemus and labelled reconstructions; no other lizard species in stock.",
+ "stock_profile": "atacama-lizard",
+ "max_shot": 7.0,
+ "fallback": [
+  "atacama desert",
+  "salt flat",
+  "andes"
+ ],
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "flamingos lagoon andes",
+    "atacama flamingo",
+    "salt flat lagoon",
+    "flamingos chile"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "there's a salty lagoon",
+     "data": {
+      "text": "Laguna Chaxa",
+      "sub": "Atacama Desert, Chile"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "atacama salt flat",
+    "salar de atacama",
+    "flamingos lake mountains",
+    "andes lagoon"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "scientists showed",
+     "data": {
+      "text": "a new species",
+      "sub": "journal Animals · 13 November 2026"
+     }
+    }
+   ]
+  },
+  "salar": {
+   "queries": [
+    "salar de atacama",
+    "atacama desert aerial",
+    "salt flat",
+    "licancabur volcano",
+    "salt crust",
+    "atacama desert"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Our story takes place",
+     "data": {
+      "title": "Salar de Atacama, Chile",
+      "center": [
+       -23.3,
+       -68.2
+      ],
+      "span_km": 260,
+      "points": [
+       {
+        "lat": -22.91,
+        "lon": -68.2,
+        "label": "San Pedro de Atacama"
+       },
+       {
+        "lat": -23.25,
+        "lon": -68.24,
+        "label": "Laguna Chaxa"
+       },
+       {
+        "lat": -22.83,
+        "lon": -67.88,
+        "label": "Licancabur"
+       }
+      ],
+      "note": "positions approximate"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "It covers about three thousand",
+     "data": {
+      "value": "3000",
+      "label": "square kilometers of salt",
+      "note": "at about 2,300 m above sea level",
+      "prefix": "≈ ",
+      "group": true
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "less than thirty millimeters",
+     "data": {
+      "value": "30",
+      "label": "mm of rain a year",
+      "note": "on average",
+      "prefix": "< "
+     }
+    }
+   ]
+  },
+  "chaxa": {
+   "queries": [
+    "flamingos atacama",
+    "andean flamingo",
+    "flamingos walking lagoon",
+    "flamingo feeding",
+    "flamingos chile"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "inside the Los Flamencos",
+     "data": {
+      "text": "Laguna Chaxa",
+      "sub": "Los Flamencos National Reserve"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Three kinds of flamingos",
+     "data": {
+      "text": "Andean · Chilean · James's",
+      "sub": "three kinds of flamingos at Laguna Chaxa"
+     }
+    }
+   ]
+  },
+  "the_lizard": {
+   "queries": [
+    "salt flat lagoon",
+    "salt crust water",
+    "lagoon shore salt",
+    "atacama lagoon"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "It leaps up and catches them",
+     "data": {
+      "text": "catches flies in mid-air",
+      "sub": "leaps straight up"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "Its body warms",
+     "data": {
+      "value": "32",
+      "label": "°C body temperature",
+      "note": "active at midday",
+      "prefix": "≈ "
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "One study from",
+     "data": {
+      "text": "\"the salt flats fighter\"",
+      "sub": "Marambio-Alfaro et al. · 2017"
+     }
+    }
+   ]
+  },
+  "fabian_1983": {
+   "queries": [
+    "san pedro de atacama",
+    "atacama desert road",
+    "licancabur",
+    "desert shrubs",
+    "atacama mountains"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "this lizard had a name",
+     "data": {
+      "text": "Liolaemus fabiani",
+      "sub": "Fabian's lizard · Yáñez & Núñez, 1983"
+     }
+    },
+    {
+     "template": "ocean-map",
+     "cue": "They came from a place",
+     "data": {
+      "title": "Two places, one name",
+      "center": [
+       -23.05,
+       -68.1
+      ],
+      "span_km": 120,
+      "points": [
+       {
+        "lat": -22.92,
+        "lon": -68.1,
+        "label": "1983 lizards (Llano de Vilama)"
+       },
+       {
+        "lat": -23.25,
+        "lon": -68.24,
+        "label": "salt flat lizards"
+       },
+       {
+        "lat": -22.91,
+        "lon": -68.2,
+        "label": "San Pedro"
+       }
+      ],
+      "note": "positions approximate"
+     }
+    }
+   ]
+  },
+  "the_doubt": {
+   "queries": [
+    "desert shrubs hills",
+    "atacama desert bushes",
+    "dry hills andes",
+    "desert rocks"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Cristian Abdala",
+     "data": {
+      "text": "Cristian Abdala",
+      "sub": "National University of Tucumán, Argentina"
+     }
+    }
+   ]
+  },
+  "the_test": {
+   "queries": [
+    "atacama desert",
+    "salt flat sunset",
+    "desert rocks",
+    "andes mountains"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "The answer was thirteen percent",
+     "data": {
+      "value": "13",
+      "label": "difference in one gene",
+      "note": "species in this group: about 6 to 13 %",
+      "suffix": " %"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "the lizards from the hills have",
+     "data": {
+      "text": "scales around the middle",
+      "sub": "hills: 65–77 · salt flat: 54–58"
+     }
+    }
+   ]
+  },
+  "two_lizards": {
+   "queries": [
+    "desert scrub",
+    "rocks desert",
+    "salt flat",
+    "salt crust"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The real Fabian's lizard is grey",
+     "data": {
+      "text": "Fabian's lizard",
+      "sub": "grey · black side band · red spots"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "It lives among dry bushes",
+     "data": {
+      "text": "bushes on the hills",
+      "sub": "about 2,350–2,530 m · hides under rocks"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The salt flat lizard is pale",
+     "data": {
+      "text": "salt flat lizard",
+      "sub": "pale · orange-yellow patches · light-blue dots"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "It's also a little bigger",
+     "data": {
+      "text": "up to 8.1 cm",
+      "sub": "snout to vent, without the tail"
+     }
+    }
+   ]
+  },
+  "the_name": {
+   "queries": [
+    "salar de atacama",
+    "salt evaporation ponds",
+    "salt flat aerial",
+    "salt crystals"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "And the scientists chose",
+     "data": {
+      "text": "Liolaemus lithium",
+      "sub": "new species · 2026"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The word comes from",
+     "data": {
+      "text": "lithos",
+      "sub": "Greek for «stone»"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "It's pumped into huge ponds",
+     "data": {
+      "value": "18",
+      "label": "months in the sun",
+      "note": "brine ponds: 12 to 18 months",
+      "prefix": "up to "
+     }
+    }
+   ]
+  },
+  "live_birth": {
+   "queries": [
+    "salt flat",
+    "atacama sunrise",
+    "lagoon reflection"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The mother gives birth",
+     "data": {
+      "text": "live birth",
+      "sub": "2–3 young at a time"
+     }
+    }
+   ]
+  },
+  "liolaemus": {
+   "queries": [
+    "andes mountains",
+    "altiplano",
+    "volcano snow andes",
+    "patagonia mountains"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "more than two hundred",
+     "data": {
+      "value": "225",
+      "label": "described species of Liolaemus",
+      "note": "maybe twice as many in reality",
+      "suffix": "+"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "One of them was found",
+     "data": {
+      "value": "5400",
+      "label": "meters · Chachani, Peru",
+      "note": "highest record for any reptile",
+      "group": true
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "In two thousand twenty-six alone",
+     "data": {
+      "text": "2026: two more new species",
+      "sub": "Liolaemus yawar · Liolaemus illapa (Peru)"
+     }
+    }
+   ]
+  },
+  "protect": {
+   "queries": [
+    "salar de atacama",
+    "salt flat aerial",
+    "atacama desert",
+    "flamingos lagoon"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "covers about four hundred",
+     "data": {
+      "value": "400",
+      "label": "km² · whole range",
+      "note": "the area it actually lives in: about 24 km²",
+      "prefix": "≈ "
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "They propose",
+     "data": {
+      "text": "proposed: Endangered",
+      "sub": "a first assessment, not official yet"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "atacama sunset",
+    "flamingos sunset",
+    "salt flat sunset",
+    "licancabur sunset",
+    "milky way atacama"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "It's Liolaemus lithium",
+     "data": {
+      "text": "Liolaemus lithium",
+      "sub": "only on the salt flats of the Atacama"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook-02": {
+   "type": "external-image",
+   "source": "commons:File:Laguna Chaxa, Desierto de Atacama, Chile, 2016-02-06, DD 34.JPG",
+   "motion": "pan-right"
+  },
+  "hook-03": {
+   "type": "video",
+   "source": "veo:lizard_leap",
+   "veo": {
+    "prompt": "Low close ground-level view on a white rough salt crust at the edge of a shallow turquoise lagoon in the Atacama Desert at midday, a small pale yellowish lizard with orange-yellow patches and small black spots leaps straight up and snaps a small fly in mid-air, then lands on the salt crust, distant volcano and pink flamingos softly blurred in the background, bright harsh sunlight, no people, no text, no logos, documentary nature style",
+    "seconds": 7
+   }
+  },
+  "hook-04": {
+   "type": "external-image",
+   "source": "commons:File:Lézard à la Laguna Chaxa.jpg",
+   "motion": "push-in",
+   "caption": "salt flat lizard · Laguna Chaxa"
+  },
+  "hook-05": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani a.JPG",
+   "motion": "pull-out"
+  },
+  "hook_question-01": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani 362552654.jpg",
+   "motion": "push-in"
+  },
+  "salar-03": {
+   "type": "external-image",
+   "source": "commons:File:Salar de Atacama.jpg",
+   "motion": "pan-left",
+   "caption": "Salar de Atacama"
+  },
+  "salar-04": {
+   "type": "external-image",
+   "source": "commons:File:Licancabur (alma-hh-13).jpg",
+   "motion": "push-in",
+   "caption": "Licancabur volcano"
+  },
+  "salar-06": {
+   "type": "external-image",
+   "source": "commons:File:ChileAtacamaLagunas045.jpg",
+   "motion": "pan-right",
+   "caption": "salt crust · Salar de Atacama"
+  },
+  "chaxa-01": {
+   "type": "external-image",
+   "source": "commons:File:Laguna Chaxa, Desierto de Atacama, Chile, 2016-02-06, DD 37.JPG",
+   "motion": "pan-right"
+  },
+  "chaxa-02": {
+   "type": "external-image",
+   "source": "commons:File:Laguna chaxa, atacama, chile.JPG",
+   "motion": "push-in"
+  },
+  "chaxa-03": {
+   "type": "external-image",
+   "source": "commons:File:FLAMINGOS LAGUNA CHAXA SAN PEDRO DE ATACAMA 7.jpg",
+   "motion": "pan-left"
+  },
+  "chaxa-04": {
+   "type": "external-image",
+   "source": "commons:File:James Flamingo.jpg",
+   "motion": "push-in",
+   "caption": "James's flamingo"
+  },
+  "the_lizard-01": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
+   "motion": "pan-left",
+   "caption": "salt flat lizard · Salar de Atacama"
+  },
+  "the_lizard-02": {
+   "type": "external-image",
+   "source": "commons:File:Lagartija de fabian (Liolaemus fabiani).jpg",
+   "motion": "push-in"
+  },
+  "the_lizard-04": {
+   "type": "video",
+   "source": "veo:lizard_swim",
+   "veo": {
+    "prompt": "Close ground-level view of a small pale yellowish lizard with orange-yellow patches swimming across shallow clear salty water at the edge of a lagoon on a white salt flat, its tail moving side to side like a rudder, then climbing out onto the salt crust, bright sunlight, no people, no text, no logos, documentary nature style",
+    "seconds": 8
+   }
+  },
+  "the_lizard-05": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani - Lagarto - panoramio.jpg",
+   "motion": "push-in"
+  },
+  "the_lizard-06": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani; Yáñez & Núñez, 1983.jpg",
+   "motion": "pan-right"
+  },
+  "the_lizard-07": {
+   "type": "external-image",
+   "source": "commons:File:ChileAtacamaLagunas025.jpg",
+   "motion": "push-in"
+  },
+  "fabian_1983-05": {
+   "type": "external-image",
+   "source": "commons:File:Licancabur and Jurique (alma-hh-12).jpg",
+   "motion": "pan-left",
+   "caption": "Licancabur volcano"
+  },
+  "fabian_1983-07": {
+   "type": "external-image",
+   "source": "commons:File:FLAMENGOS LAGUNA CHAXA.JPG",
+   "motion": "push-in",
+   "caption": "Laguna Chaxa"
+  },
+  "the_doubt-01": {
+   "type": "external-image",
+   "source": "commons:File:Universidad Nacional de Tucuman.JPG",
+   "motion": "push-in"
+  },
+  "the_doubt-02": {
+   "type": "external-image",
+   "source": "commons:File:Flamencos en Laguna Chaxa.JPG",
+   "motion": "pan-right",
+   "caption": "Laguna Chaxa"
+  },
+  "the_doubt-03": {
+   "type": "external-image",
+   "source": "commons:File:On the road to San Pedro de Atacama (road to san pedro).jpg",
+   "motion": "pan-left",
+   "caption": "desert scrub near San Pedro de Atacama"
+  },
+  "two_lizards-05": {
+   "type": "video",
+   "source": "veo:fabiani_hide",
+   "veo": {
+    "prompt": "Ground-level view on a dry rocky hillside with sparse low desert shrubs in the Atacama, a small grey lizard with a wide black band along each side and small red spots sits on a stone, then quickly runs away and hides under a rock, bright midday light, no people, no text, no logos, documentary nature style",
+    "seconds": 6
+   }
+  },
+  "two_lizards-06": {
+   "type": "external-image",
+   "source": "commons:File:Lézard à la Laguna Chaxa.jpg",
+   "motion": "pull-out",
+   "caption": "salt flat lizard · Salar de Atacama",
+   "focus_y": 0.4
+  },
+  "two_lizards-07": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani 64819216 (cropped).jpg",
+   "motion": "push-in"
+  },
+  "two_lizards-08": {
+   "type": "external-image",
+   "source": "commons:File:Rey lagarto.jpg",
+   "motion": "push-in"
+  },
+  "two_lizards-09": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani 362552654.jpg",
+   "motion": "pan-left"
+  },
+  "the_name-01": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani a.JPG",
+   "motion": "push-in"
+  },
+  "the_name-06": {
+   "type": "external-image",
+   "source": "nasa:PIA23420",
+   "motion": "push-in",
+   "caption": "lithium ponds, Salar de Atacama · NASA/ASTER"
+  },
+  "the_name-07": {
+   "type": "external-image",
+   "source": "commons:File:Lagartija de fabian (Liolaemus fabiani).jpg",
+   "motion": "pull-out"
+  },
+  "live_birth-02": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani - Lagarto - panoramio.jpg",
+   "motion": "pull-out"
+  },
+  "live_birth-04": {
+   "type": "external-image",
+   "source": "commons:File:Kaldari Liolaemus tenuis 01.jpg",
+   "motion": "push-in",
+   "caption": "Liolaemus tenuis · a related species"
+  },
+  "liolaemus-01": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus silvai.jpg",
+   "motion": "push-in",
+   "caption": "Liolaemus silvai"
+  },
+  "liolaemus-02": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus schroederi.jpg",
+   "motion": "pan-left",
+   "caption": "Liolaemus schroederi"
+  },
+  "liolaemus-03": {
+   "type": "external-image",
+   "source": "commons:File:Volcán Chachani, Perú, 2015-08-02, DD 67.JPG",
+   "motion": "push-in"
+  },
+  "liolaemus-04": {
+   "type": "external-image",
+   "source": "commons:File:Mount Chachani, Arequipa, Peru 001.jpg",
+   "motion": "pan-right",
+   "caption": "Chachani, Peru"
+  },
+  "liolaemus-05": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus platei.jpg",
+   "motion": "push-in",
+   "caption": "Liolaemus platei"
+  },
+  "liolaemus-06": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus alticolor.jpg",
+   "motion": "push-in",
+   "caption": "Liolaemus alticolor"
+  },
+  "protect-04": {
+   "type": "external-image",
+   "source": "commons:File:Liolaemus fabiani; Yáñez & Núñez, 1983.jpg",
+   "motion": "pull-out"
+  },
+  "protect-05": {
+   "type": "external-image",
+   "source": "nasa:iss022e012224",
+   "motion": "push-in",
+   "caption": "lithium ponds, Salar de Atacama · ISS, NASA",
+   "focus_y": 0.4
+  },
+  "finale-01": {
+   "type": "external-image",
+   "source": "commons:File:Flamingos Fly Over Lake Chaxa (32998727098).jpg",
+   "motion": "pan-right",
+   "caption": "Laguna Chaxa"
+  },
+  "finale-02": {
+   "type": "external-image",
+   "source": "commons:File:Lézard à la Laguna Chaxa.jpg",
+   "motion": "push-in",
+   "focus_y": 0.5
+  }
+ }
+}
