@@ -1,0 +1,1565 @@
+{
+ "version": 2,
+ "stock_profile": "alhambra-granada",
+ "assets": {},
+ "scenes": [
+  {
+   "scene": "hook",
+   "duration": 25.08,
+   "shots": [
+    {
+     "id": "hook-01",
+     "type": "stock",
+     "query": "pine forest hill",
+     "queries": [
+      "alhambra granada",
+      "pine trees sunlight",
+      "alhambra aerial",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 2.92
+    },
+    {
+     "id": "hook-02",
+     "type": "stock",
+     "query": "alhambra granada",
+     "queries": [
+      "pine forest hill",
+      "pine trees sunlight",
+      "alhambra aerial",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 7.39,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "there's a quiet hill",
+      "data": {
+       "text": "Cerro del Sol",
+       "sub": "above the Alhambra · Granada, Spain"
+      }
+     }
+    },
+    {
+     "id": "hook-03",
+     "type": "stock",
+     "query": "pine trees sunlight",
+     "queries": [
+      "pine forest hill",
+      "alhambra granada",
+      "alhambra aerial",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 7.39
+    },
+    {
+     "id": "hook-04",
+     "type": "stock",
+     "query": "alhambra aerial",
+     "queries": [
+      "pine forest hill",
+      "alhambra granada",
+      "pine trees sunlight",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "hook_question",
+   "duration": 26.74,
+   "shots": [
+    {
+     "id": "hook_question-01",
+     "type": "stock",
+     "query": "alhambra sunset",
+     "queries": [
+      "generalife",
+      "alhambra walls",
+      "granada hills",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.69,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "they announced it",
+      "data": {
+       "text": "a possible Nasrid palace",
+       "sub": "announced 27 December 2026"
+      }
+     }
+    },
+    {
+     "id": "hook_question-02",
+     "type": "stock",
+     "query": "generalife",
+     "queries": [
+      "alhambra sunset",
+      "alhambra walls",
+      "granada hills",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.69
+    },
+    {
+     "id": "hook_question-03",
+     "type": "stock",
+     "query": "alhambra walls",
+     "queries": [
+      "alhambra sunset",
+      "generalife",
+      "granada hills",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.68
+    },
+    {
+     "id": "hook_question-04",
+     "type": "stock",
+     "query": "granada hills",
+     "queries": [
+      "alhambra sunset",
+      "generalife",
+      "alhambra walls",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "alhambra",
+   "duration": 42.12,
+   "shots": [
+    {
+     "id": "alhambra-01",
+     "type": "stock",
+     "query": "alhambra granada",
+     "queries": [
+      "alhambra aerial",
+      "alhambra palace",
+      "alhambra walls",
+      "granada city view",
+      "alhambra fountain",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.46
+    },
+    {
+     "id": "alhambra-02",
+     "type": "stock",
+     "query": "alhambra aerial",
+     "queries": [
+      "alhambra granada",
+      "alhambra palace",
+      "alhambra walls",
+      "granada city view",
+      "alhambra fountain",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.46,
+     "overlay": {
+      "template": "title-card",
+      "cue": "means \"the red one.\"",
+      "data": {
+       "title": "al-Hamra",
+       "subtitle": "\"the red one\""
+      }
+     }
+    },
+    {
+     "id": "alhambra-03",
+     "type": "stock",
+     "query": "alhambra palace",
+     "queries": [
+      "alhambra granada",
+      "alhambra aerial",
+      "alhambra walls",
+      "granada city view",
+      "alhambra fountain",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.2,
+     "overlay": {
+      "template": "ocean-timeline",
+      "cue": "Construction began",
+      "data": {
+       "events": [
+        {
+         "date": "1238",
+         "label": "Muhammad I begins the Alhambra",
+         "cue": "Construction began"
+        },
+        {
+         "date": "1492",
+         "label": "Granada surrenders",
+         "cue": "It ended in January"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "alhambra-04",
+     "type": "stock",
+     "query": "alhambra walls",
+     "queries": [
+      "alhambra granada",
+      "alhambra aerial",
+      "alhambra palace",
+      "granada city view",
+      "alhambra fountain",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.2
+    },
+    {
+     "id": "alhambra-05",
+     "type": "stock",
+     "query": "granada city view",
+     "queries": [
+      "alhambra granada",
+      "alhambra aerial",
+      "alhambra palace",
+      "alhambra walls",
+      "alhambra fountain",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.2
+    },
+    {
+     "id": "alhambra-06",
+     "type": "stock",
+     "query": "alhambra fountain",
+     "queries": [
+      "alhambra granada",
+      "alhambra aerial",
+      "alhambra palace",
+      "alhambra walls",
+      "granada city view",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.2
+    },
+    {
+     "id": "alhambra-07",
+     "type": "stock",
+     "query": "alhambra granada",
+     "queries": [
+      "alhambra aerial",
+      "alhambra palace",
+      "alhambra walls",
+      "granada city view",
+      "alhambra fountain",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.2,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "about seven hundred and forty meters",
+      "data": {
+       "value": "740",
+       "label": "meters long",
+       "note": "World Heritage Site since 1984",
+       "prefix": "≈ "
+      }
+     }
+    },
+    {
+     "id": "alhambra-08",
+     "type": "stock",
+     "query": "alhambra aerial",
+     "queries": [
+      "alhambra granada",
+      "alhambra palace",
+      "alhambra walls",
+      "granada city view",
+      "alhambra fountain",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "generalife",
+   "duration": 34.66,
+   "shots": [
+    {
+     "id": "generalife-01",
+     "type": "stock",
+     "query": "generalife gardens",
+     "queries": [
+      "generalife",
+      "alhambra garden fountain",
+      "garden water channel",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.93,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "lies the Generalife",
+      "data": {
+       "text": "Generalife",
+       "sub": "late 13th century"
+      }
+     }
+    },
+    {
+     "id": "generalife-02",
+     "type": "stock",
+     "query": "generalife",
+     "queries": [
+      "generalife gardens",
+      "alhambra garden fountain",
+      "garden water channel",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.93
+    },
+    {
+     "id": "generalife-03",
+     "type": "stock",
+     "query": "alhambra garden fountain",
+     "queries": [
+      "generalife gardens",
+      "generalife",
+      "garden water channel",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.93,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "was called an almunia",
+      "data": {
+       "text": "almunia",
+       "sub": "a royal country house with farmland"
+      }
+     }
+    },
+    {
+     "id": "generalife-04",
+     "type": "stock",
+     "query": "garden water channel",
+     "queries": [
+      "generalife gardens",
+      "generalife",
+      "alhambra garden fountain",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.93
+    },
+    {
+     "id": "generalife-05",
+     "type": "stock",
+     "query": "generalife gardens",
+     "queries": [
+      "generalife",
+      "alhambra garden fountain",
+      "garden water channel",
+      "alhambra",
+      "granada"
+     ],
+     "dur": "rest",
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "about forty-nine meters long",
+      "data": {
+       "value": "49",
+       "label": "meters long · 13 m wide",
+       "note": "Patio de la Acequia",
+       "prefix": "≈ "
+      }
+     }
+    }
+   ]
+  },
+  {
+   "scene": "the_hill",
+   "duration": 26.97,
+   "shots": [
+    {
+     "id": "the_hill-01",
+     "type": "stock",
+     "query": "pine forest hill",
+     "queries": [
+      "granada hills",
+      "hills olive trees",
+      "pine trees",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 3.2
+    },
+    {
+     "id": "the_hill-02",
+     "type": "stock",
+     "query": "granada hills",
+     "queries": [
+      "pine forest hill",
+      "hills olive trees",
+      "pine trees",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.94,
+     "overlay": {
+      "template": "ocean-map",
+      "cue": "Cerro del Sol, the Hill of the Sun",
+      "data": {
+       "title": "Granada",
+       "center": [
+        37.176,
+        -3.578
+       ],
+       "span_km": 5,
+       "points": [
+        {
+         "lat": 37.1761,
+         "lon": -3.5881,
+         "label": "Alhambra"
+        },
+        {
+         "lat": 37.1768,
+         "lon": -3.5832,
+         "label": "Generalife"
+        },
+        {
+         "lat": 37.173,
+         "lon": -3.572,
+         "label": "Cerro del Sol"
+        }
+       ],
+       "note": "positions approximate"
+      }
+     }
+    },
+    {
+     "id": "the_hill-03",
+     "type": "stock",
+     "query": "hills olive trees",
+     "queries": [
+      "pine forest hill",
+      "granada hills",
+      "pine trees",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.94
+    },
+    {
+     "id": "the_hill-04",
+     "type": "stock",
+     "query": "pine trees",
+     "queries": [
+      "pine forest hill",
+      "granada hills",
+      "hills olive trees",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.94,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "palace of the Alijares",
+      "data": {
+       "text": "Alijares",
+       "sub": "Muhammad V · 1374–1394"
+      }
+     }
+    },
+    {
+     "id": "the_hill-05",
+     "type": "stock",
+     "query": "pine forest hill",
+     "queries": [
+      "granada hills",
+      "hills olive trees",
+      "pine trees",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "lost_palaces",
+   "duration": 33.93,
+   "shots": [
+    {
+     "id": "lost_palaces-01",
+     "type": "stock",
+     "query": "pine trees",
+     "queries": [
+      "ruins stone walls",
+      "old stone ruins",
+      "pine forest",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.79,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "In nineteen thirty-three",
+      "data": {
+       "text": "1933",
+       "sub": "pine trees planted on the hilltop"
+      }
+     }
+    },
+    {
+     "id": "lost_palaces-02",
+     "type": "stock",
+     "query": "ruins stone walls",
+     "queries": [
+      "pine trees",
+      "old stone ruins",
+      "pine forest",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.79,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Its name was Dar al-Arusa",
+      "data": {
+       "text": "Dar al-Arusa",
+       "sub": "\"the Bride's Palace\""
+      }
+     }
+    },
+    {
+     "id": "lost_palaces-03",
+     "type": "stock",
+     "query": "old stone ruins",
+     "queries": [
+      "pine trees",
+      "ruins stone walls",
+      "pine forest",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.79,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "The architect Leopoldo",
+      "data": {
+       "text": "Leopoldo Torres Balbás",
+       "sub": "excavated it for three years"
+      }
+     }
+    },
+    {
+     "id": "lost_palaces-04",
+     "type": "stock",
+     "query": "pine forest",
+     "queries": [
+      "pine trees",
+      "ruins stone walls",
+      "old stone ruins",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.79
+    },
+    {
+     "id": "lost_palaces-05",
+     "type": "stock",
+     "query": "pine trees",
+     "queries": [
+      "ruins stone walls",
+      "old stone ruins",
+      "pine forest",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "water_problem",
+   "duration": 26.55,
+   "shots": [
+    {
+     "id": "water_problem-01",
+     "type": "stock",
+     "query": "water channel stone",
+     "queries": [
+      "alhambra water",
+      "river granada",
+      "stream water",
+      "irrigation channel",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.64
+    },
+    {
+     "id": "water_problem-02",
+     "type": "stock",
+     "query": "alhambra water",
+     "queries": [
+      "water channel stone",
+      "river granada",
+      "stream water",
+      "irrigation channel",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.64,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "called the Acequia Real",
+      "data": {
+       "text": "Acequia Real",
+       "sub": "the Royal Canal"
+      }
+     }
+    },
+    {
+     "id": "water_problem-03",
+     "type": "stock",
+     "query": "river granada",
+     "queries": [
+      "water channel stone",
+      "alhambra water",
+      "stream water",
+      "irrigation channel",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.64
+    },
+    {
+     "id": "water_problem-04",
+     "type": "stock",
+     "query": "stream water",
+     "queries": [
+      "water channel stone",
+      "alhambra water",
+      "river granada",
+      "irrigation channel",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "the_wells",
+   "duration": 31.65,
+   "shots": [
+    {
+     "id": "the_wells-01",
+     "type": "stock",
+     "query": "old well",
+     "queries": [
+      "waterwheel",
+      "brick wall old",
+      "water dripping",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.98
+    },
+    {
+     "id": "the_wells-02",
+     "type": "video",
+     "source": "veo:noria_donkey",
+     "dur": 5.98,
+     "veo": {
+      "prompt": "On a pine-covered hilltop above a medieval Andalusian city in the 14th century, a donkey with a cloth over its eyes walks slowly in a circle turning a horizontal wooden gear, which turns a vertical wooden waterwheel over a brick well, clay pots on a rope chain rise full of water and pour it into a stone channel, warm morning light, no people, no text, no logos, documentary style",
+      "seconds": 7
+     }
+    },
+    {
+     "id": "the_wells-03",
+     "type": "image",
+     "motion": "none",
+     "dur": 5.98,
+     "asset_id": "water_lift_diagram"
+    },
+    {
+     "id": "the_wells-04",
+     "type": "stock",
+     "query": "water dripping",
+     "queries": [
+      "old well",
+      "waterwheel",
+      "brick wall old",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.85,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "From about fifty-nine meters",
+      "data": {
+       "value": "59",
+       "label": "meters deep",
+       "note": "roughly a 20-story building",
+       "prefix": "≈ "
+      }
+     }
+    },
+    {
+     "id": "the_wells-05",
+     "type": "stock",
+     "query": "old well",
+     "queries": [
+      "waterwheel",
+      "brick wall old",
+      "water dripping",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "alberca_rota",
+   "duration": 32.04,
+   "shots": [
+    {
+     "id": "alberca_rota-01",
+     "type": "stock",
+     "query": "stone pool water",
+     "queries": [
+      "alhambra pool reflection",
+      "generalife",
+      "alhambra lions",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 3.03
+    },
+    {
+     "id": "alberca_rota-02",
+     "type": "stock",
+     "query": "alhambra pool reflection",
+     "queries": [
+      "stone pool water",
+      "generalife",
+      "alhambra lions",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 7.25,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "called the Alberca Rota",
+      "data": {
+       "text": "Alberca Rota",
+       "sub": "\"the Broken Pool\""
+      }
+     }
+    },
+    {
+     "id": "alberca_rota-03",
+     "type": "stock",
+     "query": "generalife",
+     "queries": [
+      "stone pool water",
+      "alhambra pool reflection",
+      "alhambra lions",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 7.25
+    },
+    {
+     "id": "alberca_rota-04",
+     "type": "stock",
+     "query": "alhambra lions",
+     "queries": [
+      "stone pool water",
+      "alhambra pool reflection",
+      "generalife",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 7.25,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "Ibn Zamrak",
+      "data": {
+       "text": "Muhammad V",
+       "sub": "second half of the 14th century"
+      }
+     }
+    },
+    {
+     "id": "alberca_rota-05",
+     "type": "stock",
+     "query": "stone pool water",
+     "queries": [
+      "alhambra pool reflection",
+      "generalife",
+      "alhambra lions",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "plan_1924",
+   "duration": 29.8,
+   "shots": [
+    {
+     "id": "plan_1924-01",
+     "type": "image",
+     "motion": "push-in",
+     "dur": 5.96,
+     "asset_id": "pencil_plan_illustration"
+    },
+    {
+     "id": "plan_1924-02",
+     "type": "stock",
+     "query": "pine forest hill",
+     "queries": [
+      "old paper",
+      "old map",
+      "earth mound",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.96
+    },
+    {
+     "id": "plan_1924-03",
+     "type": "stock",
+     "query": "old map",
+     "queries": [
+      "old paper",
+      "pine forest hill",
+      "earth mound",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.96
+    },
+    {
+     "id": "plan_1924-04",
+     "type": "stock",
+     "query": "earth mound",
+     "queries": [
+      "old paper",
+      "pine forest hill",
+      "old map",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 5.96
+    },
+    {
+     "id": "plan_1924-05",
+     "type": "stock",
+     "query": "old paper",
+     "queries": [
+      "pine forest hill",
+      "old map",
+      "earth mound",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "dig_2026",
+   "duration": 28.96,
+   "shots": [
+    {
+     "id": "dig_2026-01",
+     "type": "stock",
+     "query": "archaeology excavation",
+     "queries": [
+      "pine forest",
+      "granada hills",
+      "alhambra autumn",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 4.22
+    },
+    {
+     "id": "dig_2026-02",
+     "type": "stock",
+     "query": "pine forest",
+     "queries": [
+      "archaeology excavation",
+      "granada hills",
+      "alhambra autumn",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.19,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "It's led by Julio",
+      "data": {
+       "text": "Julio Navarro Palazón · Javier Valera Martínez",
+       "sub": "CSIC · first dig from 11 November 2026"
+      }
+     }
+    },
+    {
+     "id": "dig_2026-03",
+     "type": "stock",
+     "query": "granada hills",
+     "queries": [
+      "archaeology excavation",
+      "pine forest",
+      "alhambra autumn",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.19
+    },
+    {
+     "id": "dig_2026-04",
+     "type": "stock",
+     "query": "alhambra autumn",
+     "queries": [
+      "archaeology excavation",
+      "pine forest",
+      "granada hills",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.19
+    },
+    {
+     "id": "dig_2026-05",
+     "type": "stock",
+     "query": "archaeology excavation",
+     "queries": [
+      "pine forest",
+      "granada hills",
+      "alhambra autumn",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "the_palace",
+   "duration": 36.81,
+   "shots": [
+    {
+     "id": "the_palace-01",
+     "type": "stock",
+     "query": "brick floor",
+     "queries": [
+      "old plaster wall",
+      "stone courtyard",
+      "archaeology excavation",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 4.68
+    },
+    {
+     "id": "the_palace-02",
+     "type": "stock",
+     "query": "old plaster wall",
+     "queries": [
+      "brick floor",
+      "stone courtyard",
+      "archaeology excavation",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 4.68,
+     "overlay": {
+      "template": "ocean-fact",
+      "cue": "about forty-one meters long",
+      "data": {
+       "value": "41",
+       "label": "by 12 meters",
+       "note": "a long rectangular building",
+       "prefix": "≈ "
+      }
+     }
+    },
+    {
+     "id": "the_palace-03",
+     "type": "video",
+     "source": "veo:herringbone_courtyard",
+     "dur": 4.64,
+     "veo": {
+      "prompt": "Slow low camera move along a floor of small bricks laid in a herringbone pattern in a quiet courtyard of a medieval Andalusian palace, white plastered walls with simple carved stucco bands, a narrow water channel and four small square planting pits with young orange trees, warm afternoon light, no people, no text, no logos",
+      "seconds": 6
+     }
+    },
+    {
+     "id": "the_palace-04",
+     "type": "stock",
+     "query": "archaeology excavation",
+     "queries": [
+      "brick floor",
+      "old plaster wall",
+      "stone courtyard",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 4.64
+    },
+    {
+     "id": "the_palace-05",
+     "type": "stock",
+     "query": "brick floor",
+     "queries": [
+      "old plaster wall",
+      "stone courtyard",
+      "archaeology excavation",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 4.64
+    },
+    {
+     "id": "the_palace-06",
+     "type": "stock",
+     "query": "old plaster wall",
+     "queries": [
+      "brick floor",
+      "stone courtyard",
+      "archaeology excavation",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 4.64
+    },
+    {
+     "id": "the_palace-07",
+     "type": "stock",
+     "query": "stone courtyard",
+     "queries": [
+      "brick floor",
+      "old plaster wall",
+      "archaeology excavation",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 4.64,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "there are four small holes",
+      "data": {
+       "text": "4 small pits",
+       "sub": "for plants?"
+      }
+     }
+    },
+    {
+     "id": "the_palace-08",
+     "type": "stock",
+     "query": "archaeology excavation",
+     "queries": [
+      "brick floor",
+      "old plaster wall",
+      "stone courtyard",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "the_garden",
+   "duration": 37.82,
+   "shots": [
+    {
+     "id": "the_garden-01",
+     "type": "image",
+     "motion": "none",
+     "dur": 6.3,
+     "asset_id": "palace_scheme"
+    },
+    {
+     "id": "the_garden-02",
+     "type": "video",
+     "source": "veo:almunia_aerial",
+     "dur": 6.3,
+     "veo": {
+      "prompt": "Slow aerial flight over a small 14th-century Nasrid country palace on a pine-covered hill above Granada: a long rectangular white-plastered building with a tiled roof, a sunken garden divided by narrow paths and water channels into four planted parts in the shape of a cross, a large rectangular stone reservoir beside it full of water, terraced orchards around, the snowy Sierra Nevada in the distance, morning light, no people, no text, no logos",
+      "seconds": 8
+     }
+    },
+    {
+     "id": "the_garden-03",
+     "type": "stock",
+     "query": "patio de los leones",
+     "queries": [
+      "generalife gardens",
+      "alhambra garden",
+      "garden fountain water",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.3
+    },
+    {
+     "id": "the_garden-04",
+     "type": "stock",
+     "query": "garden fountain water",
+     "queries": [
+      "generalife gardens",
+      "alhambra garden",
+      "patio de los leones",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.3,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "the Palace of the Lions",
+      "data": {
+       "text": "Court of the Lions",
+       "sub": "≈ 28.7 × 15.6 m · 12 marble lions"
+      }
+     }
+    },
+    {
+     "id": "the_garden-05",
+     "type": "stock",
+     "query": "generalife gardens",
+     "queries": [
+      "alhambra garden",
+      "patio de los leones",
+      "garden fountain water",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.3
+    },
+    {
+     "id": "the_garden-06",
+     "type": "stock",
+     "query": "alhambra garden",
+     "queries": [
+      "generalife gardens",
+      "patio de los leones",
+      "garden fountain water",
+      "alhambra",
+      "granada"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "the_farm",
+   "duration": 30.5,
+   "shots": [
+    {
+     "id": "the_farm-01",
+     "type": "stock",
+     "query": "terraces hillside",
+     "queries": [
+      "old stone wall",
+      "pine forest hill",
+      "farm field hills",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 4.57
+    },
+    {
+     "id": "the_farm-02",
+     "type": "stock",
+     "query": "old stone wall",
+     "queries": [
+      "terraces hillside",
+      "pine forest hill",
+      "farm field hills",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.48,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "called the Aljibe de la Lluvia",
+      "data": {
+       "text": "Aljibe de la Lluvia",
+       "sub": "the Rain Cistern"
+      }
+     }
+    },
+    {
+     "id": "the_farm-03",
+     "type": "stock",
+     "query": "pine forest hill",
+     "queries": [
+      "terraces hillside",
+      "old stone wall",
+      "farm field hills",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "the_farm-04",
+     "type": "stock",
+     "query": "farm field hills",
+     "queries": [
+      "terraces hillside",
+      "old stone wall",
+      "pine forest hill",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.48
+    },
+    {
+     "id": "the_farm-05",
+     "type": "stock",
+     "query": "terraces hillside",
+     "queries": [
+      "old stone wall",
+      "pine forest hill",
+      "farm field hills",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "questions",
+   "duration": 26.82,
+   "shots": [
+    {
+     "id": "questions-01",
+     "type": "stock",
+     "query": "pine forest",
+     "queries": [
+      "alhambra night",
+      "granada sunset",
+      "pine trees fog",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.7,
+     "overlay": {
+      "template": "lower-third",
+      "cue": "call it a possible palace",
+      "data": {
+       "text": "a possible palace",
+       "sub": "almunia? — still to be confirmed"
+      }
+     }
+    },
+    {
+     "id": "questions-02",
+     "type": "stock",
+     "query": "alhambra night",
+     "queries": [
+      "pine forest",
+      "granada sunset",
+      "pine trees fog",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.7
+    },
+    {
+     "id": "questions-03",
+     "type": "stock",
+     "query": "granada sunset",
+     "queries": [
+      "pine forest",
+      "alhambra night",
+      "pine trees fog",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": 6.71
+    },
+    {
+     "id": "questions-04",
+     "type": "stock",
+     "query": "pine trees fog",
+     "queries": [
+      "pine forest",
+      "alhambra night",
+      "granada sunset",
+      "alhambra",
+      "granada",
+      "generalife gardens"
+     ],
+     "dur": "rest"
+    }
+   ]
+  },
+  {
+   "scene": "finale",
+   "duration": 66.43,
+   "shots": [
+    {
+     "id": "finale-01",
+     "type": "stock",
+     "query": "alhambra sunset",
+     "queries": [
+      "generalife gardens",
+      "alhambra night",
+      "pine forest",
+      "granada aerial",
+      "sierra nevada",
+      "alhambra fountain",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.64,
+     "overlay": {
+      "template": "title-card",
+      "cue": "So, who built a palace",
+      "data": {
+       "title": "Cerro del Sol",
+       "subtitle": "a possible Nasrid palace · 2026"
+      }
+     }
+    },
+    {
+     "id": "finale-02",
+     "type": "stock",
+     "query": "generalife gardens",
+     "queries": [
+      "alhambra sunset",
+      "alhambra night",
+      "pine forest",
+      "granada aerial",
+      "sierra nevada",
+      "alhambra fountain",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.64
+    },
+    {
+     "id": "finale-03",
+     "type": "stock",
+     "query": "alhambra night",
+     "queries": [
+      "alhambra sunset",
+      "generalife gardens",
+      "pine forest",
+      "granada aerial",
+      "sierra nevada",
+      "alhambra fountain",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.64
+    },
+    {
+     "id": "finale-04",
+     "type": "stock",
+     "query": "pine forest",
+     "queries": [
+      "alhambra sunset",
+      "generalife gardens",
+      "alhambra night",
+      "granada aerial",
+      "sierra nevada",
+      "alhambra fountain",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.64
+    },
+    {
+     "id": "finale-05",
+     "type": "stock",
+     "query": "granada aerial",
+     "queries": [
+      "alhambra sunset",
+      "generalife gardens",
+      "alhambra night",
+      "pine forest",
+      "sierra nevada",
+      "alhambra fountain",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.64
+    },
+    {
+     "id": "finale-06",
+     "type": "stock",
+     "query": "sierra nevada",
+     "queries": [
+      "alhambra sunset",
+      "generalife gardens",
+      "alhambra night",
+      "pine forest",
+      "granada aerial",
+      "alhambra fountain",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.64
+    },
+    {
+     "id": "finale-07",
+     "type": "stock",
+     "query": "alhambra fountain",
+     "queries": [
+      "alhambra sunset",
+      "generalife gardens",
+      "alhambra night",
+      "pine forest",
+      "granada aerial",
+      "sierra nevada",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.64
+    },
+    {
+     "id": "finale-08",
+     "type": "stock",
+     "query": "alhambra",
+     "queries": [
+      "alhambra sunset",
+      "generalife gardens",
+      "alhambra night",
+      "pine forest",
+      "granada aerial",
+      "sierra nevada",
+      "alhambra fountain",
+      "granada"
+     ],
+     "dur": 6.64
+    },
+    {
+     "id": "finale-09",
+     "type": "stock",
+     "query": "alhambra sunset",
+     "queries": [
+      "generalife gardens",
+      "alhambra night",
+      "pine forest",
+      "granada aerial",
+      "sierra nevada",
+      "alhambra fountain",
+      "alhambra",
+      "granada"
+     ],
+     "dur": 6.64
+    },
+    {
+     "id": "finale-10",
+     "type": "stock",
+     "query": "generalife gardens",
+     "queries": [
+      "alhambra sunset",
+      "alhambra night",
+      "pine forest",
+      "granada aerial",
+      "sierra nevada",
+      "alhambra fountain",
+      "alhambra",
+      "granada"
+     ],
+     "dur": "rest"
+    }
+   ]
+  }
+ ]
+}
