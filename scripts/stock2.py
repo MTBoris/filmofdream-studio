@@ -746,6 +746,35 @@ TOPIC_PROFILES = {
              "vicunas, volcanoes, desert scrub, aerial views allowed; no lizards/reptiles of other species (our lizard only "
              "from Commons photos and labelled reconstructions), no people/faces/hands/tourists, pets/terrariums/zoos, "
              "CGI/toys, US/Sahara/Australian deserts, cars/roads/trucks, factories, eruptions; 16:9, no black bars"),
+    "alhambra-granada": dict(   # 034 possible Nasrid palace on the Cerro del Sol above the Alhambra: Alhambra, Generalife, Granada, gardens, water, pine hills
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face",
+                "portrait", "hand", "hands", "finger", "fingers", "tourist", "tourists", "crowd", "selfie", "couple",
+                "wedding", "bride", "dancer", "dance", "flamenco", "guitar", "musician", "concert", "party", "festival",
+                "procession", "easter", "semana santa", "church", "cathedral", "cross", "christmas", "nativity",
+                "mosque prayer", "prayer", "praying", "imam", "minaret call", "flag", "protest", "military", "war", "soldier",
+                "knight", "sword", "battle", "fire", "burning", "smoke", "earthquake", "ruins war", "destroyed",
+                "car", "cars", "traffic", "road", "highway", "bus", "taxi", "train", "motorbike", "scooter", "bicycle",
+                "restaurant", "food", "tapas", "wine", "bar", "shop", "market", "souvenir", "hotel", "resort", "pool party",
+                "swimming", "swimmer", "beach", "bikini", "ski", "skier", "snowboard",
+                "seville", "sevilla", "cordoba", "mezquita", "madrid", "barcelona", "valencia", "malaga", "morocco",
+                "marrakech", "fez", "istanbul", "dubai", "india", "taj mahal", "persia", "iran", "turkey",
+                "excavator", "bulldozer", "construction site", "crane", "tractor",
+                "cartoon", "3d", "animation", "render", "cgi", "ai", "illustration", "logo", "brand", "text", "phone", "screen",
+                "drone show", "fireworks", "night club", "halloween", "horror", "skull", "skeleton", "grave", "cemetery", "tomb"},
+        any={"alhambra", "generalife", "granada", "albaicin", "albayzin", "sierra nevada", "andalusia", "andalucia",
+             "nasrid", "moorish", "islamic architecture", "arabesque", "arch", "arches", "courtyard", "patio", "palace",
+             "fortress", "tower", "walls", "garden", "gardens", "fountain", "fountains", "pool", "pond", "reflection",
+             "water", "channel", "stream", "river", "irrigation", "well", "cypress", "cypresses", "pine", "pines",
+             "pine forest", "olive", "olive trees", "orchard", "terraces", "hill", "hills", "mountain", "mountains",
+             "valley", "path", "trail", "stone", "stones", "brick", "bricks", "plaster", "tiles", "mosaic", "ruins",
+             "archaeology", "excavation", "sunset", "sunrise", "dawn", "dusk", "clouds", "sky", "aerial", "drone",
+             "nature", "landscape", "flowers", "roses", "myrtle", "leaves"},
+        note="Alhambra, Generalife, Granada and the pine hills above them: Nasrid architecture, courtyards, fountains, water "
+             "channels, gardens, cypresses, pines, olive orchards, Sierra Nevada; aerial views allowed; no people/faces/hands/"
+             "tourists, weddings/flamenco/festivals/processions, religious services, flags/war/knights, fire/earthquake "
+             "imagery, cars/roads, food/shops, other cities (Seville, Cordoba, Morocco, Istanbul…), machines, CGI; "
+             "16:9, no black bars"),
 }
 PROFILES = {
     "open-water": {"note": "Only open water: no land, rocks, coast, islands, boats (except 'research ship' shots), no people/houses; "
