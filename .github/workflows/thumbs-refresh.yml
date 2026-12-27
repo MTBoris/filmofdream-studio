@@ -1,0 +1,63 @@
+name: Thumbnails - redraw (new text) and optionally set on YouTube
+on:
+  workflow_dispatch:
+    inputs:
+      episodes: {description: "Episode folders, space-separated (e.g. episodes/027-northern-bat episodes/028-tuva-gazelles)", required: true}
+      set_youtube: {description: "Set the main thumbnail on YouTube (uses build/youtube_url.txt): yes/no", default: "no"}
+permissions:
+  contents: write
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      EPS: ${{ inputs.episodes }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          bash scripts/install_ffmpeg.sh
+          pip install --quiet pillow numpy "opencv-python-headless<5"
+      - name: Redraw thumbnails (main + Test & Compare variants)
+        run: |
+          for ep in $EPS; do python scripts/thumbs_refresh.py "$ep"; done
+      - name: Contact sheet of all new thumbnails
+        run: |
+          python - <<'PY'
+          import glob, os
+          from PIL import Image, ImageDraw
+          eps = os.environ["EPS"].split()
+          rows = [sorted(glob.glob(f"{e}/thumbnail*.jpg")) for e in eps]
+          W, H = 480, 270
+          sheet = Image.new("RGB", (W * 3, (H + 24) * len(rows)), "white")
+          d = ImageDraw.Draw(sheet)
+          for r, files in enumerate(rows):
+              d.text((6, r * (H + 24) + 4), eps[r], fill="black")
+              for c, f in enumerate(files[:3]):
+                  sheet.paste(Image.open(f).resize((W, H)), (c * W, r * (H + 24) + 24))
+          os.makedirs("docs/thumbs", exist_ok=True)
+          sheet.save("docs/thumbs/last-refresh.jpg", quality=85)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          for ep in $EPS; do git add "$ep"/thumbnail*.jpg; done
+          git add docs/thumbs/last-refresh.jpg
+          git pull -q; git commit -m "Thumbnails redrawn: $EPS" && bash scripts/git_push_retry.sh || echo "nothing to commit"
+      - name: Set main thumbnail on YouTube
+        if: ${{ inputs.set_youtube == 'yes' }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          cd scripts
+          fail=0
+          for ep in $EPS; do
+            url=$(cat "../$ep/build/youtube_url.txt" 2>/dev/null); vid=${url##*/}
+            if [ -z "$vid" ]; then echo "$ep: no youtube_url.txt"; fail=1; continue; fi
+            echo "== $ep $vid"; python yt_thumbnail.py "$vid" "../$ep/thumbnail.jpg" || fail=1
+          done
+          exit $fail
