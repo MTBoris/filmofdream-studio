@@ -107,3 +107,10 @@
 - «Possible palace», «almunia still has to be confirmed», «the archaeologists think» — гипотезы учёных поданы как гипотезы.
 - Патрисия дель Посо — consejera de Cultura (региональный министр культуры Андалусии); цитата — пересказ «todavía guarda capítulos de su historia por descubrir».
 - Произношение (Andrew, en-US): Alhambra, Generalife, Nasrid, Cerro del Sol, Alijares, Dar al-Arusa, Leopoldo Torres Balbás, Acequia Real, Darro, noria, Alberca Rota, Silla del Moro, Ibn Zamrak, Julio Navarro Palazón, Javier Valera Martínez, CSIC, Aljibe de la Lluvia — проверить по `asr-diff.md`.
+
+## Картинки в сборке (Claude Code, 2026-12-27)
+- На Pixabay почти нет Альгамбры (один клип зала дворца) → ≈ 60 фото Commons (Альгамбра, Алькасаба, Хенералифе, Патио-де-ла-Асекья, Хардинес-Альтос, Двор Львов, Патио-де-лос-Арраянес, Партал, Альберка-Рота, Акекья-Реаль, Дарро, вид с Силья-дель-Моро, картина José Larrocha, фото XIX в. Rafael Señán) и 28 общих клипов (сосны, фонтаны, раскопки «elsewhere» с меткой).
+- **Нового дворца нет** (фото раскопок — у Junta, без свободной лицензии): схема кодом «A possible palace on the Cerro del Sol — hypothetical», реконструкции (RECONSTRUCTION) и «example»-фото Альгамбры/Хенералифе.
+- План 1924 г. — рисунок кодом «illustration — not the real 1924 plan»; схема подъёма воды (тоннель ≈ 97 м, колодец ≈ 59 м, нория) — кодом.
+- Детектор лиц отказал 17 фото архитектуры (ложные срабатывания на орнаменте) — все заменены фото, которые детектор пропускает; `faces_ok` не используется.
+- Реконструкции Omni Flash: нория с осликом (7 с, $0.49), облёт альмунии (8 с, $0.56), дворик с полом ёлочкой (6 с, $0.42) — все с первого раза. Декабрь: **$28.98** (потолок в коде $40; $30 из задания не превышен).
