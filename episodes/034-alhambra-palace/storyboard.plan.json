@@ -1,0 +1,452 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 034 (possible Nasrid palace next to the Alberca Rota, Cerro del Sol, Granada; Junta de Andalucía 27.12.2026). English overlays. The new palace itself: no free photo -> code scheme + reconstruction.",
+ "stock_profile": "alhambra-granada",
+ "max_shot": 7.0,
+ "fallback": [
+  "alhambra",
+  "granada",
+  "generalife gardens"
+ ],
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "pine forest hill",
+    "alhambra granada",
+    "pine trees sunlight",
+    "alhambra aerial"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "there's a quiet hill",
+     "data": {
+      "text": "Cerro del Sol",
+      "sub": "above the Alhambra · Granada, Spain"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "alhambra sunset",
+    "generalife",
+    "alhambra walls",
+    "granada hills"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "they announced it",
+     "data": {
+      "text": "a possible Nasrid palace",
+      "sub": "announced 27 December 2026"
+     }
+    }
+   ]
+  },
+  "alhambra": {
+   "queries": [
+    "alhambra granada",
+    "alhambra aerial",
+    "alhambra palace",
+    "alhambra walls",
+    "granada city view",
+    "alhambra fountain"
+   ],
+   "overlays": [
+    {
+     "template": "title-card",
+     "cue": "means \"the red one.\"",
+     "data": {
+      "title": "al-Hamra",
+      "subtitle": "\"the red one\""
+     }
+    },
+    {
+     "template": "ocean-timeline",
+     "cue": "Construction began",
+     "data": {
+      "events": [
+       {
+        "date": "1238",
+        "label": "Muhammad I begins the Alhambra",
+        "cue": "Construction began"
+       },
+       {
+        "date": "1492",
+        "label": "Granada surrenders",
+        "cue": "It ended in January"
+       }
+      ]
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "about seven hundred and forty meters",
+     "data": {
+      "value": "740",
+      "label": "meters long",
+      "note": "World Heritage Site since 1984",
+      "prefix": "≈ "
+     }
+    }
+   ]
+  },
+  "generalife": {
+   "queries": [
+    "generalife gardens",
+    "generalife",
+    "alhambra garden fountain",
+    "garden water channel"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "lies the Generalife",
+     "data": {
+      "text": "Generalife",
+      "sub": "late 13th century"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "was called an almunia",
+     "data": {
+      "text": "almunia",
+      "sub": "a royal country house with farmland"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "about forty-nine meters long",
+     "data": {
+      "value": "49",
+      "label": "meters long · 13 m wide",
+      "note": "Patio de la Acequia",
+      "prefix": "≈ "
+     }
+    }
+   ]
+  },
+  "the_hill": {
+   "queries": [
+    "pine forest hill",
+    "granada hills",
+    "hills olive trees",
+    "pine trees"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Cerro del Sol, the Hill of the Sun",
+     "data": {
+      "title": "Granada",
+      "center": [
+       37.176,
+       -3.578
+      ],
+      "span_km": 5,
+      "points": [
+       {
+        "lat": 37.1761,
+        "lon": -3.5881,
+        "label": "Alhambra"
+       },
+       {
+        "lat": 37.1768,
+        "lon": -3.5832,
+        "label": "Generalife"
+       },
+       {
+        "lat": 37.173,
+        "lon": -3.572,
+        "label": "Cerro del Sol"
+       }
+      ],
+      "note": "positions approximate"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "palace of the Alijares",
+     "data": {
+      "text": "Alijares",
+      "sub": "Muhammad V · 1374–1394"
+     }
+    }
+   ]
+  },
+  "lost_palaces": {
+   "queries": [
+    "pine trees",
+    "ruins stone walls",
+    "old stone ruins",
+    "pine forest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "In nineteen thirty-three",
+     "data": {
+      "text": "1933",
+      "sub": "pine trees planted on the hilltop"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Its name was Dar al-Arusa",
+     "data": {
+      "text": "Dar al-Arusa",
+      "sub": "\"the Bride's Palace\""
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The architect Leopoldo",
+     "data": {
+      "text": "Leopoldo Torres Balbás",
+      "sub": "excavated it for three years"
+     }
+    }
+   ]
+  },
+  "water_problem": {
+   "queries": [
+    "water channel stone",
+    "alhambra water",
+    "river granada",
+    "stream water",
+    "irrigation channel"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "called the Acequia Real",
+     "data": {
+      "text": "Acequia Real",
+      "sub": "the Royal Canal"
+     }
+    }
+   ]
+  },
+  "the_wells": {
+   "queries": [
+    "old well",
+    "waterwheel",
+    "brick wall old",
+    "water dripping"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "From about fifty-nine meters",
+     "data": {
+      "value": "59",
+      "label": "meters deep",
+      "note": "roughly a 20-story building",
+      "prefix": "≈ "
+     }
+    }
+   ]
+  },
+  "alberca_rota": {
+   "queries": [
+    "stone pool water",
+    "alhambra pool reflection",
+    "generalife",
+    "alhambra lions"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "called the Alberca Rota",
+     "data": {
+      "text": "Alberca Rota",
+      "sub": "\"the Broken Pool\""
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Ibn Zamrak",
+     "data": {
+      "text": "Muhammad V",
+      "sub": "second half of the 14th century"
+     }
+    }
+   ]
+  },
+  "plan_1924": {
+   "queries": [
+    "old paper",
+    "pine forest hill",
+    "old map",
+    "earth mound"
+   ],
+   "overlays": []
+  },
+  "dig_2026": {
+   "queries": [
+    "archaeology excavation",
+    "pine forest",
+    "granada hills",
+    "alhambra autumn"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "It's led by Julio",
+     "data": {
+      "text": "Julio Navarro Palazón · Javier Valera Martínez",
+      "sub": "CSIC · first dig from 11 November 2026"
+     }
+    }
+   ]
+  },
+  "the_palace": {
+   "queries": [
+    "brick floor",
+    "old plaster wall",
+    "stone courtyard",
+    "archaeology excavation"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "about forty-one meters long",
+     "data": {
+      "value": "41",
+      "label": "by 12 meters",
+      "note": "a long rectangular building",
+      "prefix": "≈ "
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "there are four small holes",
+     "data": {
+      "text": "4 small pits",
+      "sub": "for plants?"
+     }
+    }
+   ]
+  },
+  "the_garden": {
+   "queries": [
+    "generalife gardens",
+    "alhambra garden",
+    "patio de los leones",
+    "garden fountain water"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "the Palace of the Lions",
+     "data": {
+      "text": "Court of the Lions",
+      "sub": "≈ 28.7 × 15.6 m · 12 marble lions"
+     }
+    }
+   ]
+  },
+  "the_farm": {
+   "queries": [
+    "terraces hillside",
+    "old stone wall",
+    "pine forest hill",
+    "farm field hills"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "called the Aljibe de la Lluvia",
+     "data": {
+      "text": "Aljibe de la Lluvia",
+      "sub": "the Rain Cistern"
+     }
+    }
+   ]
+  },
+  "questions": {
+   "queries": [
+    "pine forest",
+    "alhambra night",
+    "granada sunset",
+    "pine trees fog"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "call it a possible palace",
+     "data": {
+      "text": "a possible palace",
+      "sub": "almunia? — still to be confirmed"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "alhambra sunset",
+    "generalife gardens",
+    "alhambra night",
+    "pine forest",
+    "granada aerial",
+    "sierra nevada",
+    "alhambra fountain",
+    "alhambra"
+   ],
+   "overlays": [
+    {
+     "template": "title-card",
+     "cue": "So, who built a palace",
+     "data": {
+      "title": "Cerro del Sol",
+      "subtitle": "a possible Nasrid palace · 2026"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "the_wells-02": {
+   "type": "video",
+   "source": "veo:noria_donkey",
+   "veo": {
+    "prompt": "On a pine-covered hilltop above a medieval Andalusian city in the 14th century, a donkey with a cloth over its eyes walks slowly in a circle turning a horizontal wooden gear, which turns a vertical wooden waterwheel over a brick well, clay pots on a rope chain rise full of water and pour it into a stone channel, warm morning light, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "the_garden-02": {
+   "type": "video",
+   "source": "veo:almunia_aerial",
+   "veo": {
+    "prompt": "Slow aerial flight over a small 14th-century Nasrid country palace on a pine-covered hill above Granada: a long rectangular white-plastered building with a tiled roof, a sunken garden divided by narrow paths and water channels into four planted parts in the shape of a cross, a large rectangular stone reservoir beside it full of water, terraced orchards around, the snowy Sierra Nevada in the distance, morning light, no people, no text, no logos",
+    "seconds": 8
+   }
+  },
+  "plan_1924-01": {
+   "type": "image",
+   "asset_id": "pencil_plan_illustration",
+   "motion": "push-in"
+  },
+  "the_wells-03": {
+   "type": "image",
+   "asset_id": "water_lift_diagram",
+   "motion": "none"
+  },
+  "the_palace-03": {
+   "type": "video",
+   "source": "veo:herringbone_courtyard",
+   "veo": {
+    "prompt": "Slow low camera move along a floor of small bricks laid in a herringbone pattern in a quiet courtyard of a medieval Andalusian palace, white plastered walls with simple carved stucco bands, a narrow water channel and four small square planting pits with young orange trees, warm afternoon light, no people, no text, no logos",
+    "seconds": 6
+   }
+  },
+  "the_garden-01": {
+   "type": "image",
+   "asset_id": "palace_scheme",
+   "motion": "none"
+  }
+ }
+}
