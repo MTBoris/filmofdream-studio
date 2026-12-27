@@ -143,11 +143,11 @@ def glow(layer, radius=18, alpha=0.55, color=(0, 0, 0)):
 
 def title(img, lines, side="right"):
     """Big title, PT Serif Bold, each line fitted to the column width; the last line in the accent colour."""
-    col_w = 600
+    col_w = 700   # wider column: bigger words (Boris 2026-12-27: the picture words must be big)
     x1 = W - 56 if side == "right" else 56 + col_w
     sizes = []
     for s in lines:
-        px = 170
+        px = 190
         while px > 60 and font("serif", px).getlength(s) > col_w:
             px -= 4
         sizes.append(px)
