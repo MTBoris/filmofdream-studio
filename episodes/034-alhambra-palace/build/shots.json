@@ -15,9 +15,9 @@
   {
    "id": "hook-02",
    "type": "external-image",
-   "motion": "push-in",
+   "motion": "pan-right",
    "dur": 7.39,
-   "source": "commons:File:Alhambra Gärten Generalife und Castillo Silla del Moro al-Sabika-Hügel Alhambra Andalusien Spanien Foto Wolfgang Pehlemann P1150010.jpg",
+   "source": "commons:File:Vista desde la Silla del Moro (25982610303).jpg",
    "overlay": {
     "template": "lower-third",
     "cue": "there's a quiet hill",
@@ -33,7 +33,7 @@
    "n": 1,
    "start": 2.92,
    "end": 10.31,
-   "asset_id": "commons-alhambra-g-rten-generalife-und-castillo-silla-del-moro-al-sa"
+   "asset_id": "commons-vista-desde-la-silla-del-moro-25982610303"
   },
   {
    "id": "hook-03",
@@ -94,12 +94,12 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.69,
-   "source": "commons:File:Alhambra From Albaicin (217143095).jpeg",
+   "source": "commons:File:Albaicin 2012 San Nicolas Sacromonte.jpg",
    "scene": "hook_question",
    "n": 1,
    "start": 31.77,
    "end": 38.46,
-   "asset_id": "commons-alhambra-from-albaicin-217143095"
+   "asset_id": "commons-albaicin-2012-san-nicolas-sacromonte"
   },
   {
    "id": "hook_question-03",
@@ -128,21 +128,22 @@
   {
    "id": "alhambra-01",
    "type": "external-image",
-   "motion": "push-in",
+   "motion": "pan-right",
    "dur": 5.46,
-   "source": "commons:File:Alhambra detail.jpg",
+   "source": "commons:File:Granada - View from Alhambra - 04.jpg",
    "scene": "alhambra",
    "n": 0,
    "start": 51.82,
    "end": 57.28,
-   "asset_id": "commons-alhambra-detail"
+   "asset_id": "commons-granada-view-from-alhambra-04"
   },
   {
    "id": "alhambra-02",
    "type": "external-image",
    "motion": "pull-out",
    "dur": 5.46,
-   "source": "commons:File:Alcazaba Alhambra from below Granada Spain.jpg",
+   "asset_id": "commons-alcazaba-alhambra-granada-spain-b",
+   "source": "commons:File:Alcazaba Alhambra Granada Spain.jpg",
    "overlay": {
     "template": "title-card",
     "cue": "means \"the red one.\"",
@@ -157,15 +158,14 @@
    "scene": "alhambra",
    "n": 1,
    "start": 57.28,
-   "end": 62.74,
-   "asset_id": "commons-alcazaba-alhambra-from-below-granada-spain"
+   "end": 62.74
   },
   {
    "id": "alhambra-03",
    "type": "external-image",
    "motion": "pan-right",
    "dur": 5.21,
-   "source": "commons:File:Alcazaba Alhambra Grenade Espagne.jpg",
+   "source": "commons:File:Alcazaba of the Alhambra. Granada. Spain.jpg",
    "overlay": {
     "template": "lower-third",
     "cue": "Construction began",
@@ -181,7 +181,7 @@
    "n": 2,
    "start": 62.74,
    "end": 67.95,
-   "asset_id": "commons-alcazaba-alhambra-grenade-espagne"
+   "asset_id": "commons-alcazaba-of-the-alhambra-granada-spain"
   },
   {
    "id": "alhambra-04",
@@ -200,13 +200,12 @@
    "type": "external-image",
    "motion": "pan-left",
    "dur": 4.83,
-   "source": "commons:File:Granada. Vista general de la Alhambra y Grandada desde la Silla del Moro LCCN2017660752.jpg",
-   "caption": "the Alhambra · photochrom, about 1890s",
+   "source": "commons:File:Panorámica Alhambra y Sierra Nevada de fondo.jpg",
    "scene": "alhambra",
    "n": 4,
    "start": 72.79,
    "end": 77.62,
-   "asset_id": "commons-granada-vista-general-de-la-alhambra-y-grandada-desde-la-sil"
+   "asset_id": "commons-panor-mica-alhambra-y-sierra-nevada-de-fondo"
   },
   {
    "id": "alhambra-06",
@@ -234,9 +233,9 @@
   {
    "id": "alhambra-07",
    "type": "external-image",
-   "motion": "pan-right",
+   "motion": "push-in",
    "dur": 5.44,
-   "source": "commons:File:View of the Alhambra and Sierra Nevada - Granada - Spain.jpg",
+   "source": "commons:File:Granada Spain Alhambra-seen-from-Albaicín-01.jpg",
    "overlay": {
     "template": "ocean-fact",
     "cue": "about seven hundred and forty meters",
@@ -254,7 +253,7 @@
    "n": 6,
    "start": 83.06,
    "end": 88.5,
-   "asset_id": "commons-view-of-the-alhambra-and-sierra-nevada-granada-spain"
+   "asset_id": "commons-granada-spain-alhambra-seen-from-albaic-n-01"
   },
   {
    "id": "alhambra-08",
@@ -341,20 +340,20 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.93,
-   "source": "commons:File:Patio de la acequia in Generalife, Granada, Spain.jpg",
+   "source": "commons:File:Granada - Generalife - Patio de la Acequia - 1.jpg",
    "caption": "Patio de la Acequia",
    "scene": "generalife",
    "n": 3,
    "start": 114.73,
    "end": 121.66,
-   "asset_id": "commons-patio-de-la-acequia-in-generalife-granada-spain"
+   "asset_id": "commons-granada-generalife-patio-de-la-acequia-1"
   },
   {
    "id": "generalife-05",
    "type": "external-image",
    "motion": "pan-right",
    "dur": 6.94,
-   "source": "commons:File:Patio de la Acequia Generalife 3 Grenade.jpg",
+   "source": "commons:File:Jardines Altos (Generalife) - DSC07845.JPG",
    "overlay": {
     "template": "ocean-fact",
     "cue": "about forty-nine meters long",
@@ -372,19 +371,19 @@
    "n": 4,
    "start": 121.66,
    "end": 128.6,
-   "asset_id": "commons-patio-de-la-acequia-generalife-3-grenade"
+   "asset_id": "commons-jardines-altos-generalife-dsc07845"
   },
   {
    "id": "the_hill-01",
    "type": "external-image",
    "motion": "pan-left",
    "dur": 3.2,
-   "source": "commons:File:Alhambra Gärten Generalife und Castillo Silla del Moro al-Sabika-Hügel Alhambra Andalusien Spanien Foto Wolfgang Pehlemann P1150010.jpg",
+   "source": "commons:File:Der Generalife steht an den Hängen des Cerro del Sol. - panoramio.jpg",
    "scene": "the_hill",
    "n": 0,
    "start": 128.6,
    "end": 131.8,
-   "asset_id": "commons-alhambra-g-rten-generalife-und-castillo-silla-del-moro-al-sa"
+   "asset_id": "commons-der-generalife-steht-an-den-h-ngen-des-cerro-del-sol-panoram"
   },
   {
    "id": "the_hill-02",
@@ -534,8 +533,8 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.79,
-   "source": "commons:File:Silla del Moro.JPG",
-   "caption": "ruins on the Cerro del Sol · Silla del Moro",
+   "source": "commons:File:Gezicht op Silla del Moro en Generalife te Granada, RP-F-F01157-Y.jpg",
+   "caption": "the hill above the Generalife · 19th-century photo",
    "overlay": {
     "template": "lower-third",
     "cue": "Its name was Dar al-Arusa",
@@ -551,7 +550,7 @@
    "n": 1,
    "start": 162.36,
    "end": 169.15,
-   "asset_id": "commons-silla-del-moro"
+   "asset_id": "commons-gezicht-op-silla-del-moro-en-generalife-te-granada-rp-f-f011"
   },
   {
    "id": "lost_palaces-03",
@@ -638,7 +637,7 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.64,
-   "source": "commons:File:Alhambra Acqueduct GM.JPG",
+   "source": "commons:File:Acequia Real, Alhambra, 19 July 2016.JPG",
    "overlay": {
     "template": "lower-third",
     "cue": "called the Acequia Real",
@@ -654,7 +653,7 @@
    "n": 1,
    "start": 196.14,
    "end": 202.78,
-   "asset_id": "commons-alhambra-acqueduct-gm"
+   "asset_id": "commons-acequia-real-alhambra-19-july-2016"
   },
   {
    "id": "water_problem-03",
@@ -832,7 +831,7 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 7.25,
-   "source": "commons:File:Pavillon Cour des Lions Alhambra Granada Spain.jpg",
+   "source": "commons:File:Patio de los Arrayanes detail Alhambra Granada Spain.jpg",
    "overlay": {
     "template": "lower-third",
     "cue": "Ibn Zamrak",
@@ -848,7 +847,7 @@
    "n": 3,
    "start": 265.23,
    "end": 272.48,
-   "asset_id": "commons-pavillon-cour-des-lions-alhambra-granada-spain"
+   "asset_id": "commons-patio-de-los-arrayanes-detail-alhambra-granada-spain"
   },
   {
    "id": "alberca_rota-05",
@@ -892,12 +891,12 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 5.96,
-   "source": "commons:File:Granada. Vista general de la Alhambra y Grandada desde la Silla del Moro LCCN2017660752.jpg",
+   "source": "commons:File:Aa sierra nevada in spain seen from alhambra 2016 flott.jpg",
    "scene": "plan_1924",
    "n": 2,
    "start": 291.66,
    "end": 297.62,
-   "asset_id": "commons-granada-vista-general-de-la-alhambra-y-grandada-desde-la-sil"
+   "asset_id": "commons-aa-sierra-nevada-in-spain-seen-from-alhambra-2016-flott"
   },
   {
    "id": "plan_1924-04",
@@ -1224,19 +1223,19 @@
    "type": "external-image",
    "motion": "pan-right",
    "dur": 6.3,
-   "source": "commons:File:Patio de la Acequia fountains Generalife Granada Spain.jpg",
+   "source": "commons:File:Jardines Altos (Generalife) - DSC07847.JPG",
    "scene": "the_garden",
    "n": 2,
    "start": 387.91,
    "end": 394.21,
-   "asset_id": "commons-patio-de-la-acequia-fountains-generalife-granada-spain"
+   "asset_id": "commons-jardines-altos-generalife-dsc07847"
   },
   {
    "id": "the_garden-04",
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.3,
-   "source": "commons:File:Court of the Lions, Alhambra de Granada (Spain) 2017.jpg",
+   "source": "commons:File:Court of the Lions, Alhambra de Granada (Spain).jpg",
    "overlay": {
     "template": "lower-third",
     "cue": "the Palace of the Lions",
@@ -1252,20 +1251,21 @@
    "n": 3,
    "start": 394.21,
    "end": 400.51,
-   "asset_id": "commons-court-of-the-lions-alhambra-de-granada-spain-2017"
+   "asset_id": "commons-court-of-the-lions-alhambra-de-granada-spain"
   },
   {
    "id": "the_garden-05",
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.3,
-   "source": "commons:File:Patio de la Acequia Generalife 1 Grenade.jpg",
-   "focus_y": 0.6,
+   "source": "commons:File:Escalera del Agua 01.JPG",
+   "focus_y": 0.5,
+   "caption": "water channels · Generalife",
    "scene": "the_garden",
    "n": 4,
    "start": 400.51,
    "end": 406.81,
-   "asset_id": "commons-patio-de-la-acequia-generalife-1-grenade"
+   "asset_id": "commons-escalera-del-agua-01"
   },
   {
    "id": "the_garden-06",
@@ -1412,7 +1412,7 @@
      "sub": "almunia? — still to be confirmed",
      "km_label": "km"
     },
-    "start": 447.067,
+    "start": 447.066,
     "end": 450.33
    },
    "pick": 218942,
@@ -1424,14 +1424,15 @@
   {
    "id": "questions-02",
    "type": "external-image",
-   "motion": "pan-left",
+   "motion": "push-in",
    "dur": 6.7,
-   "source": "commons:File:Palacio del Partal Reflections (37458113114).jpg",
+   "source": "commons:File:Patio de los Arrayanes Alhambra 03 2014.jpg",
+   "focus_y": 0.45,
    "scene": "questions",
    "n": 1,
    "start": 450.33,
    "end": 457.03,
-   "asset_id": "commons-palacio-del-partal-reflections-37458113114"
+   "asset_id": "commons-patio-de-los-arrayanes-alhambra-03-2014"
   },
   {
    "id": "questions-03",
@@ -1494,7 +1495,7 @@
      "subtitle": "a possible Nasrid palace · 2026",
      "km_label": "km"
     },
-    "start": 470.488,
+    "start": 470.486,
     "end": 477.09
    },
    "pick": 53895,
@@ -1508,12 +1509,12 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 6.64,
-   "source": "commons:File:Der Generalife steht an den Hängen des Cerro del Sol. - panoramio.jpg",
+   "source": "commons:File:Granada, Sierra Nevada desde Alhambra.jpg",
    "scene": "finale",
    "n": 1,
    "start": 477.09,
    "end": 483.73,
-   "asset_id": "commons-der-generalife-steht-an-den-h-ngen-des-cerro-del-sol-panoram"
+   "asset_id": "commons-granada-sierra-nevada-desde-alhambra"
   },
   {
    "id": "finale-03",
@@ -1539,14 +1540,14 @@
   {
    "id": "finale-04",
    "type": "external-image",
-   "motion": "pan-right",
+   "motion": "pan-left",
    "dur": 6.64,
-   "source": "commons:File:Alcazaba, Alhambra, Granada, Spain.jpg",
+   "source": "commons:File:Alcazaba of the Alhambra. Granada. Spain.jpg",
    "scene": "finale",
    "n": 3,
    "start": 490.37,
    "end": 497.01,
-   "asset_id": "commons-alcazaba-alhambra-granada-spain"
+   "asset_id": "commons-alcazaba-of-the-alhambra-granada-spain"
   },
   {
    "id": "finale-05",
@@ -1596,14 +1597,14 @@
   {
    "id": "finale-08",
    "type": "external-image",
-   "motion": "pull-out",
+   "motion": "pan-left",
    "dur": 6.64,
-   "asset_id": "commons-alcazaba-alhambra-granada-spain-b",
-   "source": "commons:File:Alcazaba Alhambra Granada Spain.jpg",
+   "source": "commons:File:Albaicin 2012 San Nicolas Sacromonte.jpg",
    "scene": "finale",
    "n": 7,
    "start": 516.93,
-   "end": 523.57
+   "end": 523.57,
+   "asset_id": "commons-albaicin-2012-san-nicolas-sacromonte"
   },
   {
    "id": "finale-09",
