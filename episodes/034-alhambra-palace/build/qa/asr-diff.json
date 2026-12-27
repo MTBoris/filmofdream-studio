@@ -433,7 +433,7 @@
   "architect",
   "leopoldo",
   "torres",
-  "balbis",
+  "balbus",
   "excavated",
   "it",
   "for",
@@ -646,7 +646,8 @@
   "s",
   "called",
   "the",
-  "albuquerque",
+  "al",
+  "burqa",
   "rota",
   "the",
   "broken",
@@ -670,7 +671,8 @@
   "silla",
   "del",
   "moro",
-  "into",
+  "and",
+  "to",
   "another",
   "pool",
   "that",
@@ -753,7 +755,6 @@
   "don",
   "t",
   "know",
-  "who",
   "drew",
   "them",
   "and",
@@ -1620,7 +1621,7 @@
    "t": 173.9,
    "op": "replace",
    "expected": "Balb s",
-   "heard": "balbis",
+   "heard": "balbus",
    "line": "The architect Leopoldo Torres Balbás excavated it for three years. He found a courtyard with a pool, a bath with a marble fountain, and a system that lifted water from a well.",
    "flags": [
     "name"
@@ -1659,7 +1660,7 @@
    "minor": false
   },
   {
-   "t": 234.7,
+   "t": 234.8,
    "op": "delete",
    "expected": "fifty-nine fifty-nine",
    "heard": "",
@@ -1680,20 +1681,11 @@
    "t": 251.9,
    "op": "replace",
    "expected": "Alberca",
-   "heard": "albuquerque",
+   "heard": "al burqa",
    "line": "The water from the wells went into a big reservoir. Today it's called the Alberca Rota, the Broken Pool.",
    "flags": [
     "name"
    ],
-   "minor": false
-  },
-  {
-   "t": 261.3,
-   "op": "replace",
-   "expected": "and to",
-   "heard": "into",
-   "line": "From here, water ran on to Dar al-Arusa, to a hilltop building known as the Silla del Moro, and to another pool that served the Alijares estate.",
-   "flags": [],
    "minor": false
   },
   {
@@ -1746,7 +1738,16 @@
    "minor": false
   },
   {
-   "t": 309.8,
+   "t": 290.8,
+   "op": "delete",
+   "expected": "who",
+   "heard": "",
+   "line": "They seemed to mark a building. We don't know who drew them. And for a long time, nobody could say what exactly they meant.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 309.7,
    "op": "delete",
    "expected": "two thousand twenty-six twenty-six",
    "heard": "",

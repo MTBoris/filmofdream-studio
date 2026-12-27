@@ -25,7 +25,7 @@
       "cue": "there's a quiet hill",
       "data": {
        "text": "Cerro del Sol",
-       "sub": "above the Alhambra · Granada, Spain"
+       "sub": "the view from the hill · Granada, Spain"
       }
      }
     },
@@ -186,20 +186,10 @@
     },
     {
      "id": "alhambra-08",
-     "type": "stock",
-     "query": "alhambra aerial",
-     "queries": [
-      "alhambra granada",
-      "alhambra palace",
-      "alhambra walls",
-      "granada city view",
-      "alhambra fountain",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": "rest",
-     "pick": "pix:126230"
+     "source": "commons:File:AA ALHAMBRA SEEN FROM ALBAICIN 2016 ROOFS.jpg"
     }
    ]
   },
@@ -256,9 +246,9 @@
     {
      "id": "generalife-05",
      "type": "external-image",
-     "motion": "pan-right",
+     "motion": "pull-out",
      "dur": "rest",
-     "source": "commons:File:Jardines Altos (Generalife) - DSC07845.JPG",
+     "source": "commons:File:Granada - Generalife - Patio de la Acequia - 1.jpg",
      "overlay": {
       "template": "ocean-fact",
       "cue": "about forty-nine meters long",
@@ -504,7 +494,7 @@
      "type": "external-image",
      "motion": "pan-right",
      "dur": 6.64,
-     "source": "commons:File:Darro river, Granada, 19 July 2016.JPG",
+     "source": "commons:File:Darro river, Granada, 19 July 2016 (cropped).JPG",
      "caption": "Darro river"
     },
     {
@@ -530,6 +520,13 @@
     },
     {
      "id": "the_wells-02",
+     "type": "image",
+     "motion": "none",
+     "dur": 5.98,
+     "asset_id": "water_lift_diagram"
+    },
+    {
+     "id": "the_wells-03",
      "type": "video",
      "source": "veo:noria_donkey",
      "dur": 5.98,
@@ -537,13 +534,6 @@
       "prompt": "On a pine-covered hilltop above a medieval Andalusian city in the 14th century, a donkey with a cloth over its eyes walks slowly in a circle turning a horizontal wooden gear, which turns a vertical wooden waterwheel over a brick well, clay pots on a rope chain rise full of water and pour it into a stone channel, warm morning light, no people, no text, no logos, documentary style",
       "seconds": 7
      }
-    },
-    {
-     "id": "the_wells-03",
-     "type": "image",
-     "motion": "none",
-     "dur": 5.98,
-     "asset_id": "water_lift_diagram"
     },
     {
      "id": "the_wells-04",
@@ -583,6 +573,7 @@
       "generalife gardens"
      ],
      "dur": "rest",
+     "label": "example: ruins elsewhere",
      "pick": "pix:32978"
     }
    ]
@@ -593,25 +584,26 @@
    "shots": [
     {
      "id": "alberca_rota-01",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 3.03,
-     "source": "commons:File:Alberca Rota.JPG",
-     "caption": "Alberca Rota"
-    },
-    {
-     "id": "alberca_rota-02",
      "type": "stock",
-     "query": "alhambra pool reflection",
+     "query": "stone pool water",
      "queries": [
-      "stone pool water",
+      "alhambra pool reflection",
       "generalife",
       "alhambra lions",
       "alhambra",
       "granada",
       "generalife gardens"
      ],
+     "dur": 3.03,
+     "pick": "pix:37418"
+    },
+    {
+     "id": "alberca_rota-02",
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 7.25,
+     "source": "commons:File:Alberca Rota.JPG",
+     "caption": "Alberca Rota",
      "overlay": {
       "template": "lower-third",
       "cue": "called the Alberca Rota",
@@ -619,8 +611,7 @@
        "text": "Alberca Rota",
        "sub": "\"the Broken Pool\""
       }
-     },
-     "pick": "pix:37418"
+     }
     },
     {
      "id": "alberca_rota-03",
@@ -780,18 +771,10 @@
     },
     {
      "id": "dig_2026-05",
-     "type": "stock",
-     "query": "archaeology excavation",
-     "queries": [
-      "pine forest",
-      "granada hills",
-      "alhambra autumn",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": "rest",
-     "pick": "pix:172821"
+     "source": "commons:File:Aa sierra nevada in spain seen from alhambra in granada 2016.jpg"
     }
    ]
   },
@@ -989,32 +972,17 @@
    "shots": [
     {
      "id": "the_farm-01",
-     "type": "stock",
-     "query": "terraces hillside",
-     "queries": [
-      "old stone wall",
-      "pine forest hill",
-      "farm field hills",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 4.57,
-     "pick": "pix:335042"
+     "source": "commons:File:Vista desde la Silla del Moro (25982610303).jpg"
     },
     {
      "id": "the_farm-02",
-     "type": "stock",
-     "query": "old stone wall",
-     "queries": [
-      "terraces hillside",
-      "pine forest hill",
-      "farm field hills",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 6.48,
+     "source": "commons:File:Aa sierra nevada in spain seen from alhambra 2016 flott.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "called the Aljibe de la Lluvia",
@@ -1022,38 +990,21 @@
        "text": "Aljibe de la Lluvia",
        "sub": "the Rain Cistern"
       }
-     },
-     "pick": "pix:127449"
+     }
     },
     {
      "id": "the_farm-03",
-     "type": "stock",
-     "query": "pine forest hill",
-     "queries": [
-      "terraces hillside",
-      "old stone wall",
-      "farm field hills",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.48,
-     "pick": "pix:32472"
+     "source": "commons:File:Acequia Real I.JPG"
     },
     {
      "id": "the_farm-04",
-     "type": "stock",
-     "query": "farm field hills",
-     "queries": [
-      "terraces hillside",
-      "old stone wall",
-      "pine forest hill",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 6.48,
-     "pick": "pix:142703"
+     "source": "commons:File:Granada, Sierra Nevada desde Alhambra.jpg"
     },
     {
      "id": "the_farm-05",
@@ -1102,10 +1053,9 @@
     {
      "id": "questions-02",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pull-out",
      "dur": 6.7,
-     "source": "commons:File:Patio de los Arrayanes Alhambra 03 2014.jpg",
-     "focus_y": 0.45
+     "source": "commons:File:Patio de los Arrayanes detail Alhambra Granada Spain.jpg"
     },
     {
      "id": "questions-03",
@@ -1201,20 +1151,10 @@
     },
     {
      "id": "finale-05",
-     "type": "stock",
-     "query": "granada aerial",
-     "queries": [
-      "alhambra sunset",
-      "generalife gardens",
-      "alhambra night",
-      "pine forest",
-      "sierra nevada",
-      "alhambra fountain",
-      "alhambra",
-      "granada"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 6.64,
-     "pick": "pix:136316"
+     "source": "commons:File:Vista desde la Silla del Moro (25982610303).jpg"
     },
     {
      "id": "finale-06",
@@ -1256,20 +1196,10 @@
     },
     {
      "id": "finale-10",
-     "type": "stock",
-     "query": "generalife gardens",
-     "queries": [
-      "alhambra sunset",
-      "alhambra night",
-      "pine forest",
-      "granada aerial",
-      "sierra nevada",
-      "alhambra fountain",
-      "alhambra",
-      "granada"
-     ],
+     "type": "external-image",
+     "motion": "pull-out",
      "dur": "rest",
-     "pick": "pix:335040"
+     "source": "commons:File:Der Generalife steht an den Hängen des Cerro del Sol. - panoramio.jpg"
     }
    ]
   }

@@ -11,9 +11,9 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 1:08 | the First | i | name | Construction began in twelve thirty-eight, under Muhammad the First, the founder of the… |
 | 2:24 | Alijares | elijahres | name | There were more royal estates up here. One was the palace of the Alijares, built under … |
 | 2:27 | the Fifth | v | name | There were more royal estates up here. One was the palace of the Alijares, built under … |
-| 2:53 | Balb s | balbis | name | The architect Leopoldo Torres Balbás excavated it for three years. He found a courtyard… |
+| 2:53 | Balb s | balbus | name | The architect Leopoldo Torres Balbás excavated it for three years. He found a courtyard… |
 | 3:18 | Acequia Real | asikyaril | name | The Alhambra and the Generalife got their water from a canal called the Acequia Real, t… |
-| 4:11 | Alberca | albuquerque | name | The water from the wells went into a big reservoir. Today it's called the Alberca Rota,… |
+| 4:11 | Alberca | al burqa | name | The water from the wells went into a big reservoir. Today it's called the Alberca Rota,… |
 | 4:23 | Alijares estate | elijah as a state | name | From here, water ran on to Dar al-Arusa, to a hilltop building known as the Silla del M… |
 | 4:30 | the Fifth | v | name | One writer of that time, Ibn Zamrak, credited this water project to Muhammad the Fifth,… |
 | 5:16 | Palaz n | palazan | name | It's led by Julio Navarro Palazón and Javier Valera Martínez, from the School of Arabic… |
@@ -41,10 +41,10 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 3:39 | ninety-seven ninety-seven | — |  | So the Nasrid engineers built something remarkable. A tunnel about ninety-seven meters … |
 | 3:54 | fifty-nine fifty-nine | — |  | From about fifty-nine meters down. That's roughly as high as a twenty-story building. |
 | 3:58 | twenty-story | — |  | From about fifty-nine meters down. That's roughly as high as a twenty-story building. |
-| 4:21 | and to | into |  | From here, water ran on to Dar al-Arusa, to a hilltop building known as the Silla del M… |
 | 4:32 | fourteenth | — |  | One writer of that time, Ibn Zamrak, credited this water project to Muhammad the Fifth,… |
 | 4:42 | nineteen twenty-four twenty-four | — |  | And now, the clue. On a plan of the area from nineteen twenty-four, someone drew a few … |
 | 4:45 | in | and |  | And now, the clue. On a plan of the area from nineteen twenty-four, someone drew a few … |
+| 4:50 | who | — |  | They seemed to mark a building. We don't know who drew them. And for a long time, nobod… |
 | 5:09 | two thousand twenty-six twenty-six | — |  | In November two thousand twenty-six, the first dig began. |
 | 5:44 | forty-one forty-one | — |  | Under the earth, the team found a long rectangular building, about forty-one meters lon… |
 | 5:46 | twelve | — |  | Under the earth, the team found a long rectangular building, about forty-one meters lon… |
