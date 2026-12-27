@@ -101,21 +101,19 @@
      }
     },
     {
-     "template": "ocean-timeline",
+     "template": "lower-third",
      "cue": "Construction began",
      "data": {
-      "events": [
-       {
-        "date": "1238",
-        "label": "Muhammad I begins the Alhambra",
-        "cue": "Construction began"
-       },
-       {
-        "date": "1492",
-        "label": "Granada surrenders",
-        "cue": "It ended in January"
-       }
-      ]
+      "text": "1238",
+      "sub": "Muhammad I begins the Alhambra"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "It ended in January",
+     "data": {
+      "text": "January 1492",
+      "sub": "the end of Nasrid rule"
      }
     },
     {

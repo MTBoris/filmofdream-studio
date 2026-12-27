@@ -126,24 +126,14 @@
      "id": "alhambra-03",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 5.2,
+     "dur": 5.21,
      "source": "commons:File:Alcazaba Alhambra Grenade Espagne.jpg",
      "overlay": {
-      "template": "ocean-timeline",
+      "template": "lower-third",
       "cue": "Construction began",
       "data": {
-       "events": [
-        {
-         "date": "1238",
-         "label": "Muhammad I begins the Alhambra",
-         "cue": "Construction began"
-        },
-        {
-         "date": "1492",
-         "label": "Granada surrenders",
-         "cue": "It ended in January"
-        }
-       ]
+       "text": "1238",
+       "sub": "Muhammad I begins the Alhambra"
       }
      }
     },
@@ -151,14 +141,14 @@
      "id": "alhambra-04",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.2,
+     "dur": 4.84,
      "source": "commons:File:Detail of wall inside Alcazaba in the Alhambra 2014-08-06.jpg"
     },
     {
      "id": "alhambra-05",
      "type": "external-image",
      "motion": "pan-left",
-     "dur": 5.2,
+     "dur": 4.83,
      "source": "commons:File:Granada. Vista general de la Alhambra y Grandada desde la Silla del Moro LCCN2017660752.jpg",
      "caption": "the Alhambra · photochrom, about 1890s"
     },
@@ -166,14 +156,22 @@
      "id": "alhambra-06",
      "type": "external-image",
      "motion": "push-in",
-     "dur": 5.2,
-     "source": "commons:File:AA ALHAMBRA SEEN FROM ALBAICIN 2016 ROOFS.jpg"
+     "dur": 5.44,
+     "source": "commons:File:AA ALHAMBRA SEEN FROM ALBAICIN 2016 ROOFS.jpg",
+     "overlay": {
+      "template": "lower-third",
+      "cue": "It ended in January",
+      "data": {
+       "text": "January 1492",
+       "sub": "the end of Nasrid rule"
+      }
+     }
     },
     {
      "id": "alhambra-07",
      "type": "external-image",
      "motion": "pan-right",
-     "dur": 5.2,
+     "dur": 5.44,
      "source": "commons:File:View of the Alhambra and Sierra Nevada - Granada - Spain.jpg",
      "overlay": {
       "template": "ocean-fact",
