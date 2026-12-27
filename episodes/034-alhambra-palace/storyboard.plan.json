@@ -7,7 +7,44 @@
   "granada",
   "generalife gardens"
  ],
- "picks": {},
+ "picks": {
+  "hook_question-01": "pix:309258",
+  "the_hill-02": "pix:87631",
+  "the_hill-04": "pix:86226",
+  "the_hill-05": "pix:145289",
+  "lost_palaces-01": "pix:48155",
+  "lost_palaces-03": "pix:140378",
+  "lost_palaces-04": "pix:113748",
+  "lost_palaces-05": "pix:389732",
+  "the_wells-04": "pix:65684",
+  "the_wells-05": "pix:32978",
+  "alberca_rota-02": "pix:37418",
+  "plan_1924-05": "pix:63406",
+  "dig_2026-01": "pix:65098",
+  "dig_2026-02": "pix:62385",
+  "dig_2026-03": "pix:19577",
+  "dig_2026-04": "pix:32977",
+  "dig_2026-05": "pix:172821",
+  "the_palace-01": "pix:33242",
+  "the_palace-02": "pix:32759",
+  "the_palace-07": "pix:88586",
+  "the_palace-08": "pix:212393",
+  "the_garden-06": "pix:4099",
+  "the_farm-01": "pix:335042",
+  "the_farm-02": "pix:127449",
+  "the_farm-03": "pix:32472",
+  "the_farm-04": "pix:142703",
+  "the_farm-05": "pix:198532",
+  "questions-01": "pix:218942",
+  "questions-03": "pix:387849",
+  "questions-04": "pix:51480",
+  "finale-01": "pix:53895",
+  "finale-03": "pix:235064",
+  "finale-05": "pix:136316",
+  "finale-09": "pix:384230",
+  "finale-10": "pix:335040",
+  "alhambra-08": "pix:126230"
+ },
  "scenes": {
   "hook": {
    "queries": [
@@ -447,6 +484,261 @@
    "type": "image",
    "asset_id": "palace_scheme",
    "motion": "none"
+  },
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Der Generalife steht an den Hängen des Cerro del Sol. - panoramio.jpg",
+   "motion": "pan-right"
+  },
+  "hook-02": {
+   "type": "external-image",
+   "source": "commons:File:Alhambra Gärten Generalife und Castillo Silla del Moro al-Sabika-Hügel Alhambra Andalusien Spanien Foto Wolfgang Pehlemann P1150010.jpg",
+   "motion": "push-in"
+  },
+  "hook-03": {
+   "type": "image",
+   "asset_id": "pencil_plan_illustration",
+   "motion": "pull-out"
+  },
+  "hook-04": {
+   "type": "external-image",
+   "source": "commons:File:Alberca Rota.JPG",
+   "motion": "pan-left",
+   "caption": "Alberca Rota · earlier photo"
+  },
+  "hook_question-02": {
+   "type": "external-image",
+   "source": "commons:File:Alhambra From Albaicin (217143095).jpeg",
+   "motion": "push-in"
+  },
+  "hook_question-03": {
+   "type": "external-image",
+   "source": "commons:File:Aa sierra nevada in spain seen from alhambra 2016 flott.jpg",
+   "motion": "pan-right"
+  },
+  "hook_question-04": {
+   "type": "external-image",
+   "source": "commons:File:Granada Spain Alhambra-seen-from-Albaicín-01.jpg",
+   "motion": "pan-left"
+  },
+  "alhambra-01": {
+   "type": "external-image",
+   "source": "commons:File:Alhambra detail.jpg",
+   "motion": "push-in"
+  },
+  "alhambra-02": {
+   "type": "external-image",
+   "source": "commons:File:Alcazaba Alhambra from below Granada Spain.jpg",
+   "motion": "pull-out"
+  },
+  "alhambra-03": {
+   "type": "external-image",
+   "source": "commons:File:Alcazaba Alhambra Grenade Espagne.jpg",
+   "motion": "pan-right"
+  },
+  "alhambra-04": {
+   "type": "external-image",
+   "source": "commons:File:Detail of wall inside Alcazaba in the Alhambra 2014-08-06.jpg",
+   "motion": "push-in"
+  },
+  "alhambra-05": {
+   "type": "external-image",
+   "source": "commons:File:Granada. Vista general de la Alhambra y Grandada desde la Silla del Moro LCCN2017660752.jpg",
+   "motion": "pan-left",
+   "caption": "the Alhambra · photochrom, about 1890s"
+  },
+  "alhambra-06": {
+   "type": "external-image",
+   "source": "commons:File:AA ALHAMBRA SEEN FROM ALBAICIN 2016 ROOFS.jpg",
+   "motion": "push-in"
+  },
+  "alhambra-07": {
+   "type": "external-image",
+   "source": "commons:File:View of the Alhambra and Sierra Nevada - Granada - Spain.jpg",
+   "motion": "pan-right"
+  },
+  "generalife-01": {
+   "type": "external-image",
+   "source": "commons:File:Jardines del Generalife, Granada 35.JPG",
+   "motion": "push-in",
+   "caption": "Generalife"
+  },
+  "generalife-02": {
+   "type": "external-image",
+   "source": "commons:File:Jardines del conjunto del Generalife 07.JPG",
+   "motion": "pan-right"
+  },
+  "generalife-03": {
+   "type": "external-image",
+   "source": "commons:File:Jardines del Generalife, Granada 04.JPG",
+   "motion": "pan-left"
+  },
+  "generalife-04": {
+   "type": "external-image",
+   "source": "commons:File:Patio de la acequia in Generalife, Granada, Spain.jpg",
+   "motion": "push-in",
+   "caption": "Patio de la Acequia"
+  },
+  "generalife-05": {
+   "type": "external-image",
+   "source": "commons:File:Patio de la Acequia Generalife 3 Grenade.jpg",
+   "motion": "pan-right"
+  },
+  "the_hill-01": {
+   "type": "external-image",
+   "source": "commons:File:Alhambra Gärten Generalife und Castillo Silla del Moro al-Sabika-Hügel Alhambra Andalusien Spanien Foto Wolfgang Pehlemann P1150010.jpg",
+   "motion": "pan-left"
+  },
+  "the_hill-03": {
+   "type": "external-image",
+   "source": "commons:File:Aa sierra nevada in spain seen from alhambra in granada 2016.jpg",
+   "motion": "pan-right"
+  },
+  "lost_palaces-02": {
+   "type": "external-image",
+   "source": "commons:File:Silla del Moro.JPG",
+   "motion": "push-in",
+   "caption": "ruins on the Cerro del Sol · Silla del Moro"
+  },
+  "water_problem-02": {
+   "type": "external-image",
+   "source": "commons:File:Alhambra Acqueduct GM.JPG",
+   "motion": "push-in"
+  },
+  "water_problem-03": {
+   "type": "external-image",
+   "source": "commons:File:Darro river, Granada, 19 July 2016.JPG",
+   "motion": "pan-right",
+   "caption": "Darro river"
+  },
+  "water_problem-04": {
+   "type": "external-image",
+   "source": "commons:File:Acequia Real I.JPG",
+   "motion": "pan-left",
+   "caption": "Acequia Real on the hillside"
+  },
+  "water_problem-01": {
+   "type": "external-image",
+   "source": "commons:File:Aqueduct Alhambra Granada Spain.jpg",
+   "motion": "pan-right"
+  },
+  "alberca_rota-01": {
+   "type": "external-image",
+   "source": "commons:File:Alberca Rota.JPG",
+   "motion": "push-in",
+   "caption": "Alberca Rota"
+  },
+  "alberca_rota-03": {
+   "type": "external-image",
+   "source": "commons:File:Gezicht op Silla del Moro en Generalife te Granada, RP-F-F01157-Y.jpg",
+   "motion": "push-in",
+   "caption": "Generalife and the Silla del Moro · 19th-century photo"
+  },
+  "alberca_rota-05": {
+   "type": "external-image",
+   "source": "commons:File:Court of the Lions, Alhambra de Granada (Spain).jpg",
+   "motion": "pan-right",
+   "caption": "Court of the Lions"
+  },
+  "alberca_rota-04": {
+   "type": "external-image",
+   "source": "commons:File:Pavillon Cour des Lions Alhambra Granada Spain.jpg",
+   "motion": "push-in"
+  },
+  "plan_1924-02": {
+   "type": "external-image",
+   "source": "commons:File:Jose Larrocha Gonzalez Desde la Silla del Moro.jpg",
+   "motion": "pan-right",
+   "caption": "view from the Silla del Moro · painting by José Larrocha"
+  },
+  "plan_1924-03": {
+   "type": "external-image",
+   "source": "commons:File:Granada. Vista general de la Alhambra y Grandada desde la Silla del Moro LCCN2017660752.jpg",
+   "motion": "push-in"
+  },
+  "plan_1924-04": {
+   "type": "external-image",
+   "source": "commons:File:Alberca Rota.JPG",
+   "motion": "pan-right"
+  },
+  "the_palace-04": {
+   "type": "external-image",
+   "source": "commons:File:Detail arabesque Alhambra Granada Spain.jpg",
+   "motion": "push-in",
+   "caption": "Nasrid plaster · example from the Alhambra"
+  },
+  "the_palace-05": {
+   "type": "external-image",
+   "source": "commons:File:Partal gardens (Partal Alto) DSCF7891.jpg",
+   "motion": "pan-right",
+   "caption": "example: terraced gardens of the Alhambra"
+  },
+  "the_palace-06": {
+   "type": "external-image",
+   "source": "commons:File:Jardines del Generalife, Granada 34.JPG",
+   "motion": "push-in",
+   "caption": "example: a sunken garden in the Generalife"
+  },
+  "the_garden-03": {
+   "type": "external-image",
+   "source": "commons:File:Patio de la Acequia fountains Generalife Granada Spain.jpg",
+   "motion": "pan-right"
+  },
+  "the_garden-04": {
+   "type": "external-image",
+   "source": "commons:File:Court of the Lions, Alhambra de Granada (Spain) 2017.jpg",
+   "motion": "push-in"
+  },
+  "the_garden-05": {
+   "type": "external-image",
+   "source": "commons:File:Patio de la Acequia Generalife 1 Grenade.jpg",
+   "motion": "push-in",
+   "focus_y": 0.6
+  },
+  "questions-02": {
+   "type": "external-image",
+   "source": "commons:File:Palacio del Partal Reflections (37458113114).jpg",
+   "motion": "pan-left"
+  },
+  "finale-02": {
+   "type": "external-image",
+   "source": "commons:File:Der Generalife steht an den Hängen des Cerro del Sol. - panoramio.jpg",
+   "motion": "push-in"
+  },
+  "finale-04": {
+   "type": "external-image",
+   "source": "commons:File:Alcazaba, Alhambra, Granada, Spain.jpg",
+   "motion": "pan-right"
+  },
+  "finale-06": {
+   "type": "external-image",
+   "source": "commons:File:Panorámica Alhambra y Sierra Nevada de fondo.jpg",
+   "motion": "pan-right"
+  },
+  "finale-07": {
+   "type": "external-image",
+   "source": "commons:File:Sierra Nevada from Alhambra (1).JPG",
+   "motion": "push-in"
+  },
+  "finale-08": {
+   "type": "external-image",
+   "source": "commons:File:Alcazaba Alhambra Granada Spain.jpg",
+   "motion": "pull-out",
+   "asset_id": "commons-alcazaba-alhambra-granada-spain-b"
+  },
+  "the_wells-01": {
+   "type": "external-image",
+   "source": "commons:File:Acequia Real, Alhambra.jpg",
+   "motion": "push-in"
+  },
+  "dig_2026-04": {
+   "label": "example: an excavation elsewhere"
+  },
+  "the_palace-01": {
+   "label": "example: an excavation elsewhere"
+  },
+  "the_palace-02": {
+   "label": "example: an excavation elsewhere"
   }
  }
 }

@@ -9,31 +9,17 @@
    "shots": [
     {
      "id": "hook-01",
-     "type": "stock",
-     "query": "pine forest hill",
-     "queries": [
-      "alhambra granada",
-      "pine trees sunlight",
-      "alhambra aerial",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 2.92
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 2.92,
+     "source": "commons:File:Der Generalife steht an den Hängen des Cerro del Sol. - panoramio.jpg"
     },
     {
      "id": "hook-02",
-     "type": "stock",
-     "query": "alhambra granada",
-     "queries": [
-      "pine forest hill",
-      "pine trees sunlight",
-      "alhambra aerial",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 7.39,
+     "source": "commons:File:Alhambra Gärten Generalife und Castillo Silla del Moro al-Sabika-Hügel Alhambra Andalusien Spanien Foto Wolfgang Pehlemann P1150010.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "there's a quiet hill",
@@ -45,31 +31,18 @@
     },
     {
      "id": "hook-03",
-     "type": "stock",
-     "query": "pine trees sunlight",
-     "queries": [
-      "pine forest hill",
-      "alhambra granada",
-      "alhambra aerial",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 7.39
+     "type": "image",
+     "motion": "pull-out",
+     "dur": 7.39,
+     "asset_id": "pencil_plan_illustration"
     },
     {
      "id": "hook-04",
-     "type": "stock",
-     "query": "alhambra aerial",
-     "queries": [
-      "pine forest hill",
-      "alhambra granada",
-      "pine trees sunlight",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Alberca Rota.JPG",
+     "caption": "Alberca Rota · earlier photo"
     }
    ]
   },
@@ -97,49 +70,29 @@
        "text": "a possible Nasrid palace",
        "sub": "announced 27 December 2026"
       }
-     }
+     },
+     "pick": "pix:309258"
     },
     {
      "id": "hook_question-02",
-     "type": "stock",
-     "query": "generalife",
-     "queries": [
-      "alhambra sunset",
-      "alhambra walls",
-      "granada hills",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 6.69
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.69,
+     "source": "commons:File:Alhambra From Albaicin (217143095).jpeg"
     },
     {
      "id": "hook_question-03",
-     "type": "stock",
-     "query": "alhambra walls",
-     "queries": [
-      "alhambra sunset",
-      "generalife",
-      "granada hills",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 6.68
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.68,
+     "source": "commons:File:Aa sierra nevada in spain seen from alhambra 2016 flott.jpg"
     },
     {
      "id": "hook_question-04",
-     "type": "stock",
-     "query": "granada hills",
-     "queries": [
-      "alhambra sunset",
-      "generalife",
-      "alhambra walls",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Granada Spain Alhambra-seen-from-Albaicín-01.jpg"
     }
    ]
   },
@@ -149,35 +102,17 @@
    "shots": [
     {
      "id": "alhambra-01",
-     "type": "stock",
-     "query": "alhambra granada",
-     "queries": [
-      "alhambra aerial",
-      "alhambra palace",
-      "alhambra walls",
-      "granada city view",
-      "alhambra fountain",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 5.46
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.46,
+     "source": "commons:File:Alhambra detail.jpg"
     },
     {
      "id": "alhambra-02",
-     "type": "stock",
-     "query": "alhambra aerial",
-     "queries": [
-      "alhambra granada",
-      "alhambra palace",
-      "alhambra walls",
-      "granada city view",
-      "alhambra fountain",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "pull-out",
      "dur": 5.46,
+     "source": "commons:File:Alcazaba Alhambra from below Granada Spain.jpg",
      "overlay": {
       "template": "title-card",
       "cue": "means \"the red one.\"",
@@ -189,19 +124,10 @@
     },
     {
      "id": "alhambra-03",
-     "type": "stock",
-     "query": "alhambra palace",
-     "queries": [
-      "alhambra granada",
-      "alhambra aerial",
-      "alhambra walls",
-      "granada city view",
-      "alhambra fountain",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 5.2,
+     "source": "commons:File:Alcazaba Alhambra Grenade Espagne.jpg",
      "overlay": {
       "template": "ocean-timeline",
       "cue": "Construction began",
@@ -223,67 +149,32 @@
     },
     {
      "id": "alhambra-04",
-     "type": "stock",
-     "query": "alhambra walls",
-     "queries": [
-      "alhambra granada",
-      "alhambra aerial",
-      "alhambra palace",
-      "granada city view",
-      "alhambra fountain",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 5.2
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.2,
+     "source": "commons:File:Detail of wall inside Alcazaba in the Alhambra 2014-08-06.jpg"
     },
     {
      "id": "alhambra-05",
-     "type": "stock",
-     "query": "granada city view",
-     "queries": [
-      "alhambra granada",
-      "alhambra aerial",
-      "alhambra palace",
-      "alhambra walls",
-      "alhambra fountain",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 5.2
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 5.2,
+     "source": "commons:File:Granada. Vista general de la Alhambra y Grandada desde la Silla del Moro LCCN2017660752.jpg",
+     "caption": "the Alhambra · photochrom, about 1890s"
     },
     {
      "id": "alhambra-06",
-     "type": "stock",
-     "query": "alhambra fountain",
-     "queries": [
-      "alhambra granada",
-      "alhambra aerial",
-      "alhambra palace",
-      "alhambra walls",
-      "granada city view",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 5.2
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.2,
+     "source": "commons:File:AA ALHAMBRA SEEN FROM ALBAICIN 2016 ROOFS.jpg"
     },
     {
      "id": "alhambra-07",
-     "type": "stock",
-     "query": "alhambra granada",
-     "queries": [
-      "alhambra aerial",
-      "alhambra palace",
-      "alhambra walls",
-      "granada city view",
-      "alhambra fountain",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": 5.2,
+     "source": "commons:File:View of the Alhambra and Sierra Nevada - Granada - Spain.jpg",
      "overlay": {
       "template": "ocean-fact",
       "cue": "about seven hundred and forty meters",
@@ -309,7 +200,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:126230"
     }
    ]
   },
@@ -319,16 +211,11 @@
    "shots": [
     {
      "id": "generalife-01",
-     "type": "stock",
-     "query": "generalife gardens",
-     "queries": [
-      "generalife",
-      "alhambra garden fountain",
-      "garden water channel",
-      "alhambra",
-      "granada"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.93,
+     "source": "commons:File:Jardines del Generalife, Granada 35.JPG",
+     "caption": "Generalife",
      "overlay": {
       "template": "lower-third",
       "cue": "lies the Generalife",
@@ -340,29 +227,17 @@
     },
     {
      "id": "generalife-02",
-     "type": "stock",
-     "query": "generalife",
-     "queries": [
-      "generalife gardens",
-      "alhambra garden fountain",
-      "garden water channel",
-      "alhambra",
-      "granada"
-     ],
-     "dur": 6.93
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.93,
+     "source": "commons:File:Jardines del conjunto del Generalife 07.JPG"
     },
     {
      "id": "generalife-03",
-     "type": "stock",
-     "query": "alhambra garden fountain",
-     "queries": [
-      "generalife gardens",
-      "generalife",
-      "garden water channel",
-      "alhambra",
-      "granada"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 6.93,
+     "source": "commons:File:Jardines del Generalife, Granada 04.JPG",
      "overlay": {
       "template": "lower-third",
       "cue": "was called an almunia",
@@ -374,29 +249,18 @@
     },
     {
      "id": "generalife-04",
-     "type": "stock",
-     "query": "garden water channel",
-     "queries": [
-      "generalife gardens",
-      "generalife",
-      "alhambra garden fountain",
-      "alhambra",
-      "granada"
-     ],
-     "dur": 6.93
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.93,
+     "source": "commons:File:Patio de la acequia in Generalife, Granada, Spain.jpg",
+     "caption": "Patio de la Acequia"
     },
     {
      "id": "generalife-05",
-     "type": "stock",
-     "query": "generalife gardens",
-     "queries": [
-      "generalife",
-      "alhambra garden fountain",
-      "garden water channel",
-      "alhambra",
-      "granada"
-     ],
+     "type": "external-image",
+     "motion": "pan-right",
      "dur": "rest",
+     "source": "commons:File:Patio de la Acequia Generalife 3 Grenade.jpg",
      "overlay": {
       "template": "ocean-fact",
       "cue": "about forty-nine meters long",
@@ -416,17 +280,10 @@
    "shots": [
     {
      "id": "the_hill-01",
-     "type": "stock",
-     "query": "pine forest hill",
-     "queries": [
-      "granada hills",
-      "hills olive trees",
-      "pine trees",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 3.2
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 3.2,
+     "source": "commons:File:Alhambra Gärten Generalife und Castillo Silla del Moro al-Sabika-Hügel Alhambra Andalusien Spanien Foto Wolfgang Pehlemann P1150010.jpg"
     },
     {
      "id": "the_hill-02",
@@ -470,21 +327,15 @@
        ],
        "note": "positions approximate"
       }
-     }
+     },
+     "pick": "pix:87631"
     },
     {
      "id": "the_hill-03",
-     "type": "stock",
-     "query": "hills olive trees",
-     "queries": [
-      "pine forest hill",
-      "granada hills",
-      "pine trees",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 5.94
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.94,
+     "source": "commons:File:Aa sierra nevada in spain seen from alhambra in granada 2016.jpg"
     },
     {
      "id": "the_hill-04",
@@ -506,7 +357,8 @@
        "text": "Alijares",
        "sub": "Muhammad V · 1374–1394"
       }
-     }
+     },
+     "pick": "pix:86226"
     },
     {
      "id": "the_hill-05",
@@ -520,7 +372,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:145289"
     }
    ]
   },
@@ -548,21 +401,16 @@
        "text": "1933",
        "sub": "pine trees planted on the hilltop"
       }
-     }
+     },
+     "pick": "pix:48155"
     },
     {
      "id": "lost_palaces-02",
-     "type": "stock",
-     "query": "ruins stone walls",
-     "queries": [
-      "pine trees",
-      "old stone ruins",
-      "pine forest",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.79,
+     "source": "commons:File:Silla del Moro.JPG",
+     "caption": "ruins on the Cerro del Sol · Silla del Moro",
      "overlay": {
       "template": "lower-third",
       "cue": "Its name was Dar al-Arusa",
@@ -592,7 +440,8 @@
        "text": "Leopoldo Torres Balbás",
        "sub": "excavated it for three years"
       }
-     }
+     },
+     "pick": "pix:140378"
     },
     {
      "id": "lost_palaces-04",
@@ -606,7 +455,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": 6.79
+     "dur": 6.79,
+     "pick": "pix:113748"
     },
     {
      "id": "lost_palaces-05",
@@ -620,7 +470,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:389732"
     }
    ]
   },
@@ -630,33 +481,17 @@
    "shots": [
     {
      "id": "water_problem-01",
-     "type": "stock",
-     "query": "water channel stone",
-     "queries": [
-      "alhambra water",
-      "river granada",
-      "stream water",
-      "irrigation channel",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 6.64
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.64,
+     "source": "commons:File:Aqueduct Alhambra Granada Spain.jpg"
     },
     {
      "id": "water_problem-02",
-     "type": "stock",
-     "query": "alhambra water",
-     "queries": [
-      "water channel stone",
-      "river granada",
-      "stream water",
-      "irrigation channel",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.64,
+     "source": "commons:File:Alhambra Acqueduct GM.JPG",
      "overlay": {
       "template": "lower-third",
       "cue": "called the Acequia Real",
@@ -668,33 +503,19 @@
     },
     {
      "id": "water_problem-03",
-     "type": "stock",
-     "query": "river granada",
-     "queries": [
-      "water channel stone",
-      "alhambra water",
-      "stream water",
-      "irrigation channel",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 6.64
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.64,
+     "source": "commons:File:Darro river, Granada, 19 July 2016.JPG",
+     "caption": "Darro river"
     },
     {
      "id": "water_problem-04",
-     "type": "stock",
-     "query": "stream water",
-     "queries": [
-      "water channel stone",
-      "alhambra water",
-      "river granada",
-      "irrigation channel",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "source": "commons:File:Acequia Real I.JPG",
+     "caption": "Acequia Real on the hillside"
     }
    ]
   },
@@ -704,17 +525,10 @@
    "shots": [
     {
      "id": "the_wells-01",
-     "type": "stock",
-     "query": "old well",
-     "queries": [
-      "waterwheel",
-      "brick wall old",
-      "water dripping",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 5.98
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.98,
+     "source": "commons:File:Acequia Real, Alhambra.jpg"
     },
     {
      "id": "the_wells-02",
@@ -755,7 +569,8 @@
        "note": "roughly a 20-story building",
        "prefix": "≈ "
       }
-     }
+     },
+     "pick": "pix:65684"
     },
     {
      "id": "the_wells-05",
@@ -769,7 +584,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:32978"
     }
    ]
   },
@@ -779,17 +595,11 @@
    "shots": [
     {
      "id": "alberca_rota-01",
-     "type": "stock",
-     "query": "stone pool water",
-     "queries": [
-      "alhambra pool reflection",
-      "generalife",
-      "alhambra lions",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 3.03
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 3.03,
+     "source": "commons:File:Alberca Rota.JPG",
+     "caption": "Alberca Rota"
     },
     {
      "id": "alberca_rota-02",
@@ -811,35 +621,23 @@
        "text": "Alberca Rota",
        "sub": "\"the Broken Pool\""
       }
-     }
+     },
+     "pick": "pix:37418"
     },
     {
      "id": "alberca_rota-03",
-     "type": "stock",
-     "query": "generalife",
-     "queries": [
-      "stone pool water",
-      "alhambra pool reflection",
-      "alhambra lions",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 7.25
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 7.25,
+     "source": "commons:File:Gezicht op Silla del Moro en Generalife te Granada, RP-F-F01157-Y.jpg",
+     "caption": "Generalife and the Silla del Moro · 19th-century photo"
     },
     {
      "id": "alberca_rota-04",
-     "type": "stock",
-     "query": "alhambra lions",
-     "queries": [
-      "stone pool water",
-      "alhambra pool reflection",
-      "generalife",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 7.25,
+     "source": "commons:File:Pavillon Cour des Lions Alhambra Granada Spain.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "Ibn Zamrak",
@@ -851,17 +649,11 @@
     },
     {
      "id": "alberca_rota-05",
-     "type": "stock",
-     "query": "stone pool water",
-     "queries": [
-      "alhambra pool reflection",
-      "generalife",
-      "alhambra lions",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": "rest",
+     "source": "commons:File:Court of the Lions, Alhambra de Granada (Spain).jpg",
+     "caption": "Court of the Lions"
     }
    ]
   },
@@ -878,45 +670,25 @@
     },
     {
      "id": "plan_1924-02",
-     "type": "stock",
-     "query": "pine forest hill",
-     "queries": [
-      "old paper",
-      "old map",
-      "earth mound",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 5.96
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.96,
+     "source": "commons:File:Jose Larrocha Gonzalez Desde la Silla del Moro.jpg",
+     "caption": "view from the Silla del Moro · painting by José Larrocha"
     },
     {
      "id": "plan_1924-03",
-     "type": "stock",
-     "query": "old map",
-     "queries": [
-      "old paper",
-      "pine forest hill",
-      "earth mound",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 5.96
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.96,
+     "source": "commons:File:Granada. Vista general de la Alhambra y Grandada desde la Silla del Moro LCCN2017660752.jpg"
     },
     {
      "id": "plan_1924-04",
-     "type": "stock",
-     "query": "earth mound",
-     "queries": [
-      "old paper",
-      "pine forest hill",
-      "old map",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 5.96
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 5.96,
+     "source": "commons:File:Alberca Rota.JPG"
     },
     {
      "id": "plan_1924-05",
@@ -930,7 +702,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:63406"
     }
    ]
   },
@@ -950,7 +723,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": 4.22
+     "dur": 4.22,
+     "pick": "pix:65098"
     },
     {
      "id": "dig_2026-02",
@@ -972,7 +746,8 @@
        "text": "Julio Navarro Palazón · Javier Valera Martínez",
        "sub": "CSIC · first dig from 11 November 2026"
       }
-     }
+     },
+     "pick": "pix:62385"
     },
     {
      "id": "dig_2026-03",
@@ -986,7 +761,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": 6.19
+     "dur": 6.19,
+     "pick": "pix:19577"
     },
     {
      "id": "dig_2026-04",
@@ -1000,7 +776,9 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": 6.19
+     "dur": 6.19,
+     "label": "example: an excavation elsewhere",
+     "pick": "pix:32977"
     },
     {
      "id": "dig_2026-05",
@@ -1014,7 +792,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:172821"
     }
    ]
   },
@@ -1034,7 +813,9 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": 4.68
+     "dur": 4.68,
+     "label": "example: an excavation elsewhere",
+     "pick": "pix:33242"
     },
     {
      "id": "the_palace-02",
@@ -1049,6 +830,7 @@
       "generalife gardens"
      ],
      "dur": 4.68,
+     "label": "example: an excavation elsewhere",
      "overlay": {
       "template": "ocean-fact",
       "cue": "about forty-one meters long",
@@ -1058,7 +840,8 @@
        "note": "a long rectangular building",
        "prefix": "≈ "
       }
-     }
+     },
+     "pick": "pix:32759"
     },
     {
      "id": "the_palace-03",
@@ -1072,45 +855,27 @@
     },
     {
      "id": "the_palace-04",
-     "type": "stock",
-     "query": "archaeology excavation",
-     "queries": [
-      "brick floor",
-      "old plaster wall",
-      "stone courtyard",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 4.64
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.64,
+     "source": "commons:File:Detail arabesque Alhambra Granada Spain.jpg",
+     "caption": "Nasrid plaster · example from the Alhambra"
     },
     {
      "id": "the_palace-05",
-     "type": "stock",
-     "query": "brick floor",
-     "queries": [
-      "old plaster wall",
-      "stone courtyard",
-      "archaeology excavation",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 4.64
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 4.64,
+     "source": "commons:File:Partal gardens (Partal Alto) DSCF7891.jpg",
+     "caption": "example: terraced gardens of the Alhambra"
     },
     {
      "id": "the_palace-06",
-     "type": "stock",
-     "query": "old plaster wall",
-     "queries": [
-      "brick floor",
-      "stone courtyard",
-      "archaeology excavation",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 4.64
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 4.64,
+     "source": "commons:File:Jardines del Generalife, Granada 34.JPG",
+     "caption": "example: a sunken garden in the Generalife"
     },
     {
      "id": "the_palace-07",
@@ -1132,7 +897,8 @@
        "text": "4 small pits",
        "sub": "for plants?"
       }
-     }
+     },
+     "pick": "pix:88586"
     },
     {
      "id": "the_palace-08",
@@ -1146,7 +912,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:212393"
     }
    ]
   },
@@ -1173,29 +940,17 @@
     },
     {
      "id": "the_garden-03",
-     "type": "stock",
-     "query": "patio de los leones",
-     "queries": [
-      "generalife gardens",
-      "alhambra garden",
-      "garden fountain water",
-      "alhambra",
-      "granada"
-     ],
-     "dur": 6.3
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.3,
+     "source": "commons:File:Patio de la Acequia fountains Generalife Granada Spain.jpg"
     },
     {
      "id": "the_garden-04",
-     "type": "stock",
-     "query": "garden fountain water",
-     "queries": [
-      "generalife gardens",
-      "alhambra garden",
-      "patio de los leones",
-      "alhambra",
-      "granada"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.3,
+     "source": "commons:File:Court of the Lions, Alhambra de Granada (Spain) 2017.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "the Palace of the Lions",
@@ -1207,16 +962,11 @@
     },
     {
      "id": "the_garden-05",
-     "type": "stock",
-     "query": "generalife gardens",
-     "queries": [
-      "alhambra garden",
-      "patio de los leones",
-      "garden fountain water",
-      "alhambra",
-      "granada"
-     ],
-     "dur": 6.3
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.3,
+     "source": "commons:File:Patio de la Acequia Generalife 1 Grenade.jpg",
+     "focus_y": 0.6
     },
     {
      "id": "the_garden-06",
@@ -1229,7 +979,8 @@
       "alhambra",
       "granada"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:4099"
     }
    ]
   },
@@ -1249,7 +1000,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": 4.57
+     "dur": 4.57,
+     "pick": "pix:335042"
     },
     {
      "id": "the_farm-02",
@@ -1271,7 +1023,8 @@
        "text": "Aljibe de la Lluvia",
        "sub": "the Rain Cistern"
       }
-     }
+     },
+     "pick": "pix:127449"
     },
     {
      "id": "the_farm-03",
@@ -1285,7 +1038,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": 6.48
+     "dur": 6.48,
+     "pick": "pix:32472"
     },
     {
      "id": "the_farm-04",
@@ -1299,7 +1053,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": 6.48
+     "dur": 6.48,
+     "pick": "pix:142703"
     },
     {
      "id": "the_farm-05",
@@ -1313,7 +1068,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:198532"
     }
    ]
   },
@@ -1341,21 +1097,15 @@
        "text": "a possible palace",
        "sub": "almunia? — still to be confirmed"
       }
-     }
+     },
+     "pick": "pix:218942"
     },
     {
      "id": "questions-02",
-     "type": "stock",
-     "query": "alhambra night",
-     "queries": [
-      "pine forest",
-      "granada sunset",
-      "pine trees fog",
-      "alhambra",
-      "granada",
-      "generalife gardens"
-     ],
-     "dur": 6.7
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": 6.7,
+     "source": "commons:File:Palacio del Partal Reflections (37458113114).jpg"
     },
     {
      "id": "questions-03",
@@ -1369,7 +1119,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": 6.71
+     "dur": 6.71,
+     "pick": "pix:387849"
     },
     {
      "id": "questions-04",
@@ -1383,7 +1134,8 @@
       "granada",
       "generalife gardens"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:51480"
     }
    ]
   },
@@ -1413,23 +1165,15 @@
        "title": "Cerro del Sol",
        "subtitle": "a possible Nasrid palace · 2026"
       }
-     }
+     },
+     "pick": "pix:53895"
     },
     {
      "id": "finale-02",
-     "type": "stock",
-     "query": "generalife gardens",
-     "queries": [
-      "alhambra sunset",
-      "alhambra night",
-      "pine forest",
-      "granada aerial",
-      "sierra nevada",
-      "alhambra fountain",
-      "alhambra",
-      "granada"
-     ],
-     "dur": 6.64
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.64,
+     "source": "commons:File:Der Generalife steht an den Hängen des Cerro del Sol. - panoramio.jpg"
     },
     {
      "id": "finale-03",
@@ -1445,23 +1189,15 @@
       "alhambra",
       "granada"
      ],
-     "dur": 6.64
+     "dur": 6.64,
+     "pick": "pix:235064"
     },
     {
      "id": "finale-04",
-     "type": "stock",
-     "query": "pine forest",
-     "queries": [
-      "alhambra sunset",
-      "generalife gardens",
-      "alhambra night",
-      "granada aerial",
-      "sierra nevada",
-      "alhambra fountain",
-      "alhambra",
-      "granada"
-     ],
-     "dur": 6.64
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.64,
+     "source": "commons:File:Alcazaba, Alhambra, Granada, Spain.jpg"
     },
     {
      "id": "finale-05",
@@ -1477,55 +1213,30 @@
       "alhambra",
       "granada"
      ],
-     "dur": 6.64
+     "dur": 6.64,
+     "pick": "pix:136316"
     },
     {
      "id": "finale-06",
-     "type": "stock",
-     "query": "sierra nevada",
-     "queries": [
-      "alhambra sunset",
-      "generalife gardens",
-      "alhambra night",
-      "pine forest",
-      "granada aerial",
-      "alhambra fountain",
-      "alhambra",
-      "granada"
-     ],
-     "dur": 6.64
+     "type": "external-image",
+     "motion": "pan-right",
+     "dur": 6.64,
+     "source": "commons:File:Panorámica Alhambra y Sierra Nevada de fondo.jpg"
     },
     {
      "id": "finale-07",
-     "type": "stock",
-     "query": "alhambra fountain",
-     "queries": [
-      "alhambra sunset",
-      "generalife gardens",
-      "alhambra night",
-      "pine forest",
-      "granada aerial",
-      "sierra nevada",
-      "alhambra",
-      "granada"
-     ],
-     "dur": 6.64
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 6.64,
+     "source": "commons:File:Sierra Nevada from Alhambra (1).JPG"
     },
     {
      "id": "finale-08",
-     "type": "stock",
-     "query": "alhambra",
-     "queries": [
-      "alhambra sunset",
-      "generalife gardens",
-      "alhambra night",
-      "pine forest",
-      "granada aerial",
-      "sierra nevada",
-      "alhambra fountain",
-      "granada"
-     ],
-     "dur": 6.64
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 6.64,
+     "asset_id": "commons-alcazaba-alhambra-granada-spain-b",
+     "source": "commons:File:Alcazaba Alhambra Granada Spain.jpg"
     },
     {
      "id": "finale-09",
@@ -1541,7 +1252,8 @@
       "alhambra",
       "granada"
      ],
-     "dur": 6.64
+     "dur": 6.64,
+     "pick": "pix:384230"
     },
     {
      "id": "finale-10",
@@ -1557,7 +1269,8 @@
       "alhambra",
       "granada"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:335040"
     }
    ]
   }
