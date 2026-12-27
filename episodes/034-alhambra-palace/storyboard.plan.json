@@ -18,32 +18,24 @@
   "lost_palaces-05": "pix:389732",
   "the_wells-04": "pix:65684",
   "the_wells-05": "pix:32978",
-  "alberca_rota-02": "pix:37418",
   "plan_1924-05": "pix:63406",
   "dig_2026-01": "pix:65098",
   "dig_2026-02": "pix:62385",
   "dig_2026-03": "pix:19577",
   "dig_2026-04": "pix:32977",
-  "dig_2026-05": "pix:172821",
   "the_palace-01": "pix:33242",
   "the_palace-02": "pix:32759",
   "the_palace-07": "pix:88586",
   "the_palace-08": "pix:212393",
   "the_garden-06": "pix:4099",
-  "the_farm-01": "pix:335042",
-  "the_farm-02": "pix:127449",
-  "the_farm-03": "pix:32472",
-  "the_farm-04": "pix:142703",
   "the_farm-05": "pix:198532",
   "questions-01": "pix:218942",
   "questions-03": "pix:387849",
   "questions-04": "pix:51480",
   "finale-01": "pix:53895",
   "finale-03": "pix:235064",
-  "finale-05": "pix:136316",
   "finale-09": "pix:384230",
-  "finale-10": "pix:335040",
-  "alhambra-08": "pix:126230"
+  "alberca_rota-01": "pix:37418"
  },
  "scenes": {
   "hook": {
@@ -59,7 +51,7 @@
      "cue": "there's a quiet hill",
      "data": {
       "text": "Cerro del Sol",
-      "sub": "above the Alhambra · Granada, Spain"
+      "sub": "the view from the hill · Granada, Spain"
      }
     }
    ]
@@ -445,12 +437,9 @@
  },
  "shots": {
   "the_wells-02": {
-   "type": "video",
-   "source": "veo:noria_donkey",
-   "veo": {
-    "prompt": "On a pine-covered hilltop above a medieval Andalusian city in the 14th century, a donkey with a cloth over its eyes walks slowly in a circle turning a horizontal wooden gear, which turns a vertical wooden waterwheel over a brick well, clay pots on a rope chain rise full of water and pour it into a stone channel, warm morning light, no people, no text, no logos, documentary style",
-    "seconds": 7
-   }
+   "type": "image",
+   "asset_id": "water_lift_diagram",
+   "motion": "none"
   },
   "the_garden-02": {
    "type": "video",
@@ -466,9 +455,12 @@
    "motion": "push-in"
   },
   "the_wells-03": {
-   "type": "image",
-   "asset_id": "water_lift_diagram",
-   "motion": "none"
+   "type": "video",
+   "source": "veo:noria_donkey",
+   "veo": {
+    "prompt": "On a pine-covered hilltop above a medieval Andalusian city in the 14th century, a donkey with a cloth over its eyes walks slowly in a circle turning a horizontal wooden gear, which turns a vertical wooden waterwheel over a brick well, clay pots on a rope chain rise full of water and pour it into a stone channel, warm morning light, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
   },
   "the_palace-03": {
    "type": "video",
@@ -579,8 +571,8 @@
   },
   "generalife-05": {
    "type": "external-image",
-   "source": "commons:File:Jardines Altos (Generalife) - DSC07845.JPG",
-   "motion": "pan-right"
+   "source": "commons:File:Granada - Generalife - Patio de la Acequia - 1.jpg",
+   "motion": "pull-out"
   },
   "the_hill-01": {
    "type": "external-image",
@@ -605,7 +597,7 @@
   },
   "water_problem-03": {
    "type": "external-image",
-   "source": "commons:File:Darro river, Granada, 19 July 2016.JPG",
+   "source": "commons:File:Darro river, Granada, 19 July 2016 (cropped).JPG",
    "motion": "pan-right",
    "caption": "Darro river"
   },
@@ -619,12 +611,6 @@
    "type": "external-image",
    "source": "commons:File:Aqueduct Alhambra Granada Spain.jpg",
    "motion": "pan-right"
-  },
-  "alberca_rota-01": {
-   "type": "external-image",
-   "source": "commons:File:Alberca Rota.JPG",
-   "motion": "push-in",
-   "caption": "Alberca Rota"
   },
   "alberca_rota-03": {
    "type": "external-image",
@@ -696,9 +682,8 @@
   },
   "questions-02": {
    "type": "external-image",
-   "source": "commons:File:Patio de los Arrayanes Alhambra 03 2014.jpg",
-   "motion": "push-in",
-   "focus_y": 0.45
+   "source": "commons:File:Patio de los Arrayanes detail Alhambra Granada Spain.jpg",
+   "motion": "pull-out"
   },
   "finale-02": {
    "type": "external-image",
@@ -738,6 +723,55 @@
   },
   "the_palace-02": {
    "label": "example: an excavation elsewhere"
+  },
+  "the_wells-05": {
+   "label": "example: ruins elsewhere"
+  },
+  "alberca_rota-02": {
+   "type": "external-image",
+   "source": "commons:File:Alberca Rota.JPG",
+   "motion": "push-in",
+   "caption": "Alberca Rota"
+  },
+  "alhambra-08": {
+   "type": "external-image",
+   "source": "commons:File:AA ALHAMBRA SEEN FROM ALBAICIN 2016 ROOFS.jpg",
+   "motion": "pan-left"
+  },
+  "dig_2026-05": {
+   "type": "external-image",
+   "source": "commons:File:Aa sierra nevada in spain seen from alhambra in granada 2016.jpg",
+   "motion": "pan-left"
+  },
+  "the_farm-01": {
+   "type": "external-image",
+   "source": "commons:File:Vista desde la Silla del Moro (25982610303).jpg",
+   "motion": "pan-left"
+  },
+  "the_farm-02": {
+   "type": "external-image",
+   "source": "commons:File:Aa sierra nevada in spain seen from alhambra 2016 flott.jpg",
+   "motion": "pan-right"
+  },
+  "the_farm-03": {
+   "type": "external-image",
+   "source": "commons:File:Acequia Real I.JPG",
+   "motion": "push-in"
+  },
+  "the_farm-04": {
+   "type": "external-image",
+   "source": "commons:File:Granada, Sierra Nevada desde Alhambra.jpg",
+   "motion": "pan-left"
+  },
+  "finale-05": {
+   "type": "external-image",
+   "source": "commons:File:Vista desde la Silla del Moro (25982610303).jpg",
+   "motion": "pan-right"
+  },
+  "finale-10": {
+   "type": "external-image",
+   "source": "commons:File:Der Generalife steht an den Hängen des Cerro del Sol. - panoramio.jpg",
+   "motion": "pull-out"
   }
  }
 }
