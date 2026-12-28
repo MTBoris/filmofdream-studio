@@ -1,0 +1,636 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 035 (TINRO whale survey, western Sea of Okhotsk, 2026). English overlays.",
+ "stock_profile": "okhotsk-whales",
+ "max_shot": 7.0,
+ "fallback": [
+  "whale",
+  "ocean waves",
+  "cold sea"
+ ],
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "whale ocean",
+    "fin whale",
+    "whale blow cold sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "crossed a cold northern sea",
+     "data": {
+      "text": "Sea of Okhotsk",
+      "sub": "western part · 2026"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "whale tail ocean",
+    "gray whale",
+    "whales sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "So which whales came back?",
+     "data": {
+      "text": "7 gray whales",
+      "sub": "the first seen there in 12 years"
+     }
+    }
+   ]
+  },
+  "the_sea": {
+   "queries": [
+    "sea ice aerial",
+    "cold sea waves",
+    "drift ice",
+    "kamchatka coast",
+    "ice floes sea",
+    "stormy sea"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "It's surrounded by",
+     "data": {
+      "title": "The Sea of Okhotsk",
+      "center": [
+       52.5,
+       147.0
+      ],
+      "span_km": 2900,
+      "points": [
+       {
+        "lat": 59.36,
+        "lon": 143.24,
+        "label": "Okhotsk"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 56.0,
+        "lon": 159.5,
+        "label": "Kamchatka"
+       },
+       {
+        "lat": 50.5,
+        "lon": 142.8,
+        "label": "Sakhalin"
+       },
+       {
+        "lat": 43.4,
+        "lon": 142.8,
+        "label": "Hokkaido"
+       },
+       {
+        "lat": 47.0,
+        "lon": 152.5,
+        "label": "Kuril Islands"
+       },
+       {
+        "lat": 54.0,
+        "lon": 148.5,
+        "label": "Sea of Okhotsk"
+       }
+      ],
+      "note": "positions approximate"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "It's big",
+     "data": {
+      "value": 1.6,
+      "label": "million square kilometers",
+      "note": "average depth ≈ 860 m",
+      "decimals": 1,
+      "prefix": "≈ "
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "It's the southernmost sea",
+     "data": {
+      "text": "frozen every winter",
+      "sub": "the southernmost sea in the Northern Hemisphere that does"
+     }
+    }
+   ]
+  },
+  "rich_sea": {
+   "queries": [
+    "fishing boat sea",
+    "seals ice",
+    "sea lions rocks",
+    "seabirds sea",
+    "cold ocean"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "About twenty-two kinds",
+     "data": {
+      "value": 22,
+      "label": "kinds of marine mammals",
+      "note": "seals · sea lions · dolphins · whales",
+      "prefix": "≈ "
+     }
+    }
+   ]
+  },
+  "the_ship": {
+   "queries": [
+    "research ship",
+    "ship sea fog",
+    "ship bow waves",
+    "sea fog",
+    "binoculars sea",
+    "open sea"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "sailed on the research ship",
+     "data": {
+      "text": "Vladimir Safonov",
+      "sub": "TINRO research ship · 2026"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The ship follows planned survey lines",
+     "data": {
+      "text": "visual count",
+      "sub": "along planned survey lines"
+     }
+    }
+   ]
+  },
+  "the_count": {
+   "queries": [
+    "killer whales",
+    "dolphins jumping",
+    "sperm whale",
+    "humpback whale"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "five hundred and twenty-one",
+     "data": {
+      "value": 521,
+      "label": "marine mammals",
+      "note": "10 species"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "a hundred and thirty large whales",
+     "data": {
+      "value": 130,
+      "label": "large whales"
+     }
+    }
+   ]
+  },
+  "porpoises": {
+   "queries": [
+    "porpoise",
+    "dolphins sea",
+    "dolphin splash",
+    "porpoises",
+    "dolphins swimming"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Three hundred and twenty-six",
+     "data": {
+      "value": 326,
+      "label": "Dall's porpoises"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "reaching about fifty-five",
+     "data": {
+      "value": 55,
+      "label": "km per hour",
+      "note": "in short bursts",
+      "prefix": "≈ "
+     }
+    }
+   ]
+  },
+  "fin_whales": {
+   "queries": [
+    "fin whale",
+    "whale blow",
+    "whale swimming",
+    "whale surface",
+    "whale back"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "one hundred and twelve fin whales",
+     "data": {
+      "value": 112,
+      "label": "fin whales",
+      "note": "a record for the Sea of Okhotsk"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "It can grow to about twenty-five",
+     "data": {
+      "value": 25,
+      "label": "meters long",
+      "note": "up to 80 tons",
+      "prefix": "≈ "
+     }
+    }
+   ]
+  },
+  "right_whales": {
+   "queries": [
+    "whale ocean",
+    "whale back surface",
+    "whale tail",
+    "plankton",
+    "whale swimming"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Six North Pacific right whales",
+     "data": {
+      "value": 6,
+      "label": "North Pacific right whales"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "probably fewer than five hundred",
+     "data": {
+      "value": "500",
+      "label": "in the whole world",
+      "note": "probably fewer than",
+      "prefix": "< "
+     }
+    }
+   ]
+  },
+  "gray_whales": {
+   "queries": [
+    "gray whale",
+    "grey whale",
+    "whale spyhop",
+    "whale blow"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Seven gray whales",
+     "data": {
+      "value": 7,
+      "label": "gray whales",
+      "note": "first in 12 years of observations here"
+     }
+    }
+   ]
+  },
+  "lost_and_found": {
+   "queries": [
+    "gray whale",
+    "sakhalin",
+    "whale tail",
+    "cold sea coast"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "in the nineteen nineties",
+     "data": {
+      "text": "the 1990s",
+      "sub": "found again off Sakhalin"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "two hundred and twenty to two hundred and seventy",
+     "data": {
+      "value": [
+       220,
+       270
+      ],
+      "label": "gray whales",
+      "note": "off Sakhalin · estimate for 2020"
+     }
+    }
+   ]
+  },
+  "long_trip": {
+   "queries": [
+    "whale open ocean",
+    "gray whale",
+    "ocean horizon",
+    "whale migration"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "More than twenty-two thousand",
+     "data": {
+      "value": "22,511",
+      "label": "kilometers",
+      "note": "Sakhalin → Mexico → Sakhalin · 172 days"
+     }
+    }
+   ]
+  },
+  "why_here": {
+   "queries": [
+    "sea fog",
+    "whale blow",
+    "waves"
+   ],
+   "overlays": []
+  },
+  "the_catalog": {
+   "queries": [
+    "whale tail",
+    "whale fluke",
+    "whale scars",
+    "humpback tail",
+    "whale diving"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Fifteen animals",
+     "data": {
+      "value": 15,
+      "label": "whales identified",
+      "note": "by tail shape, scars and spots"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "a hundred and twenty-seven",
+     "data": {
+      "value": 127,
+      "label": "whales in the catalog"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "International Whaling Commission",
+     "data": {
+      "text": "2028",
+      "sub": "results to the IWC Scientific Committee"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "whale sunset",
+    "whale tail sunset",
+    "ocean sunset",
+    "whales",
+    "sea ice sunset",
+    "ocean waves"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Do you think the whales",
+     "data": {
+      "text": "Sea of Okhotsk",
+      "sub": "2026"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook-01": {
+   "type": "external-image",
+   "source": "commons:File:Freezing the waters of the Sea of Okhotsk. Magadan.jpg",
+   "motion": "pan-right"
+  },
+  "hook-02": {
+   "type": "external-image",
+   "source": "commons:File:Finhval.jpg",
+   "motion": "push-in",
+   "caption": "fin whale"
+  },
+  "hook-03": {
+   "type": "external-image",
+   "source": "commons:File:Gray Whale Spyhopping courtesy of Marc Webber USFWS.jpg",
+   "motion": "push-in",
+   "caption": "gray whale"
+  },
+  "hook_question-01": {
+   "type": "external-image",
+   "source": "commons:File:Eschrichtius robustus ALM 1702 p1.jpg",
+   "motion": "push-in"
+  },
+  "the_sea-01": {
+   "type": "external-image",
+   "source": "commons:File:ISS-39 Sea of Okhotsk.jpg",
+   "motion": "push-in",
+   "caption": "the Sea of Okhotsk from the ISS"
+  },
+  "the_sea-03": {
+   "type": "external-image",
+   "source": "commons:File:Kamchatka amo 2013143 lrg.jpg",
+   "motion": "push-in",
+   "caption": "Kamchatka from space"
+  },
+  "the_sea-05": {
+   "type": "external-image",
+   "source": "nasa:iss074e0312749",
+   "motion": "push-in",
+   "caption": "Sakhalin's frozen coast · ISS, February 2026"
+  },
+  "the_sea-06": {
+   "type": "external-image",
+   "source": "commons:File:Freezing the waters of the Sea of Okhotsk. Magadan.jpg",
+   "motion": "pull-out",
+   "caption": "the sea freezing near Magadan"
+  },
+  "the_sea-07": {
+   "type": "external-image",
+   "source": "commons:File:Sea Ice in Sea of Okhotsk (MODIS 2019-01-26).jpg",
+   "motion": "push-in"
+  },
+  "the_sea-08": {
+   "type": "external-image",
+   "source": "commons:File:Swirling Sea Ice in the Sea of Okhotsk (MODIS).jpg",
+   "motion": "push-in",
+   "caption": "sea ice in the Sea of Okhotsk · satellite"
+  },
+  "rich_sea-02": {
+   "type": "external-image",
+   "source": "commons:File:Paralithodes camtschaticus, 1.jpg",
+   "motion": "push-in",
+   "caption": "red king crab"
+  },
+  "the_ship-02": {
+   "type": "external-image",
+   "source": "commons:File:L'alis profil.jpg",
+   "motion": "push-in",
+   "label": "example: a research ship"
+  },
+  "porpoises-01": {
+   "type": "external-image",
+   "source": "commons:File:Phocoenoides dalli (Dall's porpoise).jpg",
+   "motion": "push-in"
+  },
+  "porpoises-02": {
+   "type": "external-image",
+   "source": "commons:File:Dall's porpoise Alaska 2009 124.jpg",
+   "motion": "push-in",
+   "caption": "Dall's porpoise"
+  },
+  "porpoises-03": {
+   "type": "external-image",
+   "source": "commons:File:Dall's Porpoise (692ab6fa-1dd8-b71b-0b18-15b0cc71f6c6).jpg",
+   "motion": "push-in",
+   "caption": "Dall's porpoise"
+  },
+  "porpoises-06": {
+   "type": "external-image",
+   "source": "commons:File:Dalls porpoise marine mammal phocoenoides dalli.jpg",
+   "motion": "push-in",
+   "caption": "a Dall's porpoise at speed"
+  },
+  "fin_whales-01": {
+   "type": "external-image",
+   "source": "commons:File:Finhval (1).jpg",
+   "motion": "push-in"
+  },
+  "fin_whales-02": {
+   "type": "external-image",
+   "source": "commons:File:Fin Whale (Balaenoptera physalus) breaking the surface.jpg",
+   "motion": "push-in",
+   "caption": "fin whale"
+  },
+  "fin_whales-03": {
+   "type": "external-image",
+   "source": "commons:File:Fin whale barentsburg.jpg",
+   "motion": "push-in",
+   "caption": "fin whale"
+  },
+  "fin_whales-05": {
+   "type": "external-image",
+   "source": "commons:File:A fin whale (Balaenoptera physalus) in St. Lawrence River, North America.jpg",
+   "motion": "push-in",
+   "caption": "fin whale"
+  },
+  "fin_whales-06": {
+   "type": "external-image",
+   "source": "commons:File:Fin whale chevrons.jpg",
+   "motion": "push-in",
+   "caption": "fin whale"
+  },
+  "right_whales-01": {
+   "type": "external-image",
+   "source": "commons:File:Anim1122 - Flickr - NOAA Photo Library.jpg",
+   "motion": "push-in"
+  },
+  "right_whales-03": {
+   "type": "external-image",
+   "source": "commons:File:North Pacific Right Whale, Niijima, March 2, 2011 by Aramusha A.jpg",
+   "motion": "push-in",
+   "caption": "North Pacific right whale · Japan, 2011"
+  },
+  "right_whales-04": {
+   "type": "external-image",
+   "source": "commons:File:North Pacific Right Whale, Niijima, March 2, 2011 by Aramusha C.jpg",
+   "motion": "push-in",
+   "caption": "North Pacific right whale"
+  },
+  "right_whales-05": {
+   "type": "external-image",
+   "source": "commons:File:Anim1122 - Flickr - NOAA Photo Library.jpg",
+   "motion": "pull-out",
+   "caption": "right whale: no fin on the back"
+  },
+  "gray_whales-01": {
+   "type": "external-image",
+   "source": "commons:File:Gray whale.jpg",
+   "motion": "push-in"
+  },
+  "gray_whales-02": {
+   "type": "video",
+   "source": "veo:deck_gray_whales",
+   "veo": {
+    "prompt": "View from the deck of a research ship on a cold grey northern sea in autumn fog: in the middle distance two gray whales surface slowly, mottled grey backs with low humps and no dorsal fins, soft heart-shaped blows drifting in the mist, gentle swell, overcast light, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "gray_whales-03": {
+   "type": "external-image",
+   "source": "commons:File:Eschrichtius robustus with calf ALM 1702 p1.jpg",
+   "motion": "push-in",
+   "caption": "gray whales: a low hump, no dorsal fin"
+  },
+  "gray_whales-04": {
+   "type": "external-image",
+   "source": "commons:File:Eschrichtius robustus 01.jpg",
+   "motion": "push-in",
+   "caption": "gray whale"
+  },
+  "lost_and_found-01": {
+   "type": "external-image",
+   "source": "commons:File:Cetacea range map Gray Whale.png",
+   "motion": "none",
+   "caption": "gray whale range · the western population lives off Asia"
+  },
+  "lost_and_found-03": {
+   "type": "external-image",
+   "source": "nasa:iss059e036722",
+   "motion": "push-in",
+   "caption": "near Sakhalin · ISS"
+  },
+  "long_trip-02": {
+   "type": "video",
+   "source": "veo:varvara_ocean",
+   "veo": {
+    "prompt": "A single gray whale swimming alone near the surface of the open Pacific Ocean far from any land, slow wide aerial view from high above, long calm swell, the whale's mottled grey back and slow fluke strokes, late afternoon light, endless ocean to the horizon, no boats, no people, no text, no logos",
+    "seconds": 7
+   }
+  },
+  "long_trip-04": {
+   "type": "external-image",
+   "source": "nasa:sts083-749-084",
+   "motion": "push-in",
+   "caption": "Laguna Ojo de Liebre, Mexico — a gray whale lagoon · from space"
+  },
+  "the_catalog-01": {
+   "type": "external-image",
+   "source": "commons:File:Eschrichtius robustus ALM 1702 p2.jpg",
+   "motion": "push-in",
+   "caption": "a gray whale's tail"
+  },
+  "the_catalog-03": {
+   "type": "external-image",
+   "source": "commons:File:Humpback whale (Megaptera novaeangliae) Eyjafjordur fluke 2 of 23.jpg",
+   "motion": "push-in",
+   "label": "example: a humpback whale's tail"
+  },
+  "the_catalog-05": {
+   "type": "external-image",
+   "source": "commons:File:Humpback whale (Megaptera novaeangliae) Eyjafjordur fluke 14 of 23.jpg",
+   "motion": "push-in",
+   "label": "example: a humpback whale's tail"
+  }
+ }
+}
