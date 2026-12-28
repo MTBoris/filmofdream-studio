@@ -746,6 +746,33 @@ TOPIC_PROFILES = {
              "vicunas, volcanoes, desert scrub, aerial views allowed; no lizards/reptiles of other species (our lizard only "
              "from Commons photos and labelled reconstructions), no people/faces/hands/tourists, pets/terrariums/zoos, "
              "CGI/toys, US/Sahara/Australian deserts, cars/roads/trucks, factories, eruptions; 16:9, no black bars"),
+    "okhotsk-whales": dict(   # 035 whale survey in the western Sea of Okhotsk: whales, porpoises, cold sea, sea ice, fog, research ship
+        allow=set(), vessels=True,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face",
+                "portrait", "hand", "hands", "tourist", "tourists", "crowd", "selfie", "couple", "diver", "divers", "scuba",
+                "snorkel", "swimmer", "swimming with", "surfer", "surfing", "kayak", "jet ski", "cruise", "liner", "yacht",
+                "speedboat", "party", "concert", "festival", "whaling", "harpoon", "hunt", "hunting", "hunter", "kill",
+                "dead", "death", "carcass", "stranded", "beached", "blood", "injured", "net", "entangled", "plastic",
+                "pollution", "oil spill", "trash", "garbage", "attack", "shark attack", "prey", "zoo", "aquarium", "tank",
+                "captivity", "show", "seaworld", "pool", "beluga show", "tropical", "palm", "palms", "coral", "reef",
+                "maldives", "caribbean", "hawaii", "thailand", "bali", "beach resort", "sand beach", "antarctica",
+                "antarctic", "penguin", "penguins", "polar bear", "war", "military", "warship", "navy", "submarine",
+                "soldier", "weapon", "gun", "flag", "fire", "burning", "smoke", "explosion", "storm damage",
+                "cartoon", "3d", "animation", "render", "cgi", "ai", "illustration", "drawing", "toy", "plush", "logo",
+                "brand", "text", "phone", "screen", "christmas", "santa", "halloween", "fireworks", "city", "harbor",
+                "harbour", "port", "container", "tanker", "crane", "car", "cars", "road", "building"},
+        any={"whale", "whales", "humpback", "fin whale", "gray whale", "grey whale", "blue whale", "sperm whale", "minke",
+             "orca", "orcas", "killer whale", "dolphin", "dolphins", "porpoise", "porpoises", "fluke", "tail", "blow",
+             "spout", "breach", "breaching", "sea", "ocean", "waves", "wave", "water", "open sea", "north pacific",
+             "pacific", "cold", "ice", "sea ice", "ice floe", "ice floes", "drift ice", "snow", "fog", "mist", "storm",
+             "horizon", "clouds", "sky", "sunset", "sunrise", "dawn", "dusk", "aerial", "drone", "coast", "cliffs",
+             "island", "islands", "kamchatka", "sakhalin", "hokkaido", "kuril", "siberia", "volcano", "seals", "seal",
+             "sea lion", "sea lions", "seabirds", "gulls", "puffin", "research ship", "research vessel", "ship", "bow",
+             "deck", "binoculars", "nature", "wildlife", "underwater", "krill", "plankton"},
+        note="Western Sea of Okhotsk whale survey: whales (fin, gray, humpback, sperm, minke, killer whales), porpoises and "
+             "dolphins, cold northern sea, waves, fog, sea ice, Kamchatka/Sakhalin/Hokkaido/Kuril coasts, seabirds, a research "
+             "ship from the deck (boats allowed); no people/faces/divers/tourists, whaling/hunting/dead or stranded animals/"
+             "nets/pollution, aquariums/shows/captivity, tropical seas/reefs, Antarctica/penguins, war/navy, ports/cities."),
     "alhambra-granada": dict(   # 034 possible Nasrid palace on the Cerro del Sol above the Alhambra: Alhambra, Generalife, Granada, gardens, water, pine hills
         allow=set(), vessels=False,
         forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face",
