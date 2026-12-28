@@ -1,0 +1,1717 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "external-image",
+   "motion": "pan-right",
+   "dur": 6.49,
+   "source": "commons:File:Freezing the waters of the Sea of Okhotsk. Magadan.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "crossed a cold northern sea",
+    "data": {
+     "text": "Sea of Okhotsk",
+     "sub": "western part · 2026",
+     "km_label": "km"
+    },
+    "start": 2.475,
+    "end": 6.49
+   },
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 6.49,
+   "asset_id": "commons-freezing-the-waters-of-the-sea-of-okhotsk-magadan"
+  },
+  {
+   "id": "hook-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.49,
+   "source": "commons:File:Finhval.jpg",
+   "caption": "fin whale",
+   "scene": "hook",
+   "n": 1,
+   "start": 6.49,
+   "end": 12.98,
+   "asset_id": "commons-finhval"
+  },
+  {
+   "id": "hook-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.5,
+   "source": "commons:File:Gray Whale Spyhopping courtesy of Marc Webber USFWS.jpg",
+   "caption": "gray whale",
+   "scene": "hook",
+   "n": 2,
+   "start": 12.98,
+   "end": 19.48,
+   "asset_id": "commons-gray-whale-spyhopping-courtesy-of-marc-webber-usfws"
+  },
+  {
+   "id": "hook_question-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.92,
+   "source": "commons:File:Eschrichtius robustus ALM 1702 p1.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "So which whales came back?",
+    "data": {
+     "text": "7 gray whales",
+     "sub": "the first seen there in 12 years",
+     "km_label": "km"
+    },
+    "start": 19.512,
+    "end": 25.4
+   },
+   "scene": "hook_question",
+   "n": 0,
+   "start": 19.48,
+   "end": 25.4,
+   "asset_id": "commons-eschrichtius-robustus-alm-1702-p1"
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "gray whale",
+   "queries": [
+    "whale tail ocean",
+    "whales sea",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 5.92,
+   "pick": 147535,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 25.4,
+   "end": 31.32
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "whales sea",
+   "queries": [
+    "whale tail ocean",
+    "gray whale",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 5.92,
+   "pick": 387962,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 31.32,
+   "end": 37.24
+  },
+  {
+   "id": "the_sea-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.62,
+   "source": "commons:File:ISS-39 Sea of Okhotsk.jpg",
+   "caption": "the Sea of Okhotsk from the ISS",
+   "scene": "the_sea",
+   "n": 0,
+   "start": 37.24,
+   "end": 42.86,
+   "asset_id": "commons-iss-39-sea-of-okhotsk"
+  },
+  {
+   "id": "the_sea-02",
+   "type": "stock",
+   "query": "cold sea waves",
+   "queries": [
+    "sea ice aerial",
+    "drift ice",
+    "kamchatka coast",
+    "ice floes sea",
+    "stormy sea",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 5.62,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "It's surrounded by",
+    "data": {
+     "title": "The Sea of Okhotsk",
+     "center": [
+      52.5,
+      147.0
+     ],
+     "span_km": 2900,
+     "points": [
+      {
+       "lat": 59.36,
+       "lon": 143.24,
+       "label": "Okhotsk"
+      }
+     ],
+     "areas": [
+      {
+       "lat": 56.0,
+       "lon": 159.5,
+       "label": "Kamchatka"
+      },
+      {
+       "lat": 50.5,
+       "lon": 142.8,
+       "label": "Sakhalin"
+      },
+      {
+       "lat": 43.4,
+       "lon": 142.8,
+       "label": "Hokkaido"
+      },
+      {
+       "lat": 47.0,
+       "lon": 152.5,
+       "label": "Kuril Islands"
+      },
+      {
+       "lat": 54.0,
+       "lon": 148.5,
+       "label": "Sea of Okhotsk"
+      }
+     ],
+     "note": "positions approximate",
+     "km_label": "km"
+    },
+    "start": 43.589,
+    "end": 48.48
+   },
+   "pick": 329383,
+   "scene": "the_sea",
+   "n": 1,
+   "start": 42.86,
+   "end": 48.48
+  },
+  {
+   "id": "the_sea-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.62,
+   "source": "commons:File:Kamchatka amo 2013143 lrg.jpg",
+   "caption": "Kamchatka from space",
+   "scene": "the_sea",
+   "n": 2,
+   "start": 48.48,
+   "end": 54.1,
+   "asset_id": "commons-kamchatka-amo-2013143-lrg"
+  },
+  {
+   "id": "the_sea-04",
+   "type": "stock",
+   "query": "kamchatka coast",
+   "queries": [
+    "sea ice aerial",
+    "cold sea waves",
+    "drift ice",
+    "ice floes sea",
+    "stormy sea",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 5.73,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "It's big",
+    "data": {
+     "value": 1.6,
+     "label": "million square kilometers",
+     "note": "average depth ≈ 860 m",
+     "decimals": 1,
+     "prefix": "≈ ",
+     "km_label": "km"
+    },
+    "start": 54.687,
+    "end": 59.83
+   },
+   "pick": 153624,
+   "scene": "the_sea",
+   "n": 3,
+   "start": 54.1,
+   "end": 59.83
+  },
+  {
+   "id": "the_sea-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.73,
+   "source": "nasa:iss074e0312749",
+   "caption": "Sakhalin's frozen coast · ISS, February 2026",
+   "scene": "the_sea",
+   "n": 4,
+   "start": 59.83,
+   "end": 65.56,
+   "asset_id": "nasa-iss074e0312749"
+  },
+  {
+   "id": "the_sea-06",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 5.73,
+   "source": "commons:File:Freezing the waters of the Sea of Okhotsk. Magadan.jpg",
+   "caption": "the sea freezing near Magadan",
+   "scene": "the_sea",
+   "n": 5,
+   "start": 65.56,
+   "end": 71.29,
+   "asset_id": "commons-freezing-the-waters-of-the-sea-of-okhotsk-magadan"
+  },
+  {
+   "id": "the_sea-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.95,
+   "source": "commons:File:Sea Ice in Sea of Okhotsk (MODIS 2019-01-26).jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "It's the southernmost sea",
+    "data": {
+     "text": "frozen every winter",
+     "sub": "the southernmost sea in the Northern Hemisphere that does",
+     "km_label": "km"
+    },
+    "start": 71.869,
+    "end": 78.24
+   },
+   "scene": "the_sea",
+   "n": 6,
+   "start": 71.29,
+   "end": 78.24,
+   "asset_id": "commons-sea-ice-in-sea-of-okhotsk-modis-2019-01-26"
+  },
+  {
+   "id": "the_sea-08",
+   "type": "stock",
+   "query": "cold sea waves",
+   "queries": [
+    "sea ice aerial",
+    "drift ice",
+    "kamchatka coast",
+    "ice floes sea",
+    "stormy sea",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.93,
+   "pick": 238347,
+   "scene": "the_sea",
+   "n": 7,
+   "start": 78.24,
+   "end": 85.17
+  },
+  {
+   "id": "rich_sea-01",
+   "type": "stock",
+   "query": "fishing boat sea",
+   "queries": [
+    "seals ice",
+    "sea lions rocks",
+    "seabirds sea",
+    "cold ocean",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 5.44,
+   "pick": 26629,
+   "scene": "rich_sea",
+   "n": 0,
+   "start": 85.17,
+   "end": 90.61
+  },
+  {
+   "id": "rich_sea-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.44,
+   "source": "commons:File:Paralithodes camtschaticus, 1.jpg",
+   "caption": "red king crab",
+   "scene": "rich_sea",
+   "n": 1,
+   "start": 90.61,
+   "end": 96.05,
+   "asset_id": "commons-paralithodes-camtschaticus-1"
+  },
+  {
+   "id": "rich_sea-03",
+   "type": "stock",
+   "query": "sea lions rocks",
+   "queries": [
+    "fishing boat sea",
+    "seals ice",
+    "seabirds sea",
+    "cold ocean",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 5.44,
+   "pick": 211661,
+   "scene": "rich_sea",
+   "n": 2,
+   "start": 96.05,
+   "end": 101.49
+  },
+  {
+   "id": "rich_sea-04",
+   "type": "stock",
+   "query": "seabirds sea",
+   "queries": [
+    "fishing boat sea",
+    "seals ice",
+    "sea lions rocks",
+    "cold ocean",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 5.44,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "About twenty-two kinds",
+    "data": {
+     "value": 22,
+     "label": "kinds of marine mammals",
+     "note": "seals · sea lions · dolphins · whales",
+     "prefix": "≈ ",
+     "km_label": "km"
+    },
+    "start": 103.945,
+    "end": 106.93
+   },
+   "pick": 3344,
+   "scene": "rich_sea",
+   "n": 3,
+   "start": 101.49,
+   "end": 106.93
+  },
+  {
+   "id": "rich_sea-05",
+   "type": "stock",
+   "query": "cold ocean",
+   "queries": [
+    "fishing boat sea",
+    "seals ice",
+    "sea lions rocks",
+    "seabirds sea",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 4.5,
+   "pick": 3342,
+   "scene": "rich_sea",
+   "n": 4,
+   "start": 106.93,
+   "end": 111.43
+  },
+  {
+   "id": "the_ship-01",
+   "type": "stock",
+   "query": "research ship",
+   "queries": [
+    "ship sea fog",
+    "ship bow waves",
+    "sea fog",
+    "binoculars sea",
+    "open sea",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 5.69,
+   "pick": 3589,
+   "scene": "the_ship",
+   "n": 0,
+   "start": 111.43,
+   "end": 117.12
+  },
+  {
+   "id": "the_ship-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.69,
+   "source": "commons:File:L'alis profil.jpg",
+   "label": "example: a research ship",
+   "scene": "the_ship",
+   "n": 1,
+   "start": 117.12,
+   "end": 122.81,
+   "asset_id": "commons-l-alis-profil"
+  },
+  {
+   "id": "the_ship-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 7.02,
+   "source": "commons:File:ISS-39 Sea of Okhotsk.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "sailed on the research ship",
+    "data": {
+     "text": "Vladimir Safonov",
+     "sub": "TINRO research ship · 2026",
+     "km_label": "km"
+    },
+    "start": 123.403,
+    "end": 129.83
+   },
+   "scene": "the_ship",
+   "n": 2,
+   "start": 122.81,
+   "end": 129.83,
+   "asset_id": "commons-iss-39-sea-of-okhotsk"
+  },
+  {
+   "id": "the_ship-04",
+   "type": "stock",
+   "query": "sea fog",
+   "queries": [
+    "research ship",
+    "ship sea fog",
+    "ship bow waves",
+    "binoculars sea",
+    "open sea",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 7.02,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The ship follows planned survey lines",
+    "data": {
+     "text": "visual count",
+     "sub": "along planned survey lines",
+     "km_label": "km"
+    },
+    "start": 132.429,
+    "end": 136.85
+   },
+   "pick": 10876,
+   "scene": "the_ship",
+   "n": 3,
+   "start": 129.83,
+   "end": 136.85
+  },
+  {
+   "id": "the_ship-05",
+   "type": "stock",
+   "query": "binoculars sea",
+   "queries": [
+    "research ship",
+    "ship sea fog",
+    "ship bow waves",
+    "sea fog",
+    "open sea",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 7.02,
+   "pick": 213424,
+   "scene": "the_ship",
+   "n": 4,
+   "start": 136.85,
+   "end": 143.87
+  },
+  {
+   "id": "the_ship-06",
+   "type": "stock",
+   "query": "open sea",
+   "queries": [
+    "research ship",
+    "ship sea fog",
+    "ship bow waves",
+    "sea fog",
+    "binoculars sea",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 7.03,
+   "pick": 71122,
+   "scene": "the_ship",
+   "n": 5,
+   "start": 143.87,
+   "end": 150.9
+  },
+  {
+   "id": "the_count-01",
+   "type": "stock",
+   "query": "killer whales",
+   "queries": [
+    "dolphins jumping",
+    "sperm whale",
+    "humpback whale",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 3.15,
+   "pick": 391481,
+   "scene": "the_count",
+   "n": 0,
+   "start": 150.9,
+   "end": 154.05
+  },
+  {
+   "id": "the_count-02",
+   "type": "stock",
+   "query": "dolphins jumping",
+   "queries": [
+    "killer whales",
+    "sperm whale",
+    "humpback whale",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.45,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "five hundred and twenty-one",
+    "data": {
+     "value": 521,
+     "label": "marine mammals",
+     "note": "10 species",
+     "km_label": "km"
+    },
+    "start": 154.652,
+    "end": 160.5
+   },
+   "pick": 391483,
+   "scene": "the_count",
+   "n": 1,
+   "start": 154.05,
+   "end": 160.5
+  },
+  {
+   "id": "the_count-03",
+   "type": "stock",
+   "query": "sperm whale",
+   "queries": [
+    "killer whales",
+    "dolphins jumping",
+    "humpback whale",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.45,
+   "pick": 24902,
+   "scene": "the_count",
+   "n": 2,
+   "start": 160.5,
+   "end": 166.95
+  },
+  {
+   "id": "the_count-04",
+   "type": "stock",
+   "query": "humpback whale",
+   "queries": [
+    "killer whales",
+    "dolphins jumping",
+    "sperm whale",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.44,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "a hundred and thirty large whales",
+    "data": {
+     "value": 130,
+     "label": "large whales",
+     "km_label": "km"
+    },
+    "start": 167.427,
+    "end": 173.39
+   },
+   "pick": 33194,
+   "scene": "the_count",
+   "n": 3,
+   "start": 166.95,
+   "end": 173.39
+  },
+  {
+   "id": "porpoises-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.95,
+   "source": "commons:File:Phocoenoides dalli (Dall's porpoise).jpg",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Three hundred and twenty-six",
+    "data": {
+     "value": 326,
+     "label": "Dall's porpoises",
+     "km_label": "km"
+    },
+    "start": 173.438,
+    "end": 179.34
+   },
+   "scene": "porpoises",
+   "n": 0,
+   "start": 173.39,
+   "end": 179.34,
+   "asset_id": "commons-phocoenoides-dalli-dall-s-porpoise"
+  },
+  {
+   "id": "porpoises-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.95,
+   "source": "commons:File:Dall's porpoise Alaska 2009 124.jpg",
+   "caption": "Dall's porpoise",
+   "scene": "porpoises",
+   "n": 1,
+   "start": 179.34,
+   "end": 185.29,
+   "asset_id": "commons-dall-s-porpoise-alaska-2009-124"
+  },
+  {
+   "id": "porpoises-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.95,
+   "source": "commons:File:Dall's Porpoise (692ab6fa-1dd8-b71b-0b18-15b0cc71f6c6).jpg",
+   "caption": "Dall's porpoise",
+   "scene": "porpoises",
+   "n": 2,
+   "start": 185.29,
+   "end": 191.24,
+   "asset_id": "commons-dall-s-porpoise-692ab6fa-1dd8-b71b-0b18-15b0cc71f6c6"
+  },
+  {
+   "id": "porpoises-04",
+   "type": "stock",
+   "query": "porpoises",
+   "queries": [
+    "porpoise",
+    "dolphins sea",
+    "dolphin splash",
+    "dolphins swimming",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 5.95,
+   "pick": 28167,
+   "scene": "porpoises",
+   "n": 3,
+   "start": 191.24,
+   "end": 197.19
+  },
+  {
+   "id": "porpoises-05",
+   "type": "stock",
+   "query": "dolphins swimming",
+   "queries": [
+    "porpoise",
+    "dolphins sea",
+    "dolphin splash",
+    "porpoises",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 5.95,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "reaching about fifty-five",
+    "data": {
+     "value": 55,
+     "label": "km per hour",
+     "note": "in short bursts",
+     "prefix": "≈ ",
+     "km_label": "km"
+    },
+    "start": 198.165,
+    "end": 203.14
+   },
+   "pick": 277315,
+   "scene": "porpoises",
+   "n": 4,
+   "start": 197.19,
+   "end": 203.14
+  },
+  {
+   "id": "porpoises-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.96,
+   "source": "commons:File:Dalls porpoise marine mammal phocoenoides dalli.jpg",
+   "caption": "a Dall's porpoise at speed",
+   "scene": "porpoises",
+   "n": 5,
+   "start": 203.14,
+   "end": 209.1,
+   "asset_id": "commons-dalls-porpoise-marine-mammal-phocoenoides-dalli"
+  },
+  {
+   "id": "fin_whales-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.29,
+   "source": "commons:File:Finhval (1).jpg",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "one hundred and twelve fin whales",
+    "data": {
+     "value": 112,
+     "label": "fin whales",
+     "note": "a record for the Sea of Okhotsk",
+     "km_label": "km"
+    },
+    "start": 211.387,
+    "end": 214.39
+   },
+   "scene": "fin_whales",
+   "n": 0,
+   "start": 209.1,
+   "end": 214.39,
+   "asset_id": "commons-finhval-1"
+  },
+  {
+   "id": "fin_whales-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.18,
+   "source": "commons:File:Fin Whale (Balaenoptera physalus) breaking the surface.jpg",
+   "caption": "fin whale",
+   "scene": "fin_whales",
+   "n": 1,
+   "start": 214.39,
+   "end": 219.57,
+   "asset_id": "commons-fin-whale-balaenoptera-physalus-breaking-the-surface"
+  },
+  {
+   "id": "fin_whales-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.18,
+   "source": "commons:File:Fin whale barentsburg.jpg",
+   "caption": "fin whale",
+   "scene": "fin_whales",
+   "n": 2,
+   "start": 219.57,
+   "end": 224.75,
+   "asset_id": "commons-fin-whale-barentsburg"
+  },
+  {
+   "id": "fin_whales-04",
+   "type": "stock",
+   "query": "whale surface",
+   "queries": [
+    "fin whale",
+    "whale blow",
+    "whale swimming",
+    "whale back",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.63,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "It can grow to about twenty-five",
+    "data": {
+     "value": 25,
+     "label": "meters long",
+     "note": "up to 80 tons",
+     "prefix": "≈ ",
+     "km_label": "km"
+    },
+    "start": 225.352,
+    "end": 231.38
+   },
+   "pick": 129169,
+   "scene": "fin_whales",
+   "n": 3,
+   "start": 224.75,
+   "end": 231.38
+  },
+  {
+   "id": "fin_whales-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.63,
+   "source": "commons:File:A fin whale (Balaenoptera physalus) in St. Lawrence River, North America.jpg",
+   "caption": "fin whale",
+   "scene": "fin_whales",
+   "n": 4,
+   "start": 231.38,
+   "end": 238.01,
+   "asset_id": "commons-a-fin-whale-balaenoptera-physalus-in-st-lawrence-river-north"
+  },
+  {
+   "id": "fin_whales-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.63,
+   "source": "commons:File:Fin whale chevrons.jpg",
+   "caption": "fin whale",
+   "scene": "fin_whales",
+   "n": 5,
+   "start": 238.01,
+   "end": 244.64,
+   "asset_id": "commons-fin-whale-chevrons"
+  },
+  {
+   "id": "fin_whales-07",
+   "type": "stock",
+   "query": "whale blow",
+   "queries": [
+    "fin whale",
+    "whale swimming",
+    "whale surface",
+    "whale back",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.62,
+   "pick": 254469,
+   "scene": "fin_whales",
+   "n": 6,
+   "start": 244.64,
+   "end": 251.26
+  },
+  {
+   "id": "right_whales-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.14,
+   "source": "commons:File:Anim1122 - Flickr - NOAA Photo Library.jpg",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Six North Pacific right whales",
+    "data": {
+     "value": 6,
+     "label": "North Pacific right whales",
+     "km_label": "km"
+    },
+    "start": 253.385,
+    "end": 257.4
+   },
+   "scene": "right_whales",
+   "n": 0,
+   "start": 251.26,
+   "end": 257.4,
+   "asset_id": "commons-anim1122-flickr-noaa-photo-library"
+  },
+  {
+   "id": "right_whales-02",
+   "type": "stock",
+   "query": "whale back surface",
+   "queries": [
+    "whale ocean",
+    "whale tail",
+    "plankton",
+    "whale swimming",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.14,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "probably fewer than five hundred",
+    "data": {
+     "value": "500",
+     "label": "in the whole world",
+     "note": "probably fewer than",
+     "prefix": "< ",
+     "km_label": "km"
+    },
+    "start": 259.835,
+    "end": 263.54
+   },
+   "pick": 102496,
+   "scene": "right_whales",
+   "n": 1,
+   "start": 257.4,
+   "end": 263.54
+  },
+  {
+   "id": "right_whales-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.14,
+   "source": "commons:File:North Pacific Right Whale, Niijima, March 2, 2011 by Aramusha A.jpg",
+   "caption": "North Pacific right whale · Japan, 2011",
+   "scene": "right_whales",
+   "n": 2,
+   "start": 263.54,
+   "end": 269.68,
+   "asset_id": "commons-north-pacific-right-whale-niijima-march-2-2011-by-aramusha-a"
+  },
+  {
+   "id": "right_whales-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.14,
+   "source": "commons:File:North Pacific Right Whale, Niijima, March 2, 2011 by Aramusha C.jpg",
+   "caption": "North Pacific right whale",
+   "scene": "right_whales",
+   "n": 3,
+   "start": 269.68,
+   "end": 275.82,
+   "asset_id": "commons-north-pacific-right-whale-niijima-march-2-2011-by-aramusha-c"
+  },
+  {
+   "id": "right_whales-05",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 6.14,
+   "source": "commons:File:Anim1122 - Flickr - NOAA Photo Library.jpg",
+   "caption": "right whale: no fin on the back",
+   "scene": "right_whales",
+   "n": 4,
+   "start": 275.82,
+   "end": 281.96,
+   "asset_id": "commons-anim1122-flickr-noaa-photo-library"
+  },
+  {
+   "id": "right_whales-06",
+   "type": "stock",
+   "query": "whale ocean",
+   "queries": [
+    "whale back surface",
+    "whale tail",
+    "plankton",
+    "whale swimming",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.14,
+   "pick": 154325,
+   "scene": "right_whales",
+   "n": 5,
+   "start": 281.96,
+   "end": 288.1
+  },
+  {
+   "id": "right_whales-07",
+   "type": "stock",
+   "query": "whale back surface",
+   "queries": [
+    "whale ocean",
+    "whale tail",
+    "plankton",
+    "whale swimming",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.16,
+   "pick": 85211,
+   "scene": "right_whales",
+   "n": 6,
+   "start": 288.1,
+   "end": 294.26
+  },
+  {
+   "id": "gray_whales-01",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 6.6,
+   "source": "commons:File:Gray Whale Spyhopping courtesy of Marc Webber USFWS.jpg",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Seven gray whales",
+    "data": {
+     "value": 7,
+     "label": "gray whales",
+     "note": "first in 12 years of observations here",
+     "km_label": "km"
+    },
+    "start": 296.498,
+    "end": 300.86
+   },
+   "scene": "gray_whales",
+   "n": 0,
+   "start": 294.26,
+   "end": 300.86,
+   "asset_id": "commons-gray-whale-spyhopping-courtesy-of-marc-webber-usfws"
+  },
+  {
+   "id": "gray_whales-02",
+   "type": "video",
+   "source": "veo:deck_gray_whales",
+   "dur": 6.6,
+   "veo": {
+    "prompt": "View from the deck of a research ship on a cold grey northern sea in autumn fog: in the middle distance two gray whales surface slowly, mottled grey backs with low humps and no dorsal fins, soft heart-shaped blows drifting in the mist, gentle swell, overcast light, no people, no text, no logos, documentary style",
+    "seconds": 7
+   },
+   "scene": "gray_whales",
+   "n": 1,
+   "start": 300.86,
+   "end": 307.46,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "gray_whales-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.6,
+   "source": "commons:File:Eschrichtius robustus with calf ALM 1702 p1.jpg",
+   "caption": "gray whales: a low hump, no dorsal fin",
+   "scene": "gray_whales",
+   "n": 2,
+   "start": 307.46,
+   "end": 314.06,
+   "asset_id": "commons-eschrichtius-robustus-with-calf-alm-1702-p1"
+  },
+  {
+   "id": "gray_whales-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.6,
+   "source": "commons:File:Eschrichtius robustus 01.jpg",
+   "caption": "gray whale",
+   "scene": "gray_whales",
+   "n": 3,
+   "start": 314.06,
+   "end": 320.66,
+   "asset_id": "commons-eschrichtius-robustus-01"
+  },
+  {
+   "id": "gray_whales-05",
+   "type": "stock",
+   "query": "gray whale",
+   "queries": [
+    "grey whale",
+    "whale spyhop",
+    "whale blow",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.6,
+   "pick": 244188,
+   "scene": "gray_whales",
+   "n": 4,
+   "start": 320.66,
+   "end": 327.26
+  },
+  {
+   "id": "gray_whales-06",
+   "type": "stock",
+   "query": "grey whale",
+   "queries": [
+    "gray whale",
+    "whale spyhop",
+    "whale blow",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.62,
+   "pick": 106015,
+   "scene": "gray_whales",
+   "n": 5,
+   "start": 327.26,
+   "end": 333.88
+  },
+  {
+   "id": "lost_and_found-01",
+   "type": "external-image",
+   "motion": "none",
+   "dur": 6.23,
+   "source": "commons:File:Cetacea range map Gray Whale.png",
+   "caption": "gray whale range · the western population lives off Asia",
+   "scene": "lost_and_found",
+   "n": 0,
+   "start": 333.88,
+   "end": 340.11,
+   "asset_id": "commons-cetacea-range-map-gray-whale"
+  },
+  {
+   "id": "lost_and_found-02",
+   "type": "stock",
+   "query": "sakhalin",
+   "queries": [
+    "gray whale",
+    "whale tail",
+    "cold sea coast",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.23,
+   "pick": 119974,
+   "scene": "lost_and_found",
+   "n": 1,
+   "start": 340.11,
+   "end": 346.34
+  },
+  {
+   "id": "lost_and_found-03",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.23,
+   "source": "nasa:iss074e0312749",
+   "caption": "Sakhalin's coast · ISS",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "in the nineteen nineties",
+    "data": {
+     "text": "the 1990s",
+     "sub": "found again off Sakhalin",
+     "km_label": "km"
+    },
+    "start": 347.829,
+    "end": 352.57
+   },
+   "scene": "lost_and_found",
+   "n": 2,
+   "start": 346.34,
+   "end": 352.57,
+   "asset_id": "nasa-iss074e0312749"
+  },
+  {
+   "id": "lost_and_found-04",
+   "type": "stock",
+   "query": "cold sea coast",
+   "queries": [
+    "gray whale",
+    "sakhalin",
+    "whale tail",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.23,
+   "pick": 120748,
+   "scene": "lost_and_found",
+   "n": 3,
+   "start": 352.57,
+   "end": 358.8
+  },
+  {
+   "id": "lost_and_found-05",
+   "type": "stock",
+   "query": "gray whale",
+   "queries": [
+    "sakhalin",
+    "whale tail",
+    "cold sea coast",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 7.45,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "two hundred and twenty to two hundred and seventy",
+    "data": {
+     "value": [
+      220,
+      270
+     ],
+     "label": "gray whales",
+     "note": "off Sakhalin · estimate for 2020",
+     "km_label": "km"
+    },
+    "start": 359.382,
+    "end": 366.25
+   },
+   "pick": 119975,
+   "scene": "lost_and_found",
+   "n": 4,
+   "start": 358.8,
+   "end": 366.25
+  },
+  {
+   "id": "long_trip-01",
+   "type": "stock",
+   "query": "whale open ocean",
+   "queries": [
+    "gray whale",
+    "ocean horizon",
+    "whale migration",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.66,
+   "pick": 98094,
+   "scene": "long_trip",
+   "n": 0,
+   "start": 366.25,
+   "end": 372.91
+  },
+  {
+   "id": "long_trip-02",
+   "type": "video",
+   "source": "veo:varvara_ocean",
+   "dur": 6.66,
+   "veo": {
+    "prompt": "A single gray whale swimming alone near the surface of the open Pacific Ocean far from any land, slow wide aerial view from high above, long calm swell, the whale's mottled grey back and slow fluke strokes, late afternoon light, endless ocean to the horizon, no boats, no people, no text, no logos",
+    "seconds": 7
+   },
+   "scene": "long_trip",
+   "n": 1,
+   "start": 372.91,
+   "end": 379.57,
+   "label": "RECONSTRUCTION"
+  },
+  {
+   "id": "long_trip-03",
+   "type": "stock",
+   "query": "ocean horizon",
+   "queries": [
+    "whale open ocean",
+    "gray whale",
+    "whale migration",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.66,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "More than twenty-two thousand",
+    "data": {
+     "value": "22,511",
+     "label": "kilometers",
+     "note": "Sakhalin → Mexico → Sakhalin · 172 days",
+     "km_label": "km"
+    },
+    "start": 380.361,
+    "end": 386.23
+   },
+   "pick": 365684,
+   "scene": "long_trip",
+   "n": 2,
+   "start": 379.57,
+   "end": 386.23
+  },
+  {
+   "id": "long_trip-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.66,
+   "source": "nasa:sts083-749-084",
+   "caption": "Laguna Ojo de Liebre, Mexico — a gray whale lagoon · from space",
+   "scene": "long_trip",
+   "n": 3,
+   "start": 386.23,
+   "end": 392.89,
+   "asset_id": "nasa-sts083-749-084"
+  },
+  {
+   "id": "long_trip-05",
+   "type": "stock",
+   "query": "whale open ocean",
+   "queries": [
+    "gray whale",
+    "ocean horizon",
+    "whale migration",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.66,
+   "pick": 286278,
+   "scene": "long_trip",
+   "n": 4,
+   "start": 392.89,
+   "end": 399.55
+  },
+  {
+   "id": "why_here-01",
+   "type": "stock",
+   "query": "sea fog",
+   "queries": [
+    "whale blow",
+    "waves",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.55,
+   "pick": 2179,
+   "scene": "why_here",
+   "n": 0,
+   "start": 399.55,
+   "end": 406.1
+  },
+  {
+   "id": "why_here-02",
+   "type": "stock",
+   "query": "whale blow",
+   "queries": [
+    "sea fog",
+    "waves",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.55,
+   "pick": 192066,
+   "scene": "why_here",
+   "n": 1,
+   "start": 406.1,
+   "end": 412.65
+  },
+  {
+   "id": "why_here-03",
+   "type": "stock",
+   "query": "waves",
+   "queries": [
+    "sea fog",
+    "whale blow",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.54,
+   "pick": 2958,
+   "scene": "why_here",
+   "n": 2,
+   "start": 412.65,
+   "end": 419.19
+  },
+  {
+   "id": "the_catalog-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.5,
+   "source": "commons:File:Eschrichtius robustus ALM 1702 p2.jpg",
+   "caption": "a gray whale's tail",
+   "scene": "the_catalog",
+   "n": 0,
+   "start": 419.19,
+   "end": 422.69,
+   "asset_id": "commons-eschrichtius-robustus-alm-1702-p2"
+  },
+  {
+   "id": "the_catalog-02",
+   "type": "stock",
+   "query": "whale fluke",
+   "queries": [
+    "whale tail",
+    "whale scars",
+    "humpback tail",
+    "whale diving",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 5.89,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Fifteen animals",
+    "data": {
+     "value": 15,
+     "label": "whales identified",
+     "note": "by tail shape, scars and spots",
+     "km_label": "km"
+    },
+    "start": 423.286,
+    "end": 428.58
+   },
+   "pick": 329384,
+   "scene": "the_catalog",
+   "n": 1,
+   "start": 422.69,
+   "end": 428.58
+  },
+  {
+   "id": "the_catalog-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.89,
+   "source": "commons:File:Humpback whale (Megaptera novaeangliae) Eyjafjordur fluke 2 of 23.jpg",
+   "label": "example: a humpback whale's tail",
+   "scene": "the_catalog",
+   "n": 2,
+   "start": 428.58,
+   "end": 434.47,
+   "asset_id": "commons-humpback-whale-megaptera-novaeangliae-eyjafjordur-fluke-2-of"
+  },
+  {
+   "id": "the_catalog-04",
+   "type": "stock",
+   "query": "humpback tail",
+   "queries": [
+    "whale tail",
+    "whale fluke",
+    "whale scars",
+    "whale diving",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.71,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "a hundred and twenty-seven",
+    "data": {
+     "value": 127,
+     "label": "whales in the catalog",
+     "km_label": "km"
+    },
+    "start": 435.059,
+    "end": 441.18
+   },
+   "pick": 238346,
+   "scene": "the_catalog",
+   "n": 3,
+   "start": 434.47,
+   "end": 441.18
+  },
+  {
+   "id": "the_catalog-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.71,
+   "source": "commons:File:Humpback whale (Megaptera novaeangliae) Eyjafjordur fluke 14 of 23.jpg",
+   "label": "example: a humpback whale's tail",
+   "scene": "the_catalog",
+   "n": 4,
+   "start": 441.18,
+   "end": 447.89,
+   "asset_id": "commons-humpback-whale-megaptera-novaeangliae-eyjafjordur-fluke-14-o"
+  },
+  {
+   "id": "the_catalog-06",
+   "type": "stock",
+   "query": "whale tail",
+   "queries": [
+    "whale fluke",
+    "whale scars",
+    "humpback tail",
+    "whale diving",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.71,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "International Whaling Commission",
+    "data": {
+     "text": "2028",
+     "sub": "results to the IWC Scientific Committee",
+     "km_label": "km"
+    },
+    "start": 449.38,
+    "end": 454.6
+   },
+   "pick": 217053,
+   "scene": "the_catalog",
+   "n": 5,
+   "start": 447.89,
+   "end": 454.6
+  },
+  {
+   "id": "the_catalog-07",
+   "type": "stock",
+   "query": "whale fluke",
+   "queries": [
+    "whale tail",
+    "whale scars",
+    "humpback tail",
+    "whale diving",
+    "whale",
+    "ocean waves",
+    "cold sea"
+   ],
+   "dur": 6.69,
+   "pick": 191159,
+   "scene": "the_catalog",
+   "n": 6,
+   "start": 454.6,
+   "end": 461.29
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "whale sunset",
+   "queries": [
+    "whale tail sunset",
+    "ocean sunset",
+    "whales",
+    "sea ice sunset",
+    "ocean waves",
+    "whale",
+    "cold sea"
+   ],
+   "dur": 6.61,
+   "pick": 46131,
+   "scene": "finale",
+   "n": 0,
+   "start": 461.29,
+   "end": 467.9
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "whale tail sunset",
+   "queries": [
+    "whale sunset",
+    "ocean sunset",
+    "whales",
+    "sea ice sunset",
+    "ocean waves",
+    "whale",
+    "cold sea"
+   ],
+   "dur": 6.61,
+   "pick": 306155,
+   "scene": "finale",
+   "n": 1,
+   "start": 467.9,
+   "end": 474.51
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "ocean sunset",
+   "queries": [
+    "whale sunset",
+    "whale tail sunset",
+    "whales",
+    "sea ice sunset",
+    "ocean waves",
+    "whale",
+    "cold sea"
+   ],
+   "dur": 6.61,
+   "pick": 53121,
+   "scene": "finale",
+   "n": 2,
+   "start": 474.51,
+   "end": 481.12
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "whales",
+   "queries": [
+    "whale sunset",
+    "whale tail sunset",
+    "ocean sunset",
+    "sea ice sunset",
+    "ocean waves",
+    "whale",
+    "cold sea"
+   ],
+   "dur": 6.61,
+   "pick": 54081,
+   "scene": "finale",
+   "n": 3,
+   "start": 481.12,
+   "end": 487.73
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "sea ice sunset",
+   "queries": [
+    "whale sunset",
+    "whale tail sunset",
+    "ocean sunset",
+    "whales",
+    "ocean waves",
+    "whale",
+    "cold sea"
+   ],
+   "dur": 6.61,
+   "pick": 264940,
+   "scene": "finale",
+   "n": 4,
+   "start": 487.73,
+   "end": 494.34
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "ocean waves",
+   "queries": [
+    "whale sunset",
+    "whale tail sunset",
+    "ocean sunset",
+    "whales",
+    "sea ice sunset",
+    "whale",
+    "cold sea"
+   ],
+   "dur": 6.61,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Do you think the whales",
+    "data": {
+     "text": "Sea of Okhotsk",
+     "sub": "2026",
+     "km_label": "km"
+    },
+    "start": 496.581,
+    "end": 500.95
+   },
+   "pick": 8011,
+   "scene": "finale",
+   "n": 5,
+   "start": 494.34,
+   "end": 500.95
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "whale sunset",
+   "queries": [
+    "whale tail sunset",
+    "ocean sunset",
+    "whales",
+    "sea ice sunset",
+    "ocean waves",
+    "whale",
+    "cold sea"
+   ],
+   "dur": 6.61,
+   "pick": 23009,
+   "scene": "finale",
+   "n": 6,
+   "start": 500.95,
+   "end": 507.56
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "whale tail sunset",
+   "queries": [
+    "whale sunset",
+    "ocean sunset",
+    "whales",
+    "sea ice sunset",
+    "ocean waves",
+    "whale",
+    "cold sea"
+   ],
+   "dur": 6.58,
+   "pick": 41750,
+   "scene": "finale",
+   "n": 7,
+   "start": 507.56,
+   "end": 514.14
+  }
+ ],
+ "assets": {}
+}
