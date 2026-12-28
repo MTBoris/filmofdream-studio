@@ -129,7 +129,7 @@
   "of",
   "kamchatka",
   "the",
-  "korean",
+  "kuril",
   "islands",
   "the",
   "japanese",
@@ -521,7 +521,7 @@
   "reaching",
   "about",
   "55",
-  "kilometers",
+  "km",
   "per",
   "hour",
   "in",
@@ -557,7 +557,7 @@
   "whales",
   "according",
   "to",
-  "tinro",
+  "tinrow",
   "that",
   "s",
   "a",
@@ -968,7 +968,7 @@
   "whale",
   "they",
   "called",
-  "vervura",
+  "vervara",
   "she",
   "swam",
   "from",
@@ -1093,9 +1093,8 @@
   "team",
   "also",
   "photographed",
-  "the",
   "whales",
-  "fifteen",
+  "15",
   "animals",
   "were",
   "photographed",
@@ -1162,7 +1161,6 @@
   "the",
   "scientific",
   "committee",
-  "of",
   "the",
   "international",
   "whaling",
@@ -1356,17 +1354,6 @@
    "minor": false
   },
   {
-   "t": 47.1,
-   "op": "replace",
-   "expected": "Kuril",
-   "heard": "korean",
-   "line": "It's surrounded by the Russian peninsula of Kamchatka, the Kuril Islands, the Japanese island of Hokkaido, the island of Sakhalin, and the coast of eastern Siberia.",
-   "flags": [
-    "name"
-   ],
-   "minor": false
-  },
-  {
    "t": 55.6,
    "op": "delete",
    "expected": "one point six",
@@ -1508,10 +1495,10 @@
    "minor": false
   },
   {
-   "t": 198.5,
-   "op": "delete",
-   "expected": "fifty-five fifty-five",
-   "heard": "",
+   "t": 199.5,
+   "op": "replace",
+   "expected": "fifty-five fifty-five kilometers",
+   "heard": "km",
    "line": "But it's fast. It's considered the fastest swimmer of all the small whales and dolphins, reaching about fifty-five kilometers per hour in short bursts.",
    "flags": [],
    "minor": false
@@ -1523,6 +1510,17 @@
    "heard": "",
    "line": "Now, the giants. The team counted one hundred and twelve fin whales.",
    "flags": [],
+   "minor": false
+  },
+  {
+   "t": 214.8,
+   "op": "replace",
+   "expected": "TINRO",
+   "heard": "tinrow",
+   "line": "According to TINRO, that's a record for the Sea of Okhotsk, in the whole history of observations.",
+   "flags": [
+    "name"
+   ],
    "minor": false
   },
   {
@@ -1643,7 +1641,7 @@
    "minor": false
   },
   {
-   "t": 368.1,
+   "t": 367.6,
    "op": "delete",
    "expected": "twenty eleven",
    "heard": "",
@@ -1655,7 +1653,7 @@
    "t": 373.6,
    "op": "replace",
    "expected": "Varvara",
-   "heard": "vervura",
+   "heard": "vervara",
    "line": "And these whales can travel. In twenty eleven, scientists put a satellite tag on a female gray whale they called Varvara.",
    "flags": [
     "name"
@@ -1672,11 +1670,29 @@
    "minor": false
   },
   {
-   "t": 382.5,
+   "t": 382.8,
    "op": "delete",
    "expected": "a hundred and seventy-two seventy-two",
    "heard": "",
    "line": "She swam from Sakhalin all the way across the Pacific to Mexico, and back. More than twenty-two thousand kilometers, in a hundred and seventy-two days.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 421.1,
+   "op": "delete",
+   "expected": "the",
+   "heard": "",
+   "line": "To learn more, the team also photographed the whales.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 421.6,
+   "op": "delete",
+   "expected": "Fifteen",
+   "heard": "",
+   "line": "Fifteen animals were photographed well enough to be identified as individuals: by the shape of the tail, by scars, and by spots on the skin.",
    "flags": [],
    "minor": false
   },
@@ -1686,6 +1702,15 @@
    "expected": "a hundred and twenty-seven twenty-seven",
    "heard": "",
    "line": "The laboratory's catalog now holds a hundred and twenty-seven whales known by sight.",
+   "flags": [],
+   "minor": false
+  },
+  {
+   "t": 448.6,
+   "op": "delete",
+   "expected": "of",
+   "heard": "",
+   "line": "The results will go to the scientific committee of the International Whaling Commission in twenty twenty-eight, and into scientific journals. They will also help judge the health of the sea, and set fishing limits in Russia's Far Eastern waters.",
    "flags": [],
    "minor": false
   },
@@ -1708,7 +1733,7 @@
    "minor": false
   },
   {
-   "t": 475.6,
+   "t": 475.5,
    "op": "delete",
    "expected": "hundred and twelve",
    "heard": "",

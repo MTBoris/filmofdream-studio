@@ -1,6 +1,6 @@
 # ASR check: what the recogniser heard vs narration.txt
 
-Audio `out/narration.wav`, faster-whisper `medium`, en. 1391 words compared (numbers and punctuation ignored); **40 differences** to listen to, 5 of them in names / stress-marked words / homographs.
+Audio `out/narration.wav`, faster-whisper `medium`, en. 1391 words compared (numbers and punctuation ignored); **43 differences** to listen to, 5 of them in names / stress-marked words / homographs.
 
 Recognition shows wrong words and mangled names, **not stress**: рóга / рогá look the same in text. A difference is a place to LISTEN to, not always an error (Whisper also mishears).
 
@@ -8,11 +8,11 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 
 | time | expected | heard | flags | sentence |
 |---|---|---|---|---|
-| 0:47 | Kuril | korean | name | It's surrounded by the Russian peninsula of Kamchatka, the Kuril Islands, the Japanese … |
 | 2:05 | Safonov | safanov | name | In the third quarter of twenty twenty-six, a team from TINRO, the Pacific branch of Rus… |
 | 2:55 | Dall | dahl | name | Three hundred and twenty-six of them were Dall's porpoises. |
 | 2:57 | Dall | dahl | name | A Dall's porpoise is only about two meters long. It's black, with a big white patch on … |
-| 6:13 | Varvara | vervura | name | And these whales can travel. In twenty eleven, scientists put a satellite tag on a fema… |
+| 3:34 | TINRO | tinrow | name | According to TINRO, that's a record for the Sea of Okhotsk, in the whole history of obs… |
+| 6:13 | Varvara | vervara | name | And these whales can travel. In twenty eleven, scientists put a satellite tag on a fema… |
 
 ## Other differences
 
@@ -31,7 +31,7 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 2:47 | a hundred and thirty | — |  | Among them were a hundred and thirty large whales. But the most common animal by far wa… |
 | 2:51 | Three hundred and twenty-six twenty-six | — |  | Three hundred and twenty-six of them were Dall's porpoises. |
 | 2:58 | two | — |  | A Dall's porpoise is only about two meters long. It's black, with a big white patch on … |
-| 3:18 | fifty-five fifty-five | — |  | But it's fast. It's considered the fastest swimmer of all the small whales and dolphins… |
+| 3:19 | fifty-five fifty-five kilometers | km |  | But it's fast. It's considered the fastest swimmer of all the small whales and dolphins… |
 | 3:31 | one hundred and twelve | — |  | Now, the giants. The team counted one hundred and twelve fin whales. |
 | 3:46 | twenty-five twenty-five | — |  | The fin whale is the second-largest whale on Earth, after the blue whale. It can grow t… |
 | 3:48 | eighty | — |  | The fin whale is the second-largest whale on Earth, after the blue whale. It can grow t… |
@@ -46,10 +46,13 @@ Recognition shows wrong words and mangled names, **not stress**: рóга / ро
 | 5:58 | two hundred and twenty | — |  | Since then, scientists have watched them every summer. By twenty twenty, there were an … |
 | 6:00 | two hundred and seventy | — |  | Since then, scientists have watched them every summer. By twenty twenty, there were an … |
 | 6:04 | two thousands | — |  | Since then, scientists have watched them every summer. By twenty twenty, there were an … |
-| 6:08 | twenty eleven | — |  | And these whales can travel. In twenty eleven, scientists put a satellite tag on a fema… |
+| 6:07 | twenty eleven | — |  | And these whales can travel. In twenty eleven, scientists put a satellite tag on a fema… |
 | 6:20 | twenty-two twenty-two thousand | — |  | She swam from Sakhalin all the way across the Pacific to Mexico, and back. More than tw… |
 | 6:22 | a hundred and seventy-two seventy-two | — |  | She swam from Sakhalin all the way across the Pacific to Mexico, and back. More than tw… |
+| 7:01 | the | — |  | To learn more, the team also photographed the whales. |
+| 7:01 | Fifteen | — |  | Fifteen animals were photographed well enough to be identified as individuals: by the s… |
 | 7:14 | a hundred and twenty-seven twenty-seven | — |  | The laboratory's catalog now holds a hundred and twenty-seven whales known by sight. |
+| 7:28 | of | — |  | The results will go to the scientific committee of the International Whaling Commission… |
 | 7:31 | twenty twenty-eight twenty-eight | — |  | The results will go to the scientific committee of the International Whaling Commission… |
 | 7:51 | twelve | — |  | So, which whales came back? Seven gray whales, from one of the smallest whale populatio… |
 | 7:55 | hundred and twelve | — |  | So, which whales came back? Seven gray whales, from one of the smallest whale populatio… |
