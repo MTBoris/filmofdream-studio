@@ -70,7 +70,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 5.92
+     "dur": 5.92,
+     "pick": "pix:147535"
     },
     {
      "id": "hook_question-03",
@@ -83,7 +84,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:387962"
     }
    ]
   },
@@ -160,7 +162,8 @@
        ],
        "note": "positions approximate"
       }
-     }
+     },
+     "pick": "pix:329383"
     },
     {
      "id": "the_sea-03",
@@ -195,7 +198,8 @@
        "decimals": 1,
        "prefix": "≈ "
       }
-     }
+     },
+     "pick": "pix:153624"
     },
     {
      "id": "the_sea-05",
@@ -230,11 +234,20 @@
     },
     {
      "id": "the_sea-08",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "cold sea waves",
+     "queries": [
+      "sea ice aerial",
+      "drift ice",
+      "kamchatka coast",
+      "ice floes sea",
+      "stormy sea",
+      "whale",
+      "ocean waves",
+      "cold sea"
+     ],
      "dur": "rest",
-     "source": "commons:File:Swirling Sea Ice in the Sea of Okhotsk (MODIS).jpg",
-     "caption": "sea ice in the Sea of Okhotsk · satellite"
+     "pick": "pix:238347"
     }
    ]
   },
@@ -255,7 +268,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 5.44
+     "dur": 5.44,
+     "pick": "pix:26629"
     },
     {
      "id": "rich_sea-02",
@@ -278,7 +292,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 5.44
+     "dur": 5.44,
+     "pick": "pix:211661"
     },
     {
      "id": "rich_sea-04",
@@ -303,7 +318,8 @@
        "note": "seals · sea lions · dolphins · whales",
        "prefix": "≈ "
       }
-     }
+     },
+     "pick": "pix:3344"
     },
     {
      "id": "rich_sea-05",
@@ -318,7 +334,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:3342"
     }
    ]
   },
@@ -340,7 +357,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 5.69
+     "dur": 5.69,
+     "pick": "pix:3589"
     },
     {
      "id": "the_ship-02",
@@ -352,19 +370,10 @@
     },
     {
      "id": "the_ship-03",
-     "type": "stock",
-     "query": "ship bow waves",
-     "queries": [
-      "research ship",
-      "ship sea fog",
-      "sea fog",
-      "binoculars sea",
-      "open sea",
-      "whale",
-      "ocean waves",
-      "cold sea"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 7.02,
+     "source": "commons:File:ISS-39 Sea of Okhotsk.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "sailed on the research ship",
@@ -396,7 +405,8 @@
        "text": "visual count",
        "sub": "along planned survey lines"
       }
-     }
+     },
+     "pick": "pix:10876"
     },
     {
      "id": "the_ship-05",
@@ -412,7 +422,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 7.02
+     "dur": 7.02,
+     "pick": "pix:213424"
     },
     {
      "id": "the_ship-06",
@@ -428,7 +439,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:71122"
     }
    ]
   },
@@ -448,7 +460,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 3.15
+     "dur": 3.15,
+     "pick": "pix:391481"
     },
     {
      "id": "the_count-02",
@@ -471,7 +484,8 @@
        "label": "marine mammals",
        "note": "10 species"
       }
-     }
+     },
+     "pick": "pix:391483"
     },
     {
      "id": "the_count-03",
@@ -485,7 +499,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 6.45
+     "dur": 6.45,
+     "pick": "pix:24902"
     },
     {
      "id": "the_count-04",
@@ -507,7 +522,8 @@
        "value": 130,
        "label": "large whales"
       }
-     }
+     },
+     "pick": "pix:33194"
     }
    ]
   },
@@ -559,7 +575,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 5.95
+     "dur": 5.95,
+     "pick": "pix:28167"
     },
     {
      "id": "porpoises-05",
@@ -584,7 +601,8 @@
        "note": "in short bursts",
        "prefix": "≈ "
       }
-     }
+     },
+     "pick": "pix:277315"
     },
     {
      "id": "porpoises-06",
@@ -655,7 +673,8 @@
        "note": "up to 80 tons",
        "prefix": "≈ "
       }
-     }
+     },
+     "pick": "pix:129169"
     },
     {
      "id": "fin_whales-05",
@@ -686,7 +705,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:254469"
     }
    ]
   },
@@ -732,7 +752,8 @@
        "note": "probably fewer than",
        "prefix": "< "
       }
-     }
+     },
+     "pick": "pix:102496"
     },
     {
      "id": "right_whales-03",
@@ -771,7 +792,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 6.14
+     "dur": 6.14,
+     "pick": "pix:154325"
     },
     {
      "id": "right_whales-07",
@@ -786,7 +808,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:85211"
     }
    ]
   },
@@ -797,9 +820,9 @@
     {
      "id": "gray_whales-01",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pull-out",
      "dur": 6.6,
-     "source": "commons:File:Gray whale.jpg",
+     "source": "commons:File:Gray Whale Spyhopping courtesy of Marc Webber USFWS.jpg",
      "overlay": {
       "template": "ocean-fact",
       "cue": "Seven gray whales",
@@ -848,7 +871,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 6.6
+     "dur": 6.6,
+     "pick": "pix:244188"
     },
     {
      "id": "gray_whales-06",
@@ -862,7 +886,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:106015"
     }
    ]
   },
@@ -890,15 +915,16 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 6.23
+     "dur": 6.23,
+     "pick": "pix:119974"
     },
     {
      "id": "lost_and_found-03",
      "type": "external-image",
-     "motion": "push-in",
+     "motion": "pan-left",
      "dur": 6.23,
-     "source": "nasa:iss059e036722",
-     "caption": "near Sakhalin · ISS",
+     "source": "nasa:iss074e0312749",
+     "caption": "Sakhalin's coast · ISS",
      "overlay": {
       "template": "lower-third",
       "cue": "in the nineteen nineties",
@@ -920,7 +946,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 6.23
+     "dur": 6.23,
+     "pick": "pix:120748"
     },
     {
      "id": "lost_and_found-05",
@@ -946,7 +973,8 @@
        "label": "gray whales",
        "note": "off Sakhalin · estimate for 2020"
       }
-     }
+     },
+     "pick": "pix:119975"
     }
    ]
   },
@@ -966,7 +994,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 6.66
+     "dur": 6.66,
+     "pick": "pix:98094"
     },
     {
      "id": "long_trip-02",
@@ -999,7 +1028,8 @@
        "label": "kilometers",
        "note": "Sakhalin → Mexico → Sakhalin · 172 days"
       }
-     }
+     },
+     "pick": "pix:365684"
     },
     {
      "id": "long_trip-04",
@@ -1021,7 +1051,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:286278"
     }
    ]
   },
@@ -1040,7 +1071,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 6.55
+     "dur": 6.55,
+     "pick": "pix:2179"
     },
     {
      "id": "why_here-02",
@@ -1053,7 +1085,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": 6.55
+     "dur": 6.55,
+     "pick": "pix:192066"
     },
     {
      "id": "why_here-03",
@@ -1066,7 +1099,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:2958"
     }
    ]
   },
@@ -1104,7 +1138,8 @@
        "label": "whales identified",
        "note": "by tail shape, scars and spots"
       }
-     }
+     },
+     "pick": "pix:329384"
     },
     {
      "id": "the_catalog-03",
@@ -1135,7 +1170,8 @@
        "value": 127,
        "label": "whales in the catalog"
       }
-     }
+     },
+     "pick": "pix:238346"
     },
     {
      "id": "the_catalog-05",
@@ -1166,7 +1202,8 @@
        "text": "2028",
        "sub": "results to the IWC Scientific Committee"
       }
-     }
+     },
+     "pick": "pix:217053"
     },
     {
      "id": "the_catalog-07",
@@ -1181,7 +1218,8 @@
       "ocean waves",
       "cold sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:191159"
     }
    ]
   },
@@ -1202,7 +1240,8 @@
       "whale",
       "cold sea"
      ],
-     "dur": 6.61
+     "dur": 6.61,
+     "pick": "pix:46131"
     },
     {
      "id": "finale-02",
@@ -1217,7 +1256,8 @@
       "whale",
       "cold sea"
      ],
-     "dur": 6.61
+     "dur": 6.61,
+     "pick": "pix:306155"
     },
     {
      "id": "finale-03",
@@ -1232,7 +1272,8 @@
       "whale",
       "cold sea"
      ],
-     "dur": 6.61
+     "dur": 6.61,
+     "pick": "pix:53121"
     },
     {
      "id": "finale-04",
@@ -1247,7 +1288,8 @@
       "whale",
       "cold sea"
      ],
-     "dur": 6.61
+     "dur": 6.61,
+     "pick": "pix:54081"
     },
     {
      "id": "finale-05",
@@ -1262,7 +1304,8 @@
       "whale",
       "cold sea"
      ],
-     "dur": 6.61
+     "dur": 6.61,
+     "pick": "pix:264940"
     },
     {
      "id": "finale-06",
@@ -1285,7 +1328,8 @@
        "text": "Sea of Okhotsk",
        "sub": "2026"
       }
-     }
+     },
+     "pick": "pix:8011"
     },
     {
      "id": "finale-07",
@@ -1300,7 +1344,8 @@
       "whale",
       "cold sea"
      ],
-     "dur": 6.61
+     "dur": 6.61,
+     "pick": "pix:23009"
     },
     {
      "id": "finale-08",
@@ -1315,7 +1360,8 @@
       "whale",
       "cold sea"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:41750"
     }
    ]
   }

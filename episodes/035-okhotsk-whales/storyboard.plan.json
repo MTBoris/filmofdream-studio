@@ -7,7 +7,55 @@
   "ocean waves",
   "cold sea"
  ],
- "picks": {},
+ "picks": {
+  "hook_question-02": "pix:147535",
+  "hook_question-03": "pix:387962",
+  "the_sea-02": "pix:329383",
+  "the_sea-04": "pix:153624",
+  "rich_sea-01": "pix:26629",
+  "rich_sea-03": "pix:211661",
+  "rich_sea-04": "pix:3344",
+  "rich_sea-05": "pix:3342",
+  "the_ship-01": "pix:3589",
+  "the_ship-04": "pix:10876",
+  "the_ship-05": "pix:213424",
+  "the_ship-06": "pix:71122",
+  "the_count-01": "pix:391481",
+  "the_count-02": "pix:391483",
+  "the_count-03": "pix:24902",
+  "the_count-04": "pix:33194",
+  "porpoises-04": "pix:28167",
+  "porpoises-05": "pix:277315",
+  "fin_whales-04": "pix:129169",
+  "fin_whales-07": "pix:254469",
+  "right_whales-02": "pix:102496",
+  "right_whales-06": "pix:154325",
+  "right_whales-07": "pix:85211",
+  "gray_whales-05": "pix:244188",
+  "gray_whales-06": "pix:106015",
+  "lost_and_found-02": "pix:119974",
+  "lost_and_found-04": "pix:120748",
+  "lost_and_found-05": "pix:119975",
+  "long_trip-01": "pix:98094",
+  "long_trip-03": "pix:365684",
+  "long_trip-05": "pix:286278",
+  "why_here-01": "pix:2179",
+  "why_here-02": "pix:192066",
+  "why_here-03": "pix:2958",
+  "the_catalog-02": "pix:329384",
+  "the_catalog-04": "pix:238346",
+  "the_catalog-06": "pix:217053",
+  "the_catalog-07": "pix:191159",
+  "finale-01": "pix:46131",
+  "finale-02": "pix:306155",
+  "finale-03": "pix:53121",
+  "finale-04": "pix:54081",
+  "finale-05": "pix:264940",
+  "finale-06": "pix:8011",
+  "finale-07": "pix:23009",
+  "finale-08": "pix:41750",
+  "the_sea-08": "pix:238347"
+ },
  "scenes": {
   "hook": {
    "queries": [
@@ -470,12 +518,6 @@
    "source": "commons:File:Sea Ice in Sea of Okhotsk (MODIS 2019-01-26).jpg",
    "motion": "push-in"
   },
-  "the_sea-08": {
-   "type": "external-image",
-   "source": "commons:File:Swirling Sea Ice in the Sea of Okhotsk (MODIS).jpg",
-   "motion": "push-in",
-   "caption": "sea ice in the Sea of Okhotsk · satellite"
-  },
   "rich_sea-02": {
    "type": "external-image",
    "source": "commons:File:Paralithodes camtschaticus, 1.jpg",
@@ -563,11 +605,6 @@
    "motion": "pull-out",
    "caption": "right whale: no fin on the back"
   },
-  "gray_whales-01": {
-   "type": "external-image",
-   "source": "commons:File:Gray whale.jpg",
-   "motion": "push-in"
-  },
   "gray_whales-02": {
    "type": "video",
    "source": "veo:deck_gray_whales",
@@ -596,9 +633,9 @@
   },
   "lost_and_found-03": {
    "type": "external-image",
-   "source": "nasa:iss059e036722",
-   "motion": "push-in",
-   "caption": "near Sakhalin · ISS"
+   "source": "nasa:iss074e0312749",
+   "motion": "pan-left",
+   "caption": "Sakhalin's coast · ISS"
   },
   "long_trip-02": {
    "type": "video",
@@ -631,6 +668,16 @@
    "source": "commons:File:Humpback whale (Megaptera novaeangliae) Eyjafjordur fluke 14 of 23.jpg",
    "motion": "push-in",
    "label": "example: a humpback whale's tail"
+  },
+  "the_ship-03": {
+   "type": "external-image",
+   "source": "commons:File:ISS-39 Sea of Okhotsk.jpg",
+   "motion": "pan-left"
+  },
+  "gray_whales-01": {
+   "type": "external-image",
+   "source": "commons:File:Gray Whale Spyhopping courtesy of Marc Webber USFWS.jpg",
+   "motion": "pull-out"
   }
  }
 }
