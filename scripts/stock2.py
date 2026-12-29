@@ -773,6 +773,35 @@ TOPIC_PROFILES = {
              "dolphins, cold northern sea, waves, fog, sea ice, Kamchatka/Sakhalin/Hokkaido/Kuril coasts, seabirds, a research "
              "ship from the deck (boats allowed); no people/faces/divers/tourists, whaling/hunting/dead or stranded animals/"
              "nets/pollution, aquariums/shows/captivity, tropical seas/reefs, Antarctica/penguins, war/navy, ports/cities."),
+    "cave-harvestmen": dict(   # 036 new Ischyropsalis harvestmen from caves of Cantabria and Asturias: caves, karst, underground rivers, harvestmen, snails, Cantabrian coast/mountains
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face",
+                "portrait", "hand", "hands", "tourist", "tourists", "crowd", "selfie", "couple", "caver", "cavers",
+                "caving", "speleologist", "climber", "climbing", "diver", "divers", "diving", "scuba", "swimmer", "hiker",
+                "hikers", "helmet", "headlamp", "flashlight", "torch", "tarantula", "black widow", "spider bite", "bite",
+                "horror", "scary", "creepy", "halloween", "spooky", "haunted", "skull", "skeleton", "bones", "zombie",
+                "monster", "costume", "spiderman", "spider-man", "superhero", "toy", "plush", "insecticide", "pest control",
+                "spray", "kill", "dead", "death", "prey", "eating", "zoo", "cage", "terrarium", "pet shop", "aquarium",
+                "bat", "bats", "cave painting", "rock art", "altamira", "church", "chapel", "shrine", "religious", "statue",
+                "concert", "party", "lights show", "led", "neon", "colored lights", "illuminated", "show cave", "stairs",
+                "railing", "walkway", "boardwalk", "restaurant", "hotel", "city", "town", "village", "house", "building",
+                "car", "cars", "road", "traffic", "bridge", "war", "military", "bunker", "mine", "mining", "tunnel train",
+                "metro", "subway", "sewer", "fire", "burning", "smoke", "explosion", "cartoon", "3d", "animation", "render",
+                "cgi", "ai", "illustration", "drawing", "logo", "brand", "text", "phone", "screen", "christmas", "santa",
+                "tropical", "palm", "palms", "desert", "cactus", "thailand", "vietnam", "mexico", "cenote", "usa", "utah",
+                "arizona"},
+        any={"cave", "caves", "cavern", "grotto", "karst", "limestone", "stalactite", "stalactites", "stalagmite",
+             "stalagmites", "underground", "underground river", "darkness", "dark", "rock", "rocks", "cliff", "cliffs",
+             "water drop", "drops", "dripping", "spring", "stream", "river", "waterfall", "moss", "fern", "ferns",
+             "forest", "beech", "fog", "mist", "mountains", "mountain", "valley", "coast", "sea", "waves", "cantabria",
+             "asturias", "spain", "picos de europa", "harvestman", "harvestmen", "daddy longlegs", "opiliones", "spider",
+             "arachnid", "insect", "macro", "leaf", "leaves", "snail", "snails", "slug", "shell", "beetle", "nature",
+             "microscope", "laboratory", "dna", "museum", "jar", "jars", "specimen", "specimens"},
+        note="New Ischyropsalis harvestmen from caves of Cantabria and Asturias: natural caves (no lights/walkways), karst, "
+             "limestone, stalactites, dripping water, underground streams, harvestmen/daddy longlegs, snails, mossy beech "
+             "forests, Cantabrian coast and mountains, microscopes/labs/specimen jars without faces; no people/cavers/"
+             "headlamps, tarantulas/horror/Halloween, bats, show caves with coloured lights, cave art, mines/tunnels, "
+             "tropical caves/cenotes; 16:9, no black bars"),
     "alhambra-granada": dict(   # 034 possible Nasrid palace on the Cerro del Sol above the Alhambra: Alhambra, Generalife, Granada, gardens, water, pine hills
         allow=set(), vessels=False,
         forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face",
