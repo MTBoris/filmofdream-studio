@@ -157,7 +157,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": "rest",
-     "source": "commons:File:Phalangium opilio MHNT Profil.jpg",
+     "source": "commons:File:Harvestman on a Brick.jpg",
      "caption": "one round body"
     }
    ]
@@ -330,11 +330,16 @@
     },
     {
      "id": "ancient-04",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 6.55,
-     "source": "commons:File:Rhynie chert with Horneophyton 2.jpg",
-     "caption": "Rhynie chert · an early plant in the rock"
+     "type": "stock",
+     "query": "moss macro",
+     "queries": [
+      "fossil rock",
+      "primitive plants moss",
+      "cave",
+      "limestone cave",
+      "cave water"
+     ],
+     "dur": 6.55
     },
     {
      "id": "ancient-05",
@@ -434,7 +439,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.59,
-     "source": "commons:File:Helix pomatia snail macro in forest litter.jpg"
+     "source": "commons:File:Apicta mature.jpg"
     },
     {
      "id": "snail_hunter-02",
