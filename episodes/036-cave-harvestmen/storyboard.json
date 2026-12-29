@@ -301,13 +301,14 @@
     },
     {
      "id": "ancient-02",
-     "type": "video",
-     "source": "veo:devonian_harvestman",
+     "type": "stock",
+     "query": "moss macro",
+     "queries": [
+      "moss water drops",
+      "green moss",
+      "wet moss rock"
+     ],
      "dur": 6.55,
-     "veo": {
-      "prompt": "Macro view of a tiny long-legged harvestman arachnid walking slowly among the first small leafless green land plants and wet mossy ground beside a shallow steaming hot spring pool, early Devonian landscape about 400 million years ago, soft hazy light, no animals other than the harvestman, no people, no text, no logos, documentary style",
-      "seconds": 7
-     },
      "overlay": {
       "template": "ocean-fact",
       "cue": "The first known harvestman fossils",
@@ -1029,13 +1030,14 @@
     },
     {
      "id": "aguerana-02",
-     "type": "video",
-     "source": "veo:museum_jar_1993",
-     "dur": 6.46,
-     "veo": {
-      "prompt": "Slow push-in along a dim old museum shelf crowded with small glass specimen jars in alcohol with handwritten paper labels, one jar holding a tiny pale long-legged arachnid with very long pincer jaws, dust in a beam of light, quiet atmosphere, no people, no readable text, no logos",
-      "seconds": 7
-     }
+     "type": "stock",
+     "query": "specimen jars",
+     "queries": [
+      "laboratory jars",
+      "glass jars shelf",
+      "museum collection"
+     ],
+     "dur": 6.46
     },
     {
      "id": "aguerana-03",
@@ -1113,13 +1115,14 @@
     },
     {
      "id": "damiani-02",
-     "type": "video",
-     "source": "veo:elvira_cave_harvestman",
-     "dur": 5.99,
-     "veo": {
-      "prompt": "Macro view deep inside a dark wet limestone cave lit only by a faint soft light: a tiny pale harvestman arachnid with very long pincer-like jaws and long thin legs walks slowly over a damp rock beside a small underground stream, water drops falling, no people, no lamps, no text, no logos, documentary style",
-      "seconds": 7
-     }
+     "type": "stock",
+     "query": "cave stream",
+     "queries": [
+      "underground river",
+      "cave water",
+      "cave river"
+     ],
+     "dur": 5.99
     },
     {
      "id": "damiani-03",

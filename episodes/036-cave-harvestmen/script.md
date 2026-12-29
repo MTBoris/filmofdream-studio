@@ -73,6 +73,8 @@
 | aguerana | Slow push-in along a dim old museum shelf crowded with small glass specimen jars in alcohol with handwritten paper labels, one jar holding a tiny pale long-legged arachnid with very long pincer jaws, dust in a beam of light, quiet atmosphere, no people, no readable text, no logos | 7 | образец 1993 г. 33 года ждал в коллекции — прошлое, съёмок нет |
 | damiani | Macro view deep inside a dark wet limestone cave lit only by a faint soft light: a tiny pale harvestman arachnid with very long pincer-like jaws and long thin legs walks slowly over a damp rock beside a small underground stream, water drops falling, no people, no lamps, no text, no logos, documentary style | 7 | новый вид из одной пещеры — свободных съёмок нет |
 
+**Итог по реконструкциям (2026-12-29):** запрос к Gemini не прошёл — **HTTP 402 «prepayment credits are depleted»** (предоплаченный баланс Google закончился; run 52613895311). Ничего не сгенерировано; по правилу ledger резерв $1.47 остаётся записанным как неудачный (консервативно). Все три места заменены стоком (мох; банки с образцами; пещерный ручей). В видео реконструкций нет.
+
 ## Сцены, факты и источники
 | Сцена | Наложения (только эти факты) | Источник |
 |---|---|---|
