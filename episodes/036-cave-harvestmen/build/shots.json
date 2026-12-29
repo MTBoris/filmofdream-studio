@@ -1,0 +1,1778 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "stock",
+   "query": "cave darkness",
+   "queries": [
+    "cave entrance",
+    "limestone cave",
+    "cave",
+    "cave water"
+   ],
+   "dur": 6.86,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Deep under the mountains of northern Spain",
+    "data": {
+     "text": "Cantabria & Asturias, Spain",
+     "sub": "caves · 2026",
+     "km_label": "km"
+    },
+    "start": 0.636,
+    "end": 6.86
+   },
+   "pick": 204199,
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 6.86
+  },
+  {
+   "id": "hook-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.86,
+   "source": "commons:File:Ischyropsalis luteipes 1.jpg",
+   "caption": "Ischyropsalis luteipes · a known species, not one of the new ones",
+   "scene": "hook",
+   "n": 1,
+   "start": 6.86,
+   "end": 13.72,
+   "asset_id": "commons-ischyropsalis-luteipes-1"
+  },
+  {
+   "id": "hook-03",
+   "type": "stock",
+   "query": "limestone cave",
+   "queries": [
+    "cave darkness",
+    "cave entrance",
+    "cave",
+    "cave water"
+   ],
+   "dur": 6.86,
+   "pick": 64745,
+   "scene": "hook",
+   "n": 2,
+   "start": 13.72,
+   "end": 20.58
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "cave dripping water",
+   "queries": [
+    "underground river cave",
+    "cave stalactites",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.34,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "So what are these creatures?",
+    "data": {
+     "text": "3 new species",
+     "sub": "genus Ischyropsalis",
+     "km_label": "km"
+    },
+    "start": 20.612,
+    "end": 26.92
+   },
+   "pick": 1106,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 20.58,
+   "end": 26.92
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "underground river cave",
+   "queries": [
+    "cave dripping water",
+    "cave stalactites",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.34,
+   "pick": 365983,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 26.92,
+   "end": 33.26
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "cave stalactites",
+   "queries": [
+    "stalactite",
+    "limestone cave"
+   ],
+   "dur": 6.34,
+   "pick": 358555,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 33.26,
+   "end": 39.6
+  },
+  {
+   "id": "not_spider-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.96,
+   "source": "commons:File:Harvestman (Opiliones) (15460676055).jpg",
+   "caption": "a harvestman",
+   "scene": "not_spider",
+   "n": 0,
+   "start": 39.6,
+   "end": 46.56,
+   "asset_id": "commons-harvestman-opiliones-15460676055"
+  },
+  {
+   "id": "not_spider-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.96,
+   "source": "commons:File:Phalangium opilio MHNT Face.jpg",
+   "caption": "harvestman Phalangium opilio",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "They are harvestmen",
+    "data": {
+     "text": "harvestmen (Opiliones)",
+     "sub": "arachnids — but not spiders",
+     "km_label": "km"
+    },
+    "start": 48.334,
+    "end": 53.52
+   },
+   "scene": "not_spider",
+   "n": 1,
+   "start": 46.56,
+   "end": 53.52,
+   "asset_id": "commons-phalangium-opilio-mhnt-face"
+  },
+  {
+   "id": "not_spider-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.96,
+   "source": "commons:File:Phalangium opilio MHNT Male.jpg",
+   "scene": "not_spider",
+   "n": 2,
+   "start": 53.52,
+   "end": 60.48,
+   "asset_id": "commons-phalangium-opilio-mhnt-male"
+  },
+  {
+   "id": "not_spider-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.96,
+   "source": "commons:File:Phalangium opilio female front Bytom.jpg",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "And harvestmen have just two eyes",
+    "data": {
+     "text": "2 eyes · no silk",
+     "sub": "spiders usually have 8 eyes",
+     "km_label": "km"
+    },
+    "start": 61.679,
+    "end": 67.44
+   },
+   "scene": "not_spider",
+   "n": 3,
+   "start": 60.48,
+   "end": 67.44,
+   "asset_id": "commons-phalangium-opilio-female-front-bytom"
+  },
+  {
+   "id": "not_spider-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.97,
+   "source": "commons:File:Harvestman on a Brick.jpg",
+   "caption": "one round body",
+   "scene": "not_spider",
+   "n": 4,
+   "start": 67.44,
+   "end": 74.41,
+   "asset_id": "commons-harvestman-on-a-brick"
+  },
+  {
+   "id": "the_myth-01",
+   "type": "stock",
+   "query": "harvestman",
+   "queries": [
+    "daddy longlegs"
+   ],
+   "dur": 6.48,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "There's a famous story about them",
+    "data": {
+     "text": "MYTH: the deadliest venom",
+     "sub": "\"but the fangs are too small\"",
+     "km_label": "km"
+    },
+    "start": 74.448,
+    "end": 80.89
+   },
+   "pick": 135016,
+   "scene": "the_myth",
+   "n": 0,
+   "start": 74.41,
+   "end": 80.89
+  },
+  {
+   "id": "the_myth-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.48,
+   "source": "commons:File:Madagascar harvestman opiliones unidentified.jpg",
+   "caption": "a harvestman · Madagascar",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "It's a myth",
+    "data": {
+     "text": "no venom · no fangs",
+     "sub": "Burke Museum · National Geographic",
+     "km_label": "km"
+    },
+    "start": 84.097,
+    "end": 87.37
+   },
+   "scene": "the_myth",
+   "n": 1,
+   "start": 80.89,
+   "end": 87.37,
+   "asset_id": "commons-madagascar-harvestman-opiliones-unidentified"
+  },
+  {
+   "id": "the_myth-03",
+   "type": "stock",
+   "query": "harvestman macro",
+   "queries": [
+    "harvestman leaf"
+   ],
+   "dur": 6.48,
+   "pick": 134217,
+   "scene": "the_myth",
+   "n": 2,
+   "start": 87.37,
+   "end": 93.85
+  },
+  {
+   "id": "the_myth-04",
+   "type": "stock",
+   "query": "harvestman walking",
+   "queries": [
+    "harvestman forest"
+   ],
+   "dur": 6.48,
+   "pick": 135015,
+   "scene": "the_myth",
+   "n": 3,
+   "start": 93.85,
+   "end": 100.33
+  },
+  {
+   "id": "the_myth-05",
+   "type": "stock",
+   "query": "leaf litter macro",
+   "queries": [
+    "forest floor leaves",
+    "dry leaves macro"
+   ],
+   "dur": 6.48,
+   "pick": 34301,
+   "scene": "the_myth",
+   "n": 4,
+   "start": 100.33,
+   "end": 106.81
+  },
+  {
+   "id": "the_myth-06",
+   "type": "stock",
+   "query": "moss macro forest",
+   "queries": [
+    "moss close up",
+    "green moss"
+   ],
+   "dur": 6.48,
+   "pick": 53310,
+   "scene": "the_myth",
+   "n": 5,
+   "start": 106.81,
+   "end": 113.29
+  },
+  {
+   "id": "the_myth-07",
+   "type": "stock",
+   "query": "forest floor",
+   "queries": [
+    "forest ground leaves",
+    "leaves forest autumn"
+   ],
+   "dur": 6.46,
+   "pick": 157121,
+   "scene": "the_myth",
+   "n": 6,
+   "start": 113.29,
+   "end": 119.75
+  },
+  {
+   "id": "ancient-01",
+   "type": "stock",
+   "query": "moss macro",
+   "queries": [
+    "fossil rock",
+    "primitive plants moss",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 3.0,
+   "pick": 26593,
+   "scene": "ancient",
+   "n": 0,
+   "start": 119.75,
+   "end": 122.75
+  },
+  {
+   "id": "ancient-02",
+   "type": "stock",
+   "query": "moss macro",
+   "queries": [
+    "moss water drops",
+    "green moss",
+    "wet moss rock"
+   ],
+   "dur": 6.55,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "The first known harvestman fossils",
+    "data": {
+     "value": 405,
+     "group": false,
+     "label": "million years",
+     "note": "the oldest known harvestman fossils",
+     "prefix": "≈ ",
+     "km_label": "km"
+    },
+    "start": 123.354,
+    "end": 129.3
+   },
+   "pick": 197780,
+   "scene": "ancient",
+   "n": 1,
+   "start": 122.75,
+   "end": 129.3
+  },
+  {
+   "id": "ancient-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.55,
+   "source": "commons:File:Rhynie chert.jpg",
+   "caption": "Rhynie chert · Early Devonian rock",
+   "scene": "ancient",
+   "n": 2,
+   "start": 129.3,
+   "end": 135.85,
+   "asset_id": "commons-rhynie-chert"
+  },
+  {
+   "id": "ancient-04",
+   "type": "stock",
+   "query": "moss macro",
+   "queries": [
+    "fossil rock",
+    "primitive plants moss",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.55,
+   "pick": 136781,
+   "scene": "ancient",
+   "n": 3,
+   "start": 135.85,
+   "end": 142.4
+  },
+  {
+   "id": "ancient-05",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 6.56,
+   "source": "commons:File:Phalangium opilio MHNT Face.jpg",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Today, scientists know",
+    "data": {
+     "value": 6700,
+     "label": "species of harvestmen",
+     "suffix": "+",
+     "note": "described so far",
+     "km_label": "km"
+    },
+    "start": 142.904,
+    "end": 148.96
+   },
+   "scene": "ancient",
+   "n": 4,
+   "start": 142.4,
+   "end": 148.96,
+   "asset_id": "commons-phalangium-opilio-mhnt-face"
+  },
+  {
+   "id": "strong_shears-01",
+   "type": "stock",
+   "query": "harvestman",
+   "queries": [
+    "daddy longlegs"
+   ],
+   "dur": 5.02,
+   "pick": 135017,
+   "scene": "strong_shears",
+   "n": 0,
+   "start": 148.96,
+   "end": 153.98
+  },
+  {
+   "id": "strong_shears-02",
+   "type": "external-image",
+   "motion": "none",
+   "dur": 5.01,
+   "source": "commons:File:Koch 1840 Die Arachniden fig. 604 Ischyropsalis kollari.jpg",
+   "caption": "Ischyropsalis kollari · drawing by C. L. Koch, 1840",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The name comes from ancient Greek",
+    "data": {
+     "text": "Ischyropsalis = \"strong shears\"",
+     "sub": "ancient Greek",
+     "km_label": "km"
+    },
+    "start": 154.854,
+    "end": 158.99
+   },
+   "scene": "strong_shears",
+   "n": 1,
+   "start": 153.98,
+   "end": 158.99,
+   "asset_id": "commons-koch-1840-die-arachniden-fig-604-ischyropsalis-kollari"
+  },
+  {
+   "id": "strong_shears-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.88,
+   "source": "commons:File:Ischyropsalis luteipes 1.jpg",
+   "caption": "Ischyropsalis luteipes · the jaws",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Their bodies are small",
+    "data": {
+     "text": "body ≈ 4–8.5 mm",
+     "sub": "jaws (chelicerae) up to ≈ 2× the body",
+     "km_label": "km"
+    },
+    "start": 159.59,
+    "end": 165.87
+   },
+   "scene": "strong_shears",
+   "n": 2,
+   "start": 158.99,
+   "end": 165.87,
+   "asset_id": "commons-ischyropsalis-luteipes-1"
+  },
+  {
+   "id": "strong_shears-04",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 6.87,
+   "source": "commons:File:Koch 1840 Die Arachniden fig. 603 Ischyropsalis helwigii.jpg",
+   "caption": "Ischyropsalis hellwigi · drawing by C. L. Koch, 1840",
+   "scene": "strong_shears",
+   "n": 3,
+   "start": 165.87,
+   "end": 172.74,
+   "asset_id": "commons-koch-1840-die-arachniden-fig-603-ischyropsalis-helwigii"
+  },
+  {
+   "id": "snail_hunter-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.59,
+   "source": "commons:File:Apicta mature.jpg",
+   "scene": "snail_hunter",
+   "n": 0,
+   "start": 172.74,
+   "end": 178.33,
+   "asset_id": "commons-apicta-mature"
+  },
+  {
+   "id": "snail_hunter-02",
+   "type": "external-image",
+   "motion": "none",
+   "dur": 5.59,
+   "source": "commons:File:Koch 1840 Die Arachniden fig. 603 Ischyropsalis helwigii.jpg",
+   "caption": "Ischyropsalis hellwigi · drawing by C. L. Koch, 1840",
+   "scene": "snail_hunter",
+   "n": 1,
+   "start": 178.33,
+   "end": 183.92,
+   "asset_id": "commons-koch-1840-die-arachniden-fig-603-ischyropsalis-helwigii"
+  },
+  {
+   "id": "snail_hunter-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.59,
+   "source": "commons:File:Close-up of a snail shell on the ground in the forest - Flickr - Ivan Radic.jpg",
+   "scene": "snail_hunter",
+   "n": 2,
+   "start": 183.92,
+   "end": 189.51,
+   "asset_id": "commons-close-up-of-a-snail-shell-on-the-ground-in-the-forest-flickr"
+  },
+  {
+   "id": "snail_hunter-04",
+   "type": "stock",
+   "query": "beech forest",
+   "queries": [
+    "snail forest",
+    "snail shell moss",
+    "snail macro",
+    "alps mountains forest",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 5.59,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "The genus lives mainly in the mountains of Europe",
+    "data": {
+     "title": "Where Ischyropsalis lives",
+     "center": [
+      45.5,
+      9.0
+     ],
+     "span_km": 2700,
+     "borders": true,
+     "areas": [
+      {
+       "lat": 46.6,
+       "lon": 10.5,
+       "label": "Alps"
+      },
+      {
+       "lat": 47.8,
+       "lon": 24.0,
+       "label": "Carpathians"
+      },
+      {
+       "lat": 42.6,
+       "lon": 13.6,
+       "label": "Apennines"
+      },
+      {
+       "lat": 43.0,
+       "lon": -4.8,
+       "label": "N. Iberia"
+      }
+     ],
+     "note": "simplified, mainly mountains",
+     "km_label": "km"
+    },
+    "start": 191.23,
+    "end": 195.1
+   },
+   "pick": 141764,
+   "scene": "snail_hunter",
+   "n": 3,
+   "start": 189.51,
+   "end": 195.1
+  },
+  {
+   "id": "snail_hunter-05",
+   "type": "stock",
+   "query": "alps mountains forest",
+   "queries": [
+    "snail forest",
+    "snail shell moss",
+    "snail macro",
+    "beech forest",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 5.59,
+   "pick": 386675,
+   "scene": "snail_hunter",
+   "n": 4,
+   "start": 195.1,
+   "end": 200.69
+  },
+  {
+   "id": "snail_hunter-06",
+   "type": "stock",
+   "query": "snail forest",
+   "queries": [
+    "snail shell moss",
+    "snail macro",
+    "beech forest",
+    "alps mountains forest",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 5.62,
+   "pick": 284361,
+   "scene": "snail_hunter",
+   "n": 5,
+   "start": 200.69,
+   "end": 206.31
+  },
+  {
+   "id": "karst-01",
+   "type": "stock",
+   "query": "limestone mountains",
+   "queries": [
+    "karst",
+    "cave river",
+    "cantabria mountains",
+    "limestone cliffs",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 5.02,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "Along the north coast of Spain",
+    "data": {
+     "title": "Cantabrian Mountains",
+     "center": [
+      43.15,
+      -4.6
+     ],
+     "span_km": 330,
+     "borders": true,
+     "points": [
+      {
+       "lat": 43.41,
+       "lon": -3.42,
+       "label": "Laredo"
+      },
+      {
+       "lat": 43.35,
+       "lon": -3.33,
+       "label": "Guriezo"
+      },
+      {
+       "lat": 43.39,
+       "lon": -6.07,
+       "label": "Grado"
+      }
+     ],
+     "areas": [
+      {
+       "lat": 43.18,
+       "lon": -4.05,
+       "label": "Cantabria"
+      },
+      {
+       "lat": 43.25,
+       "lon": -5.95,
+       "label": "Asturias"
+      },
+      {
+       "lat": 43.75,
+       "lon": -4.6,
+       "label": "Bay of Biscay"
+      }
+     ],
+     "note": "positions approximate",
+     "km_label": "km"
+    },
+    "start": 208.329,
+    "end": 211.33
+   },
+   "pick": 230899,
+   "scene": "karst",
+   "n": 0,
+   "start": 206.31,
+   "end": 211.33
+  },
+  {
+   "id": "karst-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.06,
+   "source": "commons:File:Mina de Hierro - Monte Vizmaya (Cantabria).JPG",
+   "caption": "limestone karst · Cantabria",
+   "scene": "karst",
+   "n": 1,
+   "start": 211.33,
+   "end": 216.39,
+   "asset_id": "commons-mina-de-hierro-monte-vizmaya-cantabria"
+  },
+  {
+   "id": "karst-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.06,
+   "source": "commons:File:Formación kárstica en Islares.jpg",
+   "caption": "karst near Islares, Cantabria",
+   "scene": "karst",
+   "n": 2,
+   "start": 216.39,
+   "end": 221.45,
+   "asset_id": "commons-formaci-n-k-rstica-en-islares"
+  },
+  {
+   "id": "karst-04",
+   "type": "stock",
+   "query": "cantabria mountains",
+   "queries": [
+    "limestone mountains",
+    "karst",
+    "cave river",
+    "limestone cliffs",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 5.06,
+   "pick": 366135,
+   "scene": "karst",
+   "n": 3,
+   "start": 221.45,
+   "end": 226.51
+  },
+  {
+   "id": "karst-05",
+   "type": "stock",
+   "query": "cave interior",
+   "queries": [
+    "cavern",
+    "cave formations"
+   ],
+   "dur": 5.06,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "In just two Spanish regions",
+    "data": {
+     "value": 20000,
+     "label": "caves documented",
+     "note": "in Cantabria and Asturias",
+     "prefix": "≈ ",
+     "km_label": "km"
+    },
+    "start": 228.57,
+    "end": 231.57
+   },
+   "pick": 242699,
+   "scene": "karst",
+   "n": 4,
+   "start": 226.51,
+   "end": 231.57
+  },
+  {
+   "id": "karst-06",
+   "type": "stock",
+   "query": "cave river",
+   "queries": [
+    "underground river",
+    "cave stream"
+   ],
+   "dur": 4.55,
+   "pick": 129105,
+   "scene": "karst",
+   "n": 5,
+   "start": 231.57,
+   "end": 236.12
+  },
+  {
+   "id": "dark_life-01",
+   "type": "stock",
+   "query": "dark cave",
+   "queries": [
+    "cave darkness",
+    "cave tunnel"
+   ],
+   "dur": 6.32,
+   "pick": 262340,
+   "scene": "dark_life",
+   "n": 0,
+   "start": 236.12,
+   "end": 242.44
+  },
+  {
+   "id": "dark_life-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.32,
+   "source": "commons:File:Mammoth Cave National Park EYELESSC.jpg",
+   "caption": "an eyeless cave crayfish · USA (example)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Animals that live only in caves",
+    "data": {
+     "text": "life in the dark",
+     "sub": "no color · small or no eyes · long thin legs",
+     "km_label": "km"
+    },
+    "start": 242.733,
+    "end": 248.76
+   },
+   "scene": "dark_life",
+   "n": 1,
+   "start": 242.44,
+   "end": 248.76,
+   "asset_id": "commons-mammoth-cave-national-park-eyelessc"
+  },
+  {
+   "id": "dark_life-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.32,
+   "source": "commons:File:Parque Nacional Serra da Bodoquena Paulo Robson de Souza (9).jpg",
+   "caption": "a pale cave fish · Brazil (example)",
+   "scene": "dark_life",
+   "n": 2,
+   "start": 248.76,
+   "end": 255.08,
+   "asset_id": "commons-parque-nacional-serra-da-bodoquena-paulo-robson-de-souza-9"
+  },
+  {
+   "id": "dark_life-04",
+   "type": "stock",
+   "query": "cave water drops",
+   "queries": [
+    "dripping water cave",
+    "water drop"
+   ],
+   "dur": 6.32,
+   "pick": 358558,
+   "scene": "dark_life",
+   "n": 3,
+   "start": 255.08,
+   "end": 261.4
+  },
+  {
+   "id": "dark_life-05",
+   "type": "stock",
+   "query": "mossy forest",
+   "queries": [
+    "beech forest",
+    "forest moss"
+   ],
+   "dur": 6.31,
+   "pick": 325498,
+   "scene": "dark_life",
+   "n": 4,
+   "start": 261.4,
+   "end": 267.71
+  },
+  {
+   "id": "the_problem-01",
+   "type": "stock",
+   "query": "cave",
+   "queries": [
+    "cave rock",
+    "cavern"
+   ],
+   "dur": 5.96,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Many of these cave harvestmen look almost the same",
+    "data": {
+     "text": "look-alikes",
+     "sub": "and males and females differ",
+     "km_label": "km"
+    },
+    "start": 270.347,
+    "end": 273.67
+   },
+   "pick": 337794,
+   "scene": "the_problem",
+   "n": 0,
+   "start": 267.71,
+   "end": 273.67
+  },
+  {
+   "id": "the_problem-02",
+   "type": "stock",
+   "query": "cave rock wet",
+   "queries": [
+    "wet rock",
+    "cave wall"
+   ],
+   "dur": 5.96,
+   "pick": 358556,
+   "scene": "the_problem",
+   "n": 1,
+   "start": 273.67,
+   "end": 279.63
+  },
+  {
+   "id": "the_problem-03",
+   "type": "stock",
+   "query": "glass jars",
+   "queries": [
+    "jars shelf",
+    "glass bottles"
+   ],
+   "dur": 5.96,
+   "pick": 76395,
+   "scene": "the_problem",
+   "n": 2,
+   "start": 279.63,
+   "end": 285.59
+  },
+  {
+   "id": "the_problem-04",
+   "type": "stock",
+   "query": "test tubes",
+   "queries": [
+    "laboratory glassware",
+    "glassware"
+   ],
+   "dur": 5.96,
+   "pick": 129106,
+   "scene": "the_problem",
+   "n": 3,
+   "start": 285.59,
+   "end": 291.55
+  },
+  {
+   "id": "the_study-01",
+   "type": "stock",
+   "query": "microscope laboratory",
+   "queries": [
+    "dna laboratory",
+    "microscope",
+    "laboratory samples",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.32,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Then a team from the University of Oviedo",
+    "data": {
+     "text": "University of Oviedo",
+     "sub": "Ricardo López-Alonso and colleagues",
+     "km_label": "km"
+    },
+    "start": 291.579,
+    "end": 297.87
+   },
+   "pick": 76396,
+   "scene": "the_study",
+   "n": 0,
+   "start": 291.55,
+   "end": 297.87
+  },
+  {
+   "id": "the_study-02",
+   "type": "stock",
+   "query": "cave",
+   "queries": [
+    "cave interior",
+    "limestone cave"
+   ],
+   "dur": 6.32,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "They studied harvestmen from fifteen caves",
+    "data": {
+     "text": "15 caves",
+     "sub": "electron microscope + 2 DNA markers",
+     "km_label": "km"
+    },
+    "start": 298.755,
+    "end": 304.19
+   },
+   "pick": 301098,
+   "scene": "the_study",
+   "n": 1,
+   "start": 297.87,
+   "end": 304.19
+  },
+  {
+   "id": "the_study-03",
+   "type": "external-image",
+   "motion": "none",
+   "dur": 6.32,
+   "source": "commons:File:1.Magukbaforduló ikerszelvényesek 72dpi.jpg",
+   "caption": "electron microscope image · millipedes (example)",
+   "scene": "the_study",
+   "n": 2,
+   "start": 304.19,
+   "end": 310.51,
+   "asset_id": "commons-1-magukbafordul-ikerszelv-nyesek-72dpi"
+  },
+  {
+   "id": "the_study-04",
+   "type": "stock",
+   "query": "pipette laboratory",
+   "queries": [
+    "petri dish",
+    "laboratory pipette"
+   ],
+   "dur": 6.32,
+   "pick": 200424,
+   "scene": "the_study",
+   "n": 3,
+   "start": 310.51,
+   "end": 316.83
+  },
+  {
+   "id": "the_study-05",
+   "type": "stock",
+   "query": "microscope",
+   "queries": [
+    "microscope lens",
+    "microscope closeup"
+   ],
+   "dur": 6.32,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The results were published",
+    "data": {
+     "text": "European Journal of Taxonomy",
+     "sub": "announced 29 Dec 2026",
+     "km_label": "km"
+    },
+    "start": 319.334,
+    "end": 323.15
+   },
+   "pick": 74255,
+   "scene": "the_study",
+   "n": 4,
+   "start": 316.83,
+   "end": 323.15
+  },
+  {
+   "id": "the_study-06",
+   "type": "stock",
+   "query": "laboratory samples",
+   "queries": [
+    "test tube rack",
+    "laboratory"
+   ],
+   "dur": 6.3,
+   "pick": 197484,
+   "scene": "the_study",
+   "n": 5,
+   "start": 323.15,
+   "end": 329.45
+  },
+  {
+   "id": "impressa-01",
+   "type": "stock",
+   "query": "cave river",
+   "queries": [
+    "cantabria coast",
+    "coast cliffs sea",
+    "underground stream",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.06,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The first is Ischyropsalis impressa",
+    "data": {
+     "text": "Ischyropsalis impressa",
+     "sub": "La Baja Cave, Laredo · collected 2004",
+     "km_label": "km"
+    },
+    "start": 329.484,
+    "end": 335.51
+   },
+   "pick": 53197,
+   "scene": "impressa",
+   "n": 0,
+   "start": 329.45,
+   "end": 335.51
+  },
+  {
+   "id": "impressa-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.06,
+   "source": "commons:File:Laredo.jpg",
+   "caption": "Laredo, Cantabria",
+   "scene": "impressa",
+   "n": 1,
+   "start": 335.51,
+   "end": 341.57,
+   "asset_id": "commons-laredo"
+  },
+  {
+   "id": "impressa-03",
+   "type": "stock",
+   "query": "cantabria coast",
+   "queries": [
+    "spain coast cliffs",
+    "atlantic coast cliffs"
+   ],
+   "dur": 6.06,
+   "pick": 158956,
+   "scene": "impressa",
+   "n": 2,
+   "start": 341.57,
+   "end": 347.63
+  },
+  {
+   "id": "impressa-04",
+   "type": "stock",
+   "query": "underground stream",
+   "queries": [
+    "cave river",
+    "cantabria coast",
+    "coast cliffs sea",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.06,
+   "pick": 86169,
+   "scene": "impressa",
+   "n": 3,
+   "start": 347.63,
+   "end": 353.69
+  },
+  {
+   "id": "impressa-05",
+   "type": "stock",
+   "query": "cave river",
+   "queries": [
+    "cantabria coast",
+    "coast cliffs sea",
+    "underground stream",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.05,
+   "pick": 19368,
+   "scene": "impressa",
+   "n": 4,
+   "start": 353.69,
+   "end": 359.74
+  },
+  {
+   "id": "aguerana-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.46,
+   "source": "commons:File:Valle de Guriezo - panoramio.jpg",
+   "caption": "Guriezo · the Agüera valley",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The second is Ischyropsalis aguerana",
+    "data": {
+     "text": "Ischyropsalis aguerana",
+     "sub": "La Pasada Cave · collected April 1993",
+     "km_label": "km"
+    },
+    "start": 359.787,
+    "end": 366.2
+   },
+   "scene": "aguerana",
+   "n": 0,
+   "start": 359.74,
+   "end": 366.2,
+   "asset_id": "commons-valle-de-guriezo-panoramio"
+  },
+  {
+   "id": "aguerana-02",
+   "type": "stock",
+   "query": "specimen jars",
+   "queries": [
+    "laboratory jars",
+    "glass jars shelf",
+    "museum collection"
+   ],
+   "dur": 6.46,
+   "pick": 54039,
+   "scene": "aguerana",
+   "n": 1,
+   "start": 366.2,
+   "end": 372.66
+  },
+  {
+   "id": "aguerana-03",
+   "type": "external-image",
+   "motion": "none",
+   "dur": 6.46,
+   "source": "commons:File:Koch 1840 Die Arachniden fig. 604 Ischyropsalis kollari.jpg",
+   "caption": "Ischyropsalis kollari · drawing, 1840 (example of the jaws)",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Its body is just over five millimeters long",
+    "data": {
+     "value": 5.3,
+     "decimals": 2,
+     "label": "mm — first jaw segment",
+     "note": "body: 5.14 mm",
+     "km_label": "km"
+    },
+    "start": 372.867,
+    "end": 379.12
+   },
+   "scene": "aguerana",
+   "n": 2,
+   "start": 372.66,
+   "end": 379.12,
+   "asset_id": "commons-koch-1840-die-arachniden-fig-604-ischyropsalis-kollari"
+  },
+  {
+   "id": "aguerana-04",
+   "type": "stock",
+   "query": "forest valley",
+   "queries": [
+    "green valley mountains",
+    "cave dark",
+    "limestone cave",
+    "cave",
+    "cave water"
+   ],
+   "dur": 6.46,
+   "pick": 164360,
+   "scene": "aguerana",
+   "n": 3,
+   "start": 379.12,
+   "end": 385.58
+  },
+  {
+   "id": "aguerana-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 6.46,
+   "source": "commons:File:Guriezo, Cantabria, Spain - panoramio.jpg",
+   "caption": "Guriezo, Cantabria",
+   "scene": "aguerana",
+   "n": 4,
+   "start": 385.58,
+   "end": 392.04,
+   "asset_id": "commons-guriezo-cantabria-spain-panoramio"
+  },
+  {
+   "id": "aguerana-06",
+   "type": "stock",
+   "query": "green valley",
+   "queries": [
+    "valley mountains green",
+    "hills meadow"
+   ],
+   "dur": 6.48,
+   "pick": 232562,
+   "scene": "aguerana",
+   "n": 5,
+   "start": 392.04,
+   "end": 398.52
+  },
+  {
+   "id": "damiani-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.99,
+   "source": "commons:File:Vista de Grado, Asturias.jpg",
+   "caption": "Grado, Asturias",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The third is the newest find",
+    "data": {
+     "text": "Ischyropsalis damiani",
+     "sub": "Elvira Cave, Somines (Grado) · 2023",
+     "km_label": "km"
+    },
+    "start": 398.559,
+    "end": 404.51
+   },
+   "scene": "damiani",
+   "n": 0,
+   "start": 398.52,
+   "end": 404.51,
+   "asset_id": "commons-vista-de-grado-asturias"
+  },
+  {
+   "id": "damiani-02",
+   "type": "stock",
+   "query": "cave stream",
+   "queries": [
+    "underground river",
+    "cave water",
+    "cave river"
+   ],
+   "dur": 5.99,
+   "pick": 164929,
+   "scene": "damiani",
+   "n": 1,
+   "start": 404.51,
+   "end": 410.5
+  },
+  {
+   "id": "damiani-03",
+   "type": "stock",
+   "query": "mossy forest",
+   "queries": [
+    "cave stream",
+    "cave water",
+    "cave darkness",
+    "cave",
+    "limestone cave"
+   ],
+   "dur": 5.99,
+   "pick": 319579,
+   "scene": "damiani",
+   "n": 2,
+   "start": 410.5,
+   "end": 416.49
+  },
+  {
+   "id": "damiani-04",
+   "type": "stock",
+   "query": "cave darkness",
+   "queries": [
+    "cave stream",
+    "cave water",
+    "mossy forest",
+    "cave",
+    "limestone cave"
+   ],
+   "dur": 5.99,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "And so far, this species is known",
+    "data": {
+     "text": "known from one cave",
+     "sub": "Asturias",
+     "km_label": "km"
+    },
+    "start": 418.464,
+    "end": 422.48
+   },
+   "pick": 365982,
+   "scene": "damiani",
+   "n": 3,
+   "start": 416.49,
+   "end": 422.48
+  },
+  {
+   "id": "damiani-05",
+   "type": "stock",
+   "query": "cave stream",
+   "queries": [
+    "cave water",
+    "mossy forest",
+    "cave darkness",
+    "cave",
+    "limestone cave"
+   ],
+   "dur": 5.98,
+   "pick": 365980,
+   "scene": "damiani",
+   "n": 4,
+   "start": 422.48,
+   "end": 428.46
+  },
+  {
+   "id": "family_tree-01",
+   "type": "stock",
+   "query": "tree branches",
+   "queries": [
+    "tree branches sky",
+    "old tree"
+   ],
+   "dur": 3.05,
+   "pick": 222638,
+   "scene": "family_tree",
+   "n": 0,
+   "start": 428.46,
+   "end": 431.51
+  },
+  {
+   "id": "family_tree-02",
+   "type": "stock",
+   "query": "pyrenees mountains",
+   "queries": [
+    "tree branches",
+    "mountains spain",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 5.6,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The Spanish species split into two big branches",
+    "data": {
+     "text": "two branches",
+     "sub": "Pyrenean · Cantabrian",
+     "km_label": "km"
+    },
+    "start": 432.109,
+    "end": 437.11
+   },
+   "pick": 94199,
+   "scene": "family_tree",
+   "n": 1,
+   "start": 431.51,
+   "end": 437.11
+  },
+  {
+   "id": "family_tree-03",
+   "type": "stock",
+   "query": "pyrenees",
+   "queries": [
+    "pyrenees mountains",
+    "mountains snow"
+   ],
+   "dur": 5.6,
+   "pick": 344662,
+   "scene": "family_tree",
+   "n": 2,
+   "start": 437.11,
+   "end": 442.71
+  },
+  {
+   "id": "family_tree-04",
+   "type": "stock",
+   "query": "cantabria mountains",
+   "queries": [
+    "picos de europa",
+    "mountains spain"
+   ],
+   "dur": 5.6,
+   "pick": 21758,
+   "scene": "family_tree",
+   "n": 3,
+   "start": 442.71,
+   "end": 448.31
+  },
+  {
+   "id": "family_tree-05",
+   "type": "stock",
+   "query": "tree branches",
+   "queries": [
+    "pyrenees mountains",
+    "mountains spain",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 5.6,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Today, sixteen species",
+    "data": {
+     "value": 16,
+     "label": "species in northern Spain",
+     "note": "7 on the surface · 9 only in caves",
+     "km_label": "km"
+    },
+    "start": 449.922,
+    "end": 453.91
+   },
+   "pick": 203959,
+   "scene": "family_tree",
+   "n": 4,
+   "start": 448.31,
+   "end": 453.91
+  },
+  {
+   "id": "family_tree-06",
+   "type": "stock",
+   "query": "cave entrance",
+   "queries": [
+    "cave",
+    "cave light"
+   ],
+   "dur": 5.59,
+   "pick": 279956,
+   "scene": "family_tree",
+   "n": 5,
+   "start": 453.91,
+   "end": 459.5
+  },
+  {
+   "id": "protect-01",
+   "type": "stock",
+   "query": "cave entrance forest",
+   "queries": [
+    "cave entrance",
+    "forest cave"
+   ],
+   "dur": 5.93,
+   "pick": 79920,
+   "scene": "protect",
+   "n": 0,
+   "start": 459.5,
+   "end": 465.43
+  },
+  {
+   "id": "protect-02",
+   "type": "stock",
+   "query": "limestone cliff",
+   "queries": [
+    "limestone mountain",
+    "rock cliff"
+   ],
+   "dur": 5.93,
+   "pick": 187068,
+   "scene": "protect",
+   "n": 1,
+   "start": 465.43,
+   "end": 471.36
+  },
+  {
+   "id": "protect-03",
+   "type": "stock",
+   "query": "picos de europa",
+   "queries": [
+    "cantabria",
+    "asturias"
+   ],
+   "dur": 7.47,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "So far, only two of these cave harvestmen",
+    "data": {
+     "text": "Natura 2000",
+     "sub": "only 2 cave species inside protected areas",
+     "km_label": "km"
+    },
+    "start": 471.964,
+    "end": 478.83
+   },
+   "pick": 155081,
+   "scene": "protect",
+   "n": 2,
+   "start": 471.36,
+   "end": 478.83
+  },
+  {
+   "id": "protect-04",
+   "type": "stock",
+   "query": "cave light",
+   "queries": [
+    "cave",
+    "cave water"
+   ],
+   "dur": 7.48,
+   "pick": 359378,
+   "scene": "protect",
+   "n": 3,
+   "start": 478.83,
+   "end": 486.31
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "cave light",
+   "queries": [
+    "cave dripping water",
+    "forest mountains fog",
+    "cave entrance",
+    "harvestman",
+    "spain mountains sunset",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.39,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "So, what are these creatures?",
+    "data": {
+     "text": "harvestmen, not spiders",
+     "sub": "tiny cave dwellers with enormous jaws",
+     "km_label": "km"
+    },
+    "start": 486.342,
+    "end": 492.7
+   },
+   "pick": 122775,
+   "scene": "finale",
+   "n": 0,
+   "start": 486.31,
+   "end": 492.7
+  },
+  {
+   "id": "finale-02",
+   "type": "stock",
+   "query": "cave dripping water",
+   "queries": [
+    "cave light",
+    "forest mountains fog",
+    "cave entrance",
+    "harvestman",
+    "spain mountains sunset",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.39,
+   "pick": 358557,
+   "scene": "finale",
+   "n": 1,
+   "start": 492.7,
+   "end": 499.09
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "forest mountains fog",
+   "queries": [
+    "cave light",
+    "cave dripping water",
+    "cave entrance",
+    "harvestman",
+    "spain mountains sunset",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.39,
+   "pick": 218833,
+   "scene": "finale",
+   "n": 2,
+   "start": 499.09,
+   "end": 505.48
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "cave entrance",
+   "queries": [
+    "cave light",
+    "cave dripping water",
+    "forest mountains fog",
+    "harvestman",
+    "spain mountains sunset",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.39,
+   "pick": 150754,
+   "scene": "finale",
+   "n": 3,
+   "start": 505.48,
+   "end": 511.87
+  },
+  {
+   "id": "finale-05",
+   "type": "stock",
+   "query": "harvestman",
+   "queries": [
+    "cave light",
+    "cave dripping water",
+    "forest mountains fog",
+    "cave entrance",
+    "spain mountains sunset",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.39,
+   "pick": 216442,
+   "scene": "finale",
+   "n": 4,
+   "start": 511.87,
+   "end": 518.26
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "spain mountains sunset",
+   "queries": [
+    "cave light",
+    "cave dripping water",
+    "forest mountains fog",
+    "cave entrance",
+    "harvestman",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.39,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "What other creatures",
+    "data": {
+     "text": "Cantabria & Asturias",
+     "sub": "2026",
+     "km_label": "km"
+    },
+    "start": 519.105,
+    "end": 524.65
+   },
+   "pick": 27166,
+   "scene": "finale",
+   "n": 5,
+   "start": 518.26,
+   "end": 524.65
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "cave light",
+   "queries": [
+    "cave dripping water",
+    "forest mountains fog",
+    "cave entrance",
+    "harvestman",
+    "spain mountains sunset",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.39,
+   "pick": 181972,
+   "scene": "finale",
+   "n": 6,
+   "start": 524.65,
+   "end": 531.04
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "cave dripping water",
+   "queries": [
+    "cave light",
+    "forest mountains fog",
+    "cave entrance",
+    "harvestman",
+    "spain mountains sunset",
+    "cave",
+    "limestone cave",
+    "cave water"
+   ],
+   "dur": 6.4,
+   "pick": 93432,
+   "scene": "finale",
+   "n": 7,
+   "start": 531.04,
+   "end": 537.44
+  }
+ ],
+ "assets": {}
+}
