@@ -32,16 +32,20 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.86,
-     "source": "commons:File:Ischyropsalis luteipes.jpg",
+     "source": "commons:File:Ischyropsalis luteipes 1.jpg",
      "caption": "Ischyropsalis luteipes · a known species, not one of the new ones"
     },
     {
      "id": "hook-03",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": "rest",
-     "source": "commons:File:EL SOPLAO, SANTANDER.jpg",
-     "caption": "El Soplao cave, Cantabria"
+     "type": "stock",
+     "query": "limestone cave",
+     "queries": [
+      "cave darkness",
+      "cave entrance",
+      "cave",
+      "cave water"
+     ],
+     "dur": "rest"
     }
    ]
   },
@@ -107,7 +111,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.96,
-     "source": "commons:File:Harvestman (Opiliones) (7838697828).jpg",
+     "source": "commons:File:Harvestman (Opiliones) (15460676055).jpg",
      "caption": "a harvestman"
     },
     {
@@ -131,7 +135,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.96,
-     "source": "commons:File:Harvestman Opiliones. Harvestman. Opiliones. Leiobunum rotundum Female - Flickr - gailhampshire.jpg"
+     "source": "commons:File:Phalangium opilio MHNT Male.jpg"
     },
     {
      "id": "not_spider-04",
@@ -153,7 +157,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": "rest",
-     "source": "commons:File:Phalangium opilio female dorsal Bytom.jpg",
+     "source": "commons:File:Phalangium opilio MHNT Profil.jpg",
      "caption": "one round body"
     }
    ]
@@ -329,8 +333,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 6.55,
-     "source": "commons:File:Rhynie chert with Rhynia 1.png",
-     "caption": "Rhynie chert with early plants"
+     "source": "commons:File:Rhynie chert with Horneophyton 2.jpg",
+     "caption": "Rhynie chert · an early plant in the rock"
     },
     {
      "id": "ancient-05",
@@ -430,7 +434,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.59,
-     "source": "commons:File:Snail-forest.JPG"
+     "source": "commons:File:Helix pomatia snail macro in forest litter.jpg"
     },
     {
      "id": "snail_hunter-02",
@@ -445,7 +449,7 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.59,
-     "source": "commons:File:Snail shell on the forest floor (47023287384).jpg"
+     "source": "commons:File:Close-up of a snail shell on the ground in the forest - Flickr - Ivan Radic.jpg"
     },
     {
      "id": "snail_hunter-04",
@@ -615,11 +619,18 @@
     },
     {
      "id": "karst-04",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 5.06,
-     "source": "commons:File:Nacimiento del río Asón I.JPG",
-     "caption": "source of the Asón river, Cantabria"
+     "type": "stock",
+     "query": "cantabria mountains",
+     "queries": [
+      "limestone mountains",
+      "karst",
+      "cave river",
+      "limestone cliffs",
+      "cave",
+      "limestone cave",
+      "cave water"
+     ],
+     "dur": 5.06
     },
     {
      "id": "karst-05",
@@ -811,11 +822,17 @@
    "shots": [
     {
      "id": "the_study-01",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "microscope laboratory",
+     "queries": [
+      "dna laboratory",
+      "microscope",
+      "laboratory samples",
+      "cave",
+      "limestone cave",
+      "cave water"
+     ],
      "dur": 6.32,
-     "source": "commons:File:Claustru vieyu de la Universidá d'Uviéu.jpg",
-     "caption": "University of Oviedo",
      "overlay": {
       "template": "lower-third",
       "cue": "Then a team from the University of Oviedo",
@@ -852,8 +869,8 @@
      "type": "external-image",
      "motion": "none",
      "dur": 6.32,
-     "source": "commons:File:1. Közeledő álskorpió Öl(el)ő karok 72dpi.jpg",
-     "caption": "electron microscope image · a pseudoscorpion (example)"
+     "source": "commons:File:1.Magukbaforduló ikerszelvényesek 72dpi.jpg",
+     "caption": "electron microscope image · millipedes (example)"
     },
     {
      "id": "the_study-04",
@@ -1018,10 +1035,10 @@
     {
      "id": "aguerana-03",
      "type": "external-image",
-     "motion": "pull-out",
+     "motion": "none",
      "dur": 6.46,
-     "source": "commons:File:Ischyropsalis luteipes.jpg",
-     "caption": "Ischyropsalis luteipes (example of the jaws)",
+     "source": "commons:File:Koch 1840 Die Arachniden fig. 604 Ischyropsalis kollari.jpg",
+     "caption": "Ischyropsalis kollari · drawing, 1840 (example of the jaws)",
      "overlay": {
       "template": "ocean-fact",
       "cue": "Its body is just over five millimeters long",
@@ -1361,11 +1378,19 @@
     },
     {
      "id": "finale-03",
-     "type": "external-image",
-     "motion": "push-in",
-     "dur": 6.39,
-     "source": "commons:File:Ischyropsalis luteipes 1.jpg",
-     "caption": "Ischyropsalis luteipes"
+     "type": "stock",
+     "query": "forest mountains fog",
+     "queries": [
+      "cave light",
+      "cave dripping water",
+      "cave entrance",
+      "harvestman",
+      "spain mountains sunset",
+      "cave",
+      "limestone cave",
+      "cave water"
+     ],
+     "dur": 6.39
     },
     {
      "id": "finale-04",
