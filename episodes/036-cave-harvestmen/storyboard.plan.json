@@ -7,7 +7,71 @@
   "limestone cave",
   "cave water"
  ],
- "picks": {},
+ "picks": {
+  "hook-01": "pix:204199",
+  "hook-03": "pix:64745",
+  "hook_question-01": "pix:1106",
+  "hook_question-02": "pix:365983",
+  "hook_question-03": "pix:358555",
+  "the_myth-01": "pix:135016",
+  "the_myth-03": "pix:134217",
+  "the_myth-04": "pix:135015",
+  "the_myth-05": "pix:34301",
+  "the_myth-06": "pix:53310",
+  "the_myth-07": "pix:157121",
+  "ancient-01": "pix:26593",
+  "ancient-02": "pix:197780",
+  "ancient-04": "pix:136781",
+  "strong_shears-01": "pix:135017",
+  "snail_hunter-04": "pix:141764",
+  "snail_hunter-05": "pix:386675",
+  "snail_hunter-06": "pix:284361",
+  "karst-01": "pix:230899",
+  "karst-04": "pix:366135",
+  "karst-05": "pix:242699",
+  "karst-06": "pix:129105",
+  "dark_life-01": "pix:262340",
+  "dark_life-04": "pix:358558",
+  "dark_life-05": "pix:325498",
+  "the_problem-01": "pix:337794",
+  "the_problem-02": "pix:358556",
+  "the_problem-03": "pix:76395",
+  "the_problem-04": "pix:129106",
+  "the_study-01": "pix:76396",
+  "the_study-02": "pix:301098",
+  "the_study-04": "pix:200424",
+  "the_study-05": "pix:74255",
+  "the_study-06": "pix:197484",
+  "impressa-01": "pix:53197",
+  "impressa-03": "pix:158956",
+  "impressa-04": "pix:86169",
+  "impressa-05": "pix:19368",
+  "aguerana-02": "pix:54039",
+  "aguerana-04": "pix:164360",
+  "aguerana-06": "pix:232562",
+  "damiani-02": "pix:164929",
+  "damiani-03": "pix:319579",
+  "damiani-04": "pix:365982",
+  "damiani-05": "pix:365980",
+  "family_tree-01": "pix:222638",
+  "family_tree-02": "pix:94199",
+  "family_tree-03": "pix:344662",
+  "family_tree-04": "pix:21758",
+  "family_tree-05": "pix:203959",
+  "family_tree-06": "pix:279956",
+  "protect-01": "pix:79920",
+  "protect-02": "pix:187068",
+  "protect-03": "pix:155081",
+  "protect-04": "pix:359378",
+  "finale-01": "pix:122775",
+  "finale-02": "pix:358557",
+  "finale-03": "pix:218833",
+  "finale-04": "pix:150754",
+  "finale-05": "pix:216442",
+  "finale-06": "pix:27166",
+  "finale-07": "pix:181972",
+  "finale-08": "pix:93432"
+ },
  "scenes": {
   "hook": {
    "queries": [
@@ -694,11 +758,10 @@
    ]
   },
   "strong_shears-04": {
-   "query": "dark rock macro",
-   "queries": [
-    "wet rock",
-    "stone texture"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Koch 1840 Die Arachniden fig. 603 Ischyropsalis helwigii.jpg",
+   "motion": "pan-left",
+   "caption": "Ischyropsalis hellwigi · drawing by C. L. Koch, 1840"
   },
   "karst-05": {
    "query": "cave interior",
@@ -860,6 +923,11 @@
     "cave",
     "cave water"
    ]
+  },
+  "ancient-05": {
+   "type": "external-image",
+   "source": "commons:File:Phalangium opilio MHNT Face.jpg",
+   "motion": "pull-out"
   }
  }
 }
