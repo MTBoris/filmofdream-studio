@@ -92,11 +92,8 @@
      "type": "stock",
      "query": "cave stalactites",
      "queries": [
-      "cave dripping water",
-      "underground river cave",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "stalactite",
+      "limestone cave"
      ],
      "dur": "rest"
     }
@@ -169,14 +166,9 @@
     {
      "id": "the_myth-01",
      "type": "stock",
-     "query": "daddy longlegs",
+     "query": "harvestman",
      "queries": [
-      "harvestman leaf",
-      "harvestman walking",
-      "harvestman forest",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "daddy longlegs"
      ],
      "dur": 6.48,
      "overlay": {
@@ -190,17 +182,11 @@
     },
     {
      "id": "the_myth-02",
-     "type": "stock",
-     "query": "harvestman leaf",
-     "queries": [
-      "daddy longlegs",
-      "harvestman walking",
-      "harvestman forest",
-      "cave",
-      "limestone cave",
-      "cave water"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 6.48,
+     "source": "commons:File:Madagascar harvestman opiliones unidentified.jpg",
+     "caption": "a harvestman · Madagascar",
      "overlay": {
       "template": "lower-third",
       "cue": "It's a myth",
@@ -213,70 +199,48 @@
     {
      "id": "the_myth-03",
      "type": "stock",
-     "query": "harvestman walking",
+     "query": "harvestman macro",
      "queries": [
-      "daddy longlegs",
-      "harvestman leaf",
-      "harvestman forest",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "harvestman leaf"
      ],
      "dur": 6.48
     },
     {
      "id": "the_myth-04",
      "type": "stock",
-     "query": "harvestman forest",
+     "query": "harvestman walking",
      "queries": [
-      "daddy longlegs",
-      "harvestman leaf",
-      "harvestman walking",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "harvestman forest"
      ],
      "dur": 6.48
     },
     {
      "id": "the_myth-05",
      "type": "stock",
-     "query": "daddy longlegs",
+     "query": "leaf litter macro",
      "queries": [
-      "harvestman leaf",
-      "harvestman walking",
-      "harvestman forest",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "forest floor leaves",
+      "dry leaves macro"
      ],
      "dur": 6.48
     },
     {
      "id": "the_myth-06",
      "type": "stock",
-     "query": "harvestman leaf",
+     "query": "moss macro forest",
      "queries": [
-      "daddy longlegs",
-      "harvestman walking",
-      "harvestman forest",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "moss close up",
+      "green moss"
      ],
      "dur": 6.48
     },
     {
      "id": "the_myth-07",
      "type": "stock",
-     "query": "harvestman walking",
+     "query": "forest floor",
      "queries": [
-      "daddy longlegs",
-      "harvestman leaf",
-      "harvestman forest",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "forest ground leaves",
+      "leaves forest autumn"
      ],
      "dur": "rest"
     }
@@ -301,13 +265,14 @@
     },
     {
      "id": "ancient-02",
-     "type": "video",
-     "source": "veo:devonian_harvestman",
+     "type": "stock",
+     "query": "moss macro",
+     "queries": [
+      "moss water drops",
+      "green moss",
+      "wet moss rock"
+     ],
      "dur": 6.55,
-     "veo": {
-      "prompt": "Macro view of a tiny long-legged harvestman arachnid walking slowly among the first small leafless green land plants and wet mossy ground beside a shallow steaming hot spring pool, early Devonian landscape about 400 million years ago, soft hazy light, no animals other than the harvestman, no people, no text, no logos, documentary style",
-      "seconds": 7
-     },
      "overlay": {
       "template": "ocean-fact",
       "cue": "The first known harvestman fossils",
@@ -373,13 +338,9 @@
     {
      "id": "strong_shears-01",
      "type": "stock",
-     "query": "harvestman macro",
+     "query": "harvestman",
      "queries": [
-      "arachnid macro",
-      "harvestman",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "daddy longlegs"
      ],
      "dur": 5.02
     },
@@ -418,13 +379,10 @@
     {
      "id": "strong_shears-04",
      "type": "stock",
-     "query": "harvestman macro",
+     "query": "dark rock macro",
      "queries": [
-      "arachnid macro",
-      "harvestman",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "wet rock",
+      "stone texture"
      ],
      "dur": "rest"
     }
@@ -640,15 +598,10 @@
     {
      "id": "karst-05",
      "type": "stock",
-     "query": "limestone cliffs",
+     "query": "cave interior",
      "queries": [
-      "limestone mountains",
-      "karst",
-      "cave river",
-      "cantabria mountains",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "cavern",
+      "cave formations"
      ],
      "dur": 5.06,
      "overlay": {
@@ -665,15 +618,10 @@
     {
      "id": "karst-06",
      "type": "stock",
-     "query": "limestone mountains",
+     "query": "cave river",
      "queries": [
-      "karst",
-      "cave river",
-      "cantabria mountains",
-      "limestone cliffs",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "underground river",
+      "cave stream"
      ],
      "dur": "rest"
     }
@@ -688,12 +636,8 @@
      "type": "stock",
      "query": "dark cave",
      "queries": [
-      "cave water drops",
-      "cave stalactites dark",
-      "moss rock",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "cave darkness",
+      "cave tunnel"
      ],
      "dur": 6.32
     },
@@ -724,28 +668,20 @@
     {
      "id": "dark_life-04",
      "type": "stock",
-     "query": "moss rock",
+     "query": "cave water drops",
      "queries": [
-      "dark cave",
-      "cave water drops",
-      "cave stalactites dark",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "dripping water cave",
+      "water drop"
      ],
      "dur": 6.32
     },
     {
      "id": "dark_life-05",
      "type": "stock",
-     "query": "dark cave",
+     "query": "mossy forest",
      "queries": [
-      "cave water drops",
-      "cave stalactites dark",
-      "moss rock",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "beech forest",
+      "forest moss"
      ],
      "dur": "rest"
     }
@@ -758,14 +694,10 @@
     {
      "id": "the_problem-01",
      "type": "stock",
-     "query": "cave rock",
+     "query": "cave",
      "queries": [
-      "specimen jars",
-      "museum jars",
-      "laboratory jars",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "cave rock",
+      "cavern"
      ],
      "dur": 5.96,
      "overlay": {
@@ -780,42 +712,30 @@
     {
      "id": "the_problem-02",
      "type": "stock",
-     "query": "specimen jars",
+     "query": "cave rock wet",
      "queries": [
-      "cave rock",
-      "museum jars",
-      "laboratory jars",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "wet rock",
+      "cave wall"
      ],
      "dur": 5.96
     },
     {
      "id": "the_problem-03",
      "type": "stock",
-     "query": "museum jars",
+     "query": "glass jars",
      "queries": [
-      "cave rock",
-      "specimen jars",
-      "laboratory jars",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "jars shelf",
+      "glass bottles"
      ],
      "dur": 5.96
     },
     {
      "id": "the_problem-04",
      "type": "stock",
-     "query": "laboratory jars",
+     "query": "test tubes",
      "queries": [
-      "cave rock",
-      "specimen jars",
-      "museum jars",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "laboratory glassware",
+      "glassware"
      ],
      "dur": "rest"
     }
@@ -850,14 +770,10 @@
     {
      "id": "the_study-02",
      "type": "stock",
-     "query": "dna laboratory",
+     "query": "cave",
      "queries": [
-      "microscope laboratory",
-      "microscope",
-      "laboratory samples",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "cave interior",
+      "limestone cave"
      ],
      "dur": 6.32,
      "overlay": {
@@ -880,28 +796,20 @@
     {
      "id": "the_study-04",
      "type": "stock",
-     "query": "laboratory samples",
+     "query": "pipette laboratory",
      "queries": [
-      "microscope laboratory",
-      "dna laboratory",
-      "microscope",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "petri dish",
+      "laboratory pipette"
      ],
      "dur": 6.32
     },
     {
      "id": "the_study-05",
      "type": "stock",
-     "query": "microscope laboratory",
+     "query": "microscope",
      "queries": [
-      "dna laboratory",
-      "microscope",
-      "laboratory samples",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "microscope lens",
+      "microscope closeup"
      ],
      "dur": 6.32,
      "overlay": {
@@ -916,14 +824,10 @@
     {
      "id": "the_study-06",
      "type": "stock",
-     "query": "dna laboratory",
+     "query": "laboratory samples",
      "queries": [
-      "microscope laboratory",
-      "microscope",
-      "laboratory samples",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "test tube rack",
+      "laboratory"
      ],
      "dur": "rest"
     }
@@ -966,14 +870,10 @@
     {
      "id": "impressa-03",
      "type": "stock",
-     "query": "coast cliffs sea",
+     "query": "cantabria coast",
      "queries": [
-      "cave river",
-      "cantabria coast",
-      "underground stream",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "spain coast cliffs",
+      "atlantic coast cliffs"
      ],
      "dur": 6.06
     },
@@ -1029,13 +929,14 @@
     },
     {
      "id": "aguerana-02",
-     "type": "video",
-     "source": "veo:museum_jar_1993",
-     "dur": 6.46,
-     "veo": {
-      "prompt": "Slow push-in along a dim old museum shelf crowded with small glass specimen jars in alcohol with handwritten paper labels, one jar holding a tiny pale long-legged arachnid with very long pincer jaws, dust in a beam of light, quiet atmosphere, no people, no readable text, no logos",
-      "seconds": 7
-     }
+     "type": "stock",
+     "query": "specimen jars",
+     "queries": [
+      "laboratory jars",
+      "glass jars shelf",
+      "museum collection"
+     ],
+     "dur": 6.46
     },
     {
      "id": "aguerana-03",
@@ -1079,13 +980,10 @@
     {
      "id": "aguerana-06",
      "type": "stock",
-     "query": "cave dark",
+     "query": "green valley",
      "queries": [
-      "green valley mountains",
-      "limestone cave",
-      "forest valley",
-      "cave",
-      "cave water"
+      "valley mountains green",
+      "hills meadow"
      ],
      "dur": "rest"
     }
@@ -1113,13 +1011,14 @@
     },
     {
      "id": "damiani-02",
-     "type": "video",
-     "source": "veo:elvira_cave_harvestman",
-     "dur": 5.99,
-     "veo": {
-      "prompt": "Macro view deep inside a dark wet limestone cave lit only by a faint soft light: a tiny pale harvestman arachnid with very long pincer-like jaws and long thin legs walks slowly over a damp rock beside a small underground stream, water drops falling, no people, no lamps, no text, no logos, documentary style",
-      "seconds": 7
-     }
+     "type": "stock",
+     "query": "cave stream",
+     "queries": [
+      "underground river",
+      "cave water",
+      "cave river"
+     ],
+     "dur": 5.99
     },
     {
      "id": "damiani-03",
@@ -1179,11 +1078,8 @@
      "type": "stock",
      "query": "tree branches",
      "queries": [
-      "pyrenees mountains",
-      "mountains spain",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "tree branches sky",
+      "old tree"
      ],
      "dur": 3.05
     },
@@ -1211,26 +1107,20 @@
     {
      "id": "family_tree-03",
      "type": "stock",
-     "query": "mountains spain",
+     "query": "pyrenees",
      "queries": [
-      "tree branches",
       "pyrenees mountains",
-      "cave",
-      "limestone cave",
-      "cave water"
+      "mountains snow"
      ],
      "dur": 5.6
     },
     {
      "id": "family_tree-04",
      "type": "stock",
-     "query": "cave",
+     "query": "cantabria mountains",
      "queries": [
-      "tree branches",
-      "pyrenees mountains",
-      "mountains spain",
-      "limestone cave",
-      "cave water"
+      "picos de europa",
+      "mountains spain"
      ],
      "dur": 5.6
     },
@@ -1259,13 +1149,10 @@
     {
      "id": "family_tree-06",
      "type": "stock",
-     "query": "pyrenees mountains",
+     "query": "cave entrance",
      "queries": [
-      "tree branches",
-      "mountains spain",
       "cave",
-      "limestone cave",
-      "cave water"
+      "cave light"
      ],
      "dur": "rest"
     }
@@ -1280,37 +1167,28 @@
      "type": "stock",
      "query": "cave entrance forest",
      "queries": [
-      "karst landscape",
-      "cave",
-      "limestone",
-      "limestone cave",
-      "cave water"
+      "cave entrance",
+      "forest cave"
      ],
      "dur": 5.93
     },
     {
      "id": "protect-02",
      "type": "stock",
-     "query": "karst landscape",
+     "query": "limestone cliff",
      "queries": [
-      "cave entrance forest",
-      "cave",
-      "limestone",
-      "limestone cave",
-      "cave water"
+      "limestone mountain",
+      "rock cliff"
      ],
      "dur": 5.93
     },
     {
      "id": "protect-03",
      "type": "stock",
-     "query": "cave",
+     "query": "picos de europa",
      "queries": [
-      "cave entrance forest",
-      "karst landscape",
-      "limestone",
-      "limestone cave",
-      "cave water"
+      "cantabria",
+      "asturias"
      ],
      "dur": 7.47,
      "overlay": {
@@ -1325,12 +1203,9 @@
     {
      "id": "protect-04",
      "type": "stock",
-     "query": "limestone",
+     "query": "cave light",
      "queries": [
-      "cave entrance forest",
-      "karst landscape",
       "cave",
-      "limestone cave",
       "cave water"
      ],
      "dur": "rest"
