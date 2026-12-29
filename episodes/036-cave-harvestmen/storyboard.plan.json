@@ -1,0 +1,669 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 036 (new Ischyropsalis cave harvestmen, Cantabria and Asturias). English overlays.",
+ "stock_profile": "cave-harvestmen",
+ "max_shot": 7.0,
+ "fallback": [
+  "cave",
+  "limestone cave",
+  "cave water"
+ ],
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "cave darkness",
+    "cave entrance",
+    "limestone cave"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Deep under the mountains of northern Spain",
+     "data": {
+      "text": "Cantabria & Asturias, Spain",
+      "sub": "caves · 2026"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "cave dripping water",
+    "underground river cave",
+    "cave stalactites"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "So what are these creatures?",
+     "data": {
+      "text": "3 new species",
+      "sub": "genus Ischyropsalis"
+     }
+    }
+   ]
+  },
+  "not_spider": {
+   "queries": [
+    "harvestman",
+    "daddy longlegs",
+    "harvestman macro",
+    "opiliones"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "They are harvestmen",
+     "data": {
+      "text": "harvestmen (Opiliones)",
+      "sub": "arachnids — but not spiders"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "And harvestmen have just two eyes",
+     "data": {
+      "text": "2 eyes · no silk",
+      "sub": "spiders usually have 8 eyes"
+     }
+    }
+   ]
+  },
+  "the_myth": {
+   "queries": [
+    "daddy longlegs",
+    "harvestman leaf",
+    "harvestman walking",
+    "harvestman forest"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "There's a famous story about them",
+     "data": {
+      "text": "MYTH: the deadliest venom",
+      "sub": "\"but the fangs are too small\""
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "It's a myth",
+     "data": {
+      "text": "no venom · no fangs",
+      "sub": "Burke Museum · National Geographic"
+     }
+    }
+   ]
+  },
+  "ancient": {
+   "queries": [
+    "moss macro",
+    "fossil rock",
+    "primitive plants moss"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "The first known harvestman fossils",
+     "data": {
+      "value": 405,
+      "group": false,
+      "label": "million years",
+      "note": "the oldest known harvestman fossils",
+      "prefix": "≈ "
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "Today, scientists know",
+     "data": {
+      "value": 6700,
+      "label": "species of harvestmen",
+      "suffix": "+",
+      "note": "described so far"
+     }
+    }
+   ]
+  },
+  "strong_shears": {
+   "queries": [
+    "harvestman macro",
+    "arachnid macro",
+    "harvestman"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The name comes from ancient Greek",
+     "data": {
+      "text": "Ischyropsalis = \"strong shears\"",
+      "sub": "ancient Greek"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Their bodies are small",
+     "data": {
+      "text": "body ≈ 4–8.5 mm",
+      "sub": "jaws (chelicerae) up to ≈ 2× the body"
+     }
+    }
+   ]
+  },
+  "snail_hunter": {
+   "queries": [
+    "snail forest",
+    "snail shell moss",
+    "snail macro",
+    "beech forest",
+    "alps mountains forest"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "The genus lives mainly in the mountains of Europe",
+     "data": {
+      "title": "Where Ischyropsalis lives",
+      "center": [
+       45.5,
+       9.0
+      ],
+      "span_km": 2700,
+      "borders": true,
+      "areas": [
+       {
+        "lat": 46.6,
+        "lon": 10.5,
+        "label": "Alps"
+       },
+       {
+        "lat": 47.8,
+        "lon": 24.0,
+        "label": "Carpathians"
+       },
+       {
+        "lat": 42.6,
+        "lon": 13.6,
+        "label": "Apennines"
+       },
+       {
+        "lat": 43.0,
+        "lon": -4.8,
+        "label": "N. Iberia"
+       }
+      ],
+      "note": "simplified, mainly mountains"
+     }
+    }
+   ]
+  },
+  "karst": {
+   "queries": [
+    "limestone mountains",
+    "karst",
+    "cave river",
+    "cantabria mountains",
+    "limestone cliffs"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "Along the north coast of Spain",
+     "data": {
+      "title": "Cantabrian Mountains",
+      "center": [
+       43.15,
+       -4.6
+      ],
+      "span_km": 330,
+      "borders": true,
+      "points": [
+       {
+        "lat": 43.41,
+        "lon": -3.42,
+        "label": "Laredo"
+       },
+       {
+        "lat": 43.35,
+        "lon": -3.33,
+        "label": "Guriezo"
+       },
+       {
+        "lat": 43.39,
+        "lon": -6.07,
+        "label": "Grado"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 43.18,
+        "lon": -4.05,
+        "label": "Cantabria"
+       },
+       {
+        "lat": 43.25,
+        "lon": -5.95,
+        "label": "Asturias"
+       },
+       {
+        "lat": 43.75,
+        "lon": -4.6,
+        "label": "Bay of Biscay"
+       }
+      ],
+      "note": "positions approximate"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "In just two Spanish regions",
+     "data": {
+      "value": 20000,
+      "label": "caves documented",
+      "note": "in Cantabria and Asturias",
+      "prefix": "≈ "
+     }
+    }
+   ]
+  },
+  "dark_life": {
+   "queries": [
+    "dark cave",
+    "cave water drops",
+    "cave stalactites dark",
+    "moss rock"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Animals that live only in caves",
+     "data": {
+      "text": "life in the dark",
+      "sub": "no color · small or no eyes · long thin legs"
+     }
+    }
+   ]
+  },
+  "the_problem": {
+   "queries": [
+    "cave rock",
+    "specimen jars",
+    "museum jars",
+    "laboratory jars"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Many of these cave harvestmen look almost the same",
+     "data": {
+      "text": "look-alikes",
+      "sub": "and males and females differ"
+     }
+    }
+   ]
+  },
+  "the_study": {
+   "queries": [
+    "microscope laboratory",
+    "dna laboratory",
+    "microscope",
+    "laboratory samples"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Then a team from the University of Oviedo",
+     "data": {
+      "text": "University of Oviedo",
+      "sub": "Ricardo López-Alonso and colleagues"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "They studied harvestmen from fifteen caves",
+     "data": {
+      "text": "15 caves",
+      "sub": "electron microscope + 2 DNA markers"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The results were published",
+     "data": {
+      "text": "European Journal of Taxonomy",
+      "sub": "announced 29 Dec 2026"
+     }
+    }
+   ]
+  },
+  "impressa": {
+   "queries": [
+    "cave river",
+    "cantabria coast",
+    "coast cliffs sea",
+    "underground stream"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The first is Ischyropsalis impressa",
+     "data": {
+      "text": "Ischyropsalis impressa",
+      "sub": "La Baja Cave, Laredo · collected 2004"
+     }
+    }
+   ]
+  },
+  "aguerana": {
+   "queries": [
+    "green valley mountains",
+    "cave dark",
+    "limestone cave",
+    "forest valley"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The second is Ischyropsalis aguerana",
+     "data": {
+      "text": "Ischyropsalis aguerana",
+      "sub": "La Pasada Cave · collected April 1993"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "Its body is just over five millimeters long",
+     "data": {
+      "value": 5.3,
+      "decimals": 2,
+      "label": "mm — first jaw segment",
+      "note": "body: 5.14 mm"
+     }
+    }
+   ]
+  },
+  "damiani": {
+   "queries": [
+    "cave stream",
+    "cave water",
+    "mossy forest",
+    "cave darkness"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The third is the newest find",
+     "data": {
+      "text": "Ischyropsalis damiani",
+      "sub": "Elvira Cave, Somines (Grado) · 2023"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "And so far, this species is known",
+     "data": {
+      "text": "known from one cave",
+      "sub": "Asturias"
+     }
+    }
+   ]
+  },
+  "family_tree": {
+   "queries": [
+    "tree branches",
+    "pyrenees mountains",
+    "mountains spain",
+    "cave"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The Spanish species split into two big branches",
+     "data": {
+      "text": "two branches",
+      "sub": "Pyrenean · Cantabrian"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "Today, sixteen species",
+     "data": {
+      "value": 16,
+      "label": "species in northern Spain",
+      "note": "7 on the surface · 9 only in caves"
+     }
+    }
+   ]
+  },
+  "protect": {
+   "queries": [
+    "cave entrance forest",
+    "karst landscape",
+    "cave",
+    "limestone"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "So far, only two of these cave harvestmen",
+     "data": {
+      "text": "Natura 2000",
+      "sub": "only 2 cave species inside protected areas"
+     }
+    }
+   ]
+  },
+  "finale": {
+   "queries": [
+    "cave light",
+    "cave dripping water",
+    "forest mountains fog",
+    "cave entrance",
+    "harvestman",
+    "spain mountains sunset"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "So, what are these creatures?",
+     "data": {
+      "text": "harvestmen, not spiders",
+      "sub": "tiny cave dwellers with enormous jaws"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "What other creatures",
+     "data": {
+      "text": "Cantabria & Asturias",
+      "sub": "2026"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook-02": {
+   "type": "external-image",
+   "source": "commons:File:Ischyropsalis luteipes.jpg",
+   "motion": "push-in",
+   "caption": "Ischyropsalis luteipes · a known species, not one of the new ones"
+  },
+  "hook-03": {
+   "type": "external-image",
+   "source": "commons:File:EL SOPLAO, SANTANDER.jpg",
+   "motion": "push-in",
+   "caption": "El Soplao cave, Cantabria"
+  },
+  "not_spider-01": {
+   "type": "external-image",
+   "source": "commons:File:Harvestman (Opiliones) (7838697828).jpg",
+   "motion": "push-in",
+   "caption": "a harvestman"
+  },
+  "not_spider-02": {
+   "type": "external-image",
+   "source": "commons:File:Phalangium opilio MHNT Face.jpg",
+   "motion": "push-in",
+   "caption": "harvestman Phalangium opilio"
+  },
+  "not_spider-03": {
+   "type": "external-image",
+   "source": "commons:File:Harvestman Opiliones. Harvestman. Opiliones. Leiobunum rotundum Female - Flickr - gailhampshire.jpg",
+   "motion": "push-in"
+  },
+  "not_spider-04": {
+   "type": "external-image",
+   "source": "commons:File:Phalangium opilio female front Bytom.jpg",
+   "motion": "push-in"
+  },
+  "not_spider-05": {
+   "type": "external-image",
+   "source": "commons:File:Phalangium opilio female dorsal Bytom.jpg",
+   "motion": "push-in",
+   "caption": "one round body"
+  },
+  "ancient-02": {
+   "type": "video",
+   "source": "veo:devonian_harvestman",
+   "veo": {
+    "prompt": "Macro view of a tiny long-legged harvestman arachnid walking slowly among the first small leafless green land plants and wet mossy ground beside a shallow steaming hot spring pool, early Devonian landscape about 400 million years ago, soft hazy light, no animals other than the harvestman, no people, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "ancient-03": {
+   "type": "external-image",
+   "source": "commons:File:Rhynie chert.jpg",
+   "motion": "push-in",
+   "caption": "Rhynie chert · Early Devonian rock"
+  },
+  "ancient-04": {
+   "type": "external-image",
+   "source": "commons:File:Rhynie chert with Rhynia 1.png",
+   "motion": "push-in",
+   "caption": "Rhynie chert with early plants"
+  },
+  "strong_shears-02": {
+   "type": "external-image",
+   "source": "commons:File:Koch 1840 Die Arachniden fig. 604 Ischyropsalis kollari.jpg",
+   "motion": "none",
+   "caption": "Ischyropsalis kollari · drawing by C. L. Koch, 1840"
+  },
+  "strong_shears-03": {
+   "type": "external-image",
+   "source": "commons:File:Ischyropsalis luteipes 1.jpg",
+   "motion": "push-in",
+   "caption": "Ischyropsalis luteipes · the jaws"
+  },
+  "snail_hunter-01": {
+   "type": "external-image",
+   "source": "commons:File:Snail-forest.JPG",
+   "motion": "push-in"
+  },
+  "snail_hunter-02": {
+   "type": "external-image",
+   "source": "commons:File:Koch 1840 Die Arachniden fig. 603 Ischyropsalis helwigii.jpg",
+   "motion": "none",
+   "caption": "Ischyropsalis hellwigi · drawing by C. L. Koch, 1840"
+  },
+  "snail_hunter-03": {
+   "type": "external-image",
+   "source": "commons:File:Snail shell on the forest floor (47023287384).jpg",
+   "motion": "push-in"
+  },
+  "karst-02": {
+   "type": "external-image",
+   "source": "commons:File:Mina de Hierro - Monte Vizmaya (Cantabria).JPG",
+   "motion": "push-in",
+   "caption": "limestone karst · Cantabria"
+  },
+  "karst-03": {
+   "type": "external-image",
+   "source": "commons:File:Formación kárstica en Islares.jpg",
+   "motion": "push-in",
+   "caption": "karst near Islares, Cantabria"
+  },
+  "karst-04": {
+   "type": "external-image",
+   "source": "commons:File:Nacimiento del río Asón I.JPG",
+   "motion": "push-in",
+   "caption": "source of the Asón river, Cantabria"
+  },
+  "dark_life-02": {
+   "type": "external-image",
+   "source": "commons:File:Mammoth Cave National Park EYELESSC.jpg",
+   "motion": "push-in",
+   "caption": "an eyeless cave crayfish · USA (example)"
+  },
+  "dark_life-03": {
+   "type": "external-image",
+   "source": "commons:File:Parque Nacional Serra da Bodoquena Paulo Robson de Souza (9).jpg",
+   "motion": "push-in",
+   "caption": "a pale cave fish · Brazil (example)"
+  },
+  "the_study-01": {
+   "type": "external-image",
+   "source": "commons:File:Claustru vieyu de la Universidá d'Uviéu.jpg",
+   "motion": "push-in",
+   "caption": "University of Oviedo"
+  },
+  "the_study-03": {
+   "type": "external-image",
+   "source": "commons:File:1. Közeledő álskorpió Öl(el)ő karok 72dpi.jpg",
+   "motion": "none",
+   "caption": "electron microscope image · a pseudoscorpion (example)"
+  },
+  "impressa-02": {
+   "type": "external-image",
+   "source": "commons:File:Laredo.jpg",
+   "motion": "push-in",
+   "caption": "Laredo, Cantabria"
+  },
+  "aguerana-01": {
+   "type": "external-image",
+   "source": "commons:File:Valle de Guriezo - panoramio.jpg",
+   "motion": "push-in",
+   "caption": "Guriezo · the Agüera valley"
+  },
+  "aguerana-02": {
+   "type": "video",
+   "source": "veo:museum_jar_1993",
+   "veo": {
+    "prompt": "Slow push-in along a dim old museum shelf crowded with small glass specimen jars in alcohol with handwritten paper labels, one jar holding a tiny pale long-legged arachnid with very long pincer jaws, dust in a beam of light, quiet atmosphere, no people, no readable text, no logos",
+    "seconds": 7
+   }
+  },
+  "aguerana-03": {
+   "type": "external-image",
+   "source": "commons:File:Ischyropsalis luteipes.jpg",
+   "motion": "pull-out",
+   "caption": "Ischyropsalis luteipes (example of the jaws)"
+  },
+  "aguerana-05": {
+   "type": "external-image",
+   "source": "commons:File:Guriezo, Cantabria, Spain - panoramio.jpg",
+   "motion": "push-in",
+   "caption": "Guriezo, Cantabria"
+  },
+  "damiani-01": {
+   "type": "external-image",
+   "source": "commons:File:Vista de Grado, Asturias.jpg",
+   "motion": "push-in",
+   "caption": "Grado, Asturias"
+  },
+  "damiani-02": {
+   "type": "video",
+   "source": "veo:elvira_cave_harvestman",
+   "veo": {
+    "prompt": "Macro view deep inside a dark wet limestone cave lit only by a faint soft light: a tiny pale harvestman arachnid with very long pincer-like jaws and long thin legs walks slowly over a damp rock beside a small underground stream, water drops falling, no people, no lamps, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "finale-03": {
+   "type": "external-image",
+   "source": "commons:File:Ischyropsalis luteipes 1.jpg",
+   "motion": "push-in",
+   "caption": "Ischyropsalis luteipes"
+  }
+ }
+}
