@@ -1,4 +1,32 @@
-# HANDOFF — Film of Dream (state on 2026-12-28)
+# HANDOFF — Film of Dream (state on 2026-12-29)
+
+## Episode 036 «Three new cave harvestmen (Ischyropsalis) from Cantabria and Asturias» — uploaded UNLISTED (scheduled run, 2026-12-29)
+**Кратко для Бориса (по-русски):**
+- **036 — «Jaws Longer Than Its Body: New Cave Creatures Found in Spain»** — https://youtu.be/_4GP9kxzz_Q
+  (unlisted, категория 24 — проверено yt-check run 52636135044; обложка стоит — лог загрузки «thumbnail set»; `containsSyntheticMedia: true` отправляет `yt_upload.py` всегда, хотя реконструкций в этом выпуске нет). Длина **8:57**. Публичный статус и дату ставите вы.
+- **Предлагаемая дата: 2027-01-08, 14:00 UTC** — если 034 ставите на 2027-01-06 и 035 на 2027-01-07 (yt-check run 52618531624, 2026-12-29: 032 → 01-04, 033 → 01-05 — private + publishAt; 034 и 035 — unlisted без даты).
+- Тема: Университет Овьедо описал **три новых вида пещерных сенокосцев рода *Ischyropsalis*** — *I. impressa* (пещера La Baja, Ларедо, Кантабрия; голотип 2004), *I. aguerana* (пещера La Pasada, Гуриэсо; голотип собран **в апреле 1993 — 33 года без имени**; базальный членик хелицеры 5,30 мм длиннее тела 5,14 мм) и *I. damiani* (пещера Elvira, Сомина, Градо, Астурия; 02.10.2023; известен из одной пещеры). ДНК (COI, EF1-α) + электронный микроскоп, 15 пещер; 16 видов на севере Испании (7 наземных, 9 пещерных); в Natura 2000 — только 2 пещерных вида. Вокруг: сенокосцы — не пауки (2 глаза, нет шёлка, миф о яде), ископаемые ≈ 405 млн лет, родственник *I. hellwigi* ест улиток, карст Кантабрии (≈ 20 000 пещер).
+  Статья López-Alonso et al., *European Journal of Taxonomy* 1104; новость — **испанская** (EFE/elDiario, Europa Press/Teleprensa, Ecoticias, La Noción — все 29.12.2026). По-английски новостей нет. Настроение: **жутковатое / удивительное** (после трогательного 035 и загадочного 034).
+- **YouTube проверен** (yt-search run 52605158620 + WebSearch по youtube.com, EN/ES): о трёх новых видах **нет ни одного видео** — приоритет 1. **Важно:** про сам род по-английски есть ролик EntoExplorer «The Armor Breakers — Ischyropsalis Harvestmen Who Hunt Snails» (11:07, март 2026, 180 тыс.) — поэтому улитки у нас одна короткая сцена, основа — пещеры, ДНК и три новых вида (как в 033 с ящерицей). Если считаете, что это уже «тема на английском», — решение за вами.
+- **Отброшены в этом запуске:** Lilliputia (эоценовое парнокопытное, Индия — только фрагменты челюстей), каратауский архар (нет фактов), рыбы-клоуны (персонаж «Немо»), божья коровка Чили (было в 018), скорпион Антофагасты (было в 013). Подробно — в `script.md`.
+- **Реконструкций нет: Google ответил HTTP 402 «prepayment credits are depleted»** (run 52613895311) — **предоплаченный баланс Gemini закончился**, ничего не сгенерировано и не оплачено. Три места заменены стоком. В счётчике `data/veo_spend.json` три неудачных резерва ($1.47) остались записанными (так делали и раньше) → по счётчику декабрь **$31.43**, реально оплачено **$29.96** (потолок $40). Чтобы реконструкции снова работали — пополнить баланс (шаги ниже).
+- Обложки: A «IT'S NOT A SPIDER» (`thumbnail.jpg`), B «33 YEARS WITHOUT A NAME» (`thumbnail_b.jpg`), C «WHAT LIVES IN THIS CAVE?» (`thumbnail_c.jpg`) — в `episodes/036-cave-harvestmen/`, для Test & Compare.
+- Мелочи, на которые стоит глянуть: **самих новых видов в видео нет** (свободных фото нет) — показаны *I. luteipes* (известный иберийский вид, подписан «not one of the new ones»; он же на обложке) и рисунки Коха 1840 г.; пещеры Ла-Баха, Ла-Пасада и Эльвира — не они (общий сток пещер без подписей; подписаны только Ларедо, Гуриэсо, Градо, карст Кантабрии); под «University of Oviedo» — общая лаборатория (руки в перчатках, лиц нет; фото здания отказал детектор лиц); 4:28–4:38 — два похожих клипа «пещера за водопадом» подряд; 0:22 — пирамидка из камней в первом кадре клипа с каплями; электронный снимок — многоножки (подписан «example»); бледный пещерный рак (США) и рыба (Бразилия) подписаны «example»; счётчики «5,994+», «19,527», «4.81» — промежуточные числа анимации; Европа и Кантабрия на картах — упрощённо. Произношение (ASR, послушать): Ischyropsalis → «ischoropsilus/ascaropsilus» (2:32, 5:30, 6:40), Agüera → «aguirre» (6:03, 6:25), aguerana → «agarana», Somines → «samines», chelicerae → «calisseri» (2:46).
+
+**Details (Claude Code):**
+- Folder `episodes/036-cave-harvestmen` (`"language": "en"`, en-US-AndrewNeural, 1327 words, voice 8:57). Subscribe: word «subscribe» at 0:31 and 8:48 (narration timeline). Uploaded by `upload-built.yml` (run 52635439749) from the reviewed build run **52630389869**.
+- New stock profile `cave-harvestmen` (natural caves, karst, harvestmen, snails, Cantabrian coast/mountains; no people/cavers/headlamps, horror, bats, show-cave lights, cave art, mines).
+- Pixabay has only 4 harvestman clips → 25 picture shots (Commons: Phalangium opilio and other harvestmen, Ischyropsalis luteipes, Koch 1840 drawings of I. kollari and I. hellwigi, Rhynie chert, snails, Cantabrian karst, Laredo, Guriezo, Grado, eyeless cave crayfish, cave fish, SEM millipedes) + 63 Pixabay clips; English overlays and 2 code maps.
+- realimg check refused 16 pictures for false face hits (harvestmen, snails, Rhynie chert, El Soplao, university cloister) → replaced before the build; **no faces_ok used**.
+- Builds: 1 (52618082428) and 2 (52620178874) stopped at stock fetch (vertical clips pix:301098/359378, a mine tunnel, black bars pix:150754) → replaced. 3 (52623066773) reviewed (all 9 sheets every 2 s) → 2 fixes (pharmacy jars under the 1993 specimen; finale lower-third over an unrelated sunset). 4 (52630389869) reviewed: changed places checked on sheets 07 (cave waterfall instead of pharmacy jars) and 09 (finale lower-third), sheet 05 re-checked, other picks the same as build 3; no faces of people, no logos, no Cyrillic in frames; length 8:57.
+- Azure TTS answered 429 in builds (retried by the script).
+- Leftover branch `claude/push-test` (push check of this run) — harmless.
+
+### Что нужно от Бориса: пополнить баланс Gemini (реконструкции)
+1. Откройте https://aistudio.google.com/billing (аккаунт с ключом GEMINI_API_KEY).
+2. Пополните предоплату (Add funds) — сумму решаете вы; потолок в коде ($40/месяц) не меняется.
+3. Больше ничего делать не нужно: следующий выпуск снова сможет делать реконструкции.
+
 
 ## Episode 035 «Whale survey in the western Sea of Okhotsk (TINRO, 2026)» — uploaded UNLISTED (scheduled run, 2026-12-28)
 **Кратко для Бориса (по-русски):**

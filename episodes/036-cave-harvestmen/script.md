@@ -104,3 +104,10 @@
 - Питание новых пещерных видов в источниках не описано → в тексте улиток ест только родственник *I. hellwigi*; слово «hunter» про новые виды не используется (в хуке — «a tiny creature»).
 - Перевод «Schneckenkanker» = «snail harvestman» (Schnecke — улитка, Kanker — сенокосец) — перевод названия, приведённого в библиографии; в тексте «In German, its name even means the snail harvestman».
 - Произношение (Andrew, en-US): Ischyropsalis, chelicerae, Cantabria, Asturias, Oviedo, López-Alonso, Laredo, Agüera, Biscay, Somines, Damián, Natura — проверить по `asr-diff.md`.
+
+## Картинки в сборке (Claude Code, 2026-12-29)
+- 25 кадров-картинок Commons (сенокосцы Phalangium opilio и др., *Ischyropsalis luteipes* — известный вид, подписан «not one of the new ones», рисунки К. Л. Коха 1840 г. *I. kollari* и *I. hellwigi*, риниевый кремень, улитки, карст Кантабрии, Ларедо, Гуриэсо, Градо, безглазый пещерный рак (США) и бледная пещерная рыба (Бразилия) с пометкой «example», СЭМ-снимок многоножек «example»), 63 клипа Pixabay (на Pixabay всего 4 клипа с сенокосцами), 2 карты кодом.
+- **Самих новых видов и их пещер (La Baja, La Pasada, Elvira) в видео нет** — свободных фото нет; пещеры — общий сток без подписей.
+- Детектор лиц отказал 16 картинкам (ложные срабатывания: сенокосцы, улитки, кремень, El Soplao, клуатр университета) — заменены до сборки;  не используется.
+- Реконструкций нет (HTTP 402 — баланс Gemini исчерпан).
+- Ссылка: https://youtu.be/_4GP9kxzz_Q (сборка 52630389869, загрузка 52635439749).
