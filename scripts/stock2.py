@@ -773,6 +773,32 @@ TOPIC_PROFILES = {
              "dolphins, cold northern sea, waves, fog, sea ice, Kamchatka/Sakhalin/Hokkaido/Kuril coasts, seabirds, a research "
              "ship from the deck (boats allowed); no people/faces/divers/tourists, whaling/hunting/dead or stranded animals/"
              "nets/pollution, aquariums/shows/captivity, tropical seas/reefs, Antarctica/penguins, war/navy, ports/cities."),
+    "baked-stone": dict(   # 037 heat-treated chert at Coves del Fem (Montsant, Catalonia): flint/stones, fire/embers, Montsant cliffs and river, wheat, pottery, coasts
+        allow=set(), vessels=False,
+        forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face",
+                "portrait", "tourist", "tourists", "crowd", "selfie", "couple", "family", "friends", "hiker", "hikers",
+                "climber", "climbing", "camping", "tent", "marshmallow", "sausage", "barbecue", "bbq", "grill", "beer",
+                "wine glass", "party", "festival", "concert", "christmas", "santa", "candle", "candles", "fireworks",
+                "wildfire", "forest fire", "burning house", "firefighter", "explosion", "bomb", "war", "military", "soldier",
+                "weapon", "weapons", "gun", "knife attack", "blood", "hunting", "hunter", "kill", "dead", "death", "skull",
+                "skeleton", "caveman", "costume", "cosplay", "fantasy", "dragon", "magic", "witch", "halloween", "horror",
+                "cartoon", "3d", "animation", "render", "cgi", "ai", "illustration", "drawing", "logo", "brand", "text",
+                "phone", "screen", "car", "cars", "road", "traffic", "city", "town", "village", "house", "building",
+                "church", "chapel", "cross", "religious", "statue", "factory", "steel", "welding", "foundry", "forge",
+                "blacksmith", "glass blowing", "pizza", "restaurant", "kitchen", "chef", "cooking", "desert", "cactus",
+                "tropical", "palm", "palms", "usa", "arizona", "utah"},
+        any={"flint", "stone", "stones", "rock", "rocks", "pebble", "pebbles", "chert", "quartz", "mineral", "minerals",
+             "fire", "flame", "flames", "embers", "ember", "coal", "coals", "ash", "campfire", "bonfire", "hearth",
+             "fireplace", "smoke", "heat", "furnace", "kiln", "cliff", "cliffs", "mountain", "mountains", "canyon",
+             "cave", "rock shelter", "river", "stream", "water", "valley", "forest", "pine", "olive", "vineyard",
+             "vineyards", "spain", "catalonia", "mediterranean", "coast", "sea", "waves", "beach", "shell", "shells",
+             "wheat", "grain", "field", "barley", "pottery", "clay", "ceramic", "archaeology", "excavation", "museum",
+             "laboratory", "microscope", "science", "sunset", "sunrise", "nature", "landscape", "south africa"},
+        note="Heat-treated chert at Coves del Fem (Montsant, Catalonia, ~7,400 years ago): flint/stones/pebbles, fire, embers, "
+             "hearths, furnaces/kilns, Montsant-like conglomerate cliffs and rivers, Mediterranean hills/vineyards, wheat, "
+             "pottery/clay, shells, coasts (Pinnacle Point), labs/microscopes without faces; no people/faces/tourists, "
+             "barbecue/camping/parties, wildfires/explosions, weapons/hunting/blood, cavemen costumes, forges/foundries, "
+             "kitchens/pizza ovens, cities/churches; 16:9, no black bars"),
     "cave-harvestmen": dict(   # 036 new Ischyropsalis harvestmen from caves of Cantabria and Asturias: caves, karst, underground rivers, harvestmen, snails, Cantabrian coast/mountains
         allow=set(), vessels=False,
         forbid={"child", "children", "kid", "kids", "girl", "boy", "woman", "man", "men", "people", "person", "face",
