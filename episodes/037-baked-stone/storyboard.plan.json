@@ -83,7 +83,8 @@
   "finale-06": "pix:120120",
   "finale-07": "pix:226572",
   "finale-08": "pix:226354",
-  "finale-09": "pix:102102"
+  "finale-09": "pix:102102",
+  "the_result-03": "pix:15287"
  },
  "scenes": {
   "hook": {
@@ -650,16 +651,15 @@
   },
   "strange_shine-04": {
    "type": "external-image",
-   "source": "commons:File:Flint Nodule (FindID 418867).jpg",
-   "motion": "push-in",
-   "caption": "flint: rough outside, glossy break (example)"
+   "source": "commons:File:Flint nodule with cortex from the flint mine of Rijckholt-Sint Geertruid, Netherlands, 4500-3000 BC-DSC05179.jpg",
+   "motion": "pan-right",
+   "caption": "a dull crust, a darker stone inside (example)"
   },
   "strange_shine-05": {
    "type": "external-image",
-   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
+   "source": "commons:File:Flint Nodule (FindID 418867).jpg",
    "motion": "push-in",
-   "caption": "a glossy break in flint (example)",
-   "asset_id": "vanport_flint_19"
+   "caption": "a glossy break in flint (example)"
   },
   "fire_secret-07": {
    "type": "external-image",
@@ -678,13 +678,6 @@
    "source": "commons:File:Muffle furnace 2013.jpg",
    "motion": "push-in",
    "caption": "inside a laboratory furnace (example)"
-  },
-  "the_result-03": {
-   "type": "external-image",
-   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 18.jpg",
-   "motion": "push-in",
-   "caption": "flint (example)",
-   "asset_id": "vanport_flint_18"
   },
   "no_thermometer-04": {
    "query": "embers ash",
@@ -765,17 +758,16 @@
   },
   "fire_secret-06": {
    "type": "external-image",
-   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
+   "source": "commons:File:Mesolithic to Neolithic flint flake tools (FindID 200457).jpg",
    "motion": "pull-out",
-   "caption": "a glossy break in flint (example)",
-   "asset_id": "vanport_flint_19"
+   "caption": "flint flakes (example)"
   },
   "finale-05": {
    "type": "external-image",
-   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
-   "motion": "push-in",
-   "caption": "a glossy break in flint (example)",
-   "asset_id": "vanport_flint_19"
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 16.jpg",
+   "motion": "pan-right",
+   "caption": "flint (example)",
+   "asset_id": "vanport_flint_16"
   }
  }
 }
