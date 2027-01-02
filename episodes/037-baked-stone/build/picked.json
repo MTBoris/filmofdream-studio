@@ -302,7 +302,7 @@
   },
   {
    "scene": "two_peoples",
-   "duration": 27.74,
+   "duration": 27.75,
    "shots": [
     {
      "id": "two_peoples-01",
@@ -408,7 +408,7 @@
   },
   {
    "scene": "newcomers",
-   "duration": 30.05,
+   "duration": 30.04,
    "shots": [
     {
      "id": "newcomers-01",
@@ -1261,7 +1261,7 @@
       "mountains"
      ],
      "dur": 5.25,
-     "pick": "pix:78787"
+     "pick": "pix:234516"
     },
     {
      "id": "no_thermometer-02",
@@ -1730,17 +1730,11 @@
     },
     {
      "id": "why_matters-02",
-     "type": "stock",
-     "query": "clay pottery",
-     "queries": [
-      "wheat field",
-      "fire",
-      "mountains sunset",
-      "stones",
-      "mountains"
-     ],
+     "type": "external-image",
+     "motion": "pan-left",
      "dur": 5.45,
-     "pick": "pix:73432"
+     "source": "commons:File:Cerámica cardial. Museo Arqueológico Municipal de Alcoy 01.jpg",
+     "caption": "Early Neolithic pottery · Alcoy, Spain (example)"
     },
     {
      "id": "why_matters-03",
@@ -1754,7 +1748,7 @@
       "mountains"
      ],
      "dur": 5.45,
-     "pick": "pix:34532"
+     "pick": "pix:140550"
     },
     {
      "id": "why_matters-04",
@@ -1774,7 +1768,7 @@
   },
   {
    "scene": "finale",
-   "duration": 48.04,
+   "duration": 48.05,
    "shots": [
     {
      "id": "finale-01",

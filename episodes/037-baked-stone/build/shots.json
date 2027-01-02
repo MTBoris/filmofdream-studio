@@ -1550,7 +1550,7 @@
     "mountains"
    ],
    "dur": 5.25,
-   "pick": 78787,
+   "pick": 234516,
    "scene": "no_thermometer",
    "n": 0,
    "start": 337.12,
@@ -1714,7 +1714,7 @@
      "note": "radiocarbon date",
      "km_label": "km"
     },
-    "start": 376.623,
+    "start": 376.624,
     "end": 379.63
    },
    "pick": 46140,
@@ -1791,7 +1791,7 @@
      "sub": "southern France · more than 1,000 years later",
      "km_label": "km"
     },
-    "start": 389.741,
+    "start": 389.742,
     "end": 394.18
    },
    "pick": 40550,
@@ -2122,21 +2122,16 @@
   },
   {
    "id": "why_matters-02",
-   "type": "stock",
-   "query": "clay pottery",
-   "queries": [
-    "wheat field",
-    "fire",
-    "mountains sunset",
-    "stones",
-    "mountains"
-   ],
+   "type": "external-image",
+   "motion": "pan-left",
    "dur": 5.45,
-   "pick": 73432,
+   "source": "commons:File:Cerámica cardial. Museo Arqueológico Municipal de Alcoy 01.jpg",
+   "caption": "Early Neolithic pottery · Alcoy, Spain (example)",
    "scene": "why_matters",
    "n": 1,
    "start": 462.15,
-   "end": 467.6
+   "end": 467.6,
+   "asset_id": "commons-cer-mica-cardial-museo-arqueol-gico-municipal-de-alcoy-01"
   },
   {
    "id": "why_matters-03",
@@ -2150,7 +2145,7 @@
     "mountains"
    ],
    "dur": 5.45,
-   "pick": 34532,
+   "pick": 140550,
    "scene": "why_matters",
    "n": 2,
    "start": 467.6,
