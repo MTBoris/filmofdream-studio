@@ -7,7 +7,84 @@
   "stones",
   "mountains"
  ],
- "picks": {},
+ "picks": {
+  "hook-01": "pix:257593",
+  "hook-03": "pix:198073",
+  "hook-04": "pix:2674",
+  "hook_question-01": "pix:234515",
+  "hook_question-02": "pix:348904",
+  "hook_question-03": "pix:206889",
+  "hook_question-04": "pix:163101",
+  "the_shelter-01": "pix:137819",
+  "the_shelter-03": "pix:187068",
+  "the_shelter-05": "pix:366071",
+  "the_shelter-07": "pix:98147",
+  "two_peoples-01": "pix:15609",
+  "two_peoples-03": "pix:89769",
+  "two_peoples-04": "pix:121876",
+  "two_peoples-06": "pix:17285",
+  "newcomers-03": "pix:22183",
+  "newcomers-05": "pix:184069",
+  "newcomers-06": "pix:74888",
+  "bad_stone-01": "pix:94048",
+  "bad_stone-04": "pix:127740",
+  "bad_stone-06": "pix:53385",
+  "bad_stone-07": "pix:204199",
+  "bad_stone-09": "pix:37752",
+  "strange_shine-01": "pix:74254",
+  "strange_shine-03": "pix:190325",
+  "fire_secret-01": "pix:29316",
+  "fire_secret-02": "pix:8625",
+  "fire_secret-03": "pix:117133",
+  "fire_secret-04": "pix:76396",
+  "fire_secret-05": "pix:40809",
+  "fire_secret-08": "pix:206887",
+  "the_danger-01": "pix:207893",
+  "the_danger-02": "pix:36847",
+  "the_danger-03": "pix:15450",
+  "the_danger-06": "pix:10018",
+  "the_lab-01": "pix:76395",
+  "the_lab-02": "pix:74255",
+  "the_lab-03": "pix:201211",
+  "the_lab-05": "pix:65277",
+  "the_lab-08": "pix:216230",
+  "the_lab-09": "pix:17013",
+  "the_result-01": "pix:112569",
+  "the_result-02": "pix:217850",
+  "the_result-04": "pix:201025",
+  "the_result-05": "pix:288519",
+  "no_thermometer-01": "pix:78787",
+  "no_thermometer-02": "pix:211501",
+  "no_thermometer-03": "pix:129726",
+  "no_thermometer-04": "pix:1808",
+  "no_thermometer-05": "pix:71386",
+  "no_thermometer-06": "pix:176145",
+  "how_old-01": "pix:16685",
+  "how_old-02": "pix:46140",
+  "how_old-03": "pix:119717",
+  "how_old-04": "pix:34152",
+  "how_old-05": "pix:40550",
+  "how_old-06": "pix:21299",
+  "how_old-07": "pix:121877",
+  "how_old-08": "pix:119252",
+  "deep_roots-01": "pix:22619",
+  "deep_roots-02": "pix:243399",
+  "deep_roots-04": "pix:22713",
+  "deep_roots-07": "pix:107088",
+  "deep_roots-08": "pix:35558",
+  "deep_roots-09": "pix:85160",
+  "why_matters-01": "pix:67767",
+  "why_matters-02": "pix:73432",
+  "why_matters-03": "pix:34532",
+  "why_matters-04": "pix:131838",
+  "finale-01": "pix:203406",
+  "finale-03": "pix:8642",
+  "finale-04": "pix:140380",
+  "finale-06": "pix:120120",
+  "finale-07": "pix:226572",
+  "finale-08": "pix:226354",
+  "finale-09": "pix:102102"
+ },
  "scenes": {
   "hook": {
    "queries": [
@@ -288,19 +365,6 @@
       "label": "cracks inside",
       "prefix": "≈ "
      }
-    },
-    {
-     "template": "ocean-fact",
-     "cue": "The sweet spot was between",
-     "data": {
-      "value": [
-       200,
-       250
-      ],
-      "unit": "°C",
-      "label": "the sweet spot",
-      "note": "a window of ≈ 50 degrees"
-     }
     }
    ]
   },
@@ -331,14 +395,6 @@
      "data": {
       "text": "6 temperatures",
       "sub": "150 to 300 °C"
-     }
-    },
-    {
-     "template": "lower-third",
-     "cue": "The heat rose by only twelve degrees an hour",
-     "data": {
-      "text": "+12 °C per hour",
-      "sub": "then 2 hours hot, slow cooling"
      }
     }
    ]
@@ -606,12 +662,10 @@
    "asset_id": "vanport_flint_19"
   },
   "fire_secret-07": {
-   "query": "flint stone",
-   "queries": [
-    "stone macro",
-    "rock close up",
-    "pebbles macro"
-   ]
+   "type": "external-image",
+   "source": "commons:File:Flint-knapping Demonstration (27349458154).jpg",
+   "motion": "pull-out",
+   "caption": "knapping (modern demonstration)"
   },
   "the_lab-04": {
    "type": "external-image",
@@ -671,6 +725,57 @@
    "source": "commons:File:Riu Montsant - Ulldemolins 05.jpg",
    "motion": "push-in",
    "caption": "Montsant, Catalonia"
+  },
+  "the_danger-04": {
+   "type": "image",
+   "asset_id": "temp_window",
+   "motion": "none",
+   "label": "SCHEME"
+  },
+  "the_danger-05": {
+   "type": "image",
+   "asset_id": "temp_window",
+   "motion": "none",
+   "label": "SCHEME"
+  },
+  "the_lab-06": {
+   "type": "image",
+   "asset_id": "lab_recipe",
+   "motion": "none",
+   "label": "SCHEME"
+  },
+  "deep_roots-10": {
+   "type": "image",
+   "asset_id": "heat_timeline",
+   "motion": "none",
+   "label": "SCHEME"
+  },
+  "bad_stone-03": {
+   "type": "external-image",
+   "source": "commons:File:Percussor for flint knapping, flint - Museo Egizio, Turin S 4029 p01.jpg",
+   "motion": "push-in",
+   "caption": "a flint hammerstone · Museo Egizio, Turin (example)"
+  },
+  "strange_shine-06": {
+   "type": "external-image",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 16.jpg",
+   "motion": "pan-left",
+   "caption": "flint (example)",
+   "asset_id": "vanport_flint_16"
+  },
+  "fire_secret-06": {
+   "type": "external-image",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
+   "motion": "pull-out",
+   "caption": "a glossy break in flint (example)",
+   "asset_id": "vanport_flint_19"
+  },
+  "finale-05": {
+   "type": "external-image",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
+   "motion": "push-in",
+   "caption": "a glossy break in flint (example)",
+   "asset_id": "vanport_flint_19"
   }
  }
 }
