@@ -1652,7 +1652,7 @@
       "mountains"
      ],
      "dur": 4.9,
-     "pick": "pix:107088"
+     "pick": "pix:133861"
     },
     {
      "id": "deep_roots-08",
@@ -1772,20 +1772,10 @@
    "shots": [
     {
      "id": "finale-01",
-     "type": "stock",
-     "query": "mountains sunset",
-     "queries": [
-      "cliffs sunset",
-      "embers",
-      "fire night",
-      "river valley",
-      "stones",
-      "sunset mountains",
-      "campfire",
-      "fire",
-      "mountains"
-     ],
+     "type": "external-image",
+     "motion": "pull-out",
      "dur": 5.34,
+     "source": "commons:File:Riu Montsant - Ulldemolins 02.jpg",
      "overlay": {
       "template": "lower-third",
       "cue": "Early farmers at Coves del Fem",
@@ -1793,8 +1783,7 @@
        "text": "Coves del Fem",
        "sub": "Montsant, Catalonia"
       }
-     },
-     "pick": "pix:203406"
+     }
     },
     {
      "id": "finale-02",
@@ -1883,7 +1872,7 @@
       "mountains"
      ],
      "dur": 5.34,
-     "pick": "pix:226572"
+     "pick": "pix:121875"
     },
     {
      "id": "finale-08",
@@ -1901,7 +1890,7 @@
       "mountains"
      ],
      "dur": 5.34,
-     "pick": "pix:226354"
+     "pick": "pix:296971"
     },
     {
      "id": "finale-09",
@@ -1919,7 +1908,7 @@
       "mountains"
      ],
      "dur": "rest",
-     "pick": "pix:102102"
+     "pick": "pix:117381"
     }
    ]
   }
