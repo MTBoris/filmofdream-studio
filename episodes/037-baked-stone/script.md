@@ -13,14 +13,14 @@
 - Статья: **Minguell A., Terradas X., Palomo A., Schmidt P.** «A highly standardized technical procedure for chert heat treatment in the early Neolithic of north-eastern Iberia», *PLOS One*, **07.12.2026**, DOI 10.1371/journal.pone.0363741 (UAB, CSIC-IMF, Университет Тюбингена). Новость по-русски — **«Поиск», 01.01.2027**; по-английски — заметка phys.org (декабрь 2026; страница отсюда не открылась — в описание не включена).
 - **Приоритет 1:** о находке на YouTube **нет ни одного видео ни на одном языке**.
 - **Проверка YouTube 2027-01-01** (workflow **YouTube - topic search**, API, 10–15 результатов на запрос):
-  - run 53214591838 (тем же запуском проверялись и другие темы): «Coves del Fem flint heat treatment», «heated flint 7400 years Catalonia» (EN), «sílex tratamiento térmico Coves del Fem» (ES) — ничего по теме (0 результатов на испанский запрос).
-  - run (следующий): «early farmers Spain baked stone blades», «Neolithic heat treatment chert Spain 7400 years», «baked stone blades 7,400 years ago» (EN), «agricultores neolíticos horneaban piedra» (ES) — ничего по теме.
+  - run 53215000474 (тем же запуском проверялась и тема Сайбурча): «Coves del Fem flint heat treatment», «heated flint 7400 years Catalonia» (EN), «sílex tratamiento térmico Coves del Fem» (ES) — ничего по теме (0 результатов на испанский запрос).
+  - run 53215405809: «early farmers Spain baked stone blades», «Neolithic heat treatment chert Spain 7400 years», «baked stone blades 7,400 years ago» (EN), «agricultores neolíticos horneaban piedra» (ES) — ничего по теме.
   - WebSearch по youtube.com дополнительно не использовался как доказательство: в этом запуске он не находил роликов, которые API находил (см. гриф ниже).
 - **Отброшенные темы (этот запуск, все — из-за уже существующих видео, проверено через API yt-search):**
   - **ДНК кашалота во рту королевского грифа** (Коста-Рика/Перу, *Biology Letters* 09.12) — run 53213240198: два англ. ролика по 10 мин (FactNovaMoB, Feral Roar) + ~8 англ. Shorts, испанские, корейский.
   - **Голубая акула, найденная на YouTube** (Carcharhinus leiodon, *Conservation Science and Practice* 11.12) — англ. видео «This Shark Hid for 100 Years — Found on YouTube».
   - **Танское зеркало с драконом в Асуке** (Нара, 22.12) — ~10 англ. Shorts за 26.12–01.01 + японские ТВ-ролики.
-  - **Исламская башня и квартал гончаров в Гвадалахаре** (Испания, 30.12) — англ. Short уже 01.01, испанский — 31.12.
+  - **Исламская башня и квартал гончаров в Гвадалахаре** (Испания, 30.12) — англ. Short уже 01.01, испанский — 31.12 (run 53214591838, там же — Денисова, Siphonops, танское зеркало, кеа, охра неандертальцев).
   - **Новая безногая амфибия *Siphonops maria*** (Бразилия) — ~10 англ. Shorts; к тому же сюжет «120 лет в музее» повторяет 033/036.
   - **Неандертальцы и охра для шкур** (Зальцгиттер), **смех кеа/дельфинов/шимпанзе**, **осьминог-«движущийся камень»** — англ. видео есть.
   - **Бусины из скорлупы в Денисовой пещере** — мало фактов (нет датировок), Денисова широко снята.
@@ -115,3 +115,4 @@
 - **Самих находок Коуэс-дель-Фем и самого навеса в видео нет** (свободных фото нет): кремень — с подписями «example», скалы — река Монсан у Ульдемолинса (подписано).
 - Детектор лиц отказал 12 фото (ложные срабатывания на камнях и керамике) — заменены; `faces_ok` не используется.
 - Реконструкций нет (HTTP 402 — баланс Gemini исчерпан).
+- Ссылка: https://youtu.be/oeUZR6X82_k (сборка 53237533294, загрузка 53241563702).
