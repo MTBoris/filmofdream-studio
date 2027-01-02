@@ -1,0 +1,2364 @@
+{
+ "shots": [
+  {
+   "id": "hook-01",
+   "type": "stock",
+   "query": "campfire embers",
+   "queries": [
+    "flint stone",
+    "glowing embers",
+    "fire stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 2.87,
+   "pick": 257593,
+   "scene": "hook",
+   "n": 0,
+   "start": 0.0,
+   "end": 2.87
+  },
+  {
+   "id": "hook-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.04,
+   "asset_id": "vanport_flint_16",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 16.jpg",
+   "caption": "flint (example)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "in a rock shelter in Spain",
+    "data": {
+     "text": "Coves del Fem, Catalonia",
+     "sub": "≈ 7,400 years ago",
+     "km_label": "km"
+    },
+    "start": 3.466,
+    "end": 7.91
+   },
+   "scene": "hook",
+   "n": 1,
+   "start": 2.87,
+   "end": 7.91
+  },
+  {
+   "id": "hook-03",
+   "type": "stock",
+   "query": "glowing embers",
+   "queries": [
+    "campfire embers",
+    "flint stone",
+    "fire stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.04,
+   "pick": 198073,
+   "scene": "hook",
+   "n": 2,
+   "start": 7.91,
+   "end": 12.95
+  },
+  {
+   "id": "hook-04",
+   "type": "stock",
+   "query": "fire stones",
+   "queries": [
+    "campfire embers",
+    "flint stone",
+    "glowing embers",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.03,
+   "pick": 2674,
+   "scene": "hook",
+   "n": 3,
+   "start": 12.95,
+   "end": 17.98
+  },
+  {
+   "id": "hook_question-01",
+   "type": "stock",
+   "query": "embers close up",
+   "queries": [
+    "rock cliff sunset",
+    "fire night",
+    "stones river",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.48,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "So who were these stone bakers?",
+    "data": {
+     "text": "heat-treated stone",
+     "sub": "PLOS One · December 2026",
+     "km_label": "km"
+    },
+    "start": 18.018,
+    "end": 23.46
+   },
+   "pick": 234515,
+   "scene": "hook_question",
+   "n": 0,
+   "start": 17.98,
+   "end": 23.46
+  },
+  {
+   "id": "hook_question-02",
+   "type": "stock",
+   "query": "rock cliff sunset",
+   "queries": [
+    "embers close up",
+    "fire night",
+    "stones river",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.47,
+   "pick": 348904,
+   "scene": "hook_question",
+   "n": 1,
+   "start": 23.46,
+   "end": 28.93
+  },
+  {
+   "id": "hook_question-03",
+   "type": "stock",
+   "query": "fire night",
+   "queries": [
+    "embers close up",
+    "rock cliff sunset",
+    "stones river",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.48,
+   "pick": 206889,
+   "scene": "hook_question",
+   "n": 2,
+   "start": 28.93,
+   "end": 34.41
+  },
+  {
+   "id": "hook_question-04",
+   "type": "stock",
+   "query": "stones river",
+   "queries": [
+    "embers close up",
+    "rock cliff sunset",
+    "fire night",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.47,
+   "pick": 163101,
+   "scene": "hook_question",
+   "n": 3,
+   "start": 34.41,
+   "end": 39.88
+  },
+  {
+   "id": "the_shelter-01",
+   "type": "stock",
+   "query": "conglomerate cliffs",
+   "queries": [
+    "mountain cliffs spain",
+    "river gorge",
+    "rock shelter",
+    "mediterranean mountains",
+    "cliff rock wall",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.47,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "in a mountain range called Montsant",
+    "data": {
+     "title": "Catalonia, Spain",
+     "center": [
+      41.35,
+      1.3
+     ],
+     "span_km": 260,
+     "borders": true,
+     "points": [
+      {
+       "lat": 41.32,
+       "lon": 0.88,
+       "label": "Coves del Fem (Ulldemolins)"
+      },
+      {
+       "lat": 41.39,
+       "lon": 2.17,
+       "label": "Barcelona"
+      },
+      {
+       "lat": 41.12,
+       "lon": 1.25,
+       "label": "Tarragona"
+      }
+     ],
+     "areas": [
+      {
+       "lat": 41.2,
+       "lon": 2.3,
+       "label": "Mediterranean Sea"
+      }
+     ],
+     "note": "positions approximate",
+     "km_label": "km"
+    },
+    "start": 43.987,
+    "end": 45.35
+   },
+   "pick": 137819,
+   "scene": "the_shelter",
+   "n": 0,
+   "start": 39.88,
+   "end": 45.35
+  },
+  {
+   "id": "the_shelter-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.47,
+   "source": "commons:File:Riu Montsant - Ulldemolins 02.jpg",
+   "caption": "Montsant cliffs near Ulldemolins",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The name means",
+    "data": {
+     "text": "Montsant",
+     "sub": "“holy mountain”",
+     "km_label": "km"
+    },
+    "start": 47.078,
+    "end": 50.82
+   },
+   "scene": "the_shelter",
+   "n": 1,
+   "start": 45.35,
+   "end": 50.82,
+   "asset_id": "commons-riu-montsant-ulldemolins-02"
+  },
+  {
+   "id": "the_shelter-03",
+   "type": "stock",
+   "query": "river gorge",
+   "queries": [
+    "conglomerate cliffs",
+    "mountain cliffs spain",
+    "rock shelter",
+    "mediterranean mountains",
+    "cliff rock wall",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.47,
+   "pick": 187068,
+   "scene": "the_shelter",
+   "n": 2,
+   "start": 50.82,
+   "end": 56.29
+  },
+  {
+   "id": "the_shelter-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.47,
+   "source": "commons:File:Riu Montsant - Ulldemolins 06.jpg",
+   "caption": "the Montsant river valley, Ulldemolins",
+   "scene": "the_shelter",
+   "n": 3,
+   "start": 56.29,
+   "end": 61.76,
+   "asset_id": "commons-riu-montsant-ulldemolins-06"
+  },
+  {
+   "id": "the_shelter-05",
+   "type": "stock",
+   "query": "mediterranean mountains",
+   "queries": [
+    "conglomerate cliffs",
+    "mountain cliffs spain",
+    "river gorge",
+    "rock shelter",
+    "cliff rock wall",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.47,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "It covers about three hundred square meters",
+    "data": {
+     "value": 300,
+     "unit": "m²",
+     "label": "rock shelter",
+     "note": "≈ 525 m above sea level",
+     "prefix": "≈ ",
+     "km_label": "km"
+    },
+    "start": 64.245,
+    "end": 67.23
+   },
+   "pick": 366071,
+   "scene": "the_shelter",
+   "n": 4,
+   "start": 61.76,
+   "end": 67.23
+  },
+  {
+   "id": "the_shelter-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.03,
+   "source": "commons:File:Riu Montsant - Ulldemolins 04.jpg",
+   "caption": "near Ulldemolins",
+   "scene": "the_shelter",
+   "n": 5,
+   "start": 67.23,
+   "end": 72.26,
+   "asset_id": "commons-riu-montsant-ulldemolins-04"
+  },
+  {
+   "id": "the_shelter-07",
+   "type": "stock",
+   "query": "conglomerate cliffs",
+   "queries": [
+    "mountain cliffs spain",
+    "river gorge",
+    "rock shelter",
+    "mediterranean mountains",
+    "cliff rock wall",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.04,
+   "pick": 98147,
+   "scene": "the_shelter",
+   "n": 6,
+   "start": 72.26,
+   "end": 77.3
+  },
+  {
+   "id": "two_peoples-01",
+   "type": "stock",
+   "query": "campfire night",
+   "queries": [
+    "forest hunting ground",
+    "pottery clay",
+    "seeds grain",
+    "stone tools",
+    "wild forest spain",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.62,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The oldest layers belong to hunter-gatherers",
+    "data": {
+     "text": "≈ 6000 BC",
+     "sub": "hunter-gatherers",
+     "km_label": "km"
+    },
+    "start": 77.345,
+    "end": 81.92
+   },
+   "pick": 15609,
+   "scene": "two_peoples",
+   "n": 0,
+   "start": 77.3,
+   "end": 81.92
+  },
+  {
+   "id": "two_peoples-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.62,
+   "source": "commons:File:Mesolithic Flint Combination Tool (FindID 476398).jpg",
+   "caption": "a Mesolithic flint tool · England (example)",
+   "scene": "two_peoples",
+   "n": 1,
+   "start": 81.92,
+   "end": 86.54,
+   "asset_id": "commons-mesolithic-flint-combination-tool-findid-476398"
+  },
+  {
+   "id": "two_peoples-03",
+   "type": "stock",
+   "query": "pottery clay",
+   "queries": [
+    "campfire night",
+    "forest hunting ground",
+    "seeds grain",
+    "stone tools",
+    "wild forest spain",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.62,
+   "pick": 89769,
+   "scene": "two_peoples",
+   "n": 2,
+   "start": 86.54,
+   "end": 91.16
+  },
+  {
+   "id": "two_peoples-04",
+   "type": "stock",
+   "query": "seeds grain",
+   "queries": [
+    "campfire night",
+    "forest hunting ground",
+    "pottery clay",
+    "stone tools",
+    "wild forest spain",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.62,
+   "pick": 121876,
+   "scene": "two_peoples",
+   "n": 3,
+   "start": 91.16,
+   "end": 95.78
+  },
+  {
+   "id": "two_peoples-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.62,
+   "source": "commons:File:Cerámica cardial. Museo Arqueológico Municipal de Alcoy 01.jpg",
+   "caption": "Early Neolithic pottery · Alcoy, Spain (example)",
+   "scene": "two_peoples",
+   "n": 4,
+   "start": 95.78,
+   "end": 100.4,
+   "asset_id": "commons-cer-mica-cardial-museo-arqueol-gico-municipal-de-alcoy-01"
+  },
+  {
+   "id": "two_peoples-06",
+   "type": "stock",
+   "query": "wild forest spain",
+   "queries": [
+    "campfire night",
+    "forest hunting ground",
+    "pottery clay",
+    "seeds grain",
+    "stone tools",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.64,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "New people had arrived",
+    "data": {
+     "text": "≈ 5600 BC",
+     "sub": "the first farmers",
+     "km_label": "km"
+    },
+    "start": 101.573,
+    "end": 105.04
+   },
+   "pick": 17285,
+   "scene": "two_peoples",
+   "n": 5,
+   "start": 100.4,
+   "end": 105.04
+  },
+  {
+   "id": "newcomers-01",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.01,
+   "source": "commons:File:Cerastoderma glaucum shell.jpg",
+   "caption": "a cockle shell",
+   "scene": "newcomers",
+   "n": 0,
+   "start": 105.04,
+   "end": 110.05,
+   "asset_id": "commons-cerastoderma-glaucum-shell"
+  },
+  {
+   "id": "newcomers-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.01,
+   "source": "commons:File:Cuenco con decoración impresa cardial. Cova de la Sarsa. Museu de Prehistòria de València.jpg",
+   "caption": "Cardial pottery · Cova de la Sarsa, Valencia",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "a shell called a cockle",
+    "data": {
+     "text": "Cardial pottery",
+     "sub": "cockle-shell prints in clay",
+     "km_label": "km"
+    },
+    "start": 110.873,
+    "end": 115.06
+   },
+   "scene": "newcomers",
+   "n": 1,
+   "start": 110.05,
+   "end": 115.06,
+   "asset_id": "commons-cuenco-con-decoraci-n-impresa-cardial-cova-de-la-sarsa-museu"
+  },
+  {
+   "id": "newcomers-03",
+   "type": "stock",
+   "query": "sea waves coast",
+   "queries": [
+    "cockle shell",
+    "mediterranean coast",
+    "sailing sea",
+    "clay pottery",
+    "shells beach",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.01,
+   "pick": 22183,
+   "scene": "newcomers",
+   "n": 2,
+   "start": 115.06,
+   "end": 120.07
+  },
+  {
+   "id": "newcomers-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.01,
+   "source": "commons:File:Cerámica cardial. Museo Arqueológico Municipal de Alcoy 04.jpg",
+   "caption": "Cardial pottery · Alcoy, Spain (example)",
+   "scene": "newcomers",
+   "n": 3,
+   "start": 120.07,
+   "end": 125.08,
+   "asset_id": "commons-cer-mica-cardial-museo-arqueol-gico-municipal-de-alcoy-04"
+  },
+  {
+   "id": "newcomers-05",
+   "type": "stock",
+   "query": "clay pottery",
+   "queries": [
+    "cockle shell",
+    "mediterranean coast",
+    "sea waves coast",
+    "sailing sea",
+    "shells beach",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.01,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "spread about two thousand kilometers",
+    "data": {
+     "value": 2000,
+     "unit": "km",
+     "label": "in ≈ 100–200 years",
+     "note": "from Italy to Portugal",
+     "prefix": "≈ ",
+     "group": true,
+     "km_label": "km"
+    },
+    "start": 126.644,
+    "end": 130.09
+   },
+   "pick": 184069,
+   "scene": "newcomers",
+   "n": 4,
+   "start": 125.08,
+   "end": 130.09
+  },
+  {
+   "id": "newcomers-06",
+   "type": "stock",
+   "query": "shells beach",
+   "queries": [
+    "cockle shell",
+    "mediterranean coast",
+    "sea waves coast",
+    "sailing sea",
+    "clay pottery",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.0,
+   "pick": 74888,
+   "scene": "newcomers",
+   "n": 5,
+   "start": 130.09,
+   "end": 135.09
+  },
+  {
+   "id": "bad_stone-01",
+   "type": "stock",
+   "query": "flint stone",
+   "queries": [
+    "stones river bed",
+    "rocks pebbles",
+    "hammer stone",
+    "rock texture",
+    "river stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 3.89,
+   "pick": 94048,
+   "scene": "bad_stone",
+   "n": 0,
+   "start": 135.09,
+   "end": 138.98
+  },
+  {
+   "id": "bad_stone-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.89,
+   "source": "commons:File:Flint-knapping Demonstration (27349458154).jpg",
+   "caption": "knapping (modern demonstration)",
+   "scene": "bad_stone",
+   "n": 1,
+   "start": 138.98,
+   "end": 142.87,
+   "asset_id": "commons-flint-knapping-demonstration-27349458154"
+  },
+  {
+   "id": "bad_stone-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.89,
+   "source": "commons:File:Percussor for flint knapping, flint - Museo Egizio, Turin S 4029 p01.jpg",
+   "caption": "a flint hammerstone · Museo Egizio, Turin (example)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "It's called knapping",
+    "data": {
+     "text": "knapping",
+     "sub": "strike a stone — a flake breaks off",
+     "km_label": "km"
+    },
+    "start": 145.796,
+    "end": 146.76
+   },
+   "scene": "bad_stone",
+   "n": 2,
+   "start": 142.87,
+   "end": 146.76,
+   "asset_id": "commons-percussor-for-flint-knapping-flint-museo-egizio-turin-s-4029"
+  },
+  {
+   "id": "bad_stone-04",
+   "type": "stock",
+   "query": "hammer stone",
+   "queries": [
+    "flint stone",
+    "stones river bed",
+    "rocks pebbles",
+    "rock texture",
+    "river stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 3.89,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "The people at Coves del Fem used mostly local stone",
+    "data": {
+     "value": 81,
+     "unit": "%",
+     "label": "local stone",
+     "km_label": "km"
+    },
+    "start": 147.651,
+    "end": 150.65
+   },
+   "pick": 127740,
+   "scene": "bad_stone",
+   "n": 3,
+   "start": 146.76,
+   "end": 150.65
+  },
+  {
+   "id": "bad_stone-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.49,
+   "source": "commons:File:Flint nodule with cortex from the flint mine of Rijckholt-Sint Geertruid, Netherlands, 4500-3000 BC-DSC05179.jpg",
+   "caption": "a flint nodule · Netherlands (example)",
+   "scene": "bad_stone",
+   "n": 4,
+   "start": 150.65,
+   "end": 154.14,
+   "asset_id": "commons-flint-nodule-with-cortex-from-the-flint-mine-of-rijckholt-si"
+  },
+  {
+   "id": "bad_stone-06",
+   "type": "stock",
+   "query": "river stones",
+   "queries": [
+    "flint stone",
+    "stones river bed",
+    "rocks pebbles",
+    "hammer stone",
+    "rock texture",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 3.49,
+   "pick": 53385,
+   "scene": "bad_stone",
+   "n": 5,
+   "start": 154.14,
+   "end": 157.63
+  },
+  {
+   "id": "bad_stone-07",
+   "type": "stock",
+   "query": "flint stone",
+   "queries": [
+    "stones river bed",
+    "rocks pebbles",
+    "hammer stone",
+    "rock texture",
+    "river stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 3.49,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "very resistant to intentional fracturing",
+    "data": {
+     "text": "“very resistant",
+     "sub": "to intentional fracturing”",
+     "km_label": "km"
+    },
+    "start": 160.525,
+    "end": 161.12
+   },
+   "pick": 204199,
+   "scene": "bad_stone",
+   "n": 6,
+   "start": 157.63,
+   "end": 161.12
+  },
+  {
+   "id": "bad_stone-08",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.49,
+   "source": "commons:File:Riu Montsant - Ulldemolins 01.jpg",
+   "caption": "the Montsant river",
+   "scene": "bad_stone",
+   "n": 7,
+   "start": 161.12,
+   "end": 164.61,
+   "asset_id": "commons-riu-montsant-ulldemolins-01"
+  },
+  {
+   "id": "bad_stone-09",
+   "type": "stock",
+   "query": "rocks pebbles",
+   "queries": [
+    "flint stone",
+    "stones river bed",
+    "hammer stone",
+    "rock texture",
+    "river stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 3.47,
+   "pick": 37752,
+   "scene": "bad_stone",
+   "n": 8,
+   "start": 164.61,
+   "end": 168.08
+  },
+  {
+   "id": "strange_shine-01",
+   "type": "stock",
+   "query": "stone macro",
+   "queries": [
+    "glossy stone",
+    "rock close up",
+    "mineral macro",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 3.7,
+   "pick": 74254,
+   "scene": "strange_shine",
+   "n": 0,
+   "start": 168.08,
+   "end": 171.78
+  },
+  {
+   "id": "strange_shine-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 3.7,
+   "source": "commons:File:Mesolithic to Neolithic flint flake tools (FindID 200457).jpg",
+   "caption": "flint pieces (example)",
+   "scene": "strange_shine",
+   "n": 1,
+   "start": 171.78,
+   "end": 175.48,
+   "asset_id": "commons-mesolithic-to-neolithic-flint-flake-tools-findid-200457"
+  },
+  {
+   "id": "strange_shine-03",
+   "type": "stock",
+   "query": "rock close up",
+   "queries": [
+    "stone macro",
+    "glossy stone",
+    "mineral macro",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.21,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "on three hundred and fifty-three of them",
+    "data": {
+     "value": 353,
+     "label": "of 1,495 pieces",
+     "note": "≈ 1 in 4",
+     "km_label": "km"
+    },
+    "start": 176.072,
+    "end": 180.69
+   },
+   "pick": 190325,
+   "scene": "strange_shine",
+   "n": 2,
+   "start": 175.48,
+   "end": 180.69
+  },
+  {
+   "id": "strange_shine-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.21,
+   "source": "commons:File:Flint Nodule (FindID 418867).jpg",
+   "caption": "flint: rough outside, glossy break (example)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Some parts were dull and matte",
+    "data": {
+     "text": "matte · glossy",
+     "sub": "two kinds of surface on one stone",
+     "km_label": "km"
+    },
+    "start": 182.891,
+    "end": 185.9
+   },
+   "scene": "strange_shine",
+   "n": 3,
+   "start": 180.69,
+   "end": 185.9,
+   "asset_id": "commons-flint-nodule-findid-418867"
+  },
+  {
+   "id": "strange_shine-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.3,
+   "asset_id": "vanport_flint_19",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
+   "caption": "a glossy break in flint (example)",
+   "scene": "strange_shine",
+   "n": 4,
+   "start": 185.9,
+   "end": 190.2
+  },
+  {
+   "id": "strange_shine-06",
+   "type": "external-image",
+   "motion": "pan-left",
+   "dur": 4.3,
+   "asset_id": "vanport_flint_16",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 16.jpg",
+   "caption": "flint (example)",
+   "scene": "strange_shine",
+   "n": 5,
+   "start": 190.2,
+   "end": 194.5
+  },
+  {
+   "id": "fire_secret-01",
+   "type": "stock",
+   "query": "fire flames",
+   "queries": [
+    "embers",
+    "campfire close up",
+    "fire slow motion",
+    "hot coals",
+    "fire stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.69,
+   "pick": 29316,
+   "scene": "fire_secret",
+   "n": 0,
+   "start": 194.5,
+   "end": 199.19
+  },
+  {
+   "id": "fire_secret-02",
+   "type": "stock",
+   "query": "embers",
+   "queries": [
+    "fire flames",
+    "campfire close up",
+    "fire slow motion",
+    "hot coals",
+    "fire stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.69,
+   "pick": 8625,
+   "scene": "fire_secret",
+   "n": 1,
+   "start": 199.19,
+   "end": 203.88
+  },
+  {
+   "id": "fire_secret-03",
+   "type": "stock",
+   "query": "campfire close up",
+   "queries": [
+    "fire flames",
+    "embers",
+    "fire slow motion",
+    "hot coals",
+    "fire stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.69,
+   "pick": 117133,
+   "scene": "fire_secret",
+   "n": 2,
+   "start": 203.88,
+   "end": 208.57
+  },
+  {
+   "id": "fire_secret-04",
+   "type": "stock",
+   "query": "fire slow motion",
+   "queries": [
+    "fire flames",
+    "embers",
+    "campfire close up",
+    "hot coals",
+    "fire stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.69,
+   "pick": 76396,
+   "scene": "fire_secret",
+   "n": 3,
+   "start": 208.57,
+   "end": 213.26
+  },
+  {
+   "id": "fire_secret-05",
+   "type": "stock",
+   "query": "hot coals",
+   "queries": [
+    "fire flames",
+    "embers",
+    "campfire close up",
+    "fire slow motion",
+    "fire stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.69,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "resisted a growing crack about twenty-three percent less",
+    "data": {
+     "value": 23,
+     "unit": "%",
+     "label": "less resistance to a crack",
+     "note": "flint heated to 300 °C (lab test)",
+     "prefix": "≈ ",
+     "km_label": "km"
+    },
+    "start": 213.585,
+    "end": 217.95
+   },
+   "pick": 40809,
+   "scene": "fire_secret",
+   "n": 4,
+   "start": 213.26,
+   "end": 217.95
+  },
+  {
+   "id": "fire_secret-06",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 4.69,
+   "asset_id": "vanport_flint_19",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
+   "caption": "a glossy break in flint (example)",
+   "overlay": {
+    "template": "lower-third",
+    "cue": "So the dull surfaces were knapped before",
+    "data": {
+     "text": "matte = before heating",
+     "sub": "glossy = after heating",
+     "km_label": "km"
+    },
+    "start": 219.628,
+    "end": 222.64
+   },
+   "scene": "fire_secret",
+   "n": 5,
+   "start": 217.95,
+   "end": 222.64
+  },
+  {
+   "id": "fire_secret-07",
+   "type": "external-image",
+   "motion": "pull-out",
+   "dur": 4.34,
+   "source": "commons:File:Flint-knapping Demonstration (27349458154).jpg",
+   "caption": "knapping (modern demonstration)",
+   "scene": "fire_secret",
+   "n": 6,
+   "start": 222.64,
+   "end": 226.98,
+   "asset_id": "commons-flint-knapping-demonstration-27349458154"
+  },
+  {
+   "id": "fire_secret-08",
+   "type": "stock",
+   "query": "embers",
+   "queries": [
+    "fire flames",
+    "campfire close up",
+    "fire slow motion",
+    "hot coals",
+    "fire stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.33,
+   "pick": 206887,
+   "scene": "fire_secret",
+   "n": 7,
+   "start": 226.98,
+   "end": 231.31
+  },
+  {
+   "id": "the_danger-01",
+   "type": "stock",
+   "query": "cracked rock",
+   "queries": [
+    "fire embers",
+    "rock crack",
+    "glowing coals",
+    "stone texture",
+    "fire night",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.34,
+   "pick": 207893,
+   "scene": "the_danger",
+   "n": 0,
+   "start": 231.31,
+   "end": 236.65
+  },
+  {
+   "id": "the_danger-02",
+   "type": "stock",
+   "query": "fire embers",
+   "queries": [
+    "cracked rock",
+    "rock crack",
+    "glowing coals",
+    "stone texture",
+    "fire night",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.34,
+   "pick": 36847,
+   "scene": "the_danger",
+   "n": 1,
+   "start": 236.65,
+   "end": 241.99
+  },
+  {
+   "id": "the_danger-03",
+   "type": "stock",
+   "query": "rock crack",
+   "queries": [
+    "cracked rock",
+    "fire embers",
+    "glowing coals",
+    "stone texture",
+    "fire night",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.34,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "At around two hundred and seventy-five degrees",
+    "data": {
+     "value": 275,
+     "unit": "°C",
+     "label": "cracks inside",
+     "prefix": "≈ ",
+     "km_label": "km"
+    },
+    "start": 243.072,
+    "end": 247.33
+   },
+   "pick": 15450,
+   "scene": "the_danger",
+   "n": 2,
+   "start": 241.99,
+   "end": 247.33
+  },
+  {
+   "id": "the_danger-04",
+   "type": "image",
+   "motion": "none",
+   "dur": 5.34,
+   "asset_id": "temp_window",
+   "label": "SCHEME",
+   "scene": "the_danger",
+   "n": 3,
+   "start": 247.33,
+   "end": 252.67
+  },
+  {
+   "id": "the_danger-05",
+   "type": "image",
+   "motion": "none",
+   "dur": 5.34,
+   "asset_id": "temp_window",
+   "label": "SCHEME",
+   "scene": "the_danger",
+   "n": 4,
+   "start": 252.67,
+   "end": 258.01
+  },
+  {
+   "id": "the_danger-06",
+   "type": "stock",
+   "query": "fire night",
+   "queries": [
+    "cracked rock",
+    "fire embers",
+    "rock crack",
+    "glowing coals",
+    "stone texture",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.36,
+   "pick": 10018,
+   "scene": "the_danger",
+   "n": 5,
+   "start": 258.01,
+   "end": 263.37
+  },
+  {
+   "id": "the_lab-01",
+   "type": "stock",
+   "query": "laboratory",
+   "queries": [
+    "furnace",
+    "laboratory oven",
+    "microscope",
+    "laser",
+    "science laboratory",
+    "kiln",
+    "stones",
+    "water drops",
+    "fire",
+    "mountains"
+   ],
+   "dur": 4.33,
+   "pick": 76395,
+   "scene": "the_lab",
+   "n": 0,
+   "start": 263.37,
+   "end": 267.7
+  },
+  {
+   "id": "the_lab-02",
+   "type": "stock",
+   "query": "furnace",
+   "queries": [
+    "laboratory",
+    "laboratory oven",
+    "microscope",
+    "laser",
+    "science laboratory",
+    "kiln",
+    "stones",
+    "water drops",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.27,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "A team from the Autonomous University of Barcelona",
+    "data": {
+     "text": "UAB · CSIC · University of Tübingen",
+     "sub": "Minguell, Terradas, Palomo, Schmidt",
+     "km_label": "km"
+    },
+    "start": 268.302,
+    "end": 272.97
+   },
+   "pick": 74255,
+   "scene": "the_lab",
+   "n": 1,
+   "start": 267.7,
+   "end": 272.97
+  },
+  {
+   "id": "the_lab-03",
+   "type": "stock",
+   "query": "laboratory oven",
+   "queries": [
+    "laboratory",
+    "furnace",
+    "microscope",
+    "laser",
+    "science laboratory",
+    "kiln",
+    "stones",
+    "water drops",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.27,
+   "pick": 201211,
+   "scene": "the_lab",
+   "n": 2,
+   "start": 272.97,
+   "end": 278.24
+  },
+  {
+   "id": "the_lab-04",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.27,
+   "source": "commons:File:Muffle furnaces.jpg",
+   "caption": "laboratory furnaces (example)",
+   "scene": "the_lab",
+   "n": 3,
+   "start": 278.24,
+   "end": 283.51,
+   "asset_id": "commons-muffle-furnaces"
+  },
+  {
+   "id": "the_lab-05",
+   "type": "stock",
+   "query": "laser",
+   "queries": [
+    "laboratory",
+    "furnace",
+    "laboratory oven",
+    "microscope",
+    "science laboratory",
+    "kiln",
+    "stones",
+    "water drops",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.27,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "at six different temperatures",
+    "data": {
+     "text": "6 temperatures",
+     "sub": "150 to 300 °C",
+     "km_label": "km"
+    },
+    "start": 283.869,
+    "end": 288.78
+   },
+   "pick": 65277,
+   "scene": "the_lab",
+   "n": 4,
+   "start": 283.51,
+   "end": 288.78
+  },
+  {
+   "id": "the_lab-06",
+   "type": "image",
+   "motion": "none",
+   "dur": 5.27,
+   "asset_id": "lab_recipe",
+   "label": "SCHEME",
+   "scene": "the_lab",
+   "n": 5,
+   "start": 288.78,
+   "end": 294.05
+  },
+  {
+   "id": "the_lab-07",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.27,
+   "source": "commons:File:Muffle furnace 2013.jpg",
+   "caption": "inside a laboratory furnace (example)",
+   "scene": "the_lab",
+   "n": 6,
+   "start": 294.05,
+   "end": 299.32,
+   "asset_id": "commons-muffle-furnace-2013"
+  },
+  {
+   "id": "the_lab-08",
+   "type": "stock",
+   "query": "stones",
+   "queries": [
+    "laboratory",
+    "furnace",
+    "laboratory oven",
+    "microscope",
+    "laser",
+    "science laboratory",
+    "kiln",
+    "water drops",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.27,
+   "pick": 216230,
+   "scene": "the_lab",
+   "n": 7,
+   "start": 299.32,
+   "end": 304.59
+  },
+  {
+   "id": "the_lab-09",
+   "type": "stock",
+   "query": "water drops",
+   "queries": [
+    "laboratory",
+    "furnace",
+    "laboratory oven",
+    "microscope",
+    "laser",
+    "science laboratory",
+    "kiln",
+    "stones",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.26,
+   "pick": 17013,
+   "scene": "the_lab",
+   "n": 8,
+   "start": 304.59,
+   "end": 309.85
+  },
+  {
+   "id": "the_result-01",
+   "type": "stock",
+   "query": "flint stone",
+   "queries": [
+    "stone tools",
+    "fire embers",
+    "rocks",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.45,
+   "pick": 112569,
+   "scene": "the_result",
+   "n": 0,
+   "start": 309.85,
+   "end": 315.3
+  },
+  {
+   "id": "the_result-02",
+   "type": "stock",
+   "query": "stone tools",
+   "queries": [
+    "flint stone",
+    "fire embers",
+    "rocks",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.45,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "almost six in ten fell right into that narrow window",
+    "data": {
+     "value": 6,
+     "label": "in 10 heated pieces: 200–250 °C",
+     "prefix": "≈ ",
+     "km_label": "km"
+    },
+    "start": 316.611,
+    "end": 320.75
+   },
+   "pick": 217850,
+   "scene": "the_result",
+   "n": 1,
+   "start": 315.3,
+   "end": 320.75
+  },
+  {
+   "id": "the_result-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.45,
+   "asset_id": "vanport_flint_18",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 18.jpg",
+   "caption": "flint (example)",
+   "scene": "the_result",
+   "n": 2,
+   "start": 320.75,
+   "end": 326.2
+  },
+  {
+   "id": "the_result-04",
+   "type": "stock",
+   "query": "rocks",
+   "queries": [
+    "flint stone",
+    "stone tools",
+    "fire embers",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.45,
+   "pick": 201025,
+   "scene": "the_result",
+   "n": 3,
+   "start": 326.2,
+   "end": 331.65
+  },
+  {
+   "id": "the_result-05",
+   "type": "stock",
+   "query": "flint stone",
+   "queries": [
+    "stone tools",
+    "fire embers",
+    "rocks",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.47,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "The study was published",
+    "data": {
+     "text": "PLOS One",
+     "sub": "7 December 2026",
+     "km_label": "km"
+    },
+    "start": 331.709,
+    "end": 337.12
+   },
+   "pick": 288519,
+   "scene": "the_result",
+   "n": 4,
+   "start": 331.65,
+   "end": 337.12
+  },
+  {
+   "id": "no_thermometer-01",
+   "type": "stock",
+   "query": "campfire ground",
+   "queries": [
+    "embers ash",
+    "fire pit",
+    "smoke fire",
+    "earth soil",
+    "fire night",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.25,
+   "pick": 78787,
+   "scene": "no_thermometer",
+   "n": 0,
+   "start": 337.12,
+   "end": 342.37
+  },
+  {
+   "id": "no_thermometer-02",
+   "type": "stock",
+   "query": "embers ash",
+   "queries": [
+    "campfire ground",
+    "fire pit",
+    "smoke fire",
+    "earth soil",
+    "fire night",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.25,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "No heating structure has been found",
+    "data": {
+     "text": "no heating structure found",
+     "sub": "only a hypothesis: a pit by the fire",
+     "km_label": "km"
+    },
+    "start": 343.18,
+    "end": 347.62
+   },
+   "pick": 211501,
+   "scene": "no_thermometer",
+   "n": 1,
+   "start": 342.37,
+   "end": 347.62
+  },
+  {
+   "id": "no_thermometer-03",
+   "type": "stock",
+   "query": "fire pit",
+   "queries": [
+    "campfire ground",
+    "embers ash",
+    "smoke fire",
+    "earth soil",
+    "fire night",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.25,
+   "pick": 129726,
+   "scene": "no_thermometer",
+   "n": 2,
+   "start": 347.62,
+   "end": 352.87
+  },
+  {
+   "id": "no_thermometer-04",
+   "type": "stock",
+   "query": "embers ash",
+   "queries": [
+    "fire pit",
+    "glowing coals",
+    "campfire ground"
+   ],
+   "dur": 5.25,
+   "pick": 1808,
+   "scene": "no_thermometer",
+   "n": 3,
+   "start": 352.87,
+   "end": 358.12
+  },
+  {
+   "id": "no_thermometer-05",
+   "type": "stock",
+   "query": "earth soil",
+   "queries": [
+    "campfire ground",
+    "embers ash",
+    "fire pit",
+    "smoke fire",
+    "fire night",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.25,
+   "pick": 71386,
+   "scene": "no_thermometer",
+   "n": 4,
+   "start": 358.12,
+   "end": 363.37
+  },
+  {
+   "id": "no_thermometer-06",
+   "type": "stock",
+   "query": "fire night",
+   "queries": [
+    "campfire ground",
+    "embers ash",
+    "fire pit",
+    "smoke fire",
+    "earth soil",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.24,
+   "pick": 176145,
+   "scene": "no_thermometer",
+   "n": 5,
+   "start": 363.37,
+   "end": 368.61
+  },
+  {
+   "id": "how_old-01",
+   "type": "stock",
+   "query": "wheat grain",
+   "queries": [
+    "wheat field",
+    "grain macro",
+    "laboratory",
+    "flint",
+    "provence landscape",
+    "stone tools",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.51,
+   "pick": 16685,
+   "scene": "how_old",
+   "n": 0,
+   "start": 368.61,
+   "end": 374.12
+  },
+  {
+   "id": "how_old-02",
+   "type": "stock",
+   "query": "wheat field",
+   "queries": [
+    "wheat grain",
+    "grain macro",
+    "laboratory",
+    "flint",
+    "provence landscape",
+    "stone tools",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.51,
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "Radiocarbon dating put it",
+    "data": {
+     "value": "5474–5325",
+     "label": "BC · a grain of wheat",
+     "note": "radiocarbon date",
+     "km_label": "km"
+    },
+    "start": 376.622,
+    "end": 379.63
+   },
+   "pick": 46140,
+   "scene": "how_old",
+   "n": 1,
+   "start": 374.12,
+   "end": 379.63
+  },
+  {
+   "id": "how_old-03",
+   "type": "stock",
+   "query": "grain macro",
+   "queries": [
+    "wheat grain",
+    "wheat field",
+    "laboratory",
+    "flint",
+    "provence landscape",
+    "stone tools",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.85,
+   "pick": 119717,
+   "scene": "how_old",
+   "n": 2,
+   "start": 379.63,
+   "end": 384.48
+  },
+  {
+   "id": "how_old-04",
+   "type": "stock",
+   "query": "laboratory",
+   "queries": [
+    "wheat grain",
+    "wheat field",
+    "grain macro",
+    "flint",
+    "provence landscape",
+    "stone tools",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.85,
+   "pick": 34152,
+   "scene": "how_old",
+   "n": 3,
+   "start": 384.48,
+   "end": 389.33
+  },
+  {
+   "id": "how_old-05",
+   "type": "stock",
+   "query": "flint",
+   "queries": [
+    "wheat grain",
+    "wheat field",
+    "grain macro",
+    "laboratory",
+    "provence landscape",
+    "stone tools",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.85,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "a farming culture called the Chasséen",
+    "data": {
+     "text": "Chasséen culture",
+     "sub": "southern France · more than 1,000 years later",
+     "km_label": "km"
+    },
+    "start": 389.74,
+    "end": 394.18
+   },
+   "pick": 40550,
+   "scene": "how_old",
+   "n": 4,
+   "start": 389.33,
+   "end": 394.18
+  },
+  {
+   "id": "how_old-06",
+   "type": "stock",
+   "query": "provence landscape",
+   "queries": [
+    "wheat grain",
+    "wheat field",
+    "grain macro",
+    "laboratory",
+    "flint",
+    "stone tools",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.85,
+   "pick": 21299,
+   "scene": "how_old",
+   "n": 5,
+   "start": 394.18,
+   "end": 399.03
+  },
+  {
+   "id": "how_old-07",
+   "type": "stock",
+   "query": "stone tools",
+   "queries": [
+    "wheat grain",
+    "wheat field",
+    "grain macro",
+    "laboratory",
+    "flint",
+    "provence landscape",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.85,
+   "pick": 121877,
+   "scene": "how_old",
+   "n": 6,
+   "start": 399.03,
+   "end": 403.88
+  },
+  {
+   "id": "how_old-08",
+   "type": "stock",
+   "query": "fire",
+   "queries": [
+    "wheat grain",
+    "wheat field",
+    "grain macro",
+    "laboratory",
+    "flint",
+    "provence landscape",
+    "stone tools",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.87,
+   "pick": 119252,
+   "scene": "how_old",
+   "n": 7,
+   "start": 403.88,
+   "end": 408.75
+  },
+  {
+   "id": "deep_roots-01",
+   "type": "stock",
+   "query": "ocean cliffs",
+   "queries": [
+    "coast cave",
+    "ocean waves rocks",
+    "fire night",
+    "campfire",
+    "red rocks",
+    "sea cliffs sunset",
+    "embers",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 3.87,
+   "pick": 22619,
+   "scene": "deep_roots",
+   "n": 0,
+   "start": 408.75,
+   "end": 412.62
+  },
+  {
+   "id": "deep_roots-02",
+   "type": "stock",
+   "query": "coast cave",
+   "queries": [
+    "ocean cliffs",
+    "ocean waves rocks",
+    "fire night",
+    "campfire",
+    "red rocks",
+    "sea cliffs sunset",
+    "embers",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.9,
+   "overlay": {
+    "template": "ocean-map",
+    "cue": "At Pinnacle Point",
+    "data": {
+     "title": "South Africa",
+     "center": [
+      -32.5,
+      23.0
+     ],
+     "span_km": 1400,
+     "borders": true,
+     "points": [
+      {
+       "lat": -34.2,
+       "lon": 22.09,
+       "label": "Pinnacle Point (Mossel Bay)"
+      },
+      {
+       "lat": -33.92,
+       "lon": 18.42,
+       "label": "Cape Town"
+      }
+     ],
+     "note": "positions approximate",
+     "km_label": "km"
+    },
+    "start": 413.223,
+    "end": 417.52
+   },
+   "pick": 243399,
+   "scene": "deep_roots",
+   "n": 1,
+   "start": 412.62,
+   "end": 417.52
+  },
+  {
+   "id": "deep_roots-03",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.9,
+   "source": "commons:File:Silcrete - Otago Museum - Dunedin, NZ - DSC04492.jpg",
+   "caption": "silcrete (example)",
+   "overlay": {
+    "template": "ocean-fact",
+    "cue": "at least seventy-two thousand years ago",
+    "data": {
+     "value": 72000,
+     "label": "years ago — at least",
+     "note": "possibly 164,000",
+     "group": true,
+     "prefix": "≥ ",
+     "km_label": "km"
+    },
+    "start": 420.551,
+    "end": 422.42
+   },
+   "scene": "deep_roots",
+   "n": 2,
+   "start": 417.52,
+   "end": 422.42,
+   "asset_id": "commons-silcrete-otago-museum-dunedin-nz-dsc04492"
+  },
+  {
+   "id": "deep_roots-04",
+   "type": "stock",
+   "query": "sea cliffs sunset",
+   "queries": [
+    "coast cave",
+    "ocean cliffs",
+    "rocky coast sunset"
+   ],
+   "dur": 4.9,
+   "pick": 22713,
+   "scene": "deep_roots",
+   "n": 3,
+   "start": 422.42,
+   "end": 427.32
+  },
+  {
+   "id": "deep_roots-05",
+   "type": "external-image",
+   "motion": "none",
+   "dur": 4.9,
+   "source": "commons:File:Blombos point white.JPG",
+   "caption": "a silcrete point · Blombos Cave, South Africa (example)",
+   "scene": "deep_roots",
+   "n": 4,
+   "start": 427.32,
+   "end": 432.22,
+   "asset_id": "commons-blombos-point-white"
+  },
+  {
+   "id": "deep_roots-06",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 4.9,
+   "source": "commons:File:St Blaize Cave, Mossel Bay , South Africa.JPG",
+   "caption": "a cave at Mossel Bay (not Pinnacle Point)",
+   "scene": "deep_roots",
+   "n": 5,
+   "start": 432.22,
+   "end": 437.12,
+   "asset_id": "commons-st-blaize-cave-mossel-bay-south-africa"
+  },
+  {
+   "id": "deep_roots-07",
+   "type": "stock",
+   "query": "sea cliffs sunset",
+   "queries": [
+    "ocean cliffs",
+    "coast cave",
+    "ocean waves rocks",
+    "fire night",
+    "campfire",
+    "red rocks",
+    "embers",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.9,
+   "pick": 107088,
+   "scene": "deep_roots",
+   "n": 6,
+   "start": 437.12,
+   "end": 442.02
+  },
+  {
+   "id": "deep_roots-08",
+   "type": "stock",
+   "query": "embers",
+   "queries": [
+    "ocean cliffs",
+    "coast cave",
+    "ocean waves rocks",
+    "fire night",
+    "campfire",
+    "red rocks",
+    "sea cliffs sunset",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.9,
+   "pick": 35558,
+   "scene": "deep_roots",
+   "n": 7,
+   "start": 442.02,
+   "end": 446.92
+  },
+  {
+   "id": "deep_roots-09",
+   "type": "stock",
+   "query": "ocean cliffs",
+   "queries": [
+    "coast cave",
+    "ocean waves rocks",
+    "fire night",
+    "campfire",
+    "red rocks",
+    "sea cliffs sunset",
+    "embers",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 4.9,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Before that discovery",
+    "data": {
+     "text": "earlier idea:",
+     "sub": "Europe, ≈ 25,000 years ago",
+     "km_label": "km"
+    },
+    "start": 448.807,
+    "end": 451.82
+   },
+   "pick": 85160,
+   "scene": "deep_roots",
+   "n": 8,
+   "start": 446.92,
+   "end": 451.82
+  },
+  {
+   "id": "deep_roots-10",
+   "type": "image",
+   "motion": "none",
+   "dur": 4.88,
+   "asset_id": "heat_timeline",
+   "label": "SCHEME",
+   "scene": "deep_roots",
+   "n": 9,
+   "start": 451.82,
+   "end": 456.7
+  },
+  {
+   "id": "why_matters-01",
+   "type": "stock",
+   "query": "wheat field",
+   "queries": [
+    "clay pottery",
+    "fire",
+    "mountains sunset",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.45,
+   "pick": 67767,
+   "scene": "why_matters",
+   "n": 0,
+   "start": 456.7,
+   "end": 462.15
+  },
+  {
+   "id": "why_matters-02",
+   "type": "stock",
+   "query": "clay pottery",
+   "queries": [
+    "wheat field",
+    "fire",
+    "mountains sunset",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.45,
+   "pick": 73432,
+   "scene": "why_matters",
+   "n": 1,
+   "start": 462.15,
+   "end": 467.6
+  },
+  {
+   "id": "why_matters-03",
+   "type": "stock",
+   "query": "fire",
+   "queries": [
+    "wheat field",
+    "clay pottery",
+    "mountains sunset",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.45,
+   "pick": 34532,
+   "scene": "why_matters",
+   "n": 2,
+   "start": 467.6,
+   "end": 473.05
+  },
+  {
+   "id": "why_matters-04",
+   "type": "stock",
+   "query": "mountains sunset",
+   "queries": [
+    "wheat field",
+    "clay pottery",
+    "fire",
+    "stones",
+    "mountains"
+   ],
+   "dur": 5.44,
+   "pick": 131838,
+   "scene": "why_matters",
+   "n": 3,
+   "start": 473.05,
+   "end": 478.49
+  },
+  {
+   "id": "finale-01",
+   "type": "stock",
+   "query": "mountains sunset",
+   "queries": [
+    "cliffs sunset",
+    "embers",
+    "fire night",
+    "river valley",
+    "stones",
+    "sunset mountains",
+    "campfire",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.34,
+   "overlay": {
+    "template": "lower-third",
+    "cue": "Early farmers at Coves del Fem",
+    "data": {
+     "text": "Coves del Fem",
+     "sub": "Montsant, Catalonia",
+     "km_label": "km"
+    },
+    "start": 480.644,
+    "end": 483.83
+   },
+   "pick": 203406,
+   "scene": "finale",
+   "n": 0,
+   "start": 478.49,
+   "end": 483.83
+  },
+  {
+   "id": "finale-02",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.34,
+   "source": "commons:File:Riu Montsant - Ulldemolins 05.jpg",
+   "caption": "Montsant, Catalonia",
+   "scene": "finale",
+   "n": 1,
+   "start": 483.83,
+   "end": 489.17,
+   "asset_id": "commons-riu-montsant-ulldemolins-05"
+  },
+  {
+   "id": "finale-03",
+   "type": "stock",
+   "query": "embers",
+   "queries": [
+    "mountains sunset",
+    "cliffs sunset",
+    "fire night",
+    "river valley",
+    "stones",
+    "sunset mountains",
+    "campfire",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.34,
+   "pick": 8642,
+   "scene": "finale",
+   "n": 2,
+   "start": 489.17,
+   "end": 494.51
+  },
+  {
+   "id": "finale-04",
+   "type": "stock",
+   "query": "fire night",
+   "queries": [
+    "mountains sunset",
+    "cliffs sunset",
+    "embers",
+    "river valley",
+    "stones",
+    "sunset mountains",
+    "campfire",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.34,
+   "pick": 140380,
+   "scene": "finale",
+   "n": 3,
+   "start": 494.51,
+   "end": 499.85
+  },
+  {
+   "id": "finale-05",
+   "type": "external-image",
+   "motion": "push-in",
+   "dur": 5.34,
+   "asset_id": "vanport_flint_19",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
+   "caption": "a glossy break in flint (example)",
+   "scene": "finale",
+   "n": 4,
+   "start": 499.85,
+   "end": 505.19
+  },
+  {
+   "id": "finale-06",
+   "type": "stock",
+   "query": "stones",
+   "queries": [
+    "mountains sunset",
+    "cliffs sunset",
+    "embers",
+    "fire night",
+    "river valley",
+    "sunset mountains",
+    "campfire",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.34,
+   "pick": 120120,
+   "scene": "finale",
+   "n": 5,
+   "start": 505.19,
+   "end": 510.53
+  },
+  {
+   "id": "finale-07",
+   "type": "stock",
+   "query": "sunset mountains",
+   "queries": [
+    "mountains sunset",
+    "cliffs sunset",
+    "embers",
+    "fire night",
+    "river valley",
+    "stones",
+    "campfire",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.34,
+   "pick": 226572,
+   "scene": "finale",
+   "n": 6,
+   "start": 510.53,
+   "end": 515.87
+  },
+  {
+   "id": "finale-08",
+   "type": "stock",
+   "query": "campfire",
+   "queries": [
+    "mountains sunset",
+    "cliffs sunset",
+    "embers",
+    "fire night",
+    "river valley",
+    "stones",
+    "sunset mountains",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.34,
+   "pick": 226354,
+   "scene": "finale",
+   "n": 7,
+   "start": 515.87,
+   "end": 521.21
+  },
+  {
+   "id": "finale-09",
+   "type": "stock",
+   "query": "mountains sunset",
+   "queries": [
+    "cliffs sunset",
+    "embers",
+    "fire night",
+    "river valley",
+    "stones",
+    "sunset mountains",
+    "campfire",
+    "fire",
+    "mountains"
+   ],
+   "dur": 5.32,
+   "pick": 102102,
+   "scene": "finale",
+   "n": 8,
+   "start": 521.21,
+   "end": 526.53
+  }
+ ],
+ "assets": {}
+}
