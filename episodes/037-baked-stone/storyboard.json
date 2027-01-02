@@ -19,7 +19,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 2.87
+     "dur": 2.87,
+     "pick": "pix:257593"
     },
     {
      "id": "hook-02",
@@ -50,7 +51,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.04
+     "dur": 5.04,
+     "pick": "pix:198073"
     },
     {
      "id": "hook-04",
@@ -64,7 +66,8 @@
       "stones",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:2674"
     }
    ]
   },
@@ -92,7 +95,8 @@
        "text": "heat-treated stone",
        "sub": "PLOS One · December 2026"
       }
-     }
+     },
+     "pick": "pix:234515"
     },
     {
      "id": "hook_question-02",
@@ -106,7 +110,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.47
+     "dur": 5.47,
+     "pick": "pix:348904"
     },
     {
      "id": "hook_question-03",
@@ -120,7 +125,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.48
+     "dur": 5.48,
+     "pick": "pix:206889"
     },
     {
      "id": "hook_question-04",
@@ -134,7 +140,8 @@
       "stones",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:163101"
     }
    ]
   },
@@ -194,7 +201,8 @@
        ],
        "note": "positions approximate"
       }
-     }
+     },
+     "pick": "pix:137819"
     },
     {
      "id": "the_shelter-02",
@@ -226,7 +234,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.47
+     "dur": 5.47,
+     "pick": "pix:187068"
     },
     {
      "id": "the_shelter-04",
@@ -261,7 +270,8 @@
        "note": "≈ 525 m above sea level",
        "prefix": "≈ "
       }
-     }
+     },
+     "pick": "pix:366071"
     },
     {
      "id": "the_shelter-06",
@@ -285,7 +295,8 @@
       "stones",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:98147"
     }
    ]
   },
@@ -315,7 +326,8 @@
        "text": "≈ 6000 BC",
        "sub": "hunter-gatherers"
       }
-     }
+     },
+     "pick": "pix:15609"
     },
     {
      "id": "two_peoples-02",
@@ -339,7 +351,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.62
+     "dur": 4.62,
+     "pick": "pix:89769"
     },
     {
      "id": "two_peoples-04",
@@ -355,7 +368,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.62
+     "dur": 4.62,
+     "pick": "pix:121876"
     },
     {
      "id": "two_peoples-05",
@@ -387,7 +401,8 @@
        "text": "≈ 5600 BC",
        "sub": "the first farmers"
       }
-     }
+     },
+     "pick": "pix:17285"
     }
    ]
   },
@@ -433,7 +448,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.01
+     "dur": 5.01,
+     "pick": "pix:22183"
     },
     {
      "id": "newcomers-04",
@@ -469,7 +485,8 @@
        "prefix": "≈ ",
        "group": true
       }
-     }
+     },
+     "pick": "pix:184069"
     },
     {
      "id": "newcomers-06",
@@ -485,7 +502,8 @@
       "stones",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:74888"
     }
    ]
   },
@@ -507,7 +525,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 3.89
+     "dur": 3.89,
+     "pick": "pix:94048"
     },
     {
      "id": "bad_stone-02",
@@ -519,19 +538,11 @@
     },
     {
      "id": "bad_stone-03",
-     "type": "stock",
-     "query": "rocks pebbles",
-     "queries": [
-      "flint stone",
-      "stones river bed",
-      "hammer stone",
-      "rock texture",
-      "river stones",
-      "fire",
-      "stones",
-      "mountains"
-     ],
+     "type": "external-image",
+     "motion": "push-in",
      "dur": 3.89,
+     "source": "commons:File:Percussor for flint knapping, flint - Museo Egizio, Turin S 4029 p01.jpg",
+     "caption": "a flint hammerstone · Museo Egizio, Turin (example)",
      "overlay": {
       "template": "lower-third",
       "cue": "It's called knapping",
@@ -564,7 +575,8 @@
        "unit": "%",
        "label": "local stone"
       }
-     }
+     },
+     "pick": "pix:127740"
     },
     {
      "id": "bad_stone-05",
@@ -588,7 +600,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 3.49
+     "dur": 3.49,
+     "pick": "pix:53385"
     },
     {
      "id": "bad_stone-07",
@@ -612,7 +625,8 @@
        "text": "“very resistant",
        "sub": "to intentional fracturing”"
       }
-     }
+     },
+     "pick": "pix:204199"
     },
     {
      "id": "bad_stone-08",
@@ -636,7 +650,8 @@
       "stones",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:37752"
     }
    ]
   },
@@ -656,7 +671,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 3.7
+     "dur": 3.7,
+     "pick": "pix:74254"
     },
     {
      "id": "strange_shine-02",
@@ -687,7 +703,8 @@
        "label": "of 1,495 pieces",
        "note": "≈ 1 in 4"
       }
-     }
+     },
+     "pick": "pix:190325"
     },
     {
      "id": "strange_shine-04",
@@ -716,17 +733,12 @@
     },
     {
      "id": "strange_shine-06",
-     "type": "stock",
-     "query": "glossy stone",
-     "queries": [
-      "stone macro",
-      "rock close up",
-      "mineral macro",
-      "fire",
-      "stones",
-      "mountains"
-     ],
-     "dur": "rest"
+     "type": "external-image",
+     "motion": "pan-left",
+     "dur": "rest",
+     "asset_id": "vanport_flint_16",
+     "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 16.jpg",
+     "caption": "flint (example)"
     }
    ]
   },
@@ -748,7 +760,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.69
+     "dur": 4.69,
+     "pick": "pix:29316"
     },
     {
      "id": "fire_secret-02",
@@ -764,7 +777,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.69
+     "dur": 4.69,
+     "pick": "pix:8625"
     },
     {
      "id": "fire_secret-03",
@@ -780,7 +794,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.69
+     "dur": 4.69,
+     "pick": "pix:117133"
     },
     {
      "id": "fire_secret-04",
@@ -796,7 +811,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.69
+     "dur": 4.69,
+     "pick": "pix:76396"
     },
     {
      "id": "fire_secret-05",
@@ -823,23 +839,17 @@
        "note": "flint heated to 300 °C (lab test)",
        "prefix": "≈ "
       }
-     }
+     },
+     "pick": "pix:40809"
     },
     {
      "id": "fire_secret-06",
-     "type": "stock",
-     "query": "fire stones",
-     "queries": [
-      "fire flames",
-      "embers",
-      "campfire close up",
-      "fire slow motion",
-      "hot coals",
-      "fire",
-      "stones",
-      "mountains"
-     ],
+     "type": "external-image",
+     "motion": "pull-out",
      "dur": 4.69,
+     "asset_id": "vanport_flint_19",
+     "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
+     "caption": "a glossy break in flint (example)",
      "overlay": {
       "template": "lower-third",
       "cue": "So the dull surfaces were knapped before",
@@ -851,14 +861,11 @@
     },
     {
      "id": "fire_secret-07",
-     "type": "stock",
-     "query": "flint stone",
-     "queries": [
-      "stone macro",
-      "rock close up",
-      "pebbles macro"
-     ],
-     "dur": 4.34
+     "type": "external-image",
+     "motion": "pull-out",
+     "dur": 4.34,
+     "source": "commons:File:Flint-knapping Demonstration (27349458154).jpg",
+     "caption": "knapping (modern demonstration)"
     },
     {
      "id": "fire_secret-08",
@@ -874,7 +881,8 @@
       "stones",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:206887"
     }
    ]
   },
@@ -896,7 +904,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.34
+     "dur": 5.34,
+     "pick": "pix:207893"
     },
     {
      "id": "the_danger-02",
@@ -912,7 +921,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.34
+     "dur": 5.34,
+     "pick": "pix:36847"
     },
     {
      "id": "the_danger-03",
@@ -938,52 +948,24 @@
        "label": "cracks inside",
        "prefix": "≈ "
       }
-     }
+     },
+     "pick": "pix:15450"
     },
     {
      "id": "the_danger-04",
-     "type": "stock",
-     "query": "glowing coals",
-     "queries": [
-      "cracked rock",
-      "fire embers",
-      "rock crack",
-      "stone texture",
-      "fire night",
-      "fire",
-      "stones",
-      "mountains"
-     ],
+     "type": "image",
+     "motion": "none",
      "dur": 5.34,
-     "overlay": {
-      "template": "ocean-fact",
-      "cue": "The sweet spot was between",
-      "data": {
-       "value": [
-        200,
-        250
-       ],
-       "unit": "°C",
-       "label": "the sweet spot",
-       "note": "a window of ≈ 50 degrees"
-      }
-     }
+     "asset_id": "temp_window",
+     "label": "SCHEME"
     },
     {
      "id": "the_danger-05",
-     "type": "stock",
-     "query": "stone texture",
-     "queries": [
-      "cracked rock",
-      "fire embers",
-      "rock crack",
-      "glowing coals",
-      "fire night",
-      "fire",
-      "stones",
-      "mountains"
-     ],
-     "dur": 5.34
+     "type": "image",
+     "motion": "none",
+     "dur": 5.34,
+     "asset_id": "temp_window",
+     "label": "SCHEME"
     },
     {
      "id": "the_danger-06",
@@ -999,7 +981,8 @@
       "stones",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:10018"
     }
    ]
   },
@@ -1023,7 +1006,8 @@
       "fire",
       "mountains"
      ],
-     "dur": 4.33
+     "dur": 4.33,
+     "pick": "pix:76395"
     },
     {
      "id": "the_lab-02",
@@ -1049,7 +1033,8 @@
        "text": "UAB · CSIC · University of Tübingen",
        "sub": "Minguell, Terradas, Palomo, Schmidt"
       }
-     }
+     },
+     "pick": "pix:74255"
     },
     {
      "id": "the_lab-03",
@@ -1067,7 +1052,8 @@
       "fire",
       "mountains"
      ],
-     "dur": 5.27
+     "dur": 5.27,
+     "pick": "pix:201211"
     },
     {
      "id": "the_lab-04",
@@ -1101,33 +1087,16 @@
        "text": "6 temperatures",
        "sub": "150 to 300 °C"
       }
-     }
+     },
+     "pick": "pix:65277"
     },
     {
      "id": "the_lab-06",
-     "type": "stock",
-     "query": "science laboratory",
-     "queries": [
-      "laboratory",
-      "furnace",
-      "laboratory oven",
-      "microscope",
-      "laser",
-      "kiln",
-      "stones",
-      "water drops",
-      "fire",
-      "mountains"
-     ],
+     "type": "image",
+     "motion": "none",
      "dur": 5.27,
-     "overlay": {
-      "template": "lower-third",
-      "cue": "The heat rose by only twelve degrees an hour",
-      "data": {
-       "text": "+12 °C per hour",
-       "sub": "then 2 hours hot, slow cooling"
-      }
-     }
+     "asset_id": "lab_recipe",
+     "label": "SCHEME"
     },
     {
      "id": "the_lab-07",
@@ -1153,7 +1122,8 @@
       "fire",
       "mountains"
      ],
-     "dur": 5.27
+     "dur": 5.27,
+     "pick": "pix:216230"
     },
     {
      "id": "the_lab-09",
@@ -1171,7 +1141,8 @@
       "fire",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:17013"
     }
    ]
   },
@@ -1191,7 +1162,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.45
+     "dur": 5.45,
+     "pick": "pix:112569"
     },
     {
      "id": "the_result-02",
@@ -1214,7 +1186,8 @@
        "label": "in 10 heated pieces: 200–250 °C",
        "prefix": "≈ "
       }
-     }
+     },
+     "pick": "pix:217850"
     },
     {
      "id": "the_result-03",
@@ -1237,7 +1210,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.45
+     "dur": 5.45,
+     "pick": "pix:201025"
     },
     {
      "id": "the_result-05",
@@ -1259,7 +1233,8 @@
        "text": "PLOS One",
        "sub": "7 December 2026"
       }
-     }
+     },
+     "pick": "pix:288519"
     }
    ]
   },
@@ -1281,7 +1256,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.25
+     "dur": 5.25,
+     "pick": "pix:78787"
     },
     {
      "id": "no_thermometer-02",
@@ -1305,7 +1281,8 @@
        "text": "no heating structure found",
        "sub": "only a hypothesis: a pit by the fire"
       }
-     }
+     },
+     "pick": "pix:211501"
     },
     {
      "id": "no_thermometer-03",
@@ -1321,7 +1298,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.25
+     "dur": 5.25,
+     "pick": "pix:129726"
     },
     {
      "id": "no_thermometer-04",
@@ -1332,7 +1310,8 @@
       "glowing coals",
       "campfire ground"
      ],
-     "dur": 5.25
+     "dur": 5.25,
+     "pick": "pix:1808"
     },
     {
      "id": "no_thermometer-05",
@@ -1348,7 +1327,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.25
+     "dur": 5.25,
+     "pick": "pix:71386"
     },
     {
      "id": "no_thermometer-06",
@@ -1364,7 +1344,8 @@
       "stones",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:176145"
     }
    ]
   },
@@ -1387,7 +1368,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.51
+     "dur": 5.51,
+     "pick": "pix:16685"
     },
     {
      "id": "how_old-02",
@@ -1413,7 +1395,8 @@
        "label": "BC · a grain of wheat",
        "note": "radiocarbon date"
       }
-     }
+     },
+     "pick": "pix:46140"
     },
     {
      "id": "how_old-03",
@@ -1430,7 +1413,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.85
+     "dur": 4.85,
+     "pick": "pix:119717"
     },
     {
      "id": "how_old-04",
@@ -1447,7 +1431,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.85
+     "dur": 4.85,
+     "pick": "pix:34152"
     },
     {
      "id": "how_old-05",
@@ -1472,7 +1457,8 @@
        "text": "Chasséen culture",
        "sub": "southern France · more than 1,000 years later"
       }
-     }
+     },
+     "pick": "pix:40550"
     },
     {
      "id": "how_old-06",
@@ -1489,7 +1475,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.85
+     "dur": 4.85,
+     "pick": "pix:21299"
     },
     {
      "id": "how_old-07",
@@ -1506,7 +1493,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.85
+     "dur": 4.85,
+     "pick": "pix:121877"
     },
     {
      "id": "how_old-08",
@@ -1523,7 +1511,8 @@
       "stones",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:119252"
     }
    ]
   },
@@ -1547,7 +1536,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 3.87
+     "dur": 3.87,
+     "pick": "pix:22619"
     },
     {
      "id": "deep_roots-02",
@@ -1591,7 +1581,8 @@
        ],
        "note": "positions approximate"
       }
-     }
+     },
+     "pick": "pix:243399"
     },
     {
      "id": "deep_roots-03",
@@ -1621,7 +1612,8 @@
       "ocean cliffs",
       "rocky coast sunset"
      ],
-     "dur": 4.9
+     "dur": 4.9,
+     "pick": "pix:22713"
     },
     {
      "id": "deep_roots-05",
@@ -1655,7 +1647,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.9
+     "dur": 4.9,
+     "pick": "pix:107088"
     },
     {
      "id": "deep_roots-08",
@@ -1673,7 +1666,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.9
+     "dur": 4.9,
+     "pick": "pix:35558"
     },
     {
      "id": "deep_roots-09",
@@ -1699,25 +1693,16 @@
        "text": "earlier idea:",
        "sub": "Europe, ≈ 25,000 years ago"
       }
-     }
+     },
+     "pick": "pix:85160"
     },
     {
      "id": "deep_roots-10",
-     "type": "stock",
-     "query": "coast cave",
-     "queries": [
-      "ocean cliffs",
-      "ocean waves rocks",
-      "fire night",
-      "campfire",
-      "red rocks",
-      "sea cliffs sunset",
-      "embers",
-      "fire",
-      "stones",
-      "mountains"
-     ],
-     "dur": "rest"
+     "type": "image",
+     "motion": "none",
+     "dur": "rest",
+     "asset_id": "heat_timeline",
+     "label": "SCHEME"
     }
    ]
   },
@@ -1736,7 +1721,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.45
+     "dur": 5.45,
+     "pick": "pix:67767"
     },
     {
      "id": "why_matters-02",
@@ -1749,7 +1735,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.45
+     "dur": 5.45,
+     "pick": "pix:73432"
     },
     {
      "id": "why_matters-03",
@@ -1762,7 +1749,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.45
+     "dur": 5.45,
+     "pick": "pix:34532"
     },
     {
      "id": "why_matters-04",
@@ -1775,7 +1763,8 @@
       "stones",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:131838"
     }
    ]
   },
@@ -1806,7 +1795,8 @@
        "text": "Coves del Fem",
        "sub": "Montsant, Catalonia"
       }
-     }
+     },
+     "pick": "pix:203406"
     },
     {
      "id": "finale-02",
@@ -1831,7 +1821,8 @@
       "fire",
       "mountains"
      ],
-     "dur": 5.34
+     "dur": 5.34,
+     "pick": "pix:8642"
     },
     {
      "id": "finale-04",
@@ -1848,24 +1839,17 @@
       "fire",
       "mountains"
      ],
-     "dur": 5.34
+     "dur": 5.34,
+     "pick": "pix:140380"
     },
     {
      "id": "finale-05",
-     "type": "stock",
-     "query": "river valley",
-     "queries": [
-      "mountains sunset",
-      "cliffs sunset",
-      "embers",
-      "fire night",
-      "stones",
-      "sunset mountains",
-      "campfire",
-      "fire",
-      "mountains"
-     ],
-     "dur": 5.34
+     "type": "external-image",
+     "motion": "push-in",
+     "dur": 5.34,
+     "asset_id": "vanport_flint_19",
+     "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
+     "caption": "a glossy break in flint (example)"
     },
     {
      "id": "finale-06",
@@ -1882,7 +1866,8 @@
       "fire",
       "mountains"
      ],
-     "dur": 5.34
+     "dur": 5.34,
+     "pick": "pix:120120"
     },
     {
      "id": "finale-07",
@@ -1899,7 +1884,8 @@
       "fire",
       "mountains"
      ],
-     "dur": 5.34
+     "dur": 5.34,
+     "pick": "pix:226572"
     },
     {
      "id": "finale-08",
@@ -1916,7 +1902,8 @@
       "fire",
       "mountains"
      ],
-     "dur": 5.34
+     "dur": 5.34,
+     "pick": "pix:226354"
     },
     {
      "id": "finale-09",
@@ -1933,7 +1920,8 @@
       "fire",
       "mountains"
      ],
-     "dur": "rest"
+     "dur": "rest",
+     "pick": "pix:102102"
     }
    ]
   }
