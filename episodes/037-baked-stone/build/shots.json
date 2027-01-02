@@ -1165,7 +1165,7 @@
      "prefix": "≈ ",
      "km_label": "km"
     },
-    "start": 243.074,
+    "start": 243.071,
     "end": 247.33
    },
    "pick": 15450,
@@ -1267,7 +1267,7 @@
      "sub": "Minguell, Terradas, Palomo, Schmidt",
      "km_label": "km"
     },
-    "start": 268.304,
+    "start": 268.301,
     "end": 272.97
    },
    "pick": 74255,
@@ -1337,7 +1337,7 @@
      "sub": "150 to 300 °C",
      "km_label": "km"
     },
-    "start": 283.871,
+    "start": 283.868,
     "end": 288.78
    },
    "pick": 65277,
@@ -1458,7 +1458,7 @@
      "prefix": "≈ ",
      "km_label": "km"
     },
-    "start": 316.612,
+    "start": 316.609,
     "end": 320.75
    },
    "pick": 217850,
@@ -1526,7 +1526,7 @@
      "sub": "7 December 2026",
      "km_label": "km"
     },
-    "start": 331.711,
+    "start": 331.708,
     "end": 337.12
    },
    "pick": 288519,
@@ -1579,7 +1579,7 @@
      "sub": "only a hypothesis: a pit by the fire",
      "km_label": "km"
     },
-    "start": 343.181,
+    "start": 343.178,
     "end": 347.62
    },
    "pick": 211501,
@@ -1660,12 +1660,12 @@
     "stones",
     "mountains"
    ],
-   "dur": 5.24,
+   "dur": 5.23,
    "pick": 176145,
    "scene": "no_thermometer",
    "n": 5,
    "start": 363.37,
-   "end": 368.61
+   "end": 368.6
   },
   {
    "id": "how_old-01",
@@ -1686,8 +1686,8 @@
    "pick": 16685,
    "scene": "how_old",
    "n": 0,
-   "start": 368.61,
-   "end": 374.12
+   "start": 368.6,
+   "end": 374.11
   },
   {
    "id": "how_old-02",
@@ -1714,14 +1714,14 @@
      "note": "radiocarbon date",
      "km_label": "km"
     },
-    "start": 376.624,
-    "end": 379.63
+    "start": 376.621,
+    "end": 379.62
    },
    "pick": 46140,
    "scene": "how_old",
    "n": 1,
-   "start": 374.12,
-   "end": 379.63
+   "start": 374.11,
+   "end": 379.62
   },
   {
    "id": "how_old-03",
@@ -1742,8 +1742,8 @@
    "pick": 119717,
    "scene": "how_old",
    "n": 2,
-   "start": 379.63,
-   "end": 384.48
+   "start": 379.62,
+   "end": 384.47
   },
   {
    "id": "how_old-04",
@@ -1764,8 +1764,8 @@
    "pick": 34152,
    "scene": "how_old",
    "n": 3,
-   "start": 384.48,
-   "end": 389.33
+   "start": 384.47,
+   "end": 389.32
   },
   {
    "id": "how_old-05",
@@ -1791,14 +1791,14 @@
      "sub": "southern France · more than 1,000 years later",
      "km_label": "km"
     },
-    "start": 389.742,
-    "end": 394.18
+    "start": 389.739,
+    "end": 394.17
    },
    "pick": 40550,
    "scene": "how_old",
    "n": 4,
-   "start": 389.33,
-   "end": 394.18
+   "start": 389.32,
+   "end": 394.17
   },
   {
    "id": "how_old-06",
@@ -1819,8 +1819,8 @@
    "pick": 21299,
    "scene": "how_old",
    "n": 5,
-   "start": 394.18,
-   "end": 399.03
+   "start": 394.17,
+   "end": 399.02
   },
   {
    "id": "how_old-07",
@@ -1841,8 +1841,8 @@
    "pick": 121877,
    "scene": "how_old",
    "n": 6,
-   "start": 399.03,
-   "end": 403.88
+   "start": 399.02,
+   "end": 403.87
   },
   {
    "id": "how_old-08",
@@ -1859,11 +1859,11 @@
     "stones",
     "mountains"
    ],
-   "dur": 4.87,
+   "dur": 4.88,
    "pick": 119252,
    "scene": "how_old",
    "n": 7,
-   "start": 403.88,
+   "start": 403.87,
    "end": 408.75
   },
   {
@@ -1932,7 +1932,7 @@
      "note": "positions approximate",
      "km_label": "km"
     },
-    "start": 413.224,
+    "start": 413.221,
     "end": 417.52
    },
    "pick": 243399,
@@ -1959,7 +1959,7 @@
      "prefix": "≥ ",
      "km_label": "km"
     },
-    "start": 420.553,
+    "start": 420.55,
     "end": 422.42
    },
    "scene": "deep_roots",
@@ -2027,7 +2027,7 @@
     "mountains"
    ],
    "dur": 4.9,
-   "pick": 107088,
+   "pick": 133861,
    "scene": "deep_roots",
    "n": 6,
    "start": 437.12,
@@ -2081,7 +2081,7 @@
      "sub": "Europe, ≈ 25,000 years ago",
      "km_label": "km"
     },
-    "start": 448.809,
+    "start": 448.806,
     "end": 451.82
    },
    "pick": 85160,
@@ -2171,20 +2171,10 @@
   },
   {
    "id": "finale-01",
-   "type": "stock",
-   "query": "mountains sunset",
-   "queries": [
-    "cliffs sunset",
-    "embers",
-    "fire night",
-    "river valley",
-    "stones",
-    "sunset mountains",
-    "campfire",
-    "fire",
-    "mountains"
-   ],
+   "type": "external-image",
+   "motion": "pull-out",
    "dur": 5.34,
+   "source": "commons:File:Riu Montsant - Ulldemolins 02.jpg",
    "overlay": {
     "template": "lower-third",
     "cue": "Early farmers at Coves del Fem",
@@ -2193,14 +2183,14 @@
      "sub": "Montsant, Catalonia",
      "km_label": "km"
     },
-    "start": 480.646,
+    "start": 480.643,
     "end": 483.83
    },
-   "pick": 203406,
    "scene": "finale",
    "n": 0,
    "start": 478.49,
-   "end": 483.83
+   "end": 483.83,
+   "asset_id": "commons-riu-montsant-ulldemolins-02"
   },
   {
    "id": "finale-02",
@@ -2310,7 +2300,7 @@
     "mountains"
    ],
    "dur": 5.34,
-   "pick": 226572,
+   "pick": 121875,
    "scene": "finale",
    "n": 6,
    "start": 510.53,
@@ -2332,7 +2322,7 @@
     "mountains"
    ],
    "dur": 5.34,
-   "pick": 226354,
+   "pick": 296971,
    "scene": "finale",
    "n": 7,
    "start": 515.87,
@@ -2353,12 +2343,12 @@
     "fire",
     "mountains"
    ],
-   "dur": 5.33,
-   "pick": 102102,
+   "dur": 5.32,
+   "pick": 117381,
    "scene": "finale",
    "n": 8,
    "start": 521.21,
-   "end": 526.54
+   "end": 526.53
   }
  ],
  "assets": {}
