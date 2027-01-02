@@ -79,6 +79,8 @@
 | strange_shine | Extreme close-up on a flat rock surface in soft daylight: a pair of hands (no face visible) strikes a dull grey stone block with a round hammerstone, and a thin flake breaks off revealing a smooth glossy surface inside, dust particles in the air, no people's faces, no text, no logos, documentary style | 6 | неолитическое расщепление обожжённого камня — съёмок нет |
 | deep_roots | Slow pan along a rocky coastal cave mouth above the ocean in South Africa at sunset, ancient time: a small fire burns at the entrance, with a few reddish stones resting under the fire, waves breaking below, no people, no faces, no animals, no text, no logos, documentary style | 7 | Пиннакл-Пойнт ≥ 72 000 лет назад — съёмок быть не может |
 
+**Итог по реконструкциям (2027-01-01):** запрос к Gemini не прошёл — **HTTP 402 «prepayment credits are depleted»** (предоплаченный баланс Google по-прежнему пуст; veo run 53220679793). Ничего не сгенерировано. Все три места заменены стоком (кремень крупно; угли и зола; морские скалы на закате). В видео реконструкций нет.
+
 ## Сцены, факты и источники
 | Сцена | Наложения (только эти факты) | Источник |
 |---|---|---|

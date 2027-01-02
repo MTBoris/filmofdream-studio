@@ -606,12 +606,12 @@
    "asset_id": "vanport_flint_19"
   },
   "fire_secret-07": {
-   "type": "video",
-   "source": "veo:glossy_flake",
-   "veo": {
-    "prompt": "Extreme close-up on a flat rock surface in soft daylight: a pair of hands (no face visible) strikes a dull grey stone block with a round hammerstone, and a thin flake breaks off revealing a smooth glossy surface inside, dust particles in the air, no faces, no text, no logos, documentary style",
-    "seconds": 6
-   }
+   "query": "flint stone",
+   "queries": [
+    "stone macro",
+    "rock close up",
+    "pebbles macro"
+   ]
   },
   "the_lab-04": {
    "type": "external-image",
@@ -633,12 +633,12 @@
    "asset_id": "vanport_flint_18"
   },
   "no_thermometer-04": {
-   "type": "video",
-   "source": "veo:pit_by_fire",
-   "veo": {
-    "prompt": "Slow push-in at dusk inside a shallow prehistoric rock shelter under tall reddish conglomerate cliffs: a small fire burns on the ground, and beside it a shallow pit in the earth where several grey stone blocks lie half-buried under glowing embers and ash, thin smoke rising, no people, no faces, no animals, no text, no logos, documentary style, natural light",
-    "seconds": 7
-   }
+   "query": "embers ash",
+   "queries": [
+    "fire pit",
+    "glowing coals",
+    "campfire ground"
+   ]
   },
   "deep_roots-03": {
    "type": "external-image",
@@ -647,12 +647,12 @@
    "caption": "silcrete (example)"
   },
   "deep_roots-04": {
-   "type": "video",
-   "source": "veo:pinnacle_fire",
-   "veo": {
-    "prompt": "Slow pan along a rocky coastal cave mouth above the ocean in South Africa at sunset, ancient time: a small fire burns at the entrance, with a few reddish stones resting under the fire, waves breaking below, no people, no faces, no animals, no text, no logos, documentary style",
-    "seconds": 7
-   }
+   "query": "sea cliffs sunset",
+   "queries": [
+    "coast cave",
+    "ocean cliffs",
+    "rocky coast sunset"
+   ]
   },
   "deep_roots-05": {
    "type": "external-image",
