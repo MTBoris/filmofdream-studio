@@ -752,11 +752,10 @@
     },
     {
      "id": "strange_shine-06",
-     "type": "image",
-     "motion": "none",
+     "type": "external-image",
+     "motion": "pull-out",
      "dur": "rest",
-     "asset_id": "gloss_scheme",
-     "label": "SCHEME"
+     "source": "commons:File:Flint Nodule (FindID 418867).jpg"
     }
    ]
   },
@@ -862,19 +861,11 @@
     },
     {
      "id": "fire_secret-06",
-     "type": "stock",
-     "query": "fire stones",
-     "queries": [
-      "fire flames",
-      "embers",
-      "campfire close up",
-      "fire slow motion",
-      "hot coals",
-      "fire",
-      "stones",
-      "mountains"
-     ],
+     "type": "image",
+     "motion": "none",
      "dur": 4.69,
+     "asset_id": "gloss_scheme",
+     "label": "SCHEME",
      "overlay": {
       "template": "lower-third",
       "cue": "So the dull surfaces were knapped before",
@@ -882,8 +873,7 @@
        "text": "matte = before heating",
        "sub": "glossy = after heating"
       }
-     },
-     "pick": "pix:192687"
+     }
     },
     {
      "id": "fire_secret-07",
@@ -917,7 +907,7 @@
       "mountains"
      ],
      "dur": "rest",
-     "pick": "pix:51143"
+     "pick": "pix:239514"
     }
    ]
   },

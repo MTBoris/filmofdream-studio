@@ -928,15 +928,15 @@
   },
   {
    "id": "strange_shine-06",
-   "type": "image",
-   "motion": "none",
+   "type": "external-image",
+   "motion": "pull-out",
    "dur": 4.3,
-   "asset_id": "gloss_scheme",
-   "label": "SCHEME",
+   "source": "commons:File:Flint Nodule (FindID 418867).jpg",
    "scene": "strange_shine",
    "n": 5,
    "start": 190.2,
-   "end": 194.5
+   "end": 194.5,
+   "asset_id": "commons-flint-nodule-findid-418867"
   },
   {
    "id": "fire_secret-01",
@@ -1059,19 +1059,11 @@
   },
   {
    "id": "fire_secret-06",
-   "type": "stock",
-   "query": "fire stones",
-   "queries": [
-    "fire flames",
-    "embers",
-    "campfire close up",
-    "fire slow motion",
-    "hot coals",
-    "fire",
-    "stones",
-    "mountains"
-   ],
+   "type": "image",
+   "motion": "none",
    "dur": 4.69,
+   "asset_id": "gloss_scheme",
+   "label": "SCHEME",
    "overlay": {
     "template": "lower-third",
     "cue": "So the dull surfaces were knapped before",
@@ -1083,7 +1075,6 @@
     "start": 219.63,
     "end": 222.64
    },
-   "pick": 192687,
    "scene": "fire_secret",
    "n": 5,
    "start": 217.95,
@@ -1125,7 +1116,7 @@
     "mountains"
    ],
    "dur": 4.33,
-   "pick": 51143,
+   "pick": 239514,
    "scene": "fire_secret",
    "n": 7,
    "start": 226.98,
