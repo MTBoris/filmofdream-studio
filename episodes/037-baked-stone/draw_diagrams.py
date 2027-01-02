@@ -1,6 +1,7 @@
 """Code diagrams for episode 037 (1920x1080, palette/fonts from design/tokens.json)."""
 import json
 import math
+import random
 from PIL import Image, ImageDraw, ImageFont
 T = json.load(open("design/tokens.json")); C = T["color"]; W, H = 1920, 1080
 def hexc(h): h = h.lstrip("#"); return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
@@ -50,7 +51,6 @@ h1 = 3; h2 = h1 + (250 - 75) / 12; h3 = h2 + 2
 pts = [(GX(0), GY(25)), (GX(0.3), GY(75)), (GX(h1), GY(75)), (GX(h2), GY(250)), (GX(h3), GY(250))]
 d.line(pts, fill=ACC, width=8, joint="curve")
 # slow cooling: dashed
-import math
 prev = pts[-1]
 for i in range(1, 41):
     h = h3 + 6 * i / 40; t = 25 + 225 * math.exp(-3 * i / 40)
@@ -89,7 +89,6 @@ foot(d, "Sources: Brown et al., Science 2009 (Pinnacle Point); Minguell et al., 
 im.save("episodes/037-baked-stone/assets/heat_timeline.png")
 # 4. matte before / glossy after
 im, d = base("Two kinds of surface on one stone", "how the scientists read a baked stone")
-import random
 random.seed(7)
 def stone(cx, cy, r, col, gloss):
     pts = []
