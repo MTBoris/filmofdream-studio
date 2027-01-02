@@ -851,13 +851,14 @@
     },
     {
      "id": "fire_secret-07",
-     "type": "video",
-     "source": "veo:glossy_flake",
-     "dur": 4.34,
-     "veo": {
-      "prompt": "Extreme close-up on a flat rock surface in soft daylight: a pair of hands (no face visible) strikes a dull grey stone block with a round hammerstone, and a thin flake breaks off revealing a smooth glossy surface inside, dust particles in the air, no faces, no text, no logos, documentary style",
-      "seconds": 6
-     }
+     "type": "stock",
+     "query": "flint stone",
+     "queries": [
+      "stone macro",
+      "rock close up",
+      "pebbles macro"
+     ],
+     "dur": 4.34
     },
     {
      "id": "fire_secret-08",
@@ -1324,13 +1325,14 @@
     },
     {
      "id": "no_thermometer-04",
-     "type": "video",
-     "source": "veo:pit_by_fire",
-     "dur": 5.25,
-     "veo": {
-      "prompt": "Slow push-in at dusk inside a shallow prehistoric rock shelter under tall reddish conglomerate cliffs: a small fire burns on the ground, and beside it a shallow pit in the earth where several grey stone blocks lie half-buried under glowing embers and ash, thin smoke rising, no people, no faces, no animals, no text, no logos, documentary style, natural light",
-      "seconds": 7
-     }
+     "type": "stock",
+     "query": "embers ash",
+     "queries": [
+      "fire pit",
+      "glowing coals",
+      "campfire ground"
+     ],
+     "dur": 5.25
     },
     {
      "id": "no_thermometer-05",
@@ -1612,13 +1614,14 @@
     },
     {
      "id": "deep_roots-04",
-     "type": "video",
-     "source": "veo:pinnacle_fire",
-     "dur": 4.9,
-     "veo": {
-      "prompt": "Slow pan along a rocky coastal cave mouth above the ocean in South Africa at sunset, ancient time: a small fire burns at the entrance, with a few reddish stones resting under the fire, waves breaking below, no people, no faces, no animals, no text, no logos, documentary style",
-      "seconds": 7
-     }
+     "type": "stock",
+     "query": "sea cliffs sunset",
+     "queries": [
+      "coast cave",
+      "ocean cliffs",
+      "rocky coast sunset"
+     ],
+     "dur": 4.9
     },
     {
      "id": "deep_roots-05",
