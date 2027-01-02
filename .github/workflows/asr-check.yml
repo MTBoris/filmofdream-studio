@@ -21,7 +21,7 @@ jobs:
         with: {python-version: "3.11"}
       - run: |
           bash scripts/install_ffmpeg.sh
-          pip install --quiet faster-whisper numpy soundfile azure-cognitiveservices-speech
+          pip install --quiet faster-whisper "av<15" numpy soundfile azure-cognitiveservices-speech
       - name: Audio
         run: |
           if [ "${{ inputs.audio }}" = "tts" ]; then python scripts/narrate_azure.py "$EP" && cp out/narration.wav narration.audio
