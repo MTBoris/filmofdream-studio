@@ -314,7 +314,7 @@
      "prefix": "≈ ",
      "km_label": "km"
     },
-    "start": 64.245,
+    "start": 64.246,
     "end": 67.23
    },
    "pick": 366071,
@@ -380,7 +380,7 @@
      "sub": "hunter-gatherers",
      "km_label": "km"
     },
-    "start": 77.345,
+    "start": 77.346,
     "end": 81.92
    },
    "pick": 15609,
@@ -471,7 +471,7 @@
     "stones",
     "mountains"
    ],
-   "dur": 4.64,
+   "dur": 4.65,
    "overlay": {
     "template": "lower-third",
     "cue": "New people had arrived",
@@ -480,14 +480,14 @@
      "sub": "the first farmers",
      "km_label": "km"
     },
-    "start": 101.573,
-    "end": 105.04
+    "start": 101.575,
+    "end": 105.05
    },
    "pick": 17285,
    "scene": "two_peoples",
    "n": 5,
    "start": 100.4,
-   "end": 105.04
+   "end": 105.05
   },
   {
    "id": "newcomers-01",
@@ -498,8 +498,8 @@
    "caption": "a cockle shell",
    "scene": "newcomers",
    "n": 0,
-   "start": 105.04,
-   "end": 110.05,
+   "start": 105.05,
+   "end": 110.06,
    "asset_id": "commons-cerastoderma-glaucum-shell"
   },
   {
@@ -517,13 +517,13 @@
      "sub": "cockle-shell prints in clay",
      "km_label": "km"
     },
-    "start": 110.873,
-    "end": 115.06
+    "start": 110.874,
+    "end": 115.07
    },
    "scene": "newcomers",
    "n": 1,
-   "start": 110.05,
-   "end": 115.06,
+   "start": 110.06,
+   "end": 115.07,
    "asset_id": "commons-cuenco-con-decoraci-n-impresa-cardial-cova-de-la-sarsa-museu"
   },
   {
@@ -544,8 +544,8 @@
    "pick": 22183,
    "scene": "newcomers",
    "n": 2,
-   "start": 115.06,
-   "end": 120.07
+   "start": 115.07,
+   "end": 120.08
   },
   {
    "id": "newcomers-04",
@@ -556,8 +556,8 @@
    "caption": "Cardial pottery · Alcoy, Spain (example)",
    "scene": "newcomers",
    "n": 3,
-   "start": 120.07,
-   "end": 125.08,
+   "start": 120.08,
+   "end": 125.09,
    "asset_id": "commons-cer-mica-cardial-museo-arqueol-gico-municipal-de-alcoy-04"
   },
   {
@@ -587,14 +587,14 @@
      "group": true,
      "km_label": "km"
     },
-    "start": 126.644,
-    "end": 130.09
+    "start": 126.646,
+    "end": 130.1
    },
    "pick": 184069,
    "scene": "newcomers",
    "n": 4,
-   "start": 125.08,
-   "end": 130.09
+   "start": 125.09,
+   "end": 130.1
   },
   {
    "id": "newcomers-06",
@@ -610,11 +610,11 @@
     "stones",
     "mountains"
    ],
-   "dur": 5.0,
+   "dur": 4.99,
    "pick": 74888,
    "scene": "newcomers",
    "n": 5,
-   "start": 130.09,
+   "start": 130.1,
    "end": 135.09
   },
   {
@@ -666,7 +666,7 @@
      "sub": "strike a stone — a flake breaks off",
      "km_label": "km"
     },
-    "start": 145.796,
+    "start": 145.798,
     "end": 146.76
    },
    "scene": "bad_stone",
@@ -699,7 +699,7 @@
      "label": "local stone",
      "km_label": "km"
     },
-    "start": 147.651,
+    "start": 147.652,
     "end": 150.65
    },
    "pick": 127740,
@@ -765,7 +765,7 @@
      "sub": "to intentional fracturing”",
      "km_label": "km"
     },
-    "start": 160.525,
+    "start": 160.527,
     "end": 161.12
    },
    "pick": 204199,
@@ -862,7 +862,7 @@
      "note": "≈ 1 in 4",
      "km_label": "km"
     },
-    "start": 176.072,
+    "start": 176.073,
     "end": 180.69
    },
    "pick": 190325,
@@ -874,10 +874,10 @@
   {
    "id": "strange_shine-04",
    "type": "external-image",
-   "motion": "push-in",
+   "motion": "pan-right",
    "dur": 5.21,
-   "source": "commons:File:Flint Nodule (FindID 418867).jpg",
-   "caption": "flint: rough outside, glossy break (example)",
+   "source": "commons:File:Flint nodule with cortex from the flint mine of Rijckholt-Sint Geertruid, Netherlands, 4500-3000 BC-DSC05179.jpg",
+   "caption": "a dull crust, a darker stone inside (example)",
    "overlay": {
     "template": "lower-third",
     "cue": "Some parts were dull and matte",
@@ -886,27 +886,27 @@
      "sub": "two kinds of surface on one stone",
      "km_label": "km"
     },
-    "start": 182.891,
+    "start": 182.893,
     "end": 185.9
    },
    "scene": "strange_shine",
    "n": 3,
    "start": 180.69,
    "end": 185.9,
-   "asset_id": "commons-flint-nodule-findid-418867"
+   "asset_id": "commons-flint-nodule-with-cortex-from-the-flint-mine-of-rijckholt-si"
   },
   {
    "id": "strange_shine-05",
    "type": "external-image",
    "motion": "push-in",
    "dur": 4.3,
-   "asset_id": "vanport_flint_19",
-   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
+   "source": "commons:File:Flint Nodule (FindID 418867).jpg",
    "caption": "a glossy break in flint (example)",
    "scene": "strange_shine",
    "n": 4,
    "start": 185.9,
-   "end": 190.2
+   "end": 190.2,
+   "asset_id": "commons-flint-nodule-findid-418867"
   },
   {
    "id": "strange_shine-06",
@@ -1031,7 +1031,7 @@
      "prefix": "≈ ",
      "km_label": "km"
     },
-    "start": 213.585,
+    "start": 213.586,
     "end": 217.95
    },
    "pick": 40809,
@@ -1045,9 +1045,8 @@
    "type": "external-image",
    "motion": "pull-out",
    "dur": 4.69,
-   "asset_id": "vanport_flint_19",
-   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
-   "caption": "a glossy break in flint (example)",
+   "source": "commons:File:Mesolithic to Neolithic flint flake tools (FindID 200457).jpg",
+   "caption": "flint flakes (example)",
    "overlay": {
     "template": "lower-third",
     "cue": "So the dull surfaces were knapped before",
@@ -1056,13 +1055,14 @@
      "sub": "glossy = after heating",
      "km_label": "km"
     },
-    "start": 219.628,
+    "start": 219.63,
     "end": 222.64
    },
    "scene": "fire_secret",
    "n": 5,
    "start": 217.95,
-   "end": 222.64
+   "end": 222.64,
+   "asset_id": "commons-mesolithic-to-neolithic-flint-flake-tools-findid-200457"
   },
   {
    "id": "fire_secret-07",
@@ -1165,7 +1165,7 @@
      "prefix": "≈ ",
      "km_label": "km"
     },
-    "start": 243.072,
+    "start": 243.074,
     "end": 247.33
    },
    "pick": 15450,
@@ -1267,7 +1267,7 @@
      "sub": "Minguell, Terradas, Palomo, Schmidt",
      "km_label": "km"
     },
-    "start": 268.302,
+    "start": 268.304,
     "end": 272.97
    },
    "pick": 74255,
@@ -1337,7 +1337,7 @@
      "sub": "150 to 300 °C",
      "km_label": "km"
     },
-    "start": 283.869,
+    "start": 283.871,
     "end": 288.78
    },
    "pick": 65277,
@@ -1458,7 +1458,7 @@
      "prefix": "≈ ",
      "km_label": "km"
     },
-    "start": 316.611,
+    "start": 316.612,
     "end": 320.75
    },
    "pick": 217850,
@@ -1469,12 +1469,18 @@
   },
   {
    "id": "the_result-03",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "fire embers",
+   "queries": [
+    "flint stone",
+    "stone tools",
+    "rocks",
+    "fire",
+    "stones",
+    "mountains"
+   ],
    "dur": 5.45,
-   "asset_id": "vanport_flint_18",
-   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 18.jpg",
-   "caption": "flint (example)",
+   "pick": 15287,
    "scene": "the_result",
    "n": 2,
    "start": 320.75,
@@ -1520,7 +1526,7 @@
      "sub": "7 December 2026",
      "km_label": "km"
     },
-    "start": 331.709,
+    "start": 331.711,
     "end": 337.12
    },
    "pick": 288519,
@@ -1573,7 +1579,7 @@
      "sub": "only a hypothesis: a pit by the fire",
      "km_label": "km"
     },
-    "start": 343.18,
+    "start": 343.181,
     "end": 347.62
    },
    "pick": 211501,
@@ -1708,7 +1714,7 @@
      "note": "radiocarbon date",
      "km_label": "km"
     },
-    "start": 376.622,
+    "start": 376.623,
     "end": 379.63
    },
    "pick": 46140,
@@ -1785,7 +1791,7 @@
      "sub": "southern France · more than 1,000 years later",
      "km_label": "km"
     },
-    "start": 389.74,
+    "start": 389.741,
     "end": 394.18
    },
    "pick": 40550,
@@ -1926,7 +1932,7 @@
      "note": "positions approximate",
      "km_label": "km"
     },
-    "start": 413.223,
+    "start": 413.224,
     "end": 417.52
    },
    "pick": 243399,
@@ -1953,7 +1959,7 @@
      "prefix": "≥ ",
      "km_label": "km"
     },
-    "start": 420.551,
+    "start": 420.553,
     "end": 422.42
    },
    "scene": "deep_roots",
@@ -2075,7 +2081,7 @@
      "sub": "Europe, ≈ 25,000 years ago",
      "km_label": "km"
     },
-    "start": 448.807,
+    "start": 448.809,
     "end": 451.82
    },
    "pick": 85160,
@@ -2192,7 +2198,7 @@
      "sub": "Montsant, Catalonia",
      "km_label": "km"
     },
-    "start": 480.644,
+    "start": 480.646,
     "end": 483.83
    },
    "pick": 203406,
@@ -2261,11 +2267,11 @@
   {
    "id": "finale-05",
    "type": "external-image",
-   "motion": "push-in",
+   "motion": "pan-right",
    "dur": 5.34,
-   "asset_id": "vanport_flint_19",
-   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
-   "caption": "a glossy break in flint (example)",
+   "asset_id": "vanport_flint_16",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 16.jpg",
+   "caption": "flint (example)",
    "scene": "finale",
    "n": 4,
    "start": 499.85,
@@ -2352,12 +2358,12 @@
     "fire",
     "mountains"
    ],
-   "dur": 5.32,
+   "dur": 5.33,
    "pick": 102102,
    "scene": "finale",
    "n": 8,
    "start": 521.21,
-   "end": 526.53
+   "end": 526.54
   }
  ],
  "assets": {}
