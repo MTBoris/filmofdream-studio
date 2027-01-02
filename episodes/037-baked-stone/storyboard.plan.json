@@ -17,7 +17,7 @@
   "hook_question-04": "pix:163101",
   "the_shelter-01": "pix:137819",
   "the_shelter-03": "pix:187068",
-  "the_shelter-05": "pix:366071",
+  "the_shelter-05": "pix:105584",
   "the_shelter-07": "pix:98147",
   "two_peoples-01": "pix:8639",
   "two_peoples-03": "pix:89769",
@@ -38,11 +38,11 @@
   "fire_secret-03": "pix:117133",
   "fire_secret-04": "pix:76396",
   "fire_secret-05": "pix:40809",
-  "fire_secret-08": "pix:206887",
-  "the_danger-01": "pix:207893",
+  "fire_secret-08": "pix:51143",
+  "the_danger-01": "pix:239515",
   "the_danger-02": "pix:36847",
   "the_danger-03": "pix:15450",
-  "the_danger-06": "pix:10018",
+  "the_danger-06": "pix:239511",
   "the_lab-01": "pix:76395",
   "the_lab-02": "pix:74255",
   "the_lab-03": "pix:201211",
@@ -52,14 +52,14 @@
   "the_result-01": "pix:112569",
   "the_result-02": "pix:217850",
   "the_result-04": "pix:201025",
-  "the_result-05": "pix:288519",
+  "the_result-05": "pix:216233",
   "no_thermometer-01": "pix:234516",
   "no_thermometer-02": "pix:211501",
   "no_thermometer-03": "pix:129726",
   "no_thermometer-04": "pix:1808",
   "no_thermometer-05": "pix:71386",
   "no_thermometer-06": "pix:176145",
-  "how_old-01": "pix:16685",
+  "how_old-01": "pix:226529",
   "how_old-02": "pix:46140",
   "how_old-03": "pix:119717",
   "how_old-04": "pix:34152",
@@ -71,7 +71,7 @@
   "deep_roots-02": "pix:243399",
   "deep_roots-04": "pix:22713",
   "deep_roots-07": "pix:133861",
-  "deep_roots-08": "pix:35558",
+  "deep_roots-08": "pix:140379",
   "deep_roots-09": "pix:85160",
   "why_matters-01": "pix:67767",
   "why_matters-03": "pix:140550",
@@ -79,10 +79,15 @@
   "finale-03": "pix:8642",
   "finale-04": "pix:140380",
   "finale-06": "pix:120120",
-  "finale-07": "pix:121875",
-  "finale-08": "pix:296971",
+  "finale-07": "pix:72608",
+  "finale-08": "pix:287291",
   "finale-09": "pix:117381",
-  "the_result-03": "pix:15287"
+  "the_result-03": "pix:15287",
+  "the_shelter-06": "pix:256749",
+  "bad_stone-08": "pix:218825",
+  "fire_secret-06": "pix:192687",
+  "fire_secret-07": "pix:154738",
+  "deep_roots-06": "pix:234455"
  },
  "scenes": {
   "hook": {
@@ -133,7 +138,7 @@
    "overlays": [
     {
      "template": "ocean-map",
-     "cue": "in a mountain range called Montsant",
+     "cue": "Our story begins in Catalonia",
      "data": {
       "title": "Catalonia, Spain",
       "center": [
@@ -458,12 +463,11 @@
    ],
    "overlays": [
     {
-     "template": "ocean-fact",
+     "template": "lower-third",
      "cue": "Radiocarbon dating put it",
      "data": {
-      "value": "5474–5325",
-      "label": "BC · a grain of wheat",
-      "note": "radiocarbon date"
+      "text": "5474–5325 BC",
+      "sub": "radiocarbon date of one wheat grain"
      }
     },
     {
@@ -577,21 +581,17 @@
   },
   "the_shelter-02": {
    "type": "external-image",
-   "source": "commons:File:Riu Montsant - Ulldemolins 02.jpg",
+   "source": "commons:File:Riu Montsant - Ulldemolins 06.jpg",
    "motion": "push-in",
-   "caption": "Montsant cliffs near Ulldemolins"
+   "caption": "Montsant cliffs near Ulldemolins",
+   "focus_y": 0.05
   },
   "the_shelter-04": {
    "type": "external-image",
-   "source": "commons:File:Riu Montsant - Ulldemolins 06.jpg",
+   "source": "commons:File:Riu Montsant - Ulldemolins 01.jpg",
    "motion": "push-in",
-   "caption": "the Montsant river valley, Ulldemolins"
-  },
-  "the_shelter-06": {
-   "type": "external-image",
-   "source": "commons:File:Riu Montsant - Ulldemolins 04.jpg",
-   "motion": "push-in",
-   "caption": "near Ulldemolins"
+   "caption": "the Montsant river valley, Ulldemolins",
+   "focus_y": 0.05
   },
   "two_peoples-02": {
    "type": "external-image",
@@ -635,12 +635,6 @@
    "motion": "push-in",
    "caption": "a flint nodule · Netherlands (example)"
   },
-  "bad_stone-08": {
-   "type": "external-image",
-   "source": "commons:File:Riu Montsant - Ulldemolins 01.jpg",
-   "motion": "push-in",
-   "caption": "the Montsant river"
-  },
   "strange_shine-02": {
    "type": "external-image",
    "source": "commons:File:Mesolithic to Neolithic flint flake tools (FindID 200457).jpg",
@@ -658,12 +652,6 @@
    "source": "commons:File:Flint Nodule (FindID 418867).jpg",
    "motion": "push-in",
    "caption": "a glossy break in flint (example)"
-  },
-  "fire_secret-07": {
-   "type": "external-image",
-   "source": "commons:File:Flint-knapping Demonstration (27349458154).jpg",
-   "motion": "pull-out",
-   "caption": "knapping (modern demonstration)"
   },
   "the_lab-04": {
    "type": "external-image",
@@ -705,17 +693,12 @@
    "motion": "none",
    "caption": "a silcrete point · Blombos Cave, South Africa (example)"
   },
-  "deep_roots-06": {
-   "type": "external-image",
-   "source": "commons:File:St Blaize Cave, Mossel Bay , South Africa.JPG",
-   "motion": "push-in",
-   "caption": "a cave at Mossel Bay (not Pinnacle Point)"
-  },
   "finale-02": {
    "type": "external-image",
    "source": "commons:File:Riu Montsant - Ulldemolins 05.jpg",
    "motion": "push-in",
-   "caption": "Montsant, Catalonia"
+   "caption": "Montsant, Catalonia",
+   "focus_y": 0.1
   },
   "the_danger-04": {
    "type": "image",
@@ -748,17 +731,10 @@
    "caption": "a flint hammerstone · Museo Egizio, Turin (example)"
   },
   "strange_shine-06": {
-   "type": "external-image",
-   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 16.jpg",
-   "motion": "pan-left",
-   "caption": "flint (example)",
-   "asset_id": "vanport_flint_16"
-  },
-  "fire_secret-06": {
-   "type": "external-image",
-   "source": "commons:File:Mesolithic to Neolithic flint flake tools (FindID 200457).jpg",
-   "motion": "pull-out",
-   "caption": "flint flakes (example)"
+   "type": "image",
+   "asset_id": "gloss_scheme",
+   "motion": "none",
+   "label": "SCHEME"
   },
   "finale-05": {
    "type": "external-image",
@@ -769,14 +745,15 @@
   },
   "why_matters-02": {
    "type": "external-image",
-   "source": "commons:File:Cerámica cardial. Museo Arqueológico Municipal de Alcoy 01.jpg",
-   "motion": "pan-left",
-   "caption": "Early Neolithic pottery · Alcoy, Spain (example)"
+   "source": "commons:File:Vaso geminado con decoración impresa cardial. Cova de la Sarsa. Museu de Prehistòria de València.jpg",
+   "motion": "push-in",
+   "caption": "Cardial pottery · Cova de la Sarsa, Valencia (example)"
   },
   "finale-01": {
    "type": "external-image",
    "source": "commons:File:Riu Montsant - Ulldemolins 02.jpg",
-   "motion": "pull-out"
+   "motion": "pull-out",
+   "focus_y": 0.05
   }
  }
 }
