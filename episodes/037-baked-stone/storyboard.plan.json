@@ -38,7 +38,7 @@
   "fire_secret-03": "pix:117133",
   "fire_secret-04": "pix:76396",
   "fire_secret-05": "pix:40809",
-  "fire_secret-08": "pix:51143",
+  "fire_secret-08": "pix:239514",
   "the_danger-01": "pix:239515",
   "the_danger-02": "pix:36847",
   "the_danger-03": "pix:15450",
@@ -85,7 +85,6 @@
   "the_result-03": "pix:15287",
   "the_shelter-06": "pix:256749",
   "bad_stone-08": "pix:218825",
-  "fire_secret-06": "pix:192687",
   "fire_secret-07": "pix:154738",
   "deep_roots-06": "pix:234455"
  },
@@ -731,10 +730,9 @@
    "caption": "a flint hammerstone · Museo Egizio, Turin (example)"
   },
   "strange_shine-06": {
-   "type": "image",
-   "asset_id": "gloss_scheme",
-   "motion": "none",
-   "label": "SCHEME"
+   "type": "external-image",
+   "source": "commons:File:Flint Nodule (FindID 418867).jpg",
+   "motion": "pull-out"
   },
   "finale-05": {
    "type": "external-image",
@@ -754,6 +752,12 @@
    "source": "commons:File:Riu Montsant - Ulldemolins 02.jpg",
    "motion": "pull-out",
    "focus_y": 0.05
+  },
+  "fire_secret-06": {
+   "type": "image",
+   "asset_id": "gloss_scheme",
+   "motion": "none",
+   "label": "SCHEME"
   }
  }
 }
