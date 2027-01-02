@@ -166,7 +166,7 @@
      "dur": 5.47,
      "overlay": {
       "template": "ocean-map",
-      "cue": "in a mountain range called Montsant",
+      "cue": "Our story begins in Catalonia",
       "data": {
        "title": "Catalonia, Spain",
        "center": [
@@ -209,7 +209,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.47,
-     "source": "commons:File:Riu Montsant - Ulldemolins 02.jpg",
+     "source": "commons:File:Riu Montsant - Ulldemolins 06.jpg",
+     "focus_y": 0.05,
      "caption": "Montsant cliffs near Ulldemolins",
      "overlay": {
       "template": "lower-third",
@@ -242,7 +243,8 @@
      "type": "external-image",
      "motion": "push-in",
      "dur": 5.47,
-     "source": "commons:File:Riu Montsant - Ulldemolins 06.jpg",
+     "source": "commons:File:Riu Montsant - Ulldemolins 01.jpg",
+     "focus_y": 0.05,
      "caption": "the Montsant river valley, Ulldemolins"
     },
     {
@@ -271,15 +273,24 @@
        "prefix": "≈ "
       }
      },
-     "pick": "pix:366071"
+     "pick": "pix:105584"
     },
     {
      "id": "the_shelter-06",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "cliff rock wall",
+     "queries": [
+      "conglomerate cliffs",
+      "mountain cliffs spain",
+      "river gorge",
+      "rock shelter",
+      "mediterranean mountains",
+      "fire",
+      "stones",
+      "mountains"
+     ],
      "dur": 5.03,
-     "source": "commons:File:Riu Montsant - Ulldemolins 04.jpg",
-     "caption": "near Ulldemolins"
+     "pick": "pix:256749"
     },
     {
      "id": "the_shelter-07",
@@ -630,11 +641,20 @@
     },
     {
      "id": "bad_stone-08",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "stones river bed",
+     "queries": [
+      "flint stone",
+      "rocks pebbles",
+      "hammer stone",
+      "rock texture",
+      "river stones",
+      "fire",
+      "stones",
+      "mountains"
+     ],
      "dur": 3.49,
-     "source": "commons:File:Riu Montsant - Ulldemolins 01.jpg",
-     "caption": "the Montsant river"
+     "pick": "pix:218825"
     },
     {
      "id": "bad_stone-09",
@@ -732,12 +752,11 @@
     },
     {
      "id": "strange_shine-06",
-     "type": "external-image",
-     "motion": "pan-left",
+     "type": "image",
+     "motion": "none",
      "dur": "rest",
-     "asset_id": "vanport_flint_16",
-     "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 16.jpg",
-     "caption": "flint (example)"
+     "asset_id": "gloss_scheme",
+     "label": "SCHEME"
     }
    ]
   },
@@ -843,11 +862,19 @@
     },
     {
      "id": "fire_secret-06",
-     "type": "external-image",
-     "motion": "pull-out",
+     "type": "stock",
+     "query": "fire stones",
+     "queries": [
+      "fire flames",
+      "embers",
+      "campfire close up",
+      "fire slow motion",
+      "hot coals",
+      "fire",
+      "stones",
+      "mountains"
+     ],
      "dur": 4.69,
-     "source": "commons:File:Mesolithic to Neolithic flint flake tools (FindID 200457).jpg",
-     "caption": "flint flakes (example)",
      "overlay": {
       "template": "lower-third",
       "cue": "So the dull surfaces were knapped before",
@@ -855,15 +882,25 @@
        "text": "matte = before heating",
        "sub": "glossy = after heating"
       }
-     }
+     },
+     "pick": "pix:192687"
     },
     {
      "id": "fire_secret-07",
-     "type": "external-image",
-     "motion": "pull-out",
+     "type": "stock",
+     "query": "fire flames",
+     "queries": [
+      "embers",
+      "campfire close up",
+      "fire slow motion",
+      "hot coals",
+      "fire stones",
+      "fire",
+      "stones",
+      "mountains"
+     ],
      "dur": 4.34,
-     "source": "commons:File:Flint-knapping Demonstration (27349458154).jpg",
-     "caption": "knapping (modern demonstration)"
+     "pick": "pix:154738"
     },
     {
      "id": "fire_secret-08",
@@ -880,7 +917,7 @@
       "mountains"
      ],
      "dur": "rest",
-     "pick": "pix:206887"
+     "pick": "pix:51143"
     }
    ]
   },
@@ -903,7 +940,7 @@
       "mountains"
      ],
      "dur": 5.34,
-     "pick": "pix:207893"
+     "pick": "pix:239515"
     },
     {
      "id": "the_danger-02",
@@ -980,7 +1017,7 @@
       "mountains"
      ],
      "dur": "rest",
-     "pick": "pix:10018"
+     "pick": "pix:239511"
     }
    ]
   },
@@ -1238,13 +1275,13 @@
        "sub": "7 December 2026"
       }
      },
-     "pick": "pix:288519"
+     "pick": "pix:216233"
     }
    ]
   },
   {
    "scene": "no_thermometer",
-   "duration": 31.49,
+   "duration": 31.48,
    "shots": [
     {
      "id": "no_thermometer-01",
@@ -1355,7 +1392,7 @@
   },
   {
    "scene": "how_old",
-   "duration": 40.14,
+   "duration": 40.15,
    "shots": [
     {
      "id": "how_old-01",
@@ -1372,8 +1409,8 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.51,
-     "pick": "pix:16685"
+     "dur": 5.02,
+     "pick": "pix:226529"
     },
     {
      "id": "how_old-02",
@@ -1390,14 +1427,13 @@
       "stones",
       "mountains"
      ],
-     "dur": 5.51,
+     "dur": 5.02,
      "overlay": {
-      "template": "ocean-fact",
+      "template": "lower-third",
       "cue": "Radiocarbon dating put it",
       "data": {
-       "value": "5474–5325",
-       "label": "BC · a grain of wheat",
-       "note": "radiocarbon date"
+       "text": "5474–5325 BC",
+       "sub": "radiocarbon date of one wheat grain"
       }
      },
      "pick": "pix:46140"
@@ -1417,7 +1453,7 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.85,
+     "dur": 5.02,
      "pick": "pix:119717"
     },
     {
@@ -1435,7 +1471,7 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.85,
+     "dur": 5.02,
      "pick": "pix:34152"
     },
     {
@@ -1453,7 +1489,7 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.85,
+     "dur": 5.02,
      "overlay": {
       "template": "lower-third",
       "cue": "a farming culture called the Chasséen",
@@ -1479,7 +1515,7 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.85,
+     "dur": 5.02,
      "pick": "pix:21299"
     },
     {
@@ -1497,7 +1533,7 @@
       "stones",
       "mountains"
      ],
-     "dur": 4.85,
+     "dur": 5.02,
      "pick": "pix:121877"
     },
     {
@@ -1629,11 +1665,22 @@
     },
     {
      "id": "deep_roots-06",
-     "type": "external-image",
-     "motion": "push-in",
+     "type": "stock",
+     "query": "red rocks",
+     "queries": [
+      "ocean cliffs",
+      "coast cave",
+      "ocean waves rocks",
+      "fire night",
+      "campfire",
+      "sea cliffs sunset",
+      "embers",
+      "fire",
+      "stones",
+      "mountains"
+     ],
      "dur": 4.9,
-     "source": "commons:File:St Blaize Cave, Mossel Bay , South Africa.JPG",
-     "caption": "a cave at Mossel Bay (not Pinnacle Point)"
+     "pick": "pix:234455"
     },
     {
      "id": "deep_roots-07",
@@ -1671,7 +1718,7 @@
       "mountains"
      ],
      "dur": 4.9,
-     "pick": "pix:35558"
+     "pick": "pix:140379"
     },
     {
      "id": "deep_roots-09",
@@ -1731,10 +1778,10 @@
     {
      "id": "why_matters-02",
      "type": "external-image",
-     "motion": "pan-left",
+     "motion": "push-in",
      "dur": 5.45,
-     "source": "commons:File:Cerámica cardial. Museo Arqueológico Municipal de Alcoy 01.jpg",
-     "caption": "Early Neolithic pottery · Alcoy, Spain (example)"
+     "source": "commons:File:Vaso geminado con decoración impresa cardial. Cova de la Sarsa. Museu de Prehistòria de València.jpg",
+     "caption": "Cardial pottery · Cova de la Sarsa, Valencia (example)"
     },
     {
      "id": "why_matters-03",
@@ -1768,7 +1815,7 @@
   },
   {
    "scene": "finale",
-   "duration": 48.05,
+   "duration": 48.04,
    "shots": [
     {
      "id": "finale-01",
@@ -1776,6 +1823,7 @@
      "motion": "pull-out",
      "dur": 5.34,
      "source": "commons:File:Riu Montsant - Ulldemolins 02.jpg",
+     "focus_y": 0.05,
      "overlay": {
       "template": "lower-third",
       "cue": "Early farmers at Coves del Fem",
@@ -1791,6 +1839,7 @@
      "motion": "push-in",
      "dur": 5.34,
      "source": "commons:File:Riu Montsant - Ulldemolins 05.jpg",
+     "focus_y": 0.1,
      "caption": "Montsant, Catalonia"
     },
     {
@@ -1872,7 +1921,7 @@
       "mountains"
      ],
      "dur": 5.34,
-     "pick": "pix:121875"
+     "pick": "pix:72608"
     },
     {
      "id": "finale-08",
@@ -1890,7 +1939,7 @@
       "mountains"
      ],
      "dur": 5.34,
-     "pick": "pix:296971"
+     "pick": "pix:287291"
     },
     {
      "id": "finale-09",

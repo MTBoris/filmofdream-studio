@@ -185,7 +185,7 @@
    "dur": 5.47,
    "overlay": {
     "template": "ocean-map",
-    "cue": "in a mountain range called Montsant",
+    "cue": "Our story begins in Catalonia",
     "data": {
      "title": "Catalonia, Spain",
      "center": [
@@ -221,7 +221,7 @@
      "note": "positions approximate",
      "km_label": "km"
     },
-    "start": 43.987,
+    "start": 39.921,
     "end": 45.35
    },
    "pick": 137819,
@@ -235,7 +235,8 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 5.47,
-   "source": "commons:File:Riu Montsant - Ulldemolins 02.jpg",
+   "source": "commons:File:Riu Montsant - Ulldemolins 06.jpg",
+   "focus_y": 0.05,
    "caption": "Montsant cliffs near Ulldemolins",
    "overlay": {
     "template": "lower-third",
@@ -252,7 +253,7 @@
    "n": 1,
    "start": 45.35,
    "end": 50.82,
-   "asset_id": "commons-riu-montsant-ulldemolins-02"
+   "asset_id": "commons-riu-montsant-ulldemolins-06"
   },
   {
    "id": "the_shelter-03",
@@ -280,13 +281,14 @@
    "type": "external-image",
    "motion": "push-in",
    "dur": 5.47,
-   "source": "commons:File:Riu Montsant - Ulldemolins 06.jpg",
+   "source": "commons:File:Riu Montsant - Ulldemolins 01.jpg",
+   "focus_y": 0.05,
    "caption": "the Montsant river valley, Ulldemolins",
    "scene": "the_shelter",
    "n": 3,
    "start": 56.29,
    "end": 61.76,
-   "asset_id": "commons-riu-montsant-ulldemolins-06"
+   "asset_id": "commons-riu-montsant-ulldemolins-01"
   },
   {
    "id": "the_shelter-05",
@@ -317,7 +319,7 @@
     "start": 64.246,
     "end": 67.23
    },
-   "pick": 366071,
+   "pick": 105584,
    "scene": "the_shelter",
    "n": 4,
    "start": 61.76,
@@ -325,16 +327,24 @@
   },
   {
    "id": "the_shelter-06",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "cliff rock wall",
+   "queries": [
+    "conglomerate cliffs",
+    "mountain cliffs spain",
+    "river gorge",
+    "rock shelter",
+    "mediterranean mountains",
+    "fire",
+    "stones",
+    "mountains"
+   ],
    "dur": 5.03,
-   "source": "commons:File:Riu Montsant - Ulldemolins 04.jpg",
-   "caption": "near Ulldemolins",
+   "pick": 256749,
    "scene": "the_shelter",
    "n": 5,
    "start": 67.23,
-   "end": 72.26,
-   "asset_id": "commons-riu-montsant-ulldemolins-04"
+   "end": 72.26
   },
   {
    "id": "the_shelter-07",
@@ -776,16 +786,24 @@
   },
   {
    "id": "bad_stone-08",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "stones river bed",
+   "queries": [
+    "flint stone",
+    "rocks pebbles",
+    "hammer stone",
+    "rock texture",
+    "river stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
    "dur": 3.49,
-   "source": "commons:File:Riu Montsant - Ulldemolins 01.jpg",
-   "caption": "the Montsant river",
+   "pick": 218825,
    "scene": "bad_stone",
    "n": 7,
    "start": 161.12,
-   "end": 164.61,
-   "asset_id": "commons-riu-montsant-ulldemolins-01"
+   "end": 164.61
   },
   {
    "id": "bad_stone-09",
@@ -910,12 +928,11 @@
   },
   {
    "id": "strange_shine-06",
-   "type": "external-image",
-   "motion": "pan-left",
+   "type": "image",
+   "motion": "none",
    "dur": 4.3,
-   "asset_id": "vanport_flint_16",
-   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 16.jpg",
-   "caption": "flint (example)",
+   "asset_id": "gloss_scheme",
+   "label": "SCHEME",
    "scene": "strange_shine",
    "n": 5,
    "start": 190.2,
@@ -1042,11 +1059,19 @@
   },
   {
    "id": "fire_secret-06",
-   "type": "external-image",
-   "motion": "pull-out",
+   "type": "stock",
+   "query": "fire stones",
+   "queries": [
+    "fire flames",
+    "embers",
+    "campfire close up",
+    "fire slow motion",
+    "hot coals",
+    "fire",
+    "stones",
+    "mountains"
+   ],
    "dur": 4.69,
-   "source": "commons:File:Mesolithic to Neolithic flint flake tools (FindID 200457).jpg",
-   "caption": "flint flakes (example)",
    "overlay": {
     "template": "lower-third",
     "cue": "So the dull surfaces were knapped before",
@@ -1058,24 +1083,32 @@
     "start": 219.63,
     "end": 222.64
    },
+   "pick": 192687,
    "scene": "fire_secret",
    "n": 5,
    "start": 217.95,
-   "end": 222.64,
-   "asset_id": "commons-mesolithic-to-neolithic-flint-flake-tools-findid-200457"
+   "end": 222.64
   },
   {
    "id": "fire_secret-07",
-   "type": "external-image",
-   "motion": "pull-out",
+   "type": "stock",
+   "query": "fire flames",
+   "queries": [
+    "embers",
+    "campfire close up",
+    "fire slow motion",
+    "hot coals",
+    "fire stones",
+    "fire",
+    "stones",
+    "mountains"
+   ],
    "dur": 4.34,
-   "source": "commons:File:Flint-knapping Demonstration (27349458154).jpg",
-   "caption": "knapping (modern demonstration)",
+   "pick": 154738,
    "scene": "fire_secret",
    "n": 6,
    "start": 222.64,
-   "end": 226.98,
-   "asset_id": "commons-flint-knapping-demonstration-27349458154"
+   "end": 226.98
   },
   {
    "id": "fire_secret-08",
@@ -1092,7 +1125,7 @@
     "mountains"
    ],
    "dur": 4.33,
-   "pick": 206887,
+   "pick": 51143,
    "scene": "fire_secret",
    "n": 7,
    "start": 226.98,
@@ -1113,7 +1146,7 @@
     "mountains"
    ],
    "dur": 5.34,
-   "pick": 207893,
+   "pick": 239515,
    "scene": "the_danger",
    "n": 0,
    "start": 231.31,
@@ -1165,7 +1198,7 @@
      "prefix": "≈ ",
      "km_label": "km"
     },
-    "start": 243.071,
+    "start": 243.074,
     "end": 247.33
    },
    "pick": 15450,
@@ -1213,7 +1246,7 @@
     "mountains"
    ],
    "dur": 5.36,
-   "pick": 10018,
+   "pick": 239511,
    "scene": "the_danger",
    "n": 5,
    "start": 258.01,
@@ -1267,7 +1300,7 @@
      "sub": "Minguell, Terradas, Palomo, Schmidt",
      "km_label": "km"
     },
-    "start": 268.301,
+    "start": 268.304,
     "end": 272.97
    },
    "pick": 74255,
@@ -1337,7 +1370,7 @@
      "sub": "150 to 300 °C",
      "km_label": "km"
     },
-    "start": 283.868,
+    "start": 283.871,
     "end": 288.78
    },
    "pick": 65277,
@@ -1458,7 +1491,7 @@
      "prefix": "≈ ",
      "km_label": "km"
     },
-    "start": 316.609,
+    "start": 316.612,
     "end": 320.75
    },
    "pick": 217850,
@@ -1526,10 +1559,10 @@
      "sub": "7 December 2026",
      "km_label": "km"
     },
-    "start": 331.708,
+    "start": 331.711,
     "end": 337.12
    },
-   "pick": 288519,
+   "pick": 216233,
    "scene": "the_result",
    "n": 4,
    "start": 331.65,
@@ -1579,7 +1612,7 @@
      "sub": "only a hypothesis: a pit by the fire",
      "km_label": "km"
     },
-    "start": 343.178,
+    "start": 343.181,
     "end": 347.62
    },
    "pick": 211501,
@@ -1660,12 +1693,12 @@
     "stones",
     "mountains"
    ],
-   "dur": 5.23,
+   "dur": 5.24,
    "pick": 176145,
    "scene": "no_thermometer",
    "n": 5,
    "start": 363.37,
-   "end": 368.6
+   "end": 368.61
   },
   {
    "id": "how_old-01",
@@ -1682,12 +1715,12 @@
     "stones",
     "mountains"
    ],
-   "dur": 5.51,
-   "pick": 16685,
+   "dur": 5.02,
+   "pick": 226529,
    "scene": "how_old",
    "n": 0,
-   "start": 368.6,
-   "end": 374.11
+   "start": 368.61,
+   "end": 373.63
   },
   {
    "id": "how_old-02",
@@ -1704,24 +1737,23 @@
     "stones",
     "mountains"
    ],
-   "dur": 5.51,
+   "dur": 5.02,
    "overlay": {
-    "template": "ocean-fact",
+    "template": "lower-third",
     "cue": "Radiocarbon dating put it",
     "data": {
-     "value": "5474–5325",
-     "label": "BC · a grain of wheat",
-     "note": "radiocarbon date",
+     "text": "5474–5325 BC",
+     "sub": "radiocarbon date of one wheat grain",
      "km_label": "km"
     },
-    "start": 376.621,
-    "end": 379.62
+    "start": 376.623,
+    "end": 378.65
    },
    "pick": 46140,
    "scene": "how_old",
    "n": 1,
-   "start": 374.11,
-   "end": 379.62
+   "start": 373.63,
+   "end": 378.65
   },
   {
    "id": "how_old-03",
@@ -1738,12 +1770,12 @@
     "stones",
     "mountains"
    ],
-   "dur": 4.85,
+   "dur": 5.02,
    "pick": 119717,
    "scene": "how_old",
    "n": 2,
-   "start": 379.62,
-   "end": 384.47
+   "start": 378.65,
+   "end": 383.67
   },
   {
    "id": "how_old-04",
@@ -1760,12 +1792,12 @@
     "stones",
     "mountains"
    ],
-   "dur": 4.85,
+   "dur": 5.02,
    "pick": 34152,
    "scene": "how_old",
    "n": 3,
-   "start": 384.47,
-   "end": 389.32
+   "start": 383.67,
+   "end": 388.69
   },
   {
    "id": "how_old-05",
@@ -1782,7 +1814,7 @@
     "stones",
     "mountains"
    ],
-   "dur": 4.85,
+   "dur": 5.02,
    "overlay": {
     "template": "lower-third",
     "cue": "a farming culture called the Chasséen",
@@ -1791,14 +1823,14 @@
      "sub": "southern France · more than 1,000 years later",
      "km_label": "km"
     },
-    "start": 389.739,
-    "end": 394.17
+    "start": 389.741,
+    "end": 393.71
    },
    "pick": 40550,
    "scene": "how_old",
    "n": 4,
-   "start": 389.32,
-   "end": 394.17
+   "start": 388.69,
+   "end": 393.71
   },
   {
    "id": "how_old-06",
@@ -1815,12 +1847,12 @@
     "stones",
     "mountains"
    ],
-   "dur": 4.85,
+   "dur": 5.02,
    "pick": 21299,
    "scene": "how_old",
    "n": 5,
-   "start": 394.17,
-   "end": 399.02
+   "start": 393.71,
+   "end": 398.73
   },
   {
    "id": "how_old-07",
@@ -1837,12 +1869,12 @@
     "stones",
     "mountains"
    ],
-   "dur": 4.85,
+   "dur": 5.02,
    "pick": 121877,
    "scene": "how_old",
    "n": 6,
-   "start": 399.02,
-   "end": 403.87
+   "start": 398.73,
+   "end": 403.75
   },
   {
    "id": "how_old-08",
@@ -1859,11 +1891,11 @@
     "stones",
     "mountains"
    ],
-   "dur": 4.88,
+   "dur": 5.0,
    "pick": 119252,
    "scene": "how_old",
    "n": 7,
-   "start": 403.87,
+   "start": 403.75,
    "end": 408.75
   },
   {
@@ -1932,7 +1964,7 @@
      "note": "positions approximate",
      "km_label": "km"
     },
-    "start": 413.221,
+    "start": 413.224,
     "end": 417.52
    },
    "pick": 243399,
@@ -1959,7 +1991,7 @@
      "prefix": "≥ ",
      "km_label": "km"
     },
-    "start": 420.55,
+    "start": 420.553,
     "end": 422.42
    },
    "scene": "deep_roots",
@@ -1999,16 +2031,26 @@
   },
   {
    "id": "deep_roots-06",
-   "type": "external-image",
-   "motion": "push-in",
+   "type": "stock",
+   "query": "red rocks",
+   "queries": [
+    "ocean cliffs",
+    "coast cave",
+    "ocean waves rocks",
+    "fire night",
+    "campfire",
+    "sea cliffs sunset",
+    "embers",
+    "fire",
+    "stones",
+    "mountains"
+   ],
    "dur": 4.9,
-   "source": "commons:File:St Blaize Cave, Mossel Bay , South Africa.JPG",
-   "caption": "a cave at Mossel Bay (not Pinnacle Point)",
+   "pick": 234455,
    "scene": "deep_roots",
    "n": 5,
    "start": 432.22,
-   "end": 437.12,
-   "asset_id": "commons-st-blaize-cave-mossel-bay-south-africa"
+   "end": 437.12
   },
   {
    "id": "deep_roots-07",
@@ -2050,7 +2092,7 @@
     "mountains"
    ],
    "dur": 4.9,
-   "pick": 35558,
+   "pick": 140379,
    "scene": "deep_roots",
    "n": 7,
    "start": 442.02,
@@ -2081,7 +2123,7 @@
      "sub": "Europe, ≈ 25,000 years ago",
      "km_label": "km"
     },
-    "start": 448.806,
+    "start": 448.809,
     "end": 451.82
    },
    "pick": 85160,
@@ -2123,15 +2165,15 @@
   {
    "id": "why_matters-02",
    "type": "external-image",
-   "motion": "pan-left",
+   "motion": "push-in",
    "dur": 5.45,
-   "source": "commons:File:Cerámica cardial. Museo Arqueológico Municipal de Alcoy 01.jpg",
-   "caption": "Early Neolithic pottery · Alcoy, Spain (example)",
+   "source": "commons:File:Vaso geminado con decoración impresa cardial. Cova de la Sarsa. Museu de Prehistòria de València.jpg",
+   "caption": "Cardial pottery · Cova de la Sarsa, Valencia (example)",
    "scene": "why_matters",
    "n": 1,
    "start": 462.15,
    "end": 467.6,
-   "asset_id": "commons-cer-mica-cardial-museo-arqueol-gico-municipal-de-alcoy-01"
+   "asset_id": "commons-vaso-geminado-con-decoraci-n-impresa-cardial-cova-de-la-sars"
   },
   {
    "id": "why_matters-03",
@@ -2175,6 +2217,7 @@
    "motion": "pull-out",
    "dur": 5.34,
    "source": "commons:File:Riu Montsant - Ulldemolins 02.jpg",
+   "focus_y": 0.05,
    "overlay": {
     "template": "lower-third",
     "cue": "Early farmers at Coves del Fem",
@@ -2183,7 +2226,7 @@
      "sub": "Montsant, Catalonia",
      "km_label": "km"
     },
-    "start": 480.643,
+    "start": 480.646,
     "end": 483.83
    },
    "scene": "finale",
@@ -2198,6 +2241,7 @@
    "motion": "push-in",
    "dur": 5.34,
    "source": "commons:File:Riu Montsant - Ulldemolins 05.jpg",
+   "focus_y": 0.1,
    "caption": "Montsant, Catalonia",
    "scene": "finale",
    "n": 1,
@@ -2300,7 +2344,7 @@
     "mountains"
    ],
    "dur": 5.34,
-   "pick": 121875,
+   "pick": 72608,
    "scene": "finale",
    "n": 6,
    "start": 510.53,
@@ -2322,7 +2366,7 @@
     "mountains"
    ],
    "dur": 5.34,
-   "pick": 296971,
+   "pick": 287291,
    "scene": "finale",
    "n": 7,
    "start": 515.87,
@@ -2343,12 +2387,12 @@
     "fire",
     "mountains"
    ],
-   "dur": 5.32,
+   "dur": 5.33,
    "pick": 117381,
    "scene": "finale",
    "n": 8,
    "start": 521.21,
-   "end": 526.53
+   "end": 526.54
   }
  ],
  "assets": {}
