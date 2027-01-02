@@ -1,0 +1,676 @@
+{
+ "_comment": "Scene plan for sb_plan.py, episode 037 (heat-treated chert at Coves del Fem, Montsant, Catalonia). English overlays.",
+ "stock_profile": "baked-stone",
+ "max_shot": 5.5,
+ "fallback": [
+  "fire",
+  "stones",
+  "mountains"
+ ],
+ "picks": {},
+ "scenes": {
+  "hook": {
+   "queries": [
+    "campfire embers",
+    "flint stone",
+    "glowing embers",
+    "fire stones"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "in a rock shelter in Spain",
+     "data": {
+      "text": "Coves del Fem, Catalonia",
+      "sub": "≈ 7,400 years ago"
+     }
+    }
+   ]
+  },
+  "hook_question": {
+   "queries": [
+    "embers close up",
+    "rock cliff sunset",
+    "fire night",
+    "stones river"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "So who were these stone bakers?",
+     "data": {
+      "text": "heat-treated stone",
+      "sub": "PLOS One · December 2026"
+     }
+    }
+   ]
+  },
+  "the_shelter": {
+   "queries": [
+    "conglomerate cliffs",
+    "mountain cliffs spain",
+    "river gorge",
+    "rock shelter",
+    "mediterranean mountains",
+    "cliff rock wall"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "in a mountain range called Montsant",
+     "data": {
+      "title": "Catalonia, Spain",
+      "center": [
+       41.35,
+       1.3
+      ],
+      "span_km": 260,
+      "borders": true,
+      "points": [
+       {
+        "lat": 41.32,
+        "lon": 0.88,
+        "label": "Coves del Fem (Ulldemolins)"
+       },
+       {
+        "lat": 41.39,
+        "lon": 2.17,
+        "label": "Barcelona"
+       },
+       {
+        "lat": 41.12,
+        "lon": 1.25,
+        "label": "Tarragona"
+       }
+      ],
+      "areas": [
+       {
+        "lat": 41.2,
+        "lon": 2.3,
+        "label": "Mediterranean Sea"
+       }
+      ],
+      "note": "positions approximate"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The name means",
+     "data": {
+      "text": "Montsant",
+      "sub": "“holy mountain”"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "It covers about three hundred square meters",
+     "data": {
+      "value": 300,
+      "unit": "m²",
+      "label": "rock shelter",
+      "note": "≈ 525 m above sea level",
+      "prefix": "≈ "
+     }
+    }
+   ]
+  },
+  "two_peoples": {
+   "queries": [
+    "campfire night",
+    "forest hunting ground",
+    "pottery clay",
+    "seeds grain",
+    "stone tools",
+    "wild forest spain"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "The oldest layers belong to hunter-gatherers",
+     "data": {
+      "text": "≈ 6000 BC",
+      "sub": "hunter-gatherers"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "New people had arrived",
+     "data": {
+      "text": "≈ 5600 BC",
+      "sub": "the first farmers"
+     }
+    }
+   ]
+  },
+  "newcomers": {
+   "queries": [
+    "cockle shell",
+    "mediterranean coast",
+    "sea waves coast",
+    "sailing sea",
+    "clay pottery",
+    "shells beach"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "a shell called a cockle",
+     "data": {
+      "text": "Cardial pottery",
+      "sub": "cockle-shell prints in clay"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "spread about two thousand kilometers",
+     "data": {
+      "value": 2000,
+      "unit": "km",
+      "label": "in ≈ 100–200 years",
+      "note": "from Italy to Portugal",
+      "prefix": "≈ ",
+      "group": true
+     }
+    }
+   ]
+  },
+  "bad_stone": {
+   "queries": [
+    "flint stone",
+    "stones river bed",
+    "rocks pebbles",
+    "hammer stone",
+    "rock texture",
+    "river stones"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "It's called knapping",
+     "data": {
+      "text": "knapping",
+      "sub": "strike a stone — a flake breaks off"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "The people at Coves del Fem used mostly local stone",
+     "data": {
+      "value": 81,
+      "unit": "%",
+      "label": "local stone"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "very resistant to intentional fracturing",
+     "data": {
+      "text": "“very resistant",
+      "sub": "to intentional fracturing”"
+     }
+    }
+   ]
+  },
+  "strange_shine": {
+   "queries": [
+    "stone macro",
+    "glossy stone",
+    "rock close up",
+    "mineral macro"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "on three hundred and fifty-three of them",
+     "data": {
+      "value": 353,
+      "label": "of 1,495 pieces",
+      "note": "≈ 1 in 4"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Some parts were dull and matte",
+     "data": {
+      "text": "matte · glossy",
+      "sub": "two kinds of surface on one stone"
+     }
+    }
+   ]
+  },
+  "fire_secret": {
+   "queries": [
+    "fire flames",
+    "embers",
+    "campfire close up",
+    "fire slow motion",
+    "hot coals",
+    "fire stones"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "resisted a growing crack about twenty-three percent less",
+     "data": {
+      "value": 23,
+      "unit": "%",
+      "label": "less resistance to a crack",
+      "note": "flint heated to 300 °C (lab test)",
+      "prefix": "≈ "
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "So the dull surfaces were knapped before",
+     "data": {
+      "text": "matte = before heating",
+      "sub": "glossy = after heating"
+     }
+    }
+   ]
+  },
+  "the_danger": {
+   "queries": [
+    "cracked rock",
+    "fire embers",
+    "rock crack",
+    "glowing coals",
+    "stone texture",
+    "fire night"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "At around two hundred and seventy-five degrees",
+     "data": {
+      "value": 275,
+      "unit": "°C",
+      "label": "cracks inside",
+      "prefix": "≈ "
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "The sweet spot was between",
+     "data": {
+      "value": [
+       200,
+       250
+      ],
+      "unit": "°C",
+      "label": "the sweet spot",
+      "note": "a window of ≈ 50 degrees"
+     }
+    }
+   ]
+  },
+  "the_lab": {
+   "queries": [
+    "laboratory",
+    "furnace",
+    "laboratory oven",
+    "microscope",
+    "laser",
+    "science laboratory",
+    "kiln",
+    "stones",
+    "water drops"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "A team from the Autonomous University of Barcelona",
+     "data": {
+      "text": "UAB · CSIC · University of Tübingen",
+      "sub": "Minguell, Terradas, Palomo, Schmidt"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "at six different temperatures",
+     "data": {
+      "text": "6 temperatures",
+      "sub": "150 to 300 °C"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The heat rose by only twelve degrees an hour",
+     "data": {
+      "text": "+12 °C per hour",
+      "sub": "then 2 hours hot, slow cooling"
+     }
+    }
+   ]
+  },
+  "the_result": {
+   "queries": [
+    "flint stone",
+    "stone tools",
+    "fire embers",
+    "rocks"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "almost six in ten fell right into that narrow window",
+     "data": {
+      "value": 6,
+      "label": "in 10 heated pieces: 200–250 °C",
+      "prefix": "≈ "
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "The study was published",
+     "data": {
+      "text": "PLOS One",
+      "sub": "7 December 2026"
+     }
+    }
+   ]
+  },
+  "no_thermometer": {
+   "queries": [
+    "campfire ground",
+    "embers ash",
+    "fire pit",
+    "smoke fire",
+    "earth soil",
+    "fire night"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "No heating structure has been found",
+     "data": {
+      "text": "no heating structure found",
+      "sub": "only a hypothesis: a pit by the fire"
+     }
+    }
+   ]
+  },
+  "how_old": {
+   "queries": [
+    "wheat grain",
+    "wheat field",
+    "grain macro",
+    "laboratory",
+    "flint",
+    "provence landscape",
+    "stone tools",
+    "fire"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-fact",
+     "cue": "Radiocarbon dating put it",
+     "data": {
+      "value": "5474–5325",
+      "label": "BC · a grain of wheat",
+      "note": "radiocarbon date"
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "a farming culture called the Chasséen",
+     "data": {
+      "text": "Chasséen culture",
+      "sub": "southern France · more than 1,000 years later"
+     }
+    }
+   ]
+  },
+  "deep_roots": {
+   "queries": [
+    "ocean cliffs",
+    "coast cave",
+    "ocean waves rocks",
+    "fire night",
+    "campfire",
+    "red rocks",
+    "sea cliffs sunset",
+    "embers"
+   ],
+   "overlays": [
+    {
+     "template": "ocean-map",
+     "cue": "At Pinnacle Point",
+     "data": {
+      "title": "South Africa",
+      "center": [
+       -32.5,
+       23.0
+      ],
+      "span_km": 1400,
+      "borders": true,
+      "points": [
+       {
+        "lat": -34.2,
+        "lon": 22.09,
+        "label": "Pinnacle Point (Mossel Bay)"
+       },
+       {
+        "lat": -33.92,
+        "lon": 18.42,
+        "label": "Cape Town"
+       }
+      ],
+      "note": "positions approximate"
+     }
+    },
+    {
+     "template": "ocean-fact",
+     "cue": "at least seventy-two thousand years ago",
+     "data": {
+      "value": 72000,
+      "label": "years ago — at least",
+      "note": "possibly 164,000",
+      "group": true,
+      "prefix": "≥ "
+     }
+    },
+    {
+     "template": "lower-third",
+     "cue": "Before that discovery",
+     "data": {
+      "text": "earlier idea:",
+      "sub": "Europe, ≈ 25,000 years ago"
+     }
+    }
+   ]
+  },
+  "why_matters": {
+   "queries": [
+    "wheat field",
+    "clay pottery",
+    "fire",
+    "mountains sunset"
+   ],
+   "overlays": []
+  },
+  "finale": {
+   "queries": [
+    "mountains sunset",
+    "cliffs sunset",
+    "embers",
+    "fire night",
+    "river valley",
+    "stones",
+    "sunset mountains",
+    "campfire"
+   ],
+   "overlays": [
+    {
+     "template": "lower-third",
+     "cue": "Early farmers at Coves del Fem",
+     "data": {
+      "text": "Coves del Fem",
+      "sub": "Montsant, Catalonia"
+     }
+    }
+   ]
+  }
+ },
+ "shots": {
+  "hook-02": {
+   "type": "external-image",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 16.jpg",
+   "motion": "push-in",
+   "caption": "flint (example)",
+   "asset_id": "vanport_flint_16"
+  },
+  "the_shelter-02": {
+   "type": "external-image",
+   "source": "commons:File:Riu Montsant - Ulldemolins 02.jpg",
+   "motion": "push-in",
+   "caption": "Montsant cliffs near Ulldemolins"
+  },
+  "the_shelter-04": {
+   "type": "external-image",
+   "source": "commons:File:Riu Montsant - Ulldemolins 06.jpg",
+   "motion": "push-in",
+   "caption": "the Montsant river valley, Ulldemolins"
+  },
+  "the_shelter-06": {
+   "type": "external-image",
+   "source": "commons:File:Riu Montsant - Ulldemolins 04.jpg",
+   "motion": "push-in",
+   "caption": "near Ulldemolins"
+  },
+  "two_peoples-02": {
+   "type": "external-image",
+   "source": "commons:File:Mesolithic Flint Combination Tool (FindID 476398).jpg",
+   "motion": "push-in",
+   "caption": "a Mesolithic flint tool · England (example)"
+  },
+  "two_peoples-05": {
+   "type": "external-image",
+   "source": "commons:File:Cerámica cardial. Museo Arqueológico Municipal de Alcoy 01.jpg",
+   "motion": "push-in",
+   "caption": "Early Neolithic pottery · Alcoy, Spain (example)"
+  },
+  "newcomers-01": {
+   "type": "external-image",
+   "source": "commons:File:Cerastoderma glaucum shell.jpg",
+   "motion": "push-in",
+   "caption": "a cockle shell"
+  },
+  "newcomers-02": {
+   "type": "external-image",
+   "source": "commons:File:Cuenco con decoración impresa cardial. Cova de la Sarsa. Museu de Prehistòria de València.jpg",
+   "motion": "push-in",
+   "caption": "Cardial pottery · Cova de la Sarsa, Valencia"
+  },
+  "newcomers-04": {
+   "type": "external-image",
+   "source": "commons:File:Cerámica cardial. Museo Arqueológico Municipal de Alcoy 04.jpg",
+   "motion": "push-in",
+   "caption": "Cardial pottery · Alcoy, Spain (example)"
+  },
+  "bad_stone-02": {
+   "type": "external-image",
+   "source": "commons:File:Flint-knapping Demonstration (27349458154).jpg",
+   "motion": "push-in",
+   "caption": "knapping (modern demonstration)"
+  },
+  "bad_stone-05": {
+   "type": "external-image",
+   "source": "commons:File:Flint nodule with cortex from the flint mine of Rijckholt-Sint Geertruid, Netherlands, 4500-3000 BC-DSC05179.jpg",
+   "motion": "push-in",
+   "caption": "a flint nodule · Netherlands (example)"
+  },
+  "bad_stone-08": {
+   "type": "external-image",
+   "source": "commons:File:Riu Montsant - Ulldemolins 01.jpg",
+   "motion": "push-in",
+   "caption": "the Montsant river"
+  },
+  "strange_shine-02": {
+   "type": "external-image",
+   "source": "commons:File:Mesolithic to Neolithic flint flake tools (FindID 200457).jpg",
+   "motion": "push-in",
+   "caption": "flint pieces (example)"
+  },
+  "strange_shine-04": {
+   "type": "external-image",
+   "source": "commons:File:Flint Nodule (FindID 418867).jpg",
+   "motion": "push-in",
+   "caption": "flint: rough outside, glossy break (example)"
+  },
+  "strange_shine-05": {
+   "type": "external-image",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 19.jpg",
+   "motion": "push-in",
+   "caption": "a glossy break in flint (example)",
+   "asset_id": "vanport_flint_19"
+  },
+  "fire_secret-07": {
+   "type": "video",
+   "source": "veo:glossy_flake",
+   "veo": {
+    "prompt": "Extreme close-up on a flat rock surface in soft daylight: a pair of hands (no face visible) strikes a dull grey stone block with a round hammerstone, and a thin flake breaks off revealing a smooth glossy surface inside, dust particles in the air, no faces, no text, no logos, documentary style",
+    "seconds": 6
+   }
+  },
+  "the_lab-04": {
+   "type": "external-image",
+   "source": "commons:File:Muffle furnaces.jpg",
+   "motion": "push-in",
+   "caption": "laboratory furnaces (example)"
+  },
+  "the_lab-07": {
+   "type": "external-image",
+   "source": "commons:File:Muffle furnace 2013.jpg",
+   "motion": "push-in",
+   "caption": "inside a laboratory furnace (example)"
+  },
+  "the_result-03": {
+   "type": "external-image",
+   "source": "commons:File:Vanport Flint (Middle Pennsylvanian; Roy Miller flint pit, Flint Ridge, Ohio, USA) 18.jpg",
+   "motion": "push-in",
+   "caption": "flint (example)",
+   "asset_id": "vanport_flint_18"
+  },
+  "no_thermometer-04": {
+   "type": "video",
+   "source": "veo:pit_by_fire",
+   "veo": {
+    "prompt": "Slow push-in at dusk inside a shallow prehistoric rock shelter under tall reddish conglomerate cliffs: a small fire burns on the ground, and beside it a shallow pit in the earth where several grey stone blocks lie half-buried under glowing embers and ash, thin smoke rising, no people, no faces, no animals, no text, no logos, documentary style, natural light",
+    "seconds": 7
+   }
+  },
+  "deep_roots-03": {
+   "type": "external-image",
+   "source": "commons:File:Silcrete - Otago Museum - Dunedin, NZ - DSC04492.jpg",
+   "motion": "push-in",
+   "caption": "silcrete (example)"
+  },
+  "deep_roots-04": {
+   "type": "video",
+   "source": "veo:pinnacle_fire",
+   "veo": {
+    "prompt": "Slow pan along a rocky coastal cave mouth above the ocean in South Africa at sunset, ancient time: a small fire burns at the entrance, with a few reddish stones resting under the fire, waves breaking below, no people, no faces, no animals, no text, no logos, documentary style",
+    "seconds": 7
+   }
+  },
+  "deep_roots-05": {
+   "type": "external-image",
+   "source": "commons:File:Blombos point white.JPG",
+   "motion": "none",
+   "caption": "a silcrete point · Blombos Cave, South Africa (example)"
+  },
+  "deep_roots-06": {
+   "type": "external-image",
+   "source": "commons:File:St Blaize Cave, Mossel Bay , South Africa.JPG",
+   "motion": "push-in",
+   "caption": "a cave at Mossel Bay (not Pinnacle Point)"
+  },
+  "finale-02": {
+   "type": "external-image",
+   "source": "commons:File:Riu Montsant - Ulldemolins 05.jpg",
+   "motion": "push-in",
+   "caption": "Montsant, Catalonia"
+  }
+ }
+}
